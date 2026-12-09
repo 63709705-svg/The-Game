@@ -1,0 +1,3694 @@
+{
+  "run": "c1daf32a35d949af8bafe41f778f1773",
+  "process": {
+    "run": "c1daf32a35d949af8bafe41f778f1773",
+    "log": "lua_player01_test_account1.log",
+    "pid": 113832,
+    "image": "Game_x64h.exe",
+    "creation_filetime": 134402675550330577,
+    "source": "Windows Restart Manager live holder of the native player log (RmRegisterResources / RmGetList)",
+    "observed_utc": "2026-11-27T15:42:49.954733+00:00",
+    "observed_qpc_s": 1825820.6076533
+  },
+  "start_qpc_s": 1825626.3659715,
+  "end_qpc_s": 1827430.1281789,
+  "native": {
+    "cases": 40,
+    "rounds": 9,
+    "cycles": [
+      {
+        "round": 1,
+        "match": "c1daf32a35d949af8bafe41f778f1773.r1",
+        "begin_to_settled_s": 212.908,
+        "speed": 1,
+        "kills": 62,
+        "battle_ticks": 4097,
+        "reward": 100,
+        "balance": 100,
+        "revision": 1
+      },
+      {
+        "round": 2,
+        "match": "c1daf32a35d949af8bafe41f778f1773.r2",
+        "begin_to_settled_s": 212.908,
+        "speed": 1,
+        "kills": 62,
+        "battle_ticks": 4098,
+        "reward": 100,
+        "balance": 200,
+        "revision": 2
+      },
+      {
+        "round": 3,
+        "match": "c1daf32a35d949af8bafe41f778f1773.r3",
+        "begin_to_settled_s": 212.973,
+        "speed": 1,
+        "kills": 62,
+        "battle_ticks": 4099,
+        "reward": 100,
+        "balance": 300,
+        "revision": 3
+      },
+      {
+        "round": 4,
+        "match": "c1daf32a35d949af8bafe41f778f1773.r4",
+        "begin_to_settled_s": 212.958,
+        "speed": 1,
+        "kills": 62,
+        "battle_ticks": 4099,
+        "reward": 100,
+        "balance": 400,
+        "revision": 4
+      },
+      {
+        "round": 5,
+        "match": "c1daf32a35d949af8bafe41f778f1773.r5",
+        "begin_to_settled_s": 212.942,
+        "speed": 1,
+        "kills": 61,
+        "battle_ticks": 4096,
+        "reward": 100,
+        "balance": 500,
+        "revision": 5
+      },
+      {
+        "round": 6,
+        "match": "c1daf32a35d949af8bafe41f778f1773.r6",
+        "begin_to_settled_s": 212.924,
+        "speed": 1,
+        "kills": 62,
+        "battle_ticks": 4099,
+        "reward": 100,
+        "balance": 600,
+        "revision": 6
+      },
+      {
+        "round": 7,
+        "match": "c1daf32a35d949af8bafe41f778f1773.r7",
+        "begin_to_settled_s": 212.942,
+        "speed": 1,
+        "kills": 62,
+        "battle_ticks": 4099,
+        "reward": 100,
+        "balance": 700,
+        "revision": 7
+      },
+      {
+        "round": 8,
+        "match": "c1daf32a35d949af8bafe41f778f1773.r8",
+        "begin_to_settled_s": 212.925,
+        "speed": 1,
+        "kills": 62,
+        "battle_ticks": 4099,
+        "reward": 100,
+        "balance": 800,
+        "revision": 8
+      },
+      {
+        "round": 9,
+        "match": "c1daf32a35d949af8bafe41f778f1773.r9",
+        "begin_to_settled_s": 91.896,
+        "speed": 1,
+        "kills": 24,
+        "battle_ticks": 1743,
+        "reward": 40,
+        "balance": 840,
+        "revision": 9
+      }
+    ],
+    "choices": 67,
+    "spells": {
+      "orb": 1463,
+      "imprint": 779,
+      "vortex": 181
+    },
+    "reported_peaks": {
+      "max_enemies": 6,
+      "max_projectiles": 3,
+      "max_particles": 23
+    },
+    "native_samples": 1647,
+    "largest_native_sample_gap_s": 1.267,
+    "sample_count_by_phase": {
+      "prepare": 10,
+      "field": 1299,
+      "choice": 67,
+      "seal": 235,
+      "confirm": 5,
+      "result": 27,
+      "saving": 4
+    },
+    "native_elapsed_ns": 1803762207400
+  },
+  "host_marker_read_delay_s": {
+    "SOAK30_BEGIN": 0.26721,
+    "SOAK30_FINISH": 0.28514
+  },
+  "frame_source": {
+    "pid": 113832,
+    "source": "NVIDIA FrameView SDK public per-frame pipe",
+    "frequency_hz": 10000000,
+    "selected_swapchain": "0x26E46EC3A40",
+    "events_by_swapchain_in_window": {
+      "0x26E46EC3A40": 108217
+    },
+    "raw_unique_events": 108852,
+    "chunk_count": 260,
+    "failed_chunks": 0,
+    "first_raw_qpc_s": 1825618.182201,
+    "last_raw_qpc_s": 1827434.7573267,
+    "positive_display_intervals": {
+      "count": 108217,
+      "events_without_positive_display_interval": 0,
+      "p50_ms": 16.666,
+      "p95_ms": 16.715,
+      "p99_ms": 16.754,
+      "max_ms": 83.387
+    },
+    "continuous_present_intervals": true,
+    "qpc_sdk_gap_count": 0,
+    "qpc_sdk_unobserved_ms": 0,
+    "largest_qpc_sdk_gaps": []
+  },
+  "frames": {
+    "count": 108216,
+    "segment_seconds": 1803.7622,
+    "covered_seconds": 1803.752,
+    "coverage_pct": 99.999,
+    "first_interval_start_s": 0.00623,
+    "last_present_to_segment_end_s": 0.00409,
+    "inferred_capture_gaps": 0,
+    "largest_missing_gap_ms": 0,
+    "mean_fps_over_measured_intervals": 59.995,
+    "p50_ms": 16.666,
+    "p95_ms": 17.118,
+    "p99_ms": 17.697,
+    "max_ms": 106.983,
+    "over_33_333ms_frames": 3,
+    "over_50ms_frames": 3,
+    "over_100ms_frames": 1
+  },
+  "frames_by_phase": {
+    "prepare": {
+      "frames": 437,
+      "p50_ms": 16.668,
+      "p95_ms": 16.884,
+      "p99_ms": 17.581,
+      "max_ms": 18.019
+    },
+    "field": {
+      "frames": 87725,
+      "p50_ms": 16.666,
+      "p95_ms": 17.096,
+      "p99_ms": 17.671,
+      "max_ms": 106.983
+    },
+    "choice": {
+      "frames": 2404,
+      "p50_ms": 16.666,
+      "p95_ms": 17.143,
+      "p99_ms": 17.852,
+      "max_ms": 25.531
+    },
+    "seal": {
+      "frames": 16081,
+      "p50_ms": 16.666,
+      "p95_ms": 17.226,
+      "p99_ms": 17.781,
+      "max_ms": 21.946
+    },
+    "confirm": {
+      "frames": 57,
+      "p50_ms": 16.672,
+      "p95_ms": 17.96,
+      "p99_ms": 19.398,
+      "max_ms": 19.478
+    },
+    "result": {
+      "frames": 1465,
+      "p50_ms": 16.666,
+      "p95_ms": 16.906,
+      "p99_ms": 17.414,
+      "max_ms": 22.332
+    },
+    "saving": {
+      "frames": 47,
+      "p50_ms": 16.666,
+      "p95_ms": 16.774,
+      "p99_ms": 17.202,
+      "max_ms": 17.547
+    }
+  },
+  "largest_frames": [
+    {
+      "offset_s": 1.4465,
+      "present_ms": 106.983,
+      "phase": "field",
+      "round": 1,
+      "native_tick": 1,
+      "preceding_native_sample_age_s": 0.6465,
+      "enemies": 0,
+      "projectiles": 0,
+      "particles": 0
+    },
+    {
+      "offset_s": 917.2613,
+      "present_ms": 95.705,
+      "phase": "field",
+      "round": 5,
+      "native_tick": 1194,
+      "preceding_native_sample_age_s": 0.3302,
+      "enemies": 1,
+      "projectiles": 0,
+      "particles": 5
+    },
+    {
+      "offset_s": 916.788,
+      "present_ms": 81.132,
+      "phase": "field",
+      "round": 5,
+      "native_tick": 1170,
+      "preceding_native_sample_age_s": 1.1242,
+      "enemies": 1,
+      "projectiles": 0,
+      "particles": 2
+    },
+    {
+      "offset_s": 1.888,
+      "present_ms": 31.774,
+      "phase": "field",
+      "round": 1,
+      "native_tick": 21,
+      "preceding_native_sample_age_s": 0.0202,
+      "enemies": 1,
+      "projectiles": 1,
+      "particles": 2
+    },
+    {
+      "offset_s": 55.4996,
+      "present_ms": 27.602,
+      "phase": "field",
+      "round": 1,
+      "native_tick": 1059,
+      "preceding_native_sample_age_s": 0.4352,
+      "enemies": 1,
+      "projectiles": 0,
+      "particles": 6
+    },
+    {
+      "offset_s": 12.8658,
+      "present_ms": 26.378,
+      "phase": "field",
+      "round": 1,
+      "native_tick": 233,
+      "preceding_native_sample_age_s": 0.3995,
+      "enemies": 1,
+      "projectiles": 0,
+      "particles": 0
+    },
+    {
+      "offset_s": 132.0631,
+      "present_ms": 25.864,
+      "phase": "field",
+      "round": 1,
+      "native_tick": 2552,
+      "preceding_native_sample_age_s": 0.4016,
+      "enemies": 2,
+      "projectiles": 0,
+      "particles": 5
+    },
+    {
+      "offset_s": 1096.284,
+      "present_ms": 25.531,
+      "phase": "choice",
+      "round": 6,
+      "native_tick": 526,
+      "preceding_native_sample_age_s": 0.2772,
+      "enemies": 1,
+      "projectiles": 1,
+      "particles": 2
+    },
+    {
+      "offset_s": 1366.8746,
+      "present_ms": 25.494,
+      "phase": "field",
+      "round": 7,
+      "native_tick": 1628,
+      "preceding_native_sample_age_s": 0.0792,
+      "enemies": 1,
+      "projectiles": 0,
+      "particles": 6
+    },
+    {
+      "offset_s": 1366.4558,
+      "present_ms": 23.3,
+      "phase": "field",
+      "round": 7,
+      "native_tick": 1604,
+      "preceding_native_sample_age_s": 0.8601,
+      "enemies": 1,
+      "projectiles": 1,
+      "particles": 3
+    }
+  ],
+  "memory": {
+    "samples": 1470,
+    "working_set_B": {
+      "first": 1790697472,
+      "last": 1863958528,
+      "min": 1790697472,
+      "median": 1848860672.0,
+      "peak": 1864409088,
+      "delta": 73261056
+    },
+    "private_B": {
+      "first": 2037456896,
+      "last": 2092781568,
+      "min": 2008920064,
+      "median": 2075545600.0,
+      "peak": 2094489600,
+      "delta": 55324672
+    },
+    "process_lifetime_peak_working_set_B": 1869082624
+  },
+  "memory_sampling": {
+    "raw_first_qpc_s": 1825605.7143445,
+    "raw_last_qpc_s": 1827429.6033716,
+    "max_gap_s": 1.285,
+    "median_gap_s": 1.227,
+    "gaps_over_twice_median_count": 0,
+    "last_sample_from_finish_s": -0.525,
+    "observed_viewport_samples": {
+      "1902x1033": 1470
+    },
+    "window_unobserved_samples": 0,
+    "foreground_samples": 1468,
+    "minimized_samples": 0
+  },
+  "supplemental_memory": {
+    "run": "c1daf32a35d949af8bafe41f778f1773",
+    "pid": 113832,
+    "creation_filetime": 134402675550330577,
+    "start_utc": "2026-11-27T15:47:25.146836+00:00",
+    "start_qpc_s": 1826095.8003497,
+    "target_period_s": 0.25,
+    "stop_reason": "native_completion",
+    "stop_qpc_s": 1827430.2937522,
+    "stop_utc": "2026-11-27T16:09:39.640938+00:00",
+    "samples": 5323,
+    "first_from_begin_s": 469.435,
+    "last_from_finish_s": 0.165
+  },
+  "baselines": [
+    {
+      "stage": "prepare",
+      "round": 1,
+      "offset_s": 0.683,
+      "nearest_memory": {
+        "working_set_B": 1790697472,
+        "private_B": 2037456896,
+        "signed_distance_s": 0.394,
+        "source": "supervisor",
+        "attributed_phase": "field",
+        "attributed_round": 1
+      },
+      "window_memory": null,
+      "window_source": null,
+      "objects": {
+        "heroes": 1,
+        "enemies": 0,
+        "hero_shots": 0,
+        "spit_shots": 0,
+        "projectiles": 0,
+        "particles": 0,
+        "tracked_units": 1,
+        "old_units": 0,
+        "old_particles": 0,
+        "orbs": 0,
+        "areas": 0,
+        "area_fx": 0,
+        "choice": 0,
+        "warnings": 0,
+        "bursts": 0,
+        "timers": 4,
+        "ctimers": 4,
+        "ltimers": 0,
+        "old_timers": 0,
+        "round_timers": 0,
+        "stale_callbacks": 0,
+        "audio": 0,
+        "loops": 0,
+        "demands": 0
+      },
+      "timer_ids": {
+        "timer_ids": [
+          1,
+          3,
+          4,
+          5
+        ],
+        "ctimer_ids": [
+          2,
+          3,
+          4,
+          6
+        ],
+        "ltimer_ids": []
+      }
+    },
+    {
+      "stage": "result",
+      "round": 1,
+      "offset_s": 213.675,
+      "nearest_memory": {
+        "working_set_B": 1821388800,
+        "private_B": 2046713856,
+        "signed_distance_s": -0.2,
+        "source": "supervisor",
+        "attributed_phase": "result",
+        "attributed_round": 1
+      },
+      "window_memory": {
+        "samples": 2,
+        "working_set_B": {
+          "first": 1821405184,
+          "last": 1821388800,
+          "min": 1821388800,
+          "median": 1821396992.0,
+          "peak": 1821405184,
+          "delta": -16384
+        },
+        "private_B": {
+          "first": 2046730240,
+          "last": 2046713856,
+          "min": 2046713856,
+          "median": 2046722048.0,
+          "peak": 2046730240,
+          "delta": -16384
+        },
+        "process_lifetime_peak_working_set_B": 1833304064
+      },
+      "window_source": "supervisor",
+      "objects": {
+        "heroes": 0,
+        "enemies": 0,
+        "hero_shots": 0,
+        "spit_shots": 0,
+        "projectiles": 0,
+        "particles": 0,
+        "tracked_units": 0,
+        "old_units": 0,
+        "old_particles": 0,
+        "orbs": 0,
+        "areas": 0,
+        "area_fx": 0,
+        "choice": 0,
+        "warnings": 0,
+        "bursts": 0,
+        "timers": 4,
+        "ctimers": 4,
+        "ltimers": 0,
+        "old_timers": 0,
+        "round_timers": 0,
+        "stale_callbacks": 0,
+        "audio": 0,
+        "loops": 0,
+        "demands": 0
+      },
+      "timer_ids": {
+        "timer_ids": [
+          1,
+          3,
+          4,
+          5
+        ],
+        "ctimer_ids": [
+          2,
+          3,
+          4,
+          6
+        ],
+        "ltimer_ids": []
+      }
+    },
+    {
+      "stage": "prepare",
+      "round": 2,
+      "offset_s": 214.459,
+      "nearest_memory": {
+        "working_set_B": 1823727616,
+        "private_B": 2052042752,
+        "signed_distance_s": 0.237,
+        "source": "supervisor",
+        "attributed_phase": "field",
+        "attributed_round": 2
+      },
+      "window_memory": null,
+      "window_source": null,
+      "objects": {
+        "heroes": 1,
+        "enemies": 0,
+        "hero_shots": 0,
+        "spit_shots": 0,
+        "projectiles": 0,
+        "particles": 0,
+        "tracked_units": 1,
+        "old_units": 0,
+        "old_particles": 0,
+        "orbs": 0,
+        "areas": 0,
+        "area_fx": 0,
+        "choice": 0,
+        "warnings": 0,
+        "bursts": 0,
+        "timers": 4,
+        "ctimers": 4,
+        "ltimers": 0,
+        "old_timers": 0,
+        "round_timers": 0,
+        "stale_callbacks": 0,
+        "audio": 0,
+        "loops": 0,
+        "demands": 0
+      },
+      "timer_ids": {
+        "timer_ids": [
+          1,
+          3,
+          4,
+          5
+        ],
+        "ctimer_ids": [
+          2,
+          3,
+          4,
+          6
+        ],
+        "ltimer_ids": []
+      }
+    },
+    {
+      "stage": "result",
+      "round": 2,
+      "offset_s": 427.434,
+      "nearest_memory": {
+        "working_set_B": 1824038912,
+        "private_B": 2056921088,
+        "signed_distance_s": -0.474,
+        "source": "supervisor",
+        "attributed_phase": "result",
+        "attributed_round": 2
+      },
+      "window_memory": {
+        "samples": 2,
+        "working_set_B": {
+          "first": 1824129024,
+          "last": 1824038912,
+          "min": 1824038912,
+          "median": 1824083968.0,
+          "peak": 1824129024,
+          "delta": -90112
+        },
+        "private_B": {
+          "first": 2057011200,
+          "last": 2056921088,
+          "min": 2056921088,
+          "median": 2056966144.0,
+          "peak": 2057011200,
+          "delta": -90112
+        },
+        "process_lifetime_peak_working_set_B": 1833304064
+      },
+      "window_source": "supervisor",
+      "objects": {
+        "heroes": 0,
+        "enemies": 0,
+        "hero_shots": 0,
+        "spit_shots": 0,
+        "projectiles": 0,
+        "particles": 0,
+        "tracked_units": 0,
+        "old_units": 0,
+        "old_particles": 0,
+        "orbs": 0,
+        "areas": 0,
+        "area_fx": 0,
+        "choice": 0,
+        "warnings": 0,
+        "bursts": 0,
+        "timers": 4,
+        "ctimers": 4,
+        "ltimers": 0,
+        "old_timers": 0,
+        "round_timers": 0,
+        "stale_callbacks": 0,
+        "audio": 0,
+        "loops": 0,
+        "demands": 0
+      },
+      "timer_ids": {
+        "timer_ids": [
+          1,
+          3,
+          4,
+          5
+        ],
+        "ctimer_ids": [
+          2,
+          3,
+          4,
+          6
+        ],
+        "ltimer_ids": []
+      }
+    },
+    {
+      "stage": "prepare",
+      "round": 3,
+      "offset_s": 428.234,
+      "nearest_memory": {
+        "working_set_B": 1827237888,
+        "private_B": 2058518528,
+        "signed_distance_s": -0.054,
+        "source": "supervisor",
+        "attributed_phase": "prepare",
+        "attributed_round": 3
+      },
+      "window_memory": {
+        "samples": 1,
+        "working_set_B": {
+          "first": 1827237888,
+          "last": 1827237888,
+          "min": 1827237888,
+          "median": 1827237888,
+          "peak": 1827237888,
+          "delta": 0
+        },
+        "private_B": {
+          "first": 2058518528,
+          "last": 2058518528,
+          "min": 2058518528,
+          "median": 2058518528,
+          "peak": 2058518528,
+          "delta": 0
+        },
+        "process_lifetime_peak_working_set_B": 1833304064
+      },
+      "window_source": "supervisor",
+      "objects": {
+        "heroes": 1,
+        "enemies": 0,
+        "hero_shots": 0,
+        "spit_shots": 0,
+        "projectiles": 0,
+        "particles": 0,
+        "tracked_units": 1,
+        "old_units": 0,
+        "old_particles": 0,
+        "orbs": 0,
+        "areas": 0,
+        "area_fx": 0,
+        "choice": 0,
+        "warnings": 0,
+        "bursts": 0,
+        "timers": 4,
+        "ctimers": 4,
+        "ltimers": 0,
+        "old_timers": 0,
+        "round_timers": 0,
+        "stale_callbacks": 0,
+        "audio": 0,
+        "loops": 0,
+        "demands": 0
+      },
+      "timer_ids": {
+        "timer_ids": [
+          1,
+          3,
+          4,
+          5
+        ],
+        "ctimer_ids": [
+          2,
+          3,
+          4,
+          6
+        ],
+        "ltimer_ids": []
+      }
+    },
+    {
+      "stage": "result",
+      "round": 3,
+      "offset_s": 641.241,
+      "nearest_memory": {
+        "working_set_B": 1841356800,
+        "private_B": 2068099072,
+        "signed_distance_s": -0.032,
+        "source": "cleanup_4Hz",
+        "attributed_phase": "result",
+        "attributed_round": 3
+      },
+      "window_memory": {
+        "samples": 8,
+        "working_set_B": {
+          "first": 1841487872,
+          "last": 1841356800,
+          "min": 1841356800,
+          "median": 1841487872.0,
+          "peak": 1841487872,
+          "delta": -131072
+        },
+        "private_B": {
+          "first": 2068230144,
+          "last": 2068099072,
+          "min": 2068099072,
+          "median": 2068230144.0,
+          "peak": 2068230144,
+          "delta": -131072
+        }
+      },
+      "window_source": "cleanup_4Hz",
+      "objects": {
+        "heroes": 0,
+        "enemies": 0,
+        "hero_shots": 0,
+        "spit_shots": 0,
+        "projectiles": 0,
+        "particles": 0,
+        "tracked_units": 0,
+        "old_units": 0,
+        "old_particles": 0,
+        "orbs": 0,
+        "areas": 0,
+        "area_fx": 0,
+        "choice": 0,
+        "warnings": 0,
+        "bursts": 0,
+        "timers": 4,
+        "ctimers": 4,
+        "ltimers": 0,
+        "old_timers": 0,
+        "round_timers": 0,
+        "stale_callbacks": 0,
+        "audio": 0,
+        "loops": 0,
+        "demands": 0
+      },
+      "timer_ids": {
+        "timer_ids": [
+          1,
+          3,
+          4,
+          5
+        ],
+        "ctimer_ids": [
+          2,
+          3,
+          4,
+          6
+        ],
+        "ltimer_ids": []
+      }
+    },
+    {
+      "stage": "prepare",
+      "round": 4,
+      "offset_s": 642.041,
+      "nearest_memory": {
+        "working_set_B": 1844301824,
+        "private_B": 2073550848,
+        "signed_distance_s": -0.08,
+        "source": "cleanup_4Hz",
+        "attributed_phase": "prepare",
+        "attributed_round": 4
+      },
+      "window_memory": {
+        "samples": 3,
+        "working_set_B": {
+          "first": 1843568640,
+          "last": 1844301824,
+          "min": 1843568640,
+          "median": 1844301824,
+          "peak": 1844301824,
+          "delta": 733184
+        },
+        "private_B": {
+          "first": 2071937024,
+          "last": 2073550848,
+          "min": 2071937024,
+          "median": 2073550848,
+          "peak": 2073550848,
+          "delta": 1613824
+        }
+      },
+      "window_source": "cleanup_4Hz",
+      "objects": {
+        "heroes": 1,
+        "enemies": 0,
+        "hero_shots": 0,
+        "spit_shots": 0,
+        "projectiles": 0,
+        "particles": 0,
+        "tracked_units": 1,
+        "old_units": 0,
+        "old_particles": 0,
+        "orbs": 0,
+        "areas": 0,
+        "area_fx": 0,
+        "choice": 0,
+        "warnings": 0,
+        "bursts": 0,
+        "timers": 4,
+        "ctimers": 4,
+        "ltimers": 0,
+        "old_timers": 0,
+        "round_timers": 0,
+        "stale_callbacks": 0,
+        "audio": 0,
+        "loops": 0,
+        "demands": 0
+      },
+      "timer_ids": {
+        "timer_ids": [
+          1,
+          3,
+          4,
+          5
+        ],
+        "ctimer_ids": [
+          2,
+          3,
+          4,
+          6
+        ],
+        "ltimer_ids": []
+      }
+    },
+    {
+      "stage": "result",
+      "round": 4,
+      "offset_s": 855.034,
+      "nearest_memory": {
+        "working_set_B": 1847353344,
+        "private_B": 2073911296,
+        "signed_distance_s": 0.051,
+        "source": "cleanup_4Hz",
+        "attributed_phase": "prepare",
+        "attributed_round": 5
+      },
+      "window_memory": {
+        "samples": 8,
+        "working_set_B": {
+          "first": 1847353344,
+          "last": 1847353344,
+          "min": 1847353344,
+          "median": 1847353344.0,
+          "peak": 1847353344,
+          "delta": 0
+        },
+        "private_B": {
+          "first": 2074304512,
+          "last": 2073911296,
+          "min": 2073911296,
+          "median": 2073911296.0,
+          "peak": 2074304512,
+          "delta": -393216
+        }
+      },
+      "window_source": "cleanup_4Hz",
+      "objects": {
+        "heroes": 0,
+        "enemies": 0,
+        "hero_shots": 0,
+        "spit_shots": 0,
+        "projectiles": 0,
+        "particles": 0,
+        "tracked_units": 0,
+        "old_units": 0,
+        "old_particles": 0,
+        "orbs": 0,
+        "areas": 0,
+        "area_fx": 0,
+        "choice": 0,
+        "warnings": 0,
+        "bursts": 0,
+        "timers": 4,
+        "ctimers": 4,
+        "ltimers": 0,
+        "old_timers": 0,
+        "round_timers": 0,
+        "stale_callbacks": 0,
+        "audio": 0,
+        "loops": 0,
+        "demands": 0
+      },
+      "timer_ids": {
+        "timer_ids": [
+          1,
+          3,
+          4,
+          5
+        ],
+        "ctimer_ids": [
+          2,
+          3,
+          4,
+          6
+        ],
+        "ltimer_ids": []
+      }
+    },
+    {
+      "stage": "prepare",
+      "round": 5,
+      "offset_s": 855.833,
+      "nearest_memory": {
+        "working_set_B": 1849225216,
+        "private_B": 2078158848,
+        "signed_distance_s": 0.004,
+        "source": "cleanup_4Hz",
+        "attributed_phase": "prepare",
+        "attributed_round": 5
+      },
+      "window_memory": {
+        "samples": 4,
+        "working_set_B": {
+          "first": 1847353344,
+          "last": 1849225216,
+          "min": 1847353344,
+          "median": 1849225216.0,
+          "peak": 1849225216,
+          "delta": 1871872
+        },
+        "private_B": {
+          "first": 2073911296,
+          "last": 2078158848,
+          "min": 2073911296,
+          "median": 2078158848.0,
+          "peak": 2078158848,
+          "delta": 4247552
+        }
+      },
+      "window_source": "cleanup_4Hz",
+      "objects": {
+        "heroes": 1,
+        "enemies": 0,
+        "hero_shots": 0,
+        "spit_shots": 0,
+        "projectiles": 0,
+        "particles": 0,
+        "tracked_units": 1,
+        "old_units": 0,
+        "old_particles": 0,
+        "orbs": 0,
+        "areas": 0,
+        "area_fx": 0,
+        "choice": 0,
+        "warnings": 0,
+        "bursts": 0,
+        "timers": 4,
+        "ctimers": 4,
+        "ltimers": 0,
+        "old_timers": 0,
+        "round_timers": 0,
+        "stale_callbacks": 0,
+        "audio": 0,
+        "loops": 0,
+        "demands": 0
+      },
+      "timer_ids": {
+        "timer_ids": [
+          1,
+          3,
+          4,
+          5
+        ],
+        "ctimer_ids": [
+          2,
+          3,
+          4,
+          6
+        ],
+        "ltimer_ids": []
+      }
+    },
+    {
+      "stage": "result",
+      "round": 5,
+      "offset_s": 1068.808,
+      "nearest_memory": {
+        "working_set_B": 1852739584,
+        "private_B": 2086203392,
+        "signed_distance_s": 0.08,
+        "source": "supervisor",
+        "attributed_phase": "result",
+        "attributed_round": 5
+      },
+      "window_memory": {
+        "samples": 9,
+        "working_set_B": {
+          "first": 1852805120,
+          "last": 1855201280,
+          "min": 1852686336,
+          "median": 1852805120,
+          "peak": 1855201280,
+          "delta": 2396160
+        },
+        "private_B": {
+          "first": 2086346752,
+          "last": 2087186432,
+          "min": 2086227968,
+          "median": 2086346752,
+          "peak": 2087186432,
+          "delta": 839680
+        }
+      },
+      "window_source": "cleanup_4Hz",
+      "objects": {
+        "heroes": 0,
+        "enemies": 0,
+        "hero_shots": 0,
+        "spit_shots": 0,
+        "projectiles": 0,
+        "particles": 0,
+        "tracked_units": 0,
+        "old_units": 0,
+        "old_particles": 0,
+        "orbs": 0,
+        "areas": 0,
+        "area_fx": 0,
+        "choice": 0,
+        "warnings": 0,
+        "bursts": 0,
+        "timers": 4,
+        "ctimers": 4,
+        "ltimers": 0,
+        "old_timers": 0,
+        "round_timers": 0,
+        "stale_callbacks": 0,
+        "audio": 0,
+        "loops": 0,
+        "demands": 0
+      },
+      "timer_ids": {
+        "timer_ids": [
+          1,
+          3,
+          4,
+          5
+        ],
+        "ctimer_ids": [
+          2,
+          3,
+          4,
+          6
+        ],
+        "ltimer_ids": []
+      }
+    },
+    {
+      "stage": "prepare",
+      "round": 6,
+      "offset_s": 1069.608,
+      "nearest_memory": {
+        "working_set_B": 1855479808,
+        "private_B": 2087366656,
+        "signed_distance_s": 0.114,
+        "source": "cleanup_4Hz",
+        "attributed_phase": "field",
+        "attributed_round": 6
+      },
+      "window_memory": {
+        "samples": 2,
+        "working_set_B": {
+          "first": 1855479808,
+          "last": 1855479808,
+          "min": 1855479808,
+          "median": 1855479808.0,
+          "peak": 1855479808,
+          "delta": 0
+        },
+        "private_B": {
+          "first": 2087366656,
+          "last": 2087366656,
+          "min": 2087366656,
+          "median": 2087366656.0,
+          "peak": 2087366656,
+          "delta": 0
+        }
+      },
+      "window_source": "cleanup_4Hz",
+      "objects": {
+        "heroes": 1,
+        "enemies": 0,
+        "hero_shots": 0,
+        "spit_shots": 0,
+        "projectiles": 0,
+        "particles": 0,
+        "tracked_units": 1,
+        "old_units": 0,
+        "old_particles": 0,
+        "orbs": 0,
+        "areas": 0,
+        "area_fx": 0,
+        "choice": 0,
+        "warnings": 0,
+        "bursts": 0,
+        "timers": 4,
+        "ctimers": 4,
+        "ltimers": 0,
+        "old_timers": 0,
+        "round_timers": 0,
+        "stale_callbacks": 0,
+        "audio": 0,
+        "loops": 0,
+        "demands": 0
+      },
+      "timer_ids": {
+        "timer_ids": [
+          1,
+          3,
+          4,
+          5
+        ],
+        "ctimer_ids": [
+          2,
+          3,
+          4,
+          6
+        ],
+        "ltimer_ids": []
+      }
+    },
+    {
+      "stage": "result",
+      "round": 6,
+      "offset_s": 1282.599,
+      "nearest_memory": {
+        "working_set_B": 1855102976,
+        "private_B": 2089017344,
+        "signed_distance_s": 0.017,
+        "source": "cleanup_4Hz",
+        "attributed_phase": "result",
+        "attributed_round": 6
+      },
+      "window_memory": {
+        "samples": 9,
+        "working_set_B": {
+          "first": 1855651840,
+          "last": 1855102976,
+          "min": 1855102976,
+          "median": 1855459328,
+          "peak": 1855651840,
+          "delta": -548864
+        },
+        "private_B": {
+          "first": 2089566208,
+          "last": 2089017344,
+          "min": 2089017344,
+          "median": 2089373696,
+          "peak": 2089566208,
+          "delta": -548864
+        }
+      },
+      "window_source": "cleanup_4Hz",
+      "objects": {
+        "heroes": 0,
+        "enemies": 0,
+        "hero_shots": 0,
+        "spit_shots": 0,
+        "projectiles": 0,
+        "particles": 0,
+        "tracked_units": 0,
+        "old_units": 0,
+        "old_particles": 0,
+        "orbs": 0,
+        "areas": 0,
+        "area_fx": 0,
+        "choice": 0,
+        "warnings": 0,
+        "bursts": 0,
+        "timers": 4,
+        "ctimers": 4,
+        "ltimers": 0,
+        "old_timers": 0,
+        "round_timers": 0,
+        "stale_callbacks": 0,
+        "audio": 0,
+        "loops": 0,
+        "demands": 0
+      },
+      "timer_ids": {
+        "timer_ids": [
+          1,
+          3,
+          4,
+          5
+        ],
+        "ctimer_ids": [
+          2,
+          3,
+          4,
+          6
+        ],
+        "ltimer_ids": []
+      }
+    },
+    {
+      "stage": "prepare",
+      "round": 7,
+      "offset_s": 1283.399,
+      "nearest_memory": {
+        "working_set_B": 1858633728,
+        "private_B": 2089783296,
+        "signed_distance_s": -0.027,
+        "source": "cleanup_4Hz",
+        "attributed_phase": "prepare",
+        "attributed_round": 7
+      },
+      "window_memory": {
+        "samples": 3,
+        "working_set_B": {
+          "first": 1858748416,
+          "last": 1858633728,
+          "min": 1858633728,
+          "median": 1858633728,
+          "peak": 1858748416,
+          "delta": -114688
+        },
+        "private_B": {
+          "first": 2089897984,
+          "last": 2089783296,
+          "min": 2089783296,
+          "median": 2089783296,
+          "peak": 2089897984,
+          "delta": -114688
+        }
+      },
+      "window_source": "cleanup_4Hz",
+      "objects": {
+        "heroes": 1,
+        "enemies": 0,
+        "hero_shots": 0,
+        "spit_shots": 0,
+        "projectiles": 0,
+        "particles": 0,
+        "tracked_units": 1,
+        "old_units": 0,
+        "old_particles": 0,
+        "orbs": 0,
+        "areas": 0,
+        "area_fx": 0,
+        "choice": 0,
+        "warnings": 0,
+        "bursts": 0,
+        "timers": 4,
+        "ctimers": 4,
+        "ltimers": 0,
+        "old_timers": 0,
+        "round_timers": 0,
+        "stale_callbacks": 0,
+        "audio": 0,
+        "loops": 0,
+        "demands": 0
+      },
+      "timer_ids": {
+        "timer_ids": [
+          1,
+          3,
+          4,
+          5
+        ],
+        "ctimer_ids": [
+          2,
+          3,
+          4,
+          6
+        ],
+        "ltimer_ids": []
+      }
+    },
+    {
+      "stage": "result",
+      "round": 7,
+      "offset_s": 1496.408,
+      "nearest_memory": {
+        "working_set_B": 1859719168,
+        "private_B": 2090983424,
+        "signed_distance_s": 0.111,
+        "source": "cleanup_4Hz",
+        "attributed_phase": "result",
+        "attributed_round": 7
+      },
+      "window_memory": {
+        "samples": 9,
+        "working_set_B": {
+          "first": 1857474560,
+          "last": 1859719168,
+          "min": 1857331200,
+          "median": 1857404928,
+          "peak": 1859719168,
+          "delta": 2244608
+        },
+        "private_B": {
+          "first": 2090762240,
+          "last": 2090983424,
+          "min": 2090618880,
+          "median": 2090692608,
+          "peak": 2090983424,
+          "delta": 221184
+        }
+      },
+      "window_source": "cleanup_4Hz",
+      "objects": {
+        "heroes": 0,
+        "enemies": 0,
+        "hero_shots": 0,
+        "spit_shots": 0,
+        "projectiles": 0,
+        "particles": 0,
+        "tracked_units": 0,
+        "old_units": 0,
+        "old_particles": 0,
+        "orbs": 0,
+        "areas": 0,
+        "area_fx": 0,
+        "choice": 0,
+        "warnings": 0,
+        "bursts": 0,
+        "timers": 4,
+        "ctimers": 4,
+        "ltimers": 0,
+        "old_timers": 0,
+        "round_timers": 0,
+        "stale_callbacks": 0,
+        "audio": 0,
+        "loops": 0,
+        "demands": 0
+      },
+      "timer_ids": {
+        "timer_ids": [
+          1,
+          3,
+          4,
+          5
+        ],
+        "ctimer_ids": [
+          2,
+          3,
+          4,
+          6
+        ],
+        "ltimer_ids": []
+      }
+    },
+    {
+      "stage": "prepare",
+      "round": 8,
+      "offset_s": 1497.208,
+      "nearest_memory": {
+        "working_set_B": 1860898816,
+        "private_B": 2091261952,
+        "signed_distance_s": 0.063,
+        "source": "cleanup_4Hz",
+        "attributed_phase": "prepare",
+        "attributed_round": 8
+      },
+      "window_memory": {
+        "samples": 3,
+        "working_set_B": {
+          "first": 1860898816,
+          "last": 1860898816,
+          "min": 1860898816,
+          "median": 1860898816,
+          "peak": 1860898816,
+          "delta": 0
+        },
+        "private_B": {
+          "first": 2091376640,
+          "last": 2091261952,
+          "min": 2091261952,
+          "median": 2091376640,
+          "peak": 2091376640,
+          "delta": -114688
+        }
+      },
+      "window_source": "cleanup_4Hz",
+      "objects": {
+        "heroes": 1,
+        "enemies": 0,
+        "hero_shots": 0,
+        "spit_shots": 0,
+        "projectiles": 0,
+        "particles": 0,
+        "tracked_units": 1,
+        "old_units": 0,
+        "old_particles": 0,
+        "orbs": 0,
+        "areas": 0,
+        "area_fx": 0,
+        "choice": 0,
+        "warnings": 0,
+        "bursts": 0,
+        "timers": 4,
+        "ctimers": 4,
+        "ltimers": 0,
+        "old_timers": 0,
+        "round_timers": 0,
+        "stale_callbacks": 0,
+        "audio": 0,
+        "loops": 0,
+        "demands": 0
+      },
+      "timer_ids": {
+        "timer_ids": [
+          1,
+          3,
+          4,
+          5
+        ],
+        "ctimer_ids": [
+          2,
+          3,
+          4,
+          6
+        ],
+        "ltimer_ids": []
+      }
+    },
+    {
+      "stage": "result",
+      "round": 8,
+      "offset_s": 1710.199,
+      "nearest_memory": {
+        "working_set_B": 1860321280,
+        "private_B": 2092929024,
+        "signed_distance_s": -0.053,
+        "source": "cleanup_4Hz",
+        "attributed_phase": "result",
+        "attributed_round": 8
+      },
+      "window_memory": {
+        "samples": 9,
+        "working_set_B": {
+          "first": 1860403200,
+          "last": 1863884800,
+          "min": 1860313088,
+          "median": 1860362240,
+          "peak": 1863884800,
+          "delta": 3481600
+        },
+        "private_B": {
+          "first": 2093092864,
+          "last": 2093965312,
+          "min": 2092929024,
+          "median": 2093002752,
+          "peak": 2093965312,
+          "delta": 872448
+        }
+      },
+      "window_source": "cleanup_4Hz",
+      "objects": {
+        "heroes": 0,
+        "enemies": 0,
+        "hero_shots": 0,
+        "spit_shots": 0,
+        "projectiles": 0,
+        "particles": 0,
+        "tracked_units": 0,
+        "old_units": 0,
+        "old_particles": 0,
+        "orbs": 0,
+        "areas": 0,
+        "area_fx": 0,
+        "choice": 0,
+        "warnings": 0,
+        "bursts": 0,
+        "timers": 4,
+        "ctimers": 4,
+        "ltimers": 0,
+        "old_timers": 0,
+        "round_timers": 0,
+        "stale_callbacks": 0,
+        "audio": 0,
+        "loops": 0,
+        "demands": 0
+      },
+      "timer_ids": {
+        "timer_ids": [
+          1,
+          3,
+          4,
+          5
+        ],
+        "ctimer_ids": [
+          2,
+          3,
+          4,
+          6
+        ],
+        "ltimer_ids": []
+      }
+    },
+    {
+      "stage": "prepare",
+      "round": 9,
+      "offset_s": 1710.999,
+      "nearest_memory": {
+        "working_set_B": 1864409088,
+        "private_B": 2094489600,
+        "signed_distance_s": -0.102,
+        "source": "cleanup_4Hz",
+        "attributed_phase": "prepare",
+        "attributed_round": 9
+      },
+      "window_memory": {
+        "samples": 2,
+        "working_set_B": {
+          "first": 1864409088,
+          "last": 1864409088,
+          "min": 1864409088,
+          "median": 1864409088.0,
+          "peak": 1864409088,
+          "delta": 0
+        },
+        "private_B": {
+          "first": 2094489600,
+          "last": 2094489600,
+          "min": 2094489600,
+          "median": 2094489600.0,
+          "peak": 2094489600,
+          "delta": 0
+        }
+      },
+      "window_source": "cleanup_4Hz",
+      "objects": {
+        "heroes": 1,
+        "enemies": 0,
+        "hero_shots": 0,
+        "spit_shots": 0,
+        "projectiles": 0,
+        "particles": 0,
+        "tracked_units": 1,
+        "old_units": 0,
+        "old_particles": 0,
+        "orbs": 0,
+        "areas": 0,
+        "area_fx": 0,
+        "choice": 0,
+        "warnings": 0,
+        "bursts": 0,
+        "timers": 4,
+        "ctimers": 4,
+        "ltimers": 0,
+        "old_timers": 0,
+        "round_timers": 0,
+        "stale_callbacks": 0,
+        "audio": 0,
+        "loops": 0,
+        "demands": 0
+      },
+      "timer_ids": {
+        "timer_ids": [
+          1,
+          3,
+          4,
+          5
+        ],
+        "ctimer_ids": [
+          2,
+          3,
+          4,
+          6
+        ],
+        "ltimer_ids": []
+      }
+    },
+    {
+      "stage": "result",
+      "round": 9,
+      "offset_s": 1802.962,
+      "nearest_memory": {
+        "working_set_B": 1862938624,
+        "private_B": 2088914944,
+        "signed_distance_s": -0.037,
+        "source": "cleanup_4Hz",
+        "attributed_phase": "result",
+        "attributed_round": 9
+      },
+      "window_memory": {
+        "samples": 8,
+        "working_set_B": {
+          "first": 1862938624,
+          "last": 1862938624,
+          "min": 1862938624,
+          "median": 1862938624.0,
+          "peak": 1862938624,
+          "delta": 0
+        },
+        "private_B": {
+          "first": 2088914944,
+          "last": 2088914944,
+          "min": 2088914944,
+          "median": 2088914944.0,
+          "peak": 2088914944,
+          "delta": 0
+        }
+      },
+      "window_source": "cleanup_4Hz",
+      "objects": {
+        "heroes": 0,
+        "enemies": 0,
+        "hero_shots": 0,
+        "spit_shots": 0,
+        "projectiles": 0,
+        "particles": 0,
+        "tracked_units": 0,
+        "old_units": 0,
+        "old_particles": 0,
+        "orbs": 0,
+        "areas": 0,
+        "area_fx": 0,
+        "choice": 0,
+        "warnings": 0,
+        "bursts": 0,
+        "timers": 4,
+        "ctimers": 4,
+        "ltimers": 0,
+        "old_timers": 0,
+        "round_timers": 0,
+        "stale_callbacks": 0,
+        "audio": 0,
+        "loops": 0,
+        "demands": 0
+      },
+      "timer_ids": {
+        "timer_ids": [
+          1,
+          3,
+          4,
+          5
+        ],
+        "ctimer_ids": [
+          2,
+          3,
+          4,
+          6
+        ],
+        "ltimer_ids": []
+      }
+    },
+    {
+      "stage": "prepare",
+      "round": 10,
+      "offset_s": 1803.762,
+      "nearest_memory": {
+        "working_set_B": 1863958528,
+        "private_B": 2092781568,
+        "signed_distance_s": -0.085,
+        "source": "cleanup_4Hz",
+        "attributed_phase": "prepare",
+        "attributed_round": 10
+      },
+      "window_memory": {
+        "samples": 4,
+        "working_set_B": {
+          "first": 1863172096,
+          "last": 1880821760,
+          "min": 1863172096,
+          "median": 1863958528.0,
+          "peak": 1880821760,
+          "delta": 17649664
+        },
+        "private_B": {
+          "first": 2091208704,
+          "last": 2113327104,
+          "min": 2091208704,
+          "median": 2092781568.0,
+          "peak": 2113327104,
+          "delta": 22118400
+        }
+      },
+      "window_source": "cleanup_4Hz",
+      "objects": {
+        "heroes": 1,
+        "enemies": 0,
+        "hero_shots": 0,
+        "spit_shots": 0,
+        "projectiles": 0,
+        "particles": 0,
+        "tracked_units": 1,
+        "old_units": 0,
+        "old_particles": 0,
+        "orbs": 0,
+        "areas": 0,
+        "area_fx": 0,
+        "choice": 0,
+        "warnings": 0,
+        "bursts": 0,
+        "timers": 4,
+        "ctimers": 4,
+        "ltimers": 0,
+        "old_timers": 0,
+        "round_timers": 0,
+        "stale_callbacks": 0,
+        "audio": 0,
+        "loops": 0,
+        "demands": 0
+      },
+      "timer_ids": {
+        "timer_ids": [
+          1,
+          3,
+          4,
+          5
+        ],
+        "ctimer_ids": [
+          2,
+          3,
+          4,
+          6
+        ],
+        "ltimer_ids": []
+      }
+    }
+  ],
+  "memory_trends": {
+    "prepare": {
+      "working_set_B": {
+        "values_B": [
+          1790697472,
+          1823727616,
+          1827237888,
+          1844301824,
+          1849225216,
+          1855479808,
+          1858633728,
+          1860898816,
+          1864409088,
+          1863958528
+        ],
+        "first_to_last_B": 73261056,
+        "step_deltas_B": [
+          33030144,
+          3510272,
+          17063936,
+          4923392,
+          6254592,
+          3153920,
+          2265088,
+          3510272,
+          -450560
+        ],
+        "last_three_deltas_B": [
+          2265088,
+          3510272,
+          -450560
+        ],
+        "rising_tail_steps": 0,
+        "longest_rising_steps": 8,
+        "three_or_more_successively_higher_points": true,
+        "interpretation": "连续上扬，内存趋势待复核"
+      },
+      "private_B": {
+        "values_B": [
+          2037456896,
+          2052042752,
+          2058518528,
+          2073550848,
+          2078158848,
+          2087366656,
+          2089783296,
+          2091376640,
+          2094489600,
+          2092781568
+        ],
+        "first_to_last_B": 55324672,
+        "step_deltas_B": [
+          14585856,
+          6475776,
+          15032320,
+          4608000,
+          9207808,
+          2416640,
+          1593344,
+          3112960,
+          -1708032
+        ],
+        "last_three_deltas_B": [
+          1593344,
+          3112960,
+          -1708032
+        ],
+        "rising_tail_steps": 0,
+        "longest_rising_steps": 8,
+        "three_or_more_successively_higher_points": true,
+        "interpretation": "连续上扬，内存趋势待复核"
+      },
+      "rounds_using_nearest_only": [
+        1,
+        2
+      ]
+    },
+    "result": {
+      "working_set_B": {
+        "values_B": [
+          1821396992,
+          1824083968,
+          1841487872,
+          1847353344,
+          1852805120,
+          1855459328,
+          1857404928,
+          1860362240,
+          1862938624
+        ],
+        "first_to_last_B": 41541632,
+        "step_deltas_B": [
+          2686976,
+          17403904,
+          5865472,
+          5451776,
+          2654208,
+          1945600,
+          2957312,
+          2576384
+        ],
+        "last_three_deltas_B": [
+          1945600,
+          2957312,
+          2576384
+        ],
+        "rising_tail_steps": 8,
+        "longest_rising_steps": 8,
+        "three_or_more_successively_higher_points": true,
+        "interpretation": "连续上扬，内存趋势待复核"
+      },
+      "private_B": {
+        "values_B": [
+          2046722048,
+          2056966144,
+          2068230144,
+          2073911296,
+          2086346752,
+          2089373696,
+          2090692608,
+          2093002752,
+          2088914944
+        ],
+        "first_to_last_B": 42192896,
+        "step_deltas_B": [
+          10244096,
+          11264000,
+          5681152,
+          12435456,
+          3026944,
+          1318912,
+          2310144,
+          -4087808
+        ],
+        "last_three_deltas_B": [
+          1318912,
+          2310144,
+          -4087808
+        ],
+        "rising_tail_steps": 0,
+        "longest_rising_steps": 7,
+        "three_or_more_successively_higher_points": true,
+        "interpretation": "连续上扬，内存趋势待复核"
+      },
+      "rounds_using_nearest_only": []
+    }
+  },
+  "cleanup_resources": {
+    "prepare": {
+      "rounds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "timers": {
+        "timers": {
+          "counts": [
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4
+          ],
+          "identical_ids_all_rounds": true,
+          "first_ids": [
+            1,
+            3,
+            4,
+            5
+          ],
+          "last_ids": [
+            1,
+            3,
+            4,
+            5
+          ],
+          "new_ids_at_final": [],
+          "replaced_initial_ids": []
+        },
+        "ctimers": {
+          "counts": [
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4
+          ],
+          "identical_ids_all_rounds": true,
+          "first_ids": [
+            2,
+            3,
+            4,
+            6
+          ],
+          "last_ids": [
+            2,
+            3,
+            4,
+            6
+          ],
+          "new_ids_at_final": [],
+          "replaced_initial_ids": []
+        },
+        "ltimers": {
+          "counts": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "identical_ids_all_rounds": true,
+          "first_ids": [],
+          "last_ids": [],
+          "new_ids_at_final": [],
+          "replaced_initial_ids": []
+        }
+      },
+      "clean_object_maxima": {
+        "enemies": 0,
+        "hero_shots": 0,
+        "spit_shots": 0,
+        "projectiles": 0,
+        "particles": 0,
+        "old_units": 0,
+        "old_particles": 0,
+        "orbs": 0,
+        "areas": 0,
+        "area_fx": 0,
+        "choice": 0,
+        "warnings": 0,
+        "bursts": 0,
+        "old_timers": 0,
+        "round_timers": 0,
+        "stale_callbacks": 0,
+        "loops": 0,
+        "demands": 0
+      },
+      "one_shot_or_other_active_audio_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "result": {
+      "rounds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "timers": {
+        "timers": {
+          "counts": [
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4
+          ],
+          "identical_ids_all_rounds": true,
+          "first_ids": [
+            1,
+            3,
+            4,
+            5
+          ],
+          "last_ids": [
+            1,
+            3,
+            4,
+            5
+          ],
+          "new_ids_at_final": [],
+          "replaced_initial_ids": []
+        },
+        "ctimers": {
+          "counts": [
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4
+          ],
+          "identical_ids_all_rounds": true,
+          "first_ids": [
+            2,
+            3,
+            4,
+            6
+          ],
+          "last_ids": [
+            2,
+            3,
+            4,
+            6
+          ],
+          "new_ids_at_final": [],
+          "replaced_initial_ids": []
+        },
+        "ltimers": {
+          "counts": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "identical_ids_all_rounds": true,
+          "first_ids": [],
+          "last_ids": [],
+          "new_ids_at_final": [],
+          "replaced_initial_ids": []
+        }
+      },
+      "clean_object_maxima": {
+        "enemies": 0,
+        "hero_shots": 0,
+        "spit_shots": 0,
+        "projectiles": 0,
+        "particles": 0,
+        "old_units": 0,
+        "old_particles": 0,
+        "orbs": 0,
+        "areas": 0,
+        "area_fx": 0,
+        "choice": 0,
+        "warnings": 0,
+        "bursts": 0,
+        "old_timers": 0,
+        "round_timers": 0,
+        "stale_callbacks": 0,
+        "loops": 0,
+        "demands": 0
+      },
+      "one_shot_or_other_active_audio_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "minutes": [
+    {
+      "from_s": 0.0,
+      "to_s": 60.0,
+      "frames": {
+        "count": 3595,
+        "segment_seconds": 60.0,
+        "covered_seconds": 59.9823,
+        "coverage_pct": 99.97,
+        "first_interval_start_s": 0.00623,
+        "last_present_to_segment_end_s": 0.01152,
+        "inferred_capture_gaps": 0,
+        "largest_missing_gap_ms": 0,
+        "mean_fps_over_measured_intervals": 59.934,
+        "p50_ms": 16.667,
+        "p95_ms": 16.765,
+        "p99_ms": 16.851,
+        "max_ms": 106.983,
+        "over_33_333ms_frames": 1,
+        "over_50ms_frames": 1,
+        "over_100ms_frames": 1
+      },
+      "memory": {
+        "samples": 49,
+        "working_set_B": {
+          "first": 1790697472,
+          "last": 1802940416,
+          "min": 1790697472,
+          "median": 1798983680,
+          "peak": 1806245888,
+          "delta": 12242944
+        },
+        "private_B": {
+          "first": 2037456896,
+          "last": 2022506496,
+          "min": 2008920064,
+          "median": 2015633408,
+          "peak": 2047598592,
+          "delta": -14950400
+        },
+        "process_lifetime_peak_working_set_B": 1815883776
+      },
+      "native_samples": 55,
+      "object_peaks": {
+        "peak_enemies": 2,
+        "peak_projectiles": 1,
+        "peak_particles": 7
+      }
+    },
+    {
+      "from_s": 60.0,
+      "to_s": 120.0,
+      "frames": {
+        "count": 3599,
+        "segment_seconds": 60.0,
+        "covered_seconds": 59.9822,
+        "coverage_pct": 99.97,
+        "first_interval_start_s": 0.00518,
+        "last_present_to_segment_end_s": 0.01257,
+        "inferred_capture_gaps": 0,
+        "largest_missing_gap_ms": 0,
+        "mean_fps_over_measured_intervals": 60.001,
+        "p50_ms": 16.666,
+        "p95_ms": 16.748,
+        "p99_ms": 16.849,
+        "max_ms": 19.862,
+        "over_33_333ms_frames": 0,
+        "over_50ms_frames": 0,
+        "over_100ms_frames": 0
+      },
+      "memory": {
+        "samples": 48,
+        "working_set_B": {
+          "first": 1802964992,
+          "last": 1807245312,
+          "min": 1802199040,
+          "median": 1803231232.0,
+          "peak": 1807634432,
+          "delta": 4280320
+        },
+        "private_B": {
+          "first": 2022506496,
+          "last": 2029690880,
+          "min": 2021715968,
+          "median": 2022617088.0,
+          "peak": 2030211072,
+          "delta": 7184384
+        },
+        "process_lifetime_peak_working_set_B": 1815883776
+      },
+      "native_samples": 56,
+      "object_peaks": {
+        "peak_enemies": 2,
+        "peak_projectiles": 1,
+        "peak_particles": 10
+      }
+    },
+    {
+      "from_s": 120.0,
+      "to_s": 180.0,
+      "frames": {
+        "count": 3599,
+        "segment_seconds": 60.0,
+        "covered_seconds": 59.9823,
+        "coverage_pct": 99.971,
+        "first_interval_start_s": 0.00412,
+        "last_present_to_segment_end_s": 0.01356,
+        "inferred_capture_gaps": 0,
+        "largest_missing_gap_ms": 0,
+        "mean_fps_over_measured_intervals": 60.001,
+        "p50_ms": 16.667,
+        "p95_ms": 16.757,
+        "p99_ms": 16.847,
+        "max_ms": 25.864,
+        "over_33_333ms_frames": 0,
+        "over_50ms_frames": 0,
+        "over_100ms_frames": 0
+      },
+      "memory": {
+        "samples": 49,
+        "working_set_B": {
+          "first": 1802600448,
+          "last": 1809870848,
+          "min": 1800503296,
+          "median": 1807216640,
+          "peak": 1810677760,
+          "delta": 7270400
+        },
+        "private_B": {
+          "first": 2025545728,
+          "last": 2034933760,
+          "min": 2023874560,
+          "median": 2030891008,
+          "peak": 2035736576,
+          "delta": 9388032
+        },
+        "process_lifetime_peak_working_set_B": 1815883776
+      },
+      "native_samples": 56,
+      "object_peaks": {
+        "peak_enemies": 3,
+        "peak_projectiles": 2,
+        "peak_particles": 17
+      }
+    },
+    {
+      "from_s": 180.0,
+      "to_s": 240.0,
+      "frames": {
+        "count": 3599,
+        "segment_seconds": 60.0,
+        "covered_seconds": 59.9823,
+        "coverage_pct": 99.971,
+        "first_interval_start_s": 0.0031,
+        "last_present_to_segment_end_s": 0.01459,
+        "inferred_capture_gaps": 0,
+        "largest_missing_gap_ms": 0,
+        "mean_fps_over_measured_intervals": 60.001,
+        "p50_ms": 16.666,
+        "p95_ms": 16.764,
+        "p99_ms": 16.853,
+        "max_ms": 19.521,
+        "over_33_333ms_frames": 0,
+        "over_50ms_frames": 0,
+        "over_100ms_frames": 0
+      },
+      "memory": {
+        "samples": 49,
+        "working_set_B": {
+          "first": 1809756160,
+          "last": 1822838784,
+          "min": 1809756160,
+          "median": 1815883776,
+          "peak": 1831522304,
+          "delta": 13082624
+        },
+        "private_B": {
+          "first": 2034819072,
+          "last": 2049368064,
+          "min": 2034790400,
+          "median": 2040860672,
+          "peak": 2057183232,
+          "delta": 14548992
+        },
+        "process_lifetime_peak_working_set_B": 1833304064
+      },
+      "native_samples": 57,
+      "object_peaks": {
+        "peak_enemies": 5,
+        "peak_projectiles": 2,
+        "peak_particles": 18
+      }
+    },
+    {
+      "from_s": 240.0,
+      "to_s": 300.0,
+      "frames": {
+        "count": 3599,
+        "segment_seconds": 60.0,
+        "covered_seconds": 59.9821,
+        "coverage_pct": 99.97,
+        "first_interval_start_s": 0.00218,
+        "last_present_to_segment_end_s": 0.01573,
+        "inferred_capture_gaps": 0,
+        "largest_missing_gap_ms": 0,
+        "mean_fps_over_measured_intervals": 60.001,
+        "p50_ms": 16.666,
+        "p95_ms": 16.762,
+        "p99_ms": 16.83,
+        "max_ms": 18.155,
+        "over_33_333ms_frames": 0,
+        "over_50ms_frames": 0,
+        "over_100ms_frames": 0
+      },
+      "memory": {
+        "samples": 49,
+        "working_set_B": {
+          "first": 1822838784,
+          "last": 1824227328,
+          "min": 1822457856,
+          "median": 1823145984,
+          "peak": 1824423936,
+          "delta": 1388544
+        },
+        "private_B": {
+          "first": 2049368064,
+          "last": 2049986560,
+          "min": 2048524288,
+          "median": 2049241088,
+          "peak": 2050260992,
+          "delta": 618496
+        },
+        "process_lifetime_peak_working_set_B": 1833304064
+      },
+      "native_samples": 52,
+      "object_peaks": {
+        "peak_enemies": 1,
+        "peak_projectiles": 1,
+        "peak_particles": 7
+      }
+    },
+    {
+      "from_s": 300.0,
+      "to_s": 360.0,
+      "frames": {
+        "count": 3600,
+        "segment_seconds": 60.0,
+        "covered_seconds": 59.9989,
+        "coverage_pct": 99.998,
+        "first_interval_start_s": 0.00096,
+        "last_present_to_segment_end_s": 0.00011,
+        "inferred_capture_gaps": 0,
+        "largest_missing_gap_ms": 0,
+        "mean_fps_over_measured_intervals": 60.001,
+        "p50_ms": 16.666,
+        "p95_ms": 16.777,
+        "p99_ms": 16.865,
+        "max_ms": 17.996,
+        "over_33_333ms_frames": 0,
+        "over_50ms_frames": 0,
+        "over_100ms_frames": 0
+      },
+      "memory": {
+        "samples": 49,
+        "working_set_B": {
+          "first": 1824243712,
+          "last": 1821929472,
+          "min": 1819230208,
+          "median": 1822765056,
+          "peak": 1824243712,
+          "delta": -2314240
+        },
+        "private_B": {
+          "first": 2049986560,
+          "last": 2048315392,
+          "min": 2045001728,
+          "median": 2048667648,
+          "peak": 2049986560,
+          "delta": -1671168
+        },
+        "process_lifetime_peak_working_set_B": 1833304064
+      },
+      "native_samples": 51,
+      "object_peaks": {
+        "peak_enemies": 2,
+        "peak_projectiles": 2,
+        "peak_particles": 21
+      }
+    },
+    {
+      "from_s": 360.0,
+      "to_s": 420.0,
+      "frames": {
+        "count": 3599,
+        "segment_seconds": 60.0,
+        "covered_seconds": 59.9822,
+        "coverage_pct": 99.97,
+        "first_interval_start_s": 0.01658,
+        "last_present_to_segment_end_s": 0.00115,
+        "inferred_capture_gaps": 0,
+        "largest_missing_gap_ms": 0,
+        "mean_fps_over_measured_intervals": 60.001,
+        "p50_ms": 16.667,
+        "p95_ms": 16.786,
+        "p99_ms": 16.921,
+        "max_ms": 18.503,
+        "over_33_333ms_frames": 0,
+        "over_50ms_frames": 0,
+        "over_100ms_frames": 0
+      },
+      "memory": {
+        "samples": 49,
+        "working_set_B": {
+          "first": 1822380032,
+          "last": 1824526336,
+          "min": 1821814784,
+          "median": 1824243712,
+          "peak": 1825304576,
+          "delta": 2146304
+        },
+        "private_B": {
+          "first": 2048696320,
+          "last": 2050482176,
+          "min": 2047733760,
+          "median": 2050834432,
+          "peak": 2052677632,
+          "delta": 1785856
+        },
+        "process_lifetime_peak_working_set_B": 1833304064
+      },
+      "native_samples": 54,
+      "object_peaks": {
+        "peak_enemies": 3,
+        "peak_projectiles": 3,
+        "peak_particles": 21
+      }
+    },
+    {
+      "from_s": 420.0,
+      "to_s": 480.0,
+      "frames": {
+        "count": 3599,
+        "segment_seconds": 60.0,
+        "covered_seconds": 59.9824,
+        "coverage_pct": 99.971,
+        "first_interval_start_s": 0.01553,
+        "last_present_to_segment_end_s": 0.00212,
+        "inferred_capture_gaps": 0,
+        "largest_missing_gap_ms": 0,
+        "mean_fps_over_measured_intervals": 60.001,
+        "p50_ms": 16.667,
+        "p95_ms": 16.796,
+        "p99_ms": 17.416,
+        "max_ms": 18.16,
+        "over_33_333ms_frames": 0,
+        "over_50ms_frames": 0,
+        "over_100ms_frames": 0
+      },
+      "memory": {
+        "samples": 49,
+        "working_set_B": {
+          "first": 1824202752,
+          "last": 1827442688,
+          "min": 1824006144,
+          "median": 1825878016,
+          "peak": 1827442688,
+          "delta": 3239936
+        },
+        "private_B": {
+          "first": 2050351104,
+          "last": 2053783552,
+          "min": 2049589248,
+          "median": 2052329472,
+          "peak": 2058518528,
+          "delta": 3432448
+        },
+        "process_lifetime_peak_working_set_B": 1833304064
+      },
+      "native_samples": 56,
+      "object_peaks": {
+        "peak_enemies": 1,
+        "peak_projectiles": 2,
+        "peak_particles": 8
+      }
+    },
+    {
+      "from_s": 480.0,
+      "to_s": 540.0,
+      "frames": {
+        "count": 3599,
+        "segment_seconds": 60.0,
+        "covered_seconds": 59.9823,
+        "coverage_pct": 99.971,
+        "first_interval_start_s": 0.01451,
+        "last_present_to_segment_end_s": 0.00318,
+        "inferred_capture_gaps": 0,
+        "largest_missing_gap_ms": 0,
+        "mean_fps_over_measured_intervals": 60.001,
+        "p50_ms": 16.666,
+        "p95_ms": 16.768,
+        "p99_ms": 16.888,
+        "max_ms": 18.206,
+        "over_33_333ms_frames": 0,
+        "over_50ms_frames": 0,
+        "over_100ms_frames": 0
+      },
+      "memory": {
+        "samples": 49,
+        "working_set_B": {
+          "first": 1827475456,
+          "last": 1833828352,
+          "min": 1827471360,
+          "median": 1829691392,
+          "peak": 1833828352,
+          "delta": 6352896
+        },
+        "private_B": {
+          "first": 2053939200,
+          "last": 2060308480,
+          "min": 2053914624,
+          "median": 2056036352,
+          "peak": 2060308480,
+          "delta": 6369280
+        },
+        "process_lifetime_peak_working_set_B": 1835593728
+      },
+      "native_samples": 56,
+      "object_peaks": {
+        "peak_enemies": 1,
+        "peak_projectiles": 1,
+        "peak_particles": 9
+      }
+    },
+    {
+      "from_s": 540.0,
+      "to_s": 600.0,
+      "frames": {
+        "count": 3599,
+        "segment_seconds": 60.0,
+        "covered_seconds": 59.9823,
+        "coverage_pct": 99.97,
+        "first_interval_start_s": 0.01343,
+        "last_present_to_segment_end_s": 0.00427,
+        "inferred_capture_gaps": 0,
+        "largest_missing_gap_ms": 0,
+        "mean_fps_over_measured_intervals": 60.001,
+        "p50_ms": 16.665,
+        "p95_ms": 16.766,
+        "p99_ms": 16.886,
+        "max_ms": 20.764,
+        "over_33_333ms_frames": 0,
+        "over_50ms_frames": 0,
+        "over_100ms_frames": 0
+      },
+      "memory": {
+        "samples": 48,
+        "working_set_B": {
+          "first": 1833828352,
+          "last": 1840410624,
+          "min": 1833828352,
+          "median": 1837559808.0,
+          "peak": 1840955392,
+          "delta": 6582272
+        },
+        "private_B": {
+          "first": 2060308480,
+          "last": 2067791872,
+          "min": 2060308480,
+          "median": 2064373760.0,
+          "peak": 2068713472,
+          "delta": 7483392
+        },
+        "process_lifetime_peak_working_set_B": 1841004544
+      },
+      "native_samples": 55,
+      "object_peaks": {
+        "peak_enemies": 2,
+        "peak_projectiles": 2,
+        "peak_particles": 20
+      }
+    },
+    {
+      "from_s": 600.0,
+      "to_s": 660.0,
+      "frames": {
+        "count": 3599,
+        "segment_seconds": 60.0,
+        "covered_seconds": 59.9822,
+        "coverage_pct": 99.97,
+        "first_interval_start_s": 0.01249,
+        "last_present_to_segment_end_s": 0.00529,
+        "inferred_capture_gaps": 0,
+        "largest_missing_gap_ms": 0,
+        "mean_fps_over_measured_intervals": 60.001,
+        "p50_ms": 16.666,
+        "p95_ms": 16.741,
+        "p99_ms": 16.827,
+        "max_ms": 19.665,
+        "over_33_333ms_frames": 0,
+        "over_50ms_frames": 0,
+        "over_100ms_frames": 0
+      },
+      "memory": {
+        "samples": 49,
+        "working_set_B": {
+          "first": 1840160768,
+          "last": 1842671616,
+          "min": 1839697920,
+          "median": 1841647616,
+          "peak": 1844371456,
+          "delta": 2510848
+        },
+        "private_B": {
+          "first": 2067070976,
+          "last": 2069045248,
+          "min": 2066382848,
+          "median": 2068791296,
+          "peak": 2073559040,
+          "delta": 1974272
+        },
+        "process_lifetime_peak_working_set_B": 1845207040
+      },
+      "native_samples": 56,
+      "object_peaks": {
+        "peak_enemies": 3,
+        "peak_projectiles": 2,
+        "peak_particles": 17
+      }
+    },
+    {
+      "from_s": 660.0,
+      "to_s": 720.0,
+      "frames": {
+        "count": 3599,
+        "segment_seconds": 60.0,
+        "covered_seconds": 59.9823,
+        "coverage_pct": 99.971,
+        "first_interval_start_s": 0.01136,
+        "last_present_to_segment_end_s": 0.00634,
+        "inferred_capture_gaps": 0,
+        "largest_missing_gap_ms": 0,
+        "mean_fps_over_measured_intervals": 60.001,
+        "p50_ms": 16.667,
+        "p95_ms": 16.742,
+        "p99_ms": 16.799,
+        "max_ms": 18.41,
+        "over_33_333ms_frames": 0,
+        "over_50ms_frames": 0,
+        "over_100ms_frames": 0
+      },
+      "memory": {
+        "samples": 49,
+        "working_set_B": {
+          "first": 1842671616,
+          "last": 1843040256,
+          "min": 1842671616,
+          "median": 1843015680,
+          "peak": 1843712000,
+          "delta": 368640
+        },
+        "private_B": {
+          "first": 2069045248,
+          "last": 2069487616,
+          "min": 2069045248,
+          "median": 2069450752,
+          "peak": 2070089728,
+          "delta": 442368
+        },
+        "process_lifetime_peak_working_set_B": 1845207040
+      },
+      "native_samples": 54,
+      "object_peaks": {
+        "peak_enemies": 2,
+        "peak_projectiles": 1,
+        "peak_particles": 7
+      }
+    },
+    {
+      "from_s": 720.0,
+      "to_s": 780.0,
+      "frames": {
+        "count": 3599,
+        "segment_seconds": 60.0,
+        "covered_seconds": 59.9823,
+        "coverage_pct": 99.971,
+        "first_interval_start_s": 0.01034,
+        "last_present_to_segment_end_s": 0.00735,
+        "inferred_capture_gaps": 0,
+        "largest_missing_gap_ms": 0,
+        "mean_fps_over_measured_intervals": 60.001,
+        "p50_ms": 16.666,
+        "p95_ms": 16.764,
+        "p99_ms": 16.838,
+        "max_ms": 18.017,
+        "over_33_333ms_frames": 0,
+        "over_50ms_frames": 0,
+        "over_100ms_frames": 0
+      },
+      "memory": {
+        "samples": 49,
+        "working_set_B": {
+          "first": 1843040256,
+          "last": 1844580352,
+          "min": 1842991104,
+          "median": 1843785728,
+          "peak": 1844989952,
+          "delta": 1540096
+        },
+        "private_B": {
+          "first": 2069487616,
+          "last": 2070921216,
+          "min": 2069356544,
+          "median": 2070188032,
+          "peak": 2071883776,
+          "delta": 1433600
+        },
+        "process_lifetime_peak_working_set_B": 1846112256
+      },
+      "native_samples": 52,
+      "object_peaks": {
+        "peak_enemies": 2,
+        "peak_projectiles": 2,
+        "peak_particles": 16
+      }
+    },
+    {
+      "from_s": 780.0,
+      "to_s": 840.0,
+      "frames": {
+        "count": 3599,
+        "segment_seconds": 60.0,
+        "covered_seconds": 59.9823,
+        "coverage_pct": 99.97,
+        "first_interval_start_s": 0.0093,
+        "last_present_to_segment_end_s": 0.00842,
+        "inferred_capture_gaps": 0,
+        "largest_missing_gap_ms": 0,
+        "mean_fps_over_measured_intervals": 60.001,
+        "p50_ms": 16.666,
+        "p95_ms": 16.752,
+        "p99_ms": 16.815,
+        "max_ms": 22.112,
+        "over_33_333ms_frames": 0,
+        "over_50ms_frames": 0,
+        "over_100ms_frames": 0
+      },
+      "memory": {
+        "samples": 49,
+        "working_set_B": {
+          "first": 1844580352,
+          "last": 1848410112,
+          "min": 1844580352,
+          "median": 1848365056,
+          "peak": 1849303040,
+          "delta": 3829760
+        },
+        "private_B": {
+          "first": 2070921216,
+          "last": 2074669056,
+          "min": 2070921216,
+          "median": 2075222016,
+          "peak": 2076786688,
+          "delta": 3747840
+        },
+        "process_lifetime_peak_working_set_B": 1849450496
+      },
+      "native_samples": 54,
+      "object_peaks": {
+        "peak_enemies": 3,
+        "peak_projectiles": 3,
+        "peak_particles": 20
+      }
+    },
+    {
+      "from_s": 840.0,
+      "to_s": 900.0,
+      "frames": {
+        "count": 3599,
+        "segment_seconds": 60.0,
+        "covered_seconds": 59.9823,
+        "coverage_pct": 99.971,
+        "first_interval_start_s": 0.00825,
+        "last_present_to_segment_end_s": 0.00944,
+        "inferred_capture_gaps": 0,
+        "largest_missing_gap_ms": 0,
+        "mean_fps_over_measured_intervals": 60.001,
+        "p50_ms": 16.666,
+        "p95_ms": 16.75,
+        "p99_ms": 16.82,
+        "max_ms": 17.837,
+        "over_33_333ms_frames": 0,
+        "over_50ms_frames": 0,
+        "over_100ms_frames": 0
+      },
+      "memory": {
+        "samples": 49,
+        "working_set_B": {
+          "first": 1848410112,
+          "last": 1847889920,
+          "min": 1847353344,
+          "median": 1848082432,
+          "peak": 1849286656,
+          "delta": -520192
+        },
+        "private_B": {
+          "first": 2074669056,
+          "last": 2074484736,
+          "min": 2073911296,
+          "median": 2074677248,
+          "peak": 2078158848,
+          "delta": -184320
+        },
+        "process_lifetime_peak_working_set_B": 1850195968
+      },
+      "native_samples": 56,
+      "object_peaks": {
+        "peak_enemies": 1,
+        "peak_projectiles": 2,
+        "peak_particles": 11
+      }
+    },
+    {
+      "from_s": 900.0,
+      "to_s": 960.0,
+      "frames": {
+        "count": 3592,
+        "segment_seconds": 60.0,
+        "covered_seconds": 59.9893,
+        "coverage_pct": 99.982,
+        "first_interval_start_s": 0.00723,
+        "last_present_to_segment_end_s": 0.00344,
+        "inferred_capture_gaps": 0,
+        "largest_missing_gap_ms": 0,
+        "mean_fps_over_measured_intervals": 59.877,
+        "p50_ms": 16.669,
+        "p95_ms": 17.493,
+        "p99_ms": 17.939,
+        "max_ms": 95.705,
+        "over_33_333ms_frames": 2,
+        "over_50ms_frames": 2,
+        "over_100ms_frames": 0
+      },
+      "memory": {
+        "samples": 49,
+        "working_set_B": {
+          "first": 1859289088,
+          "last": 1849270272,
+          "min": 1848729600,
+          "median": 1848909824,
+          "peak": 1859821568,
+          "delta": -10018816
+        },
+        "private_B": {
+          "first": 2091450368,
+          "last": 2075811840,
+          "min": 2075271168,
+          "median": 2075451392,
+          "peak": 2091986944,
+          "delta": -15638528
+        },
+        "process_lifetime_peak_working_set_B": 1869082624
+      },
+      "native_samples": 56,
+      "object_peaks": {
+        "peak_enemies": 2,
+        "peak_projectiles": 1,
+        "peak_particles": 8
+      }
+    },
+    {
+      "from_s": 960.0,
+      "to_s": 1020.0,
+      "frames": {
+        "count": 3599,
+        "segment_seconds": 60.0,
+        "covered_seconds": 59.9806,
+        "coverage_pct": 99.968,
+        "first_interval_start_s": 0.01353,
+        "last_present_to_segment_end_s": 0.00587,
+        "inferred_capture_gaps": 0,
+        "largest_missing_gap_ms": 0,
+        "mean_fps_over_measured_intervals": 60.003,
+        "p50_ms": 16.669,
+        "p95_ms": 17.601,
+        "p99_ms": 18.164,
+        "max_ms": 21.412,
+        "over_33_333ms_frames": 0,
+        "over_50ms_frames": 0,
+        "over_100ms_frames": 0
+      },
+      "memory": {
+        "samples": 49,
+        "working_set_B": {
+          "first": 1849270272,
+          "last": 1851969536,
+          "min": 1848864768,
+          "median": 1849847808,
+          "peak": 1852477440,
+          "delta": 2699264
+        },
+        "private_B": {
+          "first": 2075811840,
+          "last": 2080206848,
+          "min": 2075406336,
+          "median": 2076753920,
+          "peak": 2081107968,
+          "delta": 4395008
+        },
+        "process_lifetime_peak_working_set_B": 1869082624
+      },
+      "native_samples": 54,
+      "object_peaks": {
+        "peak_enemies": 2,
+        "peak_projectiles": 2,
+        "peak_particles": 20
+      }
+    },
+    {
+      "from_s": 1020.0,
+      "to_s": 1080.0,
+      "frames": {
+        "count": 3599,
+        "segment_seconds": 60.0,
+        "covered_seconds": 59.9804,
+        "coverage_pct": 99.967,
+        "first_interval_start_s": 0.01147,
+        "last_present_to_segment_end_s": 0.00815,
+        "inferred_capture_gaps": 0,
+        "largest_missing_gap_ms": 0,
+        "mean_fps_over_measured_intervals": 60.003,
+        "p50_ms": 16.681,
+        "p95_ms": 17.561,
+        "p99_ms": 18.214,
+        "max_ms": 22.332,
+        "over_33_333ms_frames": 0,
+        "over_50ms_frames": 0,
+        "over_100ms_frames": 0
+      },
+      "memory": {
+        "samples": 49,
+        "working_set_B": {
+          "first": 1851977728,
+          "last": 1853497344,
+          "min": 1851326464,
+          "median": 1852755968,
+          "peak": 1855533056,
+          "delta": 1519616
+        },
+        "private_B": {
+          "first": 2080215040,
+          "last": 2079580160,
+          "min": 2078117888,
+          "median": 2080858112,
+          "peak": 2087366656,
+          "delta": -634880
+        },
+        "process_lifetime_peak_working_set_B": 1869082624
+      },
+      "native_samples": 54,
+      "object_peaks": {
+        "peak_enemies": 6,
+        "peak_projectiles": 3,
+        "peak_particles": 23
+      }
+    },
+    {
+      "from_s": 1080.0,
+      "to_s": 1140.0,
+      "frames": {
+        "count": 3599,
+        "segment_seconds": 60.0,
+        "covered_seconds": 59.9814,
+        "coverage_pct": 99.969,
+        "first_interval_start_s": 0.00848,
+        "last_present_to_segment_end_s": 0.01012,
+        "inferred_capture_gaps": 0,
+        "largest_missing_gap_ms": 0,
+        "mean_fps_over_measured_intervals": 60.002,
+        "p50_ms": 16.698,
+        "p95_ms": 17.581,
+        "p99_ms": 18.363,
+        "max_ms": 25.531,
+        "over_33_333ms_frames": 0,
+        "over_50ms_frames": 0,
+        "over_100ms_frames": 0
+      },
+      "memory": {
+        "samples": 49,
+        "working_set_B": {
+          "first": 1853505536,
+          "last": 1853403136,
+          "min": 1852780544,
+          "median": 1853300736,
+          "peak": 1853906944,
+          "delta": -102400
+        },
+        "private_B": {
+          "first": 2079580160,
+          "last": 2079461376,
+          "min": 2078846976,
+          "median": 2079350784,
+          "peak": 2079956992,
+          "delta": -118784
+        },
+        "process_lifetime_peak_working_set_B": 1869082624
+      },
+      "native_samples": 52,
+      "object_peaks": {
+        "peak_enemies": 1,
+        "peak_projectiles": 1,
+        "peak_particles": 8
+      }
+    },
+    {
+      "from_s": 1140.0,
+      "to_s": 1200.0,
+      "frames": {
+        "count": 3599,
+        "segment_seconds": 60.0,
+        "covered_seconds": 59.9811,
+        "coverage_pct": 99.969,
+        "first_interval_start_s": 0.00598,
+        "last_present_to_segment_end_s": 0.01284,
+        "inferred_capture_gaps": 0,
+        "largest_missing_gap_ms": 0,
+        "mean_fps_over_measured_intervals": 60.002,
+        "p50_ms": 16.681,
+        "p95_ms": 17.754,
+        "p99_ms": 18.32,
+        "max_ms": 21.637,
+        "over_33_333ms_frames": 0,
+        "over_50ms_frames": 0,
+        "over_100ms_frames": 0
+      },
+      "memory": {
+        "samples": 48,
+        "working_set_B": {
+          "first": 1853403136,
+          "last": 1852612608,
+          "min": 1852379136,
+          "median": 1852622848.0,
+          "peak": 1853403136,
+          "delta": -790528
+        },
+        "private_B": {
+          "first": 2079461376,
+          "last": 2079125504,
+          "min": 2078437376,
+          "median": 2078691328.0,
+          "peak": 2079461376,
+          "delta": -335872
+        },
+        "process_lifetime_peak_working_set_B": 1869082624
+      },
+      "native_samples": 54,
+      "object_peaks": {
+        "peak_enemies": 2,
+        "peak_projectiles": 2,
+        "peak_particles": 17
+      }
+    },
+    {
+      "from_s": 1200.0,
+      "to_s": 1260.0,
+      "frames": {
+        "count": 3599,
+        "segment_seconds": 60.0,
+        "covered_seconds": 59.9802,
+        "coverage_pct": 99.967,
+        "first_interval_start_s": 0.00445,
+        "last_present_to_segment_end_s": 0.01533,
+        "inferred_capture_gaps": 0,
+        "largest_missing_gap_ms": 0,
+        "mean_fps_over_measured_intervals": 60.003,
+        "p50_ms": 16.678,
+        "p95_ms": 17.781,
+        "p99_ms": 18.511,
+        "max_ms": 22.538,
+        "over_33_333ms_frames": 0,
+        "over_50ms_frames": 0,
+        "over_100ms_frames": 0
+      },
+      "memory": {
+        "samples": 49,
+        "working_set_B": {
+          "first": 1852661760,
+          "last": 1855557632,
+          "min": 1852059648,
+          "median": 1853882368,
+          "peak": 1855557632,
+          "delta": 2895872
+        },
+        "private_B": {
+          "first": 2079174656,
+          "last": 2083684352,
+          "min": 2078408704,
+          "median": 2080673792,
+          "peak": 2083684352,
+          "delta": 4509696
+        },
+        "process_lifetime_peak_working_set_B": 1869082624
+      },
+      "native_samples": 56,
+      "object_peaks": {
+        "peak_enemies": 4,
+        "peak_projectiles": 2,
+        "peak_particles": 19
+      }
+    },
+    {
+      "from_s": 1260.0,
+      "to_s": 1320.0,
+      "frames": {
+        "count": 3600,
+        "segment_seconds": 60.0,
+        "covered_seconds": 59.9984,
+        "coverage_pct": 99.997,
+        "first_interval_start_s": 0.00154,
+        "last_present_to_segment_end_s": 9e-05,
+        "inferred_capture_gaps": 0,
+        "largest_missing_gap_ms": 0,
+        "mean_fps_over_measured_intervals": 60.002,
+        "p50_ms": 16.666,
+        "p95_ms": 17.383,
+        "p99_ms": 18.016,
+        "max_ms": 21.177,
+        "over_33_333ms_frames": 0,
+        "over_50ms_frames": 0,
+        "over_100ms_frames": 0
+      },
+      "memory": {
+        "samples": 49,
+        "working_set_B": {
+          "first": 1855672320,
+          "last": 1857007616,
+          "min": 1855102976,
+          "median": 1857142784,
+          "peak": 1858678784,
+          "delta": 1335296
+        },
+        "private_B": {
+          "first": 2083799040,
+          "last": 2082910208,
+          "min": 2081628160,
+          "median": 2083053568,
+          "peak": 2089783296,
+          "delta": -888832
+        },
+        "process_lifetime_peak_working_set_B": 1869082624
+      },
+      "native_samples": 58,
+      "object_peaks": {
+        "peak_enemies": 4,
+        "peak_projectiles": 3,
+        "peak_particles": 19
+      }
+    },
+    {
+      "from_s": 1320.0,
+      "to_s": 1380.0,
+      "frames": {
+        "count": 3599,
+        "segment_seconds": 60.0,
+        "covered_seconds": 59.9816,
+        "coverage_pct": 99.969,
+        "first_interval_start_s": 0.01725,
+        "last_present_to_segment_end_s": 0.00116,
+        "inferred_capture_gaps": 0,
+        "largest_missing_gap_ms": 0,
+        "mean_fps_over_measured_intervals": 60.002,
+        "p50_ms": 16.666,
+        "p95_ms": 16.76,
+        "p99_ms": 16.965,
+        "max_ms": 25.494,
+        "over_33_333ms_frames": 0,
+        "over_50ms_frames": 0,
+        "over_100ms_frames": 0
+      },
+      "memory": {
+        "samples": 49,
+        "working_set_B": {
+          "first": 1856991232,
+          "last": 1856229376,
+          "min": 1856229376,
+          "median": 1857114112,
+          "peak": 1857679360,
+          "delta": -761856
+        },
+        "private_B": {
+          "first": 2082881536,
+          "last": 2082066432,
+          "min": 2082066432,
+          "median": 2083004416,
+          "peak": 2083516416,
+          "delta": -815104
+        },
+        "process_lifetime_peak_working_set_B": 1869082624
+      },
+      "native_samples": 56,
+      "object_peaks": {
+        "peak_enemies": 2,
+        "peak_projectiles": 1,
+        "peak_particles": 8
+      }
+    },
+    {
+      "from_s": 1380.0,
+      "to_s": 1440.0,
+      "frames": {
+        "count": 3599,
+        "segment_seconds": 60.0,
+        "covered_seconds": 59.9823,
+        "coverage_pct": 99.97,
+        "first_interval_start_s": 0.0155,
+        "last_present_to_segment_end_s": 0.00218,
+        "inferred_capture_gaps": 0,
+        "largest_missing_gap_ms": 0,
+        "mean_fps_over_measured_intervals": 60.001,
+        "p50_ms": 16.666,
+        "p95_ms": 16.751,
+        "p99_ms": 16.829,
+        "max_ms": 18.521,
+        "over_33_333ms_frames": 0,
+        "over_50ms_frames": 0,
+        "over_100ms_frames": 0
+      },
+      "memory": {
+        "samples": 49,
+        "working_set_B": {
+          "first": 1856487424,
+          "last": 1858281472,
+          "min": 1855746048,
+          "median": 1856208896,
+          "peak": 1858281472,
+          "delta": 1794048
+        },
+        "private_B": {
+          "first": 2082324480,
+          "last": 2084622336,
+          "min": 2081583104,
+          "median": 2082324480,
+          "peak": 2084622336,
+          "delta": 2297856
+        },
+        "process_lifetime_peak_working_set_B": 1869082624
+      },
+      "native_samples": 54,
+      "object_peaks": {
+        "peak_enemies": 3,
+        "peak_projectiles": 2,
+        "peak_particles": 20
+      }
+    },
+    {
+      "from_s": 1440.0,
+      "to_s": 1500.0,
+      "frames": {
+        "count": 3599,
+        "segment_seconds": 60.0,
+        "covered_seconds": 59.9822,
+        "coverage_pct": 99.97,
+        "first_interval_start_s": 0.01449,
+        "last_present_to_segment_end_s": 0.00326,
+        "inferred_capture_gaps": 0,
+        "largest_missing_gap_ms": 0,
+        "mean_fps_over_measured_intervals": 60.001,
+        "p50_ms": 16.666,
+        "p95_ms": 16.761,
+        "p99_ms": 16.838,
+        "max_ms": 17.799,
+        "over_33_333ms_frames": 0,
+        "over_50ms_frames": 0,
+        "over_100ms_frames": 0
+      },
+      "memory": {
+        "samples": 49,
+        "working_set_B": {
+          "first": 1858203648,
+          "last": 1860915200,
+          "min": 1857355776,
+          "median": 1858359296,
+          "peak": 1860915200,
+          "delta": 2711552
+        },
+        "private_B": {
+          "first": 2084544512,
+          "last": 2091290624,
+          "min": 2083774464,
+          "median": 2085953536,
+          "peak": 2091376640,
+          "delta": 6746112
+        },
+        "process_lifetime_peak_working_set_B": 1869082624
+      },
+      "native_samples": 54,
+      "object_peaks": {
+        "peak_enemies": 3,
+        "peak_projectiles": 3,
+        "peak_particles": 22
+      }
+    },
+    {
+      "from_s": 1500.0,
+      "to_s": 1560.0,
+      "frames": {
+        "count": 3599,
+        "segment_seconds": 60.0,
+        "covered_seconds": 59.9825,
+        "coverage_pct": 99.971,
+        "first_interval_start_s": 0.0134,
+        "last_present_to_segment_end_s": 0.0041,
+        "inferred_capture_gaps": 0,
+        "largest_missing_gap_ms": 0,
+        "mean_fps_over_measured_intervals": 60.001,
+        "p50_ms": 16.667,
+        "p95_ms": 16.765,
+        "p99_ms": 16.843,
+        "max_ms": 18.2,
+        "over_33_333ms_frames": 0,
+        "over_50ms_frames": 0,
+        "over_100ms_frames": 0
+      },
+      "memory": {
+        "samples": 49,
+        "working_set_B": {
+          "first": 1860763648,
+          "last": 1858756608,
+          "min": 1858523136,
+          "median": 1859178496,
+          "peak": 1860763648,
+          "delta": -2007040
+        },
+        "private_B": {
+          "first": 2087358464,
+          "last": 2084667392,
+          "min": 2084667392,
+          "median": 2085330944,
+          "peak": 2087358464,
+          "delta": -2691072
+        },
+        "process_lifetime_peak_working_set_B": 1869082624
+      },
+      "native_samples": 51,
+      "object_peaks": {
+        "peak_enemies": 1,
+        "peak_projectiles": 1,
+        "peak_particles": 8
+      }
+    },
+    {
+      "from_s": 1560.0,
+      "to_s": 1620.0,
+      "frames": {
+        "count": 3599,
+        "segment_seconds": 60.0,
+        "covered_seconds": 59.9822,
+        "coverage_pct": 99.97,
+        "first_interval_start_s": 0.01244,
+        "last_present_to_segment_end_s": 0.00534,
+        "inferred_capture_gaps": 0,
+        "largest_missing_gap_ms": 0,
+        "mean_fps_over_measured_intervals": 60.001,
+        "p50_ms": 16.666,
+        "p95_ms": 16.755,
+        "p99_ms": 16.823,
+        "max_ms": 17.787,
+        "over_33_333ms_frames": 0,
+        "over_50ms_frames": 0,
+        "over_100ms_frames": 0
+      },
+      "memory": {
+        "samples": 49,
+        "working_set_B": {
+          "first": 1858740224,
+          "last": 1858068480,
+          "min": 1858068480,
+          "median": 1858629632,
+          "peak": 1859538944,
+          "delta": -671744
+        },
+        "private_B": {
+          "first": 2084651008,
+          "last": 2084179968,
+          "min": 2084179968,
+          "median": 2084720640,
+          "peak": 2085662720,
+          "delta": -471040
+        },
+        "process_lifetime_peak_working_set_B": 1869082624
+      },
+      "native_samples": 55,
+      "object_peaks": {
+        "peak_enemies": 4,
+        "peak_projectiles": 1,
+        "peak_particles": 10
+      }
+    },
+    {
+      "from_s": 1620.0,
+      "to_s": 1680.0,
+      "frames": {
+        "count": 3599,
+        "segment_seconds": 60.0,
+        "covered_seconds": 59.9822,
+        "coverage_pct": 99.97,
+        "first_interval_start_s": 0.01142,
+        "last_present_to_segment_end_s": 0.00637,
+        "inferred_capture_gaps": 0,
+        "largest_missing_gap_ms": 0,
+        "mean_fps_over_measured_intervals": 60.001,
+        "p50_ms": 16.666,
+        "p95_ms": 16.761,
+        "p99_ms": 16.873,
+        "max_ms": 17.78,
+        "over_33_333ms_frames": 0,
+        "over_50ms_frames": 0,
+        "over_100ms_frames": 0
+      },
+      "memory": {
+        "samples": 49,
+        "working_set_B": {
+          "first": 1858646016,
+          "last": 1860059136,
+          "min": 1858437120,
+          "median": 1859072000,
+          "peak": 1861050368,
+          "delta": 1413120
+        },
+        "private_B": {
+          "first": 2085306368,
+          "last": 2088017920,
+          "min": 2084544512,
+          "median": 2085728256,
+          "peak": 2088988672,
+          "delta": 2711552
+        },
+        "process_lifetime_peak_working_set_B": 1869082624
+      },
+      "native_samples": 55,
+      "object_peaks": {
+        "peak_enemies": 2,
+        "peak_projectiles": 2,
+        "peak_particles": 17
+      }
+    },
+    {
+      "from_s": 1680.0,
+      "to_s": 1740.0,
+      "frames": {
+        "count": 3599,
+        "segment_seconds": 60.0,
+        "covered_seconds": 59.9816,
+        "coverage_pct": 99.969,
+        "first_interval_start_s": 0.01099,
+        "last_present_to_segment_end_s": 0.0074,
+        "inferred_capture_gaps": 0,
+        "largest_missing_gap_ms": 0,
+        "mean_fps_over_measured_intervals": 60.002,
+        "p50_ms": 16.667,
+        "p95_ms": 16.758,
+        "p99_ms": 16.841,
+        "max_ms": 17.763,
+        "over_33_333ms_frames": 0,
+        "over_50ms_frames": 0,
+        "over_100ms_frames": 0
+      },
+      "memory": {
+        "samples": 49,
+        "working_set_B": {
+          "first": 1860599808,
+          "last": 1863458816,
+          "min": 1859866624,
+          "median": 1861107712,
+          "peak": 1864409088,
+          "delta": 2859008
+        },
+        "private_B": {
+          "first": 2088443904,
+          "last": 2089349120,
+          "min": 2086019072,
+          "median": 2088763392,
+          "peak": 2094489600,
+          "delta": 905216
+        },
+        "process_lifetime_peak_working_set_B": 1869082624
+      },
+      "native_samples": 57,
+      "object_peaks": {
+        "peak_enemies": 4,
+        "peak_projectiles": 3,
+        "peak_particles": 19
+      }
+    },
+    {
+      "from_s": 1740.0,
+      "to_s": 1800.0,
+      "frames": {
+        "count": 3599,
+        "segment_seconds": 60.0,
+        "covered_seconds": 59.9823,
+        "coverage_pct": 99.971,
+        "first_interval_start_s": 0.00923,
+        "last_present_to_segment_end_s": 0.00848,
+        "inferred_capture_gaps": 0,
+        "largest_missing_gap_ms": 0,
+        "mean_fps_over_measured_intervals": 60.001,
+        "p50_ms": 16.666,
+        "p95_ms": 16.776,
+        "p99_ms": 16.862,
+        "max_ms": 17.648,
+        "over_33_333ms_frames": 0,
+        "over_50ms_frames": 0,
+        "over_100ms_frames": 0
+      },
+      "memory": {
+        "samples": 49,
+        "working_set_B": {
+          "first": 1863196672,
+          "last": 1862529024,
+          "min": 1862393856,
+          "median": 1862803456,
+          "peak": 1863270400,
+          "delta": -667648
+        },
+        "private_B": {
+          "first": 2089086976,
+          "last": 2088402944,
+          "min": 2088284160,
+          "median": 2088677376,
+          "peak": 2089144320,
+          "delta": -684032
+        },
+        "process_lifetime_peak_working_set_B": 1869082624
+      },
+      "native_samples": 56,
+      "object_peaks": {
+        "peak_enemies": 1,
+        "peak_projectiles": 1,
+        "peak_particles": 8
+      }
+    },
+    {
+      "from_s": 1800.0,
+      "to_s": 1803.762,
+      "frames": {
+        "count": 225,
+        "segment_seconds": 3.7622,
+        "covered_seconds": 3.7499,
+        "coverage_pct": 99.673,
+        "first_interval_start_s": 0.00821,
+        "last_present_to_segment_end_s": 0.00409,
+        "inferred_capture_gaps": 0,
+        "largest_missing_gap_ms": 0,
+        "mean_fps_over_measured_intervals": 60.002,
+        "p50_ms": 16.662,
+        "p95_ms": 16.791,
+        "p99_ms": 16.873,
+        "max_ms": 17.547,
+        "over_33_333ms_frames": 0,
+        "over_50ms_frames": 0,
+        "over_100ms_frames": 0
+      },
+      "memory": {
+        "samples": 3,
+        "working_set_B": {
+          "first": 1862938624,
+          "last": 1863958528,
+          "min": 1862938624,
+          "median": 1862938624,
+          "peak": 1863958528,
+          "delta": 1019904
+        },
+        "private_B": {
+          "first": 2088914944,
+          "last": 2092781568,
+          "min": 2088914944,
+          "median": 2088914944,
+          "peak": 2092781568,
+          "delta": 3866624
+        },
+        "process_lifetime_peak_working_set_B": 1869082624
+      },
+      "native_samples": 5,
+      "object_peaks": {
+        "peak_enemies": 1,
+        "peak_projectiles": 1,
+        "peak_particles": 8
+      }
+    }
+  ],
+  "screenshots": [
+    {
+      "stage": "opening",
+      "file": "soak30_c1daf32a35d949af8bafe41f778f1773_opening.png",
+      "offset_s": 12.834,
+      "size": [
+        1280,
+        695
+      ],
+      "sha256": "08711c24215afd45de9d2fecd5494333ee2b6695e9ed718f3ade10350cc46609"
+    },
+    {
+      "stage": "middle",
+      "file": "soak30_c1daf32a35d949af8bafe41f778f1773_middle.png",
+      "offset_s": 900.031,
+      "size": [
+        1280,
+        695
+      ],
+      "sha256": "128873f99538c41119f4634e8b6d9d579769d35e0c5adbd21bfd9e1030cdd520"
+    },
+    {
+      "stage": "final",
+      "file": "soak30_c1daf32a35d949af8bafe41f778f1773_final.png",
+      "offset_s": 1803.762,
+      "size": [
+        1280,
+        695
+      ],
+      "sha256": "ca38ed00a7a8721cc8707c875ced8c7f6b7510be8d0a0afa79b89ba7dfd02558"
+    }
+  ],
+  "scope": "占位资源、原速运行。帧间隔取同一游戏进程主交换链相邻 Present 调用间距 MsBetweenPresents。阶段按最近一次原生阶段采样或场景标记归属。内存在清理标记前后2秒内按当前阶段及局号取中位数，缺少同阶段样本时列出距标记最近的原始读数。连续三个同类时点上升标记为趋势待复核。对象回收和内存走势独立评定，帧耗时及内存性能门槛待定。"
+}

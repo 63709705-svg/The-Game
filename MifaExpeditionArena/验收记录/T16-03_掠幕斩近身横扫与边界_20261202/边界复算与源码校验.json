@@ -1,0 +1,22 @@
+{
+  "engine": "Y3 lua54.dll",
+  "engine_sha256": "4a377a8c21fb1a697ad34e9f98fb87f9d8b5f0349997ee8083d989cfb78bd711",
+  "passes": [
+    "PASS closed start/end angular rays, exact 200 cm radius, 0.01 cm outside, coincident origin, tiny nonzero radii, rear exclusion and ten-tick termination.",
+    "PASS grip follows translating owner, initial facing survives a 180-degree turn, moving target crosses the thin rotating edge between ticks and is struck once.",
+    "PASS pause freezes age and pending hits; resumed sweep discards all movement performed during the pause.",
+    "PASS concurrent cast snapshots, 12 percent size growth of width and reach, independent same-target receipts, 10 percent allied damage and objective hits.",
+    "PASS opposite-facing independent owners and departure cleanup.",
+    "PASS reentrant native death, ghost, boss entry, settlement and restart stop further hits and record the completed native contact.",
+    "PASS 0.75/s empty-field automatic cadence and complete-edition eligibility."
+  ],
+  "source_sha256": {
+    "maps/EntryMap/script/mifa_swipe.lua": "ed635d9e4c92d8a580399c160de5871b7a523e024858b702df7aa9999e576094",
+    "maps/EntryMap/script/mifa_swipe_check.lua": "3ab5bad97ed1716feda6de99915751b97b47353a4c5841ec36b764cb47575f74",
+    "maps/EntryMap/script/mifa_swipe_view.lua": "92627044130e0a1a5385aa12fac6877cdd81a9b2ea3475889820d427efd24aaa",
+    "maps/EntryMap/script/mifa_orbit.lua": "751f040af8531c1f9d779a8eaa4f6857a5582dd3fbe84722dd89eb67ad7b39ce",
+    "playtest_assets/test_swipe_edges_offline.lua": "50ea5b102f15b9d63bceafcfab54b4aceac2ce7792401f465b01da71124c0836",
+    "playtest_assets/verify_swipe.py": "4b09f3b80a79bad704ad141ff2f4176f46d53bfa93110dd6574c735c866d3246",
+    "验收记录/T16-03_掠幕斩近身横扫与边界_20261202/复核掠幕斩画面.py": "263c9e472af3ccd92bf5dace2b1b72ea27d521c7707fb55bd75cb9ee6a839682"
+  }
+}

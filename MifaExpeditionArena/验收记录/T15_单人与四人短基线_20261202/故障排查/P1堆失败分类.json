@@ -1,0 +1,78 @@
+{
+  "run": "4e29acd327c24612a6e47ca0048cb678",
+  "pid": 77584,
+  "dump_sha256": "c22af5d6e9ffd61d9d10e5fb30e1f4b3c43c9313bfc7a1620cf13aa5b96af11b",
+  "windows_pdb": {
+    "file": "ntdll.pdb",
+    "guid": "3505304B-E2C7-C2D8-6FB3-2785BC2F9FBC",
+    "age": 1,
+    "sha256": "90f37f28ca371d4dc4f67ca8aa401f1af41e2dc9557070bc2f8d75e6820a8d10",
+    "source": "本机已提供的微软公共符号，按转储 RSDS GUID/Age 核对。",
+    "pdb_info_stream_age": 3
+  },
+  "debugger": {
+    "name": "Microsoft CDB, AMD64",
+    "version": "10.0.20348.1",
+    "local_images_only": true
+  },
+  "minidump": {
+    "flags": "0x200121",
+    "full_process_memory": false,
+    "streams": [
+      "ThreadList",
+      "ModuleList",
+      "MemoryList",
+      "Exception",
+      "SystemInfo",
+      "UnloadedModuleList",
+      "MiscInfo",
+      "SystemMemoryInfo",
+      "ProcessVMCounters",
+      "ThreadNames"
+    ],
+    "has_handle_operation_stream": false,
+    "retained_memory_ranges": 8475,
+    "retained_memory_bytes": 85416652
+  },
+  "exception": {
+    "kind": "STATUS_HEAP_CORRUPTION",
+    "exception_tid": 77588,
+    "stored_thread_count": 130,
+    "thread_name_stream": true,
+    "fault_thread_name": null,
+    "earliest_created_according_to_thread_info": null,
+    "exception_parameter_count": 1,
+    "failure_record_points_into_module": "ntdll.dll",
+    "failure_record_header_captured": true,
+    "same_as_public_RtlpHeapFailureInfo_symbol": true,
+    "projected_public_fields": {
+      "Version": "2",
+      "StructureSize": "0x6d0",
+      "FailureType": "8 ( heap_failure_block_not_busy )"
+    },
+    "thread_names_retained": 6
+  },
+  "standard_analysis": {
+    "failure_bucket_id": "HEAP_CORRUPTION_ACTIONABLE_BlockNotBusy_DOUBLE_FREE_c0000374_Game_x64h.exe!unknown_error_in_process",
+    "symbol_name": "Game_x64h.exe!unknown_error_in_process",
+    "explicit_business_object_or_first_free_site": false
+  },
+  "game_debug_artifact_search": {
+    "matching_build_pdb": "Game_x64h.pdb / B3DFA094-E482-47C4-B6E0-1A1D9A9F4D18 / Age 1",
+    "readable_local_drives": [
+      "C:",
+      "D:"
+    ],
+    "checked_file_names": [
+      "Game_x64h.pdb",
+      "Game_x64h.pd_",
+      "Game_x64h.map",
+      "Game_x64h.dbg",
+      "Game_x64h.sym",
+      "Game_x64h.exe.sym"
+    ],
+    "matching_files_found": 0,
+    "checked_material": "Y3 installation, project, Windows symbol caches and remaining readable local folders by filename. No arbitrary archives or unreadable directories included."
+  },
+  "observation_scope": "公共 Windows 失败记录给出块不在占用状态。既有资料未验证该块的业务对象类型，也没有同一块两次释放的历史调用对。"
+}

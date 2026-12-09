@@ -1,0 +1,78 @@
+{
+  "run": "a1b03f27fbd14384a25e124b01b19f9e",
+  "players": 1,
+  "cases": 21,
+  "passed": true,
+  "lateral_cm": 226.7,
+  "projectile_checks": {
+    "standing": {
+      "end_reason": "hit",
+      "warning_ticks": 20,
+      "flight_ticks": 30,
+      "damage_events": 1
+    },
+    "diagonal": {
+      "end_reason": "hit",
+      "warning_ticks": 20,
+      "flight_ticks": 24,
+      "damage_events": 1
+    },
+    "sidestep": {
+      "end_reason": "timeout",
+      "warning_ticks": 20,
+      "flight_ticks": 56,
+      "damage_events": 0
+    },
+    "rock_impact": {
+      "end_reason": "rock",
+      "warning_ticks": 20,
+      "flight_ticks": 24,
+      "damage_events": 0
+    },
+    "wall_impact": {
+      "end_reason": "wall",
+      "warning_ticks": 20,
+      "flight_ticks": 25,
+      "damage_events": 0
+    },
+    "in_flight": {
+      "end_reason": "hit",
+      "warning_ticks": 20,
+      "flight_ticks": 28,
+      "damage_events": 1
+    }
+  },
+  "target_switch_scope": "P1 plus a native test unit in seat 2; leave handled by the regular seat handler",
+  "completed_cases": [
+    "approaches_to_range",
+    "both_choose_live_nearest",
+    "both_reselect_after_death",
+    "both_reselect_after_leave",
+    "boundary_stops_live_projectile",
+    "caster_death_cancels_warning",
+    "committed_shot_after_caster_death",
+    "diagonal_aim_and_hit",
+    "holds_direction_on_dodge",
+    "living_ghost_excluded",
+    "lost_lock_cancelled",
+    "no_firing_from_cover",
+    "no_targets_idle",
+    "normal_mixed_encounter",
+    "reacquire_on_return",
+    "rock_stops_live_projectile",
+    "round_clears_old_shot",
+    "shot_passes_through_ghost",
+    "sidestep_avoids_damage",
+    "standing_hit_once",
+    "stops_to_aim"
+  ],
+  "diagonal_visual_check": {
+    "visible_pixels": 2897,
+    "after_fire_pixels": 0,
+    "median_distance_from_projected_ray_px": 2.35,
+    "image_size": [
+      1600,
+      881
+    ]
+  }
+}

@@ -1,0 +1,720 @@
+{
+  "范围": "两个房间第1至1960拍，原生日志中出现的 ENEMY_CREATED / UNIT_DIED / ACTOR_REMOVED 条目和普通 SP_003/SP_006 投射物，1940–1960两端均计入。",
+  "限制": "核对逻辑注册与日志中的投射物关闭。未记录的引擎内部引用、实际显存/内存释放、真实回调次数不由此推断。",
+  "rooms": {
+    "4e29acd327c24612a6e47ca0048cb678": {
+      "identical_seats": 4,
+      "log_sha256": {
+        "lua_player01_test_account1.log": "7768749d0fa747d827873d46d5e94c69eaa6df11ab36b6459ee0bea6f66b16dd",
+        "lua_player02_test_account2.log": "cab1e402446e7ef8c356fdcf77529537feb4db50b6b16feb65ac33908a954d4d",
+        "lua_player03_test_account3.log": "4d6c419c1715512f9b2261668b90031996e3a9e26d514dfaf44adacd717f3003",
+        "lua_player04_test_account4.log": "db2928379c5ee97f2cf7acaca1a3aca6260f677b238d3ed05d058c98094582ba"
+      },
+      "shared": {
+        "actors": {
+          "created": 134,
+          "reused": 111,
+          "died": 114,
+          "retired": 112,
+          "retained": 112
+        },
+        "cast_spells": {
+          "SP_003": 329,
+          "SP_006": 280
+        },
+        "closed": 598,
+        "projectile_outcomes": {
+          "contact": 315,
+          "target_dead": 13,
+          "range": 270
+        },
+        "still_flying": [
+          599,
+          600,
+          601,
+          602,
+          603,
+          604,
+          605,
+          606,
+          607,
+          608,
+          609
+        ],
+        "unit_10000022": [
+          [
+            242,
+            "created",
+            38
+          ],
+          [
+            426,
+            "died",
+            38
+          ],
+          [
+            446,
+            "retained",
+            38
+          ],
+          [
+            482,
+            "reused",
+            56
+          ],
+          [
+            1465,
+            "died",
+            56
+          ],
+          [
+            1485,
+            "retained",
+            56
+          ],
+          [
+            1490,
+            "reused",
+            109
+          ],
+          [
+            1573,
+            "died",
+            109
+          ],
+          [
+            1593,
+            "retained",
+            109
+          ],
+          [
+            1598,
+            "reused",
+            118
+          ],
+          [
+            1691,
+            "died",
+            118
+          ],
+          [
+            1711,
+            "retained",
+            118
+          ],
+          [
+            1802,
+            "reused",
+            134
+          ],
+          [
+            1931,
+            "died",
+            134
+          ],
+          [
+            1951,
+            "retained",
+            134
+          ],
+          [
+            1958,
+            "reused",
+            143
+          ]
+        ],
+        "1940_through_1960": {
+          "removed": [
+            {
+              "tick": 1951,
+              "actor": 134,
+              "unit": 10000022,
+              "retained": true
+            }
+          ],
+          "shots": [
+            [
+              1940,
+              "cast",
+              596,
+              129
+            ],
+            [
+              1940,
+              "cast",
+              597,
+              137
+            ],
+            [
+              1940,
+              "cast",
+              598,
+              103
+            ],
+            [
+              1940,
+              "range",
+              584,
+              0
+            ],
+            [
+              1940,
+              "range",
+              585,
+              0
+            ],
+            [
+              1940,
+              "range",
+              586,
+              0
+            ],
+            [
+              1940,
+              "range",
+              587,
+              0
+            ],
+            [
+              1946,
+              "contact",
+              597,
+              137
+            ],
+            [
+              1947,
+              "cast",
+              599,
+              0
+            ],
+            [
+              1947,
+              "cast",
+              600,
+              0
+            ],
+            [
+              1947,
+              "cast",
+              601,
+              0
+            ],
+            [
+              1947,
+              "cast",
+              602,
+              0
+            ],
+            [
+              1949,
+              "range",
+              588,
+              0
+            ],
+            [
+              1949,
+              "range",
+              589,
+              0
+            ],
+            [
+              1949,
+              "range",
+              590,
+              0
+            ],
+            [
+              1949,
+              "range",
+              591,
+              0
+            ],
+            [
+              1952,
+              "contact",
+              596,
+              129
+            ],
+            [
+              1952,
+              "contact",
+              598,
+              103
+            ],
+            [
+              1953,
+              "cast",
+              603,
+              0
+            ],
+            [
+              1953,
+              "cast",
+              604,
+              0
+            ],
+            [
+              1953,
+              "cast",
+              605,
+              0
+            ],
+            [
+              1953,
+              "cast",
+              606,
+              0
+            ],
+            [
+              1954,
+              "range",
+              592,
+              0
+            ],
+            [
+              1954,
+              "range",
+              593,
+              0
+            ],
+            [
+              1954,
+              "range",
+              594,
+              0
+            ],
+            [
+              1954,
+              "range",
+              595,
+              0
+            ],
+            [
+              1960,
+              "cast",
+              607,
+              133
+            ],
+            [
+              1960,
+              "cast",
+              608,
+              138
+            ],
+            [
+              1960,
+              "cast",
+              609,
+              103
+            ]
+          ],
+          "totals": {
+            "cast": 14,
+            "range": 12,
+            "contact": 3
+          },
+          "population_crosscheck": [
+            {
+              "tick": 1940,
+              "mobs": 21,
+              "hero_shots": 11,
+              "enemy_shots": 0,
+              "areas": 2,
+              "open_003_006": 11
+            },
+            {
+              "tick": 1960,
+              "mobs": 20,
+              "hero_shots": 11,
+              "enemy_shots": 0,
+              "areas": 2,
+              "open_003_006": 11
+            }
+          ]
+        },
+        "violations": []
+      }
+    },
+    "70ee6c7740a6492b9aaedf6b1500a98a": {
+      "identical_seats": 4,
+      "log_sha256": {
+        "lua_player01_test_account1.log": "376c3c62a75f6310a43fcbb66ce44349a84225017ecccf6e78137f8b55e25d93",
+        "lua_player02_test_account2.log": "86bdbfd6bb272f98ea2b6abfaed982536130ddd0f88df3001670b7b6c28a512d",
+        "lua_player03_test_account3.log": "7b5a7b11611b15c70ceddb8513399d68914849dbce23bc619b21fb1ae54781db",
+        "lua_player04_test_account4.log": "1e1666e4db5ec5db2c9595303f9b931bbc5ee25c8ee19361b62e33711fab729b"
+      },
+      "shared": {
+        "actors": {
+          "created": 120,
+          "reused": 97,
+          "died": 99,
+          "retired": 98,
+          "retained": 98
+        },
+        "cast_spells": {
+          "SP_003": 298,
+          "SP_006": 288
+        },
+        "closed": 575,
+        "projectile_outcomes": {
+          "contact": 285,
+          "target_dead": 12,
+          "range": 278
+        },
+        "still_flying": [
+          576,
+          577,
+          578,
+          579,
+          580,
+          581,
+          582,
+          583,
+          584,
+          585,
+          586
+        ],
+        "unit_10000022": [
+          [
+            242,
+            "created",
+            38
+          ],
+          [
+            426,
+            "died",
+            38
+          ],
+          [
+            446,
+            "retained",
+            38
+          ],
+          [
+            482,
+            "reused",
+            56
+          ],
+          [
+            1557,
+            "died",
+            56
+          ],
+          [
+            1577,
+            "retained",
+            56
+          ],
+          [
+            1598,
+            "reused",
+            114
+          ],
+          [
+            1930,
+            "died",
+            114
+          ],
+          [
+            1950,
+            "retained",
+            114
+          ],
+          [
+            1958,
+            "reused",
+            129
+          ]
+        ],
+        "1940_through_1960": {
+          "removed": [
+            {
+              "tick": 1947,
+              "actor": 122,
+              "unit": 10000016,
+              "retained": true
+            },
+            {
+              "tick": 1950,
+              "actor": 114,
+              "unit": 10000022,
+              "retained": true
+            }
+          ],
+          "shots": [
+            [
+              1940,
+              "cast",
+              565,
+              125
+            ],
+            [
+              1940,
+              "cast",
+              566,
+              104
+            ],
+            [
+              1940,
+              "cast",
+              567,
+              123
+            ],
+            [
+              1941,
+              "cast",
+              568,
+              0
+            ],
+            [
+              1941,
+              "cast",
+              569,
+              0
+            ],
+            [
+              1941,
+              "cast",
+              570,
+              0
+            ],
+            [
+              1941,
+              "cast",
+              571,
+              0
+            ],
+            [
+              1943,
+              "range",
+              557,
+              0
+            ],
+            [
+              1943,
+              "range",
+              558,
+              0
+            ],
+            [
+              1943,
+              "range",
+              559,
+              0
+            ],
+            [
+              1943,
+              "range",
+              560,
+              0
+            ],
+            [
+              1945,
+              "cast",
+              572,
+              0
+            ],
+            [
+              1945,
+              "cast",
+              573,
+              0
+            ],
+            [
+              1945,
+              "cast",
+              574,
+              0
+            ],
+            [
+              1945,
+              "cast",
+              575,
+              0
+            ],
+            [
+              1945,
+              "contact",
+              566,
+              104
+            ],
+            [
+              1946,
+              "range",
+              561,
+              0
+            ],
+            [
+              1946,
+              "range",
+              562,
+              0
+            ],
+            [
+              1946,
+              "range",
+              563,
+              0
+            ],
+            [
+              1946,
+              "range",
+              564,
+              0
+            ],
+            [
+              1949,
+              "contact",
+              565,
+              125
+            ],
+            [
+              1952,
+              "contact",
+              567,
+              123
+            ],
+            [
+              1955,
+              "cast",
+              576,
+              0
+            ],
+            [
+              1955,
+              "cast",
+              577,
+              0
+            ],
+            [
+              1955,
+              "cast",
+              578,
+              0
+            ],
+            [
+              1955,
+              "cast",
+              579,
+              0
+            ],
+            [
+              1956,
+              "range",
+              568,
+              0
+            ],
+            [
+              1956,
+              "range",
+              569,
+              0
+            ],
+            [
+              1956,
+              "range",
+              570,
+              0
+            ],
+            [
+              1956,
+              "range",
+              571,
+              0
+            ],
+            [
+              1958,
+              "cast",
+              580,
+              0
+            ],
+            [
+              1958,
+              "cast",
+              581,
+              0
+            ],
+            [
+              1958,
+              "cast",
+              582,
+              0
+            ],
+            [
+              1958,
+              "cast",
+              583,
+              0
+            ],
+            [
+              1960,
+              "cast",
+              584,
+              125
+            ],
+            [
+              1960,
+              "cast",
+              585,
+              125
+            ],
+            [
+              1960,
+              "cast",
+              586,
+              129
+            ],
+            [
+              1960,
+              "range",
+              572,
+              0
+            ],
+            [
+              1960,
+              "range",
+              573,
+              0
+            ],
+            [
+              1960,
+              "range",
+              574,
+              0
+            ],
+            [
+              1960,
+              "range",
+              575,
+              0
+            ]
+          ],
+          "totals": {
+            "cast": 22,
+            "range": 16,
+            "contact": 3
+          },
+          "population_crosscheck": [
+            {
+              "tick": 1940,
+              "mobs": 20,
+              "hero_shots": 11,
+              "enemy_shots": 0,
+              "areas": 5,
+              "open_003_006": 11
+            },
+            {
+              "tick": 1960,
+              "mobs": 21,
+              "hero_shots": 11,
+              "enemy_shots": 0,
+              "areas": 2,
+              "open_003_006": 11
+            }
+          ]
+        },
+        "violations": []
+      }
+    }
+  }
+}

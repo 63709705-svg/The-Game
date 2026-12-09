@@ -1,0 +1,5 @@
+PASS four-seat loss, P3 head write failed: balances=40/40/0/40, other seats each committed once
+PASS P2 took over after saved P1 left; return blocked until P3 retry, ACK attempts=1/1/2/1
+PASS delayed and duplicate ACKs and settlement replay, camp reload: balances=40/40/40/40 revisions=1/1/1/1
+PASS result-page acknowledgement: late owner success cleared only its timeout, wrong sender/match/attempt, failure, duplicate and success after a real write failure left other receipts intact.
+PASS manual retry superseded attempt 1 immediately; P3 late success during saving and P4 late already_present after the second timeout allowed return without another credit. Three reopened profiles held 120 coins at revision 3.

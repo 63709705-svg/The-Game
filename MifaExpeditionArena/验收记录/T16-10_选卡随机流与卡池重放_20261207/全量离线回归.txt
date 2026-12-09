@@ -1,0 +1,1221 @@
+PASS test_armor_edge_offline.lua
+PASS seven-entry reference catalog: solo legal six, scroll awards RL_019 once and removes scroll/owned armor edge from extra pool
+PASS natural chest receipts, duplicate claims, two seats, 0/16+26+36/94 armor; incoming mitigation, permanent +12% and general damage, in-flight bolt and three burn pulses inherit exactly one multiplier
+PASS area damage and raw spell with guaranteed crit receive one armor multiplier, duplicate contacts pay nothing
+PASS live armor: lamp edge +20 once for any number of enemies, last one removed restores; one completed objective +10 and team level 3 contribute +3; unchanged refresh does not accumulate
+MEASURE 107 armor with haste, road, ally stride and -20 slow = 225.243750 (246 x .7325 x 1.25)
+PASS 399/400/401 armor with zero-armor speed 216 gives 0.54/0/0; leaving lamp removes 20 armor and restores 10.26; 401 armor still yields +401% damage. Removing relic preserves haste and active stride; ghost/rescue, leave and restart clean
+PASS shard-room seed finder against current live catalog: single/dual-seat and second-owner partial inventory, unchanged pre-search RNG and real award within 1/2 boxes
+PASS test_attune_relic_offline.lua
+PASS three supply paths separately grant the owner RL_001 in solo and two-seat games; zero completed slots give zero bonus
+MEASURE pre-acquisition flight: direct=16, burn=5.333333333 x3 after acquisition
+MEASURE level-7 fire orb: direct=16 throughout, one slot=5.866666667 x3, two slots across spells=6.400000000 x3; old burn stays at its original strength
+PASS before acquisition: card shows 每槽+10% 共+0%, 每槽+10% 共+10%, 每槽+10% 共+20% at zero, one and two cross-spell slots
+PASS two equally attuned players: non-holder remains at 5.333333333 per burn tick
+MEASURE level-14 dual element seat=1: direct=23.000000, burn=9.966667 x3, slow=34% for 40 ticks, clear knock=120 cm
+MEASURE level-14 dual element seat=2: direct=23.000000, burn=7.666667 x3, slow=34% for 40 ticks, clear knock=120 cm
+PASS round cleanup removed prior ownership, slots and pending burn; new target retained all 10000 HP
+PASS test_aura_beam_edges_offline.lua
+PASS expansion, parent-spell and rank-one gates; acquiring the field preserves direct beam damage
+PASS growth, clamp and pause: one persistent field gains 3 cm per active tick, reaches 180 on tick 40; next due hit at 44, out-of-circle enemies and non-targets unharmed
+PASS moving anchor: damage follows, old ground stops dealing damage; breaking range clears the field, relock starts small
+PASS overlapping fork fields: two direct hits of 62.4; each flank and the shared bystander take 15.6 only once; replayed receipt refused
+PASS field damage scales with parent spell; splash neither reapplies fire nor creates another field around the bystander
+PASS two owners share targets with separate field receipts; one leaving leaves the other field active
+PASS imprint learned on a mature lock grows from first empowered hit; a restarted ordinary beam cannot inherit the old field
+PASS anchor dies on the second direct hit: field closes immediately with no lethal-tick or subsequent splash
+PASS synchronous round finish during splash: one side-enemy death, no later damage and no retained beam
+PASS test_backwater_offline.lua
+PASS three maximum health values: exact 60/40/20 percent and 0.001 HP on each side; zero HP, zero maximum and overheal
+PASS solo and two seats: native reward logic grants RL_023 through ordinary, scroll bonus and extra chest. Already below 40% when acquired, one recipient immediately gets 60 armor
+MEASURE hit=enter60 before=100.000000 raw=42.000000 hp_lost=42.000000 after=58.000000 armor=0->30
+MEASURE hit=enter40 before=58.000000 raw=31.000000 hp_lost=22.930712 after=35.069288 armor=30->60
+MEASURE hit=enter20 before=35.069288 raw=33.000000 hp_lost=18.056169 after=17.013119 armor=60->90
+MEASURE hit=remain before=17.013119 raw=3.000000 hp_lost=1.214196 after=15.798923 armor=90->90
+PASS four incoming hits in the same combat tick: each uses its pre-hit armor. Duplicate reject and repeated refresh leave HP, armor and speed unchanged
+MEASURE regen_tick=100 hp=20.798923 tier=90->60 speed=170.000
+MEASURE regen_tick=500 hp=40.798923 tier=60->30 speed=185.000
+MEASURE regen_tick=900 hp=60.798923 tier=30->0 speed=200.000
+MEASURE hit=cross_all before=100.000000 raw=85.000000 hp_lost=85.000000 after=15.000000 armor=0->90
+PASS regen immediately retracts 90/60/30 armor and all movement modifiers; one hit crosses all tiers. In-flight 19 damage remains, the next actual hit deals 10
+PASS maximum-HP crossing, ghost, actual death and half-health revival, settlement and new-round cleanup
+PASS shard heal 20->21 and level heal 35->45 update armor in the pickup/level tick; pickup notice observes the new speed before the next combat tick
+PASS stacked with companion and armor edge: 110 total armor, 21 damage and 145 cm/s. Ally leaves: 90 armor, 155 cm/s. Healing restores 0 armor and 200 cm/s
+PASS test_banish_offline.lua
+PASS personal ID list, foreign/empty/stale requests, basic banishment 3->2 without refill, clears pin, event general fallback, relic query contract only
+PASS imprint ban across successive events, last-card refusal keeps remaining use, same event after new round offers ID again
+PASS filtered-empty plus soft cap: only the affected seat advances, empty notice once, no compensation minted, queued event and team simulation resume
+PASS expanded levels 3-25 including slot milestones, late spell pools and personal ownership
+PASS same-batch paid reroll excludes the banished ID; peer can still choose it
+PASS test_barrage_edges_offline.lua
+PASS closed 1500 cm acquisition, rejected empty/outside and immune/ally/objective; deterministic tie-break.
+PASS all three fixed rows, ticks 6/10/14, pause, closed 50cm disk, same-row overlap dedup, movement between two rows, expiry.
+PASS coincident target uses the facing vector; two owners have independent snapshots and cleanup.
+PASS synchronous lethal impact cannot resume later enemies or rows after departure, ghost, boss, finish or restart.
+PASS natural 0.53/s schedule at effective ticks 38, 76, 114; demo pool excludes SP_019.
+PASS test_beam_edges_offline.lua
+PASS base game gate and expansion filter: allies, objectives, invulnerable units and 750.01 cm are skipped; the lower ID wins a tie at exactly 750 cm; replayed hit key is rejected.
+PASS duplicate requests every tick: the shared damage gate admits only ticks 0, 11 and 22.
+PASS both endpoints move: one visual updates its midpoint, heading (53.13 to 126.87 degrees) and length (500 to 200 cm); settlement removes it.
+PASS boundary crossed on tick 22: zero damage from the old lock on that tick and for two intervals outside; returning inside creates a distinct lock.
+PASS sustained lock for 200 active ticks: 19 unique 104-point pulses, 10/11 ticks apart, all on the original target despite a closer enemy and 15 paused callbacks.
+PASS two owners on one target: distinct locks; a departing owner stops at one hit while the other reaches three; removing the target clears the remaining beam.
+PASS lethal pulse with synchronous settlement: one death receipt, spare target unharmed and the beam fully released.
+PASS test_beam_room_offline.lua
+PASS SP_001 simulated short room: 28 cases, 5 ordered locking events, 12 pulse and 12 damage receipts.
+PASS test_beamaura_room_offline.lua
+PASS beam aura paired room: 26 cases, 13 aura pulses, 37 beam damage receipts. Seal callback simulated.
+PASS test_boss_attacks_offline.lua
+Swept hero/terrain contact, stable tie, pending/flight split, direct stage skip, tracking, pause, death and restart passed
+Native renderer binding: capsule edges, moving tracking label/foot ring and full warning teardown passed
+PASS test_build_config_offline.lua
+CONFIG_OFFLINE baseline spells=25 upgrades=13 roles=2 order=preserved default=CH_001
+CONFIG_OFFLINE legal spell_damage=0 upgrade_tiers=absent,0,15,18 opening=2 hitbox_pct=-17 starter=SP_018
+CONFIG_OFFLINE reject case=missing_unit entry=mifa_spell_build diagnostic=构筑配置未载入
+upgrades[4](UG_004).unit — 缺失或错误的单位，应为 %
+CONFIG_OFFLINE reject case=missing_unit entry=loader diagnostic=构筑配置未载入
+upgrades[4](UG_004).unit — 缺失或错误的单位，应为 %
+CONFIG_OFFLINE reject case=duplicate_id entry=mifa_spell_build diagnostic=构筑配置未载入
+spells[26](SP_003).id — 稳定 ID 重复
+CONFIG_OFFLINE reject case=duplicate_id entry=loader diagnostic=构筑配置未载入
+spells[26](SP_003).id — 稳定 ID 重复
+CONFIG_OFFLINE reject case=unknown_spell entry=mifa_spell_build diagnostic=构筑配置未载入
+roles[1](CH_001).spell — 引用不存在 SP_999
+CONFIG_OFFLINE reject case=unknown_spell entry=loader diagnostic=构筑配置未载入
+roles[1](CH_001).spell — 引用不存在 SP_999
+CONFIG_OFFLINE reject case=missing_number entry=mifa_spell_build diagnostic=构筑配置未载入
+spells[1](SP_003).damage — 必需为有限数值
+CONFIG_OFFLINE reject case=missing_number entry=loader diagnostic=构筑配置未载入
+spells[1](SP_003).damage — 必需为有限数值
+CONFIG_OFFLINE reject case=unknown_trait_card entry=mifa_spell_build diagnostic=构筑配置未载入
+roles[2](CH_002).trait.card — 引用不存在 UG_999
+CONFIG_OFFLINE reject case=unknown_trait_card entry=loader diagnostic=构筑配置未载入
+roles[2](CH_002).trait.card — 引用不存在 UG_999
+CONFIG_OFFLINE reject case=missing_opening_tier entry=mifa_spell_build diagnostic=构筑配置未载入
+upgrades[12](UG_007).opening — 起始稀有度必须指向已定义的档位
+CONFIG_OFFLINE reject case=missing_opening_tier entry=loader diagnostic=构筑配置未载入
+upgrades[12](UG_007).opening — 起始稀有度必须指向已定义的档位
+CONFIG_OFFLINE reject case=negative_damage entry=mifa_spell_build diagnostic=构筑配置未载入
+spells[1](SP_003).damage — 伤害必须非负
+CONFIG_OFFLINE reject case=negative_damage entry=loader diagnostic=构筑配置未载入
+spells[1](SP_003).damage — 伤害必须非负
+CONFIG_OFFLINE reject case=missing_spell_unit entry=mifa_spell_build diagnostic=构筑配置未载入
+spell_units.damage — 单位必须为 点
+CONFIG_OFFLINE reject case=missing_spell_unit entry=loader diagnostic=构筑配置未载入
+spell_units.damage — 单位必须为 点
+CONFIG_OFFLINE reject case=missing_provenance entry=mifa_spell_build diagnostic=构筑配置未载入
+sources.upgrades.source_version — 缺少必填文本
+CONFIG_OFFLINE reject case=missing_provenance entry=loader diagnostic=构筑配置未载入
+sources.upgrades.source_version — 缺少必填文本
+CONFIG_OFFLINE reject case=wrong_unit entry=mifa_spell_build diagnostic=构筑配置未载入
+upgrades[4](UG_004).unit — 缺失或错误的单位，应为 %
+CONFIG_OFFLINE reject case=wrong_unit entry=loader diagnostic=构筑配置未载入
+upgrades[4](UG_004).unit — 缺失或错误的单位，应为 %
+CONFIG_OFFLINE reject case=wrong_type entry=mifa_spell_build diagnostic=构筑配置未载入
+spells[1](SP_003).damage — 必需为有限数值
+CONFIG_OFFLINE reject case=wrong_type entry=loader diagnostic=构筑配置未载入
+spells[1](SP_003).damage — 必需为有限数值
+CONFIG_OFFLINE numeric representation=y3_fixed value=-70368744177664.0 reflexive=true
+CONFIG_OFFLINE reject case=nan entry=mifa_spell_build diagnostic=构筑配置未载入
+spells[2](SP_007).frequency — 必须大于零
+CONFIG_OFFLINE reject case=nan entry=loader diagnostic=构筑配置未载入
+spells[2](SP_007).frequency — 必须大于零
+CONFIG_OFFLINE reject case=unknown_imprint entry=mifa_spell_build diagnostic=构筑配置未载入
+SP_006.imprint — 需要引用本术式的连发刻印，实际为 AU_999
+CONFIG_OFFLINE reject case=unknown_imprint entry=loader diagnostic=构筑配置未载入
+SP_006.imprint — 需要引用本术式的连发刻印，实际为 AU_999
+CONFIG_OFFLINE reject case=wrong_imprint_effect entry=mifa_spell_build diagnostic=构筑配置未载入
+SP_006.imprint — 需要引用本术式的连发刻印，实际为 AU_013
+CONFIG_OFFLINE reject case=wrong_imprint_effect entry=loader diagnostic=构筑配置未载入
+SP_006.imprint — 需要引用本术式的连发刻印，实际为 AU_013
+CONFIG_OFFLINE reject case=missing_bound_upgrade entry=mifa_spell_build diagnostic=构筑配置未载入
+upgrades[UG_001].id — 引用不存在 UG_001
+CONFIG_OFFLINE reject case=missing_bound_upgrade entry=loader diagnostic=构筑配置未载入
+upgrades[UG_001].id — 引用不存在 UG_001
+CONFIG_OFFLINE reject case=swapped_bound_stat entry=mifa_spell_build diagnostic=构筑配置未载入
+upgrades[1](UG_001).stat — 此稳定 ID 的战斗属性必须为 max_health
+CONFIG_OFFLINE reject case=swapped_bound_stat entry=loader diagnostic=构筑配置未载入
+upgrades[1](UG_001).stat — 此稳定 ID 的战斗属性必须为 max_health
+CONFIG_OFFLINE reject case=too_many_directions entry=mifa_spell_build diagnostic=构筑配置未载入
+spells[SP_006].projectiles — 加上增契全部层数后，发射数不能超过 10 个方向
+CONFIG_OFFLINE reject case=too_many_directions entry=loader diagnostic=构筑配置未载入
+spells[SP_006].projectiles — 加上增契全部层数后，发射数不能超过 10 个方向
+CONFIG_OFFLINE reject case=combined entry=mifa_spell_build diagnostic=构筑配置未载入
+SP_006.imprint — 需要引用本术式的连发刻印，实际为 AU_013
+roles[1](CH_001).spell — 引用不存在 SP_999
+sources.upgrades.source_version — 缺少必填文本
+spells[1](SP_003).damage — 必需为有限数值
+spells[26](SP_003).id — 稳定 ID 重复
+upgrades[4](UG_004).unit — 缺失或错误的单位，应为 %
+CONFIG_OFFLINE reject case=combined entry=loader diagnostic=构筑配置未载入
+SP_006.imprint — 需要引用本术式的连发刻印，实际为 AU_013
+roles[1](CH_001).spell — 引用不存在 SP_999
+sources.upgrades.source_version — 缺少必填文本
+spells[1](SP_003).damage — 必需为有限数值
+spells[26](SP_003).id — 稳定 ID 重复
+upgrades[4](UG_004).unit — 缺失或错误的单位，应为 %
+CONFIG_OFFLINE recovered faults=6 same_vm=1 same_input=1 cached_modules_evicted=0
+CONFIG_OFFLINE reject case=unknown_spell entry=Arena.start diagnostic=构筑配置未载入
+roles[1](CH_001).spell — 引用不存在 SP_999
+CONFIG_OFFLINE arena_start invalid_engine_reads=0 repaired_engine_reads=1 first=get_game_init_time_stamp same_arena=1
+CONFIG_OFFLINE PASS all
+PASS test_buzzsaw_edges_offline.lua
+PASS nearest eligible enemy, inclusive 800 cm / excluded 800.1 cm, equal-distance tie; leaving the acquisition radius during spin closes on the next effective step.
+PASS six fixed spin steps, paused timers, swept enemy crossing between samples, 48 cm inclusive boundary, one hit each, 90 cm pass-through and exact 450 cm endpoint.
+PASS aiming uses the locked enemy at commitment, later movement cannot bend the line; coincident target uses holder facing.
+PASS original lock loss in either phase; a lethal strike on the lock closes at contact with no substitute or rear-target damage.
+PASS synchronous death callback release, ownership loss, boss, settlement and restart generate one final receipt and no later contacts.
+PASS natural 0.55/s casts at 37, 73, 110 ticks and full-version candidate gating.
+PASS test_capacity_migration_offline.lua
+stage=blocked ns=Teeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee slot=2 balance=186 rank=2 hunt=1 rev=3 keep=2 keep_v=1 scale=3 scale_v=1 earn=1 owned=1 reward=0 keys=500
+PASS capacity phase=write checks=9
+stage=cold_blocked ns=Teeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee slot=2 balance=186 rank=2 hunt=1 rev=3 keep=2 keep_v=1 scale=3 scale_v=1 earn=1 owned=1 reward=0 keys=500
+stage=restored ns=Teeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee slot=2 balance=186 rank=2 hunt=1 rev=4 keep=2 keep_v=1 scale=3 scale_v=1 earn=2 owned=1 reward=1 keys=388
+stage=migrated ns=Teeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee slot=2 balance=186 rank=2 hunt=1 rev=5 keep=2 keep_v=2 scale=4 scale_v=2 earn=2 owned=1 reward=1 keys=391
+PASS capacity phase=read checks=13
+stage=cold_migrated ns=Teeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee slot=2 balance=186 rank=2 hunt=1 rev=5 keep=2 keep_v=2 scale=4 scale_v=2 earn=2 owned=1 reward=1 keys=391
+PASS capacity phase=reopen checks=6
+PASS failed migration index write preserved the exact old head; retry completed two routes with one award, recovered after a delivery failure and cold open with removed definitions. Floor-to-zero progress, downgrade refusal and historical event replay verified.
+PASS exact scaling for the maximum supported integer range; invalid migration denominator refused.
+PASS test_cardinal_imprint_offline.lua
+MEASURE P1 rank=0 directions=4 volleys=1 hit_each=1 loss_each=118
+MEASURE P2 rank=1 directions=5 volleys=2 hit_each=2 loss_each=236
+MEASURE P3 rank=3 directions=7 volleys=1 hit_each=1 loss_each=118
+MEASURE P4 rank=6 directions=10 volleys=1 hit_each=1 loss_each=118
+PASS seal eligibility and owner isolation, three-choice pool, idempotent award, six-rank cap, four original axes, unique extra directions and cast-time repeat snapshot
+PASS test_choice_pin_round_offline.lua
+PASS ordinary level 2: two paid redraws kept slot 2 UG_007 tier 2, no duplicate, unchanged peer/deadline, fixed card selected
+PASS next round restores personal pin; control tick removes capped spell, fills available cards, keeps 2 redraws; old click rejected
+PASS test_choice_studies_offline.lua
+PASS migrated and blank profiles; each research costs 300 once, upload fault and retry, stale duplicate, rank cap, battle guard, personal departure 1/0, reload
+PASS 2 redraws: pinned slot 2 and tier 2, deduped peers; zero balance, non-member, repeated pin, exclusion, max rank, new-spell reclassification
+PASS test_combat_event_trace_offline.lua
+PASS SP_003 combat trace: intercepted target, cast life across revive, native death/redelivery, one HP debit and one enemy death
+PASS test_common_combat_offline.lua
+PASS 7 combat cards, native attribute ownership, per-seat effects, duplicate and RNG boundaries, pause, death/ghost/rescue, leave and new round.
+PASS test_common_crit_inputs_offline.lua
+MEASURE ordinary hand 1: confirmed UG_001 tier=1; redisplay / duplicate add no receipt
+MEASURE ordinary hand 2: confirmed UG_011 tier=2; redisplay / duplicate add no receipt
+MEASURE ordinary hand 3: confirmed UG_011 tier=1; redisplay / duplicate add no receipt
+MEASURE calibrated +0 critical damage points: starter normal 10.00, critical 15.00
+MEASURE calibrated +1 critical damage points: starter normal 10.00, critical 15.10
+MEASURE calibrated +2 critical damage points: starter normal 10.00, critical 15.20
+PASS test_common_pickups_offline.lua
+PASS owner radius 259.200/259.201 cm, wide bucket scan, teammate arbitration, 25 x 4 base = 107 XP, native popup amount, round reset.
+PASS test_common_refine_offline.lua
+MEASURE P1 stacks=0 actual normal=10.00 critical=15.00
+MEASURE P2 stacks=0 actual normal=10.00 critical=15.00
+MEASURE P1 stacks=0 actual normal=10.00 critical=15.00
+MEASURE P1 stacks=1 actual normal=10.00 critical=15.10
+MEASURE P2 stacks=0 actual normal=10.00 critical=15.00
+MEASURE P1 stacks=2 actual normal=10.00 critical=15.20
+PASS held only, tier-1 manual confirmation only, redisplay/reroll/stale/refined/peer/timeout/duplicate submissions, restart and old-round rejection
+MEASURE P1 stacks=0 actual normal=10.00 critical=15.00
+MEASURE P2 stacks=0 actual normal=10.00 critical=15.00
+MEASURE P1 stacks=0 actual normal=10.00 critical=15.00
+MEASURE P1 stacks=1 actual normal=10.00 critical=15.10
+MEASURE P2 stacks=0 actual normal=10.00 critical=15.00
+MEASURE P1 stacks=1 actual normal=11.00 critical=19.91
+PASS one completed rescue and one confirmed common choice add independently
+PASS identical tier-1 UG_010: event fallback gives +10 card/+0 relic, ordinary level adds +10 card/+1 relic; measured critical 16 then 17.1, normal 10
+PASS test_common_upgrade_pool_offline.lua
+PASS all 13 catalogue upgrade rows, 4 tiers, missing grades, stacked and legacy values, 4 offer caps, all 33 reachable luck distributions
+PASS opening and spell turns intact, 2 ordinary seats, one rarity and one independent identity roll per offered slot, local reads isolated, duplicate and unoffered submissions checked
+PASS test_companion_armor_offline.lua
+PASS solo: ordinary, bonus and physical-extra pools exclude party-only relics; forged selection denied
+PASS two seats actually acquire RL_021 through three distinct paths. Each pays one owner, who gets +20 beside a living ally and 0 when left alone
+PASS center distance in cm: 0/100=20, 100.001/120=19, 120.001=18, 180:240 diagonal=10, 288:384 diagonal=1, 480.001/500/far=0
+MEASURE armor=0 incoming=30.000000 outgoing=10.000000 movement=200.000
+MEASURE armor=20 incoming=24.537208 outgoing=12.000000 movement=190.000
+MEASURE armor=40 incoming=20.069153 outgoing=14.000000 movement=180.000
+PASS 3 actual seats / 2 contributions; isolated double ownership, no stacking on repeated refresh, current-position hit, dead/locked/ghost/offline source, revival, exit, new round
+PASS four seats: three separate living allies grant up to 60 in total, one departure from range leaves 40
+MEASURE WASD lane 20 ticks armor=0 displacement=200.000cm
+MEASURE WASD lane 20 ticks armor=20 displacement=190.000cm
+MEASURE WASD lane 20 ticks armor=40 displacement=180.000cm
+PASS test_crawler_hitbox_offline.lua
+EDGE distance=97.50 loss_by_seat=6/6/6/6
+EDGE distance=97.51 loss_by_seat=6/0/6/0
+EDGE distance=98.00 loss_by_seat=6/0/6/0
+EDGE distance=100.00 loss_by_seat=6/0/6/0
+EDGE distance=110.00 loss_by_seat=6/0/6/0
+EDGE distance=111.00 loss_by_seat=0/0/0/0
+PASS four real windups, retreat during windup cancels contact separately; repeat strikes 40 ticks apart
+PASS final approach ignores dynamic avoidance only at He, navigation radii 50+50, normal AI reaches and hits
+PASS final approach ignores dynamic avoidance only at He, navigation radii 70+70, normal AI reaches and hits
+PASS normal chase retained across an intervening rock
+PASS test_crit_heal_offline.lua
+PASS single/two seats: ordinary chest, renewal bonus and extra chest each grant a single owner
+MEASURE normal seat=1 target_loss=10.000000 actual_heal=0.000000 hp=40.000000
+MEASURE critical seat=1 target_loss=15.000000 actual_heal=0.045000 hp=40.045000
+MEASURE non_owner seat=2 target_loss=18.000000 actual_heal=0.000000 hp=35.000000
+MEASURE overkill seat=1 target_loss=1.250000 actual_heal=0.003750 hp=39.309050
+MEASURE cap seat=1 target_loss=150.000000 actual_heal=0.010000 hp=100.000000
+MEASURE full seat=1 target_loss=15.000000 actual_heal=0.000000 hp=100.000000
+MEASURE no_hp_loss seat=1 target_loss=0.000000 actual_heal=0.000000 hp=100.000000
+PASS one piercing flight: friendly critical costs 21 HP, two enemy losses 210 and 4 return 0.642 HP total; replay unchanged
+PASS three burn pulses inherited the original critical damage; no extra roll or healing on pulses
+PASS no healing after owner death and no carried-over healing in a fresh round
+PASS two holders crit the same 20-HP target on one tick: 15+5 actual damage, personal heals 0.045+0.015; duplicate submissions give no more healing
+PASS test_dice_edges_offline.lua
+PASS all six actual engine-draw return values, native ownership, strict single draw, inclusive radius, ally/objective, invulnerability and no rolling-contact damage.
+PASS concurrent owners keep independent power/size/element snapshots and consume the synchronized stream in stable cast order.
+PASS ground movement truncates at walls and rock collisions with a 20-cm body radius.
+PASS cancelling before settlement consumes zero draws; paused reset releases rolling, settled and exploding dice and restores cast numbering.
+PASS synchronous death, departure, ghost, boss, settlement and restart can interrupt an explosion without stray damage.
+PASS ordinary no-target rolls every four seconds and demo candidate pool unchanged.
+PASS test_dodge_heal_offline.lua
+MEASURE unarmored_hit attack=40 before=65.000000 after=25.000000 delta=-40.000000 roll=100 replay=refused
+MEASURE unarmored_dodge attack=40 before=65.000000 after=73.000000 delta=+8.000000 roll=1 replay=refused
+MEASURE otherwise_lethal attack=40 before=2.000000 after=10.000000 delta=+8.000000 roll=1 replay=refused
+MEASURE teammate_dodge attack=40 before=65.000000 after=65.000000 delta=+0.000000 roll=1 replay=refused
+MEASURE armored_hit attack=40 before=65.000000 after=30.941689 delta=-34.058311 roll=100 replay=refused
+MEASURE armored_dodge attack=40 before=65.000000 after=71.811662 delta=+6.811662 roll=1 replay=refused
+MEASURE near_max attack=40 before=98.000000 after=100.000000 delta=+2.000000 roll=1 replay=refused
+MEASURE full attack=40 before=100.000000 after=100.000000 delta=+0.000000 roll=1 replay=refused
+MEASURE cross_tier attack=40 before=60.000000 after=65.038589 delta=+5.038589 roll=1 replay=refused
+MEASURE after_tier attack=1 before=65.038589 after=64.187131 delta=-0.851458 roll=100 replay=refused
+MEASURE new_run attack=40 before=65.000000 after=65.000000 delta=+0.000000 roll=1 replay=refused
+PASS ordinary and ranged enemy hits, armor and HP tier sampling, friendly dodge exclusion, seat ownership, capped healing, replay and reset.
+PASS test_duo_roles_offline.lua
+PASS remote ownership, same/different roles, reordered rapid clicks, start while role is in flight, late/duplicate/old packets, timeout retry, departure
+PASS solo readiness and a four-seat party waiting for its final character selection
+PASS default and expanded pools, independent starter cards and hits, native-wrapper revive preserves role and upgraded build
+PASS test_duo_stride_offline.lua
+PASS 120/121cm, first edge T43, +25% through T142, expired T143, locked through T242, continuous contact ignored, next edge T245; pause and departure
+PASS real card/road +25%: 216→270, entering road 266→332.5, road linger expired at 24; slow, ghost, round end remove only their own deltas
+PASS dual owners spent one contact, third owner extended only shared target, no stacking on any seat; old effects and cooldowns cleared
+PASS seat two alone owns: re-enter exactly at T+200 succeeds; production round reset removes owned relic and old cooldowns
+PASS normal WASD command driver on unobstructed lane: 20 ticks measured 200/360 before, 250/450 during; targets 96/96 then 96/135 cm
+PASS test_event_pin_offline.lua
+PASS EV_001 P1 fixed slot 3 across 3->2->1, one spend, old click and latest replay rejected; P2/P3 revisions and balance unchanged.
+PASS same-tick locked imprint rejected; general fallback can be pinned, soft cap releases it, double-empty removes only P1 with one notice and zero grants.
+PASS capped pin refreshed to other legal imprints before common fallback, singleton cannot spend a spare pin, teammates awarded once.
+PASS EV_002 starts without a parent pin; EV_004 all seats empty, no award, no stuck pause or repeated empty notice.
+PASS fallback maintained original third slot and tier through shrink; restored priority pool released the fallback, and the subsequently chosen pinned imprint was awarded exactly once.
+PASS test_expanded_cardinal_offline.lua
+level_2_damage=142.780 level_2_radius_cm=26.880 level_7_burn_first_hit=207.680 repeat_rays=4 automatic_groups_in_200_ticks=14
+PASS production reward queue and combat with simulated SDK objects: base and expanded pools, seat ownership, rank cap, four slots, attunement, first hit, orb isolation, pause, repeat snapshot, ghost, boss entry, departure, reset, and autocast
+PASS test_extra_chest_offline.lua
+PASS seats 1/2: one reservation, one retry, natural retained, one extra at (0,500), actual projectile hit only extra; parent propagated, chains and old receipts rejected, pending cleared
+PASS seats 2/1: one reservation, one retry, natural retained, one extra at (0,500), actual projectile hit only extra; parent propagated, chains and old receipts rejected, pending cleared
+PASS boss: pause withheld extra; later natural spawned beside existing extra, cleanup retired both exactly once, no late damage or awards
+PASS round_ended: pause withheld extra; later natural spawned beside existing extra, cleanup retired both exactly once, no late damage or awards
+PASS test_falling_edges_offline.lua
+PASS inclusive 1300 cm search and 120 cm impact, ID tie, 12 active ticks, fixed ground, arriving target, ally/objective and pause.
+PASS original enemy can disappear; overlapping independent ground strikes retain the cast-time damage, range and owner.
+PASS synchronous settlement during the first impact suppresses remaining targets and clears all warning/impact effects.
+PASS ghost/departure, boss transition and restart cancel every outstanding strike without stray effects or damage.
+PASS natural 0.87/sec schedule at 20 Hz and original demo spell pool.
+PASS test_falling_fire_deadline_offline.lua
+PASS tick 9200 first=inside: 2 distinct 110.55 stars, 2 kills and 2 shards; fire progress 7->8, success, 4 personal rewards
+PASS tick 9200 first=outside: 2 distinct 110.55 stars, 2 kills and 2 shards; fire progress 7->8, success, 4 personal rewards
+PASS tick 9200 first=outside: 2 distinct 110.55 stars, 2 kills and 2 shards; fire progress 6->7, timeout, 0 personal rewards
+PASS test_falling_hunt_offline.lua
+MEASURE P1 imprint=0 target=nearest impact_tick=12 near_loss=201.00 far_loss=0.00
+MEASURE P2 imprint=1 target=high_current_hp impact_tick=12 near_loss=0.00 far_loss=271.35
+MEASURE P3 imprint=0 target=nearest impact_tick=12 near_loss=201.00 far_loss=0.00
+MEASURE P4 imprint=1 target=high_current_hp impact_tick=12 near_loss=0.00 far_loss=271.35
+PASS EV_002 and EV_001 owner awards, duplicate and capped picks, current HP and stable ID ties, range boundary, untargetable enemies, fixed impact point, replacement damage and next cast snapshot
+PASS test_falling_multi_offline.lua
+MEASURE seat=1 stars=1 tick=12 near=201.0000 middle=0.0000 far=0.0000
+MEASURE seat=2 stars=2 tick=12 near=110.5500 middle=110.5500 far=0.0000
+MEASURE seat=3 stars=1 tick=12 near=0.0000 middle=0.0000 far=271.3500
+MEASURE seat=4 stars=2 tick=12 near=0.0000 middle=149.2425 far=149.2425
+MEASURE rank=6 targets=1 stars=7 share=45.942857 total=321.600000 hits=7
+MEASURE rank=6 targets=2 stars=7 share=45.942857 total=321.600000 hits=7
+MEASURE rank=6 targets=7 stars=7 share=45.942857 total=321.600000 hits=7
+PASS independent seats, real event rewards, replay, cap, stable targeting and cycling, ground snapshots, pause, overlapping hits and departure
+PASS synchronous settlement records one hit, cancels all siblings and releases every effect
+PASS both starter paths can choose their own imprint alongside Hunt and Multi-Star after cross-learning and receiving the fire reward
+PASS test_familiar_edges_offline.lua
+PASS expiry at 88 active ticks; four 128-damage strikes; nearest enemy and tie ID, no ally/objective/immune hits; pause preserves actors and timers.
+PASS no-target casting, 25 cm follow step, target entering/leaving the closed 480 cm circle is considered anew each attack.
+PASS simultaneous summons keep distinct visuals, snapshots and holder damage; departure clears only that seat, settlement clears the peer and attack flashes.
+PASS lethal native damage can synchronously end the round, remove the holder, open the boss or restart; no duplicate final attack or retained effect.
+PASS ordinary 0.21/s summoning scheduler at ticks 96 and 191, including an empty arena; demo candidate pool excludes the full-version spell.
+PASS test_familiar_imprint_offline.lua
+MEASURE P1 rank=0 pets=1 first_attack_tick=20 target_loss=128
+MEASURE P2 rank=1 pets=2 first_attack_tick=20 target_loss=256
+MEASURE P3 rank=3 pets=4 first_attack_tick=20 target_loss=512
+MEASURE P4 rank=6 pets=7 first_attack_tick=20 target_loss=896
+PASS P4 overlapped 7+7 summons, each batch expired at its own age 88. P3 departure removed its 8 summons only; per-owner positions and per-cast action counts verified.
+PASS test_field_event_rewards_offline.lua
+PASS ordinary expedition windows, four local progress and compass labels, seal and spore rewards 4+4; each seat earned Familiar ranks 1 then 2, stale and duplicate messages paid zero
+PASS test_field_spell_mix_offline.lua
+PASS one four-slot build: concurrent casts, distinct receipts, pause/resume, four independent hits on one target, expiry and settlement.
+PASS test_final_spells_together_offline.lua
+PASS simultaneous die, tremors and wheel: distinct hit areas and damage receipts, one draw on landing, and cancellation.
+PASS test_fire_rite_offline.lua
+MEASURE deaths by seat at 290/320/300/301 cm: increments 1/0/1/0, 2/8, four normal shards worth 4/6/6/4
+PASS four local progress/direction HUDs and 300 cm rim; final kill at tick 9200 awards exactly once to each seat
+PASS timeout and invalid sites award zero; stale/duplicate deaths ignored; player departure preserves quota; fallback, exit and restart remove all marks
+PASS test_first_move_guide_offline.lua
+PASS local HUD, selection pause, program movement, swallowed/mismatched click, wall, stop, teleport and own WASD displacement
+PASS clicks in both arrival orders, short path, old economic receipt, pending save across camp return and idempotent retry
+PASS cold second expedition, late guide-read recovery during combat, full 500-key economic slot, separate real/test progress keys
+PASS test_flower_sentry_offline.lua
+MEASURE P1 761 cm / P2 behind rock / P3 visible at 760 cm / P4 ghost: HP 100/100/92/100
+PASS retargeted to P2 for 8 damage; moving outside the radius cancelled a pending shot; no chase or blind fire
+PASS four 10-damage hits killed one sentry, 1 shard, shared XP 6, duplicate death/collection rejected
+PASS stage 2 still spawns EN_005; stage 3 substitutes a single EN_012 within ranged capacity; reset cleared live projectile
+PASS test_fork_beam_edges_offline.lua
+PASS rank 0: 1 distinct targets, 104.000000 each, 104.000000 combined
+PASS rank 1: 2 distinct targets, 62.400000 each, 124.800000 combined
+PASS rank 2: 3 distinct targets, 48.533333 each, 145.600000 combined
+PASS rank 3: 4 distinct targets, 41.600000 each, 166.400000 combined
+PASS rank 4: 5 distinct targets, 37.440000 each, 187.200000 combined
+PASS rank 5: 6 distinct targets, 34.666667 each, 208.000000 combined
+PASS rank 6: 7 distinct targets, 32.685714 each, 228.800000 combined
+PASS rank six with 1-2 targets: empty slots stay empty, surviving slot and cadence persist, returning to 750 cm creates a new lock
+PASS taking the imprint during a held lock: no free pulse or clock reset, next due tick applies two equal shares
+PASS fork + seeking + four power ranks: highest current HP and stable tie ID, two HP deltas of 109.2
+PASS overlapping owners: shared target takes 62.4 and 104 independently; pause adds no hit and peer departure preserves both owner locks
+PASS individual lethal hit: one death, no same-tick replacement hit, surviving branch fires on time, vacant branch refills on next pulse
+PASS synchronous finish on first lethal hit: one death, one pulse, zero damage to the other enemy, all locks removed
+PASS test_forkbeam_room_offline.lua
+PASS forked beam normal reward and two-seat comparison: 23 cases, 4 locks, 23 pulse damage receipts. Seal callback simulated.
+PASS test_guard_spells_together_offline.lua
+PASS guard spells on one hero: separate timing, geometry, retargeting, damage receipts, pause and cleanup.
+PASS test_health_potion_offline.lua
+PASS natural death roll 50/1000, WenZhu 55/1000, one drop per life, radius 96.000/96.001 cm, two-seat tie, full-health exclusion, 7 actual heal, CH_012 +24 and no pickup XP, boss clear.
+PASS trio contested real pickup: actual 10, ally heal 5/2, owner max +40 last; no cascading with another dual holder, reentrant retries gone. Full health +0/+40, two bottles +80, nearest-seat win, departed exclusion, role and run reset.
+PASS production combat.resolve spell kill credited to P1, roll 55 eligible; duplicate hit cannot drop twice; round settlement removes ground item once and disables old claims.
+PASS test_health_research_offline.lua
+PASS camp buys 100 coins at rank 1, four owners, interrupted P4 save/retry, P2 replay, previous damage/pull/hunt kept; base HP 100/250/100/250
+PASS normal level-four card adds 100 only for P3/P4; HP and max HP 100/250/200/350
+PASS two genuine 60-tick rescues restore 125/250 and 175/350 HP; quota 2 -> 0
+PASS cold camp reload and next departure 100/250/100/250, P2/P4 wallets 100/0, each health purchase charged once
+PASS test_hexbomb_edges_offline.lua
+PASS stationary launch, movement/turn after release, cast-time stats/imprints, exact radius boundary, ally/objective damage, pause and spent receipt rejection.
+PASS both imprints: original + one bounce + two split children only; all inherit original elements and damage, same target once per explosion, never recursive.
+PASS boundary clamps parent and bounce landing inside arena; empty blasts can finish without targets.
+PASS synchronous lethal-hit callbacks: owner disconnect, ghost, native death, boss, settlement and restart cancel descendants and release effects.
+PASS reset while children are paused; next expedition starts unpaused and IDs restart.
+PASS automatic 0.28 throws per second at ticks 72,143,215,286 even with no target; unchanged demo roster.
+PASS test_lamp_guard_offline.lua
+PASS normal seal reward in four seats, only spell holders eligible, owner and duplicate validation; one guard granted
+MEASURE empty_field_with_allies_and_objective seat=1 armor=0 raw=40 hp_after=60.000000 loss=40.000000
+MEASURE edge_four_seats seat=1 armor=20 raw=40 hp_after=67.283722 loss=32.716278
+MEASURE edge_four_seats seat=2 armor=0 raw=40 hp_after=60.000000 loss=40.000000
+MEASURE edge_four_seats seat=3 armor=0 raw=40 hp_after=60.000000 loss=40.000000
+MEASURE edge_four_seats seat=4 armor=0 raw=40 hp_after=60.000000 loss=40.000000
+MEASURE two_enemies seat=1 armor=20 raw=40 hp_after=67.283722 loss=32.716278
+MEASURE last_enemy_exits seat=1 armor=0 raw=40 hp_after=60.000000 loss=40.000000
+MEASURE expanded_edge seat=1 armor=20 raw=40 hp_after=67.283722 loss=32.716278
+MEASURE holder_moves_out seat=1 armor=0 raw=40 hp_after=60.000000 loss=40.000000
+MEASURE with_16_armor seat=1 armor=36 raw=40 hp_after=72.143471 loss=27.856529
+MEASURE dead_enemy seat=1 armor=16 raw=40 hp_after=65.941689 loss=34.058311
+MEASURE living_boss seat=1 armor=36 raw=40 hp_after=72.143471 loss=27.856529
+MEASURE removed_boss seat=1 armor=16 raw=40 hp_after=65.941689 loss=34.058311
+MEASURE resume_empty seat=1 armor=16 raw=40 hp_after=65.941689 loss=34.058311
+MEASURE revived_with_enemy seat=1 armor=36 raw=40 hp_after=72.143471 loss=27.856529
+MEASURE revived_empty seat=1 armor=16 raw=40 hp_after=65.941689 loss=34.058311
+MEASURE fresh_round seat=1 armor=0 raw=40 hp_after=60.000000 loss=40.000000
+PASS learned field grants lamp guard to a different starter alongside both other eligible spell branches
+PASS test_lampfield_offline.lua
+PASS 20 Hz scheduler: no target, 18 pulses over 200 active ticks; 12, 23, 34 ... 100 ... 200; 14 paused callbacks produce no pulses.
+PASS two owners at the same tick: separate area and hit IDs, 51 each on a shared target (1000 to 898).
+PASS first target ends the round during a pulse: later target receives no damage and area/effects are cleared.
+PASS simulated SP_018 two-seat room: 21 cases, four pulses, four scored enemy hits.
+PASS test_late_slot_paths_offline.lua
+PASS live expansion SP_006 + SP_018 -> fourth slot SP_008 at team level 22, spell rank 4
+PASS live expansion SP_006 + SP_018 -> fourth slot SP_012 at team level 22, spell rank 4
+PASS live expansion SP_006 + SP_018 -> fourth slot SP_010 at team level 23, spell rank 4
+PASS live expansion SP_007 + SP_018 -> fourth slot SP_009 at team level 22, spell rank 4
+PASS live expansion SP_007 + SP_018 -> fourth slot SP_014 at team level 22, spell rank 4
+PASS live expansion SP_007 + SP_018 -> fourth slot SP_015 at team level 23, spell rank 4
+PASS live expansion SP_013 + SP_006 -> fourth slot SP_016 at team level 22, spell rank 4
+PASS live expansion SP_013 + SP_006 -> fourth slot SP_017 at team level 22, spell rank 4
+PASS live expansion SP_013 + SP_006 -> fourth slot SP_019 at team level 23, spell rank 4
+PASS live expansion SP_007 + SP_006 -> fourth slot SP_020 at team level 22, spell rank 4
+PASS live expansion SP_007 + SP_006 -> fourth slot SP_021 at team level 22, spell rank 4
+PASS live expansion SP_007 + SP_006 -> fourth slot SP_022 at team level 23, spell rank 4
+PASS live expansion SP_006 + SP_007 -> fourth slot SP_023 at team level 22, spell rank 4
+PASS live expansion SP_006 + SP_007 -> fourth slot SP_024 at team level 22, spell rank 4
+PASS live expansion SP_006 + SP_007 -> fourth slot SP_025 at team level 23, spell rank 4
+PASS test_launch_access_offline.lua
+PASS ordinary engine 2
+PASS no file read in environment 2
+PASS ordinary engine 0
+PASS no file read in environment 0
+PASS ordinary engine error
+PASS no file read in environment error
+PASS ordinary editor with extra untrusted flags
+PASS ordinary editor presentation, expansion and room identity
+PASS isolated test-save writer
+PASS two-seat build fixture
+PASS four-seat boss seek fixture
+PASS ticket unavailable
+PASS ticket expired
+PASS unreasonable future expiry
+PASS malformed ticket
+PASS wrong seat
+PASS read denied
+PASS could not consume ticket
+PASS Y3 limited filesystem consumes via truncate
+PASS room mismatch
+PASS approved option differs from command
+PASS duplicate conflicting field
+PASS only registered choices survive
+PASS explicit interactive training
+PASS approved maintenance dispatch
+MIFA_ENTRY_END cases=25 failures=0 engine=offline
+PASS test_lethal_event_chain_offline.lua
+REPLAY damage=r1.s4 reason=duplicate target_hp=0 actual_hits=1 death_count=1 drops_after_repeat=1
+REPLAY drop_after_pickup=already_dropped pickups_per_shard=1 total_xp=22
+REPLAY option=UG_006 reward=r1.p1.q1 status=already_submitted build_changes=1 retained_bonus=10
+REPLAY settlement=sync03.r1 status=already_present ack_accepts=1 balance=40 revision=1
+TRACE match=sync03.r1 tick=6 event=CAST_COMMITTED message_id=cast.r1.s4 parent_message_id=- last_kill=- last_choice=-
+TRACE match=sync03.r1 tick=7 event=HIT_RESOLVED message_id=hit.r1.s4 parent_message_id=cast.r1.s4 last_kill=- last_choice=-
+TRACE match=sync03.r1 tick=7 event=DAMAGE_APPLIED message_id=damage.r1.s4 parent_message_id=hit.r1.s4 last_kill=- last_choice=-
+TRACE match=sync03.r1 tick=7 event=UNIT_DIED message_id=death.enemy.13.l1 parent_message_id=damage.r1.s4 last_kill=- last_choice=-
+TRACE match=sync03.r1 tick=7 event=TRAINING_KILL message_id=kill.death.enemy.13.l1 parent_message_id=death.enemy.13.l1 last_kill=- last_choice=-
+TRACE match=sync03.r1 tick=7 event=XP_ORB_DROP message_id=drop.e13.l1 parent_message_id=death.enemy.13.l1 last_kill=- last_choice=-
+TRACE match=sync03.r1 tick=8 event=XP_PICKUP message_id=pickup.e13.l1 parent_message_id=drop.e13.l1 last_kill=- last_choice=-
+TRACE match=sync03.r1 tick=8 event=XP_TEAM message_id=xp.e13.l1 parent_message_id=pickup.e13.l1 last_kill=- last_choice=-
+TRACE match=sync03.r1 tick=8 event=XP_LEVEL message_id=level.2 parent_message_id=xp.e13.l1 last_kill=- last_choice=-
+TRACE match=sync03.r1 tick=8 event=XP_REWARD_QUEUED message_id=reward.p1.q1 parent_message_id=level.2 last_kill=- last_choice=-
+TRACE match=sync03.r1 tick=8 event=CHOICE_APPLIED message_id=choice.p1.q1 parent_message_id=reward.p1.q1 last_kill=- last_choice=-
+TRACE match=sync03.r1 tick=9 event=PARTY_DEFEAT message_id=party.defeat parent_message_id=- last_kill=- last_choice=-
+TRACE match=sync03.r1 tick=9 event=TRAINING_LOCK message_id=settlement.lock parent_message_id=party.defeat last_kill=kill.death.enemy.13.l1 last_choice=-
+TRACE match=sync03.r1 tick=9 event=TRAINING_PAYLOAD message_id=settlement.p1 parent_message_id=settlement.lock last_kill=- last_choice=choice.p1.q1
+TRACE match=sync03.r1 tick=9 event=TRAINING_SAVE_REQUEST message_id=save.p1.a1 parent_message_id=settlement.p1 last_kill=- last_choice=-
+TRACE match=sync03.r1 tick=9 event=ACCOUNT_OPERATION message_id=credit.p1 parent_message_id=save.p1.a1 last_kill=- last_choice=-
+TRACE match=sync03.r1 tick=9 event=TRAINING_SAVE message_id=ack.p1.a1.saved parent_message_id=credit.p1 last_kill=- last_choice=-
+STATE match=sync03.r1 target=13 spell=SP_003 hp_before=10 hp_after=0 hits=1 kills=4 xp_before=18 total_xp=22 level=2 choice=UG_006 applied=1 balance=40 revision=1 head_writes=1
+PASS test_march_mark_edges_offline.lua
+PASS two owners on identical ground: distinct marks, one pulse and 20 damage each; first owner returning adds zero hits.
+PASS automatic casts without targets at ticks 34 and 67: both marks coexist; only the first expires at tick 74.
+PASS clipped placement at wall: standing on the new mark does not fire; leaving then entering fires once.
+PASS cast snapshots: plain mark expires silently; aftershock reaches 85 cm before and 95.2 cm after one size upgrade.
+PASS owner arrives on expiry tick: one full-radius hit, zero additional expiry hits.
+PASS synchronous encounter end: second enemy spared, all marks and effects removed.
+PASS original fire trap remains behind caster: owner ignored; enemy contact and untouched timeout each cause one full blast.
+PASS test_mesh_spells_together_offline.lua
+PASS simultaneous mesh, slam and barrage: independent hits, distant row, pause and settlement cleanup.
+PASS test_move_heartbeat_recovery_offline.lua
+MEASURE held_key timeout_ticks=24 recovered_tick=28 second_timeout=52 second_recovery=56
+PASS movement heartbeat: continuous press, physical release, old packets, second timeout, focus keys, pause, new round, in-flight release and partial chord
+PASS test_new_spell_followup_offline.lua
+PASS normal four-seat learn/hold, peer keeps its offer, duplicate and foreign receipts, disconnect, fresh child timeout and same-tick event
+PASS live expanded rewards at 3/13/20 preserve slot starting levels 1/3/4 through their personal follow-ups; no duplicate awards
+PASS one valid card, empty personal pool retains acquisition, future batch intact, prior-round receipt rejected
+PASS test_nightspores_offline.lua
+PASS 4 seats / 16 spore markers on MP_001; radius 80.00 vs 80.01, shared progress 0->1->5->16, one success at tick 7800
+PASS reserve sites / reduced goal 16->2; ghost and departed seat collect 0; closest living hero wins; timeout once, no reward
+PASS zero reachable sites never grants success; end/exit/boss/restart release all effects; next two-seat round starts 0/8
+PASS test_objective_heal_inputs_offline.lua
+PASS objective history before acquiring a relic: 0, 1, 2; repeated, stale and previous-round events ignored. Departed seat excluded; new run starts at zero.
+PASS test_objective_healing_offline.lua
+MEASURE objectives=0 potion=20.000 shared=10.000 capped=10.000 capped_share=5.000 CH012=24.000 dodge=8.000 critical=0.600 shard=1.000 level=10.000 regen=2.000 full=0.000 full_share=0 max_gain=40
+MEASURE objectives=1 potion=26.000 shared=13.000 capped=10.000 capped_share=5.000 CH012=31.200 dodge=10.400 critical=0.780 shard=1.300 level=13.000 regen=2.600 full=0.000 full_share=0 max_gain=40
+MEASURE objectives=2 potion=32.000 shared=16.000 capped=10.000 capped_share=5.000 CH012=38.400 dodge=12.800 critical=0.960 shard=1.600 level=16.000 regen=3.200 full=0.000 full_share=0 max_gain=40
+PASS 0/1/2 objectives, retroactive grants, all six direct healing sources, CH_012 role base, capped dual-holder shares, full HP +40 max last, duplicate receipt/claim/level/hit and run reset.
+SYNC05_HEAL_RELIC level=2 base=10.000000000 multiplier=1.300000000 requested=13.000000000 restored=4.500000000 overflow=8.500000000 shard_requested=1.300000000 shard_restored=0.250000000 shard_overflow=1.050000000
+PASS test_objective_relic_unlock_offline.lua
+PASS real seal success: two enabled tasks completed in one account receipt, one unlock for P1; duplicate, stale and departed P2 gave no credit.
+PASS RL_015 stayed locked through the original departure. New account session: P1 eligible, P2 locked; replay of the same receipt kept the revision.
+PASS test_orb_miss_feedback_offline.lua
+PASS SP_003: normal hit=10, teammate lethal=10, missed damage/hit sounds=0; target loss+expiry at last point, pause, 12-tick cleanup, expiry split=2 and restart
+PASS test_orbit_edges_offline.lua
+PASS two complete 360-degree turns, swept contact between samples, per-lap unique keys, ally 10%, objectives, inner/outer misses and invulnerability.
+PASS moving target and moving caster cross the capsule within one tick, including movement of the orbit center.
+PASS frozen clock/displacement, cast-time damage/radius snapshot, and independent upgraded cast.
+PASS two holders each hit the same target once per revolution with separate receipts.
+PASS death/contact callbacks that disconnect or kill the owner, ghost, enter boss, settle or restart; no late damage.
+PASS automatic no-target cadence 100/200, and unchanged demo spell pool.
+PASS test_particle_release_offline.lua
+PASS Particle release: real Delete, expiry, absent handle, delayed aliases, handle reuse, GC, perf forwarding and census, rescue age/replace/reset
+PASS test_party_relic_eligibility_offline.lua
+PASS solo: exact eligible pools natural=004/005/014/016, scroll=004/005/014, extra=005/014 after owning 004; no 017 award
+PASS duo: exact natural five, scroll four, extra four minus owned; 017 really awarded by scroll to P1 and by extra chest to P2; ghost retains party eligibility
+PASS 017 really awarded from the natural chest to its owner; leaving after receipt does not revoke ownership
+PASS native leave refreshes a visible 017 offer, keeps two eligible choices and the deadline, rejects old packets; scroll immediately uses the solo pool
+PASS submit racing the disconnect poll rechecks the actual roster and grants nothing
+PASS departure of an already-empty teammate releases the last 017-only claim with no relic and no stuck pause
+PASS 3->2 leaves multiplayer eligibility intact; 2->1 does not disturb an already-legal visible hand
+PASS test_peril_xp_offline.lua
+PASS living holder: 60/40/20 percent HP -> 0/20/40 percent XP at settlement. Three-way tie has one winner; at 20 HP the same shard heals to 21 but still earns +40%. Fractional +0.27% and UG_012 +7% retain every 0.0001 XP across 25 shards.
+PASS departed collector relinquishes an in-flight shard; remaining non-holder collects once without the original owner's bonus.
+PASS a ghost keeps team base XP; new round clears both the relic and the entire fractional XP carry.
+PASS test_periodic_omen_offline.lua
+PASS live natural chest, no retroactive guarantee; personal luck with role/stack retains raw 4->28, effective 0, natural soft cap preserved, negative value remains negative, peer +2
+PASS five personal levels queued on one simulation tick after level 3; cadence frozen per reward. Event does not count. Pin protected, redraw still offers tier 4, banished guarantee replaced when legal, one award despite repeated receipt, peer hand unchanged
+PASS second guarantee at local count 10 survives pinning/redraw on a spell opportunity; count 11 ordinary; new round restores role luck, inventory and prior reward is stale
+PASS all 12 tier-4-capable common IDs banished using production actions; UG_005 supports no tier 4. Count 5 returns only remaining eligible ordinary/spell picks, never an invented tier, next level gets no deferred payout
+PASS exhausted owner after 13 real bans and four max-level spells: due level consumes only its ordinal, no payout, no frozen queue
+PASS scroll_bonus acquired at L2 from chest=parent receipt=r1.p1.q2 origin=scroll_bonus; luck raw/effective 4/4->4/0, count 0->1 at L3, original receipts cannot reset it, leave cleared it
+PASS extra acquired at L4 from chest=child receipt=r1.p1.q5 origin=choice; luck raw/effective 4/4->4/0, count 0->1 at L5, original receipts cannot reset it, leave cleared it
+PASS test_phantom_edges_offline.lua
+PASS all seven penetration budgets, 3 distinct rays, independent ledgers, 24 ordered field targets, gap immunity and sixth-stack cap.
+PASS empty-field casting, pause freezes flight, 720 cm maximum travel and empty cleanup.
+PASS opposite native facing, nearby rear target and explicit target do not steer the fan; turning after launch keeps all original directions.
+PASS launch snapshots, same-position tie ordered by actor ID, 10% allied damage, tangent objective hit, deduplication and surplus penetration rejection.
+PASS two concurrent owners retain independent lifetime, penetration and hit attribution after one seat leaves.
+PASS reentrant source death, ghost, boss entry, round settlement and restart stop remaining contacts and all sibling blades.
+PASS 0.75/s baseline launch cadence and complete-edition spell/imprint eligibility.
+PASS test_pickup_fx_lifetime_offline.lua
+PASS potion marker follows the local camera projection, hides offscreen, reappears on return and disappears after removal.
+PASS pickup FX: live to expired, live to removed, reset, repeated cleanup, missing handle, local labels, audit-off query count
+PASS test_piercing_missile_offline.lua
+PASS historical damage range level 6/7 ownership and four slots; original base pool and level 3/5 cardinal offers.
+PASS straight swept missile: 6 contacts in path-distance/actor-ID order in 2 ticks, once per actor; enemy 140 and ally 14; no homing; full range 900 cm; terrain wins ties.
+PASS separate shots independently applied 140 and 154 HP; level 7 with power rank 1 applied 246.4 and ignited. Four synchronous source/encounter closures stopped the remainder of the segment.
+PASS pause, ghost/rescue, real death, departure, boss entry, settlement, reset and full effect release. Automatic starts in 200 ticks: 46, 91, 137, 182.
+PASS test_piercing_room_offline.lua
+PASS full two-seat scenario control flow on simulated SDK: six level choices per seat, separate HUDs, 13 cases, 2 missiles, 6 ordered damage receipts. Native rendering, buttons, timing and network require Y3.
+PASS test_potion_relic_pools_offline.lua
+PASS solo natural, renewal and extra pools exclude RL_007. RL_008 and RL_009 both obtainable, held item removed from extra.
+PASS two seats: all eight relics individually acquired from natural, scroll and extra pools. Replayed selections award no extra relic.
+PASS test_progression_message_chain_offline.lua
+PROGRESSION_TRACE PASS drops=3 credits=3 crossed_levels=2 seat_choices=3 replay_conflict=1 reentrant_submit=1 round_reset=1
+PASS test_pull_research_offline.lua
+PASS camp pull rank 0 -> 1, each purchase 100 coins; old v1/v2 heads and damage ranks preserved, P2 replay and P4 failed upload/retry pay only once
+PASS four separate 270 cm drops -> 0/1/0/1; radii 240/288/240/288 cm; research + common 8%: preview 20 -> 28%, 307.20 in, 307.21 out
+PASS fresh camp load restores wallet 140/100/0/0, damage and unlocks; next round retains the bought 20% without the prior common card
+PASS test_receipt_archive_offline.lua
+PASS full slot, 19 mixed receipts archived into existing keys: 500 -> 459 keys; 41 keys removed, 53 setter/upload boundaries
+PASS 212 cold recoveries across every write, removal and upload, before/after; exact old results, conflicts, asset head, v1 backup and foreign keys retained
+PASS final leftover of interrupted cleanup below 450 recovered by the next ordinary settlement.
+PASS routine settlement at 415 keys performs zero native reads for foreign keys.
+PASS even one eligible old index can release room for a fresh payout at 500 keys.
+PASS automatic recovery from a full slot, new reward and 12 further expeditions; damaged archive rejected without advancing the durable head.
+PASS test_release_config_offline.lua
+RELEASE_CONFIG combined spells[SP_011].fx — 未登记的 effect_id 资源 ID 905073
+RELEASE_CONFIG combined spells[SP_003].icon — 未登记的 icon_id 资源 ID 101743
+RELEASE_CONFIG combined mifa_build_card_rules.expanded.AU_013.max_rank — 战斗依赖缺少数值
+RELEASE_CONFIG combined mifa_build_card_rules.cardinal_axes[2] — 发射方向需要两个有限数值
+RELEASE_CONFIG combined spell_units.range — 单位必须为 厘米
+RELEASE_CONFIG missing_assets spells[SP_011].fx — 未登记的 effect_id 资源 ID 99999999
+RELEASE_CONFIG missing_assets mifa_build_card_rules.expanded.AU_013.icon — 未登记的 icon_id 资源 ID nil
+RELEASE_CONFIG missing_index dependencies.mifa_resource_catalog — module unavailable: mifa_resource_catalog
+RELEASE_CONFIG controllers spells[SP_006].controller — mifa_cardinal module unavailable: mifa_cardinal
+RELEASE_CONFIG controllers spells[SP_025].controller — mifa_buzzsaw 缺少构造函数 new
+RELEASE_CONFIG repaired same_arena=1 rejected_engine_reads=0 first_valid_read=get_game_init_time_stamp bundled_ids=55 icon_bindings=45 controllers=19
+PASS test_relic_chest_offline.lua
+EN_005: 1 swept projectile hits, opened on tick 1235; lowest contacting seat 2; awards 1
+EN_012: 2 swept projectile hits, destroyed on tick 1300; lowest contacting seat 0; awards 0
+PASS first collision: rock wins tie with chest
+PASS first collision: nearer moving hero absorbs shot before chest
+PASS no valid spawn, retry, 121cm outside, ghost excluded, boss/round cleanup, round-scoped IDs and stale hits
+PASS actual reward dispatcher: concurrent two-seat contact opened one chest, four eligible owners each claimed once, replay rejected; 3600 skipped occupied slot, second box at 6000
+PASS test_relic_chest_pin_offline.lua
+PASS natural + extra: pin slot 3 remains at physical slot 3 with 2 then 1 card; duplicate and free reroll refused, one scroll bonus, independent child with exactly 1 pin left.
+PASS three independent hands: both personal pins survive 3->2 refresh; 2->1 removes only the ineligible pin, leaves its spent balance, rejects old revision, and completes the batch.
+PASS same-frame ownership change and banish of pinned candidate: both release cleanly; no refunded pin, no duplicate charge, no stale grant.
+PASS test_relic_effects_offline.lua
+RL_004 retroactive 10 then 20; RL_005 level 4 then 9; actual 40-point hit at armor 40; RL_014 155/175/195/200, duplicate and ghost guarded; seats and reset isolated
+PASS test_relic_quest_account_offline.lua
+PASS v1 backup, old balance/rank/hunt. Two independent routes both completed, one RL_015 delivered at revision 1. Fresh handle recovered a delivery failure from the durable receipt after rules removal. Reversed/duplicate names, other-route replay, later purchase and historical replay verified.
+PASS two separate arrivals in either order with no clock advance: both task completions persisted, grant counts 1 then 0; replay left revision 2.
+PASS stable quest ID preserved partially completed progress after a name change. Repeated fact did not advance progress, unmatched content version without migration rejected, final fact unlocked RL_012 once.
+PASS P1 unlocked and P2/P3 locked in the same expedition: natural, renewal direct bonus and extra pools respect owner eligibility; P1 selected RL_015, both locked submissions refused.
+PASS transient write queued once, retried during play; another seat leaving received nothing. Mid-run access stayed frozen until departure after reloading the account.
+PASS test_relic_queue_offline.lua
+PASS same tick level,event,relic,attune; own spell follow-up and newly earned attunement counted once, objective deduplicated
+PASS same tick event,level,attune,relic; own spell follow-up and newly earned attunement counted once, objective deduplicated
+PASS same tick relic,level,attune,event; own spell follow-up and newly earned attunement counted once, objective deduplicated
+PASS four chests in stable order: three cards, own/ban filtering, one empty seat, all empty, replay, stale/foreign claims and reentrant notice
+PASS old session closed, fresh round opens same physical ID with fresh inventory and ban list; disconnected seat forfeits its claim
+PASS previous-tick chest before two levels earned on the following tick; same-tick event and chest follow levels 2 and 3, ten unique awards
+PASS terminal tick records earned level before settlement and cancels the unopened upgrade, event and chest
+PASS test_reroll_offline.lua
+PASS historical account plus blank account, rank one costs 250, duplicate purchase, higher price closed, per-seat departure 1/0
+PASS one debit and revision, duplicate redraw, stale and unversioned selection, foreign reward, zero-balance cards and tiers, deadline, normal commit
+PASS new expedition reads saved study, old expedition rejected, fresh per-run counts 1/0
+PASS event and new-spell follow-up keep their reward types, normal choice and per-run allowance
+PASS single legal candidate remains selectable with identical preview and no debit
+PASS test_rescue_power_offline.lua
+PASS completion tick 60: late entrant exactly 240 cm from ghost receives once, disconnected original helper and non-holder in ring receive nothing. Acquiring the relic later cannot replay that receipt.
+PASS 2 seats: interrupted/replayed rescue gives zero, P1 starter spell hits 10/15, 11/19.8 and 12/25.2 at stacks 0/1/2. Reset removes all gains.
+PASS 3 seats: interrupted/replayed rescue gives zero, P1 starter spell hits 10/15, 11/19.8 and 12/25.2 at stacks 0/1/2. Reset removes all gains.
+PASS second holder leaves first rescue before completion, earns just one stack on joint rescue; rescued seat gains zero.
+PASS test_rescue_seal_leave_offline.lua
+PASS rescue_seal_leave order=helper_stays freeze=59/60 resumed_tick=60 revives=1 remaining=1 shield_end=80
+PASS rescue_seal_leave order=ring_empty freeze=59/60 resumed_tick=60 revives=0 remaining=2 shield_end=none
+PASS rescue_seal_leave order=status_rebounds freeze=59/60 resumed_tick=60 revives=0 remaining=2 shield_end=none
+PASS test_returnblade_edges_offline.lua
+PASS full 485 cm outward/return legs, closed sweep boundary, per-leg deduplication, 10% allied hit, objective and forged-receipt rejection.
+PASS returning flight follows the moving native owner on every tick, reaching a point away from launch and striking distinct legs.
+PASS a moving target crossing between ticks is hit; pause keeps age and damage frozen and discards movement during the pause.
+PASS target at exact range, loss after launch, coincident launch/facing fallback and independent concurrent cast snapshots.
+PASS native caster death, departure, ghost, boss entry, settlement and restart interrupt even a reentrant damage sweep.
+PASS 0.53/s automatic scheduling over 200 combat ticks, complete-edition ownership and demo exclusion.
+PASS test_reward_pool_reroll_offline.lua
+PASS task imprints and common fallback: duplicate redraw requests preserved the original hand even after same-tick loss of eligibility; the control tick released the pin and refreshed only its owner.
+PASS natural chest, automatic scroll grant and extra chest: no redraw, one bonus, independent child reward and both copies of the request rejected.
+PASS ordinary level: slot 3 UG_008 (tier 2) survived shrink and redraw; UG_006 filtered, personal count 1->0 exactly once, old and unfunded requests kept both hands.
+PASS pre-tick new-spell acquisition invalidated the old fixed category; the pending banish only refreshed the hand and spent no allowance.
+PASS learned-spell follow-up and attunement: fixed sets remained selectable after repeated redraw attempts, and only the ordinary level logged a paid redraw.
+PASS test_risk_stride_offline.lua
+PASS fractional maximum HP thresholds including exact boundaries, card preview, one/two seats through ordinary chest, scroll bonus and physical extra chest
+MEASURE melee 100/60/40/20 HP: 200/214/228/242 speed; normal regeneration clears the tiers in reverse on the same tick; peer remains 200
+PASS duplicate hit, duplicate reward, max HP, ghost, death, revival, settlement and new round
+MEASURE HP=60 road=250 risk=1.07 still=1.30 armor=30 duo=1.25 actual=402.085938 partner=312.500
+MEASURE HP=40 road=250 risk=1.14 still=1.30 armor=60 duo=1.25 actual=393.656250 partner=312.500
+MEASURE HP=20 road=250 risk=1.21 still=1.30 armor=90 duo=1.25 actual=380.960938 partner=312.500
+MEASURE HP=100 road=250 risk=1.00 still=1.30 armor=0 duo=1.25 actual=406.250000 partner=312.500
+PASS road speed, all still stacks, backwater armor, armor penalty and duo speed recalculate once per source; active duo follows same-tick health writes including recovery from zero movement at 440 armor
+PASS test_road_role_offline.lua
+MEASURE one_second_displacement_cm=250/264/200/200
+MEASURE one_second_displacement_cm=200/200/250/264
+PASS four local HUDs, 20-tick linger, reentry without stacking, inactive unit, round reset and independent slow
+PASS test_rockyroad_edges_offline.lua
+PASS idle source never lays a footprint or damages enemies; the empty instance expires.
+PASS true L-turn, inclusive 55 cm edge, outside/gap miss, returning across the same segment hits once per pulse; pause, lingering and expiry.
+PASS no line after a discontinuous reposition; hit pulses use current live enemy coordinates.
+PASS synchronous lethal hit can remove the owner, open the boss, finish or reset mid-pulse; later targets and duplicate receipts are skipped.
+PASS independent ranks and ownership; natural 0.32/s starts at 63 and 125 even in an empty arena; excluded from demo.
+PASS test_role_traits_offline.lua
+DRAW P1 luck=2 rolls=700/674/999 tiers=2/1/4
+DRAW P2 luck=0 rolls=700/674/999 tiers=1/1/3
+DRAW P3 luck=4 rolls=700/674/999 tiers=2/2/4
+DRAW P4 luck=0 rolls=700/674/999 tiers=1/1/3
+HIT P1 roll=7 lost=20
+HIT P2 roll=7 lost=0
+HIT P2 roll=8 lost=20
+HIT P3 roll=7 lost=20
+HIT P4 roll=11 lost=0
+HIT P4 roll=12 lost=20
+HIT P4 roll=11 lost=0
+HIT P3 roll=7 lost=0
+HIT P4 roll=7 lost=20
+PASS role traits, common-card previews and offer caps, same-role isolation, dodge receipts, revive, swapped roles and legacy card totals
+PASS test_saved_luck_offline.lua
+PASS full release catalog: solo and pair owners receive RL_006 exactly once by natural box, renewal bonus or extra box; acquisition starts at zero
+PASS pre-acquisition level, chest, event and spell follow-up grant zero; ordinary new-spell parent grants once; new live offer carries owner luck 3 and peer luck 2; replay while waiting and after close does not grant
+PASS debit with 1 charge left, stale/repeated requests, next unrerolled pinned reward, automatic timeout and cap; under RL_020 stored 3->10, raw 5->12, effective 0 on live card rolls; peer unaffected
+PASS final reroll, zero-charge fresh level, failed action, old-round receipt rejection, and round cleanup
+PASS fresh zero-charge level earns 0; unchanged single-candidate redraw consumes nothing and its following direct pick earns 1; departing seat loses saved luck
+PASS test_scepter_edges_offline.lua
+PASS inclusive capsule and end caps, allied and objective native damage, immunity, pause and 30 pulses through 200 ticks.
+PASS diagonal 600-cm half damage, cast-time radius/power/elements, one endpoint removed, no further beam damage and paused restart.
+PASS continuous attenuation to 25% floor, direction reversal at the boundary for an idle holder.
+PASS independent simultaneous holders, prelink removal, surviving peer and owner cleanup.
+PASS synchronous death, leave, ghost, boss, settle, reset and endpoint removal interrupt the current pulse immediately.
+PASS ordinary no-target scheduler emits every 12.5 seconds and automatically puts down both endpoints; demo pool unchanged.
+PASS test_scroll_rewards_offline.lua
+PASS all four relics appear in exactly three of the four possible opening samples; no duplicates, two seats, stable queued/displayed offers
+PASS each of three hidden legal bonuses can be drawn, both owners independently credited once, replays consume no RNG, one physical extra per parent, no nested renewal
+PASS held and banned bonuses completely exhaust both seats; zero random grants yet one extra, two skip notices, no frozen queue; old receipt and parent rejected after restart
+PASS a sole eligible bonus, synchronous reentry and opening callback, departed peer excluded, one personal award plus one bonus
+PASS extra chest excludes the scroll even for its non-owner; one seat empty, other seat takes its own eligible relic and play resumes
+PASS test_scythe_edges_offline.lua
+PASS 250-cm orbit, 45-cm contact disk, both radial boundaries, grazing between ticks, ally, objective, immunity and three complete turns in 60 ticks.
+PASS continuous movement and contact, one hit every ten effective ticks against the same target; closed receipts cannot be replayed.
+PASS target and holder can cross the swept arc between sampled positions; displacement during pause never creates a phantom hit.
+PASS overlapping casts retain independent rank/size/element snapshots, owner cleanup and paused restart.
+PASS synchronous death, ghost, seat departure, boss, settlement and restart stop the current sweep and release the blade.
+PASS natural 0.2/s scheduling on an empty field, correct lifetime and unchanged demo spell pool.
+PASS test_seal_leave_offline.lua
+PASS seal_leave order=pending_last seal=1,0,1,1 next_level=1,0,1,1 freeze_clock=1 resume_tick=10->11 resumed_hit_hp=90
+PASS seal_leave order=selected_first seal=1,1,1,1 next_level=1,0,1,1 freeze_clock=1 resume_tick=10->11 resumed_hit_hp=90
+PASS seal_leave order=poll_first seal=1,0,1,1 next_level=1,0,1,1 freeze_clock=2 resume_tick=10->11 resumed_hit_hp=90
+PASS seal_leave order=queued_attunement seal=1,0,1,1 next_level=1,0,1,1 freeze_clock=1 resume_tick=10->11 resumed_hit_hp=90
+PASS seal_leave order=poll_last seal=1,0,1,1 next_level=1,0,1,1 freeze_clock=2 resume_tick=10->11 resumed_hit_hp=90
+PASS test_seal_release_offline.lua
+slot 1: blocked, retried, one EN_001 at (-1350, 660); one orb worth 4
+slot 2: blocked, retried, one EN_001 at (1000, 660); one orb worth 4
+slot 3: blocked, retried, one EN_001 at (1350, 660); one orb worth 4
+PASS seat=1 receipt=offline-seal.r1.EV_002 status=submitted tasks=2/2 granted=RL_015 revision=1
+PASS seat=2 receipt=offline-seal.r1.EV_002 status=submitted tasks=2/2 granted=RL_015 revision=1
+PASS clearing an unfinished seal before the final hit made zero account submissions
+reset clears blocked release; no late enemy or reward
+PASS test_seeking_beam_edges_offline.lua
+PASS owner and spell isolation, one-rank cap; bare 104 vs 140.4, four power ranks 145.6 vs 182 and spell level two 160.16 vs 200.2.
+PASS current absolute health beats maximum, percentage and distance; an equal-health tie at 750 cm goes to the lower stable ID. Dead, invulnerable, friendly, objective and outside units are excluded.
+PASS an existing lock survives falling below another target in health; moving out forfeits the old lock and the next acquisition ranks again.
+PASS acquiring the imprint during a paused lock preserves the target, upgrades the next pulse, and applies the new priority on the next lock.
+PASS test_seeking_orbs_damage_offline.lua
+PASS four seal rewards: locked account, unlocked nonholder, unlocked teammate choosing another imprint, and one genuine hunter
+PASS HP loss by seat 13.50 / 10 / 10 / 51; equal current HP chooses stable spawn ID; nearest targeting preserved for both teammates
+PASS strong spell +10% and orb hunt +35% give 14.50, two children deal 7.25 each, other spell with strong spell alone deals 22
+PASS test_seeking_room_offline.lua
+PASS SP_001/AU_003 paired normal reward, held lock, live boundary and per-owner damage: 23 cases, 3 lock and 12 damage receipts. Seal reward callback simulated.
+PASS test_settlement_retry_offline.lua
+PASS four-seat loss, P3 head write failed: balances=40/40/0/40, other seats each committed once
+PASS P2 took over after saved P1 left; return blocked until P3 retry, ACK attempts=1/1/2/1
+PASS delayed and duplicate ACKs and settlement replay, camp reload: balances=40/40/40/40 revisions=1/1/1/1
+PASS result-page acknowledgement: late owner success cleared only its timeout, wrong sender/match/attempt, failure, duplicate and success after a real write failure left other receipts intact.
+PASS manual retry superseded attempt 1 immediately; P3 late success during saving and P4 late already_present after the second timeout allowed return without another credit. Three reopened profiles held 120 coins at revision 3.
+PASS test_shard_curve_offline.lua
+shard=1 step=1 relative_x=15.556 relative_y=-16.004 gap_to_chord_y=-16.004 step_cm=22.318
+shard=1 step=2 relative_x=54.444 relative_y=-35.848 gap_to_chord_y=-35.848 step_cm=43.659
+shard=1 step=3 relative_x=105.000 relative_y=-31.500 gap_to_chord_y=-31.500 step_cm=50.742
+shard=1 step=4 relative_x=155.556 relative_y=-12.547 gap_to_chord_y=-12.547 step_cm=53.992
+shard=1 step=5 relative_x=194.444 relative_y=-1.280 gap_to_chord_y=-1.280 step_cm=40.488
+shard=1 step=6 relative_x=210.000 relative_y=0.000 gap_to_chord_y=0.000 step_cm=15.608
+shard=2 step=1 relative_x=15.556 relative_y=16.448 gap_to_chord_y=16.004 step_cm=22.639
+shard=2 step=2 relative_x=54.444 relative_y=38.959 gap_to_chord_y=35.848 step_cm=44.934
+shard=2 step=3 relative_x=105.000 relative_y=40.500 gap_to_chord_y=31.500 step_cm=50.579
+shard=2 step=4 relative_x=155.556 relative_y=30.325 gap_to_chord_y=12.547 step_cm=51.569
+shard=2 step=5 relative_x=194.444 relative_y=29.058 gap_to_chord_y=1.280 step_cm=38.910
+shard=2 step=6 relative_x=210.000 relative_y=36.000 gap_to_chord_y=0.000 step_cm=17.034
+PASS two curved six-step pickups, moving target, eased start and arrival, one team credit per drop
+PASS test_shard_heal_offline.lua
+PASS six-item solo reference: natural/scroll/extra pools include RL_018 when eligible; real scroll awards it once
+PASS six-item dual-seat reference: P1 natural, P2 personal extra after own scroll; no duplicate or recursive scroll
+PASS actual enemy death->XP shard->automatic attraction->arrival; 4/6/6 shared XP once, 2 contenders, killer/collector split, roll 15 heals 1, roll 16 misses; reentrant/repeated pickup rejected
+PASS roll 1 and native cap 99.75->100; full hits/misses restore 0; dead ghost keeps XP but no roll; old shard cleared, relic cleared, fresh pickup cannot heal
+PASS simultaneous two-holder pickups resolve by shard creation order, one draw per orb and two team credits; feedback only for actual health restored
+PASS test_shock_stride_offline.lua
+PASS enemy HP loss, duplicate, dodge, invulnerability, non-holder, paused ticks, 39/40/139/140 effective ticks, card speed and risk-stride stacking, lethal damage and reset.
+PASS ordinary friendly spell deals actual damage without granting the enemy-hit sprint.
+PASS accepted damage rounded to zero does not trigger. A hostile projectile triggers once and consumes its hit ticket.
+PASS test_signature_orbs_offline.lua
+PASS four seats both owning the orb: Wen hits 40 / 40.01 / 50 cm and misses 50.01; He hits 40 and misses 40.01 / 50 / 50.01
+PASS shared level 2 previews 50 -> 54.8 for both Wen and 296.59 -> 323.35 for both He; only seat 1 selects size; real orb radii 54.8 / 40 / 50 / 40 and mark radii 190.4 / 170 / 170 / 170
+PASS split children take 75% of their owner’s actual radius: 41.1 / 30 / 37.5 / 30 cm; real contact damage 5 with matching projectile and impact FX scale
+PASS seat 1 switching from Wen to He and relearning the orb resets to 40 cm, then grows to 44.8 with a fresh +12%; seat 3 retains 50 cm
+PASS test_signature_solar_offline.lua
+MEASURE four_sun P1 CH_002 radius=296.59 outer=297.59 pulse_loss=51/0 ranged_loss=32.716278/40.000000
+MEASURE four_sun P2 CH_002 radius=296.59 outer=297.59 pulse_loss=51/0 ranged_loss=40.000000/40.000000
+MEASURE four_sun P3 CH_002 radius=323.35 outer=324.35 pulse_loss=51/0 ranged_loss=32.716278/40.000000
+MEASURE four_sun P4 CH_002 radius=296.59 outer=297.59 pulse_loss=51/0 ranged_loss=40.000000/40.000000
+MEASURE mixed_learning P1 CH_002 radius=323.35 outer=324.35 pulse_loss=51/0 ranged_loss=32.716278/40.000000
+MEASURE mixed_learning P2 CH_001 radius=249.76 outer=250.76 pulse_loss=51/0 ranged_loss=32.716278/40.000000
+MEASURE mixed_learning P3 CH_002 radius=296.59 outer=297.59 pulse_loss=51/0 ranged_loss=32.716278/40.000000
+MEASURE mixed_learning P4 CH_001 radius=223.00 outer=224.00 pulse_loss=51/0 ranged_loss=32.716278/40.000000
+MEASURE revived P1 CH_002 radius=323.35 outer=324.35 pulse_loss=51/0 ranged_loss=32.716278/40.000000
+MEASURE ally_left P2 CH_001 radius=249.76 outer=250.76 pulse_loss=51/0 ranged_loss=32.716278/40.000000
+MEASURE new_round P1 CH_002 radius=296.59 outer=297.59 pulse_loss=51/0 ranged_loss=40.000000/40.000000
+PASS four equal and mixed roles, mutual learning, card previews, actual pulse and armor at the edge and 1 cm outside, rescue, departure and fresh round
+PASS test_slam_edges_offline.lua
+PASS acquisition at 650 cm, no empty cast, vanishing target leaves the original fixed center and four-tick retirement.
+PASS curved timing excluded: both straight wall sweeps, exact transverse/longitudinal limits, 0.01 cm misses and a single hit at the seam.
+PASS crossing two moving walls between outside observations, length-axis rejection, pause/resume and one receipt per pair.
+PASS rotated ownership axis, concurrent independent level/size snapshots, native allied 10 percent damage and hittable objectives.
+PASS simultaneous seat ownership and departure clean only the departing owner.
+PASS reentrant native death, ghost, boss switch, settlement and restart prevent later contacts from the same sweep.
+PASS 0.35/s automatic scheduling over 200 effective ticks and complete-edition eligibility.
+PASS test_spell_attributes_offline.lua
+PASS 25 spell models, 68 eligible cards and 7 two-card pools; frozen values, ranks, forged tier, cooldown, remote seat and other spells isolated
+PASS live missile snapshots 140 / 154 damage, existing projectile not rewritten, range 900 -> 990 cm hits the outside target
+PASS base expedition trap: only the enlarged cast hits an enemy at 185 cm
+PASS familiar lifetime 88 -> 101 ticks and four -> five real attacks
+PASS real orb scheduler: ten versus eleven casts in 200 battle ticks with no generic cast-speed cards
+PASS test_spell_slot_milestones_offline.lua
+PASS ordinary/batched: independent slots 2/3/4, rewards 12/13 and 19/20, live stats, duplicates, level-20 event, delayed third=false, 5 follow-ups
+PASS ordinary/batched: independent slots 2/3/4, rewards 12/13 and 19/20, live stats, duplicates, level-20 event, delayed third=true, 5 follow-ups
+PASS expanded/tuned: independent slots 2/3/4, rewards 12/13 and 19/20, live stats, duplicates, level-20 event, delayed third=false, 6 follow-ups
+PASS expanded/tuned: independent slots 2/3/4, rewards 12/13 and 19/20, live stats, duplicates, level-20 event, delayed third=true, 5 follow-ups
+PASS direct spell grants remain rank one; owned spells remain upgradable at capacity and below the new gates
+PASS stale acquisition refreshes its visible offer, preserving slot, spell level and reward
+PASS test_spore_level_overlap_offline.lua
+PASS four seats tick 6016: P1 spore 16/16, P2 flying orb 4 XP (20 to 24, level 2 with 2 left); level then nightspores, 8 unique rewards and 8 builds applied, no intermediate battle tick; early/duplicate requests paid zero
+PASS test_stationary_blades_offline.lua
+MEASURE P1 rank=0 moving=false loss=128
+MEASURE P1 rank=1 moving=false loss=160
+MEASURE P2 rank=0 moving=false loss=128
+MEASURE P3 rank=0 moving=false loss=128
+MEASURE P4 rank=0 moving=false loss=128
+PASS one seal selection, three independent teammates, no hits while paused, moving on the second lap restores 128
+MEASURE P1 rank=1 moving=true loss=128
+MEASURE P1 rank=2 moving=false loss=192
+MEASURE P1 rank=3 moving=false loss=224
+MEASURE P1 rank=4 moving=false loss=256
+MEASURE P1 rank=4 moving=true loss=128
+MEASURE P2 rank=0 moving=false loss=128
+MEASURE P3 rank=0 moving=false loss=128
+MEASURE P4 rank=0 moving=false loss=128
+PASS stops restore stationary damage, levels 1/2/3/4 hit for 160/192/224/256; cap, other spell, and all three allies isolated
+PASS test_stepmark_room_offline.lua
+PASS simulated two-seat Step Mark progression and contact: 25 cases, four marks, three blasts, five enemy HP receipts. Seal reward entry is simulated here.
+PASS test_still_cast_offline.lua
+PASS natural, scroll-bonus and physical-extra rewards each granted RL_002 once in one- and two-seat games; short preview and first stationary tick verified
+MEASURE orb credit 700 before acquisition, 1180 after 4 standing ticks, 1580 after 4 moving ticks, 1580 after 31 paused ticks, 1940 after 3 resumed ticks, next tick one cast with 60 retained
+PASS held against a wall with movement order, displacement without order, 0.001 cm coordinate boundary, duplicate chest submission and partner isolation
+PASS all 25 spell models: +6% common, +10% spell-specific and +20% stationarity add to 136%; teammate 100% and walk restores 116%
+MEASURE 1000 battle ticks, SP_003 CAST_COMMITTED: stationary holder 60, unowned peer 50
+MEASURE 1000 battle ticks, SP_007 AREA_CAST: stationary holder 36, unowned peer 30
+MEASURE 1000 battle ticks, SP_001 BEAM_PULSE: stationary holder 114, unowned peer 95
+PASS settlement revokes active rate; new expedition clears the holder and cast credit
+PASS test_still_stride_offline.lua
+PASS both solo and two-person ordinary/scroll-bonus/extra chest paths actually grant one owner. No credit before acquisition, replay during tick 19 does not reset the first stack at tick 20
+PASS held input against a wall reaches 5 at 100 ticks and cannot bank ready stacks; short moves and short stops retain movement debt, interrupt partial standing, and never accumulate negative stacks
+PASS 0.001cm quantized coordinate boundary, frozen motion while paused, continued consumption without charging paused distance, actual death and revive, ghost, disconnect, fresh round
+PASS choice pause preserves a partial stand timer, encounter teleport keeps both counters, settlement immediately removes the live three-stack bonus
+PASS production WASD 20-tick lane: zero-stack ground baseline=216, road=266, five stacks x1.30, 16 armor x0.96, partner x1.25 gives 414.960 cm; after 20 sampled moves: 395.808, removal restores 319.200/332.500/266/216 without stealing layers
+PASS test_swipe_edges_offline.lua
+PASS closed start/end angular rays, exact 200 cm radius, 0.01 cm outside, coincident origin, tiny nonzero radii, rear exclusion and ten-tick termination.
+PASS grip follows translating owner, initial facing survives a 180-degree turn, moving target crosses the thin rotating edge between ticks and is struck once.
+PASS pause freezes age and pending hits; resumed sweep discards all movement performed during the pause.
+PASS concurrent cast snapshots, 12 percent size growth of width and reach, independent same-target receipts, 10 percent allied damage and objective hits.
+PASS opposite-facing independent owners and departure cleanup.
+PASS reentrant native death, ghost, boss entry, settlement and restart stop further hits and record the completed native contact.
+PASS 0.75/s empty-field automatic cadence and complete-edition eligibility.
+PASS test_sync04_chain_offline.lua
+SYNC04_CHAIN hit spell=SP_004 tick=5 key=r1.w1.t11 target=11 before=1000.00 after=835.00
+SYNC04_CHAIN hit spell=SP_004 tick=7 key=r1.w1.t12 target=12 before=1000.00 after=835.00
+SYNC04_CHAIN hit spell=SP_004 tick=12 key=r1.w1.t13 target=13 before=1000.00 after=835.00
+SYNC04_CHAIN wings locks=10,11,12,13 hits=3 end=target_cap
+SYNC04_CHAIN wings_leave last_hit=10 end=left spared_hp=1000.00
+SYNC04_CHAIN wings_same_tick retry=1 hitkeys=r1.w1.t10,r1.w2.t11,r1.w1.t11 hp=670.00 ends=no_target,no_target
+SYNC04_CHAIN hit spell=SP_009 tick=12 key=r1.hx1.n1.t11 target=11 before=1000.00 after=851.00
+SYNC04_CHAIN hit spell=SP_009 tick=12 key=r1.hx1.n1.t12 target=12 before=1000.00 after=851.00
+SYNC04_CHAIN hit spell=SP_009 tick=20 key=r1.hx1.n2.t11 target=11 before=851.00 after=739.25
+SYNC04_CHAIN hit spell=SP_009 tick=20 key=r1.hx1.n2.t12 target=12 before=851.00 after=739.25
+SYNC04_CHAIN hit spell=SP_009 tick=20 key=r1.hx1.n3.t13 target=13 before=1000.00 after=925.50
+SYNC04_CHAIN hit spell=SP_009 tick=20 key=r1.hx1.n4.t14 target=14 before=1000.00 after=925.50
+SYNC04_CHAIN bomb impacts=4 nodes=4 hits=6 same_tick_retry=1 end=completed
+SYNC04_CHAIN bomb_leave last_node=2 end=left spared_hp=1000.00
+SYNC04_CHAIN hit spell=SP_003 tick=5 key=r1.s1 target=10 before=1000.00 after=990.00
+SYNC04_CHAIN hit spell=SP_003 tick=11 key=r1.s2 target=11 before=1000.00 after=995.00
+SYNC04_CHAIN hit spell=SP_003 tick=11 key=r1.s3 target=12 before=1000.00 after=995.00
+SYNC04_CHAIN orb_leave parent=1 children=2,3 generation=1 pending=0
+SYNC04_CHAIN PASS
+PASS test_sync04_ground_offline.lua
+GROUND SP_007 replay_at_death=area first_tick_pulses=1 total_pulses=1 rear_hp=9980
+GROUND SP_007 replay_at_death=combat first_tick_pulses=1 total_pulses=1 rear_hp=9980
+GROUND SP_013 replay_at_death=area first_tick_pulses=1 total_pulses=3 rear_hp=9970
+GROUND SP_013 replay_at_death=combat first_tick_pulses=1 total_pulses=3 rear_hp=9970
+CLOCK tick1_x=60 retry_x=60 tick2_x=120
+GROUND SP_013 lock=10 anchor=-550,0 hits=2,0 duplicate_hp=9990 end=left
+GROUND SP_007 callback=left targets=10,11 hp=0,10000 damage_records=1 end_hits=1
+GROUND SP_007 callback=round_ended targets=10,11 hp=0,10000 damage_records=1 end_hits=1
+GROUND SP_013 callback=left targets=10,11 hp=0,10000 damage_records=1 end_hits=1
+GROUND SP_013 callback=round_ended targets=10,11 hp=0,10000 damage_records=1 end_hits=1
+PASS test_sync04_matrix_offline.lua
+SYNC04_MATRIX spell=SP_001 scenario=equal point=180,0 A=10 B=11 lock=10 cast_hits=1 hits=A hp=9896,10000 end=round_ended replays=1 keys=r1.b1.p1@0
+SYNC04_MATRIX spell=SP_001 scenario=first_dead point=180,0 A=10 B=11 lock=10 cast_hits=1 hits=A hp=0,10000 end=target_dead replays=1 keys=r1.b1.p1@0
+SYNC04_MATRIX spell=SP_001 scenario=owner_left point=180,0 A=10 B=11 lock=10 cast_hits=1 hits=A hp=9896,10000 end=left replays=1 keys=r1.b1.p1@0
+SYNC04_MATRIX spell=SP_002 scenario=equal point=120,0 A=10 B=11 lock=- cast_hits=2 hits=ABAB hp=9744,9744 end=completed replays=4 keys=r1.o1.l1.t10@0,r1.o1.l1.t11@0,r1.o1.l2.t10@21,r1.o1.l2.t11@21
+SYNC04_MATRIX spell=SP_002 scenario=first_dead point=120,0 A=10 B=11 lock=- cast_hits=2 hits=ABB hp=0,9744 end=completed replays=3 keys=r1.o1.l1.t10@0,r1.o1.l1.t11@0,r1.o1.l2.t11@21
+SYNC04_MATRIX spell=SP_002 scenario=owner_left point=120,0 A=10 B=11 lock=- cast_hits=2 hits=AB hp=9872,9872 end=left replays=2 keys=r1.o1.l1.t10@0,r1.o1.l1.t11@0
+SYNC04_MATRIX spell=SP_003 scenario=equal point=240,0 A=10 B=11 lock=10 cast_hits=0 hits=A hp=9990,10000 end=hit replays=1 keys=r1.s1@4
+SYNC04_MATRIX spell=SP_003 scenario=first_dead point=240,0 A=10 B=11 lock=10 cast_hits=0 hits=- hp=0,10000 end=target_dead replays=0 keys=-
+SYNC04_MATRIX spell=SP_003 scenario=owner_left point=240,0 A=10 B=11 lock=10 cast_hits=0 hits=A hp=9990,10000 end=hit replays=1 keys=r1.s1@4
+SYNC04_MATRIX spell=SP_004 scenario=equal point=240,0 A=10 B=11 lock=10 cast_hits=0 hits=AB hp=9835,9835 end=no_target replays=2 keys=r1.w1.t10@4,r1.w1.t11@5
+SYNC04_MATRIX spell=SP_004 scenario=first_dead point=240,0 A=10 B=11 lock=10 cast_hits=0 hits=B hp=0,9835 end=no_target replays=1 keys=r1.w1.t11@4
+SYNC04_MATRIX spell=SP_004 scenario=owner_left point=240,0 A=10 B=11 lock=10 cast_hits=0 hits=- hp=10000,10000 end=left replays=0 keys=-
+SYNC04_MATRIX spell=SP_005 scenario=equal point=160,0 A=10 B=11 lock=- cast_hits=0 hits=AB hp=9980,9980 end=owner_contact replays=2 keys=r1.a1.p1.t10@1,r1.a1.p1.t11@1
+SYNC04_MATRIX spell=SP_005 scenario=first_dead point=160,0 A=10 B=11 lock=- cast_hits=0 hits=B hp=0,9980 end=owner_contact replays=1 keys=r1.a1.p1.t11@1
+SYNC04_MATRIX spell=SP_005 scenario=owner_left point=160,0 A=10 B=11 lock=- cast_hits=0 hits=- hp=10000,10000 end=left replays=0 keys=-
+SYNC04_MATRIX spell=SP_006 scenario=equal point=240,0 A=10 B=11 lock=- cast_hits=0 hits=A hp=9882,10000 end=hit,range,range,range replays=1 keys=r1.s1@6
+SYNC04_MATRIX spell=SP_006 scenario=first_dead point=240,0 A=10 B=11 lock=- cast_hits=0 hits=B hp=0,9882 end=hit,range,range,range replays=1 keys=r1.s1@6
+SYNC04_MATRIX spell=SP_006 scenario=owner_left point=240,0 A=10 B=11 lock=- cast_hits=0 hits=A hp=9882,10000 end=hit,range,range,range replays=1 keys=r1.s1@6
+SYNC04_MATRIX spell=SP_007 scenario=equal point=-160,0 A=10 B=11 lock=- cast_hits=0 hits=AB hp=9980,9980 end=contact replays=2 keys=r1.a1.p1.t10@1,r1.a1.p1.t11@1
+SYNC04_MATRIX spell=SP_007 scenario=first_dead point=-160,0 A=10 B=11 lock=- cast_hits=0 hits=B hp=0,9980 end=contact replays=1 keys=r1.a1.p1.t11@1
+SYNC04_MATRIX spell=SP_007 scenario=owner_left point=-160,0 A=10 B=11 lock=- cast_hits=0 hits=- hp=10000,10000 end=left replays=0 keys=-
+SYNC04_MATRIX spell=SP_008 scenario=equal point=240,0 A=10 B=11 lock=10 cast_hits=0 hits=AB hp=9799,9799 end=landed replays=2 keys=r1.f1.t10@12,r1.f1.t11@12
+SYNC04_MATRIX spell=SP_008 scenario=first_dead point=240,0 A=10 B=11 lock=10 cast_hits=0 hits=B hp=0,9799 end=landed replays=1 keys=r1.f1.t11@12
+SYNC04_MATRIX spell=SP_008 scenario=owner_left point=240,0 A=10 B=11 lock=10 cast_hits=0 hits=- hp=10000,10000 end=left replays=0 keys=-
+SYNC04_MATRIX spell=SP_009 scenario=equal point=-360,0 A=10 B=11 lock=- cast_hits=0 hits=AB hp=9851,9851 end=completed replays=2 keys=r1.hx1.n1.t10@12,r1.hx1.n1.t11@12
+SYNC04_MATRIX spell=SP_009 scenario=first_dead point=-360,0 A=10 B=11 lock=- cast_hits=0 hits=B hp=0,9851 end=completed replays=1 keys=r1.hx1.n1.t11@12
+SYNC04_MATRIX spell=SP_009 scenario=owner_left point=-360,0 A=10 B=11 lock=- cast_hits=0 hits=- hp=10000,10000 end=left replays=0 keys=-
+SYNC04_MATRIX spell=SP_010 scenario=equal point=160,0 A=10 B=11 lock=- cast_hits=0 hits=AAAA hp=9488,10000 end=expired replays=4 keys=r1.pet1.a20.t10@20,r1.pet1.a40.t10@40,r1.pet1.a60.t10@60,r1.pet1.a80.t10@80
+SYNC04_MATRIX spell=SP_010 scenario=first_dead point=160,0 A=10 B=11 lock=- cast_hits=0 hits=BBBB hp=0,9488 end=expired replays=4 keys=r1.pet1.a20.t11@20,r1.pet1.a40.t11@40,r1.pet1.a60.t11@60,r1.pet1.a80.t11@80
+SYNC04_MATRIX spell=SP_010 scenario=owner_left point=160,0 A=10 B=11 lock=- cast_hits=0 hits=- hp=10000,10000 end=left replays=0 keys=-
+SYNC04_MATRIX spell=SP_011 scenario=equal point=240,0 A=10 B=11 lock=10 cast_hits=0 hits=AB hp=9860,9860 end=range replays=2 keys=r1.s1.t10@4,r1.s1.t11@4
+SYNC04_MATRIX spell=SP_011 scenario=first_dead point=240,0 A=10 B=11 lock=10 cast_hits=0 hits=B hp=0,9860 end=range replays=1 keys=r1.s1.t11@4
+SYNC04_MATRIX spell=SP_011 scenario=owner_left point=240,0 A=10 B=11 lock=10 cast_hits=0 hits=- hp=10000,10000 end=left replays=0 keys=-
+SYNC04_MATRIX spell=SP_012 scenario=equal point=240,0 A=10 B=11 lock=10 cast_hits=0 hits=ABAB hp=9886,9886 end=returned replays=4 keys=r1.rb1.l1.t10@3,r1.rb1.l1.t11@3,r1.rb1.l2.t10@12,r1.rb1.l2.t11@12
+SYNC04_MATRIX spell=SP_012 scenario=first_dead point=240,0 A=10 B=11 lock=10 cast_hits=0 hits=BB hp=0,9886 end=returned replays=2 keys=r1.rb1.l1.t11@3,r1.rb1.l2.t11@12
+SYNC04_MATRIX spell=SP_012 scenario=owner_left point=240,0 A=10 B=11 lock=10 cast_hits=0 hits=- hp=10000,10000 end=left replays=0 keys=-
+SYNC04_MATRIX spell=SP_013 scenario=equal point=240,0 A=10 B=11 lock=10 cast_hits=0 hits=ABABAB hp=9970,9970 end=expired replays=6 keys=r1.a1.p1.t10@10,r1.a1.p1.t11@10,r1.a1.p2.t10@20,r1.a1.p2.t11@20,r1.a1.p3.t10@30,r1.a1.p3.t11@30
+SYNC04_MATRIX spell=SP_013 scenario=first_dead point=240,0 A=10 B=11 lock=10 cast_hits=0 hits=BBB hp=0,9970 end=expired replays=3 keys=r1.a1.p1.t11@10,r1.a1.p2.t11@20,r1.a1.p3.t11@30
+SYNC04_MATRIX spell=SP_013 scenario=owner_left point=240,0 A=10 B=11 lock=10 cast_hits=0 hits=- hp=10000,10000 end=left replays=0 keys=-
+SYNC04_MATRIX spell=SP_014 scenario=equal point=240,0 A=10 B=11 lock=- cast_hits=0 hits=A hp=9958,10000 end=range replays=1 keys=r1.ph1.b2.t10@4
+SYNC04_MATRIX spell=SP_014 scenario=first_dead point=240,0 A=10 B=11 lock=- cast_hits=0 hits=B hp=0,9958 end=range replays=1 keys=r1.ph1.b2.t11@4
+SYNC04_MATRIX spell=SP_014 scenario=owner_left point=240,0 A=10 B=11 lock=- cast_hits=0 hits=- hp=10000,10000 end=left replays=0 keys=-
+SYNC04_MATRIX spell=SP_015 scenario=equal point=60,0 A=10 B=11 lock=- cast_hits=0 hits=ABABABABABABABAB hp=9616,9616 end=expired replays=16 keys=r1.road1.a6.t10@6,r1.road1.a6.t11@6,r1.road1.a12.t10@12,r1.road1.a12.t11@12,r1.road1.a18.t10@18,r1.road1.a18.t11@18,r1.road1.a24.t10@24,r1.road1.a24.t11@24,r1.road1.a30.t10@30,r1.road1.a30.t11@30,r1.road1.a36.t10@36,r1.road1.a36.t11@36,r1.road1.a42.t10@42,r1.road1.a42.t11@42,r1.road1.a48.t10@48,r1.road1.a48.t11@48
+SYNC04_MATRIX spell=SP_015 scenario=first_dead point=60,0 A=10 B=11 lock=- cast_hits=0 hits=BBBBBBBB hp=0,9616 end=expired replays=8 keys=r1.road1.a6.t11@6,r1.road1.a12.t11@12,r1.road1.a18.t11@18,r1.road1.a24.t11@24,r1.road1.a30.t11@30,r1.road1.a36.t11@36,r1.road1.a42.t11@42,r1.road1.a48.t11@48
+SYNC04_MATRIX spell=SP_015 scenario=owner_left point=60,0 A=10 B=11 lock=- cast_hits=0 hits=- hp=10000,10000 end=left replays=0 keys=-
+SYNC04_MATRIX spell=SP_016 scenario=equal point=60,0 A=10 B=11 lock=- cast_hits=0 hits=ABABABABABABABABABABABABABABABABABABABABABABABABABABABABABAB hp=8590,8590 end=expired replays=60 keys=r1.sc1.p1.t10@27,r1.sc1.p1.t11@27,r1.sc1.p2.t10@34,r1.sc1.p2.t11@34,r1.sc1.p3.t10@40,r1.sc1.p3.t11@40,r1.sc1.p4.t10@47,r1.sc1.p4.t11@47,r1.sc1.p5.t10@54,r1.sc1.p5.t11@54,r1.sc1.p6.t10@60,r1.sc1.p6.t11@60,r1.sc1.p7.t10@67,r1.sc1.p7.t11@67,r1.sc1.p8.t10@74,r1.sc1.p8.t11@74,r1.sc1.p9.t10@80,r1.sc1.p9.t11@80,r1.sc1.p10.t10@87,r1.sc1.p10.t11@87,r1.sc1.p11.t10@94,r1.sc1.p11.t11@94,r1.sc1.p12.t10@100,r1.sc1.p12.t11@100,r1.sc1.p13.t10@107,r1.sc1.p13.t11@107,r1.sc1.p14.t10@114,r1.sc1.p14.t11@114,r1.sc1.p15.t10@120,r1.sc1.p15.t11@120,r1.sc1.p16.t10@127,r1.sc1.p16.t11@127,r1.sc1.p17.t10@134,r1.sc1.p17.t11@134,r1.sc1.p18.t10@140,r1.sc1.p18.t11@140,r1.sc1.p19.t10@147,r1.sc1.p19.t11@147,r1.sc1.p20.t10@154,r1.sc1.p20.t11@154,r1.sc1.p21.t10@160,r1.sc1.p21.t11@160,r1.sc1.p22.t10@167,r1.sc1.p22.t11@167,r1.sc1.p23.t10@174,r1.sc1.p23.t11@174,r1.sc1.p24.t10@180,r1.sc1.p24.t11@180,r1.sc1.p25.t10@187,r1.sc1.p25.t11@187,r1.sc1.p26.t10@194,r1.sc1.p26.t11@194,r1.sc1.p27.t10@200,r1.sc1.p27.t11@200,r1.sc1.p28.t10@207,r1.sc1.p28.t11@207,r1.sc1.p29.t10@214,r1.sc1.p29.t11@214,r1.sc1.p30.t10@220,r1.sc1.p30.t11@220
+SYNC04_MATRIX spell=SP_016 scenario=first_dead point=60,0 A=10 B=11 lock=- cast_hits=0 hits=BBBBBBBBBBBBBBBBBBBBBBBBBBBBBB hp=0,8590 end=expired replays=30 keys=r1.sc1.p1.t11@27,r1.sc1.p2.t11@34,r1.sc1.p3.t11@40,r1.sc1.p4.t11@47,r1.sc1.p5.t11@54,r1.sc1.p6.t11@60,r1.sc1.p7.t11@67,r1.sc1.p8.t11@74,r1.sc1.p9.t11@80,r1.sc1.p10.t11@87,r1.sc1.p11.t11@94,r1.sc1.p12.t11@100,r1.sc1.p13.t11@107,r1.sc1.p14.t11@114,r1.sc1.p15.t11@120,r1.sc1.p16.t11@127,r1.sc1.p17.t11@134,r1.sc1.p18.t11@140,r1.sc1.p19.t11@147,r1.sc1.p20.t11@154,r1.sc1.p21.t11@160,r1.sc1.p22.t11@167,r1.sc1.p23.t11@174,r1.sc1.p24.t11@180,r1.sc1.p25.t11@187,r1.sc1.p26.t11@194,r1.sc1.p27.t11@200,r1.sc1.p28.t11@207,r1.sc1.p29.t11@214,r1.sc1.p30.t11@220
+SYNC04_MATRIX spell=SP_016 scenario=owner_left point=60,0 A=10 B=11 lock=- cast_hits=0 hits=- hp=10000,10000 end=left replays=0 keys=-
+SYNC04_MATRIX spell=SP_017 scenario=equal point=240,0 A=10 B=11 lock=10 cast_hits=0 hits=AB hp=9820,9820 end=closed replays=2 keys=r1.slam1.t10@4,r1.slam1.t11@4
+SYNC04_MATRIX spell=SP_017 scenario=first_dead point=240,0 A=10 B=11 lock=10 cast_hits=0 hits=B hp=0,9820 end=closed replays=1 keys=r1.slam1.t11@4
+SYNC04_MATRIX spell=SP_017 scenario=owner_left point=240,0 A=10 B=11 lock=10 cast_hits=0 hits=- hp=10000,10000 end=left replays=0 keys=-
+SYNC04_MATRIX spell=SP_018 scenario=equal point=140,0 A=10 B=11 lock=- cast_hits=2 hits=AB hp=9949,9949 end=expired replays=2 keys=r1.a1.p1.t10@0,r1.a1.p1.t11@0
+SYNC04_MATRIX spell=SP_018 scenario=first_dead point=140,0 A=10 B=11 lock=- cast_hits=2 hits=AB hp=0,9949 end=expired replays=2 keys=r1.a1.p1.t10@0,r1.a1.p1.t11@0
+SYNC04_MATRIX spell=SP_018 scenario=owner_left point=140,0 A=10 B=11 lock=- cast_hits=2 hits=AB hp=9949,9949 end=left replays=2 keys=r1.a1.p1.t10@0,r1.a1.p1.t11@0
+SYNC04_MATRIX spell=SP_019 scenario=equal point=130,0 A=10 B=11 lock=10 cast_hits=0 hits=AB hp=9920,9920 end=expired replays=2 keys=r1.barrage1.r1.t10@6,r1.barrage1.r1.t11@6
+SYNC04_MATRIX spell=SP_019 scenario=first_dead point=130,0 A=10 B=11 lock=10 cast_hits=0 hits=B hp=0,9920 end=expired replays=1 keys=r1.barrage1.r1.t11@6
+SYNC04_MATRIX spell=SP_019 scenario=owner_left point=130,0 A=10 B=11 lock=10 cast_hits=0 hits=- hp=10000,10000 end=left replays=0 keys=-
+SYNC04_MATRIX spell=SP_020 scenario=equal point=250,0 A=10 B=11 lock=- cast_hits=2 hits=ABABABAB hp=9440,9440 end=expired replays=8 keys=r1.sy1.a0.t10@0,r1.sy1.a0.t11@0,r1.sy1.a20.t10@20,r1.sy1.a20.t11@20,r1.sy1.a40.t10@40,r1.sy1.a40.t11@40,r1.sy1.a60.t10@60,r1.sy1.a60.t11@60
+SYNC04_MATRIX spell=SP_020 scenario=first_dead point=250,0 A=10 B=11 lock=- cast_hits=2 hits=ABBBB hp=0,9440 end=expired replays=5 keys=r1.sy1.a0.t10@0,r1.sy1.a0.t11@0,r1.sy1.a20.t11@20,r1.sy1.a40.t11@40,r1.sy1.a60.t11@60
+SYNC04_MATRIX spell=SP_020 scenario=owner_left point=250,0 A=10 B=11 lock=- cast_hits=2 hits=AB hp=9860,9860 end=left replays=2 keys=r1.sy1.a0.t10@0,r1.sy1.a0.t11@0
+SYNC04_MATRIX spell=SP_021 scenario=equal point=130,0 A=10 B=11 lock=- cast_hits=0 hits=AB hp=9862,9862 end=completed replays=2 keys=r1.sw1.t10@5,r1.sw1.t11@5
+SYNC04_MATRIX spell=SP_021 scenario=first_dead point=130,0 A=10 B=11 lock=- cast_hits=0 hits=B hp=0,9862 end=completed replays=1 keys=r1.sw1.t11@5
+SYNC04_MATRIX spell=SP_021 scenario=owner_left point=130,0 A=10 B=11 lock=- cast_hits=0 hits=- hp=10000,10000 end=left replays=0 keys=-
+SYNC04_MATRIX spell=SP_022 scenario=equal point=160,0 A=10 B=11 lock=- cast_hits=0 hits=AAAAAA hp=9286,10000 end=expired replays=6 keys=r1.vine1.a15.t10@15,r1.vine1.a30.t10@30,r1.vine1.a45.t10@45,r1.vine1.a60.t10@60,r1.vine1.a75.t10@75,r1.vine1.a89.t10@89
+SYNC04_MATRIX spell=SP_022 scenario=first_dead point=160,0 A=10 B=11 lock=- cast_hits=0 hits=BBBBBB hp=0,9286 end=expired replays=6 keys=r1.vine1.a15.t11@15,r1.vine1.a30.t11@30,r1.vine1.a45.t11@45,r1.vine1.a60.t11@60,r1.vine1.a75.t11@75,r1.vine1.a89.t11@89
+SYNC04_MATRIX spell=SP_022 scenario=owner_left point=160,0 A=10 B=11 lock=- cast_hits=0 hits=- hp=10000,10000 end=left replays=0 keys=-
+SYNC04_MATRIX spell=SP_023 scenario=equal point=360,0 A=10 B=11 lock=- cast_hits=0 hits=AB hp=9846,9846 end=completed replays=2 keys=r1.die1.t10@13,r1.die1.t11@13
+SYNC04_MATRIX spell=SP_023 scenario=first_dead point=360,0 A=10 B=11 lock=- cast_hits=0 hits=B hp=0,9846 end=completed replays=1 keys=r1.die1.t11@13
+SYNC04_MATRIX spell=SP_023 scenario=owner_left point=360,0 A=10 B=11 lock=- cast_hits=0 hits=- hp=10000,10000 end=left replays=0 keys=-
+SYNC04_MATRIX spell=SP_024 scenario=equal point=240,0 A=10 B=11 lock=10 cast_hits=0 hits=AB hp=9952,9952 end=completed replays=2 keys=r1.tr1.q1.t10@4,r1.tr1.q1.t11@4
+SYNC04_MATRIX spell=SP_024 scenario=first_dead point=240,0 A=10 B=11 lock=10 cast_hits=0 hits=B hp=0,9952 end=completed replays=1 keys=r1.tr1.q1.t11@4
+SYNC04_MATRIX spell=SP_024 scenario=owner_left point=240,0 A=10 B=11 lock=10 cast_hits=0 hits=- hp=10000,10000 end=left replays=0 keys=-
+SYNC04_MATRIX spell=SP_025 scenario=equal point=240,0 A=10 B=11 lock=10 cast_hits=0 hits=AB hp=9904,9904 end=arrived replays=2 keys=r1.buzz1.t10@9,r1.buzz1.t11@9
+SYNC04_MATRIX spell=SP_025 scenario=first_dead point=240,0 A=10 B=11 lock=10 cast_hits=0 hits=- hp=0,10000 end=target_lost replays=0 keys=-
+SYNC04_MATRIX spell=SP_025 scenario=owner_left point=240,0 A=10 B=11 lock=10 cast_hits=0 hits=- hp=10000,10000 end=left replays=0 keys=-
+SYNC04_MATRIX PASS spells=25 scenarios=3 rooms=75
+PASS test_sync04_targeting_offline.lua
+RANK radius=500 xy=10:(300,400),11:(-300,400),12:(0,-200) forward=13,14,11,10 reverse=10,11,14,13 nearest=10 distance_order=12,10,11 hp_order=10,11,12
+ORB_TIE colocated=(180,0) enemy=11 objective=10 aim=10 hit=10 hp=80,70
+ORB_LEFT issued=r1.s1 aim=10 hit=10 hp=30 pending_burst=0 source_alive=0
+ORB_LOST aim=10 finisher=2 reason=target_dead target_hp=0 spare=11 spare_hp=80
+ARROW aim=10 aim_hp=0 equal_x=110 hits=11,12 tick=2 hp=260,260 end=left later=13 later_hp=400
+BEAM radius=180 first=10 lock=r1.b1 end=target_dead reacquired=11 lock=r1.b2 end=left pulse_counts=1,1 hp=0,896
+ENCOUNTER end=round_ended advanced=r1.s1 trigger=r1.s2 queued=r1.s3 hp=80,0,80 live_shots=0 splits=0 live_fx=0
+ENCOUNTER end=boss_entry advanced=r1.s1 trigger=r1.s2 queued=r1.s3 hp=80,0,80 live_shots=0 splits=0 live_fx=0
+ROUND_SWAP old=r1.s1 old_target=10 waiting=r1.s2 end=reset new=r2.s1 new_target=10 next_tick=1 hp=70 old_replay=stale_round
+BEAM_ROUND_SWAP death_tick=11 old=r1.b1.p1 new=r2.s1 new_start_x=0 new_hp_before=80 next_tick=1 hits=1 hp=70
+SYNC04_TARGETING PASS
+PASS test_sync05_damage_offline.lua
+SYNC05_POTION tick=61 target=1 id=r1.e12.l1.potion base=20.000000000 factor=1.300000000 requested=26.000000000 hp=50.000000->76.000000 actual=26.000000000 overflow=0.000000000 share_overflow=13.000000000 replay=gone
+SYNC05_POTION tick=62 target=1 id=r1.e13.l1.potion base=20.000000000 factor=1.300000000 requested=26.000000000 hp=76.000000->100.000000 actual=24.000000000 overflow=2.000000000 share_overflow=12.000000000 replay=gone
+SYNC05_IMMUNITY target=1 death=r1.m10.1 overkill=50 revived=50 applied_tick=60 last_tick=79 expired_tick=80 blocked_melee=r1.m10.2 blocked_ranged=r1.v11.1 post_expiry_draws=0 immune_sweep_hp=100 downstream_hp=650
+SYNC05_DAMAGE target=1 raw=40 armor=16 actual=34.058310855 after=65.941689145 dodge_key=r1.m10.5 dodge_actual=0 heal=8.855160821 friendly_raw=140 friendly_factor=0.1 friendly_actual=11.920408799 final_hp=62.876441168
+SYNC05_DAMAGE PASS
+PASS test_sync05_geometry_offline.lua
+GEOMETRY_SDK api=api_get_x_scale status=read detail=1
+GEOMETRY_SDK api=api_get_y_scale status=read detail=1
+GEOMETRY_SDK api=api_get_z_scale status=read detail=1
+GEOMETRY_SDK api=api_get_scale status=unavailable detail=playtest_assets/test_sync05_geometry_offline.lua:27:_unavailable_on_this_native_creature
+GEOMETRY_SDK api=api_get_model_scale status=read detail=1
+GEOMETRY_SDK api=api_get_unit_collision_radius status=read detail=70
+GEOMETRY_SDK api=api_set_unit_scale status=written input=0.600000,0.600000,0.600000 detail=nil
+GEOMETRY_SDK api=api_set_unit_scale status=written input=1.000000,1.000000,1.000000 detail=nil
+GEOMETRY_PREFLIGHT method=axes requested=0.600 axis_x=0.600000 axis_y=0.600000 axis_z=0.600000 navigation=42.000000
+GEOMETRY_SDK api=api_get_x_scale status=read detail=1
+GEOMETRY_SDK api=api_get_y_scale status=read detail=1
+GEOMETRY_SDK api=api_get_z_scale status=read detail=1
+GEOMETRY_SDK api=api_get_scale status=unavailable detail=playtest_assets/test_sync05_geometry_offline.lua:27:_unavailable_on_this_native_creature
+GEOMETRY_SDK api=api_get_model_scale status=read detail=1
+GEOMETRY_SDK api=api_get_unit_collision_radius status=read detail=70
+GEOMETRY_SDK api=api_set_unit_scale status=written input=1.000000,1.000000,1.000000 detail=nil
+GEOMETRY_PROBE case=geometry_100 method=axes axis_x=1.000000 axis_y=1.000000 axis_z=1.000000 unit_scale=unavailable model_scalar=1.000000 navigation=70.000000 kind=model requested=1.000
+GEOMETRY_PROBE case=geometry_100_hit1 method=axes axis_x=1.000000 axis_y=1.000000 axis_z=1.000000 unit_scale=unavailable model_scalar=1.000000 navigation=70.000000 kind=crawler requested=109.000 measured=109.000000000 limit=110 before=100.000 after=94.000
+GEOMETRY_PROBE case=geometry_100_hit2 method=axes axis_x=1.000000 axis_y=1.000000 axis_z=1.000000 unit_scale=unavailable model_scalar=1.000000 navigation=70.000000 kind=crawler requested=110.000 measured=110.000000000 limit=110 before=94.000 after=88.000
+GEOMETRY_PROBE case=geometry_100_hit3 method=axes axis_x=1.000000 axis_y=1.000000 axis_z=1.000000 unit_scale=unavailable model_scalar=1.000000 navigation=70.000000 kind=crawler requested=111.000 measured=111.000000000 limit=110 before=88.000 after=88.000
+GEOMETRY_PROBE case=geometry_100_shard1 method=axes axis_x=1.000000 axis_y=1.000000 axis_z=1.000000 unit_scale=unavailable model_scalar=1.000000 navigation=70.000000 kind=shard requested=239.000 measured=239.000000000 limit=240 birth=newborn result=attracting xp_before=0 xp_after=0 paused=0
+GEOMETRY_PROBE case=geometry_100_shard2 method=axes axis_x=1.000000 axis_y=1.000000 axis_z=1.000000 unit_scale=unavailable model_scalar=1.000000 navigation=70.000000 kind=shard requested=240.000 measured=240.000000000 limit=240 birth=newborn result=attracting xp_before=0 xp_after=0 paused=0
+GEOMETRY_PROBE case=geometry_100_shard3 method=axes axis_x=1.000000 axis_y=1.000000 axis_z=1.000000 unit_scale=unavailable model_scalar=1.000000 navigation=70.000000 kind=shard requested=241.000 measured=241.000000000 limit=240 birth=newborn result=out_of_range xp_before=0 xp_after=0 paused=0
+GEOMETRY_PROBE case=geometry_100_spell1 method=axes axis_x=1.000000 axis_y=1.000000 axis_z=1.000000 unit_scale=unavailable model_scalar=1.000000 navigation=70.000000 kind=spell requested=49.000 measured=49.000000000 limit=50.000 aim=20 probe=21 hit=21 before=30.000 after=20.000
+GEOMETRY_PROBE case=geometry_100_spell2 method=axes axis_x=1.000000 axis_y=1.000000 axis_z=1.000000 unit_scale=unavailable model_scalar=1.000000 navigation=70.000000 kind=spell requested=50.000 measured=50.000000000 limit=50.000 aim=22 probe=23 hit=23 before=30.000 after=20.000
+GEOMETRY_PROBE case=geometry_100_spell3 method=axes axis_x=1.000000 axis_y=1.000000 axis_z=1.000000 unit_scale=unavailable model_scalar=1.000000 navigation=70.000000 kind=spell requested=51.000 measured=51.000000000 limit=50.000 aim=24 probe=25 hit=24 before=30.000 after=30.000
+GEOMETRY_SDK api=api_set_unit_scale status=written input=0.600000,0.600000,0.600000 detail=nil
+GEOMETRY_PROBE case=geometry_060 method=axes axis_x=0.600000 axis_y=0.600000 axis_z=0.600000 unit_scale=unavailable model_scalar=1.000000 navigation=42.000000 kind=model requested=0.600
+GEOMETRY_PROBE case=geometry_060_hit1 method=axes axis_x=0.600000 axis_y=0.600000 axis_z=0.600000 unit_scale=unavailable model_scalar=1.000000 navigation=42.000000 kind=crawler requested=109.000 measured=109.000000000 limit=110 before=88.000 after=82.000
+GEOMETRY_PROBE case=geometry_060_hit2 method=axes axis_x=0.600000 axis_y=0.600000 axis_z=0.600000 unit_scale=unavailable model_scalar=1.000000 navigation=42.000000 kind=crawler requested=110.000 measured=110.000000000 limit=110 before=82.000 after=76.000
+GEOMETRY_PROBE case=geometry_060_hit3 method=axes axis_x=0.600000 axis_y=0.600000 axis_z=0.600000 unit_scale=unavailable model_scalar=1.000000 navigation=42.000000 kind=crawler requested=111.000 measured=111.000000000 limit=110 before=76.000 after=76.000
+GEOMETRY_PROBE case=geometry_060_shard1 method=axes axis_x=0.600000 axis_y=0.600000 axis_z=0.600000 unit_scale=unavailable model_scalar=1.000000 navigation=42.000000 kind=shard requested=239.000 measured=239.000000000 limit=240 birth=newborn result=attracting xp_before=0 xp_after=0 paused=0
+GEOMETRY_PROBE case=geometry_060_shard2 method=axes axis_x=0.600000 axis_y=0.600000 axis_z=0.600000 unit_scale=unavailable model_scalar=1.000000 navigation=42.000000 kind=shard requested=240.000 measured=240.000000000 limit=240 birth=newborn result=attracting xp_before=0 xp_after=0 paused=0
+GEOMETRY_PROBE case=geometry_060_shard3 method=axes axis_x=0.600000 axis_y=0.600000 axis_z=0.600000 unit_scale=unavailable model_scalar=1.000000 navigation=42.000000 kind=shard requested=241.000 measured=241.000000000 limit=240 birth=newborn result=out_of_range xp_before=0 xp_after=0 paused=0
+GEOMETRY_PROBE case=geometry_060_spell1 method=axes axis_x=0.600000 axis_y=0.600000 axis_z=0.600000 unit_scale=unavailable model_scalar=1.000000 navigation=42.000000 kind=spell requested=49.000 measured=49.000000000 limit=50.000 aim=32 probe=33 hit=33 before=30.000 after=20.000
+GEOMETRY_PROBE case=geometry_060_spell2 method=axes axis_x=0.600000 axis_y=0.600000 axis_z=0.600000 unit_scale=unavailable model_scalar=1.000000 navigation=42.000000 kind=spell requested=50.000 measured=50.000000000 limit=50.000 aim=34 probe=35 hit=35 before=30.000 after=20.000
+GEOMETRY_PROBE case=geometry_060_spell3 method=axes axis_x=0.600000 axis_y=0.600000 axis_z=0.600000 unit_scale=unavailable model_scalar=1.000000 navigation=42.000000 kind=spell requested=51.000 measured=51.000000000 limit=50.000 aim=36 probe=37 hit=36 before=30.000 after=30.000
+GEOMETRY_PROBE case=geometry_spell_upgrade method=axes axis_x=0.600000 axis_y=0.600000 axis_z=0.600000 unit_scale=unavailable model_scalar=1.000000 navigation=42.000000 kind=spell_upgrade base=50.000 upgraded=54.800 card=UG_007 tier=2
+GEOMETRY_PROBE case=geometry_upgrade_spell1 method=axes axis_x=0.600000 axis_y=0.600000 axis_z=0.600000 unit_scale=unavailable model_scalar=1.000000 navigation=42.000000 kind=spell requested=53.800 measured=53.800000000 limit=54.800 aim=38 probe=39 hit=39 before=30.000 after=20.000
+GEOMETRY_PROBE case=geometry_upgrade_spell2 method=axes axis_x=0.600000 axis_y=0.600000 axis_z=0.600000 unit_scale=unavailable model_scalar=1.000000 navigation=42.000000 kind=spell requested=54.800 measured=54.800000000 limit=54.800 aim=40 probe=41 hit=41 before=30.000 after=20.000
+GEOMETRY_PROBE case=geometry_upgrade_spell3 method=axes axis_x=0.600000 axis_y=0.600000 axis_z=0.600000 unit_scale=unavailable model_scalar=1.000000 navigation=42.000000 kind=spell requested=55.800 measured=55.800000000 limit=54.800 aim=42 probe=43 hit=42 before=30.000 after=30.000
+GEOMETRY_PROBE case=geometry_upgrade_hit_out method=axes axis_x=0.600000 axis_y=0.600000 axis_z=0.600000 unit_scale=unavailable model_scalar=1.000000 navigation=42.000000 kind=crawler requested=111.000 measured=111.000000000 limit=110 before=76.000 after=76.000
+GEOMETRY_PROBE case=geometry_upgrade_shard_out method=axes axis_x=0.600000 axis_y=0.600000 axis_z=0.600000 unit_scale=unavailable model_scalar=1.000000 navigation=42.000000 kind=shard requested=241.000 measured=241.000000000 limit=240 birth=newborn result=out_of_range xp_before=0 xp_after=0 paused=0
+GEOMETRY_SDK api=api_set_unit_scale status=written input=1.000000,1.000000,1.000000 detail=nil
+GEOMETRY_PROBE case=geometry_restored method=axes axis_x=1.000000 axis_y=1.000000 axis_z=1.000000 unit_scale=unavailable model_scalar=1.000000 navigation=70.000000 kind=restore original_axes=1.000000,1.000000,1.000000 original_unit=unavailable original_model=1.000000 original_nav=70.000000 shots=0 orbs=0
+GEOMETRY_ROLE distance=97.49 navigation=50 ch001_reach=110 ch001_hp=94 ch002_reach=97.5 ch002_hp=94
+GEOMETRY_ROLE distance=97.50 navigation=50 ch001_reach=110 ch001_hp=94 ch002_reach=97.5 ch002_hp=94
+GEOMETRY_ROLE distance=97.51 navigation=50 ch001_reach=110 ch001_hp=94 ch002_reach=97.5 ch002_hp=100
+SYNC05_GEOMETRY PASS cases=27 spell=SP_003 role=CH_001 original=1 reduced=0.60 restored=1
+PASS test_sync06_draw_offline.lua
+CHOICE_POOL batch=r1.level2 reward=r1.p1.q1 player=1 kind=level phase=queue revision=0 level=2 pool_version=MIFA-CHOICE-1 catalog=2102ea97 pool_mode=standard arena_mode=manual pace=tuned rng_source=engine seed=63017 draw_before=0 draw_after=0 rng_calls=0 applied_revision=0 status=ready offer_kind=level excluded=none pinned=none pin_slot=0 eligible=UG_006,UG_007,UG_008 slot_pools=none options=UG_006,UG_007,UG_008 tiers=2,2,2
+CHOICE_POOL batch=r1.level2 reward=r1.p2.q1 player=2 kind=level phase=queue revision=0 level=2 pool_version=MIFA-CHOICE-1 catalog=2102ea97 pool_mode=standard arena_mode=manual pace=tuned rng_source=engine seed=63017 draw_before=0 draw_after=0 rng_calls=0 applied_revision=0 status=ready offer_kind=level excluded=none pinned=none pin_slot=0 eligible=UG_006,UG_007,UG_008 slot_pools=none options=UG_006,UG_007,UG_008 tiers=2,2,2
+CHOICE_POOL batch=r1.level2 reward=r1.p1.q1 player=1 kind=level phase=open revision=1 level=2 pool_version=MIFA-CHOICE-1 catalog=2102ea97 pool_mode=standard arena_mode=manual pace=tuned rng_source=engine seed=63017 draw_before=0 draw_after=0 rng_calls=0 applied_revision=1 status=ready offer_kind=level excluded=none pinned=none pin_slot=0 eligible=UG_006,UG_007,UG_008 slot_pools=none options=UG_006,UG_007,UG_008 tiers=2,2,2
+CHOICE_POOL batch=r1.level2 reward=r1.p2.q1 player=2 kind=level phase=open revision=1 level=2 pool_version=MIFA-CHOICE-1 catalog=2102ea97 pool_mode=standard arena_mode=manual pace=tuned rng_source=engine seed=63017 draw_before=0 draw_after=0 rng_calls=0 applied_revision=1 status=ready offer_kind=level excluded=none pinned=none pin_slot=0 eligible=UG_006,UG_007,UG_008 slot_pools=none options=UG_006,UG_007,UG_008 tiers=2,2,2
+SYNC06_SAMPLE stage=tutorial seat=1 round=1 level=2 batch=r1.level2 reward=r1.p1.q1 revision=1 rerolls=1 banishes=1 rng_seq=0 state=63017 candidates=UG_006/2,UG_007/2,UG_008/2 pool_phase=open draw_before=0 draw_after=0
+CHOICE_POOL batch=r1.level3 reward=r1.p1.q2 player=1 kind=level phase=queue revision=0 level=3 pool_version=MIFA-CHOICE-1 catalog=2102ea97 pool_mode=standard arena_mode=manual pace=tuned rng_source=engine seed=63017 draw_before=0 draw_after=0 rng_calls=0 applied_revision=0 status=ready offer_kind=level excluded=none pinned=none pin_slot=0 eligible=SP_007,SP_013,SP_003 slot_pools=none options=SP_007,SP_013,SP_003 tiers=0,0,0
+CHOICE_POOL batch=r1.level3 reward=r1.p2.q2 player=2 kind=level phase=queue revision=0 level=3 pool_version=MIFA-CHOICE-1 catalog=2102ea97 pool_mode=standard arena_mode=manual pace=tuned rng_source=engine seed=63017 draw_before=0 draw_after=0 rng_calls=0 applied_revision=0 status=ready offer_kind=level excluded=none pinned=none pin_slot=0 eligible=SP_007,SP_013,SP_003 slot_pools=none options=SP_007,SP_013,SP_003 tiers=0,0,0
+CHOICE_POOL batch=r1.level3 reward=r1.p1.q2 player=1 kind=level phase=open revision=1 level=3 pool_version=MIFA-CHOICE-1 catalog=2102ea97 pool_mode=standard arena_mode=manual pace=tuned rng_source=engine seed=63017 draw_before=0 draw_after=0 rng_calls=0 applied_revision=1 status=ready offer_kind=level excluded=none pinned=none pin_slot=0 eligible=SP_007,SP_013,SP_003 slot_pools=none options=SP_007,SP_013,SP_003 tiers=0,0,0
+CHOICE_POOL batch=r1.level3 reward=r1.p2.q2 player=2 kind=level phase=open revision=1 level=3 pool_version=MIFA-CHOICE-1 catalog=2102ea97 pool_mode=standard arena_mode=manual pace=tuned rng_source=engine seed=63017 draw_before=0 draw_after=0 rng_calls=0 applied_revision=1 status=ready offer_kind=level excluded=none pinned=none pin_slot=0 eligible=SP_007,SP_013,SP_003 slot_pools=none options=SP_007,SP_013,SP_003 tiers=0,0,0
+CHOICE_POOL batch=r1.level3 reward=r1.p1.q2.special player=1 kind=spell_upgrade phase=open revision=2 level=3 pool_version=MIFA-CHOICE-1 catalog=2102ea97 pool_mode=standard arena_mode=manual pace=tuned rng_source=engine seed=63017 draw_before=0 draw_after=0 rng_calls=0 applied_revision=2 status=ready offer_kind=spell_upgrade excluded=none pinned=none pin_slot=0 eligible=SP_007_DAMAGE,SP_007_RATE,SP_007_SIZE slot_pools=none options=SP_007_DAMAGE,SP_007_RATE,SP_007_SIZE tiers=1,1,2
+CHOICE_POOL batch=r1.level3 reward=r1.p2.q2.special player=2 kind=spell_upgrade phase=open revision=2 level=3 pool_version=MIFA-CHOICE-1 catalog=2102ea97 pool_mode=standard arena_mode=manual pace=tuned rng_source=engine seed=63017 draw_before=0 draw_after=0 rng_calls=0 applied_revision=2 status=ready offer_kind=spell_upgrade excluded=none pinned=none pin_slot=0 eligible=SP_007_DAMAGE,SP_007_RATE,SP_007_SIZE slot_pools=none options=SP_007_DAMAGE,SP_007_RATE,SP_007_SIZE tiers=1,1,2
+RNG_TRACE seq=1 low=0 high=999 value=959 state=894409960
+CHOICE_RNG batch=r1.level4 reward=r1.p1.q3 player=1 kind=level phase=queue revision=0 level=4 pool_version=MIFA-CHOICE-1 catalog=2102ea97 pool_mode=standard arena_mode=manual pace=tuned rng_source=engine seq=1 channel=rarity slot=1 low=0 high=999 raw=959 seed=63017 pool=none
+RNG_TRACE seq=2 low=0 high=5 value=5 state=1051939872
+CHOICE_RNG batch=r1.level4 reward=r1.p1.q3 player=1 kind=level phase=queue revision=0 level=4 pool_version=MIFA-CHOICE-1 catalog=2102ea97 pool_mode=standard arena_mode=manual pace=tuned rng_source=engine seq=2 channel=identity slot=1 low=0 high=5 raw=5 seed=63017 pool=none
+RNG_TRACE seq=3 low=0 high=999 value=996 state=938727997
+CHOICE_RNG batch=r1.level4 reward=r1.p1.q3 player=1 kind=level phase=queue revision=0 level=4 pool_version=MIFA-CHOICE-1 catalog=2102ea97 pool_mode=standard arena_mode=manual pace=tuned rng_source=engine seq=3 channel=rarity slot=2 low=0 high=999 raw=996 seed=63017 pool=none
+RNG_TRACE seq=4 low=0 high=5 value=2 state=1434191487
+CHOICE_RNG batch=r1.level4 reward=r1.p1.q3 player=1 kind=level phase=queue revision=0 level=4 pool_version=MIFA-CHOICE-1 catalog=2102ea97 pool_mode=standard arena_mode=manual pace=tuned rng_source=engine seq=4 channel=identity slot=2 low=0 high=5 raw=2 seed=63017 pool=none
+RNG_TRACE seq=5 low=0 high=999 value=637 state=1426940638
+CHOICE_RNG batch=r1.level4 reward=r1.p1.q3 player=1 kind=level phase=queue revision=0 level=4 pool_version=MIFA-CHOICE-1 catalog=2102ea97 pool_mode=standard arena_mode=manual pace=tuned rng_source=engine seq=5 channel=rarity slot=3 low=0 high=999 raw=637 seed=63017 pool=none
+RNG_TRACE seq=6 low=0 high=5 value=5 state=1461043020
+CHOICE_RNG batch=r1.level4 reward=r1.p1.q3 player=1 kind=level phase=queue revision=0 level=4 pool_version=MIFA-CHOICE-1 catalog=2102ea97 pool_mode=standard arena_mode=manual pace=tuned rng_source=engine seq=6 channel=identity slot=3 low=0 high=5 raw=5 seed=63017 pool=none
+CHOICE_POOL batch=r1.level4 reward=r1.p1.q3 player=1 kind=level phase=queue revision=0 level=4 pool_version=MIFA-CHOICE-1 catalog=2102ea97 pool_mode=standard arena_mode=manual pace=tuned rng_source=engine seed=63017 draw_before=0 draw_after=6 rng_calls=6 applied_revision=0 status=ready offer_kind=level excluded=none pinned=none pin_slot=0 eligible=UG_001,UG_002,UG_003 slot_pools=1:UG_001+UG_002+UG_003|2:UG_001+UG_002|3:UG_002 options=UG_003,UG_001,UG_002 tiers=2,3,1
+RNG_TRACE seq=7 low=0 high=999 value=292 state=497167293
+CHOICE_RNG batch=r1.level4 reward=r1.p2.q3 player=2 kind=level phase=queue revision=0 level=4 pool_version=MIFA-CHOICE-1 catalog=2102ea97 pool_mode=standard arena_mode=manual pace=tuned rng_source=engine seq=7 channel=rarity slot=1 low=0 high=999 raw=292 seed=63017 pool=none
+RNG_TRACE seq=8 low=0 high=5 value=5 state=632645178
+CHOICE_RNG batch=r1.level4 reward=r1.p2.q3 player=2 kind=level phase=queue revision=0 level=4 pool_version=MIFA-CHOICE-1 catalog=2102ea97 pool_mode=standard arena_mode=manual pace=tuned rng_source=engine seq=8 channel=identity slot=1 low=0 high=5 raw=5 seed=63017 pool=none
+RNG_TRACE seq=9 low=0 high=999 value=897 state=1197926898
+CHOICE_RNG batch=r1.level4 reward=r1.p2.q3 player=2 kind=level phase=queue revision=0 level=4 pool_version=MIFA-CHOICE-1 catalog=2102ea97 pool_mode=standard arena_mode=manual pace=tuned rng_source=engine seq=9 channel=rarity slot=2 low=0 high=999 raw=897 seed=63017 pool=none
+RNG_TRACE seq=10 low=0 high=5 value=1 state=1984614236
+CHOICE_RNG batch=r1.level4 reward=r1.p2.q3 player=2 kind=level phase=queue revision=0 level=4 pool_version=MIFA-CHOICE-1 catalog=2102ea97 pool_mode=standard arena_mode=manual pace=tuned rng_source=engine seq=10 channel=identity slot=2 low=0 high=5 raw=1 seed=63017 pool=none
+RNG_TRACE seq=11 low=0 high=999 value=285 state=68293286
+CHOICE_RNG batch=r1.level4 reward=r1.p2.q3 player=2 kind=level phase=queue revision=0 level=4 pool_version=MIFA-CHOICE-1 catalog=2102ea97 pool_mode=standard arena_mode=manual pace=tuned rng_source=engine seq=11 channel=rarity slot=3 low=0 high=999 raw=285 seed=63017 pool=none
+RNG_TRACE seq=12 low=0 high=5 value=2 state=197810361
+CHOICE_RNG batch=r1.level4 reward=r1.p2.q3 player=2 kind=level phase=queue revision=0 level=4 pool_version=MIFA-CHOICE-1 catalog=2102ea97 pool_mode=standard arena_mode=manual pace=tuned rng_source=engine seq=12 channel=identity slot=3 low=0 high=5 raw=2 seed=63017 pool=none
+CHOICE_POOL batch=r1.level4 reward=r1.p2.q3 player=2 kind=level phase=queue revision=0 level=4 pool_version=MIFA-CHOICE-1 catalog=2102ea97 pool_mode=standard arena_mode=manual pace=tuned rng_source=engine seed=63017 draw_before=6 draw_after=12 rng_calls=6 applied_revision=0 status=ready offer_kind=level excluded=none pinned=none pin_slot=0 eligible=UG_001,UG_002,UG_003 slot_pools=1:UG_001+UG_002+UG_003|2:UG_001+UG_002|3:UG_001 options=UG_003,UG_002,UG_001 tiers=1,2,1
+CHOICE_POOL batch=r1.level4 reward=r1.p1.q3 player=1 kind=level phase=open revision=1 level=4 pool_version=MIFA-CHOICE-1 catalog=2102ea97 pool_mode=standard arena_mode=manual pace=tuned rng_source=engine seed=63017 draw_before=12 draw_after=12 rng_calls=0 applied_revision=1 status=ready offer_kind=level excluded=none pinned=none pin_slot=0 eligible=UG_001,UG_002,UG_003 slot_pools=1:UG_001+UG_002+UG_003|2:UG_001+UG_002|3:UG_002 options=UG_003,UG_001,UG_002 tiers=2,3,1
+CHOICE_POOL batch=r1.level4 reward=r1.p2.q3 player=2 kind=level phase=open revision=1 level=4 pool_version=MIFA-CHOICE-1 catalog=2102ea97 pool_mode=standard arena_mode=manual pace=tuned rng_source=engine seed=63017 draw_before=12 draw_after=12 rng_calls=0 applied_revision=1 status=ready offer_kind=level excluded=none pinned=none pin_slot=0 eligible=UG_001,UG_002,UG_003 slot_pools=1:UG_001+UG_002+UG_003|2:UG_001+UG_002|3:UG_001 options=UG_003,UG_002,UG_001 tiers=1,2,1
+SYNC06_SAMPLE stage=ordinary seat=1 round=1 level=4 batch=r1.level4 reward=r1.p1.q3 revision=1 rerolls=1 banishes=1 rng_seq=12 state=197810361 candidates=UG_003/2,UG_001/3,UG_002/1 pool_phase=open draw_before=12 draw_after=12
+SYNC06_SAMPLE stage=ordinary seat=2 round=1 level=4 batch=r1.level4 reward=r1.p2.q3 revision=1 rerolls=1 banishes=1 rng_seq=12 state=197810361 candidates=UG_003/1,UG_002/2,UG_001/1 pool_phase=open draw_before=12 draw_after=12
+SYNC06_SAMPLE stage=reopen_ordinary_before seat=1 round=1 level=4 batch=r1.level4 reward=r1.p1.q3 revision=1 rerolls=1 banishes=1 rng_seq=12 state=197810361 candidates=UG_003/2,UG_001/3,UG_002/1 pool_phase=open draw_before=12 draw_after=12
+SYNC06_SAMPLE stage=reopen_ordinary_after seat=1 round=1 level=4 batch=r1.level4 reward=r1.p1.q3 revision=1 rerolls=1 banishes=1 rng_seq=12 state=197810361 candidates=UG_003/2,UG_001/3,UG_002/1 pool_phase=open draw_before=12 draw_after=12
+CHOICE_POOL batch=r1.level4 reward=r1.p1.q3 player=1 kind=level phase=banish revision=2 level=4 pool_version=MIFA-CHOICE-1 catalog=2102ea97 pool_mode=standard arena_mode=manual pace=tuned rng_source=engine seed=63017 draw_before=12 draw_after=12 rng_calls=0 applied_revision=2 status=ready offer_kind=level excluded=UG_003 pinned=none pin_slot=0 eligible=UG_001,UG_002 slot_pools=none options=UG_001,UG_002 tiers=3,1
+SYNC06_SAMPLE stage=banished seat=1 round=1 level=4 batch=r1.level4 reward=r1.p1.q3 revision=2 rerolls=1 banishes=0 rng_seq=12 state=197810361 candidates=UG_001/3,UG_002/1 pool_phase=banish draw_before=12 draw_after=12
+SYNC06_SAMPLE stage=other_after_banish seat=2 round=1 level=4 batch=r1.level4 reward=r1.p2.q3 revision=1 rerolls=1 banishes=1 rng_seq=12 state=197810361 candidates=UG_003/1,UG_002/2,UG_001/1 pool_phase=open draw_before=12 draw_after=12
+RNG_TRACE seq=13 low=0 high=999 value=268 state=791641269
+CHOICE_RNG batch=r1.level4 reward=r1.p1.q3 player=1 kind=level phase=reroll revision=3 level=4 pool_version=MIFA-CHOICE-1 catalog=2102ea97 pool_mode=standard arena_mode=manual pace=tuned rng_source=engine seq=13 channel=rarity slot=1 low=0 high=999 raw=268 seed=63017 pool=none
+RNG_TRACE seq=14 low=0 high=5 value=4 state=991681181
+CHOICE_RNG batch=r1.level4 reward=r1.p1.q3 player=1 kind=level phase=reroll revision=3 level=4 pool_version=MIFA-CHOICE-1 catalog=2102ea97 pool_mode=standard arena_mode=manual pace=tuned rng_source=engine seq=14 channel=identity slot=1 low=0 high=5 raw=4 seed=63017 pool=none
+RNG_TRACE seq=15 low=0 high=999 value=420 state=2031796421
+CHOICE_RNG batch=r1.level4 reward=r1.p1.q3 player=1 kind=level phase=reroll revision=3 level=4 pool_version=MIFA-CHOICE-1 catalog=2102ea97 pool_mode=standard arena_mode=manual pace=tuned rng_source=engine seq=15 channel=rarity slot=2 low=0 high=999 raw=420 seed=63017 pool=none
+RNG_TRACE seq=16 low=0 high=5 value=0 state=1266879601
+CHOICE_RNG batch=r1.level4 reward=r1.p1.q3 player=1 kind=level phase=reroll revision=3 level=4 pool_version=MIFA-CHOICE-1 catalog=2102ea97 pool_mode=standard arena_mode=manual pace=tuned rng_source=engine seq=16 channel=identity slot=2 low=0 high=5 raw=0 seed=63017 pool=none
+RNG_TRACE seq=17 low=0 high=999 value=898 state=1800887899
+CHOICE_RNG batch=r1.level4 reward=r1.p1.q3 player=1 kind=level phase=reroll revision=3 level=4 pool_version=MIFA-CHOICE-1 catalog=2102ea97 pool_mode=standard arena_mode=manual pace=tuned rng_source=engine seq=17 channel=rarity slot=3 low=0 high=999 raw=898 seed=63017 pool=none
+RNG_TRACE seq=18 low=0 high=5 value=2 state=521742069
+CHOICE_RNG batch=r1.level4 reward=r1.p1.q3 player=1 kind=level phase=reroll revision=3 level=4 pool_version=MIFA-CHOICE-1 catalog=2102ea97 pool_mode=standard arena_mode=manual pace=tuned rng_source=engine seq=18 channel=identity slot=3 low=0 high=5 raw=2 seed=63017 pool=none
+CHOICE_POOL batch=r1.level4 reward=r1.p1.q3 player=1 kind=level phase=reroll revision=3 level=4 pool_version=MIFA-CHOICE-1 catalog=2102ea97 pool_mode=standard arena_mode=manual pace=tuned rng_source=engine seed=63017 draw_before=12 draw_after=18 rng_calls=6 applied_revision=3 status=ready offer_kind=level excluded=UG_003 pinned=none pin_slot=0 eligible=UG_004,UG_005,UG_009 slot_pools=1:UG_004+UG_005+UG_009|2:UG_004+UG_009|3:UG_009 options=UG_005,UG_004,UG_009 tiers=1,1,2
+SYNC06_SAMPLE stage=rerolled seat=1 round=1 level=4 batch=r1.level4 reward=r1.p1.q3 revision=3 rerolls=0 banishes=0 rng_seq=18 state=521742069 candidates=UG_005/1,UG_004/1,UG_009/2 pool_phase=reroll draw_before=12 draw_after=18
+SYNC06_SAMPLE stage=reopen_reroll_before seat=1 round=1 level=4 batch=r1.level4 reward=r1.p1.q3 revision=3 rerolls=0 banishes=0 rng_seq=18 state=521742069 candidates=UG_005/1,UG_004/1,UG_009/2 pool_phase=reroll draw_before=12 draw_after=18
+SYNC06_SAMPLE stage=reopen_reroll_after seat=1 round=1 level=4 batch=r1.level4 reward=r1.p1.q3 revision=3 rerolls=0 banishes=0 rng_seq=18 state=521742069 candidates=UG_005/1,UG_004/1,UG_009/2 pool_phase=reroll draw_before=12 draw_after=18
+SYNC06_SAMPLE stage=other_after_reroll seat=2 round=1 level=4 batch=r1.level4 reward=r1.p2.q3 revision=1 rerolls=1 banishes=1 rng_seq=18 state=521742069 candidates=UG_003/1,UG_002/2,UG_001/1 pool_phase=open draw_before=12 draw_after=12
+RNG_TRACE seq=19 low=0 high=999 value=329 state=1470684330
+CHOICE_RNG batch=r1.level5 reward=r1.p1.q4 player=1 kind=level phase=queue revision=0 level=5 pool_version=MIFA-CHOICE-1 catalog=2102ea97 pool_mode=standard arena_mode=manual pace=tuned rng_source=engine seq=19 channel=rarity slot=3 low=0 high=999 raw=329 seed=63017 pool=none
+RNG_TRACE seq=20 low=0 high=5 value=2 state=2036374551
+CHOICE_RNG batch=r1.level5 reward=r1.p1.q4 player=1 kind=level phase=queue revision=0 level=5 pool_version=MIFA-CHOICE-1 catalog=2102ea97 pool_mode=standard arena_mode=manual pace=tuned rng_source=engine seq=20 channel=identity slot=3 low=0 high=5 raw=2 seed=63017 pool=none
+CHOICE_POOL batch=r1.level5 reward=r1.p1.q4 player=1 kind=level phase=queue revision=0 level=5 pool_version=MIFA-CHOICE-1 catalog=2102ea97 pool_mode=standard arena_mode=manual pace=tuned rng_source=engine seed=63017 draw_before=18 draw_after=20 rng_calls=2 applied_revision=0 status=ready offer_kind=level excluded=UG_003 pinned=none pin_slot=0 eligible=SP_007,SP_003,UG_001,UG_002 slot_pools=3:UG_001+UG_002 options=SP_007,SP_003,UG_001 tiers=0,0,1
+RNG_TRACE seq=21 low=0 high=999 value=189 state=1066977190
+CHOICE_RNG batch=r1.level5 reward=r1.p2.q4 player=2 kind=level phase=queue revision=0 level=5 pool_version=MIFA-CHOICE-1 catalog=2102ea97 pool_mode=standard arena_mode=manual pace=tuned rng_source=engine seq=21 channel=rarity slot=3 low=0 high=999 raw=189 seed=63017 pool=none
+RNG_TRACE seq=22 low=0 high=5 value=2 state=955632489
+CHOICE_RNG batch=r1.level5 reward=r1.p2.q4 player=2 kind=level phase=queue revision=0 level=5 pool_version=MIFA-CHOICE-1 catalog=2102ea97 pool_mode=standard arena_mode=manual pace=tuned rng_source=engine seq=22 channel=identity slot=3 low=0 high=5 raw=2 seed=63017 pool=none
+CHOICE_POOL batch=r1.level5 reward=r1.p2.q4 player=2 kind=level phase=queue revision=0 level=5 pool_version=MIFA-CHOICE-1 catalog=2102ea97 pool_mode=standard arena_mode=manual pace=tuned rng_source=engine seed=63017 draw_before=20 draw_after=22 rng_calls=2 applied_revision=0 status=ready offer_kind=level excluded=none pinned=none pin_slot=0 eligible=SP_007,SP_003,UG_001,UG_002,UG_003 slot_pools=3:UG_001+UG_002+UG_003 options=SP_007,SP_003,UG_003 tiers=0,0,1
+CHOICE_POOL batch=r1.level5 reward=r1.p1.q4 player=1 kind=level phase=open revision=1 level=5 pool_version=MIFA-CHOICE-1 catalog=2102ea97 pool_mode=standard arena_mode=manual pace=tuned rng_source=engine seed=63017 draw_before=22 draw_after=22 rng_calls=0 applied_revision=1 status=ready offer_kind=level excluded=UG_003 pinned=none pin_slot=0 eligible=SP_007,SP_003,UG_001,UG_002 slot_pools=3:UG_001+UG_002 options=SP_007,SP_003,UG_001 tiers=0,0,1
+CHOICE_POOL batch=r1.level5 reward=r1.p2.q4 player=2 kind=level phase=open revision=1 level=5 pool_version=MIFA-CHOICE-1 catalog=2102ea97 pool_mode=standard arena_mode=manual pace=tuned rng_source=engine seed=63017 draw_before=22 draw_after=22 rng_calls=0 applied_revision=1 status=ready offer_kind=level excluded=none pinned=none pin_slot=0 eligible=SP_007,SP_003,UG_001,UG_002,UG_003 slot_pools=3:UG_001+UG_002+UG_003 options=SP_007,SP_003,UG_003 tiers=0,0,1
+RNG_TRACE seq=23 low=0 high=999 value=958 state=1387138959
+CHOICE_RNG batch=r1.level6 reward=r1.p1.q5 player=1 kind=level phase=queue revision=0 level=6 pool_version=MIFA-CHOICE-1 catalog=2102ea97 pool_mode=standard arena_mode=manual pace=tuned rng_source=engine seq=23 channel=rarity slot=3 low=0 high=999 raw=958 seed=63017 pool=none
+RNG_TRACE seq=24 low=0 high=5 value=4 state=44576429
+CHOICE_RNG batch=r1.level6 reward=r1.p1.q5 player=1 kind=level phase=queue revision=0 level=6 pool_version=MIFA-CHOICE-1 catalog=2102ea97 pool_mode=standard arena_mode=manual pace=tuned rng_source=engine seq=24 channel=identity slot=3 low=0 high=5 raw=4 seed=63017 pool=none
+CHOICE_POOL batch=r1.level6 reward=r1.p1.q5 player=1 kind=level phase=queue revision=0 level=6 pool_version=MIFA-CHOICE-1 catalog=2102ea97 pool_mode=standard arena_mode=manual pace=tuned rng_source=engine seed=63017 draw_before=22 draw_after=24 rng_calls=2 applied_revision=0 status=ready offer_kind=level excluded=UG_003 pinned=none pin_slot=0 eligible=SP_007,SP_003,UG_001,UG_002 slot_pools=3:UG_001+UG_002 options=SP_007,SP_003,UG_001 tiers=0,0,2
+RNG_TRACE seq=25 low=0 high=999 value=611 state=2117673612
+CHOICE_RNG batch=r1.level6 reward=r1.p2.q5 player=2 kind=level phase=queue revision=0 level=6 pool_version=MIFA-CHOICE-1 catalog=2102ea97 pool_mode=standard arena_mode=manual pace=tuned rng_source=engine seq=25 channel=rarity slot=3 low=0 high=999 raw=611 seed=63017 pool=none
+RNG_TRACE seq=26 low=0 high=5 value=3 state=2001327652
+CHOICE_RNG batch=r1.level6 reward=r1.p2.q5 player=2 kind=level phase=queue revision=0 level=6 pool_version=MIFA-CHOICE-1 catalog=2102ea97 pool_mode=standard arena_mode=manual pace=tuned rng_source=engine seq=26 channel=identity slot=3 low=0 high=5 raw=3 seed=63017 pool=none
+CHOICE_POOL batch=r1.level6 reward=r1.p2.q5 player=2 kind=level phase=queue revision=0 level=6 pool_version=MIFA-CHOICE-1 catalog=2102ea97 pool_mode=standard arena_mode=manual pace=tuned rng_source=engine seed=63017 draw_before=24 draw_after=26 rng_calls=2 applied_revision=0 status=ready offer_kind=level excluded=none pinned=none pin_slot=0 eligible=SP_007,SP_003,UG_001,UG_002,UG_003 slot_pools=3:UG_001+UG_002+UG_003 options=SP_007,SP_003,UG_001 tiers=0,0,1
+CHOICE_POOL batch=r1.level6 reward=r1.p1.q5 player=1 kind=level phase=open revision=1 level=6 pool_version=MIFA-CHOICE-1 catalog=2102ea97 pool_mode=standard arena_mode=manual pace=tuned rng_source=engine seed=63017 draw_before=26 draw_after=26 rng_calls=0 applied_revision=1 status=ready offer_kind=level excluded=UG_003 pinned=none pin_slot=0 eligible=SP_007,SP_003,UG_001,UG_002 slot_pools=3:UG_001+UG_002 options=SP_007,SP_003,UG_001 tiers=0,0,2
+CHOICE_POOL batch=r1.level6 reward=r1.p2.q5 player=2 kind=level phase=open revision=1 level=6 pool_version=MIFA-CHOICE-1 catalog=2102ea97 pool_mode=standard arena_mode=manual pace=tuned rng_source=engine seed=63017 draw_before=26 draw_after=26 rng_calls=0 applied_revision=1 status=ready offer_kind=level excluded=none pinned=none pin_slot=0 eligible=SP_007,SP_003,UG_001,UG_002,UG_003 slot_pools=3:UG_001+UG_002+UG_003 options=SP_007,SP_003,UG_001 tiers=0,0,1
+RNG_TRACE seq=27 low=0 high=999 value=396 state=1535229397
+CHOICE_RNG batch=r1.level7 reward=r1.p1.q6 player=1 kind=level phase=queue revision=0 level=7 pool_version=MIFA-CHOICE-1 catalog=2102ea97 pool_mode=standard arena_mode=manual pace=tuned rng_source=engine seq=27 channel=rarity slot=3 low=0 high=999 raw=396 seed=63017 pool=none
+RNG_TRACE seq=28 low=0 high=5 value=4 state=1692531911
+CHOICE_RNG batch=r1.level7 reward=r1.p1.q6 player=1 kind=level phase=queue revision=0 level=7 pool_version=MIFA-CHOICE-1 catalog=2102ea97 pool_mode=standard arena_mode=manual pace=tuned rng_source=engine seq=28 channel=identity slot=3 low=0 high=5 raw=4 seed=63017 pool=none
+CHOICE_POOL batch=r1.level7 reward=r1.p1.q6 player=1 kind=level phase=queue revision=0 level=7 pool_version=MIFA-CHOICE-1 catalog=2102ea97 pool_mode=standard arena_mode=manual pace=tuned rng_source=engine seed=63017 draw_before=26 draw_after=28 rng_calls=2 applied_revision=0 status=ready offer_kind=level excluded=UG_003 pinned=none pin_slot=0 eligible=SP_007,SP_003,UG_001,UG_002 slot_pools=3:UG_001+UG_002 options=SP_007,SP_003,UG_001 tiers=0,0,1
+RNG_TRACE seq=29 low=0 high=999 value=412 state=1340009413
+CHOICE_RNG batch=r1.level7 reward=r1.p2.q6 player=2 kind=level phase=queue revision=0 level=7 pool_version=MIFA-CHOICE-1 catalog=2102ea97 pool_mode=standard arena_mode=manual pace=tuned rng_source=engine seq=29 channel=rarity slot=3 low=0 high=999 raw=412 seed=63017 pool=none
+RNG_TRACE seq=30 low=0 high=5 value=0 state=1386927283
+CHOICE_RNG batch=r1.level7 reward=r1.p2.q6 player=2 kind=level phase=queue revision=0 level=7 pool_version=MIFA-CHOICE-1 catalog=2102ea97 pool_mode=standard arena_mode=manual pace=tuned rng_source=engine seq=30 channel=identity slot=3 low=0 high=5 raw=0 seed=63017 pool=none
+CHOICE_POOL batch=r1.level7 reward=r1.p2.q6 player=2 kind=level phase=queue revision=0 level=7 pool_version=MIFA-CHOICE-1 catalog=2102ea97 pool_mode=standard arena_mode=manual pace=tuned rng_source=engine seed=63017 draw_before=28 draw_after=30 rng_calls=2 applied_revision=0 status=ready offer_kind=level excluded=none pinned=none pin_slot=0 eligible=SP_007,SP_003,UG_001,UG_002,UG_003 slot_pools=3:UG_001+UG_002+UG_003 options=SP_007,SP_003,UG_001 tiers=0,0,1
+CHOICE_POOL batch=r1.level7 reward=r1.p1.q6 player=1 kind=level phase=open revision=1 level=7 pool_version=MIFA-CHOICE-1 catalog=2102ea97 pool_mode=standard arena_mode=manual pace=tuned rng_source=engine seed=63017 draw_before=30 draw_after=30 rng_calls=0 applied_revision=1 status=ready offer_kind=level excluded=UG_003 pinned=none pin_slot=0 eligible=SP_007,SP_003,UG_001,UG_002 slot_pools=3:UG_001+UG_002 options=SP_007,SP_003,UG_001 tiers=0,0,1
+CHOICE_POOL batch=r1.level7 reward=r1.p2.q6 player=2 kind=level phase=open revision=1 level=7 pool_version=MIFA-CHOICE-1 catalog=2102ea97 pool_mode=standard arena_mode=manual pace=tuned rng_source=engine seed=63017 draw_before=30 draw_after=30 rng_calls=0 applied_revision=1 status=ready offer_kind=level excluded=none pinned=none pin_slot=0 eligible=SP_007,SP_003,UG_001,UG_002,UG_003 slot_pools=3:UG_001+UG_002+UG_003 options=SP_007,SP_003,UG_001 tiers=0,0,1
+RNG_TRACE seq=31 low=0 high=999 value=467 state=564182468
+CHOICE_RNG batch=r1.level8 reward=r1.p1.q7 player=1 kind=level phase=queue revision=0 level=8 pool_version=MIFA-CHOICE-1 catalog=2102ea97 pool_mode=standard arena_mode=manual pace=tuned rng_source=engine seq=31 channel=rarity slot=1 low=0 high=999 raw=467 seed=63017 pool=none
+RNG_TRACE seq=32 low=0 high=5 value=4 state=1411785221
+CHOICE_RNG batch=r1.level8 reward=r1.p1.q7 player=1 kind=level phase=queue revision=0 level=8 pool_version=MIFA-CHOICE-1 catalog=2102ea97 pool_mode=standard arena_mode=manual pace=tuned rng_source=engine seq=32 channel=identity slot=1 low=0 high=5 raw=4 seed=63017 pool=none
+RNG_TRACE seq=33 low=0 high=999 value=992 state=38348993
+CHOICE_RNG batch=r1.level8 reward=r1.p1.q7 player=1 kind=level phase=queue revision=0 level=8 pool_version=MIFA-CHOICE-1 catalog=2102ea97 pool_mode=standard arena_mode=manual pace=tuned rng_source=engine seq=33 channel=rarity slot=2 low=0 high=999 raw=992 seed=63017 pool=none
+RNG_TRACE seq=34 low=0 high=5 value=0 state=13337389
+CHOICE_RNG batch=r1.level8 reward=r1.p1.q7 player=1 kind=level phase=queue revision=0 level=8 pool_version=MIFA-CHOICE-1 catalog=2102ea97 pool_mode=standard arena_mode=manual pace=tuned rng_source=engine seq=34 channel=identity slot=2 low=0 high=5 raw=0 seed=63017 pool=none
+RNG_TRACE seq=35 low=0 high=999 value=965 state=1711493966
+CHOICE_RNG batch=r1.level8 reward=r1.p1.q7 player=1 kind=level phase=queue revision=0 level=8 pool_version=MIFA-CHOICE-1 catalog=2102ea97 pool_mode=standard arena_mode=manual pace=tuned rng_source=engine seq=35 channel=rarity slot=3 low=0 high=999 raw=965 seed=63017 pool=none
+RNG_TRACE seq=36 low=0 high=5 value=3 state=1829332696
+CHOICE_RNG batch=r1.level8 reward=r1.p1.q7 player=1 kind=level phase=queue revision=0 level=8 pool_version=MIFA-CHOICE-1 catalog=2102ea97 pool_mode=standard arena_mode=manual pace=tuned rng_source=engine seq=36 channel=identity slot=3 low=0 high=5 raw=3 seed=63017 pool=none
+CHOICE_POOL batch=r1.level8 reward=r1.p1.q7 player=1 kind=level phase=queue revision=0 level=8 pool_version=MIFA-CHOICE-1 catalog=2102ea97 pool_mode=standard arena_mode=manual pace=tuned rng_source=engine seed=63017 draw_before=30 draw_after=36 rng_calls=6 applied_revision=0 status=ready offer_kind=level excluded=UG_003 pinned=none pin_slot=0 eligible=UG_004,UG_005,UG_009 slot_pools=1:UG_004+UG_005+UG_009|2:UG_004+UG_009|3:UG_009 options=UG_005,UG_004,UG_009 tiers=1,3,3
+RNG_TRACE seq=37 low=0 high=999 value=622 state=1338487623
+CHOICE_RNG batch=r1.level8 reward=r1.p2.q7 player=2 kind=level phase=queue revision=0 level=8 pool_version=MIFA-CHOICE-1 catalog=2102ea97 pool_mode=standard arena_mode=manual pace=tuned rng_source=engine seq=37 channel=rarity slot=1 low=0 high=999 raw=622 seed=63017 pool=none
+RNG_TRACE seq=38 low=0 high=5 value=0 state=943046191
+CHOICE_RNG batch=r1.level8 reward=r1.p2.q7 player=2 kind=level phase=queue revision=0 level=8 pool_version=MIFA-CHOICE-1 catalog=2102ea97 pool_mode=standard arena_mode=manual pace=tuned rng_source=engine seq=38 channel=identity slot=1 low=0 high=5 raw=0 seed=63017 pool=none
+RNG_TRACE seq=39 low=0 high=999 value=301 state=1571820302
+CHOICE_RNG batch=r1.level8 reward=r1.p2.q7 player=2 kind=level phase=queue revision=0 level=8 pool_version=MIFA-CHOICE-1 catalog=2102ea97 pool_mode=standard arena_mode=manual pace=tuned rng_source=engine seq=39 channel=rarity slot=2 low=0 high=999 raw=301 seed=63017 pool=none
+RNG_TRACE seq=40 low=0 high=5 value=4 state=593065685
+CHOICE_RNG batch=r1.level8 reward=r1.p2.q7 player=2 kind=level phase=queue revision=0 level=8 pool_version=MIFA-CHOICE-1 catalog=2102ea97 pool_mode=standard arena_mode=manual pace=tuned rng_source=engine seq=40 channel=identity slot=2 low=0 high=5 raw=4 seed=63017 pool=none
+RNG_TRACE seq=41 low=0 high=999 value=124 state=1916666125
+CHOICE_RNG batch=r1.level8 reward=r1.p2.q7 player=2 kind=level phase=queue revision=0 level=8 pool_version=MIFA-CHOICE-1 catalog=2102ea97 pool_mode=standard arena_mode=manual pace=tuned rng_source=engine seq=41 channel=rarity slot=3 low=0 high=999 raw=124 seed=63017 pool=none
+RNG_TRACE seq=42 low=0 high=5 value=4 state=1500039821
+CHOICE_RNG batch=r1.level8 reward=r1.p2.q7 player=2 kind=level phase=queue revision=0 level=8 pool_version=MIFA-CHOICE-1 catalog=2102ea97 pool_mode=standard arena_mode=manual pace=tuned rng_source=engine seq=42 channel=identity slot=3 low=0 high=5 raw=4 seed=63017 pool=none
+CHOICE_POOL batch=r1.level8 reward=r1.p2.q7 player=2 kind=level phase=queue revision=0 level=8 pool_version=MIFA-CHOICE-1 catalog=2102ea97 pool_mode=standard arena_mode=manual pace=tuned rng_source=engine seed=63017 draw_before=36 draw_after=42 rng_calls=6 applied_revision=0 status=ready offer_kind=level excluded=none pinned=none pin_slot=0 eligible=UG_004,UG_005,UG_009 slot_pools=1:UG_004+UG_005+UG_009|2:UG_005+UG_009|3:UG_009 options=UG_004,UG_005,UG_009 tiers=1,1,1
+CHOICE_POOL batch=r1.level8 reward=r1.p1.q7 player=1 kind=level phase=open revision=1 level=8 pool_version=MIFA-CHOICE-1 catalog=2102ea97 pool_mode=standard arena_mode=manual pace=tuned rng_source=engine seed=63017 draw_before=42 draw_after=42 rng_calls=0 applied_revision=1 status=ready offer_kind=level excluded=UG_003 pinned=none pin_slot=0 eligible=UG_004,UG_005,UG_009 slot_pools=1:UG_004+UG_005+UG_009|2:UG_004+UG_009|3:UG_009 options=UG_005,UG_004,UG_009 tiers=1,3,3
+CHOICE_POOL batch=r1.level8 reward=r1.p2.q7 player=2 kind=level phase=open revision=1 level=8 pool_version=MIFA-CHOICE-1 catalog=2102ea97 pool_mode=standard arena_mode=manual pace=tuned rng_source=engine seed=63017 draw_before=42 draw_after=42 rng_calls=0 applied_revision=1 status=ready offer_kind=level excluded=none pinned=none pin_slot=0 eligible=UG_004,UG_005,UG_009 slot_pools=1:UG_004+UG_005+UG_009|2:UG_005+UG_009|3:UG_009 options=UG_004,UG_005,UG_009 tiers=1,1,1
+SYNC06_SAMPLE stage=next_ordinary seat=1 round=1 level=8 batch=r1.level8 reward=r1.p1.q7 revision=1 rerolls=0 banishes=0 rng_seq=42 state=1500039821 candidates=UG_005/1,UG_004/3,UG_009/3 pool_phase=open draw_before=42 draw_after=42
+SYNC06_SAMPLE stage=next_ordinary seat=2 round=1 level=8 batch=r1.level8 reward=r1.p2.q7 revision=1 rerolls=1 banishes=1 rng_seq=42 state=1500039821 candidates=UG_004/1,UG_005/1,UG_009/1 pool_phase=open draw_before=42 draw_after=42
+SYNC06_SAMPLE stage=reopen_next_before seat=1 round=1 level=8 batch=r1.level8 reward=r1.p1.q7 revision=1 rerolls=0 banishes=0 rng_seq=42 state=1500039821 candidates=UG_005/1,UG_004/3,UG_009/3 pool_phase=open draw_before=42 draw_after=42
+SYNC06_SAMPLE stage=reopen_next_after seat=1 round=1 level=8 batch=r1.level8 reward=r1.p1.q7 revision=1 rerolls=0 banishes=0 rng_seq=42 state=1500039821 candidates=UG_005/1,UG_004/3,UG_009/3 pool_phase=open draw_before=42 draw_after=42
+SYNC06_EDGE stage=fixed_single round=2 reward=r2.p1.q1 candidate=UG_006/2 result=no_alternative draw_before=0 draw_after=0 revision=1 rerolls=1
+SYNC06_EDGE stage=same_random_hand round=3 reward=r3.p1.q7 candidate=UG_010/4,UG_011/4,UG_012/4 result=no_alternative draw_before=36 draw_after=42 revision=1 rerolls=1 source=injected
+SYNC06_DRAW PASS seed=63017 rng_calls=42 state=1500039821 banished=UG_003 p1_allowance=0,0 p2_allowance=1,1
+PASS test_trail_offers_offline.lua
+PASS four distinct level-22 offers in the same room, four rank-ups, exclusive fourth slots and per-owner seal branches.
+PASS all three spells and their imprints in one build: independent forward fan, rear explosion and walked trail, with unique damage receipts.
+PASS test_tremor_edges_offline.lua
+PASS three fixed pulse ages and sites, double/triple overlap, closed radius and 0.01 cm outside, single receipt per quake, duplicate tick and completion.
+PASS empty and out-of-range gating, exact acquisition limit, deterministic equal-distance tie, terrain anchor persists after target loss and caster motion.
+PASS coincident target uses native facing, pause freezes pulses and only the live target positions at each impact determine inclusion.
+PASS independent concurrent snapshots, damage and size scaling of all site offsets, three allied 10 percent hits per cast and two objective hits per cast.
+PASS concurrent seats retain separate sources, fixed centers and departure cleanup.
+PASS native death, ghost, boss transition, settlement or restart during the first hit prevents later targets and later quakes.
+PASS baseline 0.50/s auto cadence and complete-edition eligibility.
+PASS test_upgrade_values_offline.lua
+PASS 25 spell builds at all 14 ranks, two attunement nodes, 3 generic cards at ranks 1 and 2 for every spell
+PASS all 18 implemented imprints require their parent, change the previewed property, and stop at their cap
+PASS CH_001 / 队伍 2 级 · 通用卡数值以逐影珠为例 / 10 → 11 点 / 50 → 54.8 厘米 / 1 → 1.09 发/秒
+PASS CH_002 / 队伍 2 级 · 通用卡数值以炽灯域为例 / 51 → 56.1 点 / 296.59 → 323.35 厘米 / 1.8 → 1.96 发/秒
+PASS seal card / 灯障 / 炽灯域内有敌时增加护甲 / 0 → 20 点
+PASS seal card / 珠猎 / 优先当前最高血量 · 伤害+35% / 10 → 13.5 点
+PASS seal card / 驻锋 / 站定时巡刃环每层增伤25% / 128 → 160 点
+PASS seal card / 驻锋 / 站定时巡刃环每层增伤25% / 224 → 256 点
+PASS seal card / 珠猎 / 优先当前最高血量 · 伤害+35% / 11 → 14.5 点
+PASS seal card / 续翎 / 每层多追击一个不同敌人 / 3 → 4 个
+PASS seal card / 续翎 / 每层多追击一个不同敌人 / 5 → 6 个
+PASS seal card / 增契 / 每层每轮多射一枚契石 / 4 → 5 枚
+PASS seal card / 增契 / 每层每轮多射一枚契石 / 9 → 10 枚
+PASS seal card / 已击破全部封像 / 添偶 / 每层每次多召唤一只巡火偶 / 1 → 2 只
+PASS spore card / 已拾集全部夜孢 / 添偶 / 每层每次多召唤一只巡火偶 / 6 → 7 只
+PASS seal card / 已击破全部封像 / 猎辉 / 优先当前最高血量 · 伤害+35% / 201 → 271.35 点
+PASS spore card / 已拾集全部夜孢 / 猎辉 / 优先当前最高血量 · 伤害+35% / 221.1 → 291.45 点
+PASS seal card / 已击破全部封像 / 群辉 / 总伤害每层+10%并均分 / 1 → 2 颗
+PASS spore card / 已拾集全部夜孢 / 群辉 / 总伤害每层+10%并均分 / 6 → 7 颗
+PASS personal spell card names, grades, units, before/after values, local native callback to sync, waiting and confirmation text
+PASS test_vine_edges_offline.lua
+PASS independently rooted clock, six due attacks, empty slot, deterministic equal-distance tie, 300 cm inclusive edge, owner walks away, no allied/objective hits or duplicate damage.
+PASS multiple plants from one owner snapshot independent ranks, both seats attack; departing holder removes only their own plants.
+PASS lethal native damage can interrupt plants synchronously on departure, ghost, boss, finish or restart; one final hit and no retained vine.
+PASS natural 0.27/s planting at ticks 75, 149 and 223, including an empty arena; full-version candidate only.
+PASS test_wall_perimeter_offline.lua
+WALL_OFFLINE side=north gap=68.00 axis=-24.00 pass=1
+WALL_OFFLINE side=south gap=-21.00 axis=-21.00 pass=0
+WALL_OFFLINE side=east gap=-89.00 axis=-89.00 pass=0
+WALL_OFFLINE side=west gap=68.00 axis=-57.00 pass=1
+WALL_OFFLINE PASS bends=2 rejected_penetrations=2
+PASS test_wings_edges_offline.lua
+PASS nearest living enemies, stable ID tie, exactly 60 cm per tick, three actual 165 HP hits in route order, allies/objectives untouched.
+PASS loss during flight: death/removal/invulnerability/range exit all redirect before moving, with no phantom hit or quota spent; no eligible target ends immediately.
+PASS exact 800 cm boundary for each jump, 896 cm upgraded range snapshot, and last-target removal ends before any more travel or damage.
+PASS live steering and 40 effective ticks of flight; pause freezes age, location and damage, timeout leaves no instance.
+PASS concurrent casts and two holders keep private visited sets, independent elemental snapshots and level-adjusted damage.
+PASS death-hit reentrancy: disconnect, ghost, native caster death, boss entry, settlement and restart cause no later damage.
+PASS natural scheduler at 0.4 casts/second on ticks 50 and 100; no exposure in demo mode.
+PASS test_wings_imprint_offline.lua
+PASS real seal awards, required spell, full three-choice pool, owner isolation and duplicate submission
+MEASURE P1 rank=0 distinct_targets=3 loss_each=165 remaining_untouched=4
+MEASURE P2 rank=1 distinct_targets=4 loss_each=165 remaining_untouched=3
+MEASURE P3 rank=2 distinct_targets=5 loss_each=165 remaining_untouched=2
+MEASURE P4 rank=3 distinct_targets=6 loss_each=165 remaining_untouched=1
+PASS cast snapshots keep their original cap, each target takes one hit per flight, and a cap-six flight ends after two available targets
+PASS test_account.lua
+PASS 43 account operations; 100 reads, 18 writes, 20 upload attempts
+PASS 20 interruptions across 10 native setters, longest value 112 bytes; UTF-8, missing/corrupt chunks, damaged historical receipt and legacy inline reads passed
+PASS isolated cold-read backend uses only its own slot-one namespace and preserves training receipts and the primary slot.
+131/131 通过，含 130 套离线专项和账号事务回归。失败 []

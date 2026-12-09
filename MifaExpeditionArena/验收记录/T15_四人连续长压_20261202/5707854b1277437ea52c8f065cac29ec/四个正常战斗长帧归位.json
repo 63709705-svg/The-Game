@@ -1,0 +1,1843 @@
+{
+  "room": "5707854b1277437ea52c8f065cac29ec",
+  "cases": [
+    {
+      "cycle": 3,
+      "seat": "3",
+      "start_qpc": 43588.917979,
+      "end_qpc": 43589.1191048,
+      "ms": 201.1258,
+      "peer_frames": {
+        "1": {
+          "complete_frames": 11,
+          "overlapping_max_ms": 23.2359
+        },
+        "2": {
+          "complete_frames": 11,
+          "overlapping_max_ms": 18.7355
+        },
+        "4": {
+          "complete_frames": 10,
+          "overlapping_max_ms": 19.3661
+        }
+      },
+      "nearest_object_phase": "field",
+      "object_clock_offset_s": -0.4430978999953368,
+      "tick_range": [
+        5880,
+        5900
+      ],
+      "enclosing_anchors": [
+        {
+          "q": 43588.6762637,
+          "tick": 5880,
+          "event": "NATURAL_POP",
+          "areas": "5"
+        },
+        {
+          "q": 43589.6923608,
+          "tick": 5900,
+          "event": "PERF_OBJECTS",
+          "phase": "field",
+          "enemies": "24",
+          "projectiles": "16",
+          "particles": "49",
+          "areas": "8"
+        }
+      ],
+      "callback": [
+        {
+          "cycle": 3,
+          "tick": 5885,
+          "seq": 27265,
+          "entry": 43588.9095089,
+          "body_begin": 43588.9095169,
+          "body_end": 43589.1131919,
+          "body_ms": 203.675
+        }
+      ],
+      "game_events": [
+        {
+          "tick": 5885,
+          "event": "ENEMY_TARGET",
+          "kind": "EN_001"
+        },
+        {
+          "tick": 5885,
+          "event": "AREA_CAST",
+          "source": "3",
+          "id": "699",
+          "target": "0",
+          "spell": "SP_007"
+        },
+        {
+          "tick": 5885,
+          "event": "UNIT_ACTION",
+          "kind": "CH_001",
+          "actor": "3",
+          "action": "cast_moving",
+          "clip": "walk",
+          "fx": "134267932",
+          "key": "r3.a699"
+        },
+        {
+          "tick": 5885,
+          "event": "AREA_CAST",
+          "source": "4",
+          "id": "700",
+          "target": "0",
+          "spell": "SP_007"
+        },
+        {
+          "tick": 5885,
+          "event": "UNIT_ACTION",
+          "kind": "CH_001",
+          "actor": "4",
+          "action": "cast_moving",
+          "clip": "walk",
+          "fx": "134267932",
+          "key": "r3.a700"
+        },
+        {
+          "tick": 5885,
+          "event": "CHOICE_GAME_BOUNDARY"
+        }
+      ],
+      "gameplay_controls": {
+        "1": [
+          {
+            "tick": 5885,
+            "event": "AREA_CAST",
+            "source": "3",
+            "spell": "SP_007",
+            "id": "699"
+          },
+          {
+            "tick": 5885,
+            "event": "UNIT_ACTION",
+            "actor": "3",
+            "kind": "CH_001",
+            "action": "cast_moving",
+            "clip": "walk",
+            "key": "r3.a699",
+            "fx": "134267932"
+          },
+          {
+            "tick": 5885,
+            "event": "AREA_CAST",
+            "source": "4",
+            "spell": "SP_007",
+            "id": "700"
+          },
+          {
+            "tick": 5885,
+            "event": "UNIT_ACTION",
+            "actor": "4",
+            "kind": "CH_001",
+            "action": "cast_moving",
+            "clip": "walk",
+            "key": "r3.a700",
+            "fx": "134267932"
+          }
+        ],
+        "2": [
+          {
+            "tick": 5885,
+            "event": "AREA_CAST",
+            "source": "3",
+            "spell": "SP_007",
+            "id": "699"
+          },
+          {
+            "tick": 5885,
+            "event": "UNIT_ACTION",
+            "actor": "3",
+            "kind": "CH_001",
+            "action": "cast_moving",
+            "clip": "walk",
+            "key": "r3.a699",
+            "fx": "134267932"
+          },
+          {
+            "tick": 5885,
+            "event": "AREA_CAST",
+            "source": "4",
+            "spell": "SP_007",
+            "id": "700"
+          },
+          {
+            "tick": 5885,
+            "event": "UNIT_ACTION",
+            "actor": "4",
+            "kind": "CH_001",
+            "action": "cast_moving",
+            "clip": "walk",
+            "key": "r3.a700",
+            "fx": "134267932"
+          }
+        ],
+        "3": [
+          {
+            "tick": 5885,
+            "event": "AREA_CAST",
+            "source": "3",
+            "spell": "SP_007",
+            "id": "699"
+          },
+          {
+            "tick": 5885,
+            "event": "UNIT_ACTION",
+            "actor": "3",
+            "kind": "CH_001",
+            "action": "cast_moving",
+            "clip": "walk",
+            "key": "r3.a699",
+            "fx": "134267932"
+          },
+          {
+            "tick": 5885,
+            "event": "AREA_CAST",
+            "source": "4",
+            "spell": "SP_007",
+            "id": "700"
+          },
+          {
+            "tick": 5885,
+            "event": "UNIT_ACTION",
+            "actor": "4",
+            "kind": "CH_001",
+            "action": "cast_moving",
+            "clip": "walk",
+            "key": "r3.a700",
+            "fx": "134267932"
+          }
+        ],
+        "4": [
+          {
+            "tick": 5885,
+            "event": "AREA_CAST",
+            "source": "3",
+            "spell": "SP_007",
+            "id": "699"
+          },
+          {
+            "tick": 5885,
+            "event": "UNIT_ACTION",
+            "actor": "3",
+            "kind": "CH_001",
+            "action": "cast_moving",
+            "clip": "walk",
+            "key": "r3.a699",
+            "fx": "134267932"
+          },
+          {
+            "tick": 5885,
+            "event": "AREA_CAST",
+            "source": "4",
+            "spell": "SP_007",
+            "id": "700"
+          },
+          {
+            "tick": 5885,
+            "event": "UNIT_ACTION",
+            "actor": "4",
+            "kind": "CH_001",
+            "action": "cast_moving",
+            "clip": "walk",
+            "key": "r3.a700",
+            "fx": "134267932"
+          }
+        ]
+      },
+      "vm_inside": [],
+      "active_probe_intervals": [],
+      "nearest_probe": [
+        "P4 r3.level7 control",
+        43393.9933005,
+        43394.0565622
+      ],
+      "cpu_polls_ms_relative": [
+        {
+          "start": -209.047,
+          "elapsed_to_seat": 15.123,
+          "hard_faults": 359,
+          "threads": 128
+        },
+        {
+          "start": 41.657,
+          "elapsed_to_seat": 12.938,
+          "hard_faults": 359,
+          "threads": 128
+        },
+        {
+          "start": 292.218,
+          "elapsed_to_seat": 17.557,
+          "hard_faults": 359,
+          "threads": 128
+        }
+      ],
+      "presenter_tid": 174120,
+      "presenter_nearby_snapshots": [
+        {
+          "q": 43588.7089317,
+          "cpu_100ns": 623437500,
+          "switches": 467012,
+          "state": 5,
+          "wait": 15
+        },
+        {
+          "q": 43588.9596359,
+          "cpu_100ns": 623593750,
+          "switches": 467088,
+          "state": 5,
+          "wait": 15
+        },
+        {
+          "q": 43589.2101969,
+          "cpu_100ns": 623593750,
+          "switches": 467126,
+          "state": 5,
+          "wait": 15
+        }
+      ],
+      "native_memory_poll_intervals_ms": [
+        0.0064
+      ],
+      "near_process": [
+        {
+          "unix_s": "1796232829.1489985",
+          "qpc_s": "43588.4988022",
+          "pid": "157372",
+          "working_set_B": "1283354624",
+          "private_B": "1545527296",
+          "peak_working_set_B": "1293234176",
+          "client_w": "1920",
+          "client_h": "1080",
+          "foreground": "0",
+          "minimized": "0",
+          "window_observed": "1"
+        },
+        {
+          "unix_s": "1796232830.2541194",
+          "qpc_s": "43589.6041125",
+          "pid": "157372",
+          "working_set_B": "1283354624",
+          "private_B": "1545527296",
+          "peak_working_set_B": "1293234176",
+          "client_w": "1920",
+          "client_h": "1080",
+          "foreground": "0",
+          "minimized": "0",
+          "window_observed": "1"
+        }
+      ]
+    },
+    {
+      "cycle": 3,
+      "seat": "4",
+      "start_qpc": 43433.5201879,
+      "end_qpc": 43433.9482585,
+      "ms": 428.0706,
+      "peer_frames": {
+        "1": {
+          "complete_frames": 25,
+          "overlapping_max_ms": 16.7844
+        },
+        "2": {
+          "complete_frames": 25,
+          "overlapping_max_ms": 18.3891
+        },
+        "3": {
+          "complete_frames": 25,
+          "overlapping_max_ms": 16.8799
+        }
+      },
+      "nearest_object_phase": "field",
+      "object_clock_offset_s": 0.021721799996157642,
+      "tick_range": [
+        2980,
+        2990
+      ],
+      "enclosing_anchors": [
+        {
+          "q": 43433.174553,
+          "tick": 2980,
+          "event": "NATURAL_POP",
+          "areas": "3"
+        },
+        {
+          "q": 43433.9699803,
+          "tick": 2990,
+          "event": "PERF_OBJECTS",
+          "phase": "field",
+          "enemies": "21",
+          "projectiles": "14",
+          "particles": "34",
+          "areas": "6"
+        }
+      ],
+      "callback": [
+        {
+          "cycle": 3,
+          "tick": 2987,
+          "seq": 24157,
+          "entry": 43433.4977397,
+          "body_begin": 43433.4977479,
+          "body_end": 43433.9425534,
+          "body_ms": 444.8055
+        }
+      ],
+      "game_events": [
+        {
+          "tick": 2987,
+          "event": "AREA_CAST",
+          "source": "1",
+          "id": "169",
+          "target": "0",
+          "spell": "SP_007"
+        },
+        {
+          "tick": 2987,
+          "event": "UNIT_ACTION",
+          "kind": "CH_001",
+          "actor": "1",
+          "action": "cast_moving",
+          "clip": "walk",
+          "fx": "134267932",
+          "key": "r3.a169"
+        },
+        {
+          "tick": 2987,
+          "event": "UNIT_ACTION",
+          "kind": "CH_001",
+          "actor": "2",
+          "action": "cast_moving",
+          "clip": "walk",
+          "fx": "134267932",
+          "key": "r3.s1554"
+        },
+        {
+          "tick": 2987,
+          "event": "CAST_COMMITTED",
+          "kind": "spell",
+          "source": "2",
+          "target": "0",
+          "cast": "1554",
+          "spell": "SP_006",
+          "fx": "134267932",
+          "key": "r3.s1554"
+        },
+        {
+          "tick": 2987,
+          "event": "CAST_COMMITTED",
+          "kind": "spell",
+          "source": "2",
+          "target": "0",
+          "cast": "1555",
+          "spell": "SP_006",
+          "fx": "134267932",
+          "key": "r3.s1555"
+        },
+        {
+          "tick": 2987,
+          "event": "CAST_COMMITTED",
+          "kind": "spell",
+          "source": "2",
+          "target": "0",
+          "cast": "1556",
+          "spell": "SP_006",
+          "fx": "134267932",
+          "key": "r3.s1556"
+        },
+        {
+          "tick": 2987,
+          "event": "CAST_COMMITTED",
+          "kind": "spell",
+          "source": "2",
+          "target": "0",
+          "cast": "1557",
+          "spell": "SP_006",
+          "fx": "134267932",
+          "key": "r3.s1557"
+        },
+        {
+          "tick": 2987,
+          "event": "CARDINAL_VOLLEY",
+          "source": "2",
+          "spell": "SP_006",
+          "group": "258"
+        },
+        {
+          "tick": 2987,
+          "event": "SPELL_CONTACT",
+          "source": "2",
+          "target": "249",
+          "cast": "1548"
+        },
+        {
+          "tick": 2987,
+          "event": "HIT_RESOLVED",
+          "kind": "spell",
+          "source": "2",
+          "target": "249",
+          "cast": "1548",
+          "spell": "SP_003",
+          "key": "r3.s1548"
+        },
+        {
+          "tick": 2987,
+          "event": "DAMAGE_APPLIED",
+          "kind": "spell",
+          "source": "2",
+          "target": "249",
+          "cast": "1548",
+          "spell": "SP_003",
+          "key": "r3.s1548",
+          "before": "17.00",
+          "after": "4.00"
+        },
+        {
+          "tick": 2987,
+          "event": "CHOICE_GAME_BOUNDARY"
+        }
+      ],
+      "gameplay_controls": {
+        "1": [
+          {
+            "tick": 2987,
+            "event": "AREA_CAST",
+            "source": "1",
+            "spell": "SP_007",
+            "id": "169"
+          },
+          {
+            "tick": 2987,
+            "event": "UNIT_ACTION",
+            "actor": "1",
+            "kind": "CH_001",
+            "action": "cast_moving",
+            "clip": "walk",
+            "key": "r3.a169",
+            "fx": "134267932"
+          },
+          {
+            "tick": 2987,
+            "event": "UNIT_ACTION",
+            "actor": "2",
+            "kind": "CH_001",
+            "action": "cast_moving",
+            "clip": "walk",
+            "key": "r3.s1554",
+            "fx": "134267932"
+          },
+          {
+            "tick": 2987,
+            "event": "CARDINAL_VOLLEY",
+            "source": "2",
+            "spell": "SP_006",
+            "group": "258"
+          }
+        ],
+        "2": [
+          {
+            "tick": 2987,
+            "event": "AREA_CAST",
+            "source": "1",
+            "spell": "SP_007",
+            "id": "169"
+          },
+          {
+            "tick": 2987,
+            "event": "UNIT_ACTION",
+            "actor": "1",
+            "kind": "CH_001",
+            "action": "cast_moving",
+            "clip": "walk",
+            "key": "r3.a169",
+            "fx": "134267932"
+          },
+          {
+            "tick": 2987,
+            "event": "UNIT_ACTION",
+            "actor": "2",
+            "kind": "CH_001",
+            "action": "cast_moving",
+            "clip": "walk",
+            "key": "r3.s1554",
+            "fx": "134267932"
+          },
+          {
+            "tick": 2987,
+            "event": "CARDINAL_VOLLEY",
+            "source": "2",
+            "spell": "SP_006",
+            "group": "258"
+          }
+        ],
+        "3": [
+          {
+            "tick": 2987,
+            "event": "AREA_CAST",
+            "source": "1",
+            "spell": "SP_007",
+            "id": "169"
+          },
+          {
+            "tick": 2987,
+            "event": "UNIT_ACTION",
+            "actor": "1",
+            "kind": "CH_001",
+            "action": "cast_moving",
+            "clip": "walk",
+            "key": "r3.a169",
+            "fx": "134267932"
+          },
+          {
+            "tick": 2987,
+            "event": "UNIT_ACTION",
+            "actor": "2",
+            "kind": "CH_001",
+            "action": "cast_moving",
+            "clip": "walk",
+            "key": "r3.s1554",
+            "fx": "134267932"
+          },
+          {
+            "tick": 2987,
+            "event": "CARDINAL_VOLLEY",
+            "source": "2",
+            "spell": "SP_006",
+            "group": "258"
+          }
+        ],
+        "4": [
+          {
+            "tick": 2987,
+            "event": "AREA_CAST",
+            "source": "1",
+            "spell": "SP_007",
+            "id": "169"
+          },
+          {
+            "tick": 2987,
+            "event": "UNIT_ACTION",
+            "actor": "1",
+            "kind": "CH_001",
+            "action": "cast_moving",
+            "clip": "walk",
+            "key": "r3.a169",
+            "fx": "134267932"
+          },
+          {
+            "tick": 2987,
+            "event": "UNIT_ACTION",
+            "actor": "2",
+            "kind": "CH_001",
+            "action": "cast_moving",
+            "clip": "walk",
+            "key": "r3.s1554",
+            "fx": "134267932"
+          },
+          {
+            "tick": 2987,
+            "event": "CARDINAL_VOLLEY",
+            "source": "2",
+            "spell": "SP_006",
+            "group": "258"
+          }
+        ]
+      },
+      "vm_inside": [],
+      "active_probe_intervals": [],
+      "nearest_probe": [
+        "P4 r3.level7 control",
+        43393.9933005,
+        43394.0565622
+      ],
+      "cpu_polls_ms_relative": [
+        {
+          "start": -223.692,
+          "elapsed_to_seat": 16.714,
+          "hard_faults": 252,
+          "threads": 128
+        },
+        {
+          "start": 26.751,
+          "elapsed_to_seat": 13.868,
+          "hard_faults": 252,
+          "threads": 128
+        },
+        {
+          "start": 277.35,
+          "elapsed_to_seat": 14.298,
+          "hard_faults": 252,
+          "threads": 128
+        },
+        {
+          "start": 528.15,
+          "elapsed_to_seat": 19.869,
+          "hard_faults": 252,
+          "threads": 128
+        }
+      ],
+      "presenter_tid": 174152,
+      "presenter_nearby_snapshots": [
+        {
+          "q": 43433.296496,
+          "cpu_100ns": 583281250,
+          "switches": 367911,
+          "state": 5,
+          "wait": 6
+        },
+        {
+          "q": 43433.5469393,
+          "cpu_100ns": 583281250,
+          "switches": 367961,
+          "state": 5,
+          "wait": 15
+        },
+        {
+          "q": 43433.797538,
+          "cpu_100ns": 583281250,
+          "switches": 367961,
+          "state": 5,
+          "wait": 15
+        },
+        {
+          "q": 43434.0483375,
+          "cpu_100ns": 583281250,
+          "switches": 367995,
+          "state": 5,
+          "wait": 15
+        }
+      ],
+      "native_memory_poll_intervals_ms": [
+        0.0052
+      ],
+      "near_process": [
+        {
+          "unix_s": "1796232673.5941186",
+          "qpc_s": "43432.9439231",
+          "pid": "174588",
+          "working_set_B": "1296728064",
+          "private_B": "1542127616",
+          "peak_working_set_B": "1305198592",
+          "client_w": "1920",
+          "client_h": "1080",
+          "foreground": "1",
+          "minimized": "0",
+          "window_observed": "1"
+        },
+        {
+          "unix_s": "1796232674.6135168",
+          "qpc_s": "43433.9635093",
+          "pid": "174588",
+          "working_set_B": "1296654336",
+          "private_B": "1542053888",
+          "peak_working_set_B": "1305198592",
+          "client_w": "1920",
+          "client_h": "1080",
+          "foreground": "1",
+          "minimized": "0",
+          "window_observed": "1"
+        },
+        {
+          "unix_s": "1796232675.5427868",
+          "qpc_s": "43434.8927895",
+          "pid": "174588",
+          "working_set_B": "1296986112",
+          "private_B": "1542352896",
+          "peak_working_set_B": "1305198592",
+          "client_w": "1920",
+          "client_h": "1080",
+          "foreground": "1",
+          "minimized": "0",
+          "window_observed": "1"
+        }
+      ]
+    },
+    {
+      "cycle": 3,
+      "seat": "4",
+      "start_qpc": 43464.919650899996,
+      "end_qpc": 43465.2266159,
+      "ms": 306.965,
+      "peer_frames": {
+        "1": {
+          "complete_frames": 18,
+          "overlapping_max_ms": 16.7346
+        },
+        "2": {
+          "complete_frames": 18,
+          "overlapping_max_ms": 18.477
+        },
+        "3": {
+          "complete_frames": 18,
+          "overlapping_max_ms": 16.7528
+        }
+      },
+      "nearest_object_phase": "field",
+      "object_clock_offset_s": 0.46619300000020303,
+      "tick_range": [
+        3568,
+        3580
+      ],
+      "enclosing_anchors": [
+        {
+          "q": 43464.6914853,
+          "tick": 3568,
+          "event": "PERF_OBJECTS",
+          "phase": "field",
+          "enemies": "25",
+          "projectiles": "17",
+          "particles": "28",
+          "areas": "7"
+        },
+        {
+          "q": 43465.3398449,
+          "tick": 3580,
+          "event": "NATURAL_POP",
+          "areas": "4"
+        }
+      ],
+      "callback": [
+        {
+          "cycle": 3,
+          "tick": 3573,
+          "seq": 24785,
+          "entry": 43464.9122641,
+          "body_begin": 43464.9122725,
+          "body_end": 43465.2213606,
+          "body_ms": 309.0881
+        }
+      ],
+      "game_events": [
+        {
+          "tick": 3573,
+          "event": "UNIT_ACTION",
+          "kind": "CH_001",
+          "actor": "4",
+          "action": "cast_moving",
+          "clip": "walk",
+          "fx": "134267932",
+          "key": "r3.s2024"
+        },
+        {
+          "tick": 3573,
+          "event": "FEEDBACK_AUDIO",
+          "kind": "orb_cast",
+          "source": "4"
+        },
+        {
+          "tick": 3573,
+          "event": "CAST_COMMITTED",
+          "kind": "spell",
+          "source": "4",
+          "target": "0",
+          "cast": "2024",
+          "spell": "SP_006",
+          "fx": "134267932",
+          "key": "r3.s2024"
+        },
+        {
+          "tick": 3573,
+          "event": "CAST_COMMITTED",
+          "kind": "spell",
+          "source": "4",
+          "target": "0",
+          "cast": "2025",
+          "spell": "SP_006",
+          "fx": "134267932",
+          "key": "r3.s2025"
+        },
+        {
+          "tick": 3573,
+          "event": "CAST_COMMITTED",
+          "kind": "spell",
+          "source": "4",
+          "target": "0",
+          "cast": "2026",
+          "spell": "SP_006",
+          "fx": "134267932",
+          "key": "r3.s2026"
+        },
+        {
+          "tick": 3573,
+          "event": "CAST_COMMITTED",
+          "kind": "spell",
+          "source": "4",
+          "target": "0",
+          "cast": "2027",
+          "spell": "SP_006",
+          "fx": "134267932",
+          "key": "r3.s2027"
+        },
+        {
+          "tick": 3573,
+          "event": "CARDINAL_VOLLEY",
+          "source": "4",
+          "spell": "SP_006",
+          "group": "343"
+        },
+        {
+          "tick": 3573,
+          "event": "CHOICE_GAME_BOUNDARY"
+        }
+      ],
+      "gameplay_controls": {
+        "1": [
+          {
+            "tick": 3573,
+            "event": "UNIT_ACTION",
+            "actor": "4",
+            "kind": "CH_001",
+            "action": "cast_moving",
+            "clip": "walk",
+            "key": "r3.s2024",
+            "fx": "134267932"
+          },
+          {
+            "tick": 3573,
+            "event": "FEEDBACK_AUDIO",
+            "source": "4",
+            "kind": "orb_cast"
+          },
+          {
+            "tick": 3573,
+            "event": "CARDINAL_VOLLEY",
+            "source": "4",
+            "spell": "SP_006",
+            "group": "343"
+          }
+        ],
+        "2": [
+          {
+            "tick": 3573,
+            "event": "UNIT_ACTION",
+            "actor": "4",
+            "kind": "CH_001",
+            "action": "cast_moving",
+            "clip": "walk",
+            "key": "r3.s2024",
+            "fx": "134267932"
+          },
+          {
+            "tick": 3573,
+            "event": "FEEDBACK_AUDIO",
+            "source": "4",
+            "kind": "orb_cast"
+          },
+          {
+            "tick": 3573,
+            "event": "CARDINAL_VOLLEY",
+            "source": "4",
+            "spell": "SP_006",
+            "group": "343"
+          }
+        ],
+        "3": [
+          {
+            "tick": 3573,
+            "event": "UNIT_ACTION",
+            "actor": "4",
+            "kind": "CH_001",
+            "action": "cast_moving",
+            "clip": "walk",
+            "key": "r3.s2024",
+            "fx": "134267932"
+          },
+          {
+            "tick": 3573,
+            "event": "FEEDBACK_AUDIO",
+            "source": "4",
+            "kind": "orb_cast"
+          },
+          {
+            "tick": 3573,
+            "event": "CARDINAL_VOLLEY",
+            "source": "4",
+            "spell": "SP_006",
+            "group": "343"
+          }
+        ],
+        "4": [
+          {
+            "tick": 3573,
+            "event": "UNIT_ACTION",
+            "actor": "4",
+            "kind": "CH_001",
+            "action": "cast_moving",
+            "clip": "walk",
+            "key": "r3.s2024",
+            "fx": "134267932"
+          },
+          {
+            "tick": 3573,
+            "event": "FEEDBACK_AUDIO",
+            "source": "4",
+            "kind": "orb_cast"
+          },
+          {
+            "tick": 3573,
+            "event": "CARDINAL_VOLLEY",
+            "source": "4",
+            "spell": "SP_006",
+            "group": "343"
+          }
+        ]
+      },
+      "vm_inside": [],
+      "active_probe_intervals": [],
+      "nearest_probe": [
+        "P4 r3.level7 control",
+        43393.9933005,
+        43394.0565622
+      ],
+      "cpu_polls_ms_relative": [
+        {
+          "start": -39.376,
+          "elapsed_to_seat": 18.466,
+          "hard_faults": 252,
+          "threads": 128
+        },
+        {
+          "start": 211.682,
+          "elapsed_to_seat": 14.665,
+          "hard_faults": 252,
+          "threads": 128
+        },
+        {
+          "start": 462.061,
+          "elapsed_to_seat": 16.318,
+          "hard_faults": 252,
+          "threads": 128
+        }
+      ],
+      "presenter_tid": 174152,
+      "presenter_nearby_snapshots": [
+        {
+          "q": 43464.8802752,
+          "cpu_100ns": 595000000,
+          "switches": 378598,
+          "state": 5,
+          "wait": 15
+        },
+        {
+          "q": 43465.1313328,
+          "cpu_100ns": 595000000,
+          "switches": 378609,
+          "state": 5,
+          "wait": 15
+        },
+        {
+          "q": 43465.3817121,
+          "cpu_100ns": 595156250,
+          "switches": 378666,
+          "state": 5,
+          "wait": 15
+        }
+      ],
+      "native_memory_poll_intervals_ms": [
+        0.0077
+      ],
+      "near_process": [
+        {
+          "unix_s": "1796232704.634203",
+          "qpc_s": "43463.9842396",
+          "pid": "174588",
+          "working_set_B": "1296433152",
+          "private_B": "1542078464",
+          "peak_working_set_B": "1305198592",
+          "client_w": "1920",
+          "client_h": "1080",
+          "foreground": "1",
+          "minimized": "0",
+          "window_observed": "1"
+        },
+        {
+          "unix_s": "1796232705.871417",
+          "qpc_s": "43465.2213517",
+          "pid": "174588",
+          "working_set_B": "1296723968",
+          "private_B": "1542647808",
+          "peak_working_set_B": "1305198592",
+          "client_w": "1920",
+          "client_h": "1080",
+          "foreground": "1",
+          "minimized": "0",
+          "window_observed": "1"
+        },
+        {
+          "unix_s": "1796232706.7822504",
+          "qpc_s": "43466.1326186",
+          "pid": "174588",
+          "working_set_B": "1297178624",
+          "private_B": "1544019968",
+          "peak_working_set_B": "1305198592",
+          "client_w": "1920",
+          "client_h": "1080",
+          "foreground": "1",
+          "minimized": "0",
+          "window_observed": "1"
+        }
+      ]
+    },
+    {
+      "cycle": 4,
+      "seat": "2",
+      "start_qpc": 44305.7712645,
+      "end_qpc": 44305.9274164,
+      "ms": 156.1519,
+      "peer_frames": {
+        "1": {
+          "complete_frames": 7,
+          "overlapping_max_ms": 30.912
+        },
+        "3": {
+          "complete_frames": 7,
+          "overlapping_max_ms": 30.9235
+        },
+        "4": {
+          "complete_frames": 8,
+          "overlapping_max_ms": 30.8386
+        }
+      },
+      "nearest_object_phase": "boss1",
+      "object_clock_offset_s": -0.2521861999994144,
+      "tick_range": [
+        9610,
+        9616
+      ],
+      "enclosing_anchors": [
+        {
+          "q": 44305.6752302,
+          "tick": 9610,
+          "event": "PERF_OBJECTS",
+          "phase": "boss1",
+          "enemies": "1",
+          "projectiles": "8",
+          "particles": "11",
+          "areas": "0"
+        },
+        {
+          "q": 44305.9947662,
+          "tick": 9616,
+          "event": "NATURAL_MARK",
+          "source_event": "BOSS_WARN"
+        }
+      ],
+      "callback": [],
+      "game_events": [
+        {
+          "tick": 9612,
+          "event": "AREA_CAST",
+          "source": "1",
+          "id": "1375",
+          "target": "0",
+          "spell": "SP_018"
+        },
+        {
+          "tick": 9612,
+          "event": "UNIT_ACTION",
+          "kind": "CH_001",
+          "actor": "1",
+          "action": "cast_moving",
+          "clip": "walk",
+          "fx": "134267932",
+          "key": "r4.a1375"
+        },
+        {
+          "tick": 9612,
+          "event": "AREA_PULSE",
+          "source": "1",
+          "id": "1375",
+          "spell": "SP_018"
+        },
+        {
+          "tick": 9612,
+          "event": "HIT_RESOLVED",
+          "kind": "spell",
+          "source": "1",
+          "target": "2",
+          "cast": "1375",
+          "spell": "SP_018",
+          "key": "r4.a1375.p1.t2"
+        },
+        {
+          "tick": 9612,
+          "event": "DAMAGE_APPLIED",
+          "kind": "spell",
+          "source": "1",
+          "target": "2",
+          "cast": "1375",
+          "spell": "SP_018",
+          "key": "r4.a1375.p1.t2",
+          "before": "100.00",
+          "after": "90.46"
+        },
+        {
+          "tick": 9612,
+          "event": "FEEDBACK_AUDIO",
+          "kind": "hit",
+          "source": "1"
+        },
+        {
+          "tick": 9612,
+          "event": "FRIENDLY_FIRE",
+          "kind": "spell",
+          "source": "1",
+          "target": "2",
+          "cast": "1375",
+          "spell": "SP_018",
+          "key": "r4.a1375.p1.t2"
+        },
+        {
+          "tick": 9616,
+          "event": "BOSS_WARN",
+          "kind": "barrage",
+          "source": "1388",
+          "id": "1",
+          "target": "2",
+          "key": "r4.v1388.1",
+          "group": "1"
+        },
+        {
+          "tick": 9616,
+          "event": "NATURAL_MARK",
+          "kind": "barrage",
+          "source": "1388",
+          "id": "1",
+          "target": "2",
+          "key": "r4.v1388.1",
+          "group": "1"
+        },
+        {
+          "tick": 9616,
+          "event": "BOSS_WARN",
+          "kind": "barrage",
+          "source": "1388",
+          "id": "2",
+          "target": "2",
+          "key": "r4.v1388.2",
+          "group": "1"
+        },
+        {
+          "tick": 9616,
+          "event": "NATURAL_MARK",
+          "kind": "barrage",
+          "source": "1388",
+          "id": "2",
+          "target": "2",
+          "key": "r4.v1388.2",
+          "group": "1"
+        },
+        {
+          "tick": 9616,
+          "event": "BOSS_WARN",
+          "kind": "barrage",
+          "source": "1388",
+          "id": "3",
+          "target": "2",
+          "key": "r4.v1388.3",
+          "group": "1"
+        },
+        {
+          "tick": 9616,
+          "event": "NATURAL_MARK",
+          "kind": "barrage",
+          "source": "1388",
+          "id": "3",
+          "target": "2",
+          "key": "r4.v1388.3",
+          "group": "1"
+        },
+        {
+          "tick": 9616,
+          "event": "FEEDBACK_STOP",
+          "kind": "hit"
+        },
+        {
+          "tick": 9616,
+          "event": "FEEDBACK_STOP",
+          "kind": "orb_cast"
+        },
+        {
+          "tick": 9616,
+          "event": "FEEDBACK_AUDIO",
+          "kind": "barrage",
+          "source": "0"
+        },
+        {
+          "tick": 9616,
+          "event": "BOSS_ATTACK_CUE",
+          "kind": "barrage",
+          "group": "1"
+        },
+        {
+          "tick": 9616,
+          "event": "UNIT_ACTION",
+          "kind": "BS_001",
+          "actor": "1388",
+          "action": "boss_barrage",
+          "clip": "attack1",
+          "fx": "0",
+          "key": "none"
+        },
+        {
+          "tick": 9616,
+          "event": "BOSS_ANIM",
+          "target": "1388",
+          "action": "barrage",
+          "clip": "attack1"
+        },
+        {
+          "tick": 9616,
+          "event": "BOSS_VIEW"
+        },
+        {
+          "tick": 9616,
+          "event": "AREA_END",
+          "source": "1",
+          "id": "1375",
+          "spell": "SP_018"
+        }
+      ],
+      "gameplay_controls": {
+        "1": [
+          {
+            "tick": 9612,
+            "event": "AREA_CAST",
+            "source": "1",
+            "spell": "SP_018",
+            "id": "1375"
+          },
+          {
+            "tick": 9612,
+            "event": "UNIT_ACTION",
+            "actor": "1",
+            "kind": "CH_001",
+            "action": "cast_moving",
+            "clip": "walk",
+            "key": "r4.a1375",
+            "fx": "134267932"
+          },
+          {
+            "tick": 9612,
+            "event": "FEEDBACK_AUDIO",
+            "source": "1",
+            "kind": "hit"
+          },
+          {
+            "tick": 9612,
+            "event": "FRIENDLY_FIRE",
+            "source": "1",
+            "kind": "spell",
+            "spell": "SP_018",
+            "key": "r4.a1375.p1.t2"
+          },
+          {
+            "tick": 9616,
+            "event": "BOSS_WARN",
+            "source": "1388",
+            "kind": "barrage",
+            "key": "r4.v1388.1",
+            "id": "1",
+            "group": "1"
+          },
+          {
+            "tick": 9616,
+            "event": "BOSS_WARN",
+            "source": "1388",
+            "kind": "barrage",
+            "key": "r4.v1388.2",
+            "id": "2",
+            "group": "1"
+          },
+          {
+            "tick": 9616,
+            "event": "BOSS_WARN",
+            "source": "1388",
+            "kind": "barrage",
+            "key": "r4.v1388.3",
+            "id": "3",
+            "group": "1"
+          },
+          {
+            "tick": 9616,
+            "event": "FEEDBACK_AUDIO",
+            "source": "0",
+            "kind": "barrage"
+          },
+          {
+            "tick": 9616,
+            "event": "UNIT_ACTION",
+            "actor": "1388",
+            "kind": "BS_001",
+            "action": "boss_barrage",
+            "clip": "attack1",
+            "key": "none",
+            "fx": "0"
+          }
+        ],
+        "2": [
+          {
+            "tick": 9612,
+            "event": "AREA_CAST",
+            "source": "1",
+            "spell": "SP_018",
+            "id": "1375"
+          },
+          {
+            "tick": 9612,
+            "event": "UNIT_ACTION",
+            "actor": "1",
+            "kind": "CH_001",
+            "action": "cast_moving",
+            "clip": "walk",
+            "key": "r4.a1375",
+            "fx": "134267932"
+          },
+          {
+            "tick": 9612,
+            "event": "FEEDBACK_AUDIO",
+            "source": "1",
+            "kind": "hit"
+          },
+          {
+            "tick": 9612,
+            "event": "FRIENDLY_FIRE",
+            "source": "1",
+            "kind": "spell",
+            "spell": "SP_018",
+            "key": "r4.a1375.p1.t2"
+          },
+          {
+            "tick": 9616,
+            "event": "BOSS_WARN",
+            "source": "1388",
+            "kind": "barrage",
+            "key": "r4.v1388.1",
+            "id": "1",
+            "group": "1"
+          },
+          {
+            "tick": 9616,
+            "event": "BOSS_WARN",
+            "source": "1388",
+            "kind": "barrage",
+            "key": "r4.v1388.2",
+            "id": "2",
+            "group": "1"
+          },
+          {
+            "tick": 9616,
+            "event": "BOSS_WARN",
+            "source": "1388",
+            "kind": "barrage",
+            "key": "r4.v1388.3",
+            "id": "3",
+            "group": "1"
+          },
+          {
+            "tick": 9616,
+            "event": "FEEDBACK_AUDIO",
+            "source": "0",
+            "kind": "barrage"
+          },
+          {
+            "tick": 9616,
+            "event": "UNIT_ACTION",
+            "actor": "1388",
+            "kind": "BS_001",
+            "action": "boss_barrage",
+            "clip": "attack1",
+            "key": "none",
+            "fx": "0"
+          }
+        ],
+        "3": [
+          {
+            "tick": 9612,
+            "event": "AREA_CAST",
+            "source": "1",
+            "spell": "SP_018",
+            "id": "1375"
+          },
+          {
+            "tick": 9612,
+            "event": "UNIT_ACTION",
+            "actor": "1",
+            "kind": "CH_001",
+            "action": "cast_moving",
+            "clip": "walk",
+            "key": "r4.a1375",
+            "fx": "134267932"
+          },
+          {
+            "tick": 9612,
+            "event": "FEEDBACK_AUDIO",
+            "source": "1",
+            "kind": "hit"
+          },
+          {
+            "tick": 9612,
+            "event": "FRIENDLY_FIRE",
+            "source": "1",
+            "kind": "spell",
+            "spell": "SP_018",
+            "key": "r4.a1375.p1.t2"
+          },
+          {
+            "tick": 9616,
+            "event": "BOSS_WARN",
+            "source": "1388",
+            "kind": "barrage",
+            "key": "r4.v1388.1",
+            "id": "1",
+            "group": "1"
+          },
+          {
+            "tick": 9616,
+            "event": "BOSS_WARN",
+            "source": "1388",
+            "kind": "barrage",
+            "key": "r4.v1388.2",
+            "id": "2",
+            "group": "1"
+          },
+          {
+            "tick": 9616,
+            "event": "BOSS_WARN",
+            "source": "1388",
+            "kind": "barrage",
+            "key": "r4.v1388.3",
+            "id": "3",
+            "group": "1"
+          },
+          {
+            "tick": 9616,
+            "event": "FEEDBACK_AUDIO",
+            "source": "0",
+            "kind": "barrage"
+          },
+          {
+            "tick": 9616,
+            "event": "UNIT_ACTION",
+            "actor": "1388",
+            "kind": "BS_001",
+            "action": "boss_barrage",
+            "clip": "attack1",
+            "key": "none",
+            "fx": "0"
+          }
+        ],
+        "4": [
+          {
+            "tick": 9612,
+            "event": "AREA_CAST",
+            "source": "1",
+            "spell": "SP_018",
+            "id": "1375"
+          },
+          {
+            "tick": 9612,
+            "event": "UNIT_ACTION",
+            "actor": "1",
+            "kind": "CH_001",
+            "action": "cast_moving",
+            "clip": "walk",
+            "key": "r4.a1375",
+            "fx": "134267932"
+          },
+          {
+            "tick": 9612,
+            "event": "FEEDBACK_AUDIO",
+            "source": "1",
+            "kind": "hit"
+          },
+          {
+            "tick": 9612,
+            "event": "FRIENDLY_FIRE",
+            "source": "1",
+            "kind": "spell",
+            "spell": "SP_018",
+            "key": "r4.a1375.p1.t2"
+          },
+          {
+            "tick": 9616,
+            "event": "BOSS_WARN",
+            "source": "1388",
+            "kind": "barrage",
+            "key": "r4.v1388.1",
+            "id": "1",
+            "group": "1"
+          },
+          {
+            "tick": 9616,
+            "event": "BOSS_WARN",
+            "source": "1388",
+            "kind": "barrage",
+            "key": "r4.v1388.2",
+            "id": "2",
+            "group": "1"
+          },
+          {
+            "tick": 9616,
+            "event": "BOSS_WARN",
+            "source": "1388",
+            "kind": "barrage",
+            "key": "r4.v1388.3",
+            "id": "3",
+            "group": "1"
+          },
+          {
+            "tick": 9616,
+            "event": "FEEDBACK_AUDIO",
+            "source": "0",
+            "kind": "barrage"
+          },
+          {
+            "tick": 9616,
+            "event": "UNIT_ACTION",
+            "actor": "1388",
+            "kind": "BS_001",
+            "action": "boss_barrage",
+            "clip": "attack1",
+            "key": "none",
+            "fx": "0"
+          }
+        ]
+      },
+      "vm_inside": [
+        {
+          "offset_ms": 17.51,
+          "tid": "143628",
+          "op": "98",
+          "size_B": "2920448",
+          "flags": "12288"
+        },
+        {
+          "offset_ms": 17.513,
+          "tid": "143628",
+          "op": "99",
+          "size_B": "4096",
+          "flags": "16384"
+        },
+        {
+          "offset_ms": 17.517,
+          "tid": "143628",
+          "op": "99",
+          "size_B": "4096",
+          "flags": "16384"
+        }
+      ],
+      "active_probe_intervals": [],
+      "nearest_probe": [
+        "P4_camp4.json",
+        44333.463319,
+        44333.5666339
+      ],
+      "cpu_polls_ms_relative": [
+        {
+          "start": -68.048,
+          "elapsed_to_seat": 14.716,
+          "hard_faults": 70,
+          "threads": 128
+        },
+        {
+          "start": 182.529,
+          "elapsed_to_seat": 15.582,
+          "hard_faults": 70,
+          "threads": 128
+        }
+      ],
+      "presenter_tid": 172396,
+      "presenter_nearby_snapshots": [
+        {
+          "q": 44305.7032166,
+          "cpu_100ns": 901093750,
+          "switches": 682995,
+          "state": 5,
+          "wait": 15
+        },
+        {
+          "q": 44305.9537933,
+          "cpu_100ns": 901093750,
+          "switches": 683047,
+          "state": 5,
+          "wait": 6
+        }
+      ],
+      "native_memory_poll_intervals_ms": [
+        0.0054
+      ],
+      "near_process": [
+        {
+          "unix_s": "1796233545.303625",
+          "qpc_s": "44304.6530953",
+          "pid": "160688",
+          "working_set_B": "1264361472",
+          "private_B": "1566953472",
+          "peak_working_set_B": "1288814592",
+          "client_w": "1920",
+          "client_h": "1080",
+          "foreground": "0",
+          "minimized": "0",
+          "window_observed": "1"
+        },
+        {
+          "unix_s": "1796233546.215225",
+          "qpc_s": "44305.5649536",
+          "pid": "160688",
+          "working_set_B": "1264357376",
+          "private_B": "1566695424",
+          "peak_working_set_B": "1288814592",
+          "client_w": "1920",
+          "client_h": "1080",
+          "foreground": "0",
+          "minimized": "0",
+          "window_observed": "1"
+        },
+        {
+          "unix_s": "1796233547.1922185",
+          "qpc_s": "44306.5423274",
+          "pid": "160688",
+          "working_set_B": "1267789824",
+          "private_B": "1569800192",
+          "peak_working_set_B": "1288814592",
+          "client_w": "1920",
+          "client_h": "1080",
+          "foreground": "0",
+          "minimized": "0",
+          "window_observed": "1"
+        }
+      ]
+    }
+  ],
+  "widespread_menu_stack_sample_count": 19,
+  "vm_trace": {
+    "run": "5707854b1277437ea52c8f065cac29ec",
+    "pids": {
+      "159560": "1",
+      "160688": "2",
+      "157372": "3",
+      "174588": "4"
+    },
+    "frequency_hz": 10000000,
+    "start_qpc": 42225.8990633,
+    "stop_qpc": 44340.7255702,
+    "rows": {
+      "1": 17898,
+      "4": 17432,
+      "2": 17229,
+      "3": 19840
+    },
+    "after_exit_omitted": {
+      "1": 966,
+      "2": 959,
+      "4": 266
+    },
+    "events_lost": 0,
+    "realtime_buffers_lost": 0,
+    "consumer_events_lost": 0,
+    "read_status": [
+      0
+    ],
+    "errors": [],
+    "guard_exit": 0
+  },
+  "round3_field_controls": {
+    "3": {
+      "field_ticks_excluding_menu_edges": 9235,
+      "field_over_200ms_callback_ticks": [
+        5885
+      ],
+      "flash_134267932": {
+        "ticks": 2594,
+        "above_200ms_ticks": [
+          5885
+        ],
+        "at_most_200ms": 2593
+      },
+      "one_or_more_SP_006": {
+        "ticks": 1171,
+        "above_200ms_ticks": [],
+        "at_most_200ms": 1171
+      },
+      "one_or_more_SP_007": {
+        "ticks": 458,
+        "above_200ms_ticks": [
+          5885
+        ],
+        "at_most_200ms": 457
+      },
+      "P1_SP007_and_P2_SP006": {
+        "ticks": 20,
+        "above_200ms_ticks": [],
+        "at_most_200ms": 20
+      },
+      "P4_SP006": {
+        "ticks": 565,
+        "above_200ms_ticks": [],
+        "at_most_200ms": 565
+      },
+      "P3_SP007_and_P4_SP007": {
+        "ticks": 248,
+        "above_200ms_ticks": [
+          5885
+        ],
+        "at_most_200ms": 247
+      }
+    },
+    "4": {
+      "field_ticks_excluding_menu_edges": 9235,
+      "field_over_200ms_callback_ticks": [
+        2987,
+        3573
+      ],
+      "flash_134267932": {
+        "ticks": 2594,
+        "above_200ms_ticks": [
+          2987,
+          3573
+        ],
+        "at_most_200ms": 2592
+      },
+      "one_or_more_SP_006": {
+        "ticks": 1171,
+        "above_200ms_ticks": [
+          2987,
+          3573
+        ],
+        "at_most_200ms": 1169
+      },
+      "one_or_more_SP_007": {
+        "ticks": 458,
+        "above_200ms_ticks": [
+          2987
+        ],
+        "at_most_200ms": 457
+      },
+      "P1_SP007_and_P2_SP006": {
+        "ticks": 20,
+        "above_200ms_ticks": [
+          2987
+        ],
+        "at_most_200ms": 19
+      },
+      "P4_SP006": {
+        "ticks": 565,
+        "above_200ms_ticks": [
+          3573
+        ],
+        "at_most_200ms": 564
+      },
+      "P3_SP007_and_P4_SP007": {
+        "ticks": 248,
+        "above_200ms_ticks": [],
+        "at_most_200ms": 248
+      }
+    }
+  },
+  "bytes_2920448_allocations_roomwide": 1
+}

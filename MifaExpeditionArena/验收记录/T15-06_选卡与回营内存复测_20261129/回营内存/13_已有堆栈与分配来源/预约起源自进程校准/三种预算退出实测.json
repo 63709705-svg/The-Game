@@ -1,0 +1,54 @@
+[
+  {
+    "status": "passed",
+    "scenario": "event_limit",
+    "pid": 174556,
+    "reason": "entry_count",
+    "limits": {
+      "entries": 2,
+      "wall_ms": 2000.0,
+      "measured_stop_ms": 250.0
+    },
+    "observed_entries": 2,
+    "largest_verified_stack_frames": 26,
+    "measured_stop_ms": 8.106799999950454,
+    "cutoff_after_ms": 27.00850000110222,
+    "detach_ms": 31.47480000188807,
+    "at_debug_event_when_stopped": true,
+    "remaining_breakpoints": 0,
+    "detach_hresult": 0,
+    "child_completed_operations": 15,
+    "child_saw_debugger_at_end": false,
+    "exit_code": 0
+  },
+  {
+    "status": "passed",
+    "scenario": "paused_limit",
+    "pid": 170736,
+    "reason": "observed_pause",
+    "limits": {
+      "entries": 64,
+      "wall_ms": 2000.0,
+      "measured_stop_ms": 0.2
+    },
+    "observed_entries": 1,
+    "largest_verified_stack_frames": 25,
+    "measured_stop_ms": 5.998699998599477,
+    "cutoff_after_ms": 8.366400004888419,
+    "detach_ms": 33.84419999929378,
+    "at_debug_event_when_stopped": true,
+    "remaining_breakpoints": 0,
+    "detach_hresult": 0,
+    "child_completed_operations": 15,
+    "child_saw_debugger_at_end": false,
+    "exit_code": 0
+  },
+  {
+    "scenario": "idle_limit",
+    "status": "failed",
+    "error": [
+      "OSError: exception: access violation reading 0x0000000000001100"
+    ],
+    "returncode": 1
+  }
+]

@@ -1,0 +1,92 @@
+{
+  "scope": "Bundled Y3 ui.lua public methods and actual project HUD use",
+  "binding_file": "maps/EntryMap/script/y3/object/scene_object/ui.lua",
+  "binding_sha256": "1678cbc270220ad2b8dceece99e23433846972f622448c91c489200d17ab5077",
+  "public_methods_count": 139,
+  "methods": {
+    "create_child": {
+      "first_line": 111,
+      "last_line": 113,
+      "direct_engine_calls": []
+    },
+    "set_visible": {
+      "first_line": 176,
+      "last_line": 179,
+      "direct_engine_calls": [
+        "GameAPI.set_ui_comp_visible"
+      ]
+    },
+    "set_text": {
+      "first_line": 243,
+      "last_line": 246,
+      "direct_engine_calls": [
+        "GameAPI.set_ui_comp_text"
+      ]
+    },
+    "set_ui_size": {
+      "first_line": 327,
+      "last_line": 330,
+      "direct_engine_calls": [
+        "GameAPI.set_ui_comp_size"
+      ]
+    },
+    "set_widget_relative_scale": {
+      "first_line": 639,
+      "last_line": 642,
+      "direct_engine_calls": [
+        "GameAPI.set_ui_comp_scale"
+      ]
+    },
+    "set_image": {
+      "first_line": 187,
+      "last_line": 192,
+      "direct_engine_calls": [
+        "GameAPI.set_ui_comp_image_with_icon"
+      ]
+    },
+    "is_visible": {
+      "first_line": 1177,
+      "last_line": 1179,
+      "direct_engine_calls": [
+        "GameAPI.get_ui_comp_visible"
+      ]
+    },
+    "is_real_visible": {
+      "first_line": 1183,
+      "last_line": 1190,
+      "direct_engine_calls": []
+    },
+    "set_absolute_pos": {
+      "first_line": 1205,
+      "last_line": 1208,
+      "direct_engine_calls": [
+        "GameAPI.set_ui_comp_world_pos"
+      ]
+    },
+    "set_button_enable": {
+      "first_line": 317,
+      "last_line": 320,
+      "direct_engine_calls": [
+        "GameAPI.set_ui_comp_enable"
+      ]
+    },
+    "set_intercepts_operations": {
+      "first_line": 280,
+      "last_line": 283,
+      "direct_engine_calls": [
+        "GameAPI.set_ui_comp_swallow"
+      ]
+    }
+  },
+  "existing_layout_uses": {
+    "file": "maps/EntryMap/script/mifa_meta_view.lua",
+    "matches": [
+      78,
+      146,
+      223,
+      255
+    ]
+  },
+  "public_method_names_containing_atlas_or_texture": [],
+  "interpretation": "Each recorded UI setter targets a control handle. The visibility helper checks each parent. The queried API surface exposes no per-label atlas-dimension setter by name. This does not identify which control or engine atlas owns the measured REP STOSB buffer."
+}

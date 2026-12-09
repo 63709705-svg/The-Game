@@ -1,0 +1,150 @@
+{
+  "passed": true,
+  "run": "02bd8a1e37144f298f94101efdc55ab5",
+  "session": "1795601176",
+  "native_clients": 1,
+  "cases_per_client": 73,
+  "shared_events": 401,
+  "shared_sha256": "7a80e0311d57b4159fb7121300db2110ea0907f716140a60b2958d304b794320",
+  "owners": {
+    "1": [
+      {
+        "batch": "r1.level2",
+        "offered": [
+          "UG_006",
+          "UG_007",
+          "UG_008"
+        ],
+        "selected": "UG_006",
+        "rank": 1,
+        "native_button": "runtime_ui_comp_30"
+      },
+      {
+        "batch": "r1.level3",
+        "offered": [
+          "SP_007",
+          "SP_013",
+          "SP_003"
+        ],
+        "selected": "SP_007",
+        "rank": 1,
+        "native_button": "runtime_ui_comp_30"
+      },
+      {
+        "batch": "r1.level4",
+        "offered": [
+          "UG_006",
+          "UG_007",
+          "UG_008"
+        ],
+        "selected": "UG_007",
+        "rank": 1,
+        "native_button": "runtime_ui_comp_39"
+      },
+      {
+        "batch": "r1.level5",
+        "offered": [
+          "SP_007",
+          "SP_013",
+          "SP_003"
+        ],
+        "selected": "SP_013",
+        "rank": 1,
+        "native_button": "runtime_ui_comp_39"
+      },
+      {
+        "batch": "r1.level6",
+        "offered": [
+          "UG_006",
+          "UG_007",
+          "UG_008"
+        ],
+        "selected": "UG_008",
+        "rank": 1,
+        "native_button": "runtime_ui_comp_48"
+      },
+      {
+        "batch": "r1.level7",
+        "offered": [
+          "SP_007",
+          "SP_013",
+          "SP_003"
+        ],
+        "selected": "SP_003",
+        "rank": 2,
+        "native_button": "runtime_ui_comp_48"
+      },
+      {
+        "batch": "r1.EV_002",
+        "offered": [
+          "AU_007",
+          "AU_008"
+        ],
+        "selected": "AU_008",
+        "rank": 1,
+        "native_button": "runtime_ui_comp_89"
+      }
+    ]
+  },
+  "first_round": {
+    "unique_xp_shards": 23,
+    "team_xp": 138,
+    "team_level": 7,
+    "seal_breakers": [
+      "SP_013",
+      "SP_003",
+      "SP_003"
+    ],
+    "vortex_seal_hp": [
+      30.0,
+      19.0,
+      8.0,
+      0.0
+    ],
+    "overlap_tick": 450,
+    "auto_ticks": 110,
+    "auto_source": 1,
+    "automatic": {
+      "SP_003": {
+        "casts": 6,
+        "enemy_hits": 6,
+        "first_hit": "r1.s10",
+        "first_hp": [
+          977.0,
+          964.9
+        ]
+      },
+      "SP_007": {
+        "casts": 3,
+        "enemy_hits": 1,
+        "first_hit": "r1.a4.p1.t37",
+        "first_hp": [
+          946.75,
+          924.75
+        ]
+      },
+      "SP_013": {
+        "casts": 1,
+        "enemy_hits": 3,
+        "first_hit": "r1.a6.p1.t37",
+        "first_hp": [
+          888.45,
+          877.45
+        ]
+      }
+    }
+  },
+  "isolated_pool_cases": [
+    "slots_acquire_and_upgrade",
+    "slots_full_preserves_existing",
+    "slots_max_level_filtered",
+    "imprint_normal_unlocks",
+    "imprint_three_and_one_per_owner",
+    "imprint_owner_and_replay",
+    "imprint_general_fallback",
+    "imprint_both_pools_empty",
+    "isolated_build_unchanged"
+  ],
+  "rounds_completed": 3,
+  "returned_to_preparation": 4
+}

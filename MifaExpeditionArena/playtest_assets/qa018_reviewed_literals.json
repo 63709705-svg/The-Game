@@ -1,0 +1,1496 @@
+{
+ "reasons": {
+  "debug": "专项的流程标识、复测按钮操作码、断言或诊断格式",
+  "command": "配置和同步操作的键、权限选项或调试选择器",
+  "attribute": "构筑属性或配置验错字段的内部键",
+  "trace": "战斗事件名、攻击数据索引、收据键或诊断格式",
+  "widget": "构筑面板的内部控件索引，实际展示中文",
+  "spell": "术式控制器、状态标记、音效、动作键或内部原因码"
+ },
+ "files": {
+  "mifa_account.lua": {
+   "34677a3b9c06a39379f8690a379477030f2de9b92ace0dd5b0b7268e320186c5": [
+    14,
+    "command"
+   ],
+   "1747df46fd99e3cb8351010bc0c6a4412a9fb8259e61d4b47b8d79ccc4922372": [
+    14,
+    "command"
+   ],
+   "74ab2b1b3c32a389f2036a09a23d928ac8b34229d8bba58af7f6364f1c91f069": [
+    15,
+    "command"
+   ],
+   "e18be16ff8bbb84bae153fc7c983e7cb0d305782299def26e2824a3c9b9b2de4": [
+    15,
+    "command"
+   ],
+   "47dce562293ac524cc2f84fa184ef402b5a38472669745208c41cbcd9d6846e9": [
+    16,
+    "command"
+   ],
+   "b6191e96a863834576c2fb0e99f2e10a66f6142358f056c480d33ea2e0406f45": [
+    16,
+    "command"
+   ]
+  },
+  "mifa_account_check.lua": {
+   "d0c4282f2ac7b9cc80c9a241f9cf3004915766141cc381bbf51c1d966c10cd50": [
+    11,
+    "debug"
+   ]
+  },
+  "mifa_account_edge_check.lua": {
+   "46542c0673aa513ec1391100de96f30c9318b76abf4cdf27a1d2a9fec2e7c16d": [
+    56,
+    "debug"
+   ]
+  },
+  "mifa_action_check.lua": {
+   "9b23216a186d5dd3339c8a898e7e69ee52a22d3109e58db4341f57ed7af4bc66": [
+    76,
+    "debug"
+   ]
+  },
+  "mifa_area_check.lua": {
+   "fe17aaddef1029cf61d4d75fa8c1360aee54a3437f719b534dcbedb6a3c69ee6": [
+    141,
+    "debug"
+   ]
+  },
+  "mifa_area_spells.lua": {
+   "0e2a19d43473987f6e0ba41587567496479c86af28d8d5b9cbc325ee83ac6bd8": [
+    139,
+    "spell"
+   ],
+   "104e95a7edfac961fa23b324e055e27f87d21238d13fa40ba3eef4844262bb9d": [
+    180,
+    "spell"
+   ],
+   "af21ce8138789f5bcfd4b1dfb08abbe2bd97b87c4f35bd89a03e9a14da40def7": [
+    216,
+    "spell"
+   ]
+  },
+  "mifa_arena.lua": {
+   "38d6720d13ea6d85fa676f4bfac008dfc6ef8c11efc44fc1ba2b6bb561df42ef": [
+    1059,
+    "command"
+   ],
+   "a951c88d40e573255924aa385ea0d074e8a66dc20cda7a40335e8b5b2e127c41": [
+    1127,
+    "command"
+   ],
+   "92f8b0dc8992ff372b7ff5b57ad4c5f652e13bf1a1c36b5965eae996f0206a36": [
+    1227,
+    "command"
+   ]
+  },
+  "mifa_armor_edge_check.lua": {
+   "aa52201f28c6ca08aa52366c74eb86a86c583b8bb3e2638bd427918a43eee67f": [
+    44,
+    "debug"
+   ],
+   "10a7238df77de9dfe0775ce5a9aed1926129665202a80f8f442aae6ea9a6acde": [
+    113,
+    "debug"
+   ],
+   "31e52ac0710613638527d1f97eb997d38c2d6d87c2ecce07dadd7b65e92f5717": [
+    158,
+    "debug"
+   ]
+  },
+  "mifa_art_check.lua": {
+   "1ba3cb2a00f7c9dd5d2034edf196bdf5221917c316152b34b43846521fd54f0d": [
+    53,
+    "debug"
+   ],
+   "c8b02c44ca859316ec3c1cd043deaeb1cf5764e54f7b81c1a17bf6718076f9da": [
+    62,
+    "debug"
+   ],
+   "16f82c9eeb1abbd3ff7ed003b8f2813dafe73917d2dbd91b3a17cb65af9a17ec": [
+    85,
+    "debug"
+   ],
+   "c9f44af25081fd29ca8aaae274b487fa0bbc28529bfe6f8b84402955f6468e78": [
+    100,
+    "debug"
+   ]
+  },
+  "mifa_battle_relic_check.lua": {
+   "d9d312d91b3fc8a61c81a0d616e738ffdfb3073bf9c5b98b635b0df31e386866": [
+    35,
+    "debug"
+   ]
+  },
+  "mifa_beam_check.lua": {
+   "59e9fe60d6758e13dfb00883d78f35b3f7b6a45ba1cd84a27d35c60a65465673": [
+    95,
+    "debug"
+   ],
+   "d31aa2804e7a4bef78eba4a466001aecc30112dea6915b931a4afd437ceddd6a": [
+    100,
+    "debug"
+   ],
+   "3ce87e2126b467a6f676f5fb9986715cb70c9721fc94470ffa437dfa42cb1c7e": [
+    108,
+    "debug"
+   ],
+   "aa61cde60f548cdb467d1531ca0fe6d5597e911e850cb0582a1caee77172b799": [
+    127,
+    "debug"
+   ],
+   "0e3513e3d1aacd7388e1907a7d8d7c51037fddfdb4c0be7b729c244fe7c6adde": [
+    148,
+    "debug"
+   ],
+   "ce5aa5b648b2f5b842b59fdc04b99b1df1f3b2188020131b666fa83c4fd9f1d3": [
+    154,
+    "debug"
+   ],
+   "acd6adcbc07ac015cb8eadf0907dedc51aec5505d18b10d1c5fe0a49ddd89c6d": [
+    157,
+    "debug"
+   ],
+   "d5a797c2c38088406df6fa2edbc8f137de746ac29f76bf4114286cfd338f8fd9": [
+    159,
+    "debug"
+   ]
+  },
+  "mifa_boss_attack_check.lua": {
+   "279df0929a051ab83c808bfc666f66356202494ff1d199aec1941eb34afddb99": [
+    87,
+    "debug"
+   ]
+  },
+  "mifa_boss_attacks.lua": {
+   "dc776a0b4e291452f69b564be932c4d421836be0fd4c77605ace3296b5e31c5a": [
+    67,
+    "trace"
+   ],
+   "2e9f08b393f445c173c43816415f14c2e0aedaf9e17bef8126084a95ed40a67f": [
+    93,
+    "trace"
+   ],
+   "edaf1c8a3c211d9ffe9e13ee992f5b21b4024ff365e07cdaacfc8da49ee1e30e": [
+    93,
+    "trace"
+   ],
+   "2f21a26016adfa16ea968b2352111b9689484862ced55174d022a53bd83cc8a8": [
+    205,
+    "trace"
+   ],
+   "6529e1e022cc6dd612e5f64df1df6f63b804d9b0bcc47fb82073288327320a59": [
+    205,
+    "trace"
+   ],
+   "2b70f6319079501ed0083e323cd3006daefe2f1a7da738e52b8a31759a7665f5": [
+    74,
+    "trace"
+   ]
+  },
+  "mifa_boss_check.lua": {
+   "162a3d0de3769befbc791898ac29856955b25a211c571254b82ef2ac59da309e": [
+    41,
+    "debug"
+   ]
+  },
+  "mifa_build_card_rules.lua": {
+   "0936ece6d7d2861b8b5eb09b635c53858d42df9de58c404bad2dcb03a8dc98bf": [
+    3,
+    "attribute"
+   ],
+   "d3715fcfdd437805de5432c8727e0bb7cdd0009bda953fbd576c8550e6464507": [
+    6,
+    "attribute"
+   ],
+   "4ec0a99e7206237a9a888c88dd7c3183d26bdc2097f78e3d01066d3842dba7c4": [
+    9,
+    "attribute"
+   ],
+   "94d35cabc3329091bf326ae6034915d86d33c8a2fbc85fe26c89df583ff66886": [
+    12,
+    "attribute"
+   ],
+   "106323b2f9e5f60966934c0a4ea9643cb3eae7e2415830261620dd45ab3a5912": [
+    17,
+    "attribute"
+   ],
+   "8d468c68fd7000d8888c35ff0f25517a823bff7364df2cf3b10524d9b7825f53": [
+    18,
+    "attribute"
+   ],
+   "7fd75e246a52083aa30048c1367e4c3a62866a5b59cc0b694ea13a0a302eac41": [
+    23,
+    "attribute"
+   ]
+  },
+  "mifa_build_check.lua": {
+   "89511d5606721f00785abeaef141d75d1b89777412e1e72ee744407ac67b53bc": [
+    103,
+    "debug"
+   ]
+  },
+  "mifa_build_config_data.lua": {
+   "17320375d3f0b3c080db45d334d8ecdaac2e07b87232ebff0ee7df5d6aab99fa": [
+    61,
+    "attribute"
+   ],
+   "794ec9698d8b6a547faef9ae73c9ec8d24f6738ad7b79eabb110f01f0a99e529": [
+    63,
+    "attribute"
+   ],
+   "35af55a5319ae031747d2cf7b6015fd0c13813c31cb495ac6a5f1803ff3f9088": [
+    64,
+    "attribute"
+   ],
+   "9841c1375a42b33a63ab649826b8453aa3de1fe009055adbf67a577e8d6c13a1": [
+    67,
+    "attribute"
+   ],
+   "d02da177d1b2214810ee51fe1ff30f4c209f91af9bc623dca9345818528a831c": [
+    70,
+    "attribute"
+   ],
+   "81ec592de981860967ae2e4bccaf7a9b1f9344d9c56abe57abde3f6acb54b106": [
+    71,
+    "attribute"
+   ],
+   "7b954ed9b7913a4a327a1af1b38b86aa9c7e35dbf0335f92825d6fb15fcc3954": [
+    73,
+    "attribute"
+   ]
+  },
+  "mifa_build_config_loader.lua": {
+   "c532699af872908e5b026d3e0b3dd2f433d36c70b0bfb35dd96d6906cd14caa3": [
+    18,
+    "attribute"
+   ],
+   "90d20d959d11b491c243605d9f41c49ad06ece4610d6e2970bff9f7db45080de": [
+    18,
+    "attribute"
+   ],
+   "a0c05f3de5902d4abced3db1d8ee15e3042307790fa240cd2e18ba250b403fc5": [
+    18,
+    "attribute"
+   ],
+   "06c7640bbe900dfc7ff787b90ec4c025f41264e194b77919a5e490f845977324": [
+    19,
+    "attribute"
+   ],
+   "da9704d3da2db4e43c24898e069278ed6afcd2c066e56de8c07227b90812c596": [
+    19,
+    "attribute"
+   ],
+   "845c7d83edd3b13667c18b2f17aea4fd2250f2960ea12a8249642345e9612ce6": [
+    20,
+    "attribute"
+   ],
+   "156d15d5cc5369e99aa09c0fed014f6ead0d2963e79ce2e7421a34502db20e3f": [
+    21,
+    "attribute"
+   ],
+   "1113e682974eb1271147f342612d9d0ca5a0d964105d46a4dd2d8c5bf9b0653c": [
+    68,
+    "attribute"
+   ],
+   "b1301ee362ed317a1ff100ebd033ec47d53589524367e0ee6e5458ca8b37bfaf": [
+    104,
+    "attribute"
+   ],
+   "0f20180bf2f9e7193be12ea74b7ce782f8ab4e5ca44c496db14a85fcdc464f3e": [
+    108,
+    "attribute"
+   ],
+   "c2a7df446f2ae450f4de5010346b8c4bac28bdc9464df2d91f518fd84eb06410": [
+    109,
+    "attribute"
+   ],
+   "77d44f064c212459ef1fbb028509ce1cb63ac6a706785c0b46afbf53fcebfe36": [
+    162,
+    "attribute"
+   ],
+   "cd00d64fcfa0d1d01e34f5ce8f9095d35ac721f732121d8cfc6543caa91c9fab": [
+    274,
+    "attribute"
+   ],
+   "0be6b998f5a26cc434ecf8cc91f0b7202856c465ef87a69a47747b188c868a52": [
+    291,
+    "attribute"
+   ],
+   "b743f997417f080c425c9fccebc90b0122f945f6a21da724d38f5e67a169627d": [
+    294,
+    "attribute"
+   ],
+   "395e591cc7f60028deafe30fdfc5ee19491bacc914f2da8b36c9cea2dbfb21ff": [
+    292,
+    "attribute"
+   ]
+  },
+  "mifa_burst_check.lua": {
+   "c2350d720c79e9d76479f24b1667d2d6f16a0dc62c8c782b938f84fb3700ba0e": [
+    80,
+    "debug"
+   ]
+  },
+  "mifa_buzzsaw_check.lua": {
+   "f6af01426750d414364223ca6d980a1f16303d2aed45743b20b8ad4387cd47e1": [
+    38,
+    "debug"
+   ],
+   "d640863134d90b80282fd640e43a21999208726655ef2d742acc5179bd3b49f7": [
+    84,
+    "debug"
+   ]
+  },
+  "mifa_card_actions_check.lua": {
+   "506901351e83c4a242a931a57115d0e9f656efadaa667124de2d1a8030153aee": [
+    17,
+    "debug"
+   ],
+   "a2230c7221e29627b274034ca1bf8d13e77a18930374331b2ac8f746c97548a6": [
+    67,
+    "debug"
+   ],
+   "c3e3fa686a7ab65a27298ea251ce97f0e1c9fd945734d51be2dcb36e476e7df9": [
+    122,
+    "debug"
+   ],
+   "c9f82d4fb610747865be3690426c0cc1573284ae8aec65c710643652d4a6a7e4": [
+    126,
+    "debug"
+   ],
+   "6988ebf4593aa9cbc978ca7fb4e3539ed83e73c944bc2a696dd5d5bf47d271fd": [
+    128,
+    "debug"
+   ],
+   "bbd2d08a8819984e72b74c205f6f4e3cd09f0393dff0af95def2a99b14c1979e": [
+    128,
+    "debug"
+   ],
+   "d64beb1c8e491fd368279e0fe361b813c53277afd73b9f3d3f84ac5363181463": [
+    133,
+    "debug"
+   ],
+   "eb923e86f7a8d0ecabf036a1f4e96f212d4805c7f8e4af03725c34c54066e0ea": [
+    143,
+    "debug"
+   ],
+   "e0d135475112a9da1795200de3d12d29d3efa507ff3fe09cb7625e0d6d1d0476": [
+    218,
+    "debug"
+   ],
+   "0e5470492c768e6852be6b0b5cc6bd63d0f94c0b8f021e51c99f8b92d0b4ace2": [
+    218,
+    "debug"
+   ],
+   "0f51d5cde1ada5a50496bb05ac831339367ad7a35a8378ee565fb9b429a4fc91": [
+    219,
+    "debug"
+   ],
+   "cec16e6131b2ed6ba8e7539d5b704e2465430c521b974c60d5f6121658d95fa0": [
+    219,
+    "debug"
+   ],
+   "fa57b73d7bb7092774800d79b726f3b4b3f88048253173eb5d161e0f5fde35ec": [
+    220,
+    "debug"
+   ],
+   "ef040bbcebbf060775d005e78bae7f746bc6aff36668660b941ec35ed1a88a65": [
+    250,
+    "debug"
+   ],
+   "b6f96853fdbdd9a065169d9f36984dcf10e7015b29de59328c2702cf469ce375": [
+    256,
+    "debug"
+   ],
+   "69833c14d6ed0736e87f8edb7ac2890cff4cc9ccce4d3efe9e99fa6cb9a33526": [
+    256,
+    "debug"
+   ],
+   "32149652e939789fd88e5891c24f0319390ff706dd326c3cda35add8ffd9b263": [
+    257,
+    "debug"
+   ],
+   "b28cdd96aa54fdbefe0a3913d3813b1e15cbc62eb426d04237cd441f00b9e963": [
+    258,
+    "debug"
+   ],
+   "ab78408f0dcc3d7a3a6d17b0b76512ff00a9174ab8f145b4d60ccfe6bc2900d8": [
+    262,
+    "debug"
+   ],
+   "06347bd0cd810f8118e60ffc2b707f204cd45c80310fccedb2002e1e6d8e03d9": [
+    262,
+    "debug"
+   ],
+   "9efaca847530ef6c3f0b644c665a52ebbd0e896c4a3be2fa80cb74cb820ee9a6": [
+    273,
+    "debug"
+   ]
+  },
+  "mifa_cardinal_check.lua": {
+   "3da8b8bfa4025ad795c15297eea33e0377ac4789e68453813f3c879db7a63d8b": [
+    72,
+    "debug"
+   ],
+   "1843644e5b3217a2ba29cbd10fc16dc824a383ccc0d8bced4fe54645d3f4ce3d": [
+    72,
+    "debug"
+   ],
+   "75b5fd2d9892f311d0fdd7be75e412714c850e509f5745cb76982e57711df789": [
+    155,
+    "debug"
+   ],
+   "1e70f394ff0872b731225b3afd5bca520166d5e106e30602f458e7ff079f19e7": [
+    157,
+    "debug"
+   ],
+   "8099f7b51dd6bb5eb395f14592ee38d835c4cd12c6d36b7cf9baf13df597d270": [
+    177,
+    "debug"
+   ],
+   "be51c70331db3f00faa890c25b22e7594e9c5338d2aba688390a0615cd4de6a9": [
+    243,
+    "debug"
+   ],
+   "b77f6569328569472f917d9090cce1cdb77ba458fc0534db1d2ed7c1209d8639": [
+    266,
+    "debug"
+   ]
+  },
+  "mifa_chest_pin_rights_check.lua": {
+   "f8ab227a839d1aaa4d3e9b48dfef22ffe94889ce64ec4de60a2379ab33c2034e": [
+    125,
+    "debug"
+   ],
+   "10be240e916ab2b8554bec52d48617a0ae6bc43612af910a4c14832d31d63503": [
+    159,
+    "debug"
+   ],
+   "37a23d8a7e106d4509f4462bcbdee6b8aa250cc8d84fd15ba01973451be5b99f": [
+    159,
+    "debug"
+   ],
+   "8b549d9208896945a425c9beef7cfbfa6ee7d9469826eaa2df7cae8d4f7f6175": [
+    161,
+    "debug"
+   ],
+   "71b4c0d2e3b71d1369e49e2f9980bfb5aba99c6e2287ba3aa7c91a839c003831": [
+    161,
+    "debug"
+   ],
+   "a6b835e747785bd638f3493e548dac42ea3a44190a73d3c73be9119cd76d3e5c": [
+    172,
+    "debug"
+   ],
+   "5a80fef1d82e1078b05991d5bc9bb8d6c3485642e86357957922ee2211a99ebb": [
+    172,
+    "debug"
+   ],
+   "c70511a361205eca02b8a5f7103f816e430778ff9e00e6a04c37b0a34034c59e": [
+    175,
+    "debug"
+   ],
+   "7b5bc553b13e7d22657175bf55d7987d9e58fcecfb692f3fdf8c3de79bc2b4ad": [
+    178,
+    "debug"
+   ]
+  },
+  "mifa_choice_check.lua": {
+   "a870bcdb2fa5f27e1d462a2a1a37cefa1002e0113a517258fed3594abd9d3129": [
+    185,
+    "debug"
+   ],
+   "8f590697d9a7f7c4b7c3bf8ae6099b93f16bb2ddb08062e2c03c0a49480356f7": [
+    227,
+    "debug"
+   ],
+   "62fb3fae74776dbf4e8a0d8d30665a6751361d7c7ae60fab925f2f4f8da12a74": [
+    249,
+    "debug"
+   ]
+  },
+  "mifa_choice_draw_log.lua": {
+   "5d224b7ef20135efaed83424ef23604f53fcd0358dcec664aa1268565fd96328": [
+    47,
+    "command"
+   ],
+   "d8b91376a80d16f17e45a770ebbb8ea8b8821afbf2cbfe3840c38ea0728a8eef": [
+    47,
+    "command"
+   ]
+  },
+  "mifa_choice_view.lua": {
+   "df0a093f71627f16adffccc8309e44896e0ad6286b7a6d266de951045f251bfb": [
+    198,
+    "command"
+   ],
+   "99987b7f39402129e78e6c99711d7a723c78e1bb26fe5c304ed18420332fbb9a": [
+    205,
+    "command"
+   ],
+   "cabde7051508f8d8c1831c2c409a640629921214fff6fa8f33df5a6f7c9a49f2": [
+    205,
+    "command"
+   ],
+   "589e132061943f3c104d199ba135c86d4920f6e2a20e450879b46b5cdd914b09": [
+    221,
+    "command"
+   ],
+   "cdcb22aa00939ebec2d6b6077572089e63bbbb9a1fae49f48e02ac03c770cffb": [
+    367,
+    "command"
+   ],
+   "bb12200fb6d00a5e78358cb2396174f8490fec543f3a92d5ea3ea120feac6f30": [
+    367,
+    "command"
+   ],
+   "90220f8dc7e619d8465b28ff394285d0570786589662465a5c6d7c9be823bf94": [
+    367,
+    "command"
+   ],
+   "b6e6fbe49d4a00a53aa343aa92cd0999bd14cc9b3c8536a27bdf0d5d182aabf8": [
+    458,
+    "command"
+   ],
+   "7326dbf856a8a824e55fd66a6093c2e165bde8b3109ed31a76a671eddf39b73a": [
+    458,
+    "command"
+   ],
+   "203c084f2c192733824516995a42ee98113e41fa357602cd7a4c68c0a2436937": [
+    733,
+    "command"
+   ],
+   "9c77bbb7d0e62e4da67a206be4de70a317cfacd6e0cd99b567ad6bcc10784ed4": [
+    77,
+    "widget"
+   ],
+   "060002aed36b91a59d3b5bb0a8ef0150bed086027dc470e90190583b62680099": [
+    468,
+    "widget"
+   ]
+  },
+  "mifa_combat.lua": {
+   "02b0472235d99966e684389133f06eed9128173ffa0037d2459b153963da436a": [
+    700,
+    "trace"
+   ],
+   "840d8240a5383e5c61bfa307c492f266dc091f03717bdeecc776989141a485a3": [
+    769,
+    "trace"
+   ],
+   "22715bc695ad5290cc5b6ff4e9d538ffa7bdeeef6fe17dc5066feb455cefd3bc": [
+    772,
+    "trace"
+   ],
+   "60b567463bdb9129082670de11f7943d5c43b365d116496a30d404aa0b8bb228": [
+    774,
+    "trace"
+   ],
+   "d3eb6d47d57e0590e669120936134db0dadbe6bce56ee616be9f83d506db7d58": [
+    778,
+    "trace"
+   ],
+   "8c34b010af2d3c5ac2fe6ae862ef77395d8494fe284e8e792d3ceb4edcb0bc88": [
+    779,
+    "trace"
+   ],
+   "ec3e0daa4775fc79fc19e6aa1c188b7f87edd63bcbd61b09bd3eb27ff84162ae": [
+    780,
+    "trace"
+   ]
+  },
+  "mifa_combat_check.lua": {
+   "99d61c7ccfd1ed711674cfc49cfbd58b43b00c066d7e99636a11dc5b76aaf73f": [
+    76,
+    "debug"
+   ],
+   "3a65dd1a7ef22b5b651526b8d5e6c0df5efb6a3e5f88f51c78711a5f5a1f101c": [
+    142,
+    "debug"
+   ],
+   "218d93cbcff86c0c189200e16548e503105eeda100bec5b1332091e3b70ed7cc": [
+    170,
+    "debug"
+   ]
+  },
+  "mifa_common_combat_probe.lua": {
+   "3b93d5c6fddbdff9bc15191ac1deee0d56158e2dd69360927d6daac3f666bb11": [
+    120,
+    "debug"
+   ]
+  },
+  "mifa_common_party_check.lua": {
+   "719395da890a7d5853aa0c4543c093eff786527d588a33e5d306e49ff87792c0": [
+    159,
+    "debug"
+   ]
+  },
+  "mifa_common_party_combat_probe.lua": {
+   "09551cdedf25a9ab8c05f457879da19daaaf600508efe5e353fe8eab85759d36": [
+    52,
+    "debug"
+   ]
+  },
+  "mifa_common_party_pickup_probe.lua": {
+   "3fcd1698b6b654cb8f8fc072b3a634c78d031e7ae2ed0fe64b0f4535e8461f11": [
+    43,
+    "debug"
+   ]
+  },
+  "mifa_common_refine_check.lua": {
+   "54243893c16a88c315f38f0694d87e27ba59ebee3fd522c3a8e3b766b49585b9": [
+    202,
+    "debug"
+   ],
+   "18f5fb96694eb8dc7e1c9a3b49bc0be3e75394ec532138269099a6583057baee": [
+    203,
+    "debug"
+   ],
+   "f47e07d8ed2933691d23ce827596c4d40c28f1f77894a5a2af3fb0e6179e28d3": [
+    205,
+    "debug"
+   ],
+   "5bd97b27721edf275ef22d2397aeba628ae0cc65489db4ea9f225c680c8095b9": [
+    221,
+    "debug"
+   ]
+  },
+  "mifa_common_upgrade_check.lua": {
+   "3f910c33153e311cd6d6850db7a57d79c2ceb53868ff851837f03ad45e2a07ac": [
+    32,
+    "debug"
+   ],
+   "b0d9df1b34e7754369c68a08b5b93ca1a05a5d674f06598888c04d1baa8f5a85": [
+    74,
+    "debug"
+   ],
+   "715b497ee16241d5340fc195481e8f3783c05c6652f4758a6c3b5425596b1355": [
+    179,
+    "debug"
+   ]
+  },
+  "mifa_coop_check.lua": {
+   "39ed2e4f788c523e5b7aec30eb66b9687449c3a9a9fdfb1ad7e75634d10c6dcd": [
+    85,
+    "debug"
+   ],
+   "d6628116c1129d6acbb08d4c5cea72c8c2651aea457fe7eaa529ac2aee7a0f03": [
+    109,
+    "debug"
+   ],
+   "378dae681218407639ac189dd5d617057a02363fa6a72dae53d0eabe17a7165e": [
+    174,
+    "debug"
+   ]
+  },
+  "mifa_element_check.lua": {
+   "2e3093040c2259790e73c61f3287900470732e10bf1f2ce0bc213184e4f5584e": [
+    22,
+    "debug"
+   ],
+   "8b00eb04b2dd102acfc75edac942f31f6ac71c58264f5caf13f56cc7539cf462": [
+    157,
+    "debug"
+   ],
+   "ea1947a4d3571aca40877aacbe05b1b17c9bd0ec4fe72baa3f8143c02fdd6f55": [
+    169,
+    "debug"
+   ],
+   "ca37c08ac8d638f1f4d9027412b708cd18b7cc00dff146e264a8cac8798663b3": [
+    170,
+    "debug"
+   ],
+   "cb76e74842f4de203337a59e6b3585c2d4f17ea7ce15191cad84d0d6066d0549": [
+    174,
+    "debug"
+   ],
+   "dc4e68852ba9c521c2bde1c55296568438893422afd9d0d335f73d8195aec9d6": [
+    196,
+    "debug"
+   ]
+  },
+  "mifa_element_mechanics_check.lua": {
+   "81f029ce7179231940f181f83cb32aa4ef7347069ebe9e7a04c2ff4801d46c6a": [
+    120,
+    "debug"
+   ],
+   "d01306552ff91bfbf489386d7f35f29bba67db42b00de31ed911edb4827cb82e": [
+    237,
+    "debug"
+   ]
+  },
+  "mifa_element_view.lua": {
+   "9fadf4e4a7f40a90e4122dff624bc7aa3d889c3e832c1d0f3388c151448e491a": [
+    57,
+    "spell"
+   ]
+  },
+  "mifa_enemy_life_check.lua": {
+   "fd39cf6824ebf402ae3ae3d9f14e7f5ea2a8f44d90222be36957ae91abb3609d": [
+    66,
+    "debug"
+   ]
+  },
+  "mifa_enemy_lifetime.lua": {
+   "7a75b0a9630d8e25b424ae5a201d9d2a02ef7b91a693ac6d796bb17942f83f64": [
+    39,
+    "spell"
+   ]
+  },
+  "mifa_event_pin_check.lua": {
+   "0907fb7aa65780784b719419ff09e8d9d90b42b1a099597d70b47b7138ae3de8": [
+    42,
+    "debug"
+   ],
+   "e9687b0049626a9f94e809237f735b20079cf0bbadcafc725b90c590c5a161c9": [
+    109,
+    "debug"
+   ],
+   "b79ee3ffdc337729839dae97d3a2e992cf96e31245dfea60ef3105b3ecf84378": [
+    111,
+    "debug"
+   ],
+   "9c2e494fd74d16bf6769e34d99b3a7fdd725932d72a835e753f7f621c3872b9c": [
+    114,
+    "debug"
+   ]
+  },
+  "mifa_expedition_scale_check.lua": {
+   "090ab3c2a97c7f2f222da6f9b4d00910e616d761b723922a00285662de94461a": [
+    63,
+    "debug"
+   ]
+  },
+  "mifa_familiar_check.lua": {
+   "240048c98da2295acf9c0ea98ead10185abcac158f80a1c344cf30212b2f9259": [
+    89,
+    "debug"
+   ]
+  },
+  "mifa_feedback_check.lua": {
+   "595a629e119ad694e1592b8cab6ebb389bd82b87b93a79c0574622b9ed281167": [
+    38,
+    "debug"
+   ],
+   "39676ff5961de1d1b4d20ea310b125aaf0f5754ddbb5ad33bba50e5252308983": [
+    70,
+    "debug"
+   ]
+  },
+  "mifa_forkbeam_check.lua": {
+   "0a07dc326f26951a7e8738d1f823aefc7d56873180f16550f935346f923e9a4c": [
+    95,
+    "debug"
+   ]
+  },
+  "mifa_growth_view.lua": {
+   "568efa2c1e683d3d80b26ddac2813b4683e671177febaa019c930be6576ba233": [
+    120,
+    "widget"
+   ],
+   "5ad0300d9050d091989e8d8ba2751f737ad80c68f404cd63c6a0f1cbccd817ff": [
+    120,
+    "widget"
+   ],
+   "591aafd3f009308fe56c6fee2cb8b6f23bcb8656e89c50f65274094e62faf232": [
+    252,
+    "widget"
+   ],
+   "eef7a9a172335d4f00d95412fc7bf0dd8c1b06daf9d54f467f2aed4769a50324": [
+    253,
+    "widget"
+   ],
+   "48b51f2db0c2daec55abf66dc35a879a83e25623a9801139a0c909d72956206b": [
+    263,
+    "widget"
+   ],
+   "f7be73f85e979da83e363a0f7e24c69159fcf6d75ed850443d2aed11dccb71c5": [
+    264,
+    "widget"
+   ]
+  },
+  "mifa_hexbomb_check.lua": {
+   "46fd3281b4bea0cf0c6fa65374eef19889f11325a74238fce276a2f4c4e38e81": [
+    18,
+    "debug"
+   ],
+   "67ebd8b61ff832b333d83efd9f68f0a5dc9dec3e3109011516ca13949de5146f": [
+    29,
+    "debug"
+   ],
+   "85cdb0d20bcf239b34964e8351fd66caad3ce857e86027f8d58f6d5b9d568e1e": [
+    40,
+    "debug"
+   ]
+  },
+  "mifa_imprint_coop_check.lua": {
+   "5d694bb89423b3a6a1858bba59e3a663cf145f5e3cc1b8c2835bd4dd098b4277": [
+    64,
+    "debug"
+   ],
+   "1120804d3426a7b97fcbd7337441f0d8aee15973402a5bafaf138529b3d72e83": [
+    66,
+    "debug"
+   ],
+   "490eb40d93adbf33311aae39375483c4789de59444191e696801ba57296eb60f": [
+    71,
+    "debug"
+   ]
+  },
+  "mifa_lampfield_check.lua": {
+   "ce0fa4272a4ae8409cf97c5f9e0b7ac019aff90388d8908fbd06950e5b1e8f10": [
+    83,
+    "debug"
+   ]
+  },
+  "mifa_launch_access.lua": {
+   "055e144f8dcd0cb78e0ea5bbd8dbe2239aec61af4dfe0f8f2a7d3837d6e874e0": [
+    67,
+    "command"
+   ]
+  },
+  "mifa_lifetime_transitions_check.lua": {
+   "2a165ab7dcde6855f5685d0a1349fb5ae0a10f0396fc995aae27fae7ad1ee221": [
+    134,
+    "debug"
+   ],
+   "f59fe43396c8c340c2216111b3d09d939742281ef56991b5b05a210f15be5f87": [
+    135,
+    "debug"
+   ],
+   "f20b4c19158210e6f308a31c95f5b77796ed56a27953f6f81f417f2a09fcfe8c": [
+    155,
+    "debug"
+   ],
+   "2fe15729ba56f94043ed240bec3d0571abb0037569ba95d216ddf07d5bb4c329": [
+    155,
+    "debug"
+   ]
+  },
+  "mifa_luck_store_check.lua": {
+   "6940b1f431ddaefaab9b67f03170bcd08ea6a959b48fef1735ad93c9e3fcf563": [
+    62,
+    "debug"
+   ],
+   "393c71832f1e588fb04d9b6295beaeb86c6dd13c2bbddb2cac8f45dc4760b6f6": [
+    180,
+    "debug"
+   ],
+   "325ab6355dca48dff11f9a78bf9221b48b635abaf3129c552e006ed5b87d9e78": [
+    190,
+    "debug"
+   ],
+   "ba6a60285f9d421b5b35f971137ac2a25bb4f1bc459cfd44670024fee17656df": [
+    236,
+    "debug"
+   ]
+  },
+  "mifa_meta_view.lua": {
+   "756c14b7a89cf5d7bd42863f606c52486cfd9f150d8e79adebe98dc48f022c59": [
+    390,
+    "command"
+   ],
+   "700225e1c2045dd9c176ff0611e0b21d5328a265eb503f26386ba6bae4d21aa8": [
+    390,
+    "command"
+   ],
+   "30e16d0f3533aeca08d3afcff78e7b911ca01facb2b22e0ded52f35930668168": [
+    390,
+    "command"
+   ],
+   "fd217c4b481f7b8508a1b2706bcc3ec70068f02491bf7a4fa8068560130e139f": [
+    288,
+    "widget"
+   ],
+   "0ec90700d68c237765d6c6abf2708a338e05d1e7d6d0d21725a75a749ac3cc5a": [
+    306,
+    "widget"
+   ]
+  },
+  "mifa_mobload_check.lua": {
+   "e25e910f7f3077523b241b4be8673dbe52dceb92286f480c729a1cb2492d4ddb": [
+    30,
+    "debug"
+   ]
+  },
+  "mifa_omen_check.lua": {
+   "8ec2440ca08135b6b6a859cfbc247ea14e0f4e3f8415d501186f58025f09128b": [
+    214,
+    "debug"
+   ],
+   "32a520ae5e2f06d2b520f117ce0b6e63c23860dc16cf9722e5412600adc00a9e": [
+    236,
+    "debug"
+   ]
+  },
+  "mifa_orb_mod_check.lua": {
+   "5a485144704996d69921da972f64dd551b3a26cb58f641974313217db1c6b5cf": [
+    89,
+    "debug"
+   ]
+  },
+  "mifa_orbit_check.lua": {
+   "f1c2e715461b6e5e06dc90b5ec7e2840adafa32725e4e383db022d6c358dbcc2": [
+    92,
+    "debug"
+   ],
+   "c7dabe68c773a755949ad95cd68e3f813e03ba2b9bb4ee3d02b463286ab2cc17": [
+    127,
+    "debug"
+   ]
+  },
+  "mifa_overlap_check.lua": {
+   "43766db4b0f49f863eb2283fa133fcd710a5d56d2bcddcbdccdcf84754dac57c": [
+    270,
+    "debug"
+   ]
+  },
+  "mifa_phantom_check.lua": {
+   "cd887e8a83033b848289180e8a65217296eb0f1dabd9bad4b274f4167b90f15d": [
+    53,
+    "debug"
+   ]
+  },
+  "mifa_piercing_check.lua": {
+   "a1b3bfac35166156ff7b1831f7c06259db5bc48775b3b84073c3235c7f3afb75": [
+    48,
+    "debug"
+   ]
+  },
+  "mifa_placed_attack_check.lua": {
+   "3af0706b2eae4e95987e786055aefe8eea2d0291064d80d8f09535671d6a0641": [
+    33,
+    "debug"
+   ],
+   "8897413620756dc1672340f9ab06b33cf9c32f837ef35823fae70b84d637d9ef": [
+    71,
+    "debug"
+   ],
+   "fe8f523438bf5701d7bd956be6d482cc15baf0fe1f45629571faa73799f759a6": [
+    122,
+    "debug"
+   ]
+  },
+  "mifa_potion_check.lua": {
+   "74559dad83e3b1b28b6d72def85d3ffbd4e667296b4ac18944188d35e5d355cf": [
+    133,
+    "debug"
+   ]
+  },
+  "mifa_potion_dodge_check.lua": {
+   "963ec6714a9b3927c26d7a7eca02360b021b2af95f05077210b34d6ec7d1a831": [
+    33,
+    "debug"
+   ],
+   "015979115a47cf0af14efdd5ce5ff2128e72718713d020ab81695ea514019cd7": [
+    43,
+    "debug"
+   ],
+   "a1a02ba036b13e7702cfb97e12aeb66b8fac33712b96b35ac2a82c5557d69689": [
+    63,
+    "debug"
+   ],
+   "f4dd1aa4fe8a1afbcbc25dfa005083e9a84ccca86f92a058bb71d7cd34d3fa97": [
+    67,
+    "debug"
+   ],
+   "8fc8d57eb6bfc838d84b2dbcee47515338d126f6f424f8d2abc0095055f9067f": [
+    69,
+    "debug"
+   ],
+   "ca666f767c26ce17409b18586d5cf842f4d0d6b71890c8d501855381f569432e": [
+    73,
+    "debug"
+   ],
+   "064a3305b360bf4453abf4b26ef9339166fb07785ddfdba2048dbc2d88e54a51": [
+    75,
+    "debug"
+   ],
+   "21d94c6264b94cd5be947898eca996353e1fc2c676a72badd4379537adce92a7": [
+    76,
+    "debug"
+   ],
+   "f646d5c1f8e562db6af7ec016a04a6c2cbd325fb8e2542184581e4efc44fec57": [
+    77,
+    "debug"
+   ],
+   "e785d8101c05b8dd31aabf7990c5b1461293b2fc86cb831f0d1de82379d5760d": [
+    78,
+    "debug"
+   ],
+   "3391b6611e8f52be16df8b89a4b409ac8e26ed0c9abc688544b7b5c014c3f5b0": [
+    79,
+    "debug"
+   ],
+   "a35de819204b8c4844757ef59f4888f9b84b36424e171e705c9d34aaf6cbb9e0": [
+    80,
+    "debug"
+   ],
+   "c8795fab3b219cc5d8215f9bb75cbbd6c07f2b80d76e5ae2b4e9041878b7b1cb": [
+    81,
+    "debug"
+   ],
+   "521438fd8d17688bd3f78f0c1dce6f24110d113def4ecb9b4fbbc0b8e87edb09": [
+    88,
+    "debug"
+   ]
+  },
+  "mifa_potions.lua": {
+   "34a64bb0b0437b6416a6fbcc25b78eb6e16db5c6dc2b487cd2c2d2f83d82fea9": [
+    2,
+    "trace"
+   ]
+  },
+  "mifa_progression.lua": {
+   "686e09cc04a559016e5a74dc5f4a1b6f0adf4bb9156957d116fb8c30ecd2d6cb": [
+    3,
+    "command"
+   ],
+   "834f2897b838260e4e74976d7d826e0438665da176da90aceaf5732fdd37ee42": [
+    399,
+    "command"
+   ],
+   "25fc5801a4d824d867c644bfc5a8cc5df09129a7b8a6873c86e22eb153a3a9ed": [
+    945,
+    "command"
+   ],
+   "af8183c855613ecfc38e534bc6141895859047b44c2baec47bfec04e5b08859d": [
+    971,
+    "command"
+   ],
+   "1cd6844310265bb4e8f2e815a9eb1c3a0cad1a0e94727ccad78ae12287ae6ed9": [
+    1015,
+    "command"
+   ],
+   "b8363c68f6c45c5c500361b4abe90fc60925466c01b135f3b69f558d02320fb0": [
+    1023,
+    "command"
+   ],
+   "6330e9590cd3d4a35fde702b43db30032e56749777e9f3b8863d83bfc1d099eb": [
+    1036,
+    "command"
+   ]
+  },
+  "mifa_relic_chest_check.lua": {
+   "8a96e5b8c0dbf5a20b2c0e7fefb30aa1049c77e682ad3c5dfbc28b93dd4eac24": [
+    34,
+    "debug"
+   ],
+   "25ba1c783637a3771b621eb7589509b30045e938cf251764a1620c614be5698f": [
+    35,
+    "debug"
+   ],
+   "1ba5b3c4c42ce0c3ee18992ae011508ecd0c0d1a021ca02b45fb51613766861f": [
+    143,
+    "debug"
+   ],
+   "3e3cecbbeab10ca67706650b1adea3b808d46a88619e0b1cabce30e5236de72f": [
+    143,
+    "debug"
+   ],
+   "0c0188de14a1dce337e1f96e8e5accdd637591f990777670aa7784ce629788d2": [
+    144,
+    "debug"
+   ],
+   "af5c8277c3af4f2a7005cef556028f9fe0f81fa2cde1581a7519bac971d99701": [
+    146,
+    "debug"
+   ],
+   "fb17529cdc4d4354a15c47ba5a0f0b1c9c95623c85948e7f136d7f6ebc2a9a99": [
+    148,
+    "debug"
+   ],
+   "3c0bade9dca02ff1cde5cd152dcd2055ec7eaf37a05224bacb4d355f6260911f": [
+    149,
+    "debug"
+   ],
+   "d4bc01f858c7bf50c9d0fd5ace0aa4ae6e1ca308bd164ccd7b52d7c0128af501": [
+    209,
+    "debug"
+   ],
+   "6faa1fd148bbd5cb3243381d60f9b642dac97a8a4d2a289a11409e8cdd82f4b4": [
+    237,
+    "debug"
+   ]
+  },
+  "mifa_relics.lua": {
+   "b21170772e55f7670ad1da05f81d92039b3111cc9f7e3507fa096ef99b10b6dc": [
+    58,
+    "attribute"
+   ]
+  },
+  "mifa_renewal_scroll_check.lua": {
+   "50184d12e8af93639b1ea717bc93d83a0cd773633dd89c935339f226c1db2991": [
+    117,
+    "debug"
+   ],
+   "efa2abfc6d93c90e701f6a8a61259acb262e17d6964daaa66fc40b973e2819ff": [
+    126,
+    "debug"
+   ],
+   "295de4d8b11bccc84479d1de10cb1eeecd27f32ba4a255293588892f6b436ab1": [
+    126,
+    "debug"
+   ],
+   "5b3262a1e3b80bcc575d90028d80c940a0a64bf4aee5a4d16b8f63a627d6c633": [
+    127,
+    "debug"
+   ],
+   "4443bf01c51659ebcdbde5ab658d8abead21149dd614551df4995f8215cc0da0": [
+    129,
+    "debug"
+   ],
+   "652c0b894cd65bb7f98cf8448e53e1c7f4d2b180d0475d98ec76b2bd040ff325": [
+    224,
+    "debug"
+   ],
+   "e273dee7c6d1a1f49d054978af643f1a5ed7cdadb22ada788ed7848e935af5fa": [
+    233,
+    "debug"
+   ]
+  },
+  "mifa_reroll_check.lua": {
+   "cf13884c2cd992129b57dba4573474fc6dcf8100d4e393c3e7f1bfd9ca85a8af": [
+    12,
+    "debug"
+   ],
+   "f7c0d8de0c38301e364a10df30a107b988cfb63a787e1e7abfceee88617671ba": [
+    17,
+    "debug"
+   ],
+   "db3eaacac9459e531d1761acc268fda6079510e09eded96e766115ad17f6216b": [
+    48,
+    "debug"
+   ],
+   "f800ff85d5d60b778e3f2e984c739fe1764e8cf4c77b0904e45fbd3181fc87a7": [
+    70,
+    "debug"
+   ],
+   "601394a6ac5483e419b040d671ab9ddfdffbf80ee1a04aa152f2ac28512046a9": [
+    78,
+    "debug"
+   ],
+   "8631bd6b4f3f0669a31abe70bb98520e2b0e11aa596a32a06750098ca1eaee3a": [
+    82,
+    "debug"
+   ]
+  },
+  "mifa_rescue_check.lua": {
+   "f3482738301f0f25f5f58416482c5faf8a50123390d1cb0b2621319d6ea7257e": [
+    128,
+    "debug"
+   ],
+   "34d92f1c6287fed104b5578e363dac766c0d9b2fd34ecc24c962c14b106a08e7": [
+    165,
+    "debug"
+   ],
+   "8b186d3e9c8e2c86f7b604b1124deddb1f7dfe9cf5d18aea69c9f111da0466ba": [
+    168,
+    "debug"
+   ],
+   "277da1afa752c0ca278cfd1d9bb2abb58cdf6184261544d522ec64722d569a76": [
+    175,
+    "debug"
+   ]
+  },
+  "mifa_rescue_power_check.lua": {
+   "42fbc18347a1e09df9e71372eb83a8f36c55575fdb85f551fd1d9f1c3213f16c": [
+    60,
+    "debug"
+   ]
+  },
+  "mifa_resource_memory_check.lua": {
+   "7d47a52da6fccc4601d6665c74cda59f746b378d16fa775818513b71e676483d": [
+    301,
+    "debug"
+   ]
+  },
+  "mifa_returnblade_check.lua": {
+   "a030de5413b275e17a8ba42e92a2c4b030dfe14c2e5f659061d8ac66d5ba7428": [
+    90,
+    "debug"
+   ],
+   "b00f37b3998e73d8d9cd23dc772721d8e802a1a3e18983a56d69dde952533fc8": [
+    91,
+    "debug"
+   ],
+   "e2ccad059fb6217034cadc43ef3a9a36dfcf42ad03b73abd447428fbe8effffb": [
+    114,
+    "debug"
+   ],
+   "6bfa89da005b2f6e01a9680ed5c794d7da043b14c040f02858bbadb2d8f9916f": [
+    116,
+    "debug"
+   ]
+  },
+  "mifa_road_check.lua": {
+   "51833c8265e683afd1dcb92a0d396bae02f192638a2f22645d3546a65952ad20": [
+    155,
+    "debug"
+   ],
+   "4d59944aa2b3ca65bdd002b94794d9ea4338aed19c58a7fb856626a412f64d81": [
+    156,
+    "debug"
+   ],
+   "3412eea08cc8f478a922016fba2431ac2c45b7e4e446c71853deda944e989a01": [
+    158,
+    "debug"
+   ],
+   "910f579a83853f30e230f6473404495b6d9c960ba09119f84006ad8c958d00a8": [
+    159,
+    "debug"
+   ]
+  },
+  "mifa_rockyroad_check.lua": {
+   "20e743f695544a88803bd5d2ee908782c69b2a64f3deaf8254088cf9eeeaff76": [
+    37,
+    "debug"
+   ],
+   "c2b538d5133e72604df4491f20011463614c35c6f96db08816a74aab279af7d0": [
+    49,
+    "debug"
+   ]
+  },
+  "mifa_seal_check.lua": {
+   "a738199e382ccfa5d025bd0732828681ce9c877d73f5c8a037fda28e68e34813": [
+    173,
+    "debug"
+   ]
+  },
+  "mifa_shard_pair_check.lua": {
+   "e8fe4526e3f2774c8d26cdb8557059da7f71458d0472b091b7393126ece9c1df": [
+    71,
+    "debug"
+   ],
+   "5f10a357113082fad9dd0a556fbd9a04dc9206b38fad347efebcbfd99e40304c": [
+    130,
+    "debug"
+   ]
+  },
+  "mifa_shock_stride_check.lua": {
+   "0463640a197afdb6c3955e0f037b6c3af9e9edfc9184317bbf11e91bacc1e656": [
+    77,
+    "debug"
+   ],
+   "87e7fcc83a78dc4a044ed510ae5dad58b5e15bf0bd8aa10d2f9a3b5d08d6daf8": [
+    78,
+    "debug"
+   ]
+  },
+  "mifa_slam_check.lua": {
+   "af959e5386f5336f237ab2ffeb03fcd9c8033cefd8c0a7b42c4c3a21ab996e11": [
+    88,
+    "debug"
+   ]
+  },
+  "mifa_soak_memory.lua": {
+   "24427edaa3fa94ee26f3e815f63651ee9756cf32959cb9247ce37b7706422dde": [
+    74,
+    "trace"
+   ],
+   "c9cb66ae318081f548932203c1e2e4918f7365330eaea7fc86d2da75e36f6f9e": [
+    89,
+    "trace"
+   ]
+  },
+  "mifa_spell_attributes_check.lua": {
+   "480d2c8fe82517ec4bcfde51df68f19b25b58f6d4df73d8295e3a49a874b2cad": [
+    20,
+    "debug"
+   ],
+   "20ec49bbd5cdf8191bad2b8014bb7356abe5b67fb116c26d0309271b510854f7": [
+    45,
+    "debug"
+   ]
+  },
+  "mifa_spell_build.lua": {
+   "70e29bd2b4ec0a0f549f74c6c4940a4393b43c5f431946dffd89b2efa5d8989a": [
+    30,
+    "spell"
+   ],
+   "90cfb45f46f2bbfc0fa4716458032420006bd4d16af4d89687bbb7a558241a18": [
+    44,
+    "spell"
+   ],
+   "be0cb25d58fc10c3614cd7b2313705e397dac2435fe5de56ecb8a20b515f2987": [
+    226,
+    "spell"
+   ]
+  },
+  "mifa_spell_controllers.lua": {
+   "2ed433a5cdb7eb8d19b1e4ef7e02dfd21d458e3fe492158c677580a55460b0b4": [
+    5,
+    "spell"
+   ],
+   "a06c8bb5004f79dd0061ac7391b20d8b8015720f67144d2f9b703657d2e65c95": [
+    6,
+    "spell"
+   ],
+   "05b975853abd9f3b7164e1b81a14b164bfc90a3bbfcc499e5a06ebd2767c6715": [
+    21,
+    "spell"
+   ]
+  },
+  "mifa_spell_pick_check.lua": {
+   "09972cd4a0be46dbb4b3fbb8f66ebe9d7e499c418015f6fa3f2bffb7d34f6568": [
+    36,
+    "debug"
+   ]
+  },
+  "mifa_spitter.lua": {
+   "d91f390d2e6bc53dbf795959fb24effb6781cd2c70e72dd324323c912d26b1a1": [
+    199,
+    "trace"
+   ],
+   "1eda7201912e89e8c4add491eb54f5aa4ad4f32e48bcdccf5b0949e1f40dacdf": [
+    213,
+    "trace"
+   ]
+  },
+  "mifa_spitter_check.lua": {
+   "614fae11ca09c8f47eac9c777e81bbb29004c3cb330db10d63aed38407fcb43c": [
+    60,
+    "debug"
+   ],
+   "23dba64da4b5287b603bc162255f91f4f18524a3eb8445733093eac836c34f4b": [
+    82,
+    "debug"
+   ],
+   "894605a18d8a0e8df930c9a485d400fd17905e8a3bb9dda3a1f69efcf7d08608": [
+    94,
+    "debug"
+   ],
+   "4b5b0256971f8f51228b48c3d0a301ca00b6e99886b6a4c6f1494a6a5dd45d13": [
+    96,
+    "debug"
+   ],
+   "7c39e32f3fff28db8a29bb76b1f0741f851f4db56ed47c2b8414c8f026b89ba4": [
+    99,
+    "debug"
+   ],
+   "0ec0dddffcffc882799a05da04b915ac692ab6cd79078ef964fcfb5603980327": [
+    102,
+    "debug"
+   ],
+   "7c358768ddcce7cac7bd4c33deecb2bf9a3704b965d2f0b76017874f192cbc8b": [
+    108,
+    "debug"
+   ],
+   "8cff0671a09e76727a47d3205c7b0bd74537d70153083e21c62e11739c3aa6f0": [
+    129,
+    "debug"
+   ],
+   "9b49cdcc6119eb5bf3d79b76b394880c6f491a54de1ecfdb96233469ac664619": [
+    141,
+    "debug"
+   ],
+   "0c9909db74a182d39fceeab0768a2071d0aae0e28c0b567ac9d3694f8b97766e": [
+    147,
+    "debug"
+   ],
+   "d37ee30662796b1b69c4b7271f54e0dbe259aa4d775d733fdab5e09a70725046": [
+    178,
+    "debug"
+   ],
+   "f4f6173b3b148103c8b9685f53b7b65ea9ba20d0540cc68ca794ff9953b054d7": [
+    167,
+    "debug"
+   ],
+   "95e7048b85320fe6d1696b0f86251fe8d5c259f21952e62a8b66637cd80a0102": [
+    182,
+    "debug"
+   ],
+   "37acf3f784d3b5a012154b91513ba7e1445fce26fb1156d3c93151659fede2cd": [
+    189,
+    "debug"
+   ],
+   "059e331b23befe02eda18568f81153f7c92d3ea8598c5179e19879ad0e5844de": [
+    209,
+    "debug"
+   ],
+   "d7d2aadb734f90f2d7f82a503ff8921f4bcb761f08394a54d754109b907759a1": [
+    223,
+    "debug"
+   ],
+   "43f391c012e1d162b87f62146f242e20c6b7cd7fb0d3d9d96d7735fb364f222c": [
+    227,
+    "debug"
+   ],
+   "4c109765d0c7dba991976fc8eb438e1e8bec1c15f52f3b0323b5c61894422df1": [
+    238,
+    "debug"
+   ]
+  },
+  "mifa_swipe_check.lua": {
+   "501792871da55e95a2b039b1a7a32b19f8f615cbf2a34e99917feb9475b10861": [
+    102,
+    "debug"
+   ]
+  },
+  "mifa_tremor_check.lua": {
+   "337e528a395dc3913d066822d464e9677d5ffd262a2da50e50ea3930f5f54a7b": [
+    98,
+    "debug"
+   ]
+  },
+  "mifa_unit_actions.lua": {
+   "0cb540e841879a4847137334ee0371a24cccf63228d48da3bb007c70bab7e2b4": [
+    83,
+    "spell"
+   ]
+  },
+  "mifa_wings_check.lua": {
+   "ef4f215aa2a91a8319da1db7cb1d79601b84a24799b94ceafc23fbd8d88b9177": [
+    107,
+    "debug"
+   ],
+   "5cbe6ece0af59d4b9565e961131298998331e6ce4bdc8ecd5ee7945bb0324f65": [
+    134,
+    "debug"
+   ]
+  },
+  "mifa_art_tracking_check.lua": {
+   "5c16da7eb63cc9b5589b7e4d40b56d9a0918b7066c68b76be0ac421a809a10f6": [
+    132,
+    "debug"
+   ],
+   "a07be05bf6a5b1eb3a0e3ff9d5081735a8eece66e02c29047ccce3cb248640ca": [
+    165,
+    "debug"
+   ]
+  },
+  "mifa_flow_text.lua": {
+   "050c656b95e2074443e4adbc9643c05d194993245b2155f0ec358a3366e1d4a3": [
+    4,
+    "widget"
+   ],
+   "b1a3b0907ea187e0f6472f6289188778026f6cfe377df143cb2c1e02a1d8b6e0": [
+    5,
+    "widget"
+   ],
+   "99d8d1584c53c18747b757b21733aba4ae4df0d94d7fc3a2e59ec1060547eda6": [
+    10,
+    "widget"
+   ]
+  },
+  "mifa_rescue_view.lua": {
+   "cf233bb295ea892ee7638f9688122401c764fc782d976599961ebb5f61808549": [
+    130,
+    "widget"
+   ]
+  },
+  "mifa_training_view.lua": {
+   "5fb6a4c5563cad98da1fe92b7a8dd980be5762d452430b6972bb93f347b77202": [
+    21,
+    "attribute"
+   ],
+   "e0366236e7b3405d06633be81f4f3ef0ac6768bae1dd1fcaa87fd8d5c5814a1f": [
+    22,
+    "attribute"
+   ]
+  }
+ }
+}

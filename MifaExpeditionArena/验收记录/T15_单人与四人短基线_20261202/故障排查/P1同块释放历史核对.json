@@ -1,0 +1,64 @@
+{
+  "run": "4e29acd327c24612a6e47ca0048cb678",
+  "source_dump_sha256": "c22af5d6e9ffd61d9d10e5fb30e1f4b3c43c9313bfc7a1620cf13aa5b96af11b",
+  "public_record": {
+    "heap_reference_nonzero": true,
+    "block_reference_nonzero": true,
+    "failure_record_trace_capacity": 32,
+    "failure_record_trace_nonzero_frames": 20,
+    "failure_record_trace_mapped_frames": 20,
+    "overlap_with_current_exception_stack": 20,
+    "exact_contiguous_suffix_of_exception_stack": true,
+    "exception_stack_start_frame_one_based": 5,
+    "failure_record_game_frames": 15,
+    "same_game_frames_in_same_order_as_exception": true,
+    "dedicated_allocation_stack_field": false,
+    "dedicated_first_free_stack_field": false,
+    "named_game_object_field": false,
+    "relevant_fields": [
+      "HeapAddress",
+      "Address",
+      "StackTrace[32]"
+    ]
+  },
+  "capture_state": {
+    "NtGlobalFlag_in_dump": 0,
+    "user_stack_trace_db_enabled": false,
+    "page_heap_flag_enabled": false,
+    "captured_byte_at_block_reference": false,
+    "captured_byte_at_owning_heap_reference": false
+  },
+  "upstream": "已确认失败分类与检测栈，未取得可将同一内存块的两次释放绑定到同一业务对象的证据。已存转储仍可用匹配的游戏符号进一步定位检测调用方。",
+  "standard_block_lookup": {
+    "page_heap": {
+      "nonempty_output_lines": 28,
+      "reads_unavailable": true,
+      "stack_trace_reported": false,
+      "history_explicitly_named": false
+    },
+    "heap_block_search": {
+      "nonempty_output_lines": 0,
+      "reads_unavailable": false,
+      "stack_trace_reported": false,
+      "history_explicitly_named": false
+    },
+    "outcome": "页堆查询报告所需内存不可读，普通块查询未返回条目。未取得该块的分配栈或首次释放栈。"
+  },
+  "engine_patch_manifest": {
+    "name": "patchlist_windows_engine",
+    "patch_version": "43",
+    "manifest_entries": 341,
+    "entry": "Binaries/Win64/Game_x64h.exe",
+    "listed_md5": "d9b775ccdc1602069f55cfd9211d84e5",
+    "listed_size": 122091480,
+    "matches_installed_PE": true,
+    "debug_symbol_or_linker_map_entries": [
+      "Binaries/Win64/profile_html/import.d9f3062b.js.map",
+      "Binaries/Win64/profile_html/demangle-cpp.e31c8bab.js.map",
+      "Binaries/Win64/profile_html/source-map.438fa06b.js.map",
+      "Binaries/Win64/profile_html/speedscope.895e036f.js.map",
+      "Binaries/Win64/profile_html/reset.7e22c774.css.map"
+    ],
+    "native_linker_map_or_pdb_entries": 0
+  }
+}

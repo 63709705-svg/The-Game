@@ -1,0 +1,483 @@
+{
+  "run": "70ee6c7740a6492b9aaedf6b1500a98a",
+  "stage_and_boss_qpc": [
+    22538.1759143,
+    22663.8272732
+  ],
+  "source": "Raw per-seat ETW dominant swapchain, application submission intervals fully inside stage4 active combat.",
+  "controls": "For each spike, center an equal-duration virtual window on each <=33.333333ms active P2 frame midpoint within +/-2 seconds, reject menu overlaps. Each spike neighborhood weighted equally; centers can be reused. Counts and proportions are descriptive.",
+  "normal_interval_count_stage": 6934,
+  "valid_stage_intervals": 7078,
+  "candidate_per_spike": [
+    208,
+    208,
+    208,
+    202,
+    204,
+    210,
+    206,
+    204,
+    203,
+    203,
+    203,
+    209,
+    206
+  ],
+  "tolerance_definition": "0 means event timestamp inside the interval; 20/50/100 milliseconds expand each edge. Process sample timestamps precede the memory/window reads, reader completion stamps record polling observation.",
+  "sdk_windows": 82,
+  "sdk_median_duration_s": 10.23634,
+  "periods": {
+    "reader_start": {
+      "events_in_stage": 18,
+      "median_period_s": 7.07172,
+      "min_s": 6.99461,
+      "max_s": 7.09052
+    },
+    "reader_finish_observed": {
+      "events_in_stage": 18,
+      "median_period_s": 7.071,
+      "min_s": 6.96039,
+      "max_s": 7.20659
+    },
+    "process_P2": {
+      "events_in_stage": 112,
+      "median_period_s": 0.92115,
+      "min_s": 0.90001,
+      "max_s": 1.35413
+    }
+  },
+  "renderers_bound_qpc": {
+    "1": 22144.451962,
+    "2": 22147.8340679,
+    "3": 22151.2229651,
+    "4": 22154.6072735
+  },
+  "dxgi_armed_qpc": 22154.7507852,
+  "first_slow_after_arming_s": 453.23816,
+  "slow_midpoint_gaps_s": [
+    1.30144,
+    0.18308,
+    3.51921,
+    0.97847,
+    2.99962,
+    17.92049,
+    0.27781,
+    0.11847,
+    0.10746,
+    0.29411,
+    3.37984,
+    0.80255
+  ],
+  "matched_edge_checks": {
+    "reader_start": {
+      "nearest_edge_ms_min_med_max": [
+        366.901,
+        2593.291,
+        3482.398
+      ],
+      "tolerance_ms": {
+        "0": {
+          "slow_count_of_13": 0,
+          "local_normal_control_pct": 0.406
+        },
+        "20": {
+          "slow_count_of_13": 0,
+          "local_normal_control_pct": 0.887
+        },
+        "50": {
+          "slow_count_of_13": 0,
+          "local_normal_control_pct": 1.514
+        },
+        "100": {
+          "slow_count_of_13": 0,
+          "local_normal_control_pct": 2.364
+        }
+      }
+    },
+    "reader_finish_observed": {
+      "nearest_edge_ms_min_med_max": [
+        47.034,
+        845.754,
+        3243.067
+      ],
+      "tolerance_ms": {
+        "0": {
+          "slow_count_of_13": 0,
+          "local_normal_control_pct": 1.092
+        },
+        "20": {
+          "slow_count_of_13": 0,
+          "local_normal_control_pct": 1.658
+        },
+        "50": {
+          "slow_count_of_13": 1,
+          "local_normal_control_pct": 2.259
+        },
+        "100": {
+          "slow_count_of_13": 1,
+          "local_normal_control_pct": 3.879
+        }
+      }
+    },
+    "reader_either": {
+      "nearest_edge_ms_min_med_max": [
+        47.034,
+        547.354,
+        1354.437
+      ],
+      "tolerance_ms": {
+        "0": {
+          "slow_count_of_13": 0,
+          "local_normal_control_pct": 1.498
+        },
+        "20": {
+          "slow_count_of_13": 0,
+          "local_normal_control_pct": 2.544
+        },
+        "50": {
+          "slow_count_of_13": 1,
+          "local_normal_control_pct": 3.773
+        },
+        "100": {
+          "slow_count_of_13": 1,
+          "local_normal_control_pct": 6.243
+        }
+      }
+    },
+    "process_P1": {
+      "nearest_edge_ms_min_med_max": [
+        4.878,
+        130.815,
+        417.161
+      ],
+      "tolerance_ms": {
+        "0": {
+          "slow_count_of_13": 0,
+          "local_normal_control_pct": 5.877
+        },
+        "20": {
+          "slow_count_of_13": 2,
+          "local_normal_control_pct": 9.763
+        },
+        "50": {
+          "slow_count_of_13": 3,
+          "local_normal_control_pct": 15.632
+        },
+        "100": {
+          "slow_count_of_13": 4,
+          "local_normal_control_pct": 26.659
+        }
+      }
+    },
+    "process_P2": {
+      "nearest_edge_ms_min_med_max": [
+        3.797,
+        132.076,
+        416.085
+      ],
+      "tolerance_ms": {
+        "0": {
+          "slow_count_of_13": 0,
+          "local_normal_control_pct": 5.915
+        },
+        "20": {
+          "slow_count_of_13": 2,
+          "local_normal_control_pct": 9.725
+        },
+        "50": {
+          "slow_count_of_13": 3,
+          "local_normal_control_pct": 15.557
+        },
+        "100": {
+          "slow_count_of_13": 4,
+          "local_normal_control_pct": 26.51
+        }
+      }
+    },
+    "process_P3": {
+      "nearest_edge_ms_min_med_max": [
+        2.029,
+        132.976,
+        414.898
+      ],
+      "tolerance_ms": {
+        "0": {
+          "slow_count_of_13": 0,
+          "local_normal_control_pct": 5.804
+        },
+        "20": {
+          "slow_count_of_13": 2,
+          "local_normal_control_pct": 9.687
+        },
+        "50": {
+          "slow_count_of_13": 3,
+          "local_normal_control_pct": 15.557
+        },
+        "100": {
+          "slow_count_of_13": 4,
+          "local_normal_control_pct": 26.734
+        }
+      }
+    },
+    "process_P4": {
+      "nearest_edge_ms_min_med_max": [
+        1.099,
+        133.788,
+        413.464
+      ],
+      "tolerance_ms": {
+        "0": {
+          "slow_count_of_13": 0,
+          "local_normal_control_pct": 5.878
+        },
+        "20": {
+          "slow_count_of_13": 2,
+          "local_normal_control_pct": 9.762
+        },
+        "50": {
+          "slow_count_of_13": 3,
+          "local_normal_control_pct": 15.707
+        },
+        "100": {
+          "slow_count_of_13": 4,
+          "local_normal_control_pct": 26.697
+        }
+      }
+    },
+    "process_any_seat": {
+      "nearest_edge_ms_min_med_max": [
+        1.099,
+        130.815,
+        413.464
+      ],
+      "tolerance_ms": {
+        "0": {
+          "slow_count_of_13": 0,
+          "local_normal_control_pct": 6.064
+        },
+        "20": {
+          "slow_count_of_13": 2,
+          "local_normal_control_pct": 9.913
+        },
+        "50": {
+          "slow_count_of_13": 3,
+          "local_normal_control_pct": 15.969
+        },
+        "100": {
+          "slow_count_of_13": 4,
+          "local_normal_control_pct": 26.997
+        }
+      }
+    }
+  },
+  "slow_frames": [
+    {
+      "start_qpc": 22607.988948500002,
+      "end_qpc": 22608.0503381,
+      "duration_ms": 61.3896,
+      "normal_controls_reused": 208,
+      "edge_distances_ms": {
+        "reader_start": 2349.598,
+        "reader_finish_observed": 1354.437,
+        "reader_either": 1354.437,
+        "process_P1": 130.815,
+        "process_P2": 132.076,
+        "process_P3": 132.976,
+        "process_P4": 133.788,
+        "process_any_seat": 130.815
+      }
+    },
+    {
+      "start_qpc": 22609.2919629,
+      "end_qpc": 22609.3501954,
+      "duration_ms": 58.2325,
+      "normal_controls_reused": 208,
+      "edge_distances_ms": {
+        "reader_start": 1049.741,
+        "reader_finish_observed": 2657.451,
+        "reader_either": 1049.741,
+        "process_P1": 206.25,
+        "process_P2": 205.034,
+        "process_P3": 204.155,
+        "process_P4": 203.437,
+        "process_any_seat": 203.437
+      }
+    },
+    {
+      "start_qpc": 22609.4752167,
+      "end_qpc": 22609.5331003,
+      "duration_ms": 57.8836,
+      "normal_controls_reused": 208,
+      "edge_distances_ms": {
+        "reader_start": 866.836,
+        "reader_finish_observed": 2840.705,
+        "reader_either": 866.836,
+        "process_P1": 389.503,
+        "process_P2": 388.288,
+        "process_P3": 387.409,
+        "process_P4": 386.691,
+        "process_any_seat": 386.691
+      }
+    },
+    {
+      "start_qpc": 22612.9932272,
+      "end_qpc": 22613.0535076,
+      "duration_ms": 60.2804,
+      "normal_controls_reused": 202,
+      "edge_distances_ms": {
+        "reader_start": 2593.291,
+        "reader_finish_observed": 679.459,
+        "reader_either": 679.459,
+        "process_P1": 110.449,
+        "process_P2": 111.064,
+        "process_P3": 111.552,
+        "process_P4": 112.7,
+        "process_any_seat": 110.449
+      }
+    },
+    {
+      "start_qpc": 22613.975606199998,
+      "end_qpc": 22614.0280741,
+      "duration_ms": 52.4679,
+      "normal_controls_reused": 204,
+      "edge_distances_ms": {
+        "reader_start": 3439.481,
+        "reader_finish_observed": 242.639,
+        "reader_either": 242.639,
+        "process_P1": 79.862,
+        "process_P2": 80.779,
+        "process_P3": 81.886,
+        "process_P4": 83.118,
+        "process_any_seat": 79.862
+      }
+    },
+    {
+      "start_qpc": 22616.9760335,
+      "end_qpc": 22617.0268817,
+      "duration_ms": 50.8482,
+      "normal_controls_reused": 210,
+      "edge_distances_ms": {
+        "reader_start": 440.673,
+        "reader_finish_observed": 3243.067,
+        "reader_either": 440.673,
+        "process_P1": 138.391,
+        "process_P2": 137.664,
+        "process_P3": 137.121,
+        "process_P4": 135.432,
+        "process_any_seat": 135.432
+      }
+    },
+    {
+      "start_qpc": 22634.8918801,
+      "end_qpc": 22634.952011,
+      "duration_ms": 60.1309,
+      "normal_controls_reused": 206,
+      "edge_distances_ms": {
+        "reader_start": 3274.886,
+        "reader_finish_observed": 47.034,
+        "reader_either": 47.034,
+        "process_P1": 417.161,
+        "process_P2": 416.085,
+        "process_P3": 414.898,
+        "process_P4": 413.464,
+        "process_any_seat": 413.464
+      }
+    },
+    {
+      "start_qpc": 22635.1743921,
+      "end_qpc": 22635.2251158,
+      "duration_ms": 50.7237,
+      "normal_controls_reused": 204,
+      "edge_distances_ms": {
+        "reader_start": 3482.398,
+        "reader_finish_observed": 329.546,
+        "reader_either": 329.546,
+        "process_P1": 152.49,
+        "process_P2": 153.134,
+        "process_P3": 153.754,
+        "process_P4": 154.579,
+        "process_any_seat": 152.49
+      }
+    },
+    {
+      "start_qpc": 22635.2907538,
+      "end_qpc": 22635.345702,
+      "duration_ms": 54.9482,
+      "normal_controls_reused": 203,
+      "edge_distances_ms": {
+        "reader_start": 3361.812,
+        "reader_finish_observed": 445.908,
+        "reader_either": 445.908,
+        "process_P1": 31.904,
+        "process_P2": 32.548,
+        "process_P3": 33.168,
+        "process_P4": 33.993,
+        "process_any_seat": 31.904
+      }
+    },
+    {
+      "start_qpc": 22635.3921998,
+      "end_qpc": 22635.4591684,
+      "duration_ms": 66.9686,
+      "normal_controls_reused": 203,
+      "edge_distances_ms": {
+        "reader_start": 3248.345,
+        "reader_finish_observed": 547.354,
+        "reader_either": 547.354,
+        "process_P1": 14.594,
+        "process_P2": 13.95,
+        "process_P3": 13.33,
+        "process_P4": 12.505,
+        "process_any_seat": 12.505
+      }
+    },
+    {
+      "start_qpc": 22635.6905998,
+      "end_qpc": 22635.74899,
+      "duration_ms": 58.3902,
+      "normal_controls_reused": 203,
+      "edge_distances_ms": {
+        "reader_start": 2958.524,
+        "reader_finish_observed": 845.754,
+        "reader_either": 845.754,
+        "process_P1": 312.994,
+        "process_P2": 312.35,
+        "process_P3": 311.73,
+        "process_P4": 310.905,
+        "process_any_seat": 310.905
+      }
+    },
+    {
+      "start_qpc": 22639.0744146,
+      "end_qpc": 22639.1248628,
+      "duration_ms": 50.4482,
+      "normal_controls_reused": 209,
+      "edge_distances_ms": {
+        "reader_start": 366.901,
+        "reader_finish_observed": 2809.519,
+        "reader_either": 366.901,
+        "process_P1": 108.699,
+        "process_P2": 108.071,
+        "process_P3": 107.598,
+        "process_P4": 107.152,
+        "process_any_seat": 107.152
+      }
+    },
+    {
+      "start_qpc": 22639.8749714,
+      "end_qpc": 22639.9293986,
+      "duration_ms": 54.4272,
+      "normal_controls_reused": 206,
+      "edge_distances_ms": {
+        "reader_start": 1167.457,
+        "reader_finish_observed": 2004.983,
+        "reader_either": 1167.457,
+        "process_P1": 4.878,
+        "process_P2": 3.797,
+        "process_P3": 2.029,
+        "process_P4": 1.099,
+        "process_any_seat": 1.099
+      }
+    }
+  ]
+}

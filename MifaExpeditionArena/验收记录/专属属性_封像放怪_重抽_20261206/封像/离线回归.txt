@@ -1,0 +1,21 @@
+[test_seal_release_offline]
+slot 1: blocked, retried, one EN_001 at (-1350, 660); one orb worth 4
+slot 2: blocked, retried, one EN_001 at (1000, 660); one orb worth 4
+slot 3: blocked, retried, one EN_001 at (1350, 660); one orb worth 4
+reset clears blocked release; no late enemy or reward
+[test_seal_leave_offline]
+PASS seal_leave order=pending_last seal=1,0,1,1 next_level=1,0,1,1 freeze_clock=1 resume_tick=10->11 resumed_hit_hp=90
+PASS seal_leave order=selected_first seal=1,1,1,1 next_level=1,0,1,1 freeze_clock=1 resume_tick=10->11 resumed_hit_hp=90
+PASS seal_leave order=poll_first seal=1,0,1,1 next_level=1,0,1,1 freeze_clock=2 resume_tick=10->11 resumed_hit_hp=90
+PASS seal_leave order=queued_attunement seal=1,0,1,1 next_level=1,0,1,1 freeze_clock=1 resume_tick=10->11 resumed_hit_hp=90
+PASS seal_leave order=poll_last seal=1,0,1,1 next_level=1,0,1,1 freeze_clock=2 resume_tick=10->11 resumed_hit_hp=90
+[test_rescue_seal_leave_offline]
+PASS rescue_seal_leave order=helper_stays freeze=59/60 resumed_tick=60 revives=1 remaining=1 shield_end=80
+PASS rescue_seal_leave order=ring_empty freeze=59/60 resumed_tick=60 revives=0 remaining=2 shield_end=none
+PASS rescue_seal_leave order=status_rebounds freeze=59/60 resumed_tick=60 revives=0 remaining=2 shield_end=none
+[test_field_event_rewards_offline]
+PASS ordinary expedition windows, four local progress and compass labels, seal and spore rewards 4+4; each seat earned Familiar ranks 1 then 2, stale and duplicate messages paid zero
+[test_fire_rite_offline]
+MEASURE deaths by seat at 290/320/300/301 cm: increments 1/0/1/0, 2/8, four normal shards worth 4/6/6/4
+PASS four local progress/direction HUDs and 300 cm rim; final kill at tick 9200 awards exactly once to each seat
+PASS timeout and invalid sites award zero; stale/duplicate deaths ignored; player departure preserves quota; fallback, exit and restart remove all marks

@@ -1,0 +1,22 @@
+[test_extra_chest_offline]
+PASS seats 1/2: one reservation, one retry, natural retained, one extra at (0,500), actual projectile hit only extra; parent propagated, chains and old receipts rejected, pending cleared
+PASS seats 2/1: one reservation, one retry, natural retained, one extra at (0,500), actual projectile hit only extra; parent propagated, chains and old receipts rejected, pending cleared
+PASS boss: pause withheld extra; later natural spawned beside existing extra, cleanup retired both exactly once, no late damage or awards
+PASS round_ended: pause withheld extra; later natural spawned beside existing extra, cleanup retired both exactly once, no late damage or awards
+[test_relic_chest_offline]
+EN_005: 1 swept projectile hits, opened on tick 1235; lowest contacting seat 2; awards 1
+EN_012: 2 swept projectile hits, destroyed on tick 1300; lowest contacting seat 0; awards 0
+PASS first collision: rock wins tie with chest
+PASS first collision: nearer moving hero absorbs shot before chest
+PASS no valid spawn, retry, 121cm outside, ghost excluded, boss/round cleanup, round-scoped IDs and stale hits
+PASS actual reward dispatcher: concurrent two-seat contact opened one chest, four eligible owners each claimed once, replay rejected; 3600 skipped occupied slot, second box at 6000
+[test_flower_sentry_offline]
+MEASURE P1 761 cm / P2 behind rock / P3 visible at 760 cm / P4 ghost: HP 100/100/92/100
+PASS retargeted to P2 for 8 damage; moving outside the radius cancelled a pending shot; no chase or blind fire
+PASS four 10-damage hits killed one sentry, 1 shard, shared XP 6, duplicate death/collection rejected
+PASS stage 2 still spawns EN_005; stage 3 substitutes a single EN_012 within ranged capacity; reset cleared live projectile
+[test_seal_release_offline]
+slot 1: blocked, retried, one EN_001 at (-1350, 660); one orb worth 4
+slot 2: blocked, retried, one EN_001 at (1000, 660); one orb worth 4
+slot 3: blocked, retried, one EN_001 at (1350, 660); one orb worth 4
+reset clears blocked release; no late enemy or reward

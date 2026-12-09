@@ -1,0 +1,81 @@
+{
+  "ready": true,
+  "scope": "文件与映射预检",
+  "files": {
+    "CH001_ImportGauge.fbx": {
+      "version": 7700,
+      "meshes": [
+        {
+          "name": "GaugeGeometry",
+          "skinned": true
+        }
+      ],
+      "bones": [
+        "ROOT",
+        "Pelvis",
+        "Chest",
+        "Head",
+        "Arm_R",
+        "Hand_R",
+        "Thigh_R",
+        "Shin_R",
+        "Arm_L",
+        "Hand_L",
+        "Thigh_L",
+        "Shin_L"
+      ],
+      "nodes": [
+        "ROOT",
+        "Pelvis",
+        "Chest",
+        "Head",
+        "Arm_R",
+        "Hand_R",
+        "Thigh_R",
+        "Shin_R",
+        "Arm_L",
+        "Hand_L",
+        "Thigh_L",
+        "Shin_L",
+        "OrbRelease",
+        "BodyFX",
+        "HeadUI",
+        "GaugeMesh"
+      ],
+      "materials": [
+        "GaugeBody",
+        "GaugeBone",
+        "GaugeTarget"
+      ],
+      "clips": {
+        "Gauge_Idle": {
+          "seconds": 1.2,
+          "keyed": true
+        },
+        "Gauge_Move": {
+          "seconds": 0.8,
+          "keyed": true
+        },
+        "Gauge_Cast": {
+          "seconds": 0.6,
+          "keyed": true
+        },
+        "Gauge_Death": {
+          "seconds": 1.0,
+          "keyed": true
+        }
+      },
+      "textures": [
+        {
+          "name": "GaugeBase",
+          "file": "gauge_base.png",
+          "embedded": false
+        }
+      ],
+      "unit_cm": 1.0,
+      "up_axis": 2,
+      "front_axis": 1
+    }
+  },
+  "issues": []
+}

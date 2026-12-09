@@ -1,0 +1,18 @@
+same held key: timeout=1, move_orders_at_stop=5, move_orders_30_ticks_after_reconnect=5
+PASS before
+same held key: timeout=1, move_orders_at_stop=5, move_orders_30_ticks_after_reconnect=11
+PASS after
+MEASURE held_key timeout_ticks=24 recovered_tick=28 second_timeout=52 second_recovery=56
+PASS movement heartbeat: continuous press, physical release, old packets, second timeout, focus keys, pause, new round, in-flight release and partial chord
+PASS test_move_heartbeat_recovery_offline.lua
+MEASURE one_second_displacement_cm=250/264/200/200
+MEASURE one_second_displacement_cm=200/200/250/264
+PASS four local HUDs, 20-tick linger, reentry without stacking, inactive unit, round reset and independent slow
+PASS test_road_role_offline.lua
+PASS local HUD, selection pause, program movement, swallowed/mismatched click, wall, stop, teleport and own WASD displacement
+PASS clicks in both arrival orders, short path, old economic receipt, pending save across camp return and idempotent retry
+PASS cold second expedition, late guide-read recovery during combat, full 500-key economic slot, separate real/test progress keys
+PASS test_first_move_guide_offline.lua
+PASS 43 account operations; 100 reads, 18 writes, 20 upload attempts
+PASS 20 interruptions across 10 native setters, longest value 112 bytes; UTF-8, missing/corrupt chunks, damaged historical receipt and legacy inline reads passed
+PASS test_account.lua

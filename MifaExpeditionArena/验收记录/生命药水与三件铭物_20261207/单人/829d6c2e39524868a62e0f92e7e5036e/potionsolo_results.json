@@ -1,0 +1,141 @@
+{
+  "passed": true,
+  "room": "829d6c2e39524868a62e0f92e7e5036e",
+  "suite": "potionsolo",
+  "players": 1,
+  "cases_per_seat": 49,
+  "shared_events": 74,
+  "pool_sources": [
+    "natural",
+    "natural",
+    "natural",
+    "scroll_bonus",
+    "extra"
+  ],
+  "potions": {
+    "walk": {
+      "id": "r1.e11.l1.potion",
+      "winner": 1,
+      "gain": 20.0,
+      "seats": [
+        {
+          "seat": 1,
+          "hp_before": 70.0,
+          "hp_after": 90.0,
+          "max_before": 100.0,
+          "max_after": 100.0
+        }
+      ]
+    },
+    "tie": {
+      "id": "r1.e12.l1.potion",
+      "winner": 1,
+      "gain": 10.0,
+      "seats": [
+        {
+          "seat": 1,
+          "hp_before": 90.0,
+          "hp_after": 100.0,
+          "max_before": 100.0,
+          "max_after": 140.0
+        }
+      ]
+    },
+    "full": {
+      "id": "r1.e13.l1.potion",
+      "winner": 1,
+      "gain": 0.0,
+      "seats": [
+        {
+          "seat": 1,
+          "hp_before": 140.0,
+          "hp_after": 140.0,
+          "max_before": 140.0,
+          "max_after": 180.0
+        }
+      ]
+    }
+  },
+  "dodge": {
+    "noarmor_hit": {
+      "seat": 1,
+      "key": "r1.m17.1",
+      "raw": 40.0,
+      "armor": 0.0,
+      "before": 165.0,
+      "after": 125.0,
+      "delta": -40.0,
+      "roll": 100
+    },
+    "noarmor_dodge": {
+      "seat": 1,
+      "key": "r1.m17.2",
+      "raw": 40.0,
+      "armor": 0.0,
+      "before": 155.0,
+      "after": 163.0,
+      "delta": 8.0,
+      "roll": 1
+    },
+    "noarmor_lethal_dodge": {
+      "seat": 1,
+      "key": "r1.m17.3",
+      "raw": 40.0,
+      "armor": 0.0,
+      "before": 2.0,
+      "after": 10.0,
+      "delta": 8.0,
+      "roll": 1
+    },
+    "armor_hit": {
+      "seat": 1,
+      "key": "r1.m17.4",
+      "raw": 40.0,
+      "armor": 16.0,
+      "before": 165.0,
+      "after": 130.941689145,
+      "delta": -34.058310855,
+      "roll": 100
+    },
+    "armor_dodge": {
+      "seat": 1,
+      "key": "r1.m17.5",
+      "raw": 40.0,
+      "armor": 16.0,
+      "before": 155.0,
+      "after": 161.811662171,
+      "delta": 6.811662171,
+      "roll": 1
+    },
+    "ranged_dodge": {
+      "seat": 1,
+      "key": "r1.v17.1",
+      "raw": 40.0,
+      "armor": 16.0,
+      "before": 155.0,
+      "after": 161.811662171,
+      "delta": 6.811662171,
+      "roll": 1
+    },
+    "cap_dodge": {
+      "seat": 1,
+      "key": "r1.m17.6",
+      "raw": 40.0,
+      "armor": 16.0,
+      "before": 178.0,
+      "after": 180.0,
+      "delta": 2.0,
+      "roll": 1
+    },
+    "full_dodge": {
+      "seat": 1,
+      "key": "r1.m17.7",
+      "raw": 40.0,
+      "armor": 16.0,
+      "before": 180.0,
+      "after": 180.0,
+      "delta": 0.0,
+      "roll": 1
+    }
+  }
+}

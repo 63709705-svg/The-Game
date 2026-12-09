@@ -1,0 +1,1113 @@
+{
+  "scope": "最终复扫/动态模板.jsonl 中 category=lua_dynamic 的全部 52 个调用点，按 source/location 逐项倒查直接实参、调用者或本局数据生成子程序。",
+  "conclusion": "在当前正式调用路径中，未发现 source_name、原资料名称、玩家自由文本或账号昵称被直接展示。客户端按键/按钮选择有限状态或已提供的卡牌 ID，房间席号按数字显示。",
+  "catalog_lookup": "mifa_spell_build.lua 的 Build.name 查询正式术式、属性、通用升级、刻印、铭物及元素本地名称；查不到时不保留输入 ID 作为显示字符串。mifa_progression.lua 的 apply_choice 校验选项确属当前席位已提供的卡。",
+  "source_files": {
+    "static": "最终复扫/动态模板.jsonl",
+    "runtime": "原生文案.jsonl"
+  },
+  "native_scope": "130 条原生观测中，117 条是玩家界面文本（设置 5 条、首领专项 112 条）。其中 115 条按来源文件和行号对应本表 22 个动态调用点，另 2 条来自其他界面调用。其余为 1 条原生币名和 12 条非玩家界面的音效/模型元数据。一次观测只佐证实际出现的文本；剩余 30 个调用点只有静态溯源。",
+  "counts": {
+    "lua_dynamic": 52,
+    "files": 21,
+    "runtime_all": 130,
+    "runtime_same_call_site": 115,
+    "call_sites_sampled": 22,
+    "call_sites_static_only": 30,
+    "runtime_widget": 117,
+    "runtime_widget_elsewhere": 2,
+    "runtime_resource_name": 1,
+    "runtime_asset_metadata": 12
+  },
+  "rows": [
+    {
+      "source": "MifaExpeditionArena/maps/EntryMap/script/mifa_arena.lua",
+      "location": "209:19",
+      "template": "拾屑回生 · 生命 +{…}",
+      "call": "y3.ui.display_message(viewer,('拾屑回生 · 生命 +%g'):format(amount),1.5,false)",
+      "origin_type": "数值",
+      "basis": "拾屑回生的治疗回调将本次 amount 以 %g 格式化；显示名是模板常量。",
+      "runtime": []
+    },
+    {
+      "source": "MifaExpeditionArena/maps/EntryMap/script/mifa_arena.lua",
+      "location": "218:19",
+      "template": "{…} · 双方移速 +{…}%，持续 {…} 秒",
+      "call": "y3.ui.display_message(viewer,('%s · 双方移速 +%d%%，持续 %d 秒'):format(card.name,card.move_pct,card.duration_s),2,false)",
+      "origin_type": "目录与数值",
+      "basis": "mifa_relics.cards.RL_017 的 name、move_pct、duration_s；三个值均来自同一张铭物卡。",
+      "runtime": []
+    },
+    {
+      "source": "MifaExpeditionArena/maps/EntryMap/script/mifa_arena.lua",
+      "location": "349:23",
+      "template": "{…}",
+      "call": "y3.ui.display_message(viewer,message,3,false)",
+      "origin_type": "固定分支",
+      "basis": "kind/reason 仅用来判定空铭物匣；两种奖励空池提示均为本地固定句，不展示 reason。",
+      "runtime": []
+    },
+    {
+      "source": "MifaExpeditionArena/maps/EntryMap/script/mifa_arena.lua",
+      "location": "373:49",
+      "template": "共饮 · 生命 +{…}",
+      "call": "if viewer:get_id()==seat then y3.ui.display_message(viewer,('共饮 · 生命 +%g'):format(restored),1.5,false) end",
+      "origin_type": "数值",
+      "basis": "共饮治疗回调的实际 restored 以 %g 格式化，席号仅用于决定提示收件人。",
+      "runtime": []
+    },
+    {
+      "source": "MifaExpeditionArena/maps/EntryMap/script/mifa_arena.lua",
+      "location": "382:27",
+      "template": "生命药水 · 生命 +{…}{…}",
+      "call": "y3.ui.display_message(viewer,('生命药水 · 生命 +%g%s'):format(restored,bonus),1.5,false)",
+      "origin_type": "数值",
+      "basis": "药水治疗的 restored 与上限增量 gain；后缀为空或“余露上限 +%g”。",
+      "runtime": []
+    },
+    {
+      "source": "MifaExpeditionArena/maps/EntryMap/script/mifa_arena.lua",
+      "location": "678:22",
+      "template": "P{…} · {…}",
+      "call": "unit:set_name(('P%d · %s'):format(id,Roles.catalog[role].name))",
+      "origin_type": "目录与席号",
+      "basis": "P%d 为房间席号，角色名取 Roles.catalog[role].name，角色选择仅决定索引。",
+      "runtime": []
+    },
+    {
+      "source": "MifaExpeditionArena/maps/EntryMap/script/mifa_beam_view.lua",
+      "location": "21:7",
+      "template": "{…}",
+      "call": "w:set_text(text)",
+      "origin_type": "图形字",
+      "basis": "glyph 的调用者为锁束、光环绘线，只传“■”或“◎”。",
+      "runtime": []
+    },
+    {
+      "source": "MifaExpeditionArena/maps/EntryMap/script/mifa_boss_attacks_view.lua",
+      "location": "43:65",
+      "template": "{…}",
+      "call": "w:set_text_alignment('中','中');w:set_text_color(r,g,b);w:set_text(glyph)",
+      "origin_type": "图形字及固定词",
+      "basis": "widget 调用仅传“■”“◎”及“追踪锁定”；锁定目标身份不参与文本。",
+      "runtime": [
+        {
+          "suite": "boss_edges",
+          "text": "■",
+          "receipt": "原生选卡播报结算.log#L231"
+        },
+        {
+          "suite": "boss_edges",
+          "text": "◎",
+          "receipt": "原生选卡播报结算.log#L243"
+        },
+        {
+          "suite": "boss_edges",
+          "text": "追踪锁定",
+          "receipt": "原生选卡播报结算.log#L244"
+        }
+      ]
+    },
+    {
+      "source": "MifaExpeditionArena/maps/EntryMap/script/mifa_boss_view.lua",
+      "location": "69:45",
+      "template": "{…}",
+      "call": "if caption~=title then ui.title:set_text(title);caption=title end",
+      "origin_type": "固定分支",
+      "basis": "首领固定名“渊脊长君”，阶段序号索引一/二/三，回场、转换、击败状态各选固定词。",
+      "runtime": [
+        {
+          "suite": "boss_edges",
+          "text": "渊脊长君　·　阶段一　转换中",
+          "receipt": "原生选卡播报结算.log#L224"
+        },
+        {
+          "suite": "boss_edges",
+          "text": "渊脊长君　·　阶段一",
+          "receipt": "原生选卡播报结算.log#L239"
+        },
+        {
+          "suite": "boss_edges",
+          "text": "渊脊长君　·　阶段二　转换中",
+          "receipt": "原生选卡播报结算.log#L284"
+        },
+        {
+          "suite": "boss_edges",
+          "text": "渊脊长君　·　阶段二",
+          "receipt": "原生选卡播报结算.log#L303"
+        },
+        {
+          "suite": "boss_edges",
+          "text": "渊脊长君　·　已击败",
+          "receipt": "原生选卡播报结算.log#L393"
+        },
+        {
+          "suite": "boss_edges",
+          "text": "渊脊长君　·　阶段三　转换中",
+          "receipt": "原生选卡播报结算.log#L526"
+        },
+        {
+          "suite": "boss_edges",
+          "text": "渊脊长君　·　阶段三",
+          "receipt": "原生选卡播报结算.log#L571"
+        },
+        {
+          "suite": "boss_edges",
+          "text": "渊脊长君　·　阶段三　即将回场",
+          "receipt": "原生选卡播报结算.log#L600"
+        }
+      ]
+    },
+    {
+      "source": "MifaExpeditionArena/maps/EntryMap/script/mifa_boss_view.lua",
+      "location": "71:51",
+      "template": "{…}",
+      "call": "if last.number~=number then ui.number:set_text(number);last.number=number end",
+      "origin_type": "数值",
+      "basis": "hp 与 max_hp 经 math.ceil 后由 %d / %d 显示。",
+      "runtime": [
+        {
+          "suite": "boss_edges",
+          "text": "2600 / 2600",
+          "receipt": "原生选卡播报结算.log#L225"
+        },
+        {
+          "suite": "boss_edges",
+          "text": "1612 / 2600",
+          "receipt": "原生选卡播报结算.log#L285"
+        },
+        {
+          "suite": "boss_edges",
+          "text": "0 / 2600",
+          "receipt": "原生选卡播报结算.log#L394"
+        },
+        {
+          "suite": "boss_edges",
+          "text": "781 / 2600",
+          "receipt": "原生选卡播报结算.log#L527"
+        },
+        {
+          "suite": "boss_edges",
+          "text": "780 / 2600",
+          "receipt": "原生选卡播报结算.log#L536"
+        },
+        {
+          "suite": "boss_edges",
+          "text": "760 / 2600",
+          "receipt": "原生选卡播报结算.log#L543"
+        },
+        {
+          "suite": "boss_edges",
+          "text": "750 / 2600",
+          "receipt": "原生选卡播报结算.log#L551"
+        },
+        {
+          "suite": "boss_edges",
+          "text": "740 / 2600",
+          "receipt": "原生选卡播报结算.log#L576"
+        },
+        {
+          "suite": "boss_edges",
+          "text": "730 / 2600",
+          "receipt": "原生选卡播报结算.log#L581"
+        },
+        {
+          "suite": "boss_edges",
+          "text": "720 / 2600",
+          "receipt": "原生选卡播报结算.log#L585"
+        }
+      ]
+    },
+    {
+      "source": "MifaExpeditionArena/maps/EntryMap/script/mifa_camera.lua",
+      "location": "219:24",
+      "template": "{…}",
+      "call": "viewer:display_info(near and '跟随镜头 · 近景' or '跟随镜头 · 标准')",
+      "origin_type": "受限本地设置",
+      "basis": "F6 经 Settings.toggle_near 得到布尔值，只能切换“近景”和“标准”两句。",
+      "runtime": [
+        {
+          "suite": "settings",
+          "text": "跟随镜头 · 近景",
+          "receipt": "原生设置.log#L62"
+        },
+        {
+          "suite": "settings",
+          "text": "跟随镜头 · 标准",
+          "receipt": "原生设置.log#L78"
+        }
+      ]
+    },
+    {
+      "source": "MifaExpeditionArena/maps/EntryMap/script/mifa_camera.lua",
+      "location": "222:24",
+      "template": "本地音量 · {…}%",
+      "call": "viewer:display_info(('本地音量 · %d%%'):format(percent))",
+      "origin_type": "受限本地设置",
+      "basis": "F7 经 Settings.cycle_volume 从 100、50、0 循环，百分数用 %d 写入固定模板。",
+      "runtime": [
+        {
+          "suite": "settings",
+          "text": "本地音量 · 50%",
+          "receipt": "原生设置.log#L63"
+        },
+        {
+          "suite": "settings",
+          "text": "本地音量 · 0%",
+          "receipt": "原生设置.log#L73"
+        },
+        {
+          "suite": "settings",
+          "text": "本地音量 · 100%",
+          "receipt": "原生设置.log#L77"
+        }
+      ]
+    },
+    {
+      "source": "MifaExpeditionArena/maps/EntryMap/script/mifa_choice_view.lua",
+      "location": "157:27",
+      "template": "{…}{…}",
+      "call": "control.label:set_text(mode==name and '取消'..action_names[name] or control.caption)",
+      "origin_type": "固定动作与次数",
+      "basis": "action_names 仅对应屏蔽、固定；按钮等于本地模式时拼“取消”，否则取同模块 463 行的次数标题。",
+      "runtime": []
+    },
+    {
+      "source": "MifaExpeditionArena/maps/EntryMap/script/mifa_choice_view.lua",
+      "location": "160:26",
+      "template": "{…}{…}",
+      "call": "entry.action:set_text(mode and action_names[mode]..'此牌' or entry.action_caption)",
+      "origin_type": "固定动作",
+      "basis": "屏蔽或固定模式拼“此牌”；基础动作来自 362、502 行的选择、确认调律、确认领取、已固定等有限常量。",
+      "runtime": []
+    },
+    {
+      "source": "MifaExpeditionArena/maps/EntryMap/script/mifa_choice_view.lua",
+      "location": "165:26",
+      "template": "{…}",
+      "call": "p.texts.subtitle:set_text(subtitle)",
+      "origin_type": "固定分支与目录",
+      "basis": "action_hint 来自 162、215 行动作/错误码的中文映射，缺省取 468–547 行生成的面板副标题（见 551 行）。",
+      "runtime": []
+    },
+    {
+      "source": "MifaExpeditionArena/maps/EntryMap/script/mifa_choice_view.lua",
+      "location": "268:16",
+      "template": "{…}",
+      "call": "widget:set_text(value)",
+      "origin_type": "目录、数值与席号",
+      "basis": "set_label 的调用涵盖卡名、稀有度、图标文字、说明、预览数值、倒计时与多席状态。分别来自正式候选与 STYLE/Common 表、数值格式及 m.seat 加有限状态词。",
+      "runtime": [
+        {
+          "suite": "boss_edges",
+          "text": "强术 · 精制",
+          "receipt": "原生选卡播报结算.log#L185"
+        },
+        {
+          "suite": "boss_edges",
+          "text": "◆",
+          "receipt": "原生选卡播报结算.log#L186"
+        },
+        {
+          "suite": "boss_edges",
+          "text": "提高全部术式伤害",
+          "receipt": "原生选卡播报结算.log#L187"
+        },
+        {
+          "suite": "boss_edges",
+          "text": "10 → 11 点",
+          "receipt": "原生选卡播报结算.log#L188"
+        },
+        {
+          "suite": "boss_edges",
+          "text": "扩术 · 精制",
+          "receipt": "原生选卡播报结算.log#L189"
+        },
+        {
+          "suite": "boss_edges",
+          "text": "◎",
+          "receipt": "原生选卡播报结算.log#L190"
+        },
+        {
+          "suite": "boss_edges",
+          "text": "扩大全部术式范围",
+          "receipt": "原生选卡播报结算.log#L191"
+        },
+        {
+          "suite": "boss_edges",
+          "text": "40 → 44.8 厘米",
+          "receipt": "原生选卡播报结算.log#L192"
+        },
+        {
+          "suite": "boss_edges",
+          "text": "疾术 · 精制",
+          "receipt": "原生选卡播报结算.log#L193"
+        },
+        {
+          "suite": "boss_edges",
+          "text": "»",
+          "receipt": "原生选卡播报结算.log#L194"
+        },
+        {
+          "suite": "boss_edges",
+          "text": "加快全部术式施放",
+          "receipt": "原生选卡播报结算.log#L195"
+        },
+        {
+          "suite": "boss_edges",
+          "text": "1 → 1.09 发/秒",
+          "receipt": "原生选卡播报结算.log#L196"
+        },
+        {
+          "suite": "boss_edges",
+          "text": "剩余 20 秒",
+          "receipt": "原生选卡播报结算.log#L198"
+        },
+        {
+          "suite": "boss_edges",
+          "text": "P1（你） 选择中",
+          "receipt": "原生选卡播报结算.log#L199"
+        },
+        {
+          "suite": "boss_edges",
+          "text": "灼相",
+          "receipt": "原生选卡播报结算.log#L354"
+        },
+        {
+          "suite": "boss_edges",
+          "text": "直接命中附加灼烧",
+          "receipt": "原生选卡播报结算.log#L355"
+        },
+        {
+          "suite": "boss_edges",
+          "text": "持续灼伤目标",
+          "receipt": "原生选卡播报结算.log#L356"
+        },
+        {
+          "suite": "boss_edges",
+          "text": "凝相",
+          "receipt": "原生选卡播报结算.log#L357"
+        },
+        {
+          "suite": "boss_edges",
+          "text": "直接命中附加减速",
+          "receipt": "原生选卡播报结算.log#L358"
+        },
+        {
+          "suite": "boss_edges",
+          "text": "降低目标移速",
+          "receipt": "原生选卡播报结算.log#L359"
+        }
+      ]
+    },
+    {
+      "source": "MifaExpeditionArena/maps/EntryMap/script/mifa_choice_view.lua",
+      "location": "296:15",
+      "template": "{…}",
+      "call": "w:set_text(str)",
+      "origin_type": "固定分支",
+      "basis": "面板构造 text 的 str 来自 315–382 行按 kind/offer_kind/submitted 决定的标题及按钮动作，其他控件先写空串。",
+      "runtime": [
+        {
+          "suite": "boss_edges",
+          "text": "选择升级",
+          "receipt": "原生选卡播报结算.log#L179"
+        },
+        {
+          "suite": "boss_edges",
+          "text": "选择",
+          "receipt": "原生选卡播报结算.log#L180"
+        },
+        {
+          "suite": "boss_edges",
+          "text": "为术式调律",
+          "receipt": "原生选卡播报结算.log#L351"
+        },
+        {
+          "suite": "boss_edges",
+          "text": "确认调律",
+          "receipt": "原生选卡播报结算.log#L352"
+        }
+      ]
+    },
+    {
+      "source": "MifaExpeditionArena/maps/EntryMap/script/mifa_choice_view.lua",
+      "location": "455:28",
+      "template": "{…}",
+      "call": "p.texts.reroll:set_text(p.reroll_caption)",
+      "origin_type": "数值",
+      "basis": "reroll_caption 由 s.rerolls 选“重抽 %d 次”或“重抽次数不足”。",
+      "runtime": [
+        {
+          "suite": "boss_edges",
+          "text": "重抽次数不足",
+          "receipt": "原生选卡播报结算.log#L181"
+        }
+      ]
+    },
+    {
+      "source": "MifaExpeditionArena/maps/EntryMap/script/mifa_choice_view.lua",
+      "location": "464:27",
+      "template": "{…}",
+      "call": "control.label:set_text(control.caption)",
+      "origin_type": "固定动作与次数",
+      "basis": "control.caption 由 action_names、剩余数、可见性生成；可为空，不读取输入字符串。",
+      "runtime": [
+        {
+          "suite": "boss_edges",
+          "text": "屏蔽次数不足",
+          "receipt": "原生选卡播报结算.log#L182"
+        },
+        {
+          "suite": "boss_edges",
+          "text": "固定次数不足",
+          "receipt": "原生选卡播报结算.log#L183"
+        }
+      ]
+    },
+    {
+      "source": "MifaExpeditionArena/maps/EntryMap/script/mifa_choice_view.lua",
+      "location": "503:26",
+      "template": "{…}",
+      "call": "b.action:set_text(b.action_caption)",
+      "origin_type": "固定动作",
+      "basis": "b.pinned 在“已固定 · 选择”与面板构造时的 base_action 中二选一。",
+      "runtime": [
+        {
+          "suite": "boss_edges",
+          "text": "选择",
+          "receipt": "原生选卡播报结算.log#L184"
+        },
+        {
+          "suite": "boss_edges",
+          "text": "确认调律",
+          "receipt": "原生选卡播报结算.log#L353"
+        }
+      ]
+    },
+    {
+      "source": "MifaExpeditionArena/maps/EntryMap/script/mifa_choice_view.lua",
+      "location": "551:26",
+      "template": "{…}",
+      "call": "p.texts.subtitle:set_text(p.subtitle)",
+      "origin_type": "目录、固定分支与数值",
+      "basis": "面板按奖励/事件/领取状态选本地文案，术式、调律、刻印取 Build.name 或本轮候选 c.name，节点/等级/奇遇计数为数字；Build.name 未知 ID 不回显原串。",
+      "runtime": [
+        {
+          "suite": "boss_edges",
+          "text": "队伍 2 级 · 通用卡数值以逐影珠为例",
+          "receipt": "原生选卡播报结算.log#L197"
+        },
+        {
+          "suite": "boss_edges",
+          "text": "逐影珠 · 术式 7 级 · 首次调律",
+          "receipt": "原生选卡播报结算.log#L360"
+        }
+      ]
+    },
+    {
+      "source": "MifaExpeditionArena/maps/EntryMap/script/mifa_choice_view.lua",
+      "location": "684:19",
+      "template": "{…}",
+      "call": "label:set_text(text)",
+      "origin_type": "目录与数值",
+      "basis": "on_award 使用服务器规则等价的本局同步结算数据。Progression.apply_choice 先核 option 在 m.choices 中，随后由 Relics.preview、Build.attune 或 combat.apply_upgrade 产生 change.name、单位和数值；铭物补领亦查 Build.name。",
+      "runtime": [
+        {
+          "suite": "boss_edges",
+          "text": "已选强术 · 单次伤害 11 点",
+          "receipt": "原生选卡播报结算.log#L207"
+        },
+        {
+          "suite": "boss_edges",
+          "text": "逐影珠已调律为灼相",
+          "receipt": "原生选卡播报结算.log#L366"
+        }
+      ]
+    },
+    {
+      "source": "MifaExpeditionArena/maps/EntryMap/script/mifa_combat.lua",
+      "location": "51:19",
+      "template": "误伤 P{…} · {…} 伤害",
+      "call": "y3.ui.display_message(viewer, ('误伤 P%d · %s 伤害'):format(target.id,amount), 1.5, false)",
+      "origin_type": "数值与席号",
+      "basis": "target.id 为队友席，误伤 loss 经 %.2f 和去尾零后放入 %s。",
+      "runtime": []
+    },
+    {
+      "source": "MifaExpeditionArena/maps/EntryMap/script/mifa_combat.lua",
+      "location": "53:19",
+      "template": "被 P{…} 误伤 · {…} 伤害",
+      "call": "y3.ui.display_message(viewer, ('被 P%d 误伤 · %s 伤害'):format(source.id,amount), 1.5, false)",
+      "origin_type": "数值与席号",
+      "basis": "source.id 为伤害来源席；amount 与 51 行同源，是格式化后的数值。",
+      "runtime": []
+    },
+    {
+      "source": "MifaExpeditionArena/maps/EntryMap/script/mifa_dev_locator.lua",
+      "location": "43:16",
+      "template": "{…}",
+      "call": "marker:set_text(outside and ('P%d · Home 回角色'):format(id) or ('P%d'):format(id))",
+      "origin_type": "数值与席号",
+      "basis": "marker.player:get_id() 写入 P%d；outside 仅控制是否加“Home 回角色”。",
+      "runtime": []
+    },
+    {
+      "source": "MifaExpeditionArena/maps/EntryMap/script/mifa_element_view.lua",
+      "location": "117:41",
+      "template": "{…}",
+      "call": "m.label:set_text(text)",
+      "origin_type": "固定分支",
+      "basis": "burn/cold 决定灼烧、减速复合提示；击退结果 reason 仅在 64–65 行映射为免疫击退、击退、受阻。",
+      "runtime": []
+    },
+    {
+      "source": "MifaExpeditionArena/maps/EntryMap/script/mifa_element_view.lua",
+      "location": "118:42",
+      "template": "{…}",
+      "call": "m.shadow:set_text(text)",
+      "origin_type": "固定分支",
+      "basis": "与 117 行共用同一局部变量 text，写入阴影文字控件。",
+      "runtime": []
+    },
+    {
+      "source": "MifaExpeditionArena/maps/EntryMap/script/mifa_enemy.lua",
+      "location": "153:14",
+      "template": "{…}",
+      "call": "unit:set_name(style.name)",
+      "origin_type": "固定目录",
+      "basis": "kind 只索引 Spitter.styles 与 EN_001 的 crawler。此路径三种 name 为灰壳爬兽、蚀液喷兽、裂隙花卫，未知种类返回。",
+      "runtime": []
+    },
+    {
+      "source": "MifaExpeditionArena/maps/EntryMap/script/mifa_feedback.lua",
+      "location": "137:79",
+      "template": "{…}",
+      "call": "w:set_text_alignment('中','中');w:set_text_color(table.unpack(color));w:set_text(text)",
+      "origin_type": "图形字与席号",
+      "basis": "badge_text 的实参为牌底和标记图形，或 new_badge 由英雄席号拼 P%d、P%d·我；未显示账号昵称。",
+      "runtime": []
+    },
+    {
+      "source": "MifaExpeditionArena/maps/EntryMap/script/mifa_ghost.lua",
+      "location": "32:19",
+      "template": "{…}",
+      "call": "w:set_text(str)",
+      "origin_type": "固定分支",
+      "basis": "label 三个静态调用是团灭标题、聊天重开命令说明与幽影移动提示；聊天输入不回显。",
+      "runtime": [
+        {
+          "suite": "boss_edges",
+          "text": "幽影 · 仍可移动和拾取灵屑",
+          "receipt": "原生选卡播报结算.log#L378"
+        }
+      ]
+    },
+    {
+      "source": "MifaExpeditionArena/maps/EntryMap/script/mifa_ghost.lua",
+      "location": "55:16",
+      "template": "P{…} · 幽影",
+      "call": "avatar:set_name(('P%d · 幽影'):format(h.id))",
+      "origin_type": "数值与席号",
+      "basis": "幽影替身名为 P%d · 幽影，h.id 是原英雄的房间席号。",
+      "runtime": []
+    },
+    {
+      "source": "MifaExpeditionArena/maps/EntryMap/script/mifa_growth_view.lua",
+      "location": "15:7",
+      "template": "{…}",
+      "call": "w:set_text(text)",
+      "origin_type": "固定词、图形字与数值",
+      "basis": "创建成长 HUD 时使用空串、静态移动提示和符号，创建经验飘字时以 p.amount 填“+%d 经验”；复用的写入见 386/517 行。",
+      "runtime": [
+        {
+          "suite": "boss_edges",
+          "text": "■",
+          "receipt": "原生选卡播报结算.log#L64"
+        },
+        {
+          "suite": "boss_edges",
+          "text": "◆",
+          "receipt": "原生选卡播报结算.log#L113"
+        },
+        {
+          "suite": "boss_edges",
+          "text": "●",
+          "receipt": "原生选卡播报结算.log#L114"
+        },
+        {
+          "suite": "boss_edges",
+          "text": "+",
+          "receipt": "原生选卡播报结算.log#L115"
+        }
+      ]
+    },
+    {
+      "source": "MifaExpeditionArena/maps/EntryMap/script/mifa_growth_view.lua",
+      "location": "108:16",
+      "template": "{…}",
+      "call": "widget:set_text(text)",
+      "origin_type": "目录与数值",
+      "basis": "set_hud_text 输入来自 paint_hud：Build.name 映射术式、元素，固定铭物和属性标题；等级、经验、叠层、伤害与百分比均由数值生成。",
+      "runtime": [
+        {
+          "suite": "boss_edges",
+          "text": "术式 1/4　逐影珠 1级",
+          "receipt": "原生选卡播报结算.log#L65"
+        },
+        {
+          "suite": "boss_edges",
+          "text": "队伍等级 1",
+          "receipt": "原生选卡播报结算.log#L66"
+        },
+        {
+          "suite": "boss_edges",
+          "text": "经验 0 / 22",
+          "receipt": "原生选卡播报结算.log#L67"
+        },
+        {
+          "suite": "boss_edges",
+          "text": "经验 6 / 22",
+          "receipt": "原生选卡播报结算.log#L149"
+        },
+        {
+          "suite": "boss_edges",
+          "text": "经验 12 / 22",
+          "receipt": "原生选卡播报结算.log#L152"
+        },
+        {
+          "suite": "boss_edges",
+          "text": "经验 18 / 22",
+          "receipt": "原生选卡播报结算.log#L155"
+        },
+        {
+          "suite": "boss_edges",
+          "text": "队伍等级 2",
+          "receipt": "原生选卡播报结算.log#L161"
+        },
+        {
+          "suite": "boss_edges",
+          "text": "经验 2 / 24",
+          "receipt": "原生选卡播报结算.log#L162"
+        },
+        {
+          "suite": "boss_edges",
+          "text": "术式 1/4　逐影珠 7级·灼相",
+          "receipt": "原生选卡播报结算.log#L367"
+        }
+      ]
+    },
+    {
+      "source": "MifaExpeditionArena/maps/EntryMap/script/mifa_growth_view.lua",
+      "location": "386:25",
+      "template": "{…}",
+      "call": "p.label:set_text(text)",
+      "origin_type": "数值",
+      "basis": "复用经验文字控件时由 p.amount 重新格式化“+%d 经验”。",
+      "runtime": []
+    },
+    {
+      "source": "MifaExpeditionArena/maps/EntryMap/script/mifa_growth_view.lua",
+      "location": "517:45",
+      "template": "+{…} 经验",
+      "call": "if p.label then p.label:set_text(('+%d 经验'):format(p.amount)) end",
+      "origin_type": "数值",
+      "basis": "飘字合并后仍由 p.amount 写入同一固定模板；不接收拾取者名称。",
+      "runtime": []
+    },
+    {
+      "source": "MifaExpeditionArena/maps/EntryMap/script/mifa_meta_view.lua",
+      "location": "140:52",
+      "template": "{…}",
+      "call": "label(b,action,group,x,y,w-4,23,C.ink):set_text(caption)",
+      "origin_type": "固定动作与角色目录",
+      "basis": "button 的 caption 为操作按钮常量或“选择”拼 Roles.catalog 项的 def.name；action 是按钮标识，不作名称回显。",
+      "runtime": []
+    },
+    {
+      "source": "MifaExpeditionArena/maps/EntryMap/script/mifa_meta_view.lua",
+      "location": "186:29",
+      "template": "起手 {…} · 范围 +{…}%\n{…}",
+      "call": "description:set_text(('起手 %s · 范围 +%d%%\\n%s'):format(",
+      "origin_type": "目录与数值",
+      "basis": "正式角色定义 def.spell 经 Build.name，def.trait.label 用 def.trait.value 格式化；范围、道路移速、受击比例均为角色配置数值。",
+      "runtime": []
+    },
+    {
+      "source": "MifaExpeditionArena/maps/EntryMap/script/mifa_meta_view.lua",
+      "location": "208:55",
+      "template": "{…}",
+      "call": "if ui.captions[key]~=value then ui.texts[key]:set_text(value);ui.captions[key]=value end",
+      "origin_type": "目录、状态枚举与数值",
+      "basis": "content 的营地/研习文案使用 Roles、Build.name、Account.studies 和本地 choice_studies，档案只贡献余额、等级、进度、开关；失败码走固定提示，反馈密度用枚举切换。",
+      "runtime": []
+    },
+    {
+      "source": "MifaExpeditionArena/maps/EntryMap/script/mifa_relic_chest.lua",
+      "location": "57:11",
+      "template": "{…}",
+      "call": "u:set_name(parent and '续铭匣 · 靠近开启' or '铭物匣 · 靠近开启')",
+      "origin_type": "固定分支",
+      "basis": "宝箱 parent 的有无只选择“续铭匣 · 靠近开启”或“铭物匣 · 靠近开启”。",
+      "runtime": []
+    },
+    {
+      "source": "MifaExpeditionArena/maps/EntryMap/script/mifa_rescue_view.lua",
+      "location": "23:7",
+      "template": "{…}",
+      "call": "w:set_text(str)",
+      "origin_type": "图形字与席号",
+      "basis": "label 初始化使用空串、■ 和“P”加救援目标房间席号；其余显示由 136、180 行生成。",
+      "runtime": [
+        {
+          "suite": "boss_edges",
+          "text": "■",
+          "receipt": "原生选卡播报结算.log#L68"
+        }
+      ]
+    },
+    {
+      "source": "MifaExpeditionArena/maps/EntryMap/script/mifa_rescue_view.lua",
+      "location": "136:42",
+      "template": "{…}",
+      "call": "if row.str~=str then row.caption:set_text(str); row.str=str end",
+      "origin_type": "固定分支、数值与席号",
+      "basis": "队友席号、救援进度/所需拍数用数字格式；helpers/remaining/notice 决定已返回、待救、施救中、等待队友入圈。",
+      "runtime": []
+    },
+    {
+      "source": "MifaExpeditionArena/maps/EntryMap/script/mifa_rescue_view.lua",
+      "location": "180:27",
+      "template": "队伍救援   剩余 {…} 次",
+      "call": "hud.title:set_text(('队伍救援   剩余 %d 次'):format(remaining))",
+      "origin_type": "数值",
+      "basis": "remaining 取救援状态的队伍剩余额度，填“队伍救援   剩余 %d 次”。",
+      "runtime": [
+        {
+          "suite": "boss_edges",
+          "text": "队伍救援   剩余 2 次",
+          "receipt": "原生选卡播报结算.log#L69"
+        }
+      ]
+    },
+    {
+      "source": "MifaExpeditionArena/maps/EntryMap/script/mifa_road.lua",
+      "location": "59:23",
+      "template": "{…}",
+      "call": "label:set_text(text)",
+      "origin_type": "数值",
+      "basis": "rec.road_text 是本模块 138 行以 percent 生成的“石道加速”文字；离开后改用百分比和剩余秒数。",
+      "runtime": [
+        {
+          "suite": "boss_edges",
+          "text": "石道加速  +25%",
+          "receipt": "原生选卡播报结算.log#L489"
+        }
+      ]
+    },
+    {
+      "source": "MifaExpeditionArena/maps/EntryMap/script/mifa_seal.lua",
+      "location": "141:18",
+      "template": "缚兽封像 {…}",
+      "call": "unit:set_name(('缚兽封像 %d'):format(i))",
+      "origin_type": "数值",
+      "basis": "在本轮封像布点循环以局部序号 i 命名“缚兽封像 %d”。",
+      "runtime": []
+    },
+    {
+      "source": "MifaExpeditionArena/maps/EntryMap/script/mifa_seal.lua",
+      "location": "234:30",
+      "template": "缚兽封像 {…} · 受损",
+      "call": "unit:set_name(('缚兽封像 %d · 受损'):format(m.slot))",
+      "origin_type": "数值",
+      "basis": "m.slot 即生成时保存的 i，受损时加固定中文后缀。",
+      "runtime": []
+    },
+    {
+      "source": "MifaExpeditionArena/maps/EntryMap/script/mifa_seal_view.lua",
+      "location": "24:15",
+      "template": "{…}",
+      "call": "w:set_text(str);w:set_intercepts_operations(false)",
+      "origin_type": "图形字",
+      "basis": "label 仅在 28–31 行创建底板、标题、时钟、三行标记；初值为“■”或空串。",
+      "runtime": [
+        {
+          "suite": "boss_edges",
+          "text": "■",
+          "receipt": "原生选卡播报结算.log#L139"
+        }
+      ]
+    },
+    {
+      "source": "MifaExpeditionArena/maps/EntryMap/script/mifa_seal_view.lua",
+      "location": "58:50",
+      "template": "{…}",
+      "call": "if title~=hud.heading then hud.title:set_text(title);hud.heading=title end",
+      "origin_type": "固定分支与数值",
+      "basis": "仪式/夜孢/封像各选本地固定活动名，phase 映射对应结束提示，进度为 collected/total/remaining 数值。",
+      "runtime": [
+        {
+          "suite": "boss_edges",
+          "text": "献火镇域超时",
+          "receipt": "原生选卡播报结算.log#L140"
+        }
+      ]
+    },
+    {
+      "source": "MifaExpeditionArena/maps/EntryMap/script/mifa_seal_view.lua",
+      "location": "60:27",
+      "template": "剩余 {…}:{…}",
+      "call": "hud.clock:set_text(('剩余 %02d:%02d'):format(seconds//60,seconds%60))",
+      "origin_type": "数值",
+      "basis": "seconds 由活动 deadline、tick 与 HZ 换算，整数分秒按 %02d 显示。",
+      "runtime": []
+    },
+    {
+      "source": "MifaExpeditionArena/maps/EntryMap/script/mifa_seal_view.lua",
+      "location": "88:52",
+      "template": "{…}",
+      "call": "if line~=hud.lines[i] then row:set_text(line);hud.lines[i]=line end",
+      "origin_type": "固定分支与数值",
+      "basis": "目标名是圈心、最近夜孢或按局部序号编号的封像；direction 按坐标映射到固定八方位，再加取整的米数。",
+      "runtime": []
+    },
+    {
+      "source": "MifaExpeditionArena/maps/EntryMap/script/mifa_spitter.lua",
+      "location": "83:19",
+      "template": "{…}",
+      "call": "w:set_text(glyph)",
+      "origin_type": "图形字",
+      "basis": "预警 widget 仅接受同一函数 88–89 行的“■”“▶”。",
+      "runtime": []
+    },
+    {
+      "source": "MifaExpeditionArena/maps/EntryMap/script/mifa_training_view.lua",
+      "location": "101:15",
+      "template": "{…}",
+      "call": "w:set_text(text)",
+      "origin_type": "固定动作与图形字",
+      "basis": "label 创建时只用空串、底板“■”和 ACTION 表中的开始/重试/返回标题。",
+      "runtime": [
+        {
+          "suite": "boss_edges",
+          "text": "■",
+          "receipt": "原生选卡播报结算.log#L48"
+        },
+        {
+          "suite": "boss_edges",
+          "text": "开始训练",
+          "receipt": "原生选卡播报结算.log#L49"
+        },
+        {
+          "suite": "boss_edges",
+          "text": "重试保存",
+          "receipt": "原生选卡播报结算.log#L50"
+        },
+        {
+          "suite": "boss_edges",
+          "text": "返回准备页",
+          "receipt": "原生选卡播报结算.log#L51"
+        }
+      ]
+    },
+    {
+      "source": "MifaExpeditionArena/maps/EntryMap/script/mifa_training_view.lua",
+      "location": "134:44",
+      "template": "{…}",
+      "call": "if p[name]~=str then p.texts[name]:set_text(str); p[name]=str end",
+      "origin_type": "固定分支与数值",
+      "basis": "content 的阶段、结局、保存状态用本地常量及 ERRORS 映射；倒计时、击杀、等级、奖励、实际余额为数值。match_id 只用于内部匹配回执，save_error 未作原串展示。",
+      "runtime": [
+        {
+          "suite": "boss_edges",
+          "text": "开始远征",
+          "receipt": "原生选卡播报结算.log#L52"
+        },
+        {
+          "suite": "boss_edges",
+          "text": "苔灯原野 · 远征",
+          "receipt": "原生选卡播报结算.log#L53"
+        },
+        {
+          "suite": "boss_edges",
+          "text": "坚持八分钟，击败渊脊长君。",
+          "receipt": "原生选卡播报结算.log#L54"
+        },
+        {
+          "suite": "boss_edges",
+          "text": "闻烛  ·  起始术式  逐影珠",
+          "receipt": "原生选卡播报结算.log#L55"
+        },
+        {
+          "suite": "boss_edges",
+          "text": "全队倒下后，本次远征结束。",
+          "receipt": "原生选卡播报结算.log#L56"
+        },
+        {
+          "suite": "boss_edges",
+          "text": "追击初至  08:00",
+          "receipt": "原生选卡播报结算.log#L73"
+        },
+        {
+          "suite": "boss_edges",
+          "text": "追击初至  00:01",
+          "receipt": "原生选卡播报结算.log#L116"
+        },
+        {
+          "suite": "boss_edges",
+          "text": "最后备战  00:01",
+          "receipt": "原生选卡播报结算.log#L144"
+        },
+        {
+          "suite": "boss_edges",
+          "text": "最后备战 · 暂停  00:00",
+          "receipt": "原生选卡播报结算.log#L201"
+        },
+        {
+          "suite": "boss_edges",
+          "text": "最后备战  00:00",
+          "receipt": "原生选卡播报结算.log#L214"
+        },
+        {
+          "suite": "boss_edges",
+          "text": "首领战  00:00",
+          "receipt": "原生选卡播报结算.log#L230"
+        },
+        {
+          "suite": "boss_edges",
+          "text": "首领战  00:01",
+          "receipt": "原生选卡播报结算.log#L242"
+        },
+        {
+          "suite": "boss_edges",
+          "text": "首领战  00:02",
+          "receipt": "原生选卡播报结算.log#L245"
+        },
+        {
+          "suite": "boss_edges",
+          "text": "首领战  00:03",
+          "receipt": "原生选卡播报结算.log#L258"
+        },
+        {
+          "suite": "boss_edges",
+          "text": "首领战  00:04",
+          "receipt": "原生选卡播报结算.log#L259"
+        },
+        {
+          "suite": "boss_edges",
+          "text": "首领战  00:05",
+          "receipt": "原生选卡播报结算.log#L268"
+        },
+        {
+          "suite": "boss_edges",
+          "text": "首领战  00:06",
+          "receipt": "原生选卡播报结算.log#L277"
+        },
+        {
+          "suite": "boss_edges",
+          "text": "首领战  00:07",
+          "receipt": "原生选卡播报结算.log#L293"
+        },
+        {
+          "suite": "boss_edges",
+          "text": "首领战  00:08",
+          "receipt": "原生选卡播报结算.log#L305"
+        },
+        {
+          "suite": "boss_edges",
+          "text": "首领战  00:09",
+          "receipt": "原生选卡播报结算.log#L318"
+        },
+        {
+          "suite": "boss_edges",
+          "text": "首领战  00:10",
+          "receipt": "原生选卡播报结算.log#L324"
+        },
+        {
+          "suite": "boss_edges",
+          "text": "首领战  00:11",
+          "receipt": "原生选卡播报结算.log#L334"
+        },
+        {
+          "suite": "boss_edges",
+          "text": "首领战  00:12",
+          "receipt": "原生选卡播报结算.log#L339"
+        },
+        {
+          "suite": "boss_edges",
+          "text": "首领战 · 暂停  00:12",
+          "receipt": "原生选卡播报结算.log#L348"
+        },
+        {
+          "suite": "boss_edges",
+          "text": "首领战  00:13",
+          "receipt": "原生选卡播报结算.log#L383"
+        },
+        {
+          "suite": "boss_edges",
+          "text": "远征胜利",
+          "receipt": "原生选卡播报结算.log#L404"
+        },
+        {
+          "suite": "boss_edges",
+          "text": "击败渊脊长君  ·  战斗用时 08:13",
+          "receipt": "原生选卡播报结算.log#L405"
+        },
+        {
+          "suite": "boss_edges",
+          "text": "个人击杀 4    队伍等级 2    测试收益 +1",
+          "receipt": "原生选卡播报结算.log#L406"
+        },
+        {
+          "suite": "boss_edges",
+          "text": "正在确认本局结果",
+          "receipt": "原生选卡播报结算.log#L407"
+        },
+        {
+          "suite": "boss_edges",
+          "text": "正在保存至测试档…",
+          "receipt": "原生选卡播报结算.log#L413"
+        },
+        {
+          "suite": "boss_edges",
+          "text": "已提交（测试档）",
+          "receipt": "原生选卡播报结算.log#L420"
+        },
+        {
+          "suite": "boss_edges",
+          "text": "击败渊脊长君  ·  战斗用时 08:08",
+          "receipt": "原生选卡播报结算.log#L628"
+        },
+        {
+          "suite": "boss_edges",
+          "text": "个人击杀 0    队伍等级 1    测试收益 +1",
+          "receipt": "原生选卡播报结算.log#L629"
+        }
+      ]
+    }
+  ],
+  "native_runs": {
+    "settings": "7bed71385f41404d9d03836780357441",
+    "boss_edges": "90969568371d42948b3234062619eb62"
+  },
+  "runtime_ui_elsewhere": [
+    {
+      "source": "MifaExpeditionArena/maps/EntryMap/script/mifa_choice_view.lua",
+      "location": "L306",
+      "category": "runtime_widget",
+      "text": "■",
+      "method": "set_text",
+      "suite": "boss_edges",
+      "receipt": "原生选卡播报结算.log#L178"
+    },
+    {
+      "source": "MifaExpeditionArena/maps/EntryMap/script/mifa_boss_view.lua",
+      "location": "L18",
+      "category": "runtime_widget",
+      "text": "■",
+      "method": "set_text",
+      "suite": "boss_edges",
+      "receipt": "原生选卡播报结算.log#L223"
+    }
+  ]
+}

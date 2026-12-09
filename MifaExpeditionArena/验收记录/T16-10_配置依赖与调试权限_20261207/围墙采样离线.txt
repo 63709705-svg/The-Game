@@ -1,0 +1,16 @@
+COMMAND tools/python/python.exe -B -X utf8 MifaExpeditionArena\验收记录\T16-02_贯烛矢穿透与构筑_20261130\离线复跑\run_lua54.py MifaExpeditionArena test_wall_perimeter_offline "D:\Program Files\y3\games\2.0\game\Engine\Binaries\Win64\lua54.dll"
+WALL_OFFLINE side=north gap=68.00 axis=-24.00 pass=1
+WALL_OFFLINE side=south gap=-21.00 axis=-21.00 pass=0
+WALL_OFFLINE side=east gap=-89.00 axis=-89.00 pass=0
+WALL_OFFLINE side=west gap=68.00 axis=-57.00 pass=1
+WALL_OFFLINE PASS bends=2 rejected_penetrations=2
+EXIT 0
+
+COMMAND tools/python/python.exe -B -X utf8 MifaExpeditionArena\验收记录\T16-10_配置依赖与调试权限_20261207\复算墙体采样.py MifaExpeditionArena\验收记录\T16-10_配置依赖与调试权限_20261207\墙体专项_P1.log --output MifaExpeditionArena\验收记录\T16-10_配置依赖与调试权限_20261207\修前墙体轨迹.json
+4cd9f05d7e5549f68f2291a6f6fdcc88 sample_minima [('north', -24.14, 23.92), ('south', -14.71, 24.37), ('east', 33.57, 43.0), ('west', -57.0, 14.14)]
+EXIT 0
+
+COMMAND tools/python/python.exe -B -X utf8 MifaExpeditionArena\验收记录\T16-10_配置依赖与调试权限_20261207\复算墙体采样.py MifaExpeditionArena\验收记录\T16-10_配置依赖与调试权限_20261207\四面围墙复验_P1.log --output MifaExpeditionArena\验收记录\T16-10_配置依赖与调试权限_20261207\复验墙体轨迹.json
+cd99b776799b42efb59e424217a24792 sample_minima [('north', -4.0, 23.92), ('south', 8.86, 24.37), ('east', 33.57, 43.0), ('west', 14.14, 14.14)]
+EXIT 0
+

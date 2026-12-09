@@ -1,0 +1,39 @@
+test_spore_level_overlap_offline
+PASS four seats tick 6016: P1 spore 16/16, P2 flying orb 4 XP (20 to 24, level 2 with 2 left); level then nightspores, 8 unique rewards and 8 builds applied, no intermediate battle tick; early/duplicate requests paid zero
+test_new_spell_followup_offline
+PASS normal four-seat learn/hold, peer keeps its offer, duplicate and foreign receipts, disconnect, fresh child timeout and same-tick event
+PASS live expanded rewards at 3/13/20 preserve slot starting levels 1/3/4 through their personal follow-ups; no duplicate awards
+PASS one valid card, empty personal pool retains acquisition, future batch intact, prior-round receipt rejected
+test_banish_offline
+PASS personal ID list, foreign/empty/stale requests, basic banishment 3->2 without refill, clears pin, event general fallback, relic query contract only
+PASS imprint ban across successive events, last-card refusal keeps remaining use, same event after new round offers ID again
+PASS filtered-empty plus soft cap: only the affected seat advances, empty notice once, no compensation minted, queued event and team simulation resume
+PASS expanded levels 3-25 including slot milestones, late spell pools and personal ownership
+PASS same-batch paid reroll excludes the banished ID; peer can still choose it
+test_seal_leave_offline
+PASS seal_leave order=pending_last seal=1,0,1,1 next_level=1,0,1,1 freeze_clock=1 resume_tick=10->11 resumed_hit_hp=90
+PASS seal_leave order=selected_first seal=1,1,1,1 next_level=1,0,1,1 freeze_clock=1 resume_tick=10->11 resumed_hit_hp=90
+PASS seal_leave order=poll_first seal=1,0,1,1 next_level=1,0,1,1 freeze_clock=2 resume_tick=10->11 resumed_hit_hp=90
+PASS seal_leave order=queued_attunement seal=1,0,1,1 next_level=1,0,1,1 freeze_clock=1 resume_tick=10->11 resumed_hit_hp=90
+PASS seal_leave order=poll_last seal=1,0,1,1 next_level=1,0,1,1 freeze_clock=2 resume_tick=10->11 resumed_hit_hp=90
+test_shard_curve_offline
+shard=1 step=1 relative_x=15.556 relative_y=-16.004 gap_to_chord_y=-16.004 step_cm=22.318
+shard=1 step=2 relative_x=54.444 relative_y=-35.848 gap_to_chord_y=-35.848 step_cm=43.659
+shard=1 step=3 relative_x=105.000 relative_y=-31.500 gap_to_chord_y=-31.500 step_cm=50.742
+shard=1 step=4 relative_x=155.556 relative_y=-12.547 gap_to_chord_y=-12.547 step_cm=53.992
+shard=1 step=5 relative_x=194.444 relative_y=-1.280 gap_to_chord_y=-1.280 step_cm=40.488
+shard=1 step=6 relative_x=210.000 relative_y=0.000 gap_to_chord_y=0.000 step_cm=15.608
+shard=2 step=1 relative_x=15.556 relative_y=16.448 gap_to_chord_y=16.004 step_cm=22.639
+shard=2 step=2 relative_x=54.444 relative_y=38.959 gap_to_chord_y=35.848 step_cm=44.934
+shard=2 step=3 relative_x=105.000 relative_y=40.500 gap_to_chord_y=31.500 step_cm=50.579
+shard=2 step=4 relative_x=155.556 relative_y=30.325 gap_to_chord_y=12.547 step_cm=51.569
+shard=2 step=5 relative_x=194.444 relative_y=29.058 gap_to_chord_y=1.280 step_cm=38.910
+shard=2 step=6 relative_x=210.000 relative_y=36.000 gap_to_chord_y=0.000 step_cm=17.034
+PASS two curved six-step pickups, moving target, eased start and arrival, one team credit per drop
+test_spell_slot_milestones_offline
+PASS ordinary/batched: independent slots 2/3/4, rewards 12/13 and 19/20, live stats, duplicates, level-20 event, delayed third=false, 5 follow-ups
+PASS ordinary/batched: independent slots 2/3/4, rewards 12/13 and 19/20, live stats, duplicates, level-20 event, delayed third=true, 5 follow-ups
+PASS expanded/tuned: independent slots 2/3/4, rewards 12/13 and 19/20, live stats, duplicates, level-20 event, delayed third=false, 6 follow-ups
+PASS expanded/tuned: independent slots 2/3/4, rewards 12/13 and 19/20, live stats, duplicates, level-20 event, delayed third=true, 5 follow-ups
+PASS direct spell grants remain rank one; owned spells remain upgradable at capacity and below the new gates
+PASS stale acquisition refreshes its visible offer, preserving slot, spell level and reward

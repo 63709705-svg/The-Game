@@ -1,0 +1,855 @@
+{
+  "players": 1,
+  "same_native_results": null,
+  "mechanics_pass": true,
+  "seats": [
+    {
+      "run": "249c3f84ae0c4e7ea004adee2b04cc80",
+      "log": "lua_player01_test_account1.log",
+      "checks": {
+        "thorn_1": {
+          "tick": 2,
+          "name": "thorn_1",
+          "pass": "1",
+          "entries": "1",
+          "base": "200.00",
+          "original": "200.00",
+          "actual": "130.00",
+          "pct": "35"
+        },
+        "thorn_2": {
+          "tick": 5,
+          "name": "thorn_2",
+          "pass": "1",
+          "entries": "2",
+          "base": "200.00",
+          "original": "200.00",
+          "actual": "156.00",
+          "pct": "22"
+        },
+        "thorn_3": {
+          "tick": 8,
+          "name": "thorn_3",
+          "pass": "1",
+          "entries": "3",
+          "base": "200.00",
+          "original": "200.00",
+          "actual": "180.00",
+          "pct": "10"
+        },
+        "thorn_4": {
+          "tick": 11,
+          "name": "thorn_4",
+          "pass": "1",
+          "entries": "4",
+          "base": "200.00",
+          "original": "200.00",
+          "actual": "200.00",
+          "pct": "0"
+        },
+        "bush_disappears": {
+          "tick": 13,
+          "name": "bush_disappears",
+          "pass": "1"
+        },
+        "ice_keyboard_press_release": {
+          "tick": 47,
+          "name": "ice_keyboard_press_release",
+          "pass": "1",
+          "ice": "ice_west",
+          "key_mask": "0",
+          "press_v": "7.172",
+          "release_v": "7.031",
+          "after3_v": "2.624",
+          "drift_cm": "11.331"
+        },
+        "ice_exit_clears_velocity": {
+          "tick": 62,
+          "name": "ice_exit_clears_velocity",
+          "pass": "1"
+        },
+        "spring_inside_player_and_enemy": {
+          "tick": 82,
+          "name": "spring_inside_player_and_enemy",
+          "pass": "1",
+          "at": "82",
+          "radius": "260",
+          "P1": "100.00_to_88.00",
+          "push": "170.00",
+          "enemy": "200.00_to_176.00"
+        },
+        "spring_one_cm_outside": {
+          "tick": 242,
+          "name": "spring_one_cm_outside",
+          "pass": "1",
+          "seat": "1",
+          "before": "100.00",
+          "after": "100.00",
+          "push": "0.000"
+        },
+        "tongue_dodge_enter": {
+          "tick": 9749,
+          "name": "tongue_dodge_enter",
+          "pass": "1",
+          "dodge_group": "1",
+          "enter_group": "2",
+          "locked": "P1",
+          "w": "9620",
+          "fire": "9644",
+          "safe": "100.00_to_100.00",
+          "enter": "P1_100.00_to_86.00"
+        },
+        "whirl_dodge_enter": {
+          "tick": 9895,
+          "name": "whirl_dodge_enter",
+          "pass": "1",
+          "g": "4",
+          "locked": "P1",
+          "w": "9862",
+          "fire": "9894",
+          "safe": "70.00_to_70.00",
+          "enter": "P1_70.00_to_63.00"
+        },
+        "active_whirl_cleared_on_choice": {
+          "tick": 9902,
+          "name": "active_whirl_cleared_on_choice",
+          "pass": "1"
+        },
+        "boss_immune_to_spring": {
+          "tick": "9942",
+          "name": "boss_immune_to_spring",
+          "pass": "1",
+          "spring": "spring_boss",
+          "target": "14",
+          "hp": "1386.00",
+          "after": "1386.00",
+          "x": "2930.00",
+          "y": "720.00"
+        },
+        "active_whirl_cleared_on_phase": {
+          "tick": 10064,
+          "name": "active_whirl_cleared_on_phase",
+          "pass": "1",
+          "group": "6"
+        },
+        "active_whirl_cleared_on_death": {
+          "tick": 10176,
+          "name": "active_whirl_cleared_on_death",
+          "pass": "1",
+          "group": "8",
+          "removed": "boss_dead"
+        },
+        "no_old_frost_or_warnings": {
+          "tick": 0,
+          "name": "no_old_frost_or_warnings",
+          "pass": "1"
+        }
+      },
+      "events": [
+        {
+          "round": 1,
+          "tick": 2,
+          "event": "FROST_TRAMPLE",
+          "player": "1",
+          "area": "thorn_gate",
+          "entries": "1",
+          "slow_pct": "35"
+        },
+        {
+          "round": 1,
+          "tick": 5,
+          "event": "FROST_TRAMPLE",
+          "player": "1",
+          "area": "thorn_gate",
+          "entries": "2",
+          "slow_pct": "22"
+        },
+        {
+          "round": 1,
+          "tick": 8,
+          "event": "FROST_TRAMPLE",
+          "player": "1",
+          "area": "thorn_gate",
+          "entries": "3",
+          "slow_pct": "10"
+        },
+        {
+          "round": 1,
+          "tick": 11,
+          "event": "FROST_TRAMPLE",
+          "player": "1",
+          "area": "thorn_gate",
+          "entries": "4",
+          "slow_pct": "0"
+        },
+        {
+          "round": 1,
+          "tick": 37,
+          "event": "INPUT",
+          "player": "1",
+          "seq": "1",
+          "dx": "1",
+          "dy": "0",
+          "mask": "8",
+          "source": "injected",
+          "heading": "90"
+        },
+        {
+          "round": 1,
+          "tick": 43,
+          "event": "INPUT",
+          "player": "1",
+          "seq": "2",
+          "dx": "0",
+          "dy": "0",
+          "mask": "0",
+          "source": "injected",
+          "heading": "0"
+        },
+        {
+          "round": 1,
+          "tick": "82",
+          "event": "FROST_SPRING_FIRE",
+          "spring": "spring_west",
+          "pulse": "1",
+          "due": "82"
+        },
+        {
+          "round": 1,
+          "tick": 82,
+          "event": "FROST_SPRING_HIT",
+          "spring": "spring_west",
+          "pulse": "1",
+          "target": "1",
+          "team": "hero",
+          "hp": "100.00",
+          "max_hp": "100.00",
+          "amount": "12.00",
+          "after": "88.00",
+          "pushed": "170.00"
+        },
+        {
+          "round": 1,
+          "tick": 82,
+          "event": "FROST_SPRING_HIT",
+          "spring": "spring_west",
+          "pulse": "1",
+          "target": "10",
+          "team": "enemy",
+          "hp": "200.00",
+          "max_hp": "200.00",
+          "amount": "24.00",
+          "after": "176.00",
+          "pushed": "170.00"
+        },
+        {
+          "round": 1,
+          "tick": "142",
+          "event": "FROST_SPRING_FIRE",
+          "spring": "spring_east",
+          "pulse": "1",
+          "due": "142"
+        },
+        {
+          "round": 1,
+          "tick": "182",
+          "event": "FROST_SPRING_FIRE",
+          "spring": "spring_boss",
+          "pulse": "1",
+          "due": "182"
+        },
+        {
+          "round": 1,
+          "tick": "242",
+          "event": "FROST_SPRING_FIRE",
+          "spring": "spring_west",
+          "pulse": "2",
+          "due": "242"
+        },
+        {
+          "round": 1,
+          "tick": 242,
+          "event": "FROST_SPRING_HIT",
+          "spring": "spring_west",
+          "pulse": "2",
+          "target": "10",
+          "team": "enemy",
+          "hp": "176.00",
+          "max_hp": "200.00",
+          "amount": "24.00",
+          "after": "152.00",
+          "pushed": "170.00"
+        },
+        {
+          "round": 1,
+          "tick": 257,
+          "event": "FROST_FIXTURE_SEEK",
+          "from": "257",
+          "to": "9599"
+        },
+        {
+          "round": 1,
+          "tick": 9620,
+          "event": "BROOD_WARN",
+          "kind": "tongue",
+          "group": "1",
+          "stage": "1",
+          "target": "1",
+          "x": "2930.00",
+          "y": "430.00",
+          "dx": "-1.0000000",
+          "dy": "0.0000000",
+          "span": "1080.00",
+          "due": "9644"
+        },
+        {
+          "round": 1,
+          "tick": 9644,
+          "event": "BROOD_FIRE",
+          "kind": "tongue",
+          "group": "1",
+          "stage": "1",
+          "due": "9644"
+        },
+        {
+          "round": 1,
+          "tick": "9682",
+          "event": "FROST_SPRING_FIRE",
+          "spring": "spring_west",
+          "pulse": "3",
+          "due": "9682"
+        },
+        {
+          "round": 1,
+          "tick": 9725,
+          "event": "BROOD_WARN",
+          "kind": "tongue",
+          "group": "2",
+          "stage": "1",
+          "target": "1",
+          "x": "2930.00",
+          "y": "430.00",
+          "dx": "-0.9003490",
+          "dy": "-0.4351687",
+          "span": "1080.00",
+          "due": "9749"
+        },
+        {
+          "round": 1,
+          "tick": "9742",
+          "event": "FROST_SPRING_FIRE",
+          "spring": "spring_east",
+          "pulse": "2",
+          "due": "9742"
+        },
+        {
+          "round": 1,
+          "tick": 9749,
+          "event": "BROOD_FIRE",
+          "kind": "tongue",
+          "group": "2",
+          "stage": "1",
+          "due": "9749"
+        },
+        {
+          "round": 1,
+          "tick": 9749,
+          "event": "BROOD_HIT",
+          "group": "2",
+          "kind": "tongue",
+          "seat": "1",
+          "key": "r1.v14.1"
+        },
+        {
+          "round": 1,
+          "tick": 9750,
+          "event": "BOSS_PHASE",
+          "target": "14",
+          "from": "1",
+          "to": "2",
+          "hp": "1386.00",
+          "max_hp": "2100",
+          "until_tick": "9768",
+          "key": "native"
+        },
+        {
+          "round": 1,
+          "tick": 9768,
+          "event": "BROOD_WARN",
+          "kind": "tongue",
+          "group": "3",
+          "stage": "2",
+          "target": "1",
+          "x": "2930.00",
+          "y": "430.00",
+          "dx": "-1.0000000",
+          "dy": "0.0000000",
+          "span": "1080.00",
+          "due": "9792"
+        },
+        {
+          "round": 1,
+          "tick": "9782",
+          "event": "FROST_SPRING_FIRE",
+          "spring": "spring_boss",
+          "pulse": "2",
+          "due": "9782"
+        },
+        {
+          "round": 1,
+          "tick": 9792,
+          "event": "BROOD_FIRE",
+          "kind": "tongue",
+          "group": "3",
+          "stage": "2",
+          "due": "9792"
+        },
+        {
+          "round": 1,
+          "tick": 9792,
+          "event": "BROOD_HIT",
+          "group": "3",
+          "kind": "tongue",
+          "seat": "1",
+          "key": "r1.v14.2"
+        },
+        {
+          "round": 1,
+          "tick": "9842",
+          "event": "FROST_SPRING_FIRE",
+          "spring": "spring_west",
+          "pulse": "4",
+          "due": "9842"
+        },
+        {
+          "round": 1,
+          "tick": 9862,
+          "event": "BROOD_WARN",
+          "kind": "whirl",
+          "group": "4",
+          "stage": "2",
+          "target": "1",
+          "x": "2640.00",
+          "y": "430.00",
+          "dx": "-1.0000000",
+          "dy": "0.0000000",
+          "span": "1080.00",
+          "due": "9894"
+        },
+        {
+          "round": 1,
+          "tick": 9894,
+          "event": "BROOD_FIRE",
+          "kind": "whirl",
+          "group": "4",
+          "stage": "2",
+          "due": "9894"
+        },
+        {
+          "round": 1,
+          "tick": 9895,
+          "event": "BROOD_HIT",
+          "group": "4",
+          "kind": "whirl",
+          "seat": "1",
+          "key": "r1.v14.3"
+        },
+        {
+          "round": 1,
+          "tick": "9902",
+          "event": "FROST_SPRING_FIRE",
+          "spring": "spring_east",
+          "pulse": "3",
+          "due": "9902"
+        },
+        {
+          "round": 1,
+          "tick": 9902,
+          "event": "WHIRL_END",
+          "owner": "14",
+          "group": "4",
+          "reason": "pause"
+        },
+        {
+          "round": 1,
+          "tick": 9920,
+          "event": "BROOD_WARN",
+          "kind": "tongue",
+          "group": "5",
+          "stage": "2",
+          "target": "1",
+          "x": "2930.00",
+          "y": "720.00",
+          "dx": "-1.0000000",
+          "dy": "0.0000000",
+          "span": "869.46",
+          "due": "9944"
+        },
+        {
+          "round": 1,
+          "tick": "9942",
+          "event": "FROST_SPRING_FIRE",
+          "spring": "spring_boss",
+          "pulse": "3",
+          "due": "9942"
+        },
+        {
+          "round": 1,
+          "tick": 9942,
+          "event": "FROST_SPRING_IMMUNE",
+          "spring": "spring_boss",
+          "target": "14",
+          "kind": "BS_002"
+        },
+        {
+          "round": 1,
+          "tick": 9944,
+          "event": "BROOD_FIRE",
+          "kind": "tongue",
+          "group": "5",
+          "stage": "2",
+          "due": "9944"
+        },
+        {
+          "round": 1,
+          "tick": 9944,
+          "event": "BROOD_HIT",
+          "group": "5",
+          "kind": "tongue",
+          "seat": "1",
+          "key": "r1.v14.4"
+        },
+        {
+          "round": 1,
+          "tick": "10002",
+          "event": "FROST_SPRING_FIRE",
+          "spring": "spring_west",
+          "pulse": "5",
+          "due": "10002"
+        },
+        {
+          "round": 1,
+          "tick": 10014,
+          "event": "BROOD_WARN",
+          "kind": "whirl",
+          "group": "6",
+          "stage": "2",
+          "target": "1",
+          "x": "2520.00",
+          "y": "720.00",
+          "dx": "-1.0000000",
+          "dy": "0.0000000",
+          "span": "869.46",
+          "due": "10046"
+        },
+        {
+          "round": 1,
+          "tick": 10046,
+          "event": "BROOD_FIRE",
+          "kind": "whirl",
+          "group": "6",
+          "stage": "2",
+          "due": "10046"
+        },
+        {
+          "round": 1,
+          "tick": 10046,
+          "event": "BROOD_HIT",
+          "group": "6",
+          "kind": "whirl",
+          "seat": "1",
+          "key": "r1.v14.5"
+        },
+        {
+          "round": 1,
+          "tick": 10047,
+          "event": "WHIRL_END",
+          "owner": "14",
+          "group": "6",
+          "reason": "phase"
+        },
+        {
+          "round": 1,
+          "tick": 10047,
+          "event": "BOSS_PHASE",
+          "target": "14",
+          "from": "2",
+          "to": "3",
+          "hp": "672.00",
+          "max_hp": "2100",
+          "until_tick": "10065",
+          "key": "native"
+        },
+        {
+          "round": 1,
+          "tick": "10062",
+          "event": "FROST_SPRING_FIRE",
+          "spring": "spring_east",
+          "pulse": "4",
+          "due": "10062"
+        },
+        {
+          "round": 1,
+          "tick": 10065,
+          "event": "BROOD_WARN",
+          "kind": "tongue",
+          "group": "7",
+          "stage": "3",
+          "target": "1",
+          "x": "2930.00",
+          "y": "720.00",
+          "dx": "-1.0000000",
+          "dy": "0.0000000",
+          "span": "869.46",
+          "due": "10089"
+        },
+        {
+          "round": 1,
+          "tick": 10089,
+          "event": "BROOD_FIRE",
+          "kind": "tongue",
+          "group": "7",
+          "stage": "3",
+          "due": "10089"
+        },
+        {
+          "round": 1,
+          "tick": 10089,
+          "event": "BROOD_HIT",
+          "group": "7",
+          "kind": "tongue",
+          "seat": "1",
+          "key": "r1.v14.6"
+        },
+        {
+          "round": 1,
+          "tick": "10102",
+          "event": "FROST_SPRING_FIRE",
+          "spring": "spring_boss",
+          "pulse": "4",
+          "due": "10102"
+        },
+        {
+          "round": 1,
+          "tick": 10102,
+          "event": "FROST_SPRING_IMMUNE",
+          "spring": "spring_boss",
+          "target": "14",
+          "kind": "BS_002"
+        },
+        {
+          "round": 1,
+          "tick": 10143,
+          "event": "BROOD_WARN",
+          "kind": "whirl",
+          "group": "8",
+          "stage": "3",
+          "target": "1",
+          "x": "2520.00",
+          "y": "720.00",
+          "dx": "-1.0000000",
+          "dy": "0.0000000",
+          "span": "869.46",
+          "due": "10175"
+        },
+        {
+          "round": 1,
+          "tick": "10162",
+          "event": "FROST_SPRING_FIRE",
+          "spring": "spring_west",
+          "pulse": "6",
+          "due": "10162"
+        },
+        {
+          "round": 1,
+          "tick": 10175,
+          "event": "BROOD_FIRE",
+          "kind": "whirl",
+          "group": "8",
+          "stage": "3",
+          "due": "10175"
+        },
+        {
+          "round": 1,
+          "tick": 10175,
+          "event": "BROOD_HIT",
+          "group": "8",
+          "kind": "whirl",
+          "seat": "1",
+          "key": "r1.v14.7"
+        },
+        {
+          "round": 1,
+          "tick": 10175,
+          "event": "WHIRL_END",
+          "owner": "14",
+          "group": "8",
+          "reason": "boss_dead"
+        },
+        {
+          "round": 1,
+          "tick": 10175,
+          "event": "BOSS_DEATH",
+          "target": "14",
+          "phase": "3",
+          "key": "native",
+          "source": "1",
+          "hp": "0",
+          "max_hp": "2100",
+          "model": "101479"
+        },
+        {
+          "round": 2,
+          "tick": 0,
+          "event": "FROST_END",
+          "cases": "5",
+          "failures": "0",
+          "owners": "1"
+        }
+      ],
+      "captures": {
+        "camp": {
+          "tick": 0,
+          "file": "frost_249c3f84ae0c4e7ea004adee2b04cc80_p1_camp.png",
+          "present": true,
+          "size": [
+            1280,
+            695
+          ],
+          "sha256": "cf519240d87e1e0eaab5af6931d4bbb1d6ccdf0d9e107341cf26f9ce59fa5d7e"
+        },
+        "field": {
+          "tick": 5,
+          "file": "frost_249c3f84ae0c4e7ea004adee2b04cc80_p1_field.png",
+          "present": true,
+          "size": [
+            1280,
+            695
+          ],
+          "sha256": "6ae4b4b3a7dfed83b5ccb603dd62ad67609f2ab2540fe1d7ae0a9dd8388565e8"
+        },
+        "ice_standing": {
+          "tick": 25,
+          "file": "frost_249c3f84ae0c4e7ea004adee2b04cc80_p1_ice_standing.png",
+          "present": true,
+          "size": [
+            1280,
+            695
+          ],
+          "sha256": "1f8f32854fbc34c85086f3bd2c1b9a23a085ba3a555b4154a89910c3142f47aa"
+        },
+        "ice_release": {
+          "tick": 47,
+          "file": "frost_249c3f84ae0c4e7ea004adee2b04cc80_p1_ice_release.png",
+          "present": true,
+          "size": [
+            1280,
+            695
+          ],
+          "sha256": "0ed1f7635f24b3a40571a489683bf29ca0f9bb3124d79668e0b739d177907b8f"
+        },
+        "spring_boundary": {
+          "tick": 242,
+          "file": "frost_249c3f84ae0c4e7ea004adee2b04cc80_p1_spring_boundary.png",
+          "present": true,
+          "size": [
+            1280,
+            695
+          ],
+          "sha256": "47e9183646baeb3ff13f24b50eb762327538667e0d648e6e353a1aa88b3db2e6"
+        },
+        "boss": {
+          "tick": 9608,
+          "file": "frost_249c3f84ae0c4e7ea004adee2b04cc80_p1_boss.png",
+          "present": true,
+          "size": [
+            1280,
+            695
+          ],
+          "sha256": "e99c6598bbe68a616cc509f7f972395b229de3c4e5eedbe9f7a30b993e82ebab"
+        },
+        "tongue": {
+          "tick": 9628,
+          "file": "frost_249c3f84ae0c4e7ea004adee2b04cc80_p1_tongue.png",
+          "present": true,
+          "size": [
+            1280,
+            695
+          ],
+          "sha256": "b9f3d12f171a027d4cf2b258caa90b76ae136ecdd81510b0a3c8b17535726e68"
+        },
+        "tongue_after_dodge": {
+          "tick": 9639,
+          "file": "frost_249c3f84ae0c4e7ea004adee2b04cc80_p1_tongue_after_dodge.png",
+          "present": true,
+          "size": [
+            1280,
+            695
+          ],
+          "sha256": "7a482662c84f48d210f17a7a5545cb4f3a7d3750de90fd2d87210f0d72cabd8c"
+        },
+        "whirl": {
+          "tick": 9870,
+          "file": "frost_249c3f84ae0c4e7ea004adee2b04cc80_p1_whirl.png",
+          "present": true,
+          "size": [
+            1280,
+            695
+          ],
+          "sha256": "c6c09aca463aebd2094146101f1f31005e260f7f6eb452ce5fb118355b076d77"
+        },
+        "whirl_after_dodge": {
+          "tick": 9882,
+          "file": "frost_249c3f84ae0c4e7ea004adee2b04cc80_p1_whirl_after_dodge.png",
+          "present": true,
+          "size": [
+            1280,
+            695
+          ],
+          "sha256": "e3346a344bd15bc8dbf49419f59e8265ace9ef98e861a7332e188ae26c48605b"
+        },
+        "whirl_active": {
+          "tick": 9902,
+          "file": "frost_249c3f84ae0c4e7ea004adee2b04cc80_p1_whirl_active.png",
+          "present": true,
+          "size": [
+            1280,
+            695
+          ],
+          "sha256": "e9fc8051daa4fcf7b5a8cca5fc06b60fa4bfee68fe978fe4b6cac6986f37a8d7"
+        },
+        "whirl_pause": {
+          "tick": 9902,
+          "file": "frost_249c3f84ae0c4e7ea004adee2b04cc80_p1_whirl_pause.png",
+          "present": true,
+          "size": [
+            1280,
+            695
+          ],
+          "sha256": "7249df3253da70bec22bd5b9a5f60ede306767856198ed51497c5fc85624dcc6"
+        },
+        "result": {
+          "tick": 10176,
+          "file": "frost_249c3f84ae0c4e7ea004adee2b04cc80_p1_result.png",
+          "present": true,
+          "size": [
+            1280,
+            695
+          ],
+          "sha256": "9f6dc11bb57d56bf99f81216f5a5ec4beafb28aaa2c7456687ab90fe4bffa852"
+        },
+        "back": {
+          "tick": 0,
+          "file": "frost_249c3f84ae0c4e7ea004adee2b04cc80_p1_back.png",
+          "present": true,
+          "size": [
+            1280,
+            695
+          ],
+          "sha256": "052a7cd7f08c8e8165d05282862ad8bbf6d859e6df5782f1f08e5465d881fb9c"
+        }
+      },
+      "mechanics_pass": true
+    }
+  ]
+}

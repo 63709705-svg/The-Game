@@ -1,0 +1,11 @@
+BOUNDS viewport=1280x720 card=RL_004 left=370.7 right=538.7
+WIDTH card=RL_004 font=20 text_width=252 ink_estimate=247.6 side_inset=2.2 text=每完成一个目标，护甲 +10
+.../铭物卡面/check_card_widths.lua:64: Card text would be cropped or enter the bright button edge: 每完成一个目标，护甲 +10
+stack traceback:
+	[C]: in function 'assert'
+	.../铭物卡面/check_card_widths.lua:64: in local 'verify_viewport'
+	.../铭物卡面/check_card_widths.lua:69: in main chunk
+	[C]: in function 'dofile'
+	[string "function require(n)..."]:6: in function <[string "function require(n)..."]:6>
+	[C]: in function 'xpcall'
+	[string "function require(n)..."]:6: in main chunk

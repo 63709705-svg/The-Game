@@ -1,0 +1,527 @@
+{
+  "selected_group": [
+    "EV_002",
+    "OB_009",
+    "EN_001"
+  ],
+  "seals": {
+    "run": "129ced41a50746cbb926459716ffd525",
+    "seats": 2,
+    "session": "1796531675",
+    "seals": [
+      {
+        "slot": 1,
+        "seal": "10",
+        "enemy": "13",
+        "position": [
+          -1090,
+          -2400
+        ],
+        "orb": "r1.e13.l1",
+        "xp": 4
+      },
+      {
+        "slot": 2,
+        "seal": "11",
+        "enemy": "14",
+        "position": [
+          2040,
+          1890
+        ],
+        "orb": "r1.e14.l1",
+        "xp": 4
+      },
+      {
+        "slot": 3,
+        "seal": "12",
+        "enemy": "15",
+        "position": [
+          2460,
+          1890
+        ],
+        "orb": "r1.e15.l1",
+        "xp": 4
+      }
+    ],
+    "event_rewards": 2,
+    "team_xp": 12,
+    "last_ui_close_both": 3035,
+    "continued_to_both": 3048
+  },
+  "critical_original": "../../封像判定与珠串连射_20261125/封像判定原生.log",
+  "one_end_each": [
+    {
+      "client": "1",
+      "round": "1",
+      "mode": "manual",
+      "tick": "2200",
+      "event": "SEAL_END",
+      "id": "EV_002",
+      "outcome": "success",
+      "left": "0",
+      "elapsed": "1800",
+      "deadline": "2200",
+      "run": "737c8cf419f14bae88c71dde73cbae6b"
+    },
+    {
+      "client": "1",
+      "round": "2",
+      "mode": "manual",
+      "tick": "401",
+      "event": "SEAL_END",
+      "id": "EV_002",
+      "outcome": "round_ended",
+      "left": "3",
+      "elapsed": "1",
+      "deadline": "2200",
+      "run": "737c8cf419f14bae88c71dde73cbae6b"
+    },
+    {
+      "client": "1",
+      "round": "3",
+      "mode": "manual",
+      "tick": "2200",
+      "event": "SEAL_END",
+      "id": "EV_002",
+      "outcome": "timeout",
+      "left": "1",
+      "elapsed": "1800",
+      "deadline": "2200",
+      "run": "737c8cf419f14bae88c71dde73cbae6b"
+    }
+  ],
+  "supplementary_enemy_originals": {
+    "EN_005": {
+      "log": "../../T15_单人与四人短基线_20261202/单人/原始房间/23fe9ee48f4e40308929252c78f5dc82/lua_player01_test_account1.log",
+      "matched_deaths": [
+        {
+          "spawn_tick": "2518",
+          "point": "start_southwest",
+          "death_tick": "3083",
+          "orb": "r1.e125.l1",
+          "amount": 6
+        },
+        {
+          "spawn_tick": "3288",
+          "point": "start_south",
+          "death_tick": "4438",
+          "orb": "r1.e178.l1",
+          "amount": 6
+        },
+        {
+          "spawn_tick": "2400",
+          "point": "inner_sw",
+          "death_tick": "4485",
+          "orb": "r1.e112.l1",
+          "amount": 6
+        },
+        {
+          "spawn_tick": "4626",
+          "point": "inner_nw",
+          "death_tick": "4926",
+          "orb": "r1.e290.l1",
+          "amount": 6
+        },
+        {
+          "spawn_tick": "4948",
+          "point": "start_north",
+          "death_tick": "5201",
+          "orb": "r1.e325.l1",
+          "amount": 6
+        },
+        {
+          "spawn_tick": "4494",
+          "point": "start_north",
+          "death_tick": "6029",
+          "orb": "r1.e278.l1",
+          "amount": 6
+        },
+        {
+          "spawn_tick": "4800",
+          "point": "inner_ne",
+          "death_tick": "6038",
+          "orb": "r1.e308.l1",
+          "amount": 6
+        },
+        {
+          "spawn_tick": "5230",
+          "point": "inner_ne",
+          "death_tick": "6038",
+          "orb": "r1.e358.l1",
+          "amount": 6
+        },
+        {
+          "spawn_tick": "6055",
+          "point": "inner_nw",
+          "death_tick": "6128",
+          "orb": "r1.e442.l1",
+          "amount": 6
+        }
+      ]
+    },
+    "EN_012": {
+      "log": "../../蓄运_20261206/单人性能基线/7e89f3dc038a412fb215ac28e2eb2a7e/lua_player01_test_account1.log",
+      "matched_deaths": [
+        {
+          "spawn_tick": "4800",
+          "point": "inner_ne",
+          "death_tick": "6402",
+          "orb": "r1.e227.l1",
+          "amount": 6
+        },
+        {
+          "spawn_tick": "6422",
+          "point": "start_north",
+          "death_tick": "7902",
+          "orb": "r1.e411.l1",
+          "amount": 6
+        }
+      ]
+    }
+  },
+  "copy_of_capacity_replay": {
+    "passed": true,
+    "slot": 2,
+    "namespace": "Tae444c3829b64f898172fe3074d69640",
+    "processes": {
+      "write": {
+        "run": "5230b62e662f4c2090e8f4b95c7cad81",
+        "pid": 313304,
+        "closed_qpc": 260483.6989839,
+        "remaining": 0,
+        "cases": [
+          "isolated_profile_empty",
+          "filled_real_slot",
+          "new_501st_key_refused",
+          "native_account_write_refused",
+          "active_head_same_bytes",
+          "blocked_assets",
+          "full_unchanged",
+          "old_receipt_unchanged",
+          "original_owned_receipt"
+        ]
+      },
+      "read": {
+        "run": "72b4648ce8e846c696e3e59c9503354e",
+        "pid": 315472,
+        "closed_qpc": 260518.6534943,
+        "remaining": 0,
+        "cases": [
+          "cold_blocked_assets",
+          "full_unchanged",
+          "old_receipt_unchanged",
+          "original_owned_receipt",
+          "freed_only_run_filler",
+          "restored_assets",
+          "one_new_grant",
+          "restored_replay_unchanged",
+          "migrated_assets",
+          "migration_runs_once",
+          "inherited_and_scaled",
+          "old_receipt_unchanged",
+          "original_owned_receipt"
+        ]
+      },
+      "reopen": {
+        "run": "6d3981d0f1b4432e84e3edac8917b007",
+        "pid": 316344,
+        "closed_qpc": 260550.3555891,
+        "remaining": 0,
+        "cases": [
+          "cold_migrated_assets",
+          "cold_migration_preserved",
+          "old_receipt_unchanged",
+          "original_owned_receipt",
+          "cold_grant_replayed_once",
+          "original_legacy_backup"
+        ]
+      }
+    },
+    "states": {
+      "blocked": {
+        "rev": 3,
+        "keep": 2,
+        "keep_v": 1,
+        "scale": 3,
+        "scale_v": 1,
+        "earn": 1,
+        "reward": 0,
+        "keys": 500
+      },
+      "cold_blocked": {
+        "rev": 3,
+        "keep": 2,
+        "keep_v": 1,
+        "scale": 3,
+        "scale_v": 1,
+        "earn": 1,
+        "reward": 0,
+        "keys": 500
+      },
+      "restored": {
+        "rev": 4,
+        "keep": 2,
+        "keep_v": 1,
+        "scale": 3,
+        "scale_v": 1,
+        "earn": 2,
+        "reward": 1,
+        "keys": 382
+      },
+      "migrated": {
+        "rev": 5,
+        "keep": 2,
+        "keep_v": 2,
+        "scale": 4,
+        "scale_v": 2,
+        "earn": 2,
+        "reward": 1,
+        "keys": 385
+      },
+      "cold_migrated": {
+        "rev": 5,
+        "keep": 2,
+        "keep_v": 2,
+        "scale": 4,
+        "scale_v": 2,
+        "earn": 2,
+        "reward": 1,
+        "keys": 385
+      }
+    },
+    "head_chunks": 5,
+    "disk_receipt_ids": [
+      "objective.1",
+      "objective.2",
+      "goal.4"
+    ]
+  },
+  "peer_rechecks": [
+    {
+      "log_folder": "../../双人断线与结算重送_20261207/进程中断_升级选卡/7afa685202074a89beaa0873b9dfb3ac",
+      "room": "7afa685202074a89beaa0873b9dfb3ac",
+      "real_transport_cut": false,
+      "exit": "process_exit_only",
+      "settlement": {
+        "outcome": "host_once_peer_no_disk_receipt",
+        "recipients": [
+          "1",
+          "2"
+        ],
+        "seats": {
+          "1": {
+            "owner_present": true,
+            "slot_present": true,
+            "revision": 1,
+            "balance": 40,
+            "settlements": 1,
+            "match": "7afa685202074a89beaa0873b9dfb3ac.r1",
+            "checksum": "ea7ca11f"
+          },
+          "2": {
+            "owner_present": false,
+            "slot_present": false,
+            "settlements": 0,
+            "reported_commits": 1,
+            "balance": null,
+            "revision": null
+          }
+        },
+        "return_ready": 0,
+        "p2_save_status": "failed",
+        "host_retry_and_replay": true,
+        "returned_and_reloaded": false,
+        "missing_camp_evidence": [
+          "native_return_button",
+          "return_sent",
+          "next_round_prepare",
+          "return_accepted",
+          "next_round_account_load",
+          "camp_confirmed"
+        ]
+      },
+      "cold": {
+        "engine": "offline_fresh_lua54_vm",
+        "physical_fields_read_only": true,
+        "observations": [
+          "PASS P1 room=7afa685202074a89beaa0873b9dfb3ac balance=40 revision=1 receipt=7afa685202074a89beaa0873b9dfb3ac.r1 status=already_present setters=0",
+          "P2 room=7afa685202074a89beaa0873b9dfb3ac no account fields in snapshot; replay skipped"
+        ]
+      }
+    },
+    {
+      "log_folder": "../../双人断线与结算重送_20261207/主动原生离席_升级选卡/32f3178edcc14f14866b61e30b577610",
+      "room": "32f3178edcc14f14866b61e30b577610",
+      "real_transport_cut": false,
+      "exit": "voluntary_exit",
+      "settlement": {
+        "outcome": "exactly_once",
+        "recipients": [
+          "1"
+        ],
+        "seats": {
+          "1": {
+            "owner_present": true,
+            "slot_present": true,
+            "revision": 1,
+            "balance": 40,
+            "settlements": 1,
+            "match": "32f3178edcc14f14866b61e30b577610.r1",
+            "checksum": "da16ccbb"
+          },
+          "2": {
+            "owner_present": true,
+            "slot_present": true,
+            "settlements": 0,
+            "reported_commits": 0,
+            "balance": 0,
+            "revision": 0
+          }
+        },
+        "return_ready": 1,
+        "p2_save_status": "none",
+        "host_retry_and_replay": true,
+        "returned_and_reloaded": true,
+        "missing_camp_evidence": []
+      },
+      "cold": {
+        "engine": "offline_fresh_lua54_vm",
+        "physical_fields_read_only": true,
+        "observations": [
+          "PASS P1 room=32f3178edcc14f14866b61e30b577610 balance=40 revision=1 receipt=32f3178edcc14f14866b61e30b577610.r1 status=already_present setters=0",
+          "P2 room=32f3178edcc14f14866b61e30b577610 no account fields in snapshot; replay skipped"
+        ]
+      }
+    },
+    {
+      "log_folder": "../../双人断线与结算重送_20261207/进程中断_封像奖励/3cb66d39625a483e9ed7d8e999944fd6",
+      "room": "3cb66d39625a483e9ed7d8e999944fd6",
+      "real_transport_cut": false,
+      "exit": "process_exit_only",
+      "settlement": {
+        "outcome": "host_once_peer_no_disk_receipt",
+        "recipients": [
+          "1",
+          "2"
+        ],
+        "seats": {
+          "1": {
+            "owner_present": true,
+            "slot_present": true,
+            "revision": 1,
+            "balance": 100,
+            "settlements": 1,
+            "match": "3cb66d39625a483e9ed7d8e999944fd6.r1",
+            "checksum": "f27ee454"
+          },
+          "2": {
+            "owner_present": true,
+            "slot_present": true,
+            "settlements": 0,
+            "reported_commits": 1,
+            "balance": 0,
+            "revision": 0
+          }
+        },
+        "return_ready": 0,
+        "p2_save_status": "failed",
+        "host_retry_and_replay": true,
+        "returned_and_reloaded": false,
+        "missing_camp_evidence": [
+          "native_return_button",
+          "return_sent",
+          "next_round_prepare",
+          "return_accepted",
+          "next_round_account_load",
+          "camp_confirmed"
+        ]
+      },
+      "cold": {
+        "engine": "offline_fresh_lua54_vm",
+        "physical_fields_read_only": true,
+        "observations": [
+          "PASS P1 room=3cb66d39625a483e9ed7d8e999944fd6 balance=100 revision=1 receipt=3cb66d39625a483e9ed7d8e999944fd6.r1 status=already_present setters=0",
+          "P2 room=3cb66d39625a483e9ed7d8e999944fd6 no account fields in snapshot; replay skipped"
+        ]
+      }
+    },
+    {
+      "log_folder": "../../双人断线与结算重送_20261207/主动原生离席_封像奖励/74f53c9588e646c496d88a18a41fcd3d",
+      "room": "74f53c9588e646c496d88a18a41fcd3d",
+      "real_transport_cut": false,
+      "exit": "voluntary_exit",
+      "settlement": {
+        "outcome": "exactly_once",
+        "recipients": [
+          "1"
+        ],
+        "seats": {
+          "1": {
+            "owner_present": true,
+            "slot_present": true,
+            "revision": 1,
+            "balance": 100,
+            "settlements": 1,
+            "match": "74f53c9588e646c496d88a18a41fcd3d.r1",
+            "checksum": "db60b2bf"
+          },
+          "2": {
+            "owner_present": true,
+            "slot_present": true,
+            "settlements": 0,
+            "reported_commits": 0,
+            "balance": 0,
+            "revision": 0
+          }
+        },
+        "return_ready": 1,
+        "p2_save_status": "none",
+        "host_retry_and_replay": true,
+        "returned_and_reloaded": true,
+        "missing_camp_evidence": []
+      },
+      "cold": {
+        "engine": "offline_fresh_lua54_vm",
+        "physical_fields_read_only": true,
+        "observations": [
+          "PASS P1 room=74f53c9588e646c496d88a18a41fcd3d balance=100 revision=1 receipt=74f53c9588e646c496d88a18a41fcd3d.r1 status=already_present setters=0",
+          "P2 room=74f53c9588e646c496d88a18a41fcd3d no account fields in snapshot; replay skipped"
+        ]
+      }
+    }
+  ],
+  "current_lua": {
+    "test_account": [
+      "PASS 43 account operations; 100 reads, 18 writes, 20 upload attempts",
+      "PASS 20 interruptions across 10 native setters, longest value 112 bytes; UTF-8, missing/corrupt chunks, damaged historical receipt and legacy inline reads passed",
+      "PASS isolated cold-read backend uses only its own slot-one namespace and preserves training receipts and the primary slot."
+    ],
+    "test_capacity_migration_offline": [
+      "stage=blocked ns=Teeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee slot=2 balance=186 rank=2 hunt=1 rev=3 keep=2 keep_v=1 scale=3 scale_v=1 earn=1 owned=1 reward=0 keys=500",
+      "PASS capacity phase=write checks=9",
+      "stage=cold_blocked ns=Teeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee slot=2 balance=186 rank=2 hunt=1 rev=3 keep=2 keep_v=1 scale=3 scale_v=1 earn=1 owned=1 reward=0 keys=500",
+      "stage=restored ns=Teeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee slot=2 balance=186 rank=2 hunt=1 rev=4 keep=2 keep_v=1 scale=3 scale_v=1 earn=2 owned=1 reward=1 keys=388",
+      "stage=migrated ns=Teeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee slot=2 balance=186 rank=2 hunt=1 rev=5 keep=2 keep_v=2 scale=4 scale_v=2 earn=2 owned=1 reward=1 keys=391",
+      "PASS capacity phase=read checks=13",
+      "stage=cold_migrated ns=Teeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee slot=2 balance=186 rank=2 hunt=1 rev=5 keep=2 keep_v=2 scale=4 scale_v=2 earn=2 owned=1 reward=1 keys=391",
+      "PASS capacity phase=reopen checks=6",
+      "PASS failed migration index write preserved the exact old head; retry completed two routes with one award, recovered after a delivery failure and cold open with removed definitions. Floor-to-zero progress, downgrade refusal and historical event replay verified.",
+      "PASS exact scaling for the maximum supported integer range; invalid migration denominator refused."
+    ],
+    "test_seal_release_offline": [
+      "slot 1: blocked, retried, one EN_001 at (-1350, 660); one orb worth 4",
+      "slot 2: blocked, retried, one EN_001 at (1000, 660); one orb worth 4",
+      "slot 3: blocked, retried, one EN_001 at (1350, 660); one orb worth 4",
+      "PASS seat=1 receipt=offline-seal.r1.EV_002 status=submitted tasks=2/2 granted=RL_015 revision=1",
+      "PASS seat=2 receipt=offline-seal.r1.EV_002 status=submitted tasks=2/2 granted=RL_015 revision=1",
+      "PASS clearing an unfinished seal before the final hit made zero account submissions",
+      "reset clears blocked release; no late enemy or reward"
+    ],
+    "test_flower_sentry_offline": [
+      "MEASURE P1 761 cm / P2 behind rock / P3 visible at 760 cm / P4 ghost: HP 100/100/92/100",
+      "PASS retargeted to P2 for 8 damage; moving outside the radius cancelled a pending shot; no chase or blind fire",
+      "PASS four 10-damage hits killed one sentry, 1 shard, shared XP 6, duplicate death/collection rejected",
+      "PASS stage 2 still spawns EN_005; stage 3 substitutes a single EN_012 within ranged capacity; reset cleared live projectile"
+    ]
+  }
+}

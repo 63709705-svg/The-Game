@@ -1,0 +1,70 @@
+{
+  "run": "0046ba47edab42619772a7f76e6b79bb",
+  "native_players": 1,
+  "cases_passed": 24,
+  "passed": true,
+  "pickup_radius_cm": 240,
+  "boundary_distances_cm": {
+    "outside_radius": 241.0,
+    "just_outside_radius": 240.001,
+    "square_corner_excluded": 254.558441,
+    "inclusive_edge": 240.0
+  },
+  "solo_walkthrough": [
+    {
+      "enemy": "EN_001",
+      "shard_xp": 4,
+      "level": 1,
+      "xp": 4,
+      "next_threshold": 10
+    },
+    {
+      "enemy": "EN_005",
+      "shard_xp": 6,
+      "level": 2,
+      "xp": 0,
+      "next_threshold": 15
+    }
+  ],
+  "natural_encounter": {
+    "kills": 3,
+    "pickups": 3,
+    "reached_level": 2
+  },
+  "four_seat_fixture": {
+    "native_players": 1,
+    "additional_local_actors": 3,
+    "contested_drops": 5,
+    "credited_once_per_drop": true,
+    "reward_levels_per_seat": [
+      2,
+      3
+    ]
+  },
+  "checked_cases": [
+    "distant_EN_001",
+    "hud_drop",
+    "walk_pickup_EN_001",
+    "hud_progress",
+    "distant_EN_005",
+    "walk_pickup_EN_005",
+    "hud_level",
+    "solo_level",
+    "outside_radius",
+    "just_outside_radius",
+    "square_corner_excluded",
+    "inclusive_edge",
+    "five_distinct",
+    "two_level_burst",
+    "shared_contention",
+    "four_reward_queues",
+    "left_queue_cleared",
+    "nearest_seat_wins",
+    "left_cannot_pick",
+    "ghost_can_pick",
+    "clean_restart",
+    "hud_reset",
+    "wall_and_rock_drops_reachable",
+    "normal_director_to_level"
+  ]
+}

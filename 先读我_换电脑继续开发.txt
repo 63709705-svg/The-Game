@@ -1,0 +1,50 @@
+《秘法远征》开发工作区 · 2026-11-27
+
+两张地图的当前入口（2026-12-09）
+苔灯原野：MifaExpeditionArena\打开秘法远征编辑器.cmd
+霜碑荒庭：FrostCourtKK\打开霜碑荒庭编辑器.cmd
+各自目录的「开始单人试玩.cmd」启动本项目。两个工程分别保存进度、分别出包。霜庭全角色范围及后续任务见 FrostCourtKK\策划\制作计划.md。换电脑时请将两个工程目录连同工作区一起复制。
+
+换电脑带什么
+复制整个「秘法远征_开发迁移包_20261127.zip」到新电脑，在 Windows x64 的可写短路径中完整解压，例如 D:\Y3Dev。打开能同时看见本说明、MifaExpeditionArena、tools 和 outputs 的那一层。后续地图、脚本、策划表与证据都在这个工作区编辑。已有同名工程时，请选择一个新的空目录。
+
+打开工程
+先确认新电脑已安装可正常运行的 Y3 编辑器 2.0 及对应游戏基础资源。双击 MifaExpeditionArena\打开秘法远征编辑器.cmd。启动器寻找本机编辑器，核对并补齐工程随附的 335 份资源，再打开苔灯原野。初次传输时间会比后续打开稍长。若 Y3 提示登录，请使用新机自己的账号。
+
+如果启动器找不到 Y3，在 MifaExpeditionArena 文件夹的地址栏输入 powershell 并回车，运行下行。把引号里的目录换成本机 Y3 的实际安装目录。
+powershell -NoProfile -ExecutionPolicy Bypass -File .\Playtest.ps1 -GameDir "D:\实际安装目录\Y3" -OpenEditor -WaitForEditor
+
+在新电脑的 Codex 中继续
+让 Codex 打开同时含本说明和 MifaExpeditionArena 的文件夹，把下面一段整段发给它。
+
+这是从旧电脑迁过来的 Y3 项目《秘法远征》。请把当前文件夹作为工作区，先读根目录的 AGENTS.md、迁移说明和分步制作计划。找到本机 Y3 2.0，安装包内资源，打开已有的苔灯原野工程，验证能试玩。然后从 T02-06 继续，实测双人停步、斜移速度、贴墙和选卡输入拦截，把结果与证据写回当前工作区的制作计划。美术和音效沿用占位版本，伏燃印听感和性能门槛暂缓。
+
+检查和试玩（在工作区根目录运行，一次跑一项）
+只检查本机编辑器和自动化环境：
+powershell -NoProfile -ExecutionPolicy Bypass -File .\MifaExpeditionArena\Playtest.ps1 -CheckEnvironment
+只准备随包资源：
+powershell -NoProfile -ExecutionPolicy Bypass -File .\MifaExpeditionArena\Playtest.ps1 -PrepareOnly
+普通单人试玩：
+powershell -NoProfile -ExecutionPolicy Bypass -File .\MifaExpeditionArena\Playtest.ps1 -Solo -GameCamera
+普通双人试玩：
+powershell -NoProfile -ExecutionPolicy Bypass -File .\MifaExpeditionArena\Playtest.ps1 -Players 2 -GameCamera
+
+自动复测窗口输入（Windows 如需授权，通常每轮只需确认一次）
+正式镜头滚轮与快捷键，开发镜头将 -GameCamera 改为 -DeveloperCamera：
+powershell -NoProfile -ExecutionPolicy Bypass -File .\MifaExpeditionArena\Playtest.ps1 -CheckCameraWindow -Solo -GameCamera -Capture -AutoWindowInput
+双人窗口点卡：
+powershell -NoProfile -ExecutionPolicy Bypass -File .\MifaExpeditionArena\Playtest.ps1 -CheckInputPair -Players 2 -GameCamera -Capture -AutoWindowInput
+启动器会打开游戏并驱动本轮窗口。窗口输入回执在 MifaExpeditionArena\maps\EntryMap\script\.log\<本轮编号>\window_input.json。
+
+目录导航
+MifaExpeditionArena\header.project   Y3 工程入口。保留地图、可编辑源文件、Lua、插件、存档结构、试玩和构建脚本。
+MifaExpeditionArena\验收记录   历史实测材料。最近的围墙、小地图和双人标识证据见「原野围墙与玩家标识_20261127」。
+outputs\01a20bfd-cd87-74f0-9c55-d18f473f017d\秘法远征_分步制作计划.xlsx   开发进度，以「任务明细」为准。
+秘法远征_策划资料包_20261028\00_阅读入口.md   策划、资源表及原始参考入口。工作簿证据链接已改为相对路径。
+官方美术资源、Y3_FBX   历史角色和道具验收需要的素材子集，清单见「历史验收外部依赖清单.json」。项目实际加载的额外资源在 MifaExpeditionArena\playtest_assets 中。
+tools\python\python.exe   随包 Windows x64 Python，可用于自动回归、地图和工作簿检查。工具版本及来源见 tools\运行环境与来源.txt。
+文件清单.sha256   解压时的源文件指纹，用于核对传输；编辑后相应文件的指纹会变化。
+
+迁移范围
+本包用于继续开发。新电脑会建立自己的试玩存档和临时日志。验收目录保留原始取证材料，个别记录带当时的路径和玩家显示名。历史文档内 E:\Y3\ 的项目路径应从当前工作区解析；旧录屏目录是取证时的 Y3 缓存，归档原图和视频请从验收记录查找。
+双人指的是同机的两个 Y3 测试客户端。只有重录视频、分析音轨或重新做逐帧性能测试时，才需另外配置 FFmpeg/ffprobe 或 NVIDIA FrameView SDK。已记录的帧时仅作为旧机器的实测数据。

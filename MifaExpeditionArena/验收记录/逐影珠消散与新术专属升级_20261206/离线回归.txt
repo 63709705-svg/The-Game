@@ -1,0 +1,622 @@
+﻿逐影珠消散与新术专属升级 · 离线回归
+开始 2026-12-06T10:14:41+08:00
+完成 2026-12-06T10:14:49+08:00
+通过 74/74 项。每项均以独立进程运行，退出码为 0 即通过。
+
+运行范围
+按文件名顺序，从 MifaExpeditionArena/playtest_assets 枚举全部 test_*_offline.lua。每项使用随包 Python、Y3 随附 lua54.dll 与项目当前正式 Lua 脚本。单位、输入、网络和运行时 UI 等由各自夹具模拟。客户端联机取证使用单独的 Y3 实机流程。
+
+复跑方法
+在工作区根目录以 PowerShell 执行以下命令。DLL 路径应指向本机安装。
+$runner = 'MifaExpeditionArena/验收记录/T16-02_贯烛矢穿透与构筑_20261130/离线复跑/run_lua54.py'
+$dll = 'D:/Program Files/y3/games/2.0/game/Engine/Binaries/Win64/lua54.dll'
+$tests = Get-ChildItem 'MifaExpeditionArena/playtest_assets' -Filter 'test_*_offline.lua' | Sort-Object Name
+foreach ($test in $tests) {
+    & '.\tools\python\python.exe' -B -X utf8 $runner MifaExpeditionArena $test.BaseName $dll
+    if ($LASTEXITCODE -ne 0) { throw "失败 $($test.Name)" }
+}
+只复跑新术队列时，可将命令中的 $test.BaseName 换为 test_new_spell_followup_offline。
+
+本次直接覆盖
+test_new_spell_followup_offline 模拟普通四席与扩展单席远征。学习者立即得到独立奖励号，其他席保留原选项及期限。跨席和跨术式提交被拒，重复提交不重发属性。四席在同一升级拍完成事件，原选择的超时可产生带完整新时限的专属奖励，仍在等待的学习者掉线后，其他席继续完成。扩展模式依次取得第 2、3、4 个术式，每个只发一次专属卡，术式等级保持 1。空候选保留已学术式、单候选可选、上一轮请求被拒。
+test_upgrade_values_offline 使用正式卡面渲染代码及模拟控件，核对伏燃印伤害 20 → 22 点、施法频率 0.6 → 0.66 次/秒、作用半径 170 → 198.9 厘米，并核对“素品 · 基础值 +10%”“精制 · 基础值 +17%”，覆盖品级、对象文案、按钮回调、发送席位、等待与确认。
+test_spell_attributes_offline 覆盖 25 个术式、68 张有效属性卡和 7 个两卡池，并核对跨席隔离、历史状态、已发射弹体、施法节拍、距离及存续时间。
+test_orb_miss_feedback_offline 覆盖目标丢失、射程耗尽、暂停保持、12 拍清理、双子珠及重开，并核对落空时的伤害与命中音效次数均为 0。
+
+本次面板与选卡复测所用正式文件 SHA-256
+mifa_choice_view.lua  1f97d0da6b7cdbc0ccef3ca7d39316b60f3d6d3ec8a6fa333d182d101ad938de
+mifa_progression.lua  7a6ad9cc770d53bc945ee8e6963fd95d654a1e53b7dc40b5062fcd2f450fc3b8
+mifa_spell_build.lua  b3770b42c827ce5843e586194c49607836aa95cba2cc07ee9a99e5a068d9bb04
+mifa_spell_pick_check.lua  965ac9a7a8b0c9e1c776a61de143940346217596295bb5aab683e5bf77865982
+
+逐项退出码与脚本 SHA-256
+编号  退出码  秒数    脚本  SHA-256
+01    0      0.141  test_aura_beam_edges_offline.lua  837b91c00e15996ff54d64d3a42385a65fe8c9c4b6373f1b068aaf0d6ec53a2f
+02    0      0.109  test_barrage_edges_offline.lua  02583332e667fb44bbff16e80f196267b429f5d2610106b3b1f1176cfc073300
+03    0      0.110  test_beam_edges_offline.lua  6d3234f79a1446cf344595402e8b00d9a0aee5af129dda5f848745f3de517784
+04    0      0.140  test_beam_room_offline.lua  63009012113bb1eda71c5c8200890624568ceadb71878f2fc6608899df57fa4d
+05    0      0.125  test_beamaura_room_offline.lua  64b739ae1bb2d8fbfba13c3c937ce905ea1f59442519b9ed3ab6d86afee73191
+06    0      0.094  test_boss_attacks_offline.lua  f3da272efa98cacf19867f5bfbdf3acea370ec86221e861652fcb1c5c15614ef
+07    0      0.094  test_buzzsaw_edges_offline.lua  dc23ac7c7dd64f1728c2851777c29aff0933c652421548f6d3242bcd3b7caa11
+08    0      0.125  test_cardinal_imprint_offline.lua  38a81daddeeae791d617079c9ea2a40c5849e0e7aaa50a04d681a9075da63f2c
+09    0      0.093  test_common_combat_offline.lua  596954dc7bb780376d9cc7237267e6f02270d5e7f3c9122dc7cb34a13196bbca
+10    0      0.094  test_common_pickups_offline.lua  d0c8f95a62fddab9c7fea32a2b1b4848e4d8387b4ed7c2ae348bcd323f3e1d08
+11    0      0.094  test_common_upgrade_pool_offline.lua  bd621fbc68ab3437ce8c80f7a8198967711015f1f5c733bace68efbadd70ee95
+12    0      0.094  test_crawler_hitbox_offline.lua  7cf0746fd44dc1fdb958eeaf99495195983f16755df10802a94119e6c4b93d60
+13    0      0.125  test_dice_edges_offline.lua  e3260703dc43cc6a88e1a40164c41eaf0d720898fd97d9aaeb94ed46f9298324
+14    0      0.109  test_duo_roles_offline.lua  1dddef46f06de7f7a58031b53a2fa02b6cc307220b9b4becf0be23331a2cf666
+15    0      0.109  test_expanded_cardinal_offline.lua  7695ad5fa82437393602b852abe96ca36f35f1760285d9b206f94d01b8f57ae4
+16    0      0.110  test_falling_edges_offline.lua  c63f2e72e3d88aabd62d367526d39fa85413e81092c7750b58ecd467cba5b628
+17    0      0.109  test_falling_fire_deadline_offline.lua  ff75b34023827dfdd08e62bf3c69c4484b19bb04e835d8d764eb8a6f7e16f16a
+18    0      0.094  test_falling_hunt_offline.lua  d013e910e92e86b56ef27d86a7fc17e45a154f96d3c879737a4ebff9b1f0746a
+19    0      0.109  test_falling_multi_offline.lua  96a31273b56d2e47906d2d28e947ee32951eea722da83733a2dd42480de90f17
+20    0      0.094  test_familiar_edges_offline.lua  e02c8c1d289ba99ba80baf6a2212dc9bbac3b2a2726cfffd9f120440cbd46c41
+21    0      0.109  test_familiar_imprint_offline.lua  f0874a99e06a3859d2da3501bd8bd035ff8087a7a3a538983b19abe92e34a7e3
+22    0      0.109  test_field_event_rewards_offline.lua  2d44c40a23b18f7674160dff14cf157a7f6d1e1c5888e551b33b1acfee7ca26e
+23    0      0.110  test_field_spell_mix_offline.lua  1560839d12adae472396e12e8deb07131bfe0cf37f7a9712b6053df0fea70d39
+24    0      0.109  test_final_spells_together_offline.lua  314e903bf14e14018cbc2474abf2067d9b9b563a859c4f131a939b875bdf6096
+25    0      0.110  test_fire_rite_offline.lua  c63ed24d721269c9e426b96e2ec36548fc4abc380d917bf728d9b2c270d36554
+26    0      0.093  test_first_move_guide_offline.lua  59016c9a3a2e74d123fa9948fa09f55c04362efcc202bbe3f400a48e3f2922b0
+27    0      0.110  test_flower_sentry_offline.lua  b3f1f050b4f35bf1f0900df16772f95fdeeb0d3cc979bb7ae32b46d96173a606
+28    0      0.125  test_fork_beam_edges_offline.lua  dfe479cb99affbe4766fc9865011f279db7d56acd01f69562902fa2bf4abdf8e
+29    0      0.172  test_forkbeam_room_offline.lua  bb2ca609e0fb54b0ee2c30bdc704aeabcc983a7a13a672a37b1a11d2b1ee13b8
+30    0      0.109  test_guard_spells_together_offline.lua  dcfc57f7eacdd9aca1a26298c0525041fa28675447e3a5c214b9a5bc3b7da19c
+31    0      0.109  test_health_research_offline.lua  f675ec5e81275cb6a91650a7f73c47ed961676484e1bc3f78c0c59f74b555788
+32    0      0.110  test_hexbomb_edges_offline.lua  516238ca257a9e8563e5ab3eddd314dd4d0c8ab6aab1d6c2d1d229cd5843267f
+33    0      0.109  test_lamp_guard_offline.lua  2485ae744ee595339c6f9f399965661cc03ba7ed7a08835fa5654ee8f0c0f982
+34    0      0.125  test_lampfield_offline.lua  d7fb3dbb5a00d96f09a8ff8aa8cd71b1cf931ea39ce12b099db65f435be66d2e
+35    0      0.109  test_march_mark_edges_offline.lua  449f64115867446c726da4bca0e3522046b098bbfdb0821cce5dfcfa8811d2d9
+36    0      0.094  test_mesh_spells_together_offline.lua  3dd640202d2d8093947697934f644fad215626d7761654043b82173bb8c98afb
+37    0      0.078  test_move_heartbeat_recovery_offline.lua  f0cf2b5afc948f473ac9b47cb5a4de0e6f183cd7dc6e9ad95e7da1360727eed8
+38    0      0.094  test_new_spell_followup_offline.lua  c230978ef1106222b7c521ad44f36a319c94d432930f32b3bfd692611e3e264d
+39    0      0.094  test_nightspores_offline.lua  a3e767913c98f2e2e5b372f5f1a9d204ee07351a0ceb4495ff6fe6f743ea1aae
+40    0      0.094  test_orb_miss_feedback_offline.lua  452154167c8774837eb965d68ab8fb4c0f4a482d9c5b7e8cedfd50da13da8b43
+41    0      0.093  test_orbit_edges_offline.lua  d02397d2d6f6fe5a1b0440c2299ddbbb4ca72ac1a8ad30737f6e93143373af15
+42    0      0.094  test_particle_release_offline.lua  a6382306101d8f201d3fc9153fce67167e876a595daa116382cf8660ae4eefff
+43    0      0.109  test_phantom_edges_offline.lua  78c6588f34de2165705083cd1effc01e486904eb7fcea6fb360ee69627024cdd
+44    0      0.094  test_pickup_fx_lifetime_offline.lua  7e815ed67bcdc4e4119fa2889735a7d32d2918d7f5cae97157a43f2ada22b014
+45    0      0.110  test_piercing_missile_offline.lua  fdd98acd71ad64c7be163b2b645b166d9b63c497a7f9ab0e54a26b0562179c78
+46    0      0.109  test_piercing_room_offline.lua  30ab78922ff1902929eca310eec7ed79c46868f7ac2cde36e4662c19ae65f3fc
+47    0      0.094  test_pull_research_offline.lua  5c5312e50a249f3d175cefc74b409bedeb4f5885a1e574d5f060e9a69541c538
+48    0      0.093  test_rescue_seal_leave_offline.lua  67182d09f7edec718be0720fb50984658cb66c121f0013b972f7368aca2369a4
+49    0      0.110  test_returnblade_edges_offline.lua  c3444a9c3c4d6597b4b83479f49d5941bfdc49c01531769fdcc8f93157abf190
+50    0      0.078  test_road_role_offline.lua  69711ca389acc8d193a3e4bbd4f110f870686c6eaa5116053bdb95eafb67f8c2
+51    0      0.093  test_rockyroad_edges_offline.lua  387958bda4fcdcbe39f7bf97cdb6bebe0bef4ef1cd44c6bff379d5165dd63078
+52    0      0.094  test_role_traits_offline.lua  d433a85b431b8cbb866d45c41d15be58ae8039017aa9c276b3aa8bba375b8c35
+53    0      0.109  test_scepter_edges_offline.lua  f1bb41efbc1a48692ec1c2d5e0c090fd43a9cffffa1ac0b3bbc9cafab6078c44
+54    0      0.110  test_scythe_edges_offline.lua  a80dcd708234879567388dc22f9c7d4ab4fd1df01c4361a1fec3bf87f5ea06ef
+55    0      0.125  test_seal_leave_offline.lua  7780d97646bd657ed37f13c6c449cbb915555036615491889a628060276b57f7
+56    0      0.094  test_seeking_beam_edges_offline.lua  bcd9d9c1043f762d6fa792a19ec0c72e6fe352ac7bac194c968be8e725c4b27b
+57    0      0.093  test_seeking_orbs_damage_offline.lua  0b6232834f00bae48270da25b7433da6ad6987dcd83fbfd9054301e27fd86c25
+58    0      0.125  test_seeking_room_offline.lua  75b8e5952f41a8d557eb0eccaed98638aa81506fd28b711e6dc51d92fb8829fa
+59    0      0.094  test_settlement_retry_offline.lua  192b995459471a3df9e18a35587ecbdb7b17164e5204addffa2f7d1b2bab855a
+60    0      0.125  test_shard_curve_offline.lua  a71b735c72462e4102832891d1c01e23ce9adcc9908ff2de949a653e4ebbabbf
+61    0      0.109  test_signature_orbs_offline.lua  5a512ac66dc1a1e73ab78c2c907745963becf2cb9a33906badab0a1f0d2b417e
+62    0      0.110  test_signature_solar_offline.lua  02c5d39d9dec775f7841d5382e6381366f5278245d3d0311335855ac7e9a9856
+63    0      0.125  test_slam_edges_offline.lua  6dff3bc3f90c776f80aa930b4deddd8ba1f1e0385cfddedf433e177d56f118ac
+64    0      0.109  test_spell_attributes_offline.lua  eb21cbbdb490379f611a825deeda1b3cc1ee72e8db26e33fe87081d236d910d8
+65    0      0.110  test_spore_level_overlap_offline.lua  b41993bd79400b01065a81a748dd5e53f26555e18b794216ec10773e9d3bcda8
+66    0      0.125  test_stationary_blades_offline.lua  d6ef8a479936a4c2036118b7c7ba3ba451188fb4de5273e57421781d11bff2c8
+67    0      0.125  test_stepmark_room_offline.lua  e3add7518936500d44034f264052cd7435a6f50cebd0a6c43a6a412eac3b521a
+68    0      0.109  test_swipe_edges_offline.lua  50ea5b102f15b9d63bceafcfab54b4aceac2ce7792401f465b01da71124c0836
+69    0      0.156  test_trail_offers_offline.lua  a9a57a142502668c996f37c98c969de602fb9e4839a21e0efe7622280b41c9e3
+70    0      0.110  test_tremor_edges_offline.lua  053f16e55d0a4db640ffbe580532d97f8ee918975406c4c4724b6de9b86127e3
+71    0      0.109  test_upgrade_values_offline.lua  0cff8f0cf8745be17ae068716e14ff6860f1f7dc1c1c78819aa22a79b5465e30
+72    0      0.109  test_vine_edges_offline.lua  d89d70f76fe26d853c596ac21dc23c91aec0d7cb5216dcedb919bb957768f35a
+73    0      0.125  test_wings_edges_offline.lua  d136c7e743f8d74707f4f5ead0c7cbd4a33a294d3f28c46ca9016b091182fcd6
+74    0      0.094  test_wings_imprint_offline.lua  f28f6477feb2727fe96abcb61875e9c53152159c1d7af85d813b9c7a38e698aa
+
+逐项原始标准输出与标准错误
+
+[test_aura_beam_edges_offline.lua] 退出码 0
+PASS expansion, parent-spell and rank-one gates; acquiring the field preserves direct beam damage
+PASS growth, clamp and pause: one persistent field gains 3 cm per active tick, reaches 180 on tick 40; next due hit at 44, out-of-circle enemies and non-targets unharmed
+PASS moving anchor: damage follows, old ground stops dealing damage; breaking range clears the field, relock starts small
+PASS overlapping fork fields: two direct hits of 62.4; each flank and the shared bystander take 15.6 only once; replayed receipt refused
+PASS field damage scales with parent spell; splash neither reapplies fire nor creates another field around the bystander
+PASS two owners share targets with separate field receipts; one leaving leaves the other field active
+PASS imprint learned on a mature lock grows from first empowered hit; a restarted ordinary beam cannot inherit the old field
+PASS anchor dies on the second direct hit: field closes immediately with no lethal-tick or subsequent splash
+PASS synchronous round finish during splash: one side-enemy death, no later damage and no retained beam
+
+[test_barrage_edges_offline.lua] 退出码 0
+PASS closed 1500 cm acquisition, rejected empty/outside and immune/ally/objective; deterministic tie-break.
+PASS all three fixed rows, ticks 6/10/14, pause, closed 50cm disk, same-row overlap dedup, movement between two rows, expiry.
+PASS coincident target uses the facing vector; two owners have independent snapshots and cleanup.
+PASS synchronous lethal impact cannot resume later enemies or rows after departure, ghost, boss, finish or restart.
+PASS natural 0.53/s schedule at effective ticks 38, 76, 114; demo pool excludes SP_019.
+
+[test_beam_edges_offline.lua] 退出码 0
+PASS base game gate and expansion filter: allies, objectives, invulnerable units and 750.01 cm are skipped; the lower ID wins a tie at exactly 750 cm; replayed hit key is rejected.
+PASS duplicate requests every tick: the shared damage gate admits only ticks 0, 11 and 22.
+PASS both endpoints move: one visual updates its midpoint, heading (53.13 to 126.87 degrees) and length (500 to 200 cm); settlement removes it.
+PASS boundary crossed on tick 22: zero damage from the old lock on that tick and for two intervals outside; returning inside creates a distinct lock.
+PASS sustained lock for 200 active ticks: 19 unique 104-point pulses, 10/11 ticks apart, all on the original target despite a closer enemy and 15 paused callbacks.
+PASS two owners on one target: distinct locks; a departing owner stops at one hit while the other reaches three; removing the target clears the remaining beam.
+PASS lethal pulse with synchronous settlement: one death receipt, spare target unharmed and the beam fully released.
+
+[test_beam_room_offline.lua] 退出码 0
+PASS SP_001 simulated short room: 28 cases, 5 ordered locking events, 12 pulse and 12 damage receipts.
+
+[test_beamaura_room_offline.lua] 退出码 0
+PASS beam aura paired room: 26 cases, 13 aura pulses, 37 beam damage receipts. Seal callback simulated.
+
+[test_boss_attacks_offline.lua] 退出码 0
+Swept hero/terrain contact, stable tie, pending/flight split, direct stage skip, tracking, pause, death and restart passed
+Native renderer binding: capsule edges, moving tracking label/foot ring and full warning teardown passed
+
+[test_buzzsaw_edges_offline.lua] 退出码 0
+PASS nearest eligible enemy, inclusive 800 cm / excluded 800.1 cm, equal-distance tie; leaving the acquisition radius during spin closes on the next effective step.
+PASS six fixed spin steps, paused timers, swept enemy crossing between samples, 48 cm inclusive boundary, one hit each, 90 cm pass-through and exact 450 cm endpoint.
+PASS aiming uses the locked enemy at commitment, later movement cannot bend the line; coincident target uses holder facing.
+PASS original lock loss in either phase; a lethal strike on the lock closes at contact with no substitute or rear-target damage.
+PASS synchronous death callback release, ownership loss, boss, settlement and restart generate one final receipt and no later contacts.
+PASS natural 0.55/s casts at 37, 73, 110 ticks and full-version candidate gating.
+
+[test_cardinal_imprint_offline.lua] 退出码 0
+MEASURE P1 rank=0 directions=4 volleys=1 hit_each=1 loss_each=118
+MEASURE P2 rank=1 directions=5 volleys=2 hit_each=2 loss_each=236
+MEASURE P3 rank=3 directions=7 volleys=1 hit_each=1 loss_each=118
+MEASURE P4 rank=6 directions=10 volleys=1 hit_each=1 loss_each=118
+PASS seal eligibility and owner isolation, three-choice pool, idempotent award, six-rank cap, four original axes, unique extra directions and cast-time repeat snapshot
+
+[test_common_combat_offline.lua] 退出码 0
+PASS 7 combat cards, native attribute ownership, per-seat effects, duplicate and RNG boundaries, pause, death/ghost/rescue, leave and new round.
+
+[test_common_pickups_offline.lua] 退出码 0
+PASS owner radius 259.200/259.201 cm, wide bucket scan, teammate arbitration, 25 x 4 base = 107 XP, native popup amount, round reset.
+
+[test_common_upgrade_pool_offline.lua] 退出码 0
+PASS all 13 catalogue upgrade rows, 4 tiers, missing grades, stacked and legacy values, 4 offer caps, all 33 reachable luck distributions
+PASS opening and spell turns intact, 2 ordinary seats, one rarity and one independent identity roll per offered slot, local reads isolated, duplicate and unoffered submissions checked
+
+[test_crawler_hitbox_offline.lua] 退出码 0
+EDGE distance=97.50 loss_by_seat=6/6/6/6
+EDGE distance=97.51 loss_by_seat=6/0/6/0
+EDGE distance=98.00 loss_by_seat=6/0/6/0
+EDGE distance=100.00 loss_by_seat=6/0/6/0
+EDGE distance=110.00 loss_by_seat=6/0/6/0
+EDGE distance=111.00 loss_by_seat=0/0/0/0
+PASS four real windups, retreat during windup cancels contact separately; repeat strikes 40 ticks apart
+PASS final approach ignores dynamic avoidance only at He, navigation radii 50+50, normal AI reaches and hits
+PASS final approach ignores dynamic avoidance only at He, navigation radii 70+70, normal AI reaches and hits
+PASS normal chase retained across an intervening rock
+
+[test_dice_edges_offline.lua] 退出码 0
+PASS all six actual engine-draw return values, native ownership, strict single draw, inclusive radius, ally/objective, invulnerability and no rolling-contact damage.
+PASS concurrent owners keep independent power/size/element snapshots and consume the synchronized stream in stable cast order.
+PASS ground movement truncates at walls and rock collisions with a 20-cm body radius.
+PASS cancelling before settlement consumes zero draws; paused reset releases rolling, settled and exploding dice and restores cast numbering.
+PASS synchronous death, departure, ghost, boss, settlement and restart can interrupt an explosion without stray damage.
+PASS ordinary no-target rolls every four seconds and demo candidate pool unchanged.
+
+[test_duo_roles_offline.lua] 退出码 0
+PASS remote ownership, same/different roles, reordered rapid clicks, start while role is in flight, late/duplicate/old packets, timeout retry, departure
+PASS solo readiness and a four-seat party waiting for its final character selection
+PASS default and expanded pools, independent starter cards and hits, native-wrapper revive preserves role and upgraded build
+
+[test_expanded_cardinal_offline.lua] 退出码 0
+level_2_damage=142.780 level_2_radius_cm=26.880 level_7_burn_first_hit=207.680 repeat_rays=4 automatic_groups_in_200_ticks=14
+PASS production reward queue and combat with simulated SDK objects: base and expanded pools, seat ownership, rank cap, four slots, attunement, first hit, orb isolation, pause, repeat snapshot, ghost, boss entry, departure, reset, and autocast
+
+[test_falling_edges_offline.lua] 退出码 0
+PASS inclusive 1300 cm search and 120 cm impact, ID tie, 12 active ticks, fixed ground, arriving target, ally/objective and pause.
+PASS original enemy can disappear; overlapping independent ground strikes retain the cast-time damage, range and owner.
+PASS synchronous settlement during the first impact suppresses remaining targets and clears all warning/impact effects.
+PASS ghost/departure, boss transition and restart cancel every outstanding strike without stray effects or damage.
+PASS natural 0.87/sec schedule at 20 Hz and original demo spell pool.
+
+[test_falling_fire_deadline_offline.lua] 退出码 0
+PASS tick 9200 first=inside: 2 distinct 110.55 stars, 2 kills and 2 shards; fire progress 7->8, success, 4 personal rewards
+PASS tick 9200 first=outside: 2 distinct 110.55 stars, 2 kills and 2 shards; fire progress 7->8, success, 4 personal rewards
+PASS tick 9200 first=outside: 2 distinct 110.55 stars, 2 kills and 2 shards; fire progress 6->7, timeout, 0 personal rewards
+
+[test_falling_hunt_offline.lua] 退出码 0
+MEASURE P1 imprint=0 target=nearest impact_tick=12 near_loss=201.00 far_loss=0.00
+MEASURE P2 imprint=1 target=high_current_hp impact_tick=12 near_loss=0.00 far_loss=271.35
+MEASURE P3 imprint=0 target=nearest impact_tick=12 near_loss=201.00 far_loss=0.00
+MEASURE P4 imprint=1 target=high_current_hp impact_tick=12 near_loss=0.00 far_loss=271.35
+PASS EV_002 and EV_001 owner awards, duplicate and capped picks, current HP and stable ID ties, range boundary, untargetable enemies, fixed impact point, replacement damage and next cast snapshot
+
+[test_falling_multi_offline.lua] 退出码 0
+MEASURE seat=1 stars=1 tick=12 near=201.0000 middle=0.0000 far=0.0000
+MEASURE seat=2 stars=2 tick=12 near=110.5500 middle=110.5500 far=0.0000
+MEASURE seat=3 stars=1 tick=12 near=0.0000 middle=0.0000 far=271.3500
+MEASURE seat=4 stars=2 tick=12 near=0.0000 middle=149.2425 far=149.2425
+MEASURE rank=6 targets=1 stars=7 share=45.942857 total=321.600000 hits=7
+MEASURE rank=6 targets=2 stars=7 share=45.942857 total=321.600000 hits=7
+MEASURE rank=6 targets=7 stars=7 share=45.942857 total=321.600000 hits=7
+PASS independent seats, real event rewards, replay, cap, stable targeting and cycling, ground snapshots, pause, overlapping hits and departure
+PASS synchronous settlement records one hit, cancels all siblings and releases every effect
+PASS both starter paths can choose their own imprint alongside Hunt and Multi-Star after cross-learning and receiving the fire reward
+
+[test_familiar_edges_offline.lua] 退出码 0
+PASS expiry at 88 active ticks; four 128-damage strikes; nearest enemy and tie ID, no ally/objective/immune hits; pause preserves actors and timers.
+PASS no-target casting, 25 cm follow step, target entering/leaving the closed 480 cm circle is considered anew each attack.
+PASS simultaneous summons keep distinct visuals, snapshots and holder damage; departure clears only that seat, settlement clears the peer and attack flashes.
+PASS lethal native damage can synchronously end the round, remove the holder, open the boss or restart; no duplicate final attack or retained effect.
+PASS ordinary 0.21/s summoning scheduler at ticks 96 and 191, including an empty arena; demo candidate pool excludes the full-version spell.
+
+[test_familiar_imprint_offline.lua] 退出码 0
+MEASURE P1 rank=0 pets=1 first_attack_tick=20 target_loss=128
+MEASURE P2 rank=1 pets=2 first_attack_tick=20 target_loss=256
+MEASURE P3 rank=3 pets=4 first_attack_tick=20 target_loss=512
+MEASURE P4 rank=6 pets=7 first_attack_tick=20 target_loss=896
+PASS P4 overlapped 7+7 summons, each batch expired at its own age 88. P3 departure removed its 8 summons only; per-owner positions and per-cast action counts verified.
+
+[test_field_event_rewards_offline.lua] 退出码 0
+PASS ordinary expedition windows, four local progress and compass labels, seal and spore rewards 4+4; each seat earned Familiar ranks 1 then 2, stale and duplicate messages paid zero
+
+[test_field_spell_mix_offline.lua] 退出码 0
+PASS one four-slot build: concurrent casts, distinct receipts, pause/resume, four independent hits on one target, expiry and settlement.
+
+[test_final_spells_together_offline.lua] 退出码 0
+PASS simultaneous die, tremors and wheel: distinct hit areas and damage receipts, one draw on landing, and cancellation.
+
+[test_fire_rite_offline.lua] 退出码 0
+MEASURE deaths by seat at 290/320/300/301 cm: increments 1/0/1/0, 2/8, four normal shards worth 4/6/6/4
+PASS four local progress/direction HUDs and 300 cm rim; final kill at tick 9200 awards exactly once to each seat
+PASS timeout and invalid sites award zero; stale/duplicate deaths ignored; player departure preserves quota; fallback, exit and restart remove all marks
+
+[test_first_move_guide_offline.lua] 退出码 0
+PASS local HUD, selection pause, program movement, swallowed/mismatched click, wall, stop, teleport and own WASD displacement
+PASS clicks in both arrival orders, short path, old economic receipt, pending save across camp return and idempotent retry
+PASS cold second expedition, late guide-read recovery during combat, full 500-key economic slot, separate real/test progress keys
+
+[test_flower_sentry_offline.lua] 退出码 0
+MEASURE P1 761 cm / P2 behind rock / P3 visible at 760 cm / P4 ghost: HP 100/100/92/100
+PASS retargeted to P2 for 8 damage; moving outside the radius cancelled a pending shot; no chase or blind fire
+PASS four 10-damage hits killed one sentry, 1 shard, shared XP 6, duplicate death/collection rejected
+PASS stage 2 still spawns EN_005; stage 3 substitutes a single EN_012 within ranged capacity; reset cleared live projectile
+
+[test_fork_beam_edges_offline.lua] 退出码 0
+PASS rank 0: 1 distinct targets, 104.000000 each, 104.000000 combined
+PASS rank 1: 2 distinct targets, 62.400000 each, 124.800000 combined
+PASS rank 2: 3 distinct targets, 48.533333 each, 145.600000 combined
+PASS rank 3: 4 distinct targets, 41.600000 each, 166.400000 combined
+PASS rank 4: 5 distinct targets, 37.440000 each, 187.200000 combined
+PASS rank 5: 6 distinct targets, 34.666667 each, 208.000000 combined
+PASS rank 6: 7 distinct targets, 32.685714 each, 228.800000 combined
+PASS rank six with 1-2 targets: empty slots stay empty, surviving slot and cadence persist, returning to 750 cm creates a new lock
+PASS taking the imprint during a held lock: no free pulse or clock reset, next due tick applies two equal shares
+PASS fork + seeking + four power ranks: highest current HP and stable tie ID, two HP deltas of 109.2
+PASS overlapping owners: shared target takes 62.4 and 104 independently; pause adds no hit and peer departure preserves both owner locks
+PASS individual lethal hit: one death, no same-tick replacement hit, surviving branch fires on time, vacant branch refills on next pulse
+PASS synchronous finish on first lethal hit: one death, one pulse, zero damage to the other enemy, all locks removed
+
+[test_forkbeam_room_offline.lua] 退出码 0
+PASS forked beam normal reward and two-seat comparison: 23 cases, 4 locks, 23 pulse damage receipts. Seal callback simulated.
+
+[test_guard_spells_together_offline.lua] 退出码 0
+PASS guard spells on one hero: separate timing, geometry, retargeting, damage receipts, pause and cleanup.
+
+[test_health_research_offline.lua] 退出码 0
+PASS camp buys 100 coins at rank 1, four owners, interrupted P4 save/retry, P2 replay, previous damage/pull/hunt kept; base HP 100/250/100/250
+PASS normal level-four card adds 100 only for P3/P4; HP and max HP 100/250/200/350
+PASS two genuine 60-tick rescues restore 125/250 and 175/350 HP; quota 2 -> 0
+PASS cold camp reload and next departure 100/250/100/250, P2/P4 wallets 100/0, each health purchase charged once
+
+[test_hexbomb_edges_offline.lua] 退出码 0
+PASS stationary launch, movement/turn after release, cast-time stats/imprints, exact radius boundary, ally/objective damage, pause and spent receipt rejection.
+PASS both imprints: original + one bounce + two split children only; all inherit original elements and damage, same target once per explosion, never recursive.
+PASS boundary clamps parent and bounce landing inside arena; empty blasts can finish without targets.
+PASS synchronous lethal-hit callbacks: owner disconnect, ghost, native death, boss, settlement and restart cancel descendants and release effects.
+PASS reset while children are paused; next expedition starts unpaused and IDs restart.
+PASS automatic 0.28 throws per second at ticks 72,143,215,286 even with no target; unchanged demo roster.
+
+[test_lamp_guard_offline.lua] 退出码 0
+PASS normal seal reward in four seats, only spell holders eligible, owner and duplicate validation; one guard granted
+MEASURE empty_field_with_allies_and_objective seat=1 armor=0 raw=40 hp_after=60.000000 loss=40.000000
+MEASURE edge_four_seats seat=1 armor=20 raw=40 hp_after=67.283722 loss=32.716278
+MEASURE edge_four_seats seat=2 armor=0 raw=40 hp_after=60.000000 loss=40.000000
+MEASURE edge_four_seats seat=3 armor=0 raw=40 hp_after=60.000000 loss=40.000000
+MEASURE edge_four_seats seat=4 armor=0 raw=40 hp_after=60.000000 loss=40.000000
+MEASURE two_enemies seat=1 armor=20 raw=40 hp_after=67.283722 loss=32.716278
+MEASURE last_enemy_exits seat=1 armor=0 raw=40 hp_after=60.000000 loss=40.000000
+MEASURE expanded_edge seat=1 armor=20 raw=40 hp_after=67.283722 loss=32.716278
+MEASURE holder_moves_out seat=1 armor=0 raw=40 hp_after=60.000000 loss=40.000000
+MEASURE with_16_armor seat=1 armor=36 raw=40 hp_after=72.143471 loss=27.856529
+MEASURE dead_enemy seat=1 armor=16 raw=40 hp_after=65.941689 loss=34.058311
+MEASURE living_boss seat=1 armor=36 raw=40 hp_after=72.143471 loss=27.856529
+MEASURE removed_boss seat=1 armor=16 raw=40 hp_after=65.941689 loss=34.058311
+MEASURE resume_empty seat=1 armor=16 raw=40 hp_after=65.941689 loss=34.058311
+MEASURE revived_with_enemy seat=1 armor=36 raw=40 hp_after=72.143471 loss=27.856529
+MEASURE revived_empty seat=1 armor=16 raw=40 hp_after=65.941689 loss=34.058311
+MEASURE fresh_round seat=1 armor=0 raw=40 hp_after=60.000000 loss=40.000000
+PASS learned field grants lamp guard to a different starter alongside both other eligible spell branches
+
+[test_lampfield_offline.lua] 退出码 0
+PASS 20 Hz scheduler: no target, 18 pulses over 200 active ticks; 12, 23, 34 ... 100 ... 200; 14 paused callbacks produce no pulses.
+PASS two owners at the same tick: separate area and hit IDs, 51 each on a shared target (1000 to 898).
+PASS first target ends the round during a pulse: later target receives no damage and area/effects are cleared.
+PASS simulated SP_018 two-seat room: 21 cases, four pulses, four scored enemy hits.
+
+[test_march_mark_edges_offline.lua] 退出码 0
+PASS two owners on identical ground: distinct marks, one pulse and 20 damage each; first owner returning adds zero hits.
+PASS automatic casts without targets at ticks 34 and 67: both marks coexist; only the first expires at tick 74.
+PASS clipped placement at wall: standing on the new mark does not fire; leaving then entering fires once.
+PASS cast snapshots: plain mark expires silently; aftershock reaches 85 cm before and 95.2 cm after one size upgrade.
+PASS owner arrives on expiry tick: one full-radius hit, zero additional expiry hits.
+PASS synchronous encounter end: second enemy spared, all marks and effects removed.
+PASS original fire trap remains behind caster: owner ignored; enemy contact and untouched timeout each cause one full blast.
+
+[test_mesh_spells_together_offline.lua] 退出码 0
+PASS simultaneous mesh, slam and barrage: independent hits, distant row, pause and settlement cleanup.
+
+[test_move_heartbeat_recovery_offline.lua] 退出码 0
+MEASURE held_key timeout_ticks=24 recovered_tick=28 second_timeout=52 second_recovery=56
+PASS movement heartbeat: continuous press, physical release, old packets, second timeout, focus keys, pause, new round, in-flight release and partial chord
+
+[test_new_spell_followup_offline.lua] 退出码 0
+PASS normal four-seat learn/hold, peer keeps its offer, duplicate and foreign receipts, disconnect, fresh child timeout and same-tick event
+PASS expanded second, third and fourth slots each offer one personal upgrade; starter and level-ups do not grant another
+PASS one valid card, empty personal pool retains acquisition, future batch intact, prior-round receipt rejected
+
+[test_nightspores_offline.lua] 退出码 0
+PASS 4 seats / 16 spore markers on MP_001; radius 80.00 vs 80.01, shared progress 0->1->5->16, one success at tick 7800
+PASS reserve sites / reduced goal 16->2; ghost and departed seat collect 0; closest living hero wins; timeout once, no reward
+PASS zero reachable sites never grants success; end/exit/boss/restart release all effects; next two-seat round starts 0/8
+
+[test_orb_miss_feedback_offline.lua] 退出码 0
+PASS SP_003: normal hit=10, teammate lethal=10, missed damage/hit sounds=0; target loss+expiry at last point, pause, 12-tick cleanup, expiry split=2 and restart
+
+[test_orbit_edges_offline.lua] 退出码 0
+PASS two complete 360-degree turns, swept contact between samples, per-lap unique keys, ally 10%, objectives, inner/outer misses and invulnerability.
+PASS moving target and moving caster cross the capsule within one tick, including movement of the orbit center.
+PASS frozen clock/displacement, cast-time damage/radius snapshot, and independent upgraded cast.
+PASS two holders each hit the same target once per revolution with separate receipts.
+PASS death/contact callbacks that disconnect or kill the owner, ghost, enter boss, settle or restart; no late damage.
+PASS automatic no-target cadence 100/200, and unchanged demo spell pool.
+
+[test_particle_release_offline.lua] 退出码 0
+PASS Particle release: real Delete, expiry, absent handle, delayed aliases, handle reuse, GC, perf forwarding and census, rescue age/replace/reset
+
+[test_phantom_edges_offline.lua] 退出码 0
+PASS all seven penetration budgets, 3 distinct rays, independent ledgers, 24 ordered field targets, gap immunity and sixth-stack cap.
+PASS empty-field casting, pause freezes flight, 720 cm maximum travel and empty cleanup.
+PASS opposite native facing, nearby rear target and explicit target do not steer the fan; turning after launch keeps all original directions.
+PASS launch snapshots, same-position tie ordered by actor ID, 10% allied damage, tangent objective hit, deduplication and surplus penetration rejection.
+PASS two concurrent owners retain independent lifetime, penetration and hit attribution after one seat leaves.
+PASS reentrant source death, ghost, boss entry, round settlement and restart stop remaining contacts and all sibling blades.
+PASS 0.75/s baseline launch cadence and complete-edition spell/imprint eligibility.
+
+[test_pickup_fx_lifetime_offline.lua] 退出码 0
+PASS pickup FX: live to expired, live to removed, reset, repeated cleanup, missing handle, local labels, audit-off query count
+
+[test_piercing_missile_offline.lua] 退出码 0
+PASS normal expansion level 6/7 ownership and four slots; original base pool and level 3/5 cardinal offers.
+PASS straight swept missile: 6 contacts in path-distance/actor-ID order in 2 ticks, once per actor; enemy 140 and ally 14; no homing; full range 900 cm; terrain wins ties.
+PASS separate shots independently applied 140 and 154 HP; level 7 with power rank 1 applied 246.4 and ignited. Four synchronous source/encounter closures stopped the remainder of the segment.
+PASS pause, ghost/rescue, real death, departure, boss entry, settlement, reset and full effect release. Automatic starts in 200 ticks: 46, 91, 137, 182.
+
+[test_piercing_room_offline.lua] 退出码 0
+PASS full two-seat scenario control flow on simulated SDK: six level choices per seat, separate HUDs, 13 cases, 2 missiles, 6 ordered damage receipts. Native rendering, buttons, timing and network require Y3.
+
+[test_pull_research_offline.lua] 退出码 0
+PASS camp pull rank 0 -> 1, each purchase 100 coins; old v1/v2 heads and damage ranks preserved, P2 replay and P4 failed upload/retry pay only once
+PASS four separate 270 cm drops -> 0/1/0/1; radii 240/288/240/288 cm; research + common 8%: preview 20 -> 28%, 307.20 in, 307.21 out
+PASS fresh camp load restores wallet 140/100/0/0, damage and unlocks; next round retains the bought 20% without the prior common card
+
+[test_rescue_seal_leave_offline.lua] 退出码 0
+PASS rescue_seal_leave order=helper_stays freeze=59/60 resumed_tick=60 revives=1 remaining=1 shield_end=80
+PASS rescue_seal_leave order=ring_empty freeze=59/60 resumed_tick=60 revives=0 remaining=2 shield_end=none
+PASS rescue_seal_leave order=status_rebounds freeze=59/60 resumed_tick=60 revives=0 remaining=2 shield_end=none
+
+[test_returnblade_edges_offline.lua] 退出码 0
+PASS full 485 cm outward/return legs, closed sweep boundary, per-leg deduplication, 10% allied hit, objective and forged-receipt rejection.
+PASS returning flight follows the moving native owner on every tick, reaching a point away from launch and striking distinct legs.
+PASS a moving target crossing between ticks is hit; pause keeps age and damage frozen and discards movement during the pause.
+PASS target at exact range, loss after launch, coincident launch/facing fallback and independent concurrent cast snapshots.
+PASS native caster death, departure, ghost, boss entry, settlement and restart interrupt even a reentrant damage sweep.
+PASS 0.53/s automatic scheduling over 200 combat ticks, complete-edition ownership and demo exclusion.
+
+[test_road_role_offline.lua] 退出码 0
+MEASURE one_second_displacement_cm=250/264/200/200
+MEASURE one_second_displacement_cm=200/200/250/264
+PASS four local HUDs, 20-tick linger, reentry without stacking, inactive unit, round reset and independent slow
+
+[test_rockyroad_edges_offline.lua] 退出码 0
+PASS idle source never lays a footprint or damages enemies; the empty instance expires.
+PASS true L-turn, inclusive 55 cm edge, outside/gap miss, returning across the same segment hits once per pulse; pause, lingering and expiry.
+PASS no line after a discontinuous reposition; hit pulses use current live enemy coordinates.
+PASS synchronous lethal hit can remove the owner, open the boss, finish or reset mid-pulse; later targets and duplicate receipts are skipped.
+PASS independent ranks and ownership; natural 0.32/s starts at 63 and 125 even in an empty arena; excluded from demo.
+
+[test_role_traits_offline.lua] 退出码 0
+DRAW P1 luck=2 rolls=700/674/999 tiers=2/1/4
+DRAW P2 luck=0 rolls=700/674/999 tiers=1/1/3
+DRAW P3 luck=4 rolls=700/674/999 tiers=2/2/4
+DRAW P4 luck=0 rolls=700/674/999 tiers=1/1/3
+HIT P1 roll=7 lost=20
+HIT P2 roll=7 lost=0
+HIT P2 roll=8 lost=20
+HIT P3 roll=7 lost=20
+HIT P4 roll=11 lost=0
+HIT P4 roll=12 lost=20
+HIT P4 roll=11 lost=0
+HIT P3 roll=7 lost=0
+HIT P4 roll=7 lost=20
+PASS role traits, common-card previews and offer caps, same-role isolation, dodge receipts, revive, swapped roles and legacy card totals
+
+[test_scepter_edges_offline.lua] 退出码 0
+PASS inclusive capsule and end caps, allied and objective native damage, immunity, pause and 30 pulses through 200 ticks.
+PASS diagonal 600-cm half damage, cast-time radius/power/elements, one endpoint removed, no further beam damage and paused restart.
+PASS continuous attenuation to 25% floor, direction reversal at the boundary for an idle holder.
+PASS independent simultaneous holders, prelink removal, surviving peer and owner cleanup.
+PASS synchronous death, leave, ghost, boss, settle, reset and endpoint removal interrupt the current pulse immediately.
+PASS ordinary no-target scheduler emits every 12.5 seconds and automatically puts down both endpoints; demo pool unchanged.
+
+[test_scythe_edges_offline.lua] 退出码 0
+PASS 250-cm orbit, 45-cm contact disk, both radial boundaries, grazing between ticks, ally, objective, immunity and three complete turns in 60 ticks.
+PASS continuous movement and contact, one hit every ten effective ticks against the same target; closed receipts cannot be replayed.
+PASS target and holder can cross the swept arc between sampled positions; displacement during pause never creates a phantom hit.
+PASS overlapping casts retain independent rank/size/element snapshots, owner cleanup and paused restart.
+PASS synchronous death, ghost, seat departure, boss, settlement and restart stop the current sweep and release the blade.
+PASS natural 0.2/s scheduling on an empty field, correct lifetime and unchanged demo spell pool.
+
+[test_seal_leave_offline.lua] 退出码 0
+PASS seal_leave order=pending_last seal=1,0,1,1 next_level=1,0,1,1 freeze_clock=1 resume_tick=10->11 resumed_hit_hp=90
+PASS seal_leave order=selected_first seal=1,1,1,1 next_level=1,0,1,1 freeze_clock=1 resume_tick=10->11 resumed_hit_hp=90
+PASS seal_leave order=poll_first seal=1,0,1,1 next_level=1,0,1,1 freeze_clock=2 resume_tick=10->11 resumed_hit_hp=90
+PASS seal_leave order=queued_attunement seal=1,0,1,1 next_level=1,0,1,1 freeze_clock=1 resume_tick=10->11 resumed_hit_hp=90
+PASS seal_leave order=poll_last seal=1,0,1,1 next_level=1,0,1,1 freeze_clock=2 resume_tick=10->11 resumed_hit_hp=90
+
+[test_seeking_beam_edges_offline.lua] 退出码 0
+PASS owner and spell isolation, one-rank cap; bare 104 vs 140.4, four power ranks 145.6 vs 182 and spell level two 160.16 vs 200.2.
+PASS current absolute health beats maximum, percentage and distance; an equal-health tie at 750 cm goes to the lower stable ID. Dead, invulnerable, friendly, objective and outside units are excluded.
+PASS an existing lock survives falling below another target in health; moving out forfeits the old lock and the next acquisition ranks again.
+PASS acquiring the imprint during a paused lock preserves the target, upgrades the next pulse, and applies the new priority on the next lock.
+
+[test_seeking_orbs_damage_offline.lua] 退出码 0
+PASS four seal rewards: locked account, unlocked nonholder, unlocked teammate choosing another imprint, and one genuine hunter
+PASS HP loss by seat 13.50 / 10 / 10 / 51; equal current HP chooses stable spawn ID; nearest targeting preserved for both teammates
+PASS strong spell +10% and orb hunt +35% give 14.50, two children deal 7.25 each, other spell with strong spell alone deals 22
+
+[test_seeking_room_offline.lua] 退出码 0
+PASS SP_001/AU_003 paired normal reward, held lock, live boundary and per-owner damage: 23 cases, 3 lock and 12 damage receipts. Seal reward callback simulated.
+
+[test_settlement_retry_offline.lua] 退出码 0
+PASS four-seat loss, P3 head write failed: balances=40/40/0/40, other seats each committed once
+PASS P2 took over after saved P1 left; return blocked until P3 retry, ACK attempts=1/1/2/1
+PASS delayed and duplicate ACKs and settlement replay, camp reload: balances=40/40/40/40 revisions=1/1/1/1
+
+[test_shard_curve_offline.lua] 退出码 0
+shard=1 step=1 relative_x=15.556 relative_y=-16.004 gap_to_chord_y=-16.004 step_cm=22.318
+shard=1 step=2 relative_x=54.444 relative_y=-35.848 gap_to_chord_y=-35.848 step_cm=43.659
+shard=1 step=3 relative_x=105.000 relative_y=-31.500 gap_to_chord_y=-31.500 step_cm=50.742
+shard=1 step=4 relative_x=155.556 relative_y=-12.547 gap_to_chord_y=-12.547 step_cm=53.992
+shard=1 step=5 relative_x=194.444 relative_y=-1.280 gap_to_chord_y=-1.280 step_cm=40.488
+shard=1 step=6 relative_x=210.000 relative_y=0.000 gap_to_chord_y=0.000 step_cm=15.608
+shard=2 step=1 relative_x=15.556 relative_y=16.448 gap_to_chord_y=16.004 step_cm=22.639
+shard=2 step=2 relative_x=54.444 relative_y=38.959 gap_to_chord_y=35.848 step_cm=44.934
+shard=2 step=3 relative_x=105.000 relative_y=40.500 gap_to_chord_y=31.500 step_cm=50.579
+shard=2 step=4 relative_x=155.556 relative_y=30.325 gap_to_chord_y=12.547 step_cm=51.569
+shard=2 step=5 relative_x=194.444 relative_y=29.058 gap_to_chord_y=1.280 step_cm=38.910
+shard=2 step=6 relative_x=210.000 relative_y=36.000 gap_to_chord_y=0.000 step_cm=17.034
+PASS two curved six-step pickups, moving target, eased start and arrival, one team credit per drop
+
+[test_signature_orbs_offline.lua] 退出码 0
+PASS four seats both owning the orb: Wen hits 40 / 40.01 / 50 cm and misses 50.01; He hits 40 and misses 40.01 / 50 / 50.01
+PASS shared level 2 previews 50 -> 54.8 for both Wen and 296.59 -> 323.35 for both He; only seat 1 selects size; real orb radii 54.8 / 40 / 50 / 40 and mark radii 190.4 / 170 / 170 / 170
+PASS split children take 75% of their owner’s actual radius: 41.1 / 30 / 37.5 / 30 cm; real contact damage 5 with matching projectile and impact FX scale
+PASS seat 1 switching from Wen to He and relearning the orb resets to 40 cm, then grows to 44.8 with a fresh +12%; seat 3 retains 50 cm
+
+[test_signature_solar_offline.lua] 退出码 0
+MEASURE four_sun P1 CH_002 radius=296.59 outer=297.59 pulse_loss=51/0 ranged_loss=32.716278/40.000000
+MEASURE four_sun P2 CH_002 radius=296.59 outer=297.59 pulse_loss=51/0 ranged_loss=40.000000/40.000000
+MEASURE four_sun P3 CH_002 radius=323.35 outer=324.35 pulse_loss=51/0 ranged_loss=32.716278/40.000000
+MEASURE four_sun P4 CH_002 radius=296.59 outer=297.59 pulse_loss=51/0 ranged_loss=40.000000/40.000000
+MEASURE mixed_learning P1 CH_002 radius=323.35 outer=324.35 pulse_loss=51/0 ranged_loss=32.716278/40.000000
+MEASURE mixed_learning P2 CH_001 radius=249.76 outer=250.76 pulse_loss=51/0 ranged_loss=32.716278/40.000000
+MEASURE mixed_learning P3 CH_002 radius=296.59 outer=297.59 pulse_loss=51/0 ranged_loss=32.716278/40.000000
+MEASURE mixed_learning P4 CH_001 radius=223.00 outer=224.00 pulse_loss=51/0 ranged_loss=32.716278/40.000000
+MEASURE revived P1 CH_002 radius=323.35 outer=324.35 pulse_loss=51/0 ranged_loss=32.716278/40.000000
+MEASURE ally_left P2 CH_001 radius=249.76 outer=250.76 pulse_loss=51/0 ranged_loss=32.716278/40.000000
+MEASURE new_round P1 CH_002 radius=296.59 outer=297.59 pulse_loss=51/0 ranged_loss=40.000000/40.000000
+PASS four equal and mixed roles, mutual learning, card previews, actual pulse and armor at the edge and 1 cm outside, rescue, departure and fresh round
+
+[test_slam_edges_offline.lua] 退出码 0
+PASS acquisition at 650 cm, no empty cast, vanishing target leaves the original fixed center and four-tick retirement.
+PASS curved timing excluded: both straight wall sweeps, exact transverse/longitudinal limits, 0.01 cm misses and a single hit at the seam.
+PASS crossing two moving walls between outside observations, length-axis rejection, pause/resume and one receipt per pair.
+PASS rotated ownership axis, concurrent independent level/size snapshots, native allied 10 percent damage and hittable objectives.
+PASS simultaneous seat ownership and departure clean only the departing owner.
+PASS reentrant native death, ghost, boss switch, settlement and restart prevent later contacts from the same sweep.
+PASS 0.35/s automatic scheduling over 200 effective ticks and complete-edition eligibility.
+
+[test_spell_attributes_offline.lua] 退出码 0
+PASS 25 spell models, 68 eligible cards and 7 two-card pools; frozen values, ranks, forged tier, cooldown, remote seat and other spells isolated
+PASS live missile snapshots 140 / 154 damage, existing projectile not rewritten, range 900 -> 990 cm hits the outside target
+PASS base expedition trap: only the enlarged cast hits an enemy at 185 cm
+PASS familiar lifetime 88 -> 101 ticks and four -> five real attacks
+PASS real orb scheduler: ten versus eleven casts in 200 battle ticks with no generic cast-speed cards
+
+[test_spore_level_overlap_offline.lua] 退出码 0
+PASS four seats tick 6016: P1 spore 16/16, P2 flying orb 4 XP (20 to 24, level 2 with 2 left); level then nightspores, 8 unique rewards and 8 builds applied, no intermediate battle tick; early/duplicate requests paid zero
+
+[test_stationary_blades_offline.lua] 退出码 0
+MEASURE P1 rank=0 moving=false loss=128
+MEASURE P1 rank=1 moving=false loss=160
+MEASURE P2 rank=0 moving=false loss=128
+MEASURE P3 rank=0 moving=false loss=128
+MEASURE P4 rank=0 moving=false loss=128
+PASS one seal selection, three independent teammates, no hits while paused, moving on the second lap restores 128
+MEASURE P1 rank=1 moving=true loss=128
+MEASURE P1 rank=2 moving=false loss=192
+MEASURE P1 rank=3 moving=false loss=224
+MEASURE P1 rank=4 moving=false loss=256
+MEASURE P1 rank=4 moving=true loss=128
+MEASURE P2 rank=0 moving=false loss=128
+MEASURE P3 rank=0 moving=false loss=128
+MEASURE P4 rank=0 moving=false loss=128
+PASS stops restore stationary damage, levels 1/2/3/4 hit for 160/192/224/256; cap, other spell, and all three allies isolated
+
+[test_stepmark_room_offline.lua] 退出码 0
+PASS simulated two-seat Step Mark progression and contact: 25 cases, four marks, three blasts, five enemy HP receipts. Seal reward entry is simulated here.
+
+[test_swipe_edges_offline.lua] 退出码 0
+PASS closed start/end angular rays, exact 200 cm radius, 0.01 cm outside, coincident origin, tiny nonzero radii, rear exclusion and ten-tick termination.
+PASS grip follows translating owner, initial facing survives a 180-degree turn, moving target crosses the thin rotating edge between ticks and is struck once.
+PASS pause freezes age and pending hits; resumed sweep discards all movement performed during the pause.
+PASS concurrent cast snapshots, 12 percent size growth of width and reach, independent same-target receipts, 10 percent allied damage and objective hits.
+PASS opposite-facing independent owners and departure cleanup.
+PASS reentrant native death, ghost, boss entry, settlement and restart stop further hits and record the completed native contact.
+PASS 0.75/s empty-field automatic cadence and complete-edition eligibility.
+
+[test_trail_offers_offline.lua] 退出码 0
+PASS four distinct level-22 offers in the same room, four rank-ups, exclusive fourth slots and per-owner seal branches.
+PASS all three spells and their imprints in one build: independent forward fan, rear explosion and walked trail, with unique damage receipts.
+
+[test_tremor_edges_offline.lua] 退出码 0
+PASS three fixed pulse ages and sites, double/triple overlap, closed radius and 0.01 cm outside, single receipt per quake, duplicate tick and completion.
+PASS empty and out-of-range gating, exact acquisition limit, deterministic equal-distance tie, terrain anchor persists after target loss and caster motion.
+PASS coincident target uses native facing, pause freezes pulses and only the live target positions at each impact determine inclusion.
+PASS independent concurrent snapshots, damage and size scaling of all site offsets, three allied 10 percent hits per cast and two objective hits per cast.
+PASS concurrent seats retain separate sources, fixed centers and departure cleanup.
+PASS native death, ghost, boss transition, settlement or restart during the first hit prevents later targets and later quakes.
+PASS baseline 0.50/s auto cadence and complete-edition eligibility.
+
+[test_upgrade_values_offline.lua] 退出码 0
+PASS 25 spell builds at all 14 ranks, two attunement nodes, 3 generic cards at ranks 1 and 2 for every spell
+PASS all 18 implemented imprints require their parent, change the previewed property, and stop at their cap
+PASS CH_001 / 队伍 2 级 · 通用卡数值以逐影珠为例 / 10 → 11 点 / 50 → 54.8 厘米 / 1 → 1.09 发/秒
+PASS CH_002 / 队伍 2 级 · 通用卡数值以炽灯域为例 / 51 → 56.1 点 / 296.59 → 323.35 厘米 / 1.8 → 1.96 发/秒
+PASS seal card / 灯障 / 炽灯域内有敌时增加护甲 / 0 → 20 点
+PASS seal card / 珠猎 / 优先当前最高血量 · 伤害+35% / 10 → 13.5 点
+PASS seal card / 驻锋 / 站定时巡刃环每层增伤25% / 128 → 160 点
+PASS seal card / 驻锋 / 站定时巡刃环每层增伤25% / 224 → 256 点
+PASS seal card / 珠猎 / 优先当前最高血量 · 伤害+35% / 11 → 14.5 点
+PASS seal card / 续翎 / 每层多追击一个不同敌人 / 3 → 4 个
+PASS seal card / 续翎 / 每层多追击一个不同敌人 / 5 → 6 个
+PASS seal card / 增契 / 每层每轮多射一枚契石 / 4 → 5 枚
+PASS seal card / 增契 / 每层每轮多射一枚契石 / 9 → 10 枚
+PASS seal card / 已击破全部封像 / 添偶 / 每层每次多召唤一只巡火偶 / 1 → 2 只
+PASS spore card / 已拾集全部夜孢 / 添偶 / 每层每次多召唤一只巡火偶 / 6 → 7 只
+PASS seal card / 已击破全部封像 / 猎辉 / 优先当前最高血量 · 伤害+35% / 201 → 271.35 点
+PASS spore card / 已拾集全部夜孢 / 猎辉 / 优先当前最高血量 · 伤害+35% / 221.1 → 291.45 点
+PASS seal card / 已击破全部封像 / 群辉 / 总伤害每层+10%并均分 / 1 → 2 颗
+PASS spore card / 已拾集全部夜孢 / 群辉 / 总伤害每层+10%并均分 / 6 → 7 颗
+PASS personal spell card names, grades, units, before/after values, local native callback to sync, waiting and confirmation text
+
+[test_vine_edges_offline.lua] 退出码 0
+PASS independently rooted clock, six due attacks, empty slot, deterministic equal-distance tie, 300 cm inclusive edge, owner walks away, no allied/objective hits or duplicate damage.
+PASS multiple plants from one owner snapshot independent ranks, both seats attack; departing holder removes only their own plants.
+PASS lethal native damage can interrupt plants synchronously on departure, ghost, boss, finish or restart; one final hit and no retained vine.
+PASS natural 0.27/s planting at ticks 75, 149 and 223, including an empty arena; full-version candidate only.
+
+[test_wings_edges_offline.lua] 退出码 0
+PASS nearest living enemies, stable ID tie, exactly 60 cm per tick, three actual 165 HP hits in route order, allies/objectives untouched.
+PASS loss during flight: death/removal/invulnerability/range exit all redirect before moving, with no phantom hit or quota spent; no eligible target ends immediately.
+PASS exact 800 cm boundary for each jump, 896 cm upgraded range snapshot, and last-target removal ends before any more travel or damage.
+PASS live steering and 40 effective ticks of flight; pause freezes age, location and damage, timeout leaves no instance.
+PASS concurrent casts and two holders keep private visited sets, independent elemental snapshots and level-adjusted damage.
+PASS death-hit reentrancy: disconnect, ghost, native caster death, boss entry, settlement and restart cause no later damage.
+PASS natural scheduler at 0.4 casts/second on ticks 50 and 100; no exposure in demo mode.
+
+[test_wings_imprint_offline.lua] 退出码 0
+PASS real seal awards, required spell, full three-choice pool, owner isolation and duplicate submission
+MEASURE P1 rank=0 distinct_targets=3 loss_each=165 remaining_untouched=4
+MEASURE P2 rank=1 distinct_targets=4 loss_each=165 remaining_untouched=3
+MEASURE P3 rank=2 distinct_targets=5 loss_each=165 remaining_untouched=2
+MEASURE P4 rank=3 distinct_targets=6 loss_each=165 remaining_untouched=1
+PASS cast snapshots keep their original cap, each target takes one hit per flight, and a cap-six flight ends after two available targets

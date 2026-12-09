@@ -1,0 +1,92 @@
+{
+  "passed": false,
+  "voluntary_departure_verified": true,
+  "room": "74f53c9588e646c496d88a18a41fcd3d",
+  "suite": "dropevent",
+  "session": "1796612608",
+  "batch": "r1.EV_002",
+  "intervention": {
+    "method": "native_exit_requested_by_p2",
+    "p2_pid": 337396,
+    "p1_pid": 337912,
+    "job_pid": 332600,
+    "transport_cut": false,
+    "both_processes_cleaned": true,
+    "cleanup_qpc_s": 271502.9815849,
+    "p2_alive_before_cleanup": false,
+    "action_start_qpc_s": 271499.6779442,
+    "outcome": "voluntary_exit",
+    "p1_zero_exit_before_cleanup": true
+  },
+  "waiting": {
+    "deadline_clock": 422,
+    "p1_card": "AU_007",
+    "p2_card_awards": 0,
+    "p2_native_events": [
+      {
+        "client": "1",
+        "round": "1",
+        "mode": "manual",
+        "tick": "22",
+        "event": "FAULT_ENGINE_SEAT",
+        "seat": "2",
+        "callback": "native_leave",
+        "state": "4",
+        "stage": "waiting_peer",
+        "counter_ns": "271499756809400",
+        "run": "74f53c9588e646c496d88a18a41fcd3d",
+        "_index": 186
+      }
+    ],
+    "p2_game_departures": [
+      "native_leave"
+    ],
+    "p2_states": [],
+    "resumed_tick": 23,
+    "closed_clock": 84,
+    "outcome": "engine_departure_before_deadline",
+    "reason": "native_leave",
+    "counter_ns": 271499756159300,
+    "card_rank": 1,
+    "p2_state_after": 4,
+    "p2_present_after": 0
+  },
+  "settlement": {
+    "outcome": "exactly_once",
+    "recipients": [
+      "1"
+    ],
+    "seats": {
+      "1": {
+        "owner_present": true,
+        "slot_present": true,
+        "revision": 1,
+        "balance": 100,
+        "settlements": 1,
+        "match": "74f53c9588e646c496d88a18a41fcd3d.r1",
+        "checksum": "db60b2bf"
+      },
+      "2": {
+        "owner_present": true,
+        "slot_present": true,
+        "settlements": 0,
+        "reported_commits": 0,
+        "balance": 0,
+        "revision": 0
+      }
+    },
+    "return_ready": 1,
+    "p2_save_status": "none",
+    "host_retry_and_replay": true
+  },
+  "scenario_errors": [],
+  "input_sha256": {
+    "lua_player01_test_account1.log": "3706229a89b671bb2e9090368897863019354914580579063eca6fd2605ce981",
+    "lua_player02_玩家_2.log": "30b484a89e1dc078cd4a93b1732b50200b34a5fecf153d8d908208c1df461b34",
+    "peer-transport.json": "fb831a8c4d9810d1931979455bbada1be56784171e2bc532b08935aef427a539",
+    "cleanup.json": "8985ea64635e26929fd4ebc81e794bd6997cf651bed1c31bea44db537dc75062",
+    "peer-accounts-before.json": "1320bf376ea891fe9c4ebb61d30c4e1d3af9997846f4670eae42f56db135812b",
+    "peer-accounts-after.json": "61c6be096fdf512052c85a1a55a5dcd07275c6329e90b8fe32ab28572d07d353",
+    "session-exit.json": "d8101f6411bb929531f00ce7273edfb0ed0651ca4f9709950849c2789e02523a"
+  }
+}

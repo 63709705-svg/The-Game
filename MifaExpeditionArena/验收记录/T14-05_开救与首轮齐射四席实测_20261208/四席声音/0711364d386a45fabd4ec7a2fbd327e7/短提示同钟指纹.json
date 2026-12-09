@@ -1,0 +1,1635 @@
+{
+  "1": [
+    {
+      "kind": "rescue_wait",
+      "token": "r1.p4.t330",
+      "t": 23.1926,
+      "body": {
+        "confirmed": false,
+        "coherent": 1,
+        "group": [
+          {
+            "source_ms": 65.0,
+            "r": 0.5274,
+            "lag_ms": 207.4,
+            "runner": 0.1854,
+            "channel": "R"
+          }
+        ],
+        "windows": [
+          {
+            "source_ms": 0.0,
+            "r": 0.4031,
+            "lag_ms": 207.48,
+            "runner": 0.1543,
+            "channel": "R"
+          },
+          {
+            "source_ms": 65.0,
+            "r": 0.5274,
+            "lag_ms": 207.4,
+            "runner": 0.1854,
+            "channel": "R"
+          },
+          {
+            "source_ms": 130.0,
+            "r": 0.3258,
+            "lag_ms": 207.65,
+            "runner": 0.16,
+            "channel": "R"
+          },
+          {
+            "source_ms": 195.0,
+            "r": 0.191,
+            "lag_ms": 113.65,
+            "runner": 0.1638,
+            "channel": "R"
+          },
+          {
+            "source_ms": 270.0,
+            "r": 0.1874,
+            "lag_ms": 6.9,
+            "runner": 0.1834,
+            "channel": "L"
+          }
+        ]
+      },
+      "wrong_source_windows": {
+        "rescue_done": 0,
+        "barrage": 0,
+        "tracking": 0
+      },
+      "off_event_windows": 0,
+      "unique": false
+    },
+    {
+      "kind": "rescue_done",
+      "token": "r1.p4.t389",
+      "t": 26.0744,
+      "body": {
+        "confirmed": true,
+        "coherent": 2,
+        "group": [
+          {
+            "source_ms": 415.0,
+            "r": 0.5435,
+            "lag_ms": 238.18,
+            "runner": 0.4218,
+            "channel": "L"
+          },
+          {
+            "source_ms": 480.0,
+            "r": 0.4661,
+            "lag_ms": 238.18,
+            "runner": 0.2291,
+            "channel": "L"
+          }
+        ],
+        "windows": [
+          {
+            "source_ms": 270.0,
+            "r": 0.3299,
+            "lag_ms": 358.77,
+            "runner": 0.2561,
+            "channel": "R"
+          },
+          {
+            "source_ms": 335.0,
+            "r": 0.3946,
+            "lag_ms": 298.43,
+            "runner": 0.3106,
+            "channel": "L"
+          },
+          {
+            "source_ms": 415.0,
+            "r": 0.5435,
+            "lag_ms": 238.18,
+            "runner": 0.4218,
+            "channel": "L"
+          },
+          {
+            "source_ms": 480.0,
+            "r": 0.4661,
+            "lag_ms": 238.18,
+            "runner": 0.2291,
+            "channel": "L"
+          },
+          {
+            "source_ms": 545.0,
+            "r": 0.3548,
+            "lag_ms": 238.68,
+            "runner": 0.2202,
+            "channel": "L"
+          }
+        ]
+      },
+      "wrong_source_windows": {
+        "rescue_wait": 0,
+        "barrage": 0,
+        "tracking": 0
+      },
+      "off_event_windows": 0,
+      "unique": true
+    },
+    {
+      "kind": "barrage",
+      "token": "r1.boss.1",
+      "t": 30.0068,
+      "body": {
+        "confirmed": true,
+        "coherent": 5,
+        "group": [
+          {
+            "source_ms": 85.0,
+            "r": 0.7143,
+            "lag_ms": 209.95,
+            "runner": 0.2441,
+            "channel": "R"
+          },
+          {
+            "source_ms": 195.0,
+            "r": 0.5859,
+            "lag_ms": 209.95,
+            "runner": 0.2933,
+            "channel": "R"
+          },
+          {
+            "source_ms": 265.0,
+            "r": 0.4986,
+            "lag_ms": 209.95,
+            "runner": 0.2929,
+            "channel": "R"
+          },
+          {
+            "source_ms": 330.0,
+            "r": 0.6014,
+            "lag_ms": 209.95,
+            "runner": 0.174,
+            "channel": "L"
+          },
+          {
+            "source_ms": 410.0,
+            "r": 0.6935,
+            "lag_ms": 209.95,
+            "runner": 0.1959,
+            "channel": "R"
+          }
+        ],
+        "windows": [
+          {
+            "source_ms": 85.0,
+            "r": 0.7143,
+            "lag_ms": 209.95,
+            "runner": 0.2441,
+            "channel": "R"
+          },
+          {
+            "source_ms": 195.0,
+            "r": 0.5859,
+            "lag_ms": 209.95,
+            "runner": 0.2933,
+            "channel": "R"
+          },
+          {
+            "source_ms": 265.0,
+            "r": 0.4986,
+            "lag_ms": 209.95,
+            "runner": 0.2929,
+            "channel": "R"
+          },
+          {
+            "source_ms": 330.0,
+            "r": 0.6014,
+            "lag_ms": 209.95,
+            "runner": 0.174,
+            "channel": "L"
+          },
+          {
+            "source_ms": 410.0,
+            "r": 0.6935,
+            "lag_ms": 209.95,
+            "runner": 0.1959,
+            "channel": "R"
+          }
+        ]
+      },
+      "wrong_source_windows": {
+        "rescue_wait": 0,
+        "rescue_done": 0,
+        "tracking": 1
+      },
+      "off_event_windows": 0,
+      "unique": true
+    },
+    {
+      "kind": "barrage",
+      "token": "r1.boss.2",
+      "t": 33.699,
+      "body": {
+        "confirmed": true,
+        "coherent": 5,
+        "group": [
+          {
+            "source_ms": 85.0,
+            "r": 0.8602,
+            "lag_ms": 187.08,
+            "runner": 0.2496,
+            "channel": "R"
+          },
+          {
+            "source_ms": 195.0,
+            "r": 0.8753,
+            "lag_ms": 187.08,
+            "runner": 0.2594,
+            "channel": "L"
+          },
+          {
+            "source_ms": 265.0,
+            "r": 0.8238,
+            "lag_ms": 187.08,
+            "runner": 0.2192,
+            "channel": "R"
+          },
+          {
+            "source_ms": 330.0,
+            "r": 0.8282,
+            "lag_ms": 187.08,
+            "runner": 0.1721,
+            "channel": "R"
+          },
+          {
+            "source_ms": 410.0,
+            "r": 0.7928,
+            "lag_ms": 187.08,
+            "runner": 0.1972,
+            "channel": "L"
+          }
+        ],
+        "windows": [
+          {
+            "source_ms": 85.0,
+            "r": 0.8602,
+            "lag_ms": 187.08,
+            "runner": 0.2496,
+            "channel": "R"
+          },
+          {
+            "source_ms": 195.0,
+            "r": 0.8753,
+            "lag_ms": 187.08,
+            "runner": 0.2594,
+            "channel": "L"
+          },
+          {
+            "source_ms": 265.0,
+            "r": 0.8238,
+            "lag_ms": 187.08,
+            "runner": 0.2192,
+            "channel": "R"
+          },
+          {
+            "source_ms": 330.0,
+            "r": 0.8282,
+            "lag_ms": 187.08,
+            "runner": 0.1721,
+            "channel": "R"
+          },
+          {
+            "source_ms": 410.0,
+            "r": 0.7928,
+            "lag_ms": 187.08,
+            "runner": 0.1972,
+            "channel": "L"
+          }
+        ]
+      },
+      "wrong_source_windows": {
+        "rescue_wait": 0,
+        "rescue_done": 0,
+        "tracking": 0
+      },
+      "off_event_windows": 0,
+      "unique": true
+    },
+    {
+      "kind": "barrage",
+      "token": "r1.boss.3",
+      "t": 37.3978,
+      "body": {
+        "confirmed": true,
+        "coherent": 5,
+        "group": [
+          {
+            "source_ms": 85.0,
+            "r": 0.8604,
+            "lag_ms": 178.95,
+            "runner": 0.2493,
+            "channel": "L"
+          },
+          {
+            "source_ms": 195.0,
+            "r": 0.8755,
+            "lag_ms": 178.95,
+            "runner": 0.2594,
+            "channel": "R"
+          },
+          {
+            "source_ms": 265.0,
+            "r": 0.8238,
+            "lag_ms": 178.95,
+            "runner": 0.2191,
+            "channel": "L"
+          },
+          {
+            "source_ms": 330.0,
+            "r": 0.8281,
+            "lag_ms": 178.95,
+            "runner": 0.172,
+            "channel": "L"
+          },
+          {
+            "source_ms": 410.0,
+            "r": 0.7929,
+            "lag_ms": 178.95,
+            "runner": 0.197,
+            "channel": "L"
+          }
+        ],
+        "windows": [
+          {
+            "source_ms": 85.0,
+            "r": 0.8604,
+            "lag_ms": 178.95,
+            "runner": 0.2493,
+            "channel": "L"
+          },
+          {
+            "source_ms": 195.0,
+            "r": 0.8755,
+            "lag_ms": 178.95,
+            "runner": 0.2594,
+            "channel": "R"
+          },
+          {
+            "source_ms": 265.0,
+            "r": 0.8238,
+            "lag_ms": 178.95,
+            "runner": 0.2191,
+            "channel": "L"
+          },
+          {
+            "source_ms": 330.0,
+            "r": 0.8281,
+            "lag_ms": 178.95,
+            "runner": 0.172,
+            "channel": "L"
+          },
+          {
+            "source_ms": 410.0,
+            "r": 0.7929,
+            "lag_ms": 178.95,
+            "runner": 0.197,
+            "channel": "L"
+          }
+        ]
+      },
+      "wrong_source_windows": {
+        "rescue_wait": 0,
+        "rescue_done": 0,
+        "tracking": 0
+      },
+      "off_event_windows": 0,
+      "unique": true
+    }
+  ],
+  "2": [
+    {
+      "kind": "rescue_wait",
+      "token": "r1.p4.t330",
+      "t": 23.0853,
+      "body": {
+        "confirmed": true,
+        "coherent": 2,
+        "group": [
+          {
+            "source_ms": 0.0,
+            "r": 0.463,
+            "lag_ms": 185.45,
+            "runner": 0.1441,
+            "channel": "R"
+          },
+          {
+            "source_ms": 65.0,
+            "r": 0.4846,
+            "lag_ms": 185.62,
+            "runner": 0.1689,
+            "channel": "R"
+          }
+        ],
+        "windows": [
+          {
+            "source_ms": 0.0,
+            "r": 0.463,
+            "lag_ms": 185.45,
+            "runner": 0.1441,
+            "channel": "R"
+          },
+          {
+            "source_ms": 65.0,
+            "r": 0.4846,
+            "lag_ms": 185.62,
+            "runner": 0.1689,
+            "channel": "R"
+          },
+          {
+            "source_ms": 130.0,
+            "r": 0.3927,
+            "lag_ms": 185.37,
+            "runner": 0.1901,
+            "channel": "R"
+          },
+          {
+            "source_ms": 195.0,
+            "r": 0.2545,
+            "lag_ms": 91.53,
+            "runner": 0.1961,
+            "channel": "R"
+          },
+          {
+            "source_ms": 270.0,
+            "r": 0.2047,
+            "lag_ms": 44.37,
+            "runner": 0.1971,
+            "channel": "L"
+          }
+        ]
+      },
+      "wrong_source_windows": {
+        "rescue_done": 0,
+        "barrage": 0,
+        "tracking": 0
+      },
+      "off_event_windows": 0,
+      "unique": true
+    },
+    {
+      "kind": "rescue_done",
+      "token": "r1.p4.t389",
+      "t": 26.0685,
+      "body": {
+        "confirmed": false,
+        "coherent": 1,
+        "group": [
+          {
+            "source_ms": 415.0,
+            "r": 0.6579,
+            "lag_ms": 200.08,
+            "runner": 0.3135,
+            "channel": "L"
+          }
+        ],
+        "windows": [
+          {
+            "source_ms": 270.0,
+            "r": 0.3454,
+            "lag_ms": 320.67,
+            "runner": 0.2585,
+            "channel": "L"
+          },
+          {
+            "source_ms": 335.0,
+            "r": 0.4149,
+            "lag_ms": 257.17,
+            "runner": 0.2723,
+            "channel": "L"
+          },
+          {
+            "source_ms": 415.0,
+            "r": 0.6579,
+            "lag_ms": 200.08,
+            "runner": 0.3135,
+            "channel": "L"
+          },
+          {
+            "source_ms": 480.0,
+            "r": 0.4457,
+            "lag_ms": 200.08,
+            "runner": 0.3227,
+            "channel": "R"
+          },
+          {
+            "source_ms": 545.0,
+            "r": 0.4034,
+            "lag_ms": 200.08,
+            "runner": 0.2664,
+            "channel": "R"
+          }
+        ]
+      },
+      "wrong_source_windows": {
+        "rescue_wait": 0,
+        "barrage": 0,
+        "tracking": 0
+      },
+      "off_event_windows": 0,
+      "unique": false
+    },
+    {
+      "kind": "barrage",
+      "token": "r1.boss.1",
+      "t": 30.0006,
+      "body": {
+        "confirmed": true,
+        "coherent": 5,
+        "group": [
+          {
+            "source_ms": 85.0,
+            "r": 0.6639,
+            "lag_ms": 214.82,
+            "runner": 0.2357,
+            "channel": "R"
+          },
+          {
+            "source_ms": 195.0,
+            "r": 0.7887,
+            "lag_ms": 214.82,
+            "runner": 0.2701,
+            "channel": "L"
+          },
+          {
+            "source_ms": 265.0,
+            "r": 0.6931,
+            "lag_ms": 214.82,
+            "runner": 0.3554,
+            "channel": "R"
+          },
+          {
+            "source_ms": 330.0,
+            "r": 0.7663,
+            "lag_ms": 214.82,
+            "runner": 0.1843,
+            "channel": "L"
+          },
+          {
+            "source_ms": 410.0,
+            "r": 0.6463,
+            "lag_ms": 214.82,
+            "runner": 0.2129,
+            "channel": "R"
+          }
+        ],
+        "windows": [
+          {
+            "source_ms": 85.0,
+            "r": 0.6639,
+            "lag_ms": 214.82,
+            "runner": 0.2357,
+            "channel": "R"
+          },
+          {
+            "source_ms": 195.0,
+            "r": 0.7887,
+            "lag_ms": 214.82,
+            "runner": 0.2701,
+            "channel": "L"
+          },
+          {
+            "source_ms": 265.0,
+            "r": 0.6931,
+            "lag_ms": 214.82,
+            "runner": 0.3554,
+            "channel": "R"
+          },
+          {
+            "source_ms": 330.0,
+            "r": 0.7663,
+            "lag_ms": 214.82,
+            "runner": 0.1843,
+            "channel": "L"
+          },
+          {
+            "source_ms": 410.0,
+            "r": 0.6463,
+            "lag_ms": 214.82,
+            "runner": 0.2129,
+            "channel": "R"
+          }
+        ]
+      },
+      "wrong_source_windows": {
+        "rescue_wait": 0,
+        "rescue_done": 0,
+        "tracking": 1
+      },
+      "off_event_windows": 0,
+      "unique": true
+    },
+    {
+      "kind": "barrage",
+      "token": "r1.boss.2",
+      "t": 33.6977,
+      "body": {
+        "confirmed": true,
+        "coherent": 5,
+        "group": [
+          {
+            "source_ms": 85.0,
+            "r": 0.8602,
+            "lag_ms": 187.05,
+            "runner": 0.2495,
+            "channel": "R"
+          },
+          {
+            "source_ms": 195.0,
+            "r": 0.8754,
+            "lag_ms": 187.05,
+            "runner": 0.2591,
+            "channel": "L"
+          },
+          {
+            "source_ms": 265.0,
+            "r": 0.8239,
+            "lag_ms": 187.05,
+            "runner": 0.2193,
+            "channel": "R"
+          },
+          {
+            "source_ms": 330.0,
+            "r": 0.8281,
+            "lag_ms": 187.05,
+            "runner": 0.172,
+            "channel": "L"
+          },
+          {
+            "source_ms": 410.0,
+            "r": 0.7929,
+            "lag_ms": 187.05,
+            "runner": 0.1972,
+            "channel": "R"
+          }
+        ],
+        "windows": [
+          {
+            "source_ms": 85.0,
+            "r": 0.8602,
+            "lag_ms": 187.05,
+            "runner": 0.2495,
+            "channel": "R"
+          },
+          {
+            "source_ms": 195.0,
+            "r": 0.8754,
+            "lag_ms": 187.05,
+            "runner": 0.2591,
+            "channel": "L"
+          },
+          {
+            "source_ms": 265.0,
+            "r": 0.8239,
+            "lag_ms": 187.05,
+            "runner": 0.2193,
+            "channel": "R"
+          },
+          {
+            "source_ms": 330.0,
+            "r": 0.8281,
+            "lag_ms": 187.05,
+            "runner": 0.172,
+            "channel": "L"
+          },
+          {
+            "source_ms": 410.0,
+            "r": 0.7929,
+            "lag_ms": 187.05,
+            "runner": 0.1972,
+            "channel": "R"
+          }
+        ]
+      },
+      "wrong_source_windows": {
+        "rescue_wait": 0,
+        "rescue_done": 0,
+        "tracking": 0
+      },
+      "off_event_windows": 0,
+      "unique": true
+    },
+    {
+      "kind": "barrage",
+      "token": "r1.boss.3",
+      "t": 37.3969,
+      "body": {
+        "confirmed": true,
+        "coherent": 5,
+        "group": [
+          {
+            "source_ms": 85.0,
+            "r": 0.8605,
+            "lag_ms": 178.52,
+            "runner": 0.2493,
+            "channel": "L"
+          },
+          {
+            "source_ms": 195.0,
+            "r": 0.8754,
+            "lag_ms": 178.52,
+            "runner": 0.2599,
+            "channel": "L"
+          },
+          {
+            "source_ms": 265.0,
+            "r": 0.8239,
+            "lag_ms": 178.52,
+            "runner": 0.2189,
+            "channel": "R"
+          },
+          {
+            "source_ms": 330.0,
+            "r": 0.8281,
+            "lag_ms": 178.52,
+            "runner": 0.1724,
+            "channel": "L"
+          },
+          {
+            "source_ms": 410.0,
+            "r": 0.7929,
+            "lag_ms": 178.52,
+            "runner": 0.197,
+            "channel": "R"
+          }
+        ],
+        "windows": [
+          {
+            "source_ms": 85.0,
+            "r": 0.8605,
+            "lag_ms": 178.52,
+            "runner": 0.2493,
+            "channel": "L"
+          },
+          {
+            "source_ms": 195.0,
+            "r": 0.8754,
+            "lag_ms": 178.52,
+            "runner": 0.2599,
+            "channel": "L"
+          },
+          {
+            "source_ms": 265.0,
+            "r": 0.8239,
+            "lag_ms": 178.52,
+            "runner": 0.2189,
+            "channel": "R"
+          },
+          {
+            "source_ms": 330.0,
+            "r": 0.8281,
+            "lag_ms": 178.52,
+            "runner": 0.1724,
+            "channel": "L"
+          },
+          {
+            "source_ms": 410.0,
+            "r": 0.7929,
+            "lag_ms": 178.52,
+            "runner": 0.197,
+            "channel": "R"
+          }
+        ]
+      },
+      "wrong_source_windows": {
+        "rescue_wait": 0,
+        "rescue_done": 0,
+        "tracking": 0
+      },
+      "off_event_windows": 0,
+      "unique": true
+    }
+  ],
+  "3": [
+    {
+      "kind": "rescue_wait",
+      "token": "r1.p4.t330",
+      "t": 20.3104,
+      "body": {
+        "confirmed": true,
+        "coherent": 3,
+        "group": [
+          {
+            "source_ms": 0.0,
+            "r": 0.6729,
+            "lag_ms": 176.52,
+            "runner": 0.1414,
+            "channel": "R"
+          },
+          {
+            "source_ms": 65.0,
+            "r": 0.6551,
+            "lag_ms": 176.52,
+            "runner": 0.1598,
+            "channel": "R"
+          },
+          {
+            "source_ms": 130.0,
+            "r": 0.5253,
+            "lag_ms": 176.52,
+            "runner": 0.194,
+            "channel": "R"
+          }
+        ],
+        "windows": [
+          {
+            "source_ms": 0.0,
+            "r": 0.6729,
+            "lag_ms": 176.52,
+            "runner": 0.1414,
+            "channel": "R"
+          },
+          {
+            "source_ms": 65.0,
+            "r": 0.6551,
+            "lag_ms": 176.52,
+            "runner": 0.1598,
+            "channel": "R"
+          },
+          {
+            "source_ms": 130.0,
+            "r": 0.5253,
+            "lag_ms": 176.52,
+            "runner": 0.194,
+            "channel": "R"
+          },
+          {
+            "source_ms": 195.0,
+            "r": 0.2745,
+            "lag_ms": 176.52,
+            "runner": 0.2405,
+            "channel": "R"
+          },
+          {
+            "source_ms": 270.0,
+            "r": 0.2207,
+            "lag_ms": 35.52,
+            "runner": 0.2047,
+            "channel": "L"
+          }
+        ]
+      },
+      "wrong_source_windows": {
+        "rescue_done": 0,
+        "barrage": 0,
+        "tracking": 0
+      },
+      "off_event_windows": 0,
+      "unique": true
+    },
+    {
+      "kind": "rescue_done",
+      "token": "r1.p4.t389",
+      "t": 23.2924,
+      "body": {
+        "confirmed": true,
+        "coherent": 3,
+        "group": [
+          {
+            "source_ms": 415.0,
+            "r": 0.695,
+            "lag_ms": 192.52,
+            "runner": 0.4162,
+            "channel": "L"
+          },
+          {
+            "source_ms": 480.0,
+            "r": 0.5782,
+            "lag_ms": 192.52,
+            "runner": 0.2578,
+            "channel": "R"
+          },
+          {
+            "source_ms": 545.0,
+            "r": 0.4747,
+            "lag_ms": 192.52,
+            "runner": 0.235,
+            "channel": "R"
+          }
+        ],
+        "windows": [
+          {
+            "source_ms": 270.0,
+            "r": 0.3867,
+            "lag_ms": 299.52,
+            "runner": 0.3461,
+            "channel": "L"
+          },
+          {
+            "source_ms": 335.0,
+            "r": 0.3993,
+            "lag_ms": 192.52,
+            "runner": 0.3971,
+            "channel": "R"
+          },
+          {
+            "source_ms": 415.0,
+            "r": 0.695,
+            "lag_ms": 192.52,
+            "runner": 0.4162,
+            "channel": "L"
+          },
+          {
+            "source_ms": 480.0,
+            "r": 0.5782,
+            "lag_ms": 192.52,
+            "runner": 0.2578,
+            "channel": "R"
+          },
+          {
+            "source_ms": 545.0,
+            "r": 0.4747,
+            "lag_ms": 192.52,
+            "runner": 0.235,
+            "channel": "R"
+          }
+        ]
+      },
+      "wrong_source_windows": {
+        "rescue_wait": 0,
+        "barrage": 0,
+        "tracking": 0
+      },
+      "off_event_windows": 0,
+      "unique": true
+    },
+    {
+      "kind": "barrage",
+      "token": "r1.boss.1",
+      "t": 27.223,
+      "body": {
+        "confirmed": true,
+        "coherent": 5,
+        "group": [
+          {
+            "source_ms": 85.0,
+            "r": 0.906,
+            "lag_ms": 187.25,
+            "runner": 0.2381,
+            "channel": "R"
+          },
+          {
+            "source_ms": 195.0,
+            "r": 0.885,
+            "lag_ms": 187.25,
+            "runner": 0.2444,
+            "channel": "R"
+          },
+          {
+            "source_ms": 265.0,
+            "r": 0.7006,
+            "lag_ms": 187.25,
+            "runner": 0.2839,
+            "channel": "R"
+          },
+          {
+            "source_ms": 330.0,
+            "r": 0.8959,
+            "lag_ms": 187.25,
+            "runner": 0.195,
+            "channel": "R"
+          },
+          {
+            "source_ms": 410.0,
+            "r": 0.7975,
+            "lag_ms": 187.25,
+            "runner": 0.1785,
+            "channel": "L"
+          }
+        ],
+        "windows": [
+          {
+            "source_ms": 85.0,
+            "r": 0.906,
+            "lag_ms": 187.25,
+            "runner": 0.2381,
+            "channel": "R"
+          },
+          {
+            "source_ms": 195.0,
+            "r": 0.885,
+            "lag_ms": 187.25,
+            "runner": 0.2444,
+            "channel": "R"
+          },
+          {
+            "source_ms": 265.0,
+            "r": 0.7006,
+            "lag_ms": 187.25,
+            "runner": 0.2839,
+            "channel": "R"
+          },
+          {
+            "source_ms": 330.0,
+            "r": 0.8959,
+            "lag_ms": 187.25,
+            "runner": 0.195,
+            "channel": "R"
+          },
+          {
+            "source_ms": 410.0,
+            "r": 0.7975,
+            "lag_ms": 187.25,
+            "runner": 0.1785,
+            "channel": "L"
+          }
+        ]
+      },
+      "wrong_source_windows": {
+        "rescue_wait": 0,
+        "rescue_done": 0,
+        "tracking": 1
+      },
+      "off_event_windows": 0,
+      "unique": true
+    },
+    {
+      "kind": "barrage",
+      "token": "r1.boss.2",
+      "t": 30.9191,
+      "body": {
+        "confirmed": true,
+        "coherent": 5,
+        "group": [
+          {
+            "source_ms": 85.0,
+            "r": 0.9975,
+            "lag_ms": 160.48,
+            "runner": 0.2567,
+            "channel": "L"
+          },
+          {
+            "source_ms": 195.0,
+            "r": 0.9975,
+            "lag_ms": 160.48,
+            "runner": 0.2542,
+            "channel": "R"
+          },
+          {
+            "source_ms": 265.0,
+            "r": 0.9962,
+            "lag_ms": 160.48,
+            "runner": 0.2165,
+            "channel": "R"
+          },
+          {
+            "source_ms": 330.0,
+            "r": 0.9961,
+            "lag_ms": 160.48,
+            "runner": 0.1695,
+            "channel": "R"
+          },
+          {
+            "source_ms": 410.0,
+            "r": 0.9949,
+            "lag_ms": 160.48,
+            "runner": 0.1817,
+            "channel": "L"
+          }
+        ],
+        "windows": [
+          {
+            "source_ms": 85.0,
+            "r": 0.9975,
+            "lag_ms": 160.48,
+            "runner": 0.2567,
+            "channel": "L"
+          },
+          {
+            "source_ms": 195.0,
+            "r": 0.9975,
+            "lag_ms": 160.48,
+            "runner": 0.2542,
+            "channel": "R"
+          },
+          {
+            "source_ms": 265.0,
+            "r": 0.9962,
+            "lag_ms": 160.48,
+            "runner": 0.2165,
+            "channel": "R"
+          },
+          {
+            "source_ms": 330.0,
+            "r": 0.9961,
+            "lag_ms": 160.48,
+            "runner": 0.1695,
+            "channel": "R"
+          },
+          {
+            "source_ms": 410.0,
+            "r": 0.9949,
+            "lag_ms": 160.48,
+            "runner": 0.1817,
+            "channel": "L"
+          }
+        ]
+      },
+      "wrong_source_windows": {
+        "rescue_wait": 0,
+        "rescue_done": 0,
+        "tracking": 0
+      },
+      "off_event_windows": 0,
+      "unique": true
+    },
+    {
+      "kind": "barrage",
+      "token": "r1.boss.3",
+      "t": 34.6188,
+      "body": {
+        "confirmed": true,
+        "coherent": 5,
+        "group": [
+          {
+            "source_ms": 85.0,
+            "r": 0.9975,
+            "lag_ms": 172.78,
+            "runner": 0.2568,
+            "channel": "R"
+          },
+          {
+            "source_ms": 195.0,
+            "r": 0.9975,
+            "lag_ms": 172.78,
+            "runner": 0.2544,
+            "channel": "L"
+          },
+          {
+            "source_ms": 265.0,
+            "r": 0.9962,
+            "lag_ms": 172.78,
+            "runner": 0.2167,
+            "channel": "L"
+          },
+          {
+            "source_ms": 330.0,
+            "r": 0.9961,
+            "lag_ms": 172.78,
+            "runner": 0.1692,
+            "channel": "L"
+          },
+          {
+            "source_ms": 410.0,
+            "r": 0.9949,
+            "lag_ms": 172.78,
+            "runner": 0.1818,
+            "channel": "L"
+          }
+        ],
+        "windows": [
+          {
+            "source_ms": 85.0,
+            "r": 0.9975,
+            "lag_ms": 172.78,
+            "runner": 0.2568,
+            "channel": "R"
+          },
+          {
+            "source_ms": 195.0,
+            "r": 0.9975,
+            "lag_ms": 172.78,
+            "runner": 0.2544,
+            "channel": "L"
+          },
+          {
+            "source_ms": 265.0,
+            "r": 0.9962,
+            "lag_ms": 172.78,
+            "runner": 0.2167,
+            "channel": "L"
+          },
+          {
+            "source_ms": 330.0,
+            "r": 0.9961,
+            "lag_ms": 172.78,
+            "runner": 0.1692,
+            "channel": "L"
+          },
+          {
+            "source_ms": 410.0,
+            "r": 0.9949,
+            "lag_ms": 172.78,
+            "runner": 0.1818,
+            "channel": "L"
+          }
+        ]
+      },
+      "wrong_source_windows": {
+        "rescue_wait": 0,
+        "rescue_done": 0,
+        "tracking": 0
+      },
+      "off_event_windows": 0,
+      "unique": true
+    }
+  ],
+  "4": [
+    {
+      "kind": "rescue_wait",
+      "token": "r1.p4.t330",
+      "t": 23.0796,
+      "body": {
+        "confirmed": true,
+        "coherent": 2,
+        "group": [
+          {
+            "source_ms": 0.0,
+            "r": 0.4626,
+            "lag_ms": 186.48,
+            "runner": 0.1445,
+            "channel": "R"
+          },
+          {
+            "source_ms": 65.0,
+            "r": 0.4841,
+            "lag_ms": 186.65,
+            "runner": 0.1688,
+            "channel": "R"
+          }
+        ],
+        "windows": [
+          {
+            "source_ms": 0.0,
+            "r": 0.4626,
+            "lag_ms": 186.48,
+            "runner": 0.1445,
+            "channel": "R"
+          },
+          {
+            "source_ms": 65.0,
+            "r": 0.4841,
+            "lag_ms": 186.65,
+            "runner": 0.1688,
+            "channel": "R"
+          },
+          {
+            "source_ms": 130.0,
+            "r": 0.3923,
+            "lag_ms": 186.4,
+            "runner": 0.1898,
+            "channel": "R"
+          },
+          {
+            "source_ms": 195.0,
+            "r": 0.2544,
+            "lag_ms": 92.57,
+            "runner": 0.1958,
+            "channel": "R"
+          },
+          {
+            "source_ms": 270.0,
+            "r": 0.2044,
+            "lag_ms": 45.4,
+            "runner": 0.1967,
+            "channel": "L"
+          }
+        ]
+      },
+      "wrong_source_windows": {
+        "rescue_done": 0,
+        "barrage": 0,
+        "tracking": 0
+      },
+      "off_event_windows": 0,
+      "unique": true
+    },
+    {
+      "kind": "rescue_done",
+      "token": "r1.p4.t389",
+      "t": 26.0579,
+      "body": {
+        "confirmed": false,
+        "coherent": 1,
+        "group": [
+          {
+            "source_ms": 335.0,
+            "r": 0.5562,
+            "lag_ms": 209.6,
+            "runner": 0.3105,
+            "channel": "L"
+          }
+        ],
+        "windows": [
+          {
+            "source_ms": 270.0,
+            "r": 0.3522,
+            "lag_ms": 293.18,
+            "runner": 0.2193,
+            "channel": "L"
+          },
+          {
+            "source_ms": 335.0,
+            "r": 0.5562,
+            "lag_ms": 209.6,
+            "runner": 0.3105,
+            "channel": "L"
+          },
+          {
+            "source_ms": 415.0,
+            "r": 0.454,
+            "lag_ms": 172.52,
+            "runner": 0.3416,
+            "channel": "R"
+          },
+          {
+            "source_ms": 480.0,
+            "r": 0.4337,
+            "lag_ms": 206.02,
+            "runner": 0.2406,
+            "channel": "R"
+          },
+          {
+            "source_ms": 545.0,
+            "r": 0.3341,
+            "lag_ms": 206.02,
+            "runner": 0.2668,
+            "channel": "R"
+          }
+        ]
+      },
+      "wrong_source_windows": {
+        "rescue_wait": 0,
+        "barrage": 0,
+        "tracking": 0
+      },
+      "off_event_windows": 0,
+      "unique": false
+    },
+    {
+      "kind": "barrage",
+      "token": "r1.boss.1",
+      "t": 29.9924,
+      "body": {
+        "confirmed": true,
+        "coherent": 5,
+        "group": [
+          {
+            "source_ms": 85.0,
+            "r": 0.7945,
+            "lag_ms": 218.35,
+            "runner": 0.2462,
+            "channel": "R"
+          },
+          {
+            "source_ms": 195.0,
+            "r": 0.7889,
+            "lag_ms": 218.35,
+            "runner": 0.2315,
+            "channel": "L"
+          },
+          {
+            "source_ms": 265.0,
+            "r": 0.6546,
+            "lag_ms": 218.35,
+            "runner": 0.2929,
+            "channel": "R"
+          },
+          {
+            "source_ms": 330.0,
+            "r": 0.7456,
+            "lag_ms": 218.35,
+            "runner": 0.1876,
+            "channel": "R"
+          },
+          {
+            "source_ms": 410.0,
+            "r": 0.7076,
+            "lag_ms": 218.35,
+            "runner": 0.1963,
+            "channel": "R"
+          }
+        ],
+        "windows": [
+          {
+            "source_ms": 85.0,
+            "r": 0.7945,
+            "lag_ms": 218.35,
+            "runner": 0.2462,
+            "channel": "R"
+          },
+          {
+            "source_ms": 195.0,
+            "r": 0.7889,
+            "lag_ms": 218.35,
+            "runner": 0.2315,
+            "channel": "L"
+          },
+          {
+            "source_ms": 265.0,
+            "r": 0.6546,
+            "lag_ms": 218.35,
+            "runner": 0.2929,
+            "channel": "R"
+          },
+          {
+            "source_ms": 330.0,
+            "r": 0.7456,
+            "lag_ms": 218.35,
+            "runner": 0.1876,
+            "channel": "R"
+          },
+          {
+            "source_ms": 410.0,
+            "r": 0.7076,
+            "lag_ms": 218.35,
+            "runner": 0.1963,
+            "channel": "R"
+          }
+        ]
+      },
+      "wrong_source_windows": {
+        "rescue_wait": 0,
+        "rescue_done": 0,
+        "tracking": 1
+      },
+      "off_event_windows": 0,
+      "unique": true
+    },
+    {
+      "kind": "barrage",
+      "token": "r1.boss.2",
+      "t": 33.6896,
+      "body": {
+        "confirmed": true,
+        "coherent": 5,
+        "group": [
+          {
+            "source_ms": 85.0,
+            "r": 0.8605,
+            "lag_ms": 169.15,
+            "runner": 0.2492,
+            "channel": "L"
+          },
+          {
+            "source_ms": 195.0,
+            "r": 0.8754,
+            "lag_ms": 169.15,
+            "runner": 0.26,
+            "channel": "R"
+          },
+          {
+            "source_ms": 265.0,
+            "r": 0.8239,
+            "lag_ms": 169.15,
+            "runner": 0.2189,
+            "channel": "L"
+          },
+          {
+            "source_ms": 330.0,
+            "r": 0.8281,
+            "lag_ms": 169.15,
+            "runner": 0.1726,
+            "channel": "L"
+          },
+          {
+            "source_ms": 410.0,
+            "r": 0.793,
+            "lag_ms": 169.15,
+            "runner": 0.1972,
+            "channel": "R"
+          }
+        ],
+        "windows": [
+          {
+            "source_ms": 85.0,
+            "r": 0.8605,
+            "lag_ms": 169.15,
+            "runner": 0.2492,
+            "channel": "L"
+          },
+          {
+            "source_ms": 195.0,
+            "r": 0.8754,
+            "lag_ms": 169.15,
+            "runner": 0.26,
+            "channel": "R"
+          },
+          {
+            "source_ms": 265.0,
+            "r": 0.8239,
+            "lag_ms": 169.15,
+            "runner": 0.2189,
+            "channel": "L"
+          },
+          {
+            "source_ms": 330.0,
+            "r": 0.8281,
+            "lag_ms": 169.15,
+            "runner": 0.1726,
+            "channel": "L"
+          },
+          {
+            "source_ms": 410.0,
+            "r": 0.793,
+            "lag_ms": 169.15,
+            "runner": 0.1972,
+            "channel": "R"
+          }
+        ]
+      },
+      "wrong_source_windows": {
+        "rescue_wait": 0,
+        "rescue_done": 0,
+        "tracking": 0
+      },
+      "off_event_windows": 0,
+      "unique": true
+    },
+    {
+      "kind": "barrage",
+      "token": "r1.boss.3",
+      "t": 37.3896,
+      "body": {
+        "confirmed": true,
+        "coherent": 5,
+        "group": [
+          {
+            "source_ms": 85.0,
+            "r": 0.8604,
+            "lag_ms": 181.15,
+            "runner": 0.2494,
+            "channel": "L"
+          },
+          {
+            "source_ms": 195.0,
+            "r": 0.8753,
+            "lag_ms": 181.15,
+            "runner": 0.26,
+            "channel": "L"
+          },
+          {
+            "source_ms": 265.0,
+            "r": 0.8238,
+            "lag_ms": 181.15,
+            "runner": 0.2193,
+            "channel": "R"
+          },
+          {
+            "source_ms": 330.0,
+            "r": 0.8282,
+            "lag_ms": 181.15,
+            "runner": 0.1724,
+            "channel": "L"
+          },
+          {
+            "source_ms": 410.0,
+            "r": 0.7929,
+            "lag_ms": 181.15,
+            "runner": 0.197,
+            "channel": "L"
+          }
+        ],
+        "windows": [
+          {
+            "source_ms": 85.0,
+            "r": 0.8604,
+            "lag_ms": 181.15,
+            "runner": 0.2494,
+            "channel": "L"
+          },
+          {
+            "source_ms": 195.0,
+            "r": 0.8753,
+            "lag_ms": 181.15,
+            "runner": 0.26,
+            "channel": "L"
+          },
+          {
+            "source_ms": 265.0,
+            "r": 0.8238,
+            "lag_ms": 181.15,
+            "runner": 0.2193,
+            "channel": "R"
+          },
+          {
+            "source_ms": 330.0,
+            "r": 0.8282,
+            "lag_ms": 181.15,
+            "runner": 0.1724,
+            "channel": "L"
+          },
+          {
+            "source_ms": 410.0,
+            "r": 0.7929,
+            "lag_ms": 181.15,
+            "runner": 0.197,
+            "channel": "L"
+          }
+        ]
+      },
+      "wrong_source_windows": {
+        "rescue_wait": 0,
+        "rescue_done": 0,
+        "tracking": 0
+      },
+      "off_event_windows": 0,
+      "unique": true
+    }
+  ]
+}

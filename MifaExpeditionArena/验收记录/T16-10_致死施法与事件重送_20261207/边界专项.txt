@@ -1,0 +1,17 @@
+CASE test_combat_event_trace_offline
+PASS SP_003 combat trace: intercepted target, cast life across revive, native death/redelivery, one HP debit and one enemy death
+CASE test_progression_message_chain_offline
+PROGRESSION_TRACE PASS drops=3 credits=3 crossed_levels=2 seat_choices=3 replay_conflict=1 reentrant_submit=1 round_reset=1
+CASE test_settlement_retry_offline
+PASS four-seat loss, P3 head write failed: balances=40/40/0/40, other seats each committed once
+PASS P2 took over after saved P1 left; return blocked until P3 retry, ACK attempts=1/1/2/1
+PASS delayed and duplicate ACKs and settlement replay, camp reload: balances=40/40/40/40 revisions=1/1/1/1
+PASS result-page acknowledgement: late owner success cleared only its timeout, wrong sender/match/attempt, failure, duplicate and success after a real write failure left other receipts intact.
+PASS manual retry superseded attempt 1 immediately; P3 late success during saving and P4 late already_present after the second timeout allowed return without another credit. Three reopened profiles held 120 coins at revision 3.
+CASE test_receipt_archive_offline
+PASS full slot, 19 mixed receipts archived into existing keys: 500 -> 459 keys; 41 keys removed, 53 setter/upload boundaries
+PASS 212 cold recoveries across every write, removal and upload, before/after; exact old results, conflicts, asset head, v1 backup and foreign keys retained
+PASS final leftover of interrupted cleanup below 450 recovered by the next ordinary settlement.
+PASS routine settlement at 415 keys performs zero native reads for foreign keys.
+PASS even one eligible old index can release room for a fresh payout at 500 keys.
+PASS automatic recovery from a full slot, new reward and 12 further expeditions; damaged archive rejected without advancing the durable head.

@@ -1,0 +1,7 @@
+PASS solo: exact eligible pools natural=004/005/014/016, scroll=004/005/014, extra=005/014 after owning 004; no 017 award
+PASS duo: exact natural five, scroll four, extra four minus owned; 017 really awarded by scroll to P1 and by extra chest to P2; ghost retains party eligibility
+PASS 017 really awarded from the natural chest to its owner; leaving after receipt does not revoke ownership
+PASS native leave refreshes a visible 017 offer, keeps two eligible choices and the deadline, rejects old packets; scroll immediately uses the solo pool
+PASS submit racing the disconnect poll rechecks the actual roster and grants nothing
+PASS departure of an already-empty teammate releases the last 017-only claim with no relic and no stuck pause
+PASS 3->2 leaves multiplayer eligibility intact; 2->1 does not disturb an already-legal visible hand

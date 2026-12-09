@@ -1,0 +1,74 @@
+{
+  "verifier_sha256": "51a2b57485281bdd1d46cefa7dc9b766e1cc515d50ad393169526175e0815ebd",
+  "tests": [
+    {
+      "test": "current",
+      "expected": "pass",
+      "outcome": "pass",
+      "cases": 25,
+      "run": "97bd179280884e3d9756f6f6a8a98c74"
+    },
+    {
+      "test": "legacy opt-in 救援专项",
+      "expected": "pass",
+      "outcome": "pass",
+      "cases": 24,
+      "run": "387f4544e30d4ec2b54ce4edb5ddd61f"
+    },
+    {
+      "test": "legacy input with default verifier 救援专项",
+      "expected": "reject",
+      "outcome": "reject",
+      "diagnostic": "Missing or failed rescue cases in recovery"
+    },
+    {
+      "test": "legacy opt-in 救援落点回归",
+      "expected": "pass",
+      "outcome": "pass",
+      "cases": 24,
+      "run": "bf46532b68cf4101aa24e2c793e952b4"
+    },
+    {
+      "test": "legacy input with default verifier 救援落点回归",
+      "expected": "reject",
+      "outcome": "reject",
+      "diagnostic": "Missing or failed rescue cases in recovery"
+    },
+    {
+      "test": "current log with legacy mode",
+      "expected": "reject",
+      "outcome": "reject",
+      "diagnostic": "Missing or failed rescue cases in recovery"
+    },
+    {
+      "test": "missing lifecycle assertion",
+      "expected": "reject",
+      "outcome": "reject",
+      "diagnostic": "Missing or failed rescue cases in recovery"
+    },
+    {
+      "test": "reported live at birth false",
+      "expected": "reject",
+      "outcome": "reject",
+      "diagnostic": "Expected one RESCUE_CASE {'born_live': 'true', 'paused_expired': 'true', 'elapsed': 20, 'pass': 1}, found 0"
+    },
+    {
+      "test": "reported native still alive when paused",
+      "expected": "reject",
+      "outcome": "reject",
+      "diagnostic": "Expected one RESCUE_CASE {'born_live': 'true', 'paused_expired': 'true', 'elapsed': 20, 'pass': 1}, found 0"
+    },
+    {
+      "test": "reported retirement delayed",
+      "expected": "reject",
+      "outcome": "reject",
+      "diagnostic": "Expected one RESCUE_CASE {'born_live': 'true', 'paused_expired': 'true', 'elapsed': 20, 'pass': 1}, found 0"
+    },
+    {
+      "test": "choice duration shorter than the two waits",
+      "expected": "reject",
+      "outcome": "reject",
+      "diagnostic": "Expected the extended choice and rescue effect cleanup at battle tick +20"
+    }
+  ]
+}

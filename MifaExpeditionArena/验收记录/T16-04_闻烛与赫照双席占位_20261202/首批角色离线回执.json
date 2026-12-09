@@ -1,0 +1,51 @@
+{
+  "lua_dll_sha256": "4a377a8c21fb1a697ad34e9f98fb87f9d8b5f0349997ee8083d989cfb78bd711",
+  "runner_sha256": "1bdd3f04100c273daf016d53a311c4a47a6f9428922050b382f577d58bad30bf",
+  "source_manifest_sha256": "5d04dcd4865309ade7cd90dd216a00fd59fb92ed8113b23a95032a9602f3debf",
+  "tests": [
+    {
+      "test": "test_duo_roles_offline",
+      "test_sha256": "ca1386713feee3d54e2efac209e02b3aeb939314e184a7f18638fca53a16af42",
+      "exit_code": 0,
+      "stdout": [
+        "PASS remote ownership, same/different roles, reordered rapid clicks, start while role is in flight, late/duplicate/old packets, timeout retry, departure",
+        "PASS default and expanded pools, independent starter cards and hits, native-wrapper revive preserves role and upgraded build"
+      ],
+      "stderr": []
+    },
+    {
+      "test": "test_expanded_cardinal_offline",
+      "test_sha256": "67214a4321597a1cfa3a348ac22c94c897c2fce322befea291c4687501f4e843",
+      "exit_code": 0,
+      "stdout": [
+        "level_2_damage=142.780 level_2_radius_cm=26.880 level_7_burn_first_hit=207.680 repeat_rays=4 automatic_groups_in_200_ticks=14",
+        "PASS production reward queue and combat with simulated SDK objects: base and expanded pools, seat ownership, rank cap, four slots, attunement, first hit, orb isolation, pause, repeat snapshot, ghost, boss entry, departure, reset, and autocast"
+      ],
+      "stderr": []
+    },
+    {
+      "test": "test_lampfield_offline",
+      "test_sha256": "d7fb3dbb5a00d96f09a8ff8aa8cd71b1cf931ea39ce12b099db65f435be66d2e",
+      "exit_code": 0,
+      "stdout": [
+        "PASS 20 Hz scheduler: no target, 18 pulses over 200 active ticks; 12, 23, 34 ... 100 ... 200; 14 paused callbacks produce no pulses.",
+        "PASS two owners at the same tick: separate area and hit IDs, 51 each on a shared target (1000 to 898).",
+        "PASS first target ends the round during a pulse: later target receives no damage and area/effects are cleared.",
+        "PASS simulated SP_018 two-seat room: 21 cases, four pulses, four scored enemy hits."
+      ],
+      "stderr": []
+    },
+    {
+      "test": "test_piercing_missile_offline",
+      "test_sha256": "c522ce15fd473f2b3c40550a1811b99071243037224a855de1408f5c3434a75f",
+      "exit_code": 0,
+      "stdout": [
+        "PASS normal expansion level 6/7 ownership and four slots; original base pool and level 3/5 cardinal offers.",
+        "PASS straight swept missile: 6 contacts in path-distance/actor-ID order in 2 ticks, once per actor; enemy 140 and ally 14; no homing; full range 900 cm; terrain wins ties.",
+        "PASS separate shots independently applied 140 and 154 HP; level 7 with power rank 1 applied 246.4 and ignited. Four synchronous source/encounter closures stopped the remainder of the segment.",
+        "PASS pause, ghost/rescue, real death, departure, boss entry, settlement, reset and full effect release. Automatic starts in 200 ticks: 46, 91, 137, 182."
+      ],
+      "stderr": []
+    }
+  ]
+}

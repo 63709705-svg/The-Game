@@ -1,0 +1,161 @@
+{
+  "passed": true,
+  "run": "c1060c6c942d44a5b6ddca717a5eb8e5",
+  "session": "1796523204",
+  "peers": {
+    "1": "1796523204-1-1-300000",
+    "2": "1796523204-1-2-300000"
+  },
+  "simulation": [
+    {
+      "case": "hit",
+      "cast": "1",
+      "key": "r1.s1",
+      "tick": 31,
+      "target": "10",
+      "initial_hp": 40,
+      "observed_hp": 30.0,
+      "terminal_tick": 43,
+      "xy": [
+        340.0,
+        0.0
+      ],
+      "effect_id": 134267932,
+      "scale": 0.65,
+      "scheduled_fx_ticks": 24,
+      "observed_retire_ticks": 24,
+      "retired_by_tick": 197,
+      "own_damage": 10.0,
+      "own_hit_sound_requests": 1
+    },
+    {
+      "case": "lost",
+      "cast": "2",
+      "key": "r1.s2",
+      "tick": 71,
+      "target": "11",
+      "initial_hp": 10,
+      "observed_hp": 0.0,
+      "teammate_lethal_key": "r1.s3",
+      "terminal_tick": 77,
+      "xy": [
+        -50.0,
+        0.0
+      ],
+      "effect_id": 102724,
+      "scale": 0.44,
+      "scheduled_fx_ticks": 12,
+      "observed_retire_ticks": 12,
+      "retired_by_tick": 197,
+      "own_damage": 0,
+      "own_hit_sound_requests": 0
+    },
+    {
+      "case": "expired",
+      "cast": "4",
+      "key": "r1.s4",
+      "tick": 109,
+      "target": "12",
+      "initial_hp": 40,
+      "observed_hp": 40.0,
+      "terminal_tick": 169,
+      "xy": [
+        -50.0,
+        0.0
+      ],
+      "effect_id": 102724,
+      "scale": 0.33,
+      "scheduled_fx_ticks": 12,
+      "observed_retire_ticks": 12,
+      "retired_by_tick": 197,
+      "own_damage": 0,
+      "own_hit_sound_requests": 0
+    }
+  ],
+  "owners": [
+    {
+      "seat": 1,
+      "log": "lua_player01_test_account1.log",
+      "views": [
+        {
+          "case": "hit",
+          "density": "full",
+          "hit_volume": 24,
+          "capture_tick": 43,
+          "screenshot": {
+            "file": "build_c1060c6c942d44a5b6ddca717a5eb8e5_p1_orb_hit.png",
+            "width": 1600,
+            "height": 900,
+            "sha256": "c0913c11a4e604a3b462c51292aa0a86f6dd2d8654d4cab17bdeaea59b414846"
+          }
+        },
+        {
+          "case": "lost",
+          "density": "full",
+          "hit_volume": 24,
+          "capture_tick": 77,
+          "screenshot": {
+            "file": "build_c1060c6c942d44a5b6ddca717a5eb8e5_p1_orb_lost.png",
+            "width": 1600,
+            "height": 900,
+            "sha256": "7b1946255ede800897140eaf62e667d807b3e4d8c249554aea5843c90aedf466"
+          }
+        },
+        {
+          "case": "expired",
+          "density": "full",
+          "hit_volume": 24,
+          "capture_tick": 169,
+          "screenshot": {
+            "file": "build_c1060c6c942d44a5b6ddca717a5eb8e5_p1_orb_expired.png",
+            "width": 1600,
+            "height": 900,
+            "sha256": "5973474b644b36b55fb2598fec82a5888159c5dadc60c04da7cf476bee569f12"
+          }
+        }
+      ]
+    },
+    {
+      "seat": 2,
+      "log": "lua_player02_test_account2.log",
+      "views": [
+        {
+          "case": "hit",
+          "density": "low",
+          "hit_volume": 0,
+          "capture_tick": 43,
+          "screenshot": {
+            "file": "build_c1060c6c942d44a5b6ddca717a5eb8e5_p2_orb_hit.png",
+            "width": 1600,
+            "height": 900,
+            "sha256": "7d6426dc5a380aa8898d4d9a1ea81fe38ee19dd9d206214488dacdaf1ac65c4d"
+          }
+        },
+        {
+          "case": "lost",
+          "density": "low",
+          "hit_volume": 0,
+          "capture_tick": 77,
+          "screenshot": {
+            "file": "build_c1060c6c942d44a5b6ddca717a5eb8e5_p2_orb_lost.png",
+            "width": 1600,
+            "height": 900,
+            "sha256": "a743bf5ba665c54961a8e8be519c95153d9f842e1b7380795aa192d7a93f1998"
+          }
+        },
+        {
+          "case": "expired",
+          "density": "low",
+          "hit_volume": 0,
+          "capture_tick": 169,
+          "screenshot": {
+            "file": "build_c1060c6c942d44a5b6ddca717a5eb8e5_p2_orb_expired.png",
+            "width": 1600,
+            "height": 900,
+            "sha256": "15377f5c8c53880b620d7932cb1597d8c468e7a1b50fc82bca0e7066bd85163f"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,297 @@
+{
+  "run": "5e1799fbbe2e48b6bca08c73894e7447",
+  "verified": {
+    "run": "5e1799fbbe2e48b6bca08c73894e7447",
+    "fixture_cases": 32,
+    "audio": {
+      "barrage": {
+        "sound_object_id": 134299890,
+        "source_asset_id": 100026,
+        "native_3d_instances": 6
+      },
+      "tracking": {
+        "sound_object_id": 134299891,
+        "source_asset_id": 100007,
+        "native_3d_instances": 2
+      }
+    },
+    "handoff": {
+      "tick": 9600,
+      "unbroken_seals": 3,
+      "removed_seal_actors": [
+        14,
+        15,
+        16
+      ],
+      "old_enemies": 2,
+      "owed_batches": 1,
+      "awards_before_boss": 1
+    },
+    "barrage_boundary": {
+      "inside": {
+        "key": "r1.v19.2",
+        "axis_distance_cm": 44.0,
+        "radius_cm": 47.0,
+        "along_cm": 365.0,
+        "fire_tick": 9644,
+        "edge_checked_tick": 9655,
+        "damage_at_original_position": 13.0,
+        "terminal_tick": 9655,
+        "terminal_reason": "hit"
+      },
+      "outside": {
+        "key": "r1.v19.5",
+        "axis_distance_cm": 53.0,
+        "radius_cm": 47.0,
+        "along_cm": 365.0,
+        "fire_tick": 9718,
+        "edge_checked_tick": 9733,
+        "damage_at_original_position": 0,
+        "terminal_tick": 9735,
+        "terminal_reason": "hit"
+      }
+    },
+    "pauses": {
+      "warning": {
+        "origin": "fixture",
+        "tick": 9815,
+        "key": "r1.v19.12",
+        "position": [
+          3110.0,
+          1300.0
+        ]
+      },
+      "projectile": {
+        "origin": "attune",
+        "tick": 9851,
+        "key": "r1.v19.12",
+        "position": [
+          3091.0,
+          1300.0
+        ]
+      }
+    },
+    "tracking": {
+      "key": "r1.v19.12",
+      "old_life": 1,
+      "new_life": 2,
+      "end": "target_invalid"
+    },
+    "threshold_skip": {
+      "key": "r2.bossedge.skip_to_three",
+      "tick": 9691,
+      "before": 2600.0,
+      "after": 780.0,
+      "cancelled_pending": [
+        "r2.v14.4",
+        "r2.v14.5",
+        "r2.v14.6"
+      ],
+      "surviving_in_flight": [
+        "r2.v14.1",
+        "r2.v14.3"
+      ]
+    },
+    "ties": [
+      {
+        "key": "r1.bossedge.same_tick_lethal",
+        "tick": 9862,
+        "phase": 2,
+        "previous_hp": 1612.0,
+        "remaining_hazards": 0,
+        "outcome": "win",
+        "reason": "boss_defeated"
+      },
+      {
+        "key": "r2.bossedge.same_tick_lethal",
+        "tick": 9767,
+        "phase": 3,
+        "previous_hp": 719.0,
+        "remaining_hazards": 0,
+        "outcome": "win",
+        "reason": "boss_defeated"
+      }
+    ],
+    "attacks_by_round": [
+      {
+        "warnings": 12,
+        "fired": {
+          "barrage": 11,
+          "tracking": 1
+        },
+        "cancelled": 0,
+        "stage_fans_degrees": {
+          "1": [
+            -24.0,
+            0.0,
+            24.0
+          ],
+          "2": [
+            -38.0,
+            -18.0,
+            0.0,
+            18.0,
+            38.0
+          ]
+        },
+        "warning_ticks": {
+          "barrage": [
+            28
+          ],
+          "tracking": [
+            36
+          ]
+        },
+        "terminal_reasons": {
+          "hit": 3,
+          "target_invalid": 1,
+          "timeout": 8
+        }
+      },
+      {
+        "warnings": 12,
+        "fired": {
+          "barrage": 8,
+          "tracking": 1
+        },
+        "cancelled": 3,
+        "stage_fans_degrees": {
+          "1": [
+            -24.0,
+            0.0,
+            24.0
+          ],
+          "3": [
+            -42.0,
+            -21.0,
+            0.0,
+            21.0,
+            42.0
+          ]
+        },
+        "warning_ticks": {
+          "barrage": [
+            28
+          ],
+          "tracking": [
+            36
+          ]
+        },
+        "terminal_reasons": {
+          "boss_dead": 6,
+          "hit": 1,
+          "timeout": 2
+        }
+      }
+    ]
+  },
+  "shots": {
+    "barrage": {
+      "kind": "barrage",
+      "stage": "1",
+      "round": 1,
+      "probe_tick": 9616,
+      "geom": [
+        {
+          "x": 3110.0,
+          "y": 1300.0,
+          "dx": -0.9135455,
+          "dy": 0.4067366,
+          "span": 1830.0,
+          "radius": 47.0
+        },
+        {
+          "x": 3110.0,
+          "y": 1300.0,
+          "dx": -1.0,
+          "dy": -0.0,
+          "span": 1830.0,
+          "radius": 47.0
+        },
+        {
+          "x": 3110.0,
+          "y": 1300.0,
+          "dx": -0.9135455,
+          "dy": -0.4067366,
+          "span": 1830.0,
+          "radius": 47.0
+        }
+      ],
+      "key": "r1.v19.2",
+      "repeats": {
+        "barrage": {
+          "file": "boss_5e1799fbbe2e48b6bca08c73894e7447_barrage.png",
+          "sha256": "7290bdc5d4bc8e24ac2a58b59acf6b5d7383a4c43526b548685f8af111ec67f9",
+          "size": [
+            1280,
+            695
+          ],
+          "tick": 9616,
+          "core_pixels": {
+            "橙色弹道": 0
+          }
+        }
+      },
+      "file": "boss_5e1799fbbe2e48b6bca08c73894e7447_barrage.png",
+      "sha256": "7290bdc5d4bc8e24ac2a58b59acf6b5d7383a4c43526b548685f8af111ec67f9",
+      "size": [
+        1280,
+        695
+      ],
+      "tick": 9616,
+      "core_pixels": {
+        "橙色弹道": 0
+      }
+    },
+    "tracking": {
+      "kind": "tracking",
+      "stage": "2",
+      "round": 1,
+      "probe_tick": 9815,
+      "geom": [
+        {
+          "x": 3110.0,
+          "y": 1300.0,
+          "dx": -1.0,
+          "dy": -0.0,
+          "span": 171.0,
+          "radius": 51.0
+        }
+      ],
+      "key": "r1.v19.12",
+      "repeats": {
+        "tracking": {
+          "file": "boss_5e1799fbbe2e48b6bca08c73894e7447_tracking.png",
+          "sha256": "d90f6c96d109046b3b10cd4a275aa76af8b4fc3e314a28d0c7507b2692f7e5f1",
+          "size": [
+            1280,
+            695
+          ],
+          "tick": 9815,
+          "core_pixels": {
+            "紫色轮廓": 253,
+            "锁定环": 20,
+            "锁定文字": 81
+          }
+        }
+      },
+      "file": "boss_5e1799fbbe2e48b6bca08c73894e7447_tracking.png",
+      "sha256": "d90f6c96d109046b3b10cd4a275aa76af8b4fc3e314a28d0c7507b2692f7e5f1",
+      "size": [
+        1280,
+        695
+      ],
+      "tick": 9815,
+      "core_pixels": {
+        "紫色轮廓": 253,
+        "锁定环": 20,
+        "锁定文字": 81
+      }
+    }
+  },
+  "sha256": {
+    "lua_player01_test_account1.log": "8e022ad9ab145e467b8f08e64882b53298b24e9cd99f65e9b9c0082529924129",
+    "boss_5e1799fbbe2e48b6bca08c73894e7447_barrage.png": "7290bdc5d4bc8e24ac2a58b59acf6b5d7383a4c43526b548685f8af111ec67f9",
+    "boss_5e1799fbbe2e48b6bca08c73894e7447_tracking.png": "d90f6c96d109046b3b10cd4a275aa76af8b4fc3e314a28d0c7507b2692f7e5f1"
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "room": "d12f68594c18411ab9b80841ee80a5d7",
+  "arguments": [
+    "-PartySoak30",
+    "-CheckNaturalParty",
+    "-Players",
+    "4",
+    "-GameCamera",
+    "-ExpandedSpells",
+    "-IndependentPartyMovement",
+    "-TraceChoiceWait"
+  ],
+  "source_files": [
+    {
+      "path": "Playtest.ps1",
+      "sha256": "21ff1e76a000c23783c2756b8d4f5bc81f335b4e9d643702247d3be6f76d8b57",
+      "bytes": 49060
+    },
+    {
+      "path": "playtest_assets/run_check.py",
+      "sha256": "f37757352b4c690c4a22293e59adccea2562ea7c3d77454d9e85361667c13780",
+      "bytes": 64282
+    },
+    {
+      "path": "playtest_assets/overlap_performance.py",
+      "sha256": "392c395f3c2ab27dc64c6eb4d5f5d0132de10b7d087f713c9e84ce957ef80d36",
+      "bytes": 21382
+    },
+    {
+      "path": "playtest_assets/choice_cpu.py",
+      "sha256": "58ac9b1a73dfc70e816eae0ff4374a6bb3dcc382467f7755ec54ebc4d45d9dd2",
+      "bytes": 6062
+    },
+    {
+      "path": "playtest_assets/frame_dxgi.py",
+      "sha256": "56e33512dd0bc9f7cf46ec7650e6f9cfaa884f563cf37c0bb362101821081600",
+      "bytes": 6969
+    },
+    {
+      "path": "playtest_assets/party_soak_stacks.py",
+      "sha256": "4c445e824383c7d0a4b1287db4106327a827472487dbfaf68ad996ababcb688a",
+      "bytes": 10034
+    },
+    {
+      "path": "playtest_assets/party_soak_vm.py",
+      "sha256": "3fe6d260dbefb50135a5d001a719f222e32aaec87249dfdeee60a8663fccd6fd",
+      "bytes": 10241
+    },
+    {
+      "path": "maps/EntryMap/script/mifa_natural_party_check.lua",
+      "sha256": "00dd8e9a390f8946fab911580d8e448f2d106181ce31ed68005213af7928d65a",
+      "bytes": 12191
+    },
+    {
+      "path": "maps/EntryMap/script/mifa_choice_view.lua",
+      "sha256": "a73a2501b3d1f0b562fe749ee6b59acddab16541d3062e73a5f4f1d4b07c985a",
+      "bytes": 30326
+    },
+    {
+      "path": "maps/EntryMap/script/mifa_growth_view.lua",
+      "sha256": "9694105c233f19e670e05ff382000fb84c8d5167212798ce25cdd442800bab72",
+      "bytes": 16656
+    },
+    {
+      "path": "maps/EntryMap/script/mifa_arena.lua",
+      "sha256": "96912b45d9b66d69145a04beda7b71faebe05696dff094b5160f970abee05f1a",
+      "bytes": 53156
+    },
+    {
+      "path": "maps/EntryMap/script/mifa_expedition_check.lua",
+      "sha256": "92c1ecce005e240f5c1da68619e795ec13b0950378b2266df5dda0ce1cad7cb6",
+      "bytes": 13053
+    },
+    {
+      "path": "playtest_assets/party_soak_performance.py",
+      "sha256": "77cbe711d8d921e29f1739399b1fcf4c4c25e03b718066fd4c3492cd8aa2ba85",
+      "bytes": 7473
+    },
+    {
+      "path": "playtest_assets/party_soak_regions.py",
+      "sha256": "9fa539e6c6219322faab182127f21f3a78b05d52bffd67c2899953826acd3e5d",
+      "bytes": 5649
+    }
+  ],
+  "change": "两类三卡标题和三个固定选择标签收窄透明画布。营地附加只读 Lua 堆和 Windows 私有区域采样。"
+}

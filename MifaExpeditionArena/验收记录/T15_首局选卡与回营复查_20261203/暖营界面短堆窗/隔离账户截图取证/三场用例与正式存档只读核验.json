@@ -1,0 +1,90 @@
+{
+  "formal_measurement_before_or_during": {
+    "sha256": "fe8f3a2f47353f844b7b52447e8eaa7fa1830040383bb6daf4a3823463f6402e",
+    "last_write_ns": 1796294712092469800
+  },
+  "formal_after": {
+    "sha256": "fe8f3a2f47353f844b7b52447e8eaa7fa1830040383bb6daf4a3823463f6402e",
+    "last_write_ns": 1796294712092469800
+  },
+  "formal_bytes": 145414,
+  "formal_slot2": {
+    "test_account1": 500,
+    "test_account2": 90,
+    "test_account3": 90,
+    "test_account4": 90
+  },
+  "independent_archive": {
+    "sha256": "bab7f9b1a274ddbc306ac5c5ed844a6b77208da3e0f146d0f4a2ca233a413c49",
+    "bytes": 9218,
+    "slot2": {
+      "test_account1": 43,
+      "test_account2": 0,
+      "test_account3": 0,
+      "test_account4": 0
+    }
+  },
+  "independent_profile_readback": {
+    "普通购买": {
+      "实机编号": "07569ebf75104a2483f9c593a81652fa",
+      "原生槽": 2,
+      "原生座位": 1,
+      "当前头分片数": 5,
+      "当前头字节数": 474,
+      "头内容校验": "59e75b76",
+      "历史回执分片数": 3,
+      "初始余额": 0,
+      "基础奖励": 100,
+      "封像奖励": 60,
+      "研习扣款": 100,
+      "当前余额": 60,
+      "锋研等级": 1,
+      "珠猎已解锁": true,
+      "版本": 2,
+      "提交笔数": 2,
+      "已验证v1原始备份": false
+    },
+    "旧档边界": {
+      "实机编号": "8f95cb64b1094471983d56e49ea16431",
+      "原生槽": 2,
+      "原生座位": 1,
+      "当前头分片数": 5,
+      "当前头字节数": 522,
+      "头内容校验": "a37b1a76",
+      "历史回执分片数": 2,
+      "初始余额": 350,
+      "基础奖励": 40,
+      "封像奖励": 0,
+      "研习扣款": 300,
+      "当前余额": 90,
+      "锋研等级": 5,
+      "珠猎已解锁": false,
+      "版本": 2,
+      "提交笔数": 2,
+      "已验证v1原始备份": true
+    }
+  },
+  "tests": {
+    "普通购买": {
+      "room": "07569ebf75104a2483f9c593a81652fa",
+      "native_cases": 24,
+      "native_shots": 13,
+      "requests": 13,
+      "archived_log_and_all_png_sha256_match": true
+    },
+    "新进程读档": {
+      "room": "8ba03cdd96da42f5aca9c892c4bfc1f2",
+      "native_cases": 7,
+      "native_shots": 4,
+      "requests": 4,
+      "archived_log_and_all_png_sha256_match": true
+    },
+    "旧档边界": {
+      "room": "8f95cb64b1094471983d56e49ea16431",
+      "native_cases": 17,
+      "native_shots": 7,
+      "requests": 7,
+      "archived_log_and_all_png_sha256_match": true
+    }
+  }
+}

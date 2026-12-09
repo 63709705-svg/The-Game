@@ -1,0 +1,533 @@
+{
+  "口径": "NVIDIA 驱动上报整卡忙碌比例。每 250ms 请求一次，驱动有自己的滑动取样窗口。仅统计四席均已进入且均尚未结束的墙钟测窗。整卡占用不区分各进程，不能据此给某次卡顿分配原因。",
+  "runs": [
+    {
+      "run": "f48d6c3f32f1463e8577a3b41731c00b",
+      "clock_drift_ms": -0.097,
+      "phases": {
+        "horde": {
+          "four_seat_common_window_s": 13.232,
+          "gpu_samples": 28,
+          "first_to_last_gpu_sample_s": 7.35,
+          "max_sample_spacing_s": 0.322,
+          "gpu_median_pct": 92.0,
+          "samples_at_least_90_pct": 19,
+          "samples_at_least_99_pct": 0
+        },
+        "rescue": {
+          "four_seat_common_window_s": 5.759,
+          "gpu_samples": 22,
+          "first_to_last_gpu_sample_s": 5.591,
+          "max_sample_spacing_s": 0.295,
+          "gpu_median_pct": 93.5,
+          "samples_at_least_90_pct": 18,
+          "samples_at_least_99_pct": 0
+        },
+        "boss": {
+          "four_seat_common_window_s": 29.415,
+          "gpu_samples": 112,
+          "first_to_last_gpu_sample_s": 29.027,
+          "max_sample_spacing_s": 0.351,
+          "gpu_median_pct": 89.0,
+          "samples_at_least_90_pct": 33,
+          "samples_at_least_99_pct": 0
+        }
+      }
+    },
+    {
+      "run": "ad4628678f674055ba5020974743c439",
+      "clock_drift_ms": -0.155,
+      "phases": {
+        "horde": {
+          "four_seat_common_window_s": 10.947,
+          "gpu_samples": 42,
+          "first_to_last_gpu_sample_s": 10.734,
+          "max_sample_spacing_s": 0.287,
+          "gpu_median_pct": 83.0,
+          "samples_at_least_90_pct": 12,
+          "samples_at_least_99_pct": 0
+        },
+        "rescue": {
+          "four_seat_common_window_s": 5.772,
+          "gpu_samples": 22,
+          "first_to_last_gpu_sample_s": 5.474,
+          "max_sample_spacing_s": 0.273,
+          "gpu_median_pct": 93.0,
+          "samples_at_least_90_pct": 17,
+          "samples_at_least_99_pct": 0
+        },
+        "boss": {
+          "four_seat_common_window_s": 29.177,
+          "gpu_samples": 112,
+          "first_to_last_gpu_sample_s": 28.914,
+          "max_sample_spacing_s": 0.277,
+          "gpu_median_pct": 87.0,
+          "samples_at_least_90_pct": 4,
+          "samples_at_least_99_pct": 0
+        }
+      }
+    },
+    {
+      "run": "3b9688647d4149a2980807b2a8ab095a",
+      "clock_drift_ms": 0.283,
+      "phases": {
+        "horde": {
+          "four_seat_common_window_s": 10.974,
+          "gpu_samples": 42,
+          "first_to_last_gpu_sample_s": 10.818,
+          "max_sample_spacing_s": 0.304,
+          "gpu_median_pct": 83.5,
+          "samples_at_least_90_pct": 0,
+          "samples_at_least_99_pct": 0
+        },
+        "rescue": {
+          "four_seat_common_window_s": 5.712,
+          "gpu_samples": 21,
+          "first_to_last_gpu_sample_s": 5.419,
+          "max_sample_spacing_s": 0.336,
+          "gpu_median_pct": 73,
+          "samples_at_least_90_pct": 0,
+          "samples_at_least_99_pct": 0
+        },
+        "boss": {
+          "four_seat_common_window_s": 29.188,
+          "gpu_samples": 112,
+          "first_to_last_gpu_sample_s": 28.925,
+          "max_sample_spacing_s": 0.291,
+          "gpu_median_pct": 82.0,
+          "samples_at_least_90_pct": 3,
+          "samples_at_least_99_pct": 0
+        }
+      }
+    },
+    {
+      "run": "1673a8769ca74d5ca153074a9c9e7105",
+      "clock_drift_ms": 0.27,
+      "phases": {
+        "horde": {
+          "four_seat_common_window_s": 11.001,
+          "gpu_samples": 41,
+          "first_to_last_gpu_sample_s": 10.597,
+          "max_sample_spacing_s": 0.295,
+          "gpu_median_pct": 61,
+          "samples_at_least_90_pct": 15,
+          "samples_at_least_99_pct": 0
+        },
+        "rescue": {
+          "four_seat_common_window_s": 5.718,
+          "gpu_samples": 21,
+          "first_to_last_gpu_sample_s": 5.264,
+          "max_sample_spacing_s": 0.278,
+          "gpu_median_pct": 90,
+          "samples_at_least_90_pct": 12,
+          "samples_at_least_99_pct": 0
+        },
+        "boss": {
+          "four_seat_common_window_s": 29.179,
+          "gpu_samples": 111,
+          "first_to_last_gpu_sample_s": 28.918,
+          "max_sample_spacing_s": 0.49,
+          "gpu_median_pct": 87,
+          "samples_at_least_90_pct": 6,
+          "samples_at_least_99_pct": 0
+        }
+      }
+    },
+    {
+      "run": "7dbe3bec724a4a01914b07b1f32a5b9c",
+      "clock_drift_ms": -0.205,
+      "phases": {
+        "horde": {
+          "four_seat_common_window_s": 10.979,
+          "gpu_samples": 42,
+          "first_to_last_gpu_sample_s": 10.814,
+          "max_sample_spacing_s": 0.287,
+          "gpu_median_pct": 81.5,
+          "samples_at_least_90_pct": 4,
+          "samples_at_least_99_pct": 0
+        },
+        "rescue": {
+          "four_seat_common_window_s": 5.716,
+          "gpu_samples": 21,
+          "first_to_last_gpu_sample_s": 5.236,
+          "max_sample_spacing_s": 0.276,
+          "gpu_median_pct": 85,
+          "samples_at_least_90_pct": 5,
+          "samples_at_least_99_pct": 0
+        },
+        "boss": {
+          "four_seat_common_window_s": 29.184,
+          "gpu_samples": 112,
+          "first_to_last_gpu_sample_s": 28.934,
+          "max_sample_spacing_s": 0.277,
+          "gpu_median_pct": 81.0,
+          "samples_at_least_90_pct": 4,
+          "samples_at_least_99_pct": 0
+        }
+      }
+    },
+    {
+      "run": "a62667bccda34422bd9e51f6fd15c160",
+      "clock_drift_ms": 8.995,
+      "phases": {
+        "horde": {
+          "four_seat_common_window_s": 10.974,
+          "gpu_samples": 42,
+          "first_to_last_gpu_sample_s": 10.732,
+          "max_sample_spacing_s": 0.275,
+          "gpu_median_pct": 90.0,
+          "samples_at_least_90_pct": 27,
+          "samples_at_least_99_pct": 0
+        },
+        "rescue": {
+          "four_seat_common_window_s": 5.729,
+          "gpu_samples": 21,
+          "first_to_last_gpu_sample_s": 5.274,
+          "max_sample_spacing_s": 0.284,
+          "gpu_median_pct": 76,
+          "samples_at_least_90_pct": 0,
+          "samples_at_least_99_pct": 0
+        },
+        "boss": {
+          "four_seat_common_window_s": 29.182,
+          "gpu_samples": 112,
+          "first_to_last_gpu_sample_s": 28.967,
+          "max_sample_spacing_s": 0.293,
+          "gpu_median_pct": 87.0,
+          "samples_at_least_90_pct": 2,
+          "samples_at_least_99_pct": 0
+        }
+      }
+    },
+    {
+      "run": "628598b4a2f24a4b82fb431c81e3208e",
+      "clock_drift_ms": 6.974,
+      "phases": {
+        "horde": {
+          "four_seat_common_window_s": 10.961,
+          "gpu_samples": 41,
+          "first_to_last_gpu_sample_s": 10.623,
+          "max_sample_spacing_s": 0.337,
+          "gpu_median_pct": 79,
+          "samples_at_least_90_pct": 12,
+          "samples_at_least_99_pct": 0
+        },
+        "rescue": {
+          "four_seat_common_window_s": 5.734,
+          "gpu_samples": 22,
+          "first_to_last_gpu_sample_s": 5.594,
+          "max_sample_spacing_s": 0.304,
+          "gpu_median_pct": 77.0,
+          "samples_at_least_90_pct": 3,
+          "samples_at_least_99_pct": 0
+        },
+        "boss": {
+          "four_seat_common_window_s": 29.183,
+          "gpu_samples": 111,
+          "first_to_last_gpu_sample_s": 28.721,
+          "max_sample_spacing_s": 0.277,
+          "gpu_median_pct": 86,
+          "samples_at_least_90_pct": 0,
+          "samples_at_least_99_pct": 0
+        }
+      }
+    },
+    {
+      "run": "0af0ebf7f88c4cb99a18b740356d6c67",
+      "clock_drift_ms": -0.016,
+      "phases": {
+        "horde": {
+          "four_seat_common_window_s": 10.978,
+          "gpu_samples": 41,
+          "first_to_last_gpu_sample_s": 10.735,
+          "max_sample_spacing_s": 0.309,
+          "gpu_median_pct": 57,
+          "samples_at_least_90_pct": 6,
+          "samples_at_least_99_pct": 0
+        },
+        "rescue": {
+          "four_seat_common_window_s": 5.725,
+          "gpu_samples": 22,
+          "first_to_last_gpu_sample_s": 5.555,
+          "max_sample_spacing_s": 0.277,
+          "gpu_median_pct": 92.0,
+          "samples_at_least_90_pct": 14,
+          "samples_at_least_99_pct": 0
+        },
+        "boss": {
+          "four_seat_common_window_s": 29.178,
+          "gpu_samples": 112,
+          "first_to_last_gpu_sample_s": 28.907,
+          "max_sample_spacing_s": 0.292,
+          "gpu_median_pct": 87.0,
+          "samples_at_least_90_pct": 4,
+          "samples_at_least_99_pct": 0
+        }
+      }
+    },
+    {
+      "run": "c1c03cf5fb234a25abc5e2fd4c384ca4",
+      "clock_drift_ms": 4.9,
+      "phases": {
+        "horde": {
+          "four_seat_common_window_s": 11.011,
+          "gpu_samples": 41,
+          "first_to_last_gpu_sample_s": 10.699,
+          "max_sample_spacing_s": 0.348,
+          "gpu_median_pct": 87,
+          "samples_at_least_90_pct": 8,
+          "samples_at_least_99_pct": 0
+        },
+        "rescue": {
+          "four_seat_common_window_s": 5.612,
+          "gpu_samples": 21,
+          "first_to_last_gpu_sample_s": 5.264,
+          "max_sample_spacing_s": 0.277,
+          "gpu_median_pct": 82,
+          "samples_at_least_90_pct": 5,
+          "samples_at_least_99_pct": 0
+        },
+        "boss": {
+          "four_seat_common_window_s": 29.183,
+          "gpu_samples": 112,
+          "first_to_last_gpu_sample_s": 28.933,
+          "max_sample_spacing_s": 0.276,
+          "gpu_median_pct": 86.0,
+          "samples_at_least_90_pct": 2,
+          "samples_at_least_99_pct": 0
+        }
+      }
+    },
+    {
+      "run": "f1e94e9630c240fda06f41898f2c9d91",
+      "clock_drift_ms": 4.273,
+      "phases": {
+        "horde": {
+          "four_seat_common_window_s": 10.986,
+          "gpu_samples": 41,
+          "first_to_last_gpu_sample_s": 10.616,
+          "max_sample_spacing_s": 0.308,
+          "gpu_median_pct": 67,
+          "samples_at_least_90_pct": 1,
+          "samples_at_least_99_pct": 0
+        },
+        "rescue": {
+          "four_seat_common_window_s": 5.754,
+          "gpu_samples": 21,
+          "first_to_last_gpu_sample_s": 5.387,
+          "max_sample_spacing_s": 0.302,
+          "gpu_median_pct": 89,
+          "samples_at_least_90_pct": 8,
+          "samples_at_least_99_pct": 0
+        },
+        "boss": {
+          "four_seat_common_window_s": 29.185,
+          "gpu_samples": 112,
+          "first_to_last_gpu_sample_s": 28.996,
+          "max_sample_spacing_s": 0.293,
+          "gpu_median_pct": 87.0,
+          "samples_at_least_90_pct": 0,
+          "samples_at_least_99_pct": 0
+        }
+      }
+    },
+    {
+      "run": "34a108d02a194037a679fb36c6e82a20",
+      "clock_drift_ms": 0.112,
+      "phases": {
+        "horde": {
+          "four_seat_common_window_s": 11.001,
+          "gpu_samples": 41,
+          "first_to_last_gpu_sample_s": 10.782,
+          "max_sample_spacing_s": 0.348,
+          "gpu_median_pct": 74,
+          "samples_at_least_90_pct": 4,
+          "samples_at_least_99_pct": 0
+        },
+        "rescue": {
+          "four_seat_common_window_s": 5.718,
+          "gpu_samples": 22,
+          "first_to_last_gpu_sample_s": 5.611,
+          "max_sample_spacing_s": 0.303,
+          "gpu_median_pct": 87.5,
+          "samples_at_least_90_pct": 6,
+          "samples_at_least_99_pct": 0
+        },
+        "boss": {
+          "four_seat_common_window_s": 29.192,
+          "gpu_samples": 112,
+          "first_to_last_gpu_sample_s": 28.991,
+          "max_sample_spacing_s": 0.307,
+          "gpu_median_pct": 87.0,
+          "samples_at_least_90_pct": 5,
+          "samples_at_least_99_pct": 0
+        }
+      }
+    },
+    {
+      "run": "45f770bab1e64f1fbb329e85f7b71db1",
+      "clock_drift_ms": 5.841,
+      "phases": {
+        "horde": {
+          "four_seat_common_window_s": 10.946,
+          "gpu_samples": 42,
+          "first_to_last_gpu_sample_s": 10.901,
+          "max_sample_spacing_s": 0.292,
+          "gpu_median_pct": 82.0,
+          "samples_at_least_90_pct": 8,
+          "samples_at_least_99_pct": 0
+        },
+        "rescue": {
+          "four_seat_common_window_s": 5.765,
+          "gpu_samples": 22,
+          "first_to_last_gpu_sample_s": 5.496,
+          "max_sample_spacing_s": 0.291,
+          "gpu_median_pct": 90.0,
+          "samples_at_least_90_pct": 13,
+          "samples_at_least_99_pct": 0
+        },
+        "boss": {
+          "four_seat_common_window_s": 29.168,
+          "gpu_samples": 111,
+          "first_to_last_gpu_sample_s": 28.749,
+          "max_sample_spacing_s": 0.29,
+          "gpu_median_pct": 87,
+          "samples_at_least_90_pct": 0,
+          "samples_at_least_99_pct": 0
+        }
+      }
+    },
+    {
+      "run": "6b06e357148c452787403bc54ea601d0",
+      "clock_drift_ms": 1.244,
+      "phases": {
+        "horde": {
+          "four_seat_common_window_s": 10.994,
+          "gpu_samples": 41,
+          "first_to_last_gpu_sample_s": 10.699,
+          "max_sample_spacing_s": 0.298,
+          "gpu_median_pct": 74,
+          "samples_at_least_90_pct": 7,
+          "samples_at_least_99_pct": 0
+        },
+        "rescue": {
+          "four_seat_common_window_s": 5.718,
+          "gpu_samples": 21,
+          "first_to_last_gpu_sample_s": 5.361,
+          "max_sample_spacing_s": 0.305,
+          "gpu_median_pct": 88,
+          "samples_at_least_90_pct": 8,
+          "samples_at_least_99_pct": 0
+        },
+        "boss": {
+          "four_seat_common_window_s": 30.782,
+          "gpu_samples": 118,
+          "first_to_last_gpu_sample_s": 30.538,
+          "max_sample_spacing_s": 0.29,
+          "gpu_median_pct": 87.0,
+          "samples_at_least_90_pct": 2,
+          "samples_at_least_99_pct": 0
+        }
+      }
+    },
+    {
+      "run": "c78a68e5ece74ab994f0b6363461952c",
+      "clock_drift_ms": -0.088,
+      "phases": {
+        "horde": {
+          "four_seat_common_window_s": 10.978,
+          "gpu_samples": 42,
+          "first_to_last_gpu_sample_s": 10.896,
+          "max_sample_spacing_s": 0.307,
+          "gpu_median_pct": 61.0,
+          "samples_at_least_90_pct": 8,
+          "samples_at_least_99_pct": 0
+        },
+        "rescue": {
+          "four_seat_common_window_s": 5.736,
+          "gpu_samples": 22,
+          "first_to_last_gpu_sample_s": 5.611,
+          "max_sample_spacing_s": 0.32,
+          "gpu_median_pct": 89.0,
+          "samples_at_least_90_pct": 7,
+          "samples_at_least_99_pct": 0
+        },
+        "boss": {
+          "four_seat_common_window_s": 29.212,
+          "gpu_samples": 112,
+          "first_to_last_gpu_sample_s": 28.93,
+          "max_sample_spacing_s": 0.277,
+          "gpu_median_pct": 87.0,
+          "samples_at_least_90_pct": 2,
+          "samples_at_least_99_pct": 0
+        }
+      }
+    },
+    {
+      "run": "3f01bd079bfb4ddcbc0412956a1d983a",
+      "clock_drift_ms": -0.289,
+      "phases": {
+        "horde": {
+          "four_seat_common_window_s": 10.97,
+          "gpu_samples": 41,
+          "first_to_last_gpu_sample_s": 10.63,
+          "max_sample_spacing_s": 0.337,
+          "gpu_median_pct": 88,
+          "samples_at_least_90_pct": 13,
+          "samples_at_least_99_pct": 0
+        },
+        "rescue": {
+          "four_seat_common_window_s": 5.754,
+          "gpu_samples": 22,
+          "first_to_last_gpu_sample_s": 5.495,
+          "max_sample_spacing_s": 0.271,
+          "gpu_median_pct": 87.0,
+          "samples_at_least_90_pct": 7,
+          "samples_at_least_99_pct": 0
+        },
+        "boss": {
+          "four_seat_common_window_s": 29.186,
+          "gpu_samples": 111,
+          "first_to_last_gpu_sample_s": 28.909,
+          "max_sample_spacing_s": 0.427,
+          "gpu_median_pct": 87,
+          "samples_at_least_90_pct": 3,
+          "samples_at_least_99_pct": 0
+        }
+      }
+    },
+    {
+      "run": "0dc82f0734a845a99902e914d9a4674c",
+      "clock_drift_ms": 3.554,
+      "phases": {
+        "horde": {
+          "four_seat_common_window_s": 10.991,
+          "gpu_samples": 42,
+          "first_to_last_gpu_sample_s": 10.797,
+          "max_sample_spacing_s": 0.276,
+          "gpu_median_pct": 84.5,
+          "samples_at_least_90_pct": 14,
+          "samples_at_least_99_pct": 0
+        },
+        "rescue": {
+          "four_seat_common_window_s": 5.724,
+          "gpu_samples": 22,
+          "first_to_last_gpu_sample_s": 5.554,
+          "max_sample_spacing_s": 0.3,
+          "gpu_median_pct": 93.0,
+          "samples_at_least_90_pct": 19,
+          "samples_at_least_99_pct": 0
+        },
+        "boss": {
+          "four_seat_common_window_s": 29.173,
+          "gpu_samples": 111,
+          "first_to_last_gpu_sample_s": 28.665,
+          "max_sample_spacing_s": 0.275,
+          "gpu_median_pct": 87,
+          "samples_at_least_90_pct": 6,
+          "samples_at_least_99_pct": 0
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "engine": "Y3 lua54.dll",
+  "engine_sha256": "4a377a8c21fb1a697ad34e9f98fb87f9d8b5f0349997ee8083d989cfb78bd711",
+  "passes": [
+    "PASS full 485 cm outward/return legs, closed sweep boundary, per-leg deduplication, 10% allied hit, objective and forged-receipt rejection.",
+    "PASS returning flight follows the moving native owner on every tick, reaching a point away from launch and striking distinct legs.",
+    "PASS a moving target crossing between ticks is hit; pause keeps age and damage frozen and discards movement during the pause.",
+    "PASS target at exact range, loss after launch, coincident launch/facing fallback and independent concurrent cast snapshots.",
+    "PASS native caster death, departure, ghost, boss entry, settlement and restart interrupt even a reentrant damage sweep.",
+    "PASS 0.53/s automatic scheduling over 200 combat ticks, complete-edition ownership and demo exclusion."
+  ],
+  "source_sha256": {
+    "maps/EntryMap/script/mifa_returnblade.lua": "690890d2d7144f3b6a538120cacfa18fad09edf8819a08cf11e2126c4974da23",
+    "maps/EntryMap/script/mifa_returnblade_view.lua": "04bc8fb68633b774a7cf9a133106716c6ea6eb0273ce6e2745e0f9caee945a1e",
+    "maps/EntryMap/script/mifa_returnblade_check.lua": "a5b9b80cc52e17f9f69e1a67ca5622012d897b0a2209f95e72619e8b09d80071",
+    "playtest_assets/test_returnblade_edges_offline.lua": "c3444a9c3c4d6597b4b83479f49d5941bfdc49c01531769fdcc8f93157abf190",
+    "playtest_assets/verify_returnblade.py": "98df4af3a2adc6b961833434572ae73f7bcd9a41a70e409d200cf06ee284b166"
+  }
+}

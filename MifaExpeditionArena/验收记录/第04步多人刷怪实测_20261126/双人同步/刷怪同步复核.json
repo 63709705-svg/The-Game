@@ -1,0 +1,95 @@
+{
+  "run": "cf043de7ffe5428b94cfcc10f3d4f0bc",
+  "players": 2,
+  "seats": {
+    "1": {
+      "source": "lua_player01_核桃爱好者.log",
+      "lifecycle_sha256": "5550277c03a59e4f8cc150bb77aa052a2121dffe45b0a54dab4f095b45fca8ad",
+      "file_sha256": "b6a919b7db105563eefd3fc19363b903f155845d89b3b368074c283154a4afc7"
+    },
+    "2": {
+      "source": "lua_player02_test_account2.log",
+      "lifecycle_sha256": "5550277c03a59e4f8cc150bb77aa052a2121dffe45b0a54dab4f095b45fca8ad",
+      "file_sha256": "5ed6f56639943973b181608accbf36751407169025a400c705dcb55753dcbcb8"
+    }
+  },
+  "stages": {
+    "20": {
+      "births_by_kind": {
+        "EN_005": 6,
+        "EN_001": 34
+      },
+      "deaths_in_window_by_kind": {
+        "EN_001": 20
+      },
+      "control_ticks": 600,
+      "sample_windows": 30,
+      "min_before_refill": 18,
+      "after_refill": 20,
+      "melee_at_samples": [
+        14,
+        14
+      ],
+      "ranged_at_samples": [
+        6,
+        6
+      ],
+      "spitter_fires": 54,
+      "damage_events": 377,
+      "melee_attacks": 260,
+      "casts": 60
+    },
+    "50": {
+      "births_by_kind": {
+        "EN_005": 10,
+        "EN_001": 41
+      },
+      "deaths_in_window_by_kind": {
+        "EN_001": 21
+      },
+      "control_ticks": 600,
+      "sample_windows": 30,
+      "min_before_refill": 48,
+      "after_refill": 50,
+      "melee_at_samples": [
+        34,
+        34
+      ],
+      "ranged_at_samples": [
+        16,
+        16
+      ],
+      "spitter_fires": 144,
+      "damage_events": 841,
+      "melee_attacks": 629,
+      "casts": 60
+    },
+    "100": {
+      "births_by_kind": {
+        "EN_005": 17,
+        "EN_001": 53
+      },
+      "deaths_in_window_by_kind": {
+        "EN_001": 20
+      },
+      "control_ticks": 600,
+      "sample_windows": 30,
+      "min_before_refill": 98,
+      "after_refill": 100,
+      "melee_at_samples": [
+        67,
+        67
+      ],
+      "ranged_at_samples": [
+        33,
+        33
+      ],
+      "spitter_fires": 303,
+      "damage_events": 1099,
+      "melee_attacks": 722,
+      "casts": 60
+    }
+  },
+  "lifecycle_events": 222,
+  "matched_all_seats": true
+}

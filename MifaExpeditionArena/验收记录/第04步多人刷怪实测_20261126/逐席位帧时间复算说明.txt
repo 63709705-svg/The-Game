@@ -1,0 +1,24 @@
+第 04 步多人刷怪 ｜ 逐席位帧时间复算
+
+在 Windows PowerShell 中进入工程目录。以下操作只读取已归档的测量数据，将复算结果写入当前用户的临时目录。
+
+Set-Location -LiteralPath 'E:\Y3\MifaExpeditionArena'
+$base = '验收记录\第04步多人刷怪实测_20261126'
+python playtest_assets/multiplayer_present.py replay "$base\双人帧时间_复测" "$env:TEMP\秘法远征_双人帧时间复算.json"
+python playtest_assets/multiplayer_present.py replay "$base\四人帧时间_首轮" "$env:TEMP\秘法远征_四人帧时间复算.json"
+
+逐席位逐档帧时间.json 中保存游戏进程的实际 Present 调用间隔，单位为毫秒。每档使用该席位本机日志中的 MOBLOAD_BEGIN、MOBLOAD_FINISH。原生 counter_ns 除以十亿得到 QPC 秒，与 FrameView 管道的 QpcTime 除以 frame_capture.json 中的 frequency_hz 对齐。在每档内，选择该客户端 Present 次数最多的交换链，同时保留该进程所有交换链的事件数。
+
+present.csv 保留 FrameView 原始字段。采集器按进程号、交换链和 QPC 去除重复事件。seat_processes.json 记录 Windows Restart Manager 查到的每份 lua_playerXX 日志文件持有者及进程启动时间。实际计入帧统计的 PID 以此文件为准。window_state.csv 每约 0.8 秒记录客户端尺寸、前台和最小化状态。native_markers.csv 保存每席三档各自的原生开始、结束标记、游戏拍号及纳秒时间。
+
+只统计起点和终点均在档内的完整 Present 间隔。覆盖率为间隔总时长除以该档原生起止时间，边界两端短于一个间隔的尾数会使覆盖率略小于 100%。另逐帧比较相邻 QPC 差和 SDK 报告间隔，差值超过 0.1 毫秒时记一处内部采集缺口。均值帧率按样本数除以有效时长计算。P50、P95、P99 对帧间隔作线性插值。输出同时列出最慢帧以及超过 33.333、50、100 毫秒的帧数。
+
+重新实测时，在启动游戏前运行 playtest_assets/collect_present.py --output <新的采集目录>。出现本次运行的 lua_playerXX 日志后，另启一个 PowerShell 窗口运行以下命令，将 <人数> 替换为 2 或 4。
+
+python playtest_assets/multiplayer_present.py observe "maps/EntryMap/script/.log/<本次运行编号>" "<新的采集目录>" --players <人数>
+
+测试结束后在采集目录创建空文件 stop_present，待采集器退出，运行以下命令由本次原始游戏日志提取每席三档边界并生成统计。新测量需已安装 NVIDIA FrameView SDK 的公共示例程序。离线复算只需工程脚本、归档 CSV/JSON 和 Windows Python 标准库。
+
+python playtest_assets/multiplayer_present.py analyze "maps/EntryMap/script/.log/<本次运行编号>" "<新的采集目录>"
+
+双人首轮 cb80d79aad384cfea3aad461f07e2cf9 在两个席位的 100 只档结束标记写出前退出，原始数据保存在「双人帧时间_首轮」。双人正式结果使用单独复测的 cf043de7ffe5428b94cfcc10f3d4f0bc。

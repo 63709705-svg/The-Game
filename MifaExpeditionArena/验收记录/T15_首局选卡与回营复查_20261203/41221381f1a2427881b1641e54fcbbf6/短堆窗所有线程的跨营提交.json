@@ -1,0 +1,269 @@
+{
+  "room": "41221381f1a2427881b1641e54fcbbf6",
+  "engine_sha256": "e0ea7374ebf15da0c45bf7572b66b8b60f9c988035ed1a065a2e22b0f920d6ed",
+  "PID": 330724,
+  "heap_header": {
+    "qpc_frequency_hz": 10000000,
+    "clock_type": 1,
+    "header_events_lost": 0,
+    "header_buffers_lost": 0,
+    "consumer_events_lost": 0
+  },
+  "trace_qpc": [
+    1049097683285,
+    1049142709058
+  ],
+  "strict_rows": [
+    {
+      "commit_qpc": 1049104713656,
+      "tid": 327372,
+      "flags": 4096,
+      "extent_B": 81920,
+      "after_prepare_ms": 43.8081,
+      "strict_next_camp_B": 81920,
+      "pages": [
+        {
+          "reservation_tag": "4374387b8950720c177102d64e28ddc8",
+          "capacity_B": 33554432,
+          "pages": [
+            [
+              896,
+              20
+            ]
+          ],
+          "bytes": 81920,
+          "following_checkpoint": "same_position_without_observed_reversal"
+        }
+      ],
+      "exact_heap_expand_matches": 0
+    },
+    {
+      "commit_qpc": 1049104895130,
+      "tid": 327372,
+      "flags": 4096,
+      "extent_B": 131072,
+      "after_prepare_ms": 61.9555,
+      "strict_next_camp_B": 131072,
+      "pages": [
+        {
+          "reservation_tag": "f2179d12b79d6ee50b64df74a04c5e30",
+          "capacity_B": 33554432,
+          "pages": [
+            [
+              512,
+              32
+            ]
+          ],
+          "bytes": 131072,
+          "following_checkpoint": "same_position_without_observed_reversal"
+        }
+      ],
+      "exact_heap_expand_matches": 0
+    },
+    {
+      "commit_qpc": 1049107036757,
+      "tid": 329228,
+      "flags": 4096,
+      "extent_B": 401408,
+      "after_prepare_ms": 276.1182,
+      "strict_next_camp_B": 188416,
+      "pages": [
+        {
+          "reservation_tag": "3f76d526dac2c49e0a618c4e32381ae1",
+          "capacity_B": 33554432,
+          "pages": [
+            [
+              4160,
+              46
+            ]
+          ],
+          "bytes": 188416,
+          "following_checkpoint": "same_position_without_observed_reversal"
+        }
+      ],
+      "exact_heap_expand_matches": 0
+    },
+    {
+      "commit_qpc": 1049107038314,
+      "tid": 328332,
+      "flags": 4096,
+      "extent_B": 393216,
+      "after_prepare_ms": 276.2739,
+      "strict_next_camp_B": 393216,
+      "pages": [
+        {
+          "reservation_tag": "f2179d12b79d6ee50b64df74a04c5e30",
+          "capacity_B": 33554432,
+          "pages": [
+            [
+              912,
+              96
+            ]
+          ],
+          "bytes": 393216,
+          "following_checkpoint": "same_position_without_observed_reversal"
+        }
+      ],
+      "exact_heap_expand_matches": 0
+    }
+  ],
+  "total_strict_B": 794624,
+  "repeatable_allocation_groups": [
+    {
+      "tid": 330736,
+      "first_request_qpc": 1049102359790,
+      "first_request_after_prepare_ms": -191.5785,
+      "first_request_B": 32801,
+      "ending_qpc": 1049102360047,
+      "end_after_prepare_ms": -191.5528,
+      "contained_requests_5000B_or_larger": [
+        {
+          "qpc": 1049102359810,
+          "after_prepare_ms": -191.5765,
+          "request_B": 5920
+        },
+        {
+          "qpc": 1049102359818,
+          "after_prepare_ms": -191.5757,
+          "request_B": 65536
+        },
+        {
+          "qpc": 1049102359823,
+          "after_prepare_ms": -191.5752,
+          "request_B": 65536
+        },
+        {
+          "qpc": 1049102359832,
+          "after_prepare_ms": -191.5743,
+          "request_B": 65536
+        },
+        {
+          "qpc": 1049102359843,
+          "after_prepare_ms": -191.5732,
+          "request_B": 65536
+        }
+      ]
+    },
+    {
+      "tid": 330736,
+      "first_request_qpc": 1049103207226,
+      "first_request_after_prepare_ms": -106.8349,
+      "first_request_B": 32801,
+      "ending_qpc": 1049103207480,
+      "end_after_prepare_ms": -106.8095,
+      "contained_requests_5000B_or_larger": [
+        {
+          "qpc": 1049103207248,
+          "after_prepare_ms": -106.8327,
+          "request_B": 5920
+        },
+        {
+          "qpc": 1049103207257,
+          "after_prepare_ms": -106.8318,
+          "request_B": 65536
+        },
+        {
+          "qpc": 1049103207266,
+          "after_prepare_ms": -106.8309,
+          "request_B": 65536
+        },
+        {
+          "qpc": 1049103207274,
+          "after_prepare_ms": -106.8301,
+          "request_B": 65536
+        },
+        {
+          "qpc": 1049103207284,
+          "after_prepare_ms": -106.8291,
+          "request_B": 65536
+        }
+      ]
+    },
+    {
+      "tid": 330736,
+      "first_request_qpc": 1049103208688,
+      "first_request_after_prepare_ms": -106.6887,
+      "first_request_B": 32801,
+      "ending_qpc": 1049103208851,
+      "end_after_prepare_ms": -106.6724,
+      "contained_requests_5000B_or_larger": [
+        {
+          "qpc": 1049103208696,
+          "after_prepare_ms": -106.6879,
+          "request_B": 5920
+        },
+        {
+          "qpc": 1049103208700,
+          "after_prepare_ms": -106.6875,
+          "request_B": 65536
+        },
+        {
+          "qpc": 1049103208704,
+          "after_prepare_ms": -106.6871,
+          "request_B": 65536
+        },
+        {
+          "qpc": 1049103208709,
+          "after_prepare_ms": -106.6866,
+          "request_B": 65536
+        },
+        {
+          "qpc": 1049103208713,
+          "after_prepare_ms": -106.6862,
+          "request_B": 65536
+        }
+      ]
+    },
+    {
+      "tid": 330736,
+      "first_request_qpc": 1049104866917,
+      "first_request_after_prepare_ms": 59.1342,
+      "first_request_B": 32801,
+      "ending_qpc": 1049104867148,
+      "end_after_prepare_ms": 59.1573,
+      "contained_requests_5000B_or_larger": [
+        {
+          "qpc": 1049104866938,
+          "after_prepare_ms": 59.1363,
+          "request_B": 5920
+        },
+        {
+          "qpc": 1049104866949,
+          "after_prepare_ms": 59.1374,
+          "request_B": 65536
+        },
+        {
+          "qpc": 1049104866955,
+          "after_prepare_ms": 59.138,
+          "request_B": 65536
+        },
+        {
+          "qpc": 1049104866961,
+          "after_prepare_ms": 59.1386,
+          "request_B": 65536
+        },
+        {
+          "qpc": 1049104866970,
+          "after_prepare_ms": 59.1395,
+          "request_B": 65536
+        }
+      ]
+    }
+  ],
+  "native_probe_timestamps": [
+    {
+      "event": "NATURAL_RESULT",
+      "qpc": 1049102358575,
+      "after_prepare_ms": -191.7,
+      "time_until_next_matching_allocation_group_ms": 0.1215,
+      "next_matching_group_qpc": 1049102359790
+    },
+    {
+      "event": "NATURAL_ACCOUNT",
+      "qpc": 1049104465039,
+      "after_prepare_ms": 18.9464,
+      "time_until_next_matching_allocation_group_ms": 40.1878,
+      "next_matching_group_qpc": 1049104866917
+    }
+  ]
+}

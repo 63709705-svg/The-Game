@@ -1,0 +1,6 @@
+{
+  "stage": "working_set_observer",
+  "error": "PermissionError",
+  "details": "[WinError 5] 拒绝访问。",
+  "trace": "Traceback (most recent call last):\n  File \"D:\\Y3\\秘法远征_开发迁移包_20261127\\MifaExpeditionArena\\playtest_assets\\late_page_touches.py\", line 140, in <module>\n    observe(Path(__file__).resolve().parents[2],args.room.resolve(strict=True),args.output)\n  File \"D:\\Y3\\秘法远征_开发迁移包_20261127\\MifaExpeditionArena\\playtest_assets\\late_page_touches.py\", line 63, in observe\n    checked(start_watch(handle))\n  File \"D:\\Y3\\秘法远征_开发迁移包_20261127\\MifaExpeditionArena\\playtest_assets\\y3_test_job.py\", line 114, in checked\n    raise ct.WinError(ct.get_last_error())\nPermissionError: [WinError 5] 拒绝访问。\n"
+}

@@ -1,0 +1,234 @@
+{
+  "run": "ea407343cf2f4482b885193fded38834",
+  "mode": "near",
+  "verified_accounts": [
+    "test_account1",
+    "test_account2"
+  ],
+  "clients_agree": true,
+  "native": {
+    "session": "1796821014",
+    "checks": 10,
+    "field_projectiles": [
+      {
+        "id": "r1.v10.1",
+        "kind": "EN_005",
+        "actor": "10",
+        "target": 1,
+        "fire_position": [
+          -902.0,
+          -2488.0
+        ],
+        "last_position": [
+          -686.0,
+          -2488.0
+        ],
+        "termination": "reset",
+        "hit": "0"
+      },
+      {
+        "id": "r1.v11.1",
+        "kind": "EN_012",
+        "actor": "11",
+        "target": 2,
+        "fire_position": [
+          -518.0,
+          -2632.0
+        ],
+        "last_position": [
+          -734.0,
+          -2632.0
+        ],
+        "termination": "reset",
+        "hit": "0"
+      }
+    ],
+    "tick_9599": {
+      "left": "-710.000,-2488.000",
+      "right": "-710.000,-2632.000",
+      "hp1": "100.00",
+      "hp2": "100.00"
+    },
+    "tick_9647": {
+      "left": "gone",
+      "right": "gone",
+      "hp1": "100.00",
+      "hp2": "100.00"
+    },
+    "field_samples": 77,
+    "clear": {
+      "tick": "9600",
+      "enemies": "2",
+      "orbs": "0",
+      "projectiles": "0",
+      "pending": "0"
+    },
+    "director": {
+      "target": "15",
+      "hp": "4550.00",
+      "max_hp": "4550",
+      "seats": "2",
+      "x": "3110.00",
+      "y": "1300.00",
+      "tick": "9600"
+    },
+    "first_volley": [
+      {
+        "key": "r1.v15.1",
+        "id": "1",
+        "group": "1",
+        "target": "2",
+        "source": "15",
+        "stage": "1",
+        "kind": "barrage",
+        "tick": "9616",
+        "fire_at": "9644",
+        "dx": "-0.9611564",
+        "dy": "0.2760043"
+      },
+      {
+        "key": "r1.v15.2",
+        "id": "2",
+        "group": "1",
+        "target": "2",
+        "source": "15",
+        "stage": "1",
+        "kind": "barrage",
+        "tick": "9616",
+        "fire_at": "9644",
+        "dx": "-0.9903211",
+        "dy": "-0.1387950"
+      },
+      {
+        "key": "r1.v15.3",
+        "id": "3",
+        "group": "1",
+        "target": "2",
+        "source": "15",
+        "stage": "1",
+        "kind": "barrage",
+        "tick": "9616",
+        "fire_at": "9644",
+        "dx": "-0.8482504",
+        "dy": "-0.5295954"
+      }
+    ],
+    "distances_at_lock_cm": [
+      827.8926560853164,
+      666.4504857827023
+    ],
+    "fan_offsets_deg": [
+      -24.0,
+      -0.0,
+      24.0
+    ],
+    "phase_changes": [
+      {
+        "from": "1",
+        "to": "2",
+        "tick": "10077",
+        "until_tick": "10093",
+        "key": "r1.s62",
+        "hp": "3177.50",
+        "max_hp": "4550",
+        "source": "2",
+        "hp_before": "3200.000000000"
+      },
+      {
+        "from": "2",
+        "to": "3",
+        "tick": "10673",
+        "until_tick": "10689",
+        "key": "r1.s131",
+        "hp": "1580.00",
+        "max_hp": "4550",
+        "source": "1",
+        "hp_before": "1602.500000000"
+      }
+    ],
+    "tracking": [
+      {
+        "key": "r1.v15.27",
+        "id": "27",
+        "group": "9",
+        "target": "2",
+        "source": "15",
+        "stage": "2",
+        "kind": "tracking",
+        "tick": "10158",
+        "fire_at": "10194",
+        "dx": "-0.3093798",
+        "dy": "0.9509386"
+      }
+    ],
+    "death": {
+      "source": "2",
+      "key": "r1.s204",
+      "phase": "3",
+      "target": "15",
+      "tick": "11167",
+      "hp": "0"
+    },
+    "hero_damage_records": 203,
+    "lost_by_boss": 4550.0,
+    "builds": [
+      {
+        "seat": "1",
+        "ranks": "SP_003/5,UG_006/5,UG_008/5",
+        "level": "6",
+        "damage": "22.500",
+        "cast_range": "1250.0"
+      },
+      {
+        "seat": "2",
+        "ranks": "SP_003/5,UG_006/5,UG_008/5",
+        "level": "6",
+        "damage": "22.500",
+        "cast_range": "1250.0"
+      }
+    ],
+    "victory": {
+      "match": "ea407343cf2f4482b885193fded38834.r1",
+      "outcome": "win",
+      "reward": "100",
+      "ticks": "11167"
+    }
+  },
+  "restart_by_local_owner": [
+    {},
+    {}
+  ],
+  "projections": [],
+  "missing_pngs": [
+    [
+      1,
+      "entered"
+    ],
+    [
+      2,
+      "entered"
+    ]
+  ],
+  "sha256": {
+    "lua_player01_test_account1.log": "9c3615213da4d452e8e496bd0bcb482310fa7cb29db00d7f03d84ff1463de983",
+    "lua_player02_test_account2.log": "f67bd35dec16241c3237362945a440398101ffe9e455e2cfad4ea510e73fe505",
+    "handoff_ea407343cf2f4482b885193fded38834_p1_old_flying.png": "999724fb2279645a8b1c69afdc31b66ae2a181b4555f011300dfd823afdbe5cc",
+    "handoff_ea407343cf2f4482b885193fded38834_p1_fan_warn.png": "c2d51fad293238535b2f19c63703202444af3c10fe5fd7e4c86d6fc90460d029",
+    "handoff_ea407343cf2f4482b885193fded38834_p1_fan_fire.png": "9e745d3ad601ef92bcbc0c4d5d38cf60e896ae693e4780b66f5418a5054fa885",
+    "handoff_ea407343cf2f4482b885193fded38834_p1_p2.png": "558946703b165ffddba8ec6dab1fec678549d74f77a88362508d46e98ccf7990",
+    "handoff_ea407343cf2f4482b885193fded38834_p1_lock_warn.png": "69989b3a5a2dca1e27177772968255d23033e4f35d88c296e5093452e4e75cd1",
+    "handoff_ea407343cf2f4482b885193fded38834_p1_lock_fire.png": "abc34e8d1a5299ebc5bf1690003d4b4a5e5b124d132e18b8f4213694728c316e",
+    "handoff_ea407343cf2f4482b885193fded38834_p1_p3.png": "b2373a54d154b1a0f47b889ac7c46786074550e919ce4c61d54cab6b7f0941d3",
+    "handoff_ea407343cf2f4482b885193fded38834_p1_result.png": "690287fd8f156efff506ed73bb514842b8f09015a56518e41e19737868417632",
+    "handoff_ea407343cf2f4482b885193fded38834_p2_old_flying.png": "bedb2c89e5cd7537161d5475e2d913d5f575c0ea13e70778a11575a86335037d",
+    "handoff_ea407343cf2f4482b885193fded38834_p2_fan_warn.png": "7a5be7e0fd89ae0d3d6589a323502c20af43c04f46102b856eb6378134ab7d3d",
+    "handoff_ea407343cf2f4482b885193fded38834_p2_fan_fire.png": "0efa69fce5442f057d44d4e934179549a6dfbbb567805a477a2017237821e600",
+    "handoff_ea407343cf2f4482b885193fded38834_p2_p2.png": "289cdc741809378a0816509c50b8ccffccee8f548fcdaf7cfc5eef468cf9c916",
+    "handoff_ea407343cf2f4482b885193fded38834_p2_lock_warn.png": "58687f608c6a57c956d4f4980d0ea616951fcd76e5c6672844a510652d9e88a6",
+    "handoff_ea407343cf2f4482b885193fded38834_p2_lock_fire.png": "5da999bf8e9ae5c49ddd85b67fbd3be5509996c8a1482afca12db0a05082d0cf",
+    "handoff_ea407343cf2f4482b885193fded38834_p2_p3.png": "918139c715409fff264e607be0ddfb8a4b0f0052e157c1fbaf669d4c7d69913f",
+    "handoff_ea407343cf2f4482b885193fded38834_p2_result.png": "a3df6cabd4379b823fbece52e025062dc4aab2be5036fff574cd9ed1fcfbc496",
+    "cleanup.json": "35986c4af306b1a14903d8045c9c2c75c6b6b46cd96ba976cc71dc12b6be03d9",
+    "playtest-supervisor.log": "078d08769158ffe27226c7fc6010c82be364d2746595c1f722fcc1f31c30bcfa"
+  }
+}

@@ -1,0 +1,51 @@
+local fixture=assert(loadfile('playtest_assets/test_piercing_missile_offline.lua'))('fixtures_only')
+local Build=require 'mifa_spell_build'
+local Relics=require 'mifa_relics'
+local f=fixture(false)
+local c=f.c
+local hero,ally=f:hero(1),f:hero(2,-900,0)
+local enemy=f:enemy(90,0)
+local u=hero.unit
+function u:get_attr(name) assert(name=='最大生命');return 200 end
+local function acquire(h,id)
+    local card=assert(Relics.preview(h.build,id))
+    assert(card.name==Build.name(id) and card.display_value)
+    h.build.relics=h.build.relics or {}
+    h.build.relics[id]=true
+    assert(not Relics.preview(h.build,id))
+end
+
+Relics.on_objective(hero)
+Relics.on_level(hero,4)
+assert(Relics.armor(hero.build)==0)
+acquire(hero,'RL_004')
+assert(Relics.armor(hero.build)==10)
+Relics.on_objective(hero)
+acquire(hero,'RL_005')
+assert(Relics.armor(hero.build)==24)
+assert(c.apply_upgrade(hero,'UG_003',1))
+assert(Build.effective_bonus(hero.build,'UG_003')==40)
+u:set_hp(100)
+assert(c.melee(enemy,hero,40,110))
+assert(math.abs(100-u:get_hp()-40*.99^40)<.00001)
+u:set_hp(155)
+acquire(hero,'RL_014')
+assert(u:get_hp()==155)
+Relics.on_level(hero,5)
+assert(u:get_hp()==175 and Relics.armor(hero.build)==25,('hp=%g armor=%g ghost=%s locked=%s'):format(u:get_hp(),Relics.armor(hero.build),tostring(hero.ghost),tostring(hero.locked)))
+Relics.on_level(hero,5)
+assert(u:get_hp()==175)
+Relics.on_level(hero,6)
+assert(u:get_hp()==195)
+Relics.on_level(hero,7)
+assert(u:get_hp()==200)
+Relics.on_level(hero,8)
+assert(u:get_hp()==200)
+hero.ghost=true;u:set_hp(0)
+Relics.on_level(hero,9)
+assert(u:get_hp()==0 and Relics.armor(hero.build)==29)
+assert(Relics.armor(ally.build)==0 and Relics.preview(ally.build,'RL_004'))
+Relics.reset(hero.build)
+assert(Relics.armor(hero.build)==0 and Build.effective_bonus(hero.build,'UG_003')==16)
+assert(Relics.preview(hero.build,'RL_005').display_value=='当前护甲 +1')
+print('RL_004 retroactive 10 then 20; RL_005 level 4 then 9; actual 40-point hit at armor 40; RL_014 155/175/195/200, duplicate and ghost guarded; seats and reset isolated')

@@ -1,0 +1,167 @@
+{
+  "room": "5707854b1277437ea52c8f065cac29ec",
+  "seat": "1",
+  "stages": [
+    "camp_before_round2",
+    "before",
+    "after",
+    "returned_camp"
+  ],
+  "capacity_B": 16580608,
+  "page_size_B": 4096,
+  "committed_B": {
+    "camp_before_round2": 722255872,
+    "before": 729833472,
+    "after": 731975680,
+    "returned_camp": 732815360
+  },
+  "steps": [
+    {
+      "before": "camp_before_round2",
+      "after": "before",
+      "net_B": 7577600,
+      "same_positions_B": 722255872,
+      "added_B": 7577600,
+      "removed_B": 0,
+      "first_observed_positions_B": 7577600,
+      "reappeared_after_absent_checkpoint_B": 0,
+      "reappeared_while_capacity_tag_present_at_intervening_checkpoints_B": 0,
+      "reappeared_after_capacity_tag_was_absent_B": 0,
+      "added_in_new_capacity_tags_B": 491520,
+      "added_relative_page_runs": {
+        "3cbb6ce1593057ff52ca9a44": [
+          [
+            0,
+            120
+          ]
+        ],
+        "ef7f3554ea99281954adeb75": [
+          [
+            2311,
+            1730
+          ]
+        ]
+      },
+      "removed_relative_page_runs": {},
+      "reappeared_relative_page_runs": {}
+    },
+    {
+      "before": "before",
+      "after": "after",
+      "net_B": 2142208,
+      "same_positions_B": 729833472,
+      "added_B": 2142208,
+      "removed_B": 0,
+      "first_observed_positions_B": 2142208,
+      "reappeared_after_absent_checkpoint_B": 0,
+      "reappeared_while_capacity_tag_present_at_intervening_checkpoints_B": 0,
+      "reappeared_after_capacity_tag_was_absent_B": 0,
+      "added_relative_page_runs": {
+        "3cbb6ce1593057ff52ca9a44": [
+          [
+            120,
+            517
+          ]
+        ],
+        "ef7f3554ea99281954adeb75": [
+          [
+            4041,
+            6
+          ]
+        ]
+      },
+      "removed_relative_page_runs": {},
+      "reappeared_relative_page_runs": {}
+    },
+    {
+      "before": "after",
+      "after": "returned_camp",
+      "net_B": 839680,
+      "same_positions_B": 731975680,
+      "added_B": 839680,
+      "removed_B": 0,
+      "first_observed_positions_B": 839680,
+      "reappeared_after_absent_checkpoint_B": 0,
+      "reappeared_while_capacity_tag_present_at_intervening_checkpoints_B": 0,
+      "reappeared_after_capacity_tag_was_absent_B": 0,
+      "added_relative_page_runs": {
+        "3cbb6ce1593057ff52ca9a44": [
+          [
+            637,
+            205
+          ]
+        ]
+      },
+      "removed_relative_page_runs": {},
+      "reappeared_relative_page_runs": {}
+    }
+  ],
+  "first_observed_cohorts": {
+    "camp_before_round2": {
+      "first_observed_B": 722255872,
+      "committed_at_all_subsequent_checkpoints_B": 722255872,
+      "committed_at_final_checkpoint_B": 722255872
+    },
+    "before": {
+      "first_observed_B": 7577600,
+      "committed_at_all_subsequent_checkpoints_B": 7577600,
+      "committed_at_final_checkpoint_B": 7577600
+    },
+    "after": {
+      "first_observed_B": 2142208,
+      "committed_at_all_subsequent_checkpoints_B": 2142208,
+      "committed_at_final_checkpoint_B": 2142208
+    },
+    "returned_camp": {
+      "first_observed_B": 839680,
+      "committed_at_all_subsequent_checkpoints_B": 839680,
+      "committed_at_final_checkpoint_B": 839680
+    }
+  },
+  "page_history_B": {
+    "0001": 839680,
+    "0011": 2142208,
+    "0111": 7577600,
+    "1111": 722255872
+  },
+  "interpretation": "1 denotes committed at the corresponding scan, 0 absent from the committed pages in this capacity group. Identical virtual page positions do not establish continuous liveness or identity of a game object.",
+  "other_capacity_amounts": {
+    "capacity_B": 33554432,
+    "totals_B": {
+      "camp_before_round2": 212140032,
+      "before": 218136576,
+      "after": 214179840,
+      "returned_camp": 218566656
+    },
+    "steps": [
+      {
+        "before": "camp_before_round2",
+        "after": "before",
+        "net_B": 5996544,
+        "same_reservation_up_B": 4870144,
+        "same_reservation_down_B": 3260416,
+        "entered_capacity_group_B": 4386816,
+        "left_capacity_group_B": 0
+      },
+      {
+        "before": "before",
+        "after": "after",
+        "net_B": -3956736,
+        "same_reservation_up_B": 790528,
+        "same_reservation_down_B": 4747264,
+        "entered_capacity_group_B": 0,
+        "left_capacity_group_B": 0
+      },
+      {
+        "before": "after",
+        "after": "returned_camp",
+        "net_B": 4386816,
+        "same_reservation_up_B": 4386816,
+        "same_reservation_down_B": 0,
+        "entered_capacity_group_B": 0,
+        "left_capacity_group_B": 0
+      }
+    ],
+    "interpretation": "The historical 32 MiB group records amounts per reservation, without offsets for individual pages."
+  }
+}

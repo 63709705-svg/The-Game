@@ -1,0 +1,546 @@
+{
+  "pe_sha256": "e0ea7374ebf15da0c45bf7572b66b8b60f9c988035ed1a065a2e22b0f920d6ed",
+  "disassembly": {
+    "0x4b70d3": [
+      "call",
+      "0x6ae680"
+    ],
+    "0x6ae7b0": [
+      "mov",
+      "rcx, r10"
+    ],
+    "0x6ae7b3": [
+      "call",
+      "0xa17e40"
+    ],
+    "0xa17e74": [
+      "cvttss2si",
+      "r9, dword ptr [rbx + 0xc]"
+    ],
+    "0xa17e7a": [
+      "cvttss2si",
+      "r8, dword ptr [rbx + 8]"
+    ],
+    "0xa17e80": [
+      "call",
+      "0xa18250"
+    ],
+    "0xa1826b": [
+      "cmp",
+      "r8d, dword ptr [rcx + 0x50]"
+    ],
+    "0xa1826f": [
+      "jne",
+      "0xa18277"
+    ],
+    "0xa18271": [
+      "cmp",
+      "r9d, dword ptr [rcx + 0x54]"
+    ],
+    "0xa18275": [
+      "je",
+      "0xa18295"
+    ],
+    "0xa18277": [
+      "mov",
+      "byte ptr [rcx + 0x69], 1"
+    ],
+    "0xa1827b": [
+      "mov",
+      "dword ptr [rcx + 0x50], r8d"
+    ],
+    "0xa1827f": [
+      "mov",
+      "dword ptr [rcx + 0x54], r9d"
+    ],
+    "0xa18283": [
+      "lea",
+      "eax, [r8*4]"
+    ],
+    "0xa1828b": [
+      "mov",
+      "dword ptr [rcx + 0x58], eax"
+    ],
+    "0xa1828e": [
+      "imul",
+      "eax, r9d"
+    ],
+    "0xa18292": [
+      "mov",
+      "dword ptr [rcx + 0x5c], eax"
+    ],
+    "0xa18295": [
+      "mov",
+      "esi, dword ptr [rcx + 0x5c]"
+    ],
+    "0xa18298": [
+      "mov",
+      "edx, 0x10"
+    ],
+    "0xa1829d": [
+      "mov",
+      "ecx, esi"
+    ],
+    "0xa1829f": [
+      "call",
+      "0xefd730"
+    ],
+    "0xa182a4": [
+      "mov",
+      "rbx, rax"
+    ],
+    "0xa182a7": [
+      "mov",
+      "r8d, esi"
+    ],
+    "0xa182aa": [
+      "xor",
+      "edx, edx"
+    ],
+    "0xa182ac": [
+      "mov",
+      "rcx, rax"
+    ],
+    "0xa182af": [
+      "call",
+      "0x329e6c0"
+    ],
+    "0xefd74a": [
+      "lea",
+      "eax, [rbx + 8]"
+    ],
+    "0xefd74d": [
+      "cmp",
+      "rdx, rax"
+    ],
+    "0xefd750": [
+      "cmova",
+      "rax, rdx"
+    ],
+    "0xefd754": [
+      "lea",
+      "rdi, [rax - 1]"
+    ],
+    "0xefd758": [
+      "lea",
+      "rax, [rcx + 8]"
+    ],
+    "0xefd75c": [
+      "add",
+      "rax, rdi"
+    ],
+    "0xefd75f": [
+      "cmp",
+      "rcx, rax"
+    ],
+    "0xefd762": [
+      "jbe",
+      "0xefd771"
+    ],
+    "0xefd764": [
+      "call",
+      "0xf01184"
+    ],
+    "0xefd769": [
+      "mov",
+      "dword ptr [rax], 0xc"
+    ],
+    "0xefd76f": [
+      "jmp",
+      "0xefd7a1"
+    ],
+    "0xefd771": [
+      "mov",
+      "rcx, rax"
+    ],
+    "0xefd774": [
+      "call",
+      "0xefcf20"
+    ],
+    "0xefd779": [
+      "test",
+      "rax, rax"
+    ],
+    "0xefd77c": [
+      "je",
+      "0xefd7a1"
+    ],
+    "0xf16b72": [
+      "mov",
+      "rcx, qword ptr [rip + 0x5e6da0f]"
+    ],
+    "0xf16b79": [
+      "mov",
+      "r8, rbx"
+    ],
+    "0xf16b7c": [
+      "xor",
+      "edx, edx"
+    ],
+    "0xf16b7e": [
+      "call",
+      "qword ptr [rip + 0x391daf4]"
+    ]
+  },
+  "reference_run": "4e4a8365f49a480589e2c4cf7c2348de",
+  "paired_menu_pixels": [
+    {
+      "run": "4e4a8365f49a480589e2c4cf7c2348de",
+      "pid": 91828,
+      "all_reference_stack_requests": 382,
+      "menus": {
+        "25": {
+          "traced": true,
+          "count": 31,
+          "heap_requested_B": 1137457,
+          "alignment_overhead_B": 713,
+          "cleared_4B_per_pixel_B": 1136744,
+          "pixels": 284186,
+          "remaining_at_trace_end": 0,
+          "request_size_pixel_area_counts": [
+            [
+              6747,
+              1681,
+              7
+            ],
+            [
+              13847,
+              3456,
+              1
+            ],
+            [
+              20663,
+              5160,
+              3
+            ],
+            [
+              22819,
+              5699,
+              2
+            ],
+            [
+              25367,
+              6336,
+              3
+            ],
+            [
+              26263,
+              6560,
+              1
+            ],
+            [
+              28059,
+              7009,
+              1
+            ],
+            [
+              30383,
+              7590,
+              1
+            ],
+            [
+              41991,
+              10492,
+              3
+            ],
+            [
+              43023,
+              10750,
+              3
+            ],
+            [
+              51451,
+              12857,
+              1
+            ],
+            [
+              74975,
+              18738,
+              1
+            ],
+            [
+              77079,
+              19264,
+              2
+            ],
+            [
+              132807,
+              33196,
+              1
+            ],
+            [
+              139515,
+              34873,
+              1
+            ]
+          ]
+        },
+        "26": {
+          "traced": true,
+          "count": 31,
+          "heap_requested_B": 1137457,
+          "alignment_overhead_B": 713,
+          "cleared_4B_per_pixel_B": 1136744,
+          "pixels": 284186,
+          "remaining_at_trace_end": 0,
+          "request_size_pixel_area_counts": [
+            [
+              6747,
+              1681,
+              7
+            ],
+            [
+              13847,
+              3456,
+              1
+            ],
+            [
+              20663,
+              5160,
+              3
+            ],
+            [
+              22819,
+              5699,
+              2
+            ],
+            [
+              25367,
+              6336,
+              3
+            ],
+            [
+              26263,
+              6560,
+              1
+            ],
+            [
+              28059,
+              7009,
+              1
+            ],
+            [
+              30383,
+              7590,
+              1
+            ],
+            [
+              41991,
+              10492,
+              3
+            ],
+            [
+              43023,
+              10750,
+              3
+            ],
+            [
+              51451,
+              12857,
+              1
+            ],
+            [
+              74975,
+              18738,
+              1
+            ],
+            [
+              77079,
+              19264,
+              2
+            ],
+            [
+              132807,
+              33196,
+              1
+            ],
+            [
+              139515,
+              34873,
+              1
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "run": "1d0ffbac454a4b48a978a5e1a23ff558",
+      "pid": 112624,
+      "all_reference_stack_requests": 382,
+      "menus": {
+        "25": {
+          "traced": true,
+          "count": 31,
+          "heap_requested_B": 1137457,
+          "alignment_overhead_B": 713,
+          "cleared_4B_per_pixel_B": 1136744,
+          "pixels": 284186,
+          "remaining_at_trace_end": 0,
+          "request_size_pixel_area_counts": [
+            [
+              6747,
+              1681,
+              7
+            ],
+            [
+              13847,
+              3456,
+              1
+            ],
+            [
+              20663,
+              5160,
+              3
+            ],
+            [
+              22819,
+              5699,
+              2
+            ],
+            [
+              25367,
+              6336,
+              3
+            ],
+            [
+              26263,
+              6560,
+              1
+            ],
+            [
+              28059,
+              7009,
+              1
+            ],
+            [
+              30383,
+              7590,
+              1
+            ],
+            [
+              41991,
+              10492,
+              3
+            ],
+            [
+              43023,
+              10750,
+              3
+            ],
+            [
+              51451,
+              12857,
+              1
+            ],
+            [
+              74975,
+              18738,
+              1
+            ],
+            [
+              77079,
+              19264,
+              2
+            ],
+            [
+              132807,
+              33196,
+              1
+            ],
+            [
+              139515,
+              34873,
+              1
+            ]
+          ]
+        },
+        "26": {
+          "traced": true,
+          "count": 31,
+          "heap_requested_B": 1137457,
+          "alignment_overhead_B": 713,
+          "cleared_4B_per_pixel_B": 1136744,
+          "pixels": 284186,
+          "remaining_at_trace_end": 0,
+          "request_size_pixel_area_counts": [
+            [
+              6747,
+              1681,
+              7
+            ],
+            [
+              13847,
+              3456,
+              1
+            ],
+            [
+              20663,
+              5160,
+              3
+            ],
+            [
+              22819,
+              5699,
+              2
+            ],
+            [
+              25367,
+              6336,
+              3
+            ],
+            [
+              26263,
+              6560,
+              1
+            ],
+            [
+              28059,
+              7009,
+              1
+            ],
+            [
+              30383,
+              7590,
+              1
+            ],
+            [
+              41991,
+              10492,
+              3
+            ],
+            [
+              43023,
+              10750,
+              3
+            ],
+            [
+              51451,
+              12857,
+              1
+            ],
+            [
+              74975,
+              18738,
+              1
+            ],
+            [
+              77079,
+              19264,
+              2
+            ],
+            [
+              132807,
+              33196,
+              1
+            ],
+            [
+              139515,
+              34873,
+              1
+            ]
+          ]
+        }
+      }
+    }
+  ]
+}

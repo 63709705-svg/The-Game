@@ -1,0 +1,340 @@
+{
+  "run": "9f4f78838c9541fbbdc634da7ec92745",
+  "pid": 84596,
+  "clock_hz": 10000000,
+  "retained_across_scan": 7253,
+  "retained_B": 1650065,
+  "native_calls": [
+    [
+      523975910655,
+      523976112112,
+      "create_hero"
+    ],
+    [
+      523976133383,
+      523976138219,
+      "camera_bind"
+    ],
+    [
+      523976505807,
+      523976506000,
+      "portrait_unit"
+    ],
+    [
+      523976790284,
+      523976798597,
+      "read_archive"
+    ]
+  ],
+  "windows": {
+    "outside_timed_calls": {
+      "events": 373391,
+      "requested_B": 35372520,
+      "live_blocks": 6167,
+      "live_B": 1543625
+    },
+    "create_hero": {
+      "events": 1532,
+      "requested_B": 149744,
+      "live_blocks": 913,
+      "live_B": 84940
+    },
+    "camera_bind": {
+      "events": 21,
+      "requested_B": 871,
+      "live_blocks": 9,
+      "live_B": 336
+    },
+    "portrait_unit": {
+      "events": 3,
+      "requested_B": 119
+    },
+    "read_archive": {
+      "events": 335,
+      "requested_B": 33516,
+      "live_blocks": 164,
+      "live_B": 21164
+    }
+  },
+  "scan_QPC": [
+    524086386404,
+    524087119128
+  ],
+  "receipts": {
+    "initial": {
+      "client": "1",
+      "round": "1",
+      "mode": "manual",
+      "tick": "0",
+      "event": "CAMP_BINDINGS",
+      "stage": "initial",
+      "counter_ns": "52390452292600",
+      "bound": "7",
+      "live": "7",
+      "deliveries": "0",
+      "ids": "1,2,3,4,5,6,7",
+      "lua_kib": "7417.537",
+      "run": "9f4f78838c9541fbbdc634da7ec92745"
+    },
+    "heap_begin": {
+      "client": "1",
+      "round": "1",
+      "mode": "manual",
+      "tick": "15",
+      "event": "CAMP_BINDINGS",
+      "stage": "heap_begin",
+      "counter_ns": "52391373590100",
+      "bound": "7",
+      "live": "7",
+      "deliveries": "3",
+      "ids": "1,2,3,4,5,6,7",
+      "lua_kib": "7443.411",
+      "run": "9f4f78838c9541fbbdc634da7ec92745"
+    },
+    "result_snapshot": {
+      "client": "1",
+      "round": "1",
+      "mode": "manual",
+      "tick": "15",
+      "event": "CAMP_BINDINGS",
+      "stage": "result_snapshot",
+      "counter_ns": "52396353073500",
+      "bound": "7",
+      "live": "7",
+      "deliveries": "3",
+      "ids": "1,2,3,4,5,6,7",
+      "lua_kib": "7438.153",
+      "run": "9f4f78838c9541fbbdc634da7ec92745"
+    },
+    "before_return": {
+      "client": "1",
+      "round": "1",
+      "mode": "manual",
+      "tick": "15",
+      "event": "CAMP_BINDINGS",
+      "stage": "before_return",
+      "counter_ns": "52397586067200",
+      "bound": "7",
+      "live": "7",
+      "deliveries": "3",
+      "ids": "1,2,3,4,5,6,7",
+      "lua_kib": "7438.153",
+      "run": "9f4f78838c9541fbbdc634da7ec92745"
+    },
+    "returned": {
+      "client": "1",
+      "round": "2",
+      "mode": "manual",
+      "tick": "0",
+      "event": "CAMP_BINDINGS",
+      "stage": "returned",
+      "counter_ns": "52398389357200",
+      "bound": "7",
+      "live": "7",
+      "deliveries": "3",
+      "ids": "1,2,3,4,5,6,7",
+      "lua_kib": "7440.456",
+      "run": "9f4f78838c9541fbbdc634da7ec92745"
+    },
+    "stable": {
+      "client": "1",
+      "round": "2",
+      "mode": "manual",
+      "tick": "0",
+      "event": "CAMP_BINDINGS",
+      "stage": "stable",
+      "counter_ns": "52408388275600",
+      "bound": "7",
+      "live": "7",
+      "deliveries": "3",
+      "ids": "1,2,3,4,5,6,7",
+      "lua_kib": "7440.456",
+      "run": "9f4f78838c9541fbbdc634da7ec92745"
+    },
+    "eight_more_opens": {
+      "client": "1",
+      "round": "2",
+      "mode": "manual",
+      "tick": "0",
+      "event": "CAMP_BINDINGS",
+      "stage": "eight_more_opens",
+      "counter_ns": "52417368667100",
+      "bound": "7",
+      "live": "7",
+      "deliveries": "5",
+      "ids": "1,2,3,4,5,6,7",
+      "lua_kib": "7440.456",
+      "run": "9f4f78838c9541fbbdc634da7ec92745"
+    },
+    "finished": {
+      "client": "1",
+      "round": "2",
+      "mode": "manual",
+      "tick": "0",
+      "event": "CAMP_BINDINGS",
+      "stage": "finished",
+      "counter_ns": "52417403035200",
+      "bound": "7",
+      "live": "7",
+      "deliveries": "6",
+      "ids": "1,2,3,4,5,6,7",
+      "lua_kib": "7445.482",
+      "run": "9f4f78838c9541fbbdc634da7ec92745"
+    }
+  },
+  "checks": {
+    "initial_bindings": {
+      "client": "1",
+      "round": "1",
+      "mode": "manual",
+      "tick": "0",
+      "event": "RESOURCE_CASE",
+      "name": "initial_bindings",
+      "pass": "1",
+      "run": "9f4f78838c9541fbbdc634da7ec92745"
+    },
+    "click_research": {
+      "client": "1",
+      "round": "2",
+      "mode": "manual",
+      "tick": "0",
+      "event": "RESOURCE_CASE",
+      "name": "click_research",
+      "pass": "1",
+      "owners": "1",
+      "run": "9f4f78838c9541fbbdc634da7ec92745"
+    },
+    "initial_research": {
+      "client": "1",
+      "round": "1",
+      "mode": "manual",
+      "tick": "0",
+      "event": "RESOURCE_CASE",
+      "name": "initial_research",
+      "pass": "1",
+      "run": "9f4f78838c9541fbbdc634da7ec92745"
+    },
+    "click_prepare": {
+      "client": "1",
+      "round": "2",
+      "mode": "manual",
+      "tick": "0",
+      "event": "RESOURCE_CASE",
+      "name": "click_prepare",
+      "pass": "1",
+      "owners": "1",
+      "run": "9f4f78838c9541fbbdc634da7ec92745"
+    },
+    "click_start": {
+      "client": "1",
+      "round": "1",
+      "mode": "manual",
+      "tick": "1",
+      "event": "RESOURCE_CASE",
+      "name": "click_start",
+      "pass": "1",
+      "owners": "1",
+      "run": "9f4f78838c9541fbbdc634da7ec92745"
+    },
+    "native_settlement": {
+      "client": "1",
+      "round": "1",
+      "mode": "manual",
+      "tick": "15",
+      "event": "RESOURCE_CASE",
+      "name": "native_settlement",
+      "pass": "1",
+      "run": "9f4f78838c9541fbbdc634da7ec92745"
+    },
+    "click_return": {
+      "client": "1",
+      "round": "2",
+      "mode": "manual",
+      "tick": "0",
+      "event": "RESOURCE_CASE",
+      "name": "click_return",
+      "pass": "1",
+      "owners": "1",
+      "run": "9f4f78838c9541fbbdc634da7ec92745"
+    },
+    "returned_research": {
+      "client": "1",
+      "round": "2",
+      "mode": "manual",
+      "tick": "0",
+      "event": "RESOURCE_CASE",
+      "name": "returned_research",
+      "pass": "1",
+      "invocations": "1",
+      "run": "9f4f78838c9541fbbdc634da7ec92745"
+    },
+    "reopened_research": {
+      "client": "1",
+      "round": "2",
+      "mode": "manual",
+      "tick": "0",
+      "event": "RESOURCE_CASE",
+      "name": "reopened_research",
+      "pass": "1",
+      "invocations": "1",
+      "run": "9f4f78838c9541fbbdc634da7ec92745"
+    },
+    "unchanged_archive": {
+      "client": "1",
+      "round": "2",
+      "mode": "manual",
+      "tick": "0",
+      "event": "RESOURCE_CASE",
+      "name": "unchanged_archive",
+      "pass": "1",
+      "run": "9f4f78838c9541fbbdc634da7ec92745"
+    }
+  },
+  "region_stages": [
+    "result_snapshot",
+    "returned",
+    "stable"
+  ],
+  "changed_reservation_classes_B": {
+    "4096": [
+      688128,
+      688128,
+      692224
+    ],
+    "8192": [
+      163840,
+      172032,
+      172032
+    ],
+    "1048576": [
+      403214336,
+      403218432,
+      403185664
+    ],
+    "2097152": [
+      3194880,
+      3194880,
+      3186688
+    ],
+    "8781824": [
+      77402112,
+      77750272,
+      78004224
+    ],
+    "16580608": [
+      668913664,
+      669552640,
+      669552640
+    ],
+    "33554432": [
+      186798080,
+      186003456,
+      186003456
+    ]
+  },
+  "private_bytes_medians": [
+    2025435136,
+    2023538688.0
+  ],
+  "median_difference_B": -1896448.0
+}

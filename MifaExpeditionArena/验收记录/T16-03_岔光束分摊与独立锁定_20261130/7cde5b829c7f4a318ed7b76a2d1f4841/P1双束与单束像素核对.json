@@ -1,0 +1,103 @@
+{
+  "run": "7cde5b829c7f4a318ed7b76a2d1f4841",
+  "seat": 1,
+  "size": [
+    1280,
+    720
+  ],
+  "slots": [
+    {
+      "owner": 1,
+      "slot": 1,
+      "world_target": 97,
+      "both_source_and_target_pixels": [
+        [
+          640.0,
+          351.25333333333333
+        ],
+        [
+          446.24666666666667,
+          231.40000000000003
+        ]
+      ],
+      "both_vs_idle": [
+        {
+          "offset_pixels": 0,
+          "positions": 61,
+          "warm": 61,
+          "warm_and_changed": 61,
+          "changed": 61
+        },
+        {
+          "offset_pixels": -22,
+          "positions": 61,
+          "warm": 0,
+          "warm_and_changed": 0,
+          "changed": 0
+        },
+        {
+          "offset_pixels": 22,
+          "positions": 61,
+          "warm": 2,
+          "warm_and_changed": 0,
+          "changed": 12
+        }
+      ],
+      "one_branch_scene_at_original_line": {
+        "offset_pixels": 0,
+        "positions": 61,
+        "warm": 0,
+        "warm_and_changed": 0,
+        "changed": 11
+      },
+      "visible_on_solo_stage": 0
+    },
+    {
+      "owner": 1,
+      "slot": 2,
+      "world_target": 98,
+      "both_source_and_target_pixels": [
+        [
+          640.0,
+          351.25333333333333
+        ],
+        [
+          838.8866666666665,
+          228.2266666666667
+        ]
+      ],
+      "both_vs_idle": [
+        {
+          "offset_pixels": 0,
+          "positions": 61,
+          "warm": 61,
+          "warm_and_changed": 61,
+          "changed": 61
+        },
+        {
+          "offset_pixels": -22,
+          "positions": 61,
+          "warm": 5,
+          "warm_and_changed": 0,
+          "changed": 0
+        },
+        {
+          "offset_pixels": 22,
+          "positions": 61,
+          "warm": 2,
+          "warm_and_changed": 0,
+          "changed": 0
+        }
+      ],
+      "one_branch_scene_at_original_line": {
+        "offset_pixels": 0,
+        "positions": 61,
+        "warm": 61,
+        "warm_and_changed": 61,
+        "changed": 61
+      },
+      "visible_on_solo_stage": 1
+    }
+  ],
+  "method": "Sample 61 positions across the middle 60% of each projected branch. Search ±3 normal pixels for the established gold band and an RGB change of at least 55 vs the idle scene. Test parallel controls at ±22 pixels. After one branch is gone, measure the same two original line positions again."
+}

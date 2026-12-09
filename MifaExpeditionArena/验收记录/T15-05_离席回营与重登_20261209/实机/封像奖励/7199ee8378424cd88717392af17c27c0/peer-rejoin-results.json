@@ -1,0 +1,125 @@
+{
+  "writer": "7199ee8378424cd88717392af17c27c0",
+  "suite": "dropevent",
+  "intervention": "process_exit_only",
+  "rooms": [
+    {
+      "epoch": "recovery",
+      "room": "66c00d4b05dd4b65b2df1b105da662d9",
+      "passed": true,
+      "both_owner_logs": false,
+      "owners": {
+        "2": {
+          "balance": 100,
+          "revision": 1,
+          "match": "7199ee8378424cd88717392af17c27c0.r1",
+          "client_log": "lua_player02_test_account2.log",
+          "initial_balance": "0",
+          "initial_revision": "0",
+          "handoff": [
+            {
+              "action": "recover",
+              "seat": "2",
+              "origin": "2",
+              "match": "7199ee8378424cd88717392af17c27c0.r1",
+              "code": "submitted"
+            }
+          ]
+        }
+      },
+      "editor_slot_2": {
+        "before": {
+          "1": {
+            "balance": 100,
+            "revision": 1,
+            "match": "7199ee8378424cd88717392af17c27c0.r1",
+            "checksum": "71c40ae2"
+          },
+          "2": null
+        },
+        "after": {
+          "1": {
+            "balance": 100,
+            "revision": 1,
+            "match": "7199ee8378424cd88717392af17c27c0.r1",
+            "checksum": "71c40ae2"
+          },
+          "2": {
+            "balance": 100,
+            "revision": 1,
+            "match": "7199ee8378424cd88717392af17c27c0.r1",
+            "checksum": "44bdcc2d"
+          }
+        }
+      }
+    },
+    {
+      "epoch": "repeat",
+      "room": "d844388cad744c82b54ef81b9fdc13ee",
+      "passed": true,
+      "both_owner_logs": true,
+      "owners": {
+        "1": {
+          "balance": 100,
+          "revision": 1,
+          "match": "7199ee8378424cd88717392af17c27c0.r1",
+          "client_log": "lua_player01_test_account1.log",
+          "initial_balance": "100",
+          "initial_revision": "1",
+          "handoff": []
+        },
+        "2": {
+          "balance": 100,
+          "revision": 1,
+          "match": "7199ee8378424cd88717392af17c27c0.r1",
+          "client_log": "lua_player02_test_account2.log",
+          "initial_balance": "100",
+          "initial_revision": "1",
+          "handoff": []
+        }
+      },
+      "editor_slot_2": {
+        "before": {
+          "1": {
+            "balance": 100,
+            "revision": 1,
+            "match": "7199ee8378424cd88717392af17c27c0.r1",
+            "checksum": "71c40ae2"
+          },
+          "2": {
+            "balance": 100,
+            "revision": 1,
+            "match": "7199ee8378424cd88717392af17c27c0.r1",
+            "checksum": "44bdcc2d"
+          }
+        },
+        "after": {
+          "1": {
+            "balance": 100,
+            "revision": 1,
+            "match": "7199ee8378424cd88717392af17c27c0.r1",
+            "checksum": "71c40ae2"
+          },
+          "2": {
+            "balance": 100,
+            "revision": 1,
+            "match": "7199ee8378424cd88717392af17c27c0.r1",
+            "checksum": "44bdcc2d"
+          }
+        }
+      }
+    }
+  ],
+  "passed": true,
+  "launch_failures": [
+    {
+      "epoch": "repeat",
+      "room": "3a318825ebcc4febbe5dffc00d35a9a3"
+    },
+    {
+      "epoch": "repeat",
+      "room": "425d3576e1844b8eba28b290563a324e"
+    }
+  ],
+  "both_owner_logs_in_every_reader": false
+}

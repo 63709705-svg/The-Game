@@ -1,0 +1,14 @@
+{
+  "maps/EntryMap/script/mifa_feedback_check.lua": {
+    "formal": "bfa4cae26a2ae7cb68d275c7d8d7f2b6a29297dc34f8a6f96455a40d607f9c6f",
+    "isolated": "02be5c09140449e7cbd03a41c5ca20a6376ea7887f323f9f388eba89e625172e",
+    "from": "    if arg.lua_mifa_tracking_warning=='yes' and not label:match('^track[23]_') then return end",
+    "to": "    if arg.lua_mifa_stage3_warning=='yes' and label~='track3_turn13' then return end\n    if arg.lua_mifa_tracking_warning=='yes' and not label:match('^track[23]_') then return end"
+  },
+  "maps/EntryMap/script/mifa_art_tracking_check.lua": {
+    "formal": "11dd970c72e94a99da714bcc87be5a5d3de3caecd4fc156bbc4a57aac1e162ad",
+    "isolated": "8bb8eb2a8c527e7f162b3042bf40b671db5de75dbdb70db38d4d1a3ff00dffd4",
+    "from": "            straight.dx,straight.dy,turned.dx,turned.dy))\nend",
+    "to": "            straight.dx,straight.dy,turned.dx,turned.dy))\n    if combined then wait(4) end\nend"
+  }
+}

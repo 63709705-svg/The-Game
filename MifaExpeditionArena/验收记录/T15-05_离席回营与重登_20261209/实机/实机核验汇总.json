@@ -1,0 +1,568 @@
+{
+  "作用域": "同一台 Windows 上的独立 Y3 双席原生进程，按房顺序执行",
+  "异常场": {
+    "dropchoice": {
+      "room": "0a54bdc4770a4903901b114aa49dfd39",
+      "session": "1796794741",
+      "等待": "choice_timeout",
+      "平台席状态": [
+        "1"
+      ],
+      "证据": "升级按钮延后/0a54bdc4770a4903901b114aa49dfd39/lua_player01_test_account1.log",
+      "P1营地核验": true,
+      "P1与P2双账号冷登": [
+        {
+          "阶段": "recovery",
+          "room": "970ca72bb8ce479f8e450ee70e69c9c8",
+          "已取本机日志的角色": [
+            {
+              "seat": 1,
+              "log": "升级按钮延后/970ca72bb8ce479f8e450ee70e69c9c8/lua_player01_test_account1.log",
+              "log_sha256": "d088cb12f6f09ec31cd6b860c5524bdfff210c388953e5f84a473f45da220da6",
+              "初读": {
+                "event": "REJOIN_INITIAL_OWNER",
+                "round": "1",
+                "match": "0a54bdc4770a4903901b114aa49dfd39.r1",
+                "balance": "40",
+                "revision": "1",
+                "status": "loaded"
+              },
+              "实收": {
+                "event": "REJOIN_OWNER",
+                "round": "1",
+                "match": "0a54bdc4770a4903901b114aa49dfd39.r1",
+                "balance": "40",
+                "revision": "1",
+                "status": "loaded",
+                "reason": "loss"
+              },
+              "本席提交": [],
+              "资料槽2": {
+                "前": {
+                  "balance": 40,
+                  "revision": 1,
+                  "match": "0a54bdc4770a4903901b114aa49dfd39.r1",
+                  "checksum": "7a7e760a"
+                },
+                "后": {
+                  "balance": 40,
+                  "revision": 1,
+                  "match": "0a54bdc4770a4903901b114aa49dfd39.r1",
+                  "checksum": "7a7e760a"
+                }
+              }
+            },
+            {
+              "seat": 2,
+              "log": "升级按钮延后/970ca72bb8ce479f8e450ee70e69c9c8/lua_player02_test_account2.log",
+              "log_sha256": "29770b1c8418277699fad6d90962dec21529acc06258b6f9985def386db484a4",
+              "初读": {
+                "event": "REJOIN_INITIAL_OWNER",
+                "round": "1",
+                "match": "0a54bdc4770a4903901b114aa49dfd39.r1",
+                "balance": "0",
+                "revision": "0",
+                "status": "new"
+              },
+              "实收": {
+                "event": "REJOIN_OWNER",
+                "round": "1",
+                "match": "0a54bdc4770a4903901b114aa49dfd39.r1",
+                "balance": "40",
+                "revision": "1",
+                "status": "loaded",
+                "reason": "loss"
+              },
+              "本席提交": [
+                {
+                  "event": "ACCOUNT_HANDOFF",
+                  "round": "1",
+                  "match": "0a54bdc4770a4903901b114aa49dfd39.r1",
+                  "origin": "2",
+                  "action": "recover",
+                  "code": "submitted"
+                }
+              ],
+              "资料槽2": {
+                "前": null,
+                "后": {
+                  "balance": 40,
+                  "revision": 1,
+                  "match": "0a54bdc4770a4903901b114aa49dfd39.r1",
+                  "checksum": "c57f6847"
+                }
+              }
+            }
+          ],
+          "双席原始日志齐全": true,
+          "物理两档": {
+            "before": {
+              "1": {
+                "balance": 40,
+                "revision": 1,
+                "match": "0a54bdc4770a4903901b114aa49dfd39.r1",
+                "checksum": "7a7e760a"
+              },
+              "2": null
+            },
+            "after": {
+              "1": {
+                "balance": 40,
+                "revision": 1,
+                "match": "0a54bdc4770a4903901b114aa49dfd39.r1",
+                "checksum": "7a7e760a"
+              },
+              "2": {
+                "balance": 40,
+                "revision": 1,
+                "match": "0a54bdc4770a4903901b114aa49dfd39.r1",
+                "checksum": "c57f6847"
+              }
+            }
+          },
+          "清理": 0
+        },
+        {
+          "阶段": "repeat",
+          "room": "1bf017de6c3c49dcb87145aae4aa8ecc",
+          "已取本机日志的角色": [
+            {
+              "seat": 1,
+              "log": "升级按钮延后/1bf017de6c3c49dcb87145aae4aa8ecc/lua_player01_test_account1.log",
+              "log_sha256": "ca7f68ed02284aee0ab7183df0448dcf434166cc1fe6a59840f0048381651ffd",
+              "初读": {
+                "event": "REJOIN_INITIAL_OWNER",
+                "round": "1",
+                "match": "0a54bdc4770a4903901b114aa49dfd39.r1",
+                "balance": "40",
+                "revision": "1",
+                "status": "loaded"
+              },
+              "实收": {
+                "event": "REJOIN_OWNER",
+                "round": "1",
+                "match": "0a54bdc4770a4903901b114aa49dfd39.r1",
+                "balance": "40",
+                "revision": "1",
+                "status": "loaded",
+                "reason": "loss"
+              },
+              "本席提交": [],
+              "资料槽2": {
+                "前": {
+                  "balance": 40,
+                  "revision": 1,
+                  "match": "0a54bdc4770a4903901b114aa49dfd39.r1",
+                  "checksum": "7a7e760a"
+                },
+                "后": {
+                  "balance": 40,
+                  "revision": 1,
+                  "match": "0a54bdc4770a4903901b114aa49dfd39.r1",
+                  "checksum": "7a7e760a"
+                }
+              }
+            },
+            {
+              "seat": 2,
+              "log": "升级按钮延后/1bf017de6c3c49dcb87145aae4aa8ecc/lua_player02_test_account2.log",
+              "log_sha256": "c58f2e153e4661a1f44c5a9a20c392d6e4bebb1b3f5428935a72b877e795078f",
+              "初读": {
+                "event": "REJOIN_INITIAL_OWNER",
+                "round": "1",
+                "match": "0a54bdc4770a4903901b114aa49dfd39.r1",
+                "balance": "40",
+                "revision": "1",
+                "status": "loaded"
+              },
+              "实收": {
+                "event": "REJOIN_OWNER",
+                "round": "1",
+                "match": "0a54bdc4770a4903901b114aa49dfd39.r1",
+                "balance": "40",
+                "revision": "1",
+                "status": "loaded",
+                "reason": "loss"
+              },
+              "本席提交": [],
+              "资料槽2": {
+                "前": {
+                  "balance": 40,
+                  "revision": 1,
+                  "match": "0a54bdc4770a4903901b114aa49dfd39.r1",
+                  "checksum": "c57f6847"
+                },
+                "后": {
+                  "balance": 40,
+                  "revision": 1,
+                  "match": "0a54bdc4770a4903901b114aa49dfd39.r1",
+                  "checksum": "c57f6847"
+                }
+              }
+            }
+          ],
+          "双席原始日志齐全": true,
+          "物理两档": {
+            "before": {
+              "1": {
+                "balance": 40,
+                "revision": 1,
+                "match": "0a54bdc4770a4903901b114aa49dfd39.r1",
+                "checksum": "7a7e760a"
+              },
+              "2": {
+                "balance": 40,
+                "revision": 1,
+                "match": "0a54bdc4770a4903901b114aa49dfd39.r1",
+                "checksum": "c57f6847"
+              }
+            },
+            "after": {
+              "1": {
+                "balance": 40,
+                "revision": 1,
+                "match": "0a54bdc4770a4903901b114aa49dfd39.r1",
+                "checksum": "7a7e760a"
+              },
+              "2": {
+                "balance": 40,
+                "revision": 1,
+                "match": "0a54bdc4770a4903901b114aa49dfd39.r1",
+                "checksum": "c57f6847"
+              }
+            }
+          },
+          "清理": 0
+        }
+      ],
+      "原房记录": [
+        {
+          "event": "FAULT_PEER_ARMED",
+          "round": "1",
+          "batch": "r1.level2"
+        },
+        {
+          "event": "TRAINING_HANDOFF_SEALED",
+          "round": "1",
+          "match": "0a54bdc4770a4903901b114aa49dfd39.r1"
+        },
+        {
+          "event": "TRAINING_SEAT_UNRESPONSIVE",
+          "round": "1",
+          "match": "0a54bdc4770a4903901b114aa49dfd39.r1",
+          "attempt": "1",
+          "player": "2"
+        },
+        {
+          "event": "ROUND_NATIVE_PROBE",
+          "round": "1",
+          "source": "1",
+          "action": "return",
+          "path": "GameHUD.Button_00_10"
+        },
+        {
+          "event": "ROUND_INPUT_SYNC",
+          "round": "1",
+          "origin": "ui",
+          "source": "1",
+          "action": "return",
+          "attempt": "2",
+          "reason": "ok"
+        },
+        {
+          "event": "FAULT_PROBE_CASE",
+          "round": "2",
+          "roster": "1",
+          "balance": "40",
+          "revision": "1"
+        },
+        {
+          "event": "FAULT_PROBE_END",
+          "round": "2"
+        }
+      ],
+      "原房断链方法": "abrupt_p2_process_only",
+      "实际切断网络链路": false,
+      "原房断开席本地回执数量": 0,
+      "构建指纹": "升级按钮延后/运行件指纹.json"
+    },
+    "dropevent": {
+      "room": "7199ee8378424cd88717392af17c27c0",
+      "session": "1796794984",
+      "等待": "choice_timeout",
+      "平台席状态": [
+        "1"
+      ],
+      "证据": "封像奖励/7199ee8378424cd88717392af17c27c0/lua_player01_test_account1.log",
+      "P1营地核验": true,
+      "P1与P2双账号冷登": [
+        {
+          "阶段": "recovery",
+          "room": "66c00d4b05dd4b65b2df1b105da662d9",
+          "已取本机日志的角色": [
+            {
+              "seat": 2,
+              "log": "封像奖励/66c00d4b05dd4b65b2df1b105da662d9/lua_player02_test_account2.log",
+              "log_sha256": "041f48e0af85fdf47f3b84a6213938d69187558fe33445602efd900464e19700",
+              "初读": {
+                "event": "REJOIN_INITIAL_OWNER",
+                "round": "1",
+                "match": "7199ee8378424cd88717392af17c27c0.r1",
+                "balance": "0",
+                "revision": "0",
+                "status": "new"
+              },
+              "实收": {
+                "event": "REJOIN_OWNER",
+                "round": "1",
+                "match": "7199ee8378424cd88717392af17c27c0.r1",
+                "balance": "100",
+                "revision": "1",
+                "status": "loaded",
+                "reason": "loss"
+              },
+              "本席提交": [
+                {
+                  "event": "ACCOUNT_HANDOFF",
+                  "round": "1",
+                  "match": "7199ee8378424cd88717392af17c27c0.r1",
+                  "origin": "2",
+                  "action": "recover",
+                  "code": "submitted"
+                }
+              ],
+              "资料槽2": {
+                "前": null,
+                "后": {
+                  "balance": 100,
+                  "revision": 1,
+                  "match": "7199ee8378424cd88717392af17c27c0.r1",
+                  "checksum": "44bdcc2d"
+                }
+              }
+            }
+          ],
+          "双席原始日志齐全": false,
+          "物理两档": {
+            "before": {
+              "1": {
+                "balance": 100,
+                "revision": 1,
+                "match": "7199ee8378424cd88717392af17c27c0.r1",
+                "checksum": "71c40ae2"
+              },
+              "2": null
+            },
+            "after": {
+              "1": {
+                "balance": 100,
+                "revision": 1,
+                "match": "7199ee8378424cd88717392af17c27c0.r1",
+                "checksum": "71c40ae2"
+              },
+              "2": {
+                "balance": 100,
+                "revision": 1,
+                "match": "7199ee8378424cd88717392af17c27c0.r1",
+                "checksum": "44bdcc2d"
+              }
+            }
+          },
+          "清理": 0
+        },
+        {
+          "阶段": "repeat",
+          "room": "d844388cad744c82b54ef81b9fdc13ee",
+          "已取本机日志的角色": [
+            {
+              "seat": 1,
+              "log": "封像奖励/d844388cad744c82b54ef81b9fdc13ee/lua_player01_test_account1.log",
+              "log_sha256": "78ff9d8af8ff28b8ba7abc5fcc077b3f8db24c95c3ec45a0fb121970c3f5ad56",
+              "初读": {
+                "event": "REJOIN_INITIAL_OWNER",
+                "round": "1",
+                "match": "7199ee8378424cd88717392af17c27c0.r1",
+                "balance": "100",
+                "revision": "1",
+                "status": "loaded"
+              },
+              "实收": {
+                "event": "REJOIN_OWNER",
+                "round": "1",
+                "match": "7199ee8378424cd88717392af17c27c0.r1",
+                "balance": "100",
+                "revision": "1",
+                "status": "loaded",
+                "reason": "loss"
+              },
+              "本席提交": [],
+              "资料槽2": {
+                "前": {
+                  "balance": 100,
+                  "revision": 1,
+                  "match": "7199ee8378424cd88717392af17c27c0.r1",
+                  "checksum": "71c40ae2"
+                },
+                "后": {
+                  "balance": 100,
+                  "revision": 1,
+                  "match": "7199ee8378424cd88717392af17c27c0.r1",
+                  "checksum": "71c40ae2"
+                }
+              }
+            },
+            {
+              "seat": 2,
+              "log": "封像奖励/d844388cad744c82b54ef81b9fdc13ee/lua_player02_test_account2.log",
+              "log_sha256": "f63fc02e193891e412ceac4815f15910bc481a7eb1c8e8142ca9750c0cfc606a",
+              "初读": {
+                "event": "REJOIN_INITIAL_OWNER",
+                "round": "1",
+                "match": "7199ee8378424cd88717392af17c27c0.r1",
+                "balance": "100",
+                "revision": "1",
+                "status": "loaded"
+              },
+              "实收": {
+                "event": "REJOIN_OWNER",
+                "round": "1",
+                "match": "7199ee8378424cd88717392af17c27c0.r1",
+                "balance": "100",
+                "revision": "1",
+                "status": "loaded",
+                "reason": "loss"
+              },
+              "本席提交": [],
+              "资料槽2": {
+                "前": {
+                  "balance": 100,
+                  "revision": 1,
+                  "match": "7199ee8378424cd88717392af17c27c0.r1",
+                  "checksum": "44bdcc2d"
+                },
+                "后": {
+                  "balance": 100,
+                  "revision": 1,
+                  "match": "7199ee8378424cd88717392af17c27c0.r1",
+                  "checksum": "44bdcc2d"
+                }
+              }
+            }
+          ],
+          "双席原始日志齐全": true,
+          "物理两档": {
+            "before": {
+              "1": {
+                "balance": 100,
+                "revision": 1,
+                "match": "7199ee8378424cd88717392af17c27c0.r1",
+                "checksum": "71c40ae2"
+              },
+              "2": {
+                "balance": 100,
+                "revision": 1,
+                "match": "7199ee8378424cd88717392af17c27c0.r1",
+                "checksum": "44bdcc2d"
+              }
+            },
+            "after": {
+              "1": {
+                "balance": 100,
+                "revision": 1,
+                "match": "7199ee8378424cd88717392af17c27c0.r1",
+                "checksum": "71c40ae2"
+              },
+              "2": {
+                "balance": 100,
+                "revision": 1,
+                "match": "7199ee8378424cd88717392af17c27c0.r1",
+                "checksum": "44bdcc2d"
+              }
+            }
+          },
+          "清理": 0
+        }
+      ],
+      "原房记录": [
+        {
+          "event": "FAULT_PEER_ARMED",
+          "round": "1",
+          "batch": "r1.EV_002"
+        },
+        {
+          "event": "TRAINING_HANDOFF_SEALED",
+          "round": "1",
+          "match": "7199ee8378424cd88717392af17c27c0.r1"
+        },
+        {
+          "event": "TRAINING_SEAT_UNRESPONSIVE",
+          "round": "1",
+          "match": "7199ee8378424cd88717392af17c27c0.r1",
+          "attempt": "1",
+          "player": "2"
+        },
+        {
+          "event": "ROUND_NATIVE_PROBE",
+          "round": "1",
+          "source": "1",
+          "action": "return",
+          "path": "GameHUD.Button_00_10"
+        },
+        {
+          "event": "ROUND_INPUT_SYNC",
+          "round": "1",
+          "origin": "ui",
+          "source": "1",
+          "action": "return",
+          "attempt": "2",
+          "reason": "ok"
+        },
+        {
+          "event": "FAULT_PROBE_CASE",
+          "round": "2",
+          "roster": "1",
+          "balance": "100",
+          "revision": "1"
+        },
+        {
+          "event": "FAULT_PROBE_END",
+          "round": "2"
+        }
+      ],
+      "原房断链方法": "abrupt_p2_process_only",
+      "实际切断网络链路": false,
+      "原房断开席本地回执数量": 0,
+      "构建指纹": "封像奖励/运行件指纹.json"
+    }
+  },
+  "迟回执对照": {
+    "新版实机通过": false,
+    "原因": "两席未完成 Y3 进图或在席回执探测，见未完成房"
+  },
+  "修前迟回执基线": {
+    "证据": "修前在席迟确认/2d431f6d0c504190ae105bcdaf96d3a4/lateack-results.json",
+    "每席断言": 8,
+    "扣留首次回执秒数": 20.063,
+    "原生回执": true
+  },
+  "新版迟确认未完成房": [
+    {
+      "room": "e04f1c0151cc4857ada752a31ff1564c",
+      "证据": "新版迟确认_独立工程连接失败/e04f1c0151cc4857ada752a31ff1564c/cleanup.json",
+      "残留进程数": 0,
+      "原生Lua日志数": 0
+    },
+    {
+      "room": "8b8dc26cc567439a914362213cc3b232",
+      "证据": "新版迟确认_登录50/8b8dc26cc567439a914362213cc3b232/cleanup.json",
+      "残留进程数": 0,
+      "原生Lua日志数": 0
+    },
+    {
+      "room": "db61fad1b59c484395596d9d8ab3d612",
+      "证据": "新版迟确认_首次未进图/db61fad1b59c484395596d9d8ab3d612/cleanup.json",
+      "残留进程数": 0,
+      "原生Lua日志数": 0
+    }
+  ]
+}

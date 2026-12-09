@@ -1,0 +1,235 @@
+{
+  "run": "31ec92c314c242ca9108f362f573c0ac",
+  "actors": [
+    "01"
+  ],
+  "evidence_scope": "Per logical pickup group keyed by round, battle birth tick and collecting player. Removed means the guarded Lua call returned. No native allocator/free trace or raw handle identity is emitted.",
+  "group_results_by_seat_order": {
+    "0": 5,
+    "1": 1
+  },
+  "branch_disagreements": [],
+  "seats": {
+    "01": {
+      "source_log": "lua_player01_test_account1.log",
+      "flags": {
+        "CARD_END": "0"
+      },
+      "results": [],
+      "row_count": 6,
+      "physical_shards": 12,
+      "merged_shard_awards": 6,
+      "schema": "birth_and_retire",
+      "pause_windows": [
+        {
+          "tick": 266,
+          "round": 1,
+          "open_line": 237,
+          "close_line": 250
+        },
+        {
+          "tick": 10,
+          "round": 2,
+          "open_line": 312,
+          "close_line": 323
+        },
+        {
+          "tick": 250,
+          "round": 3,
+          "open_line": 453,
+          "close_line": 464
+        },
+        {
+          "tick": 32,
+          "round": 4,
+          "open_line": 642,
+          "close_line": 676
+        }
+      ],
+      "full": {
+        "groups": 6,
+        "shards": 12,
+        "branches": {
+          "skipped_no_live_handle": 5,
+          "without_pause_skipped_no_live_handle": 2,
+          "reason_age": 4,
+          "confirmed_live_at_birth_then_unavailable": 5,
+          "with_pause_skipped_no_live_handle": 3,
+          "removed_alive": 1,
+          "with_pause_removed_alive": 1,
+          "reason_reset": 2
+        }
+      },
+      "retired_through_tick_1960": {
+        "groups": 3,
+        "shards": 3,
+        "branches": {
+          "skipped_no_live_handle": 3,
+          "without_pause_skipped_no_live_handle": 2,
+          "reason_age": 3,
+          "confirmed_live_at_birth_then_unavailable": 3,
+          "with_pause_skipped_no_live_handle": 1
+        }
+      },
+      "born_through_tick_1960": {
+        "groups": 3,
+        "shards": 3,
+        "branches": {
+          "skipped_no_live_handle": 3,
+          "without_pause_skipped_no_live_handle": 2,
+          "reason_age": 3,
+          "confirmed_live_at_birth_then_unavailable": 3,
+          "with_pause_skipped_no_live_handle": 1
+        }
+      },
+      "rows": [
+        {
+          "round": 1,
+          "retire_round": 1,
+          "born": 84,
+          "player": 1,
+          "retire": 104,
+          "reason": "age",
+          "exists": 0,
+          "removed": 0,
+          "born_handle": 1,
+          "born_live": 1,
+          "retire_handle": 1,
+          "ids": [
+            "r1.e10.l1"
+          ],
+          "pickup_line": 88,
+          "birth_line": 91,
+          "retire_line": 113,
+          "menu_ticks": [],
+          "menu_already_releasing_same_tick": [],
+          "pause_ms": 0
+        },
+        {
+          "round": 1,
+          "retire_round": 1,
+          "born": 128,
+          "player": 1,
+          "retire": 148,
+          "reason": "age",
+          "exists": 0,
+          "removed": 0,
+          "born_handle": 1,
+          "born_live": 1,
+          "retire_handle": 1,
+          "ids": [
+            "r1.e11.l1"
+          ],
+          "pickup_line": 127,
+          "birth_line": 129,
+          "retire_line": 143,
+          "menu_ticks": [],
+          "menu_already_releasing_same_tick": [],
+          "pause_ms": 0
+        },
+        {
+          "round": 1,
+          "retire_round": 1,
+          "born": 266,
+          "player": 1,
+          "retire": 286,
+          "reason": "age",
+          "exists": 0,
+          "removed": 0,
+          "born_handle": 1,
+          "born_live": 1,
+          "retire_handle": 1,
+          "ids": [
+            "r1.e13.l1"
+          ],
+          "pickup_line": 229,
+          "birth_line": 234,
+          "retire_line": 270,
+          "menu_ticks": [
+            266
+          ],
+          "menu_already_releasing_same_tick": [],
+          "pause_ms": null
+        },
+        {
+          "round": 2,
+          "retire_round": 2,
+          "born": 10,
+          "player": 1,
+          "retire": 12,
+          "reason": "reset",
+          "exists": 1,
+          "removed": 1,
+          "born_handle": 1,
+          "born_live": 1,
+          "retire_handle": 1,
+          "ids": [
+            "r2.e11.l1",
+            "r2.e12.l1"
+          ],
+          "pickup_line": 302,
+          "birth_line": 305,
+          "retire_line": 337,
+          "menu_ticks": [
+            10
+          ],
+          "menu_already_releasing_same_tick": [],
+          "pause_ms": null
+        },
+        {
+          "round": 3,
+          "retire_round": 3,
+          "born": 250,
+          "player": 1,
+          "retire": 270,
+          "reason": "age",
+          "exists": 0,
+          "removed": 0,
+          "born_handle": 1,
+          "born_live": 1,
+          "retire_handle": 1,
+          "ids": [
+            "r3.e11.l1",
+            "r3.e12.l1"
+          ],
+          "pickup_line": 443,
+          "birth_line": 446,
+          "retire_line": 474,
+          "menu_ticks": [
+            250
+          ],
+          "menu_already_releasing_same_tick": [],
+          "pause_ms": null
+        },
+        {
+          "round": 4,
+          "retire_round": 4,
+          "born": 32,
+          "player": 1,
+          "retire": 47,
+          "reason": "reset",
+          "exists": 0,
+          "removed": 0,
+          "born_handle": 1,
+          "born_live": 1,
+          "retire_handle": 1,
+          "ids": [
+            "r4.e12.l1",
+            "r4.e13.l1",
+            "r4.e14.l1",
+            "r4.e15.l1",
+            "r4.e16.l1"
+          ],
+          "pickup_line": 615,
+          "birth_line": 618,
+          "retire_line": 695,
+          "menu_ticks": [
+            32
+          ],
+          "menu_already_releasing_same_tick": [],
+          "pause_ms": null
+        }
+      ]
+    }
+  }
+}

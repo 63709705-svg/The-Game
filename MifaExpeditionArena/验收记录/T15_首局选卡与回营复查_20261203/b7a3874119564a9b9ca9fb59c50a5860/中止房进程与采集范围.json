@@ -1,0 +1,352 @@
+{
+  "room": "b7a3874119564a9b9ca9fb59c50a5860",
+  "history": {
+    "scope": "Only Application Error, Windows Error Reporting and archived Report.wer signatures of the two identified Game_x64h.exe processes. No dump or process memory was opened.",
+    "shared": {
+      "application": "Game_x64h.exe",
+      "application_version": "1.0.0.1",
+      "application_timestamp": "6afc570e",
+      "event1000_module": "ntdll.dll",
+      "module_version": "10.0.22000.2538",
+      "module_timestamp": "8512d78c",
+      "event1000_exception_code": "c0000374",
+      "event1000_module_offset": "000000000010c399",
+      "wer_type": "APPCRASH",
+      "wer_exception_code": "c0000374",
+      "wer_offset": "PCH_F6_FROM_ntdll+0x00000000000A4844"
+    },
+    "records": [
+      {
+        "room": "4e29acd327c24612a6e47ca0048cb678",
+        "seat": "1",
+        "pid": 77584,
+        "creation_filetime": 134406845070017469,
+        "event1000_record": 43171,
+        "event1000_local": "2026-12-02T19:30:40.3673622+08:00",
+        "event1001_record": 43172,
+        "wer_filetime": 134406846408006101,
+        "wer_application_session": "00012f10-0001-00a2-bd83-c73f5082dd01",
+        "wer_report_identifier": "5ea2ec4f-c33a-45d6-abb3-e1cb638c8ca1",
+        "wer_stackhash": "StackHash_b86e",
+        "wer_bucket": "27e31441ff53f30475e970fa26fbed16"
+      },
+      {
+        "room": "b7a3874119564a9b9ca9fb59c50a5860",
+        "seat": "4",
+        "pid": 199084,
+        "creation_filetime": 134407303879173473,
+        "event1000_record": 43439,
+        "event1000_local": "2026-12-03T08:25:32.6871472+08:00",
+        "event1001_record": 43440,
+        "event1001_fault_tolerant_heap_record": 43441,
+        "wer_filetime": 134407311330693622,
+        "wer_application_session": "000309ac-0001-00a2-61a5-ef12bb82dd01",
+        "wer_report_identifier": "873b0428-d388-4a6e-84b0-74a4d14ecf9e",
+        "wer_stackhash": "StackHash_4b8a",
+        "wer_bucket": "4c301696bc1a0c84def14fe2695cb397"
+      }
+    ],
+    "last_p4_present_estimated_local": "2026-12-03T08:25:31.970622+08:00"
+  },
+  "seats": {
+    "1": {
+      "pid": 198480,
+      "pre_cleanup": 259,
+      "post_cleanup": 1,
+      "scope_markers": {
+        "camp_enters": 2,
+        "sdk_begin": 1,
+        "batches": 41,
+        "call_intervals": 2624,
+        "pickup_spans": 12
+      },
+      "last_lua_record": {
+        "wall_log": "12-03 08:25:19.767",
+        "round": 2,
+        "tick": 3860,
+        "event": "NATURAL_CARD_PULSE"
+      },
+      "latest": {
+        "NATURAL_CARD_TRACE": {
+          "wall_log": "12-03 08:25:15.233",
+          "round": 2,
+          "tick": 3860,
+          "event": "NATURAL_CARD_TRACE"
+        },
+        "PARTY_SOAK_CAMP_ENTER": {
+          "wall_log": "12-03 08:21:48.567",
+          "round": 2,
+          "tick": 0,
+          "event": "PARTY_SOAK_CAMP_ENTER"
+        },
+        "ENEMY_SPAWN": {
+          "wall_log": "12-03 08:25:14.533",
+          "round": 2,
+          "tick": 3860,
+          "event": "ENEMY_SPAWN"
+        },
+        "PICKUP_LABEL_CACHE": {
+          "wall_log": "12-03 08:21:47.267",
+          "round": 1,
+          "tick": 10039,
+          "event": "PICKUP_LABEL_CACHE"
+        }
+      },
+      "last_lua_with_native_clock": {
+        "wall_log": "12-03 08:25:19.767",
+        "round": 2,
+        "tick": 3860,
+        "event": "NATURAL_CARD_PULSE",
+        "qpc": 68305.9525799
+      },
+      "replicated_event_at_P4_last_tick": {
+        "ENEMY_CREATED": {
+          "target": "258",
+          "kind": "EN_001",
+          "reused": "1"
+        },
+        "EXPEDITION_SPAWN": {
+          "attempt": "336",
+          "actor": "258",
+          "result": "ok",
+          "point": "inner_ne"
+        }
+      },
+      "last_process_sample_qpc": 68295.2093141,
+      "last_process_private_B": 1565687808,
+      "last_process_working_set_B": 1248583680,
+      "last_primary_present_qpc": 68295.6470733,
+      "last_5s_frame_count": 301,
+      "last_5s_max_present_ms": 19.9425,
+      "last_process_unix": 1796257535.9498596,
+      "main_frames_after_P4_last": 266
+    },
+    "2": {
+      "pid": 219912,
+      "pre_cleanup": 259,
+      "post_cleanup": 1,
+      "scope_markers": {
+        "camp_enters": 2
+      },
+      "last_lua_record": {
+        "wall_log": "12-03 08:25:19.733",
+        "round": 2,
+        "tick": 3860,
+        "event": "NATURAL_CARD_PULSE"
+      },
+      "latest": {
+        "NATURAL_CARD_TRACE": {
+          "wall_log": "12-03 08:25:15.233",
+          "round": 2,
+          "tick": 3860,
+          "event": "NATURAL_CARD_TRACE"
+        },
+        "PARTY_SOAK_CAMP_ENTER": {
+          "wall_log": "12-03 08:21:48.567",
+          "round": 2,
+          "tick": 0,
+          "event": "PARTY_SOAK_CAMP_ENTER"
+        },
+        "ENEMY_SPAWN": {
+          "wall_log": "12-03 08:25:14.533",
+          "round": 2,
+          "tick": 3860,
+          "event": "ENEMY_SPAWN"
+        },
+        "PICKUP_LABEL_CACHE": {
+          "wall_log": "12-03 08:21:47.267",
+          "round": 1,
+          "tick": 10039,
+          "event": "PICKUP_LABEL_CACHE"
+        }
+      },
+      "last_lua_with_native_clock": {
+        "wall_log": "12-03 08:25:19.733",
+        "round": 2,
+        "tick": 3860,
+        "event": "NATURAL_CARD_PULSE",
+        "qpc": 68305.9243323
+      },
+      "replicated_event_at_P4_last_tick": {
+        "ENEMY_CREATED": {
+          "target": "258",
+          "kind": "EN_001",
+          "reused": "1"
+        },
+        "EXPEDITION_SPAWN": {
+          "attempt": "336",
+          "actor": "258",
+          "result": "ok",
+          "point": "inner_ne"
+        }
+      },
+      "last_process_sample_qpc": 68295.2098588,
+      "last_process_private_B": 1556381696,
+      "last_process_working_set_B": 1187987456,
+      "last_primary_present_qpc": 68295.6470637,
+      "last_5s_frame_count": 301,
+      "last_5s_max_present_ms": 20.2341,
+      "last_process_unix": 1796257535.950354,
+      "main_frames_after_P4_last": 266
+    },
+    "3": {
+      "pid": 219496,
+      "pre_cleanup": 259,
+      "post_cleanup": 1,
+      "scope_markers": {
+        "camp_enters": 2
+      },
+      "last_lua_record": {
+        "wall_log": "12-03 08:25:19.733",
+        "round": 2,
+        "tick": 3860,
+        "event": "NATURAL_CARD_PULSE"
+      },
+      "latest": {
+        "NATURAL_CARD_TRACE": {
+          "wall_log": "12-03 08:25:15.233",
+          "round": 2,
+          "tick": 3860,
+          "event": "NATURAL_CARD_TRACE"
+        },
+        "PARTY_SOAK_CAMP_ENTER": {
+          "wall_log": "12-03 08:21:48.567",
+          "round": 2,
+          "tick": 0,
+          "event": "PARTY_SOAK_CAMP_ENTER"
+        },
+        "ENEMY_SPAWN": {
+          "wall_log": "12-03 08:25:14.533",
+          "round": 2,
+          "tick": 3860,
+          "event": "ENEMY_SPAWN"
+        },
+        "PICKUP_LABEL_CACHE": {
+          "wall_log": "12-03 08:21:47.267",
+          "round": 1,
+          "tick": 10039,
+          "event": "PICKUP_LABEL_CACHE"
+        }
+      },
+      "last_lua_with_native_clock": {
+        "wall_log": "12-03 08:25:19.733",
+        "round": 2,
+        "tick": 3860,
+        "event": "NATURAL_CARD_PULSE",
+        "qpc": 68305.9176336
+      },
+      "replicated_event_at_P4_last_tick": {
+        "ENEMY_CREATED": {
+          "target": "258",
+          "kind": "EN_001",
+          "reused": "1"
+        },
+        "EXPEDITION_SPAWN": {
+          "attempt": "336",
+          "actor": "258",
+          "result": "ok",
+          "point": "inner_ne"
+        }
+      },
+      "last_process_sample_qpc": 68295.210231,
+      "last_process_private_B": 1573167104,
+      "last_process_working_set_B": 1225957376,
+      "last_primary_present_qpc": 68295.6470505,
+      "last_5s_frame_count": 300,
+      "last_5s_max_present_ms": 33.3918,
+      "last_process_unix": 1796257535.950354,
+      "main_frames_after_P4_last": 265
+    },
+    "4": {
+      "pid": 199084,
+      "pre_cleanup": 3221226356,
+      "post_cleanup": 3221226356,
+      "scope_markers": {
+        "camp_enters": 2
+      },
+      "last_lua_record": {
+        "wall_log": "12-03 08:25:05.033",
+        "round": 2,
+        "tick": 3670,
+        "event": "ENEMY_TARGET"
+      },
+      "latest": {
+        "NATURAL_CARD_TRACE": {
+          "wall_log": "12-03 08:24:55.100",
+          "round": 2,
+          "tick": 3472,
+          "event": "NATURAL_CARD_TRACE"
+        },
+        "PARTY_SOAK_CAMP_ENTER": {
+          "wall_log": "12-03 08:21:48.567",
+          "round": 2,
+          "tick": 0,
+          "event": "PARTY_SOAK_CAMP_ENTER"
+        },
+        "ENEMY_SPAWN": {
+          "wall_log": "12-03 08:25:05.033",
+          "round": 2,
+          "tick": 3670,
+          "event": "ENEMY_SPAWN"
+        },
+        "PICKUP_LABEL_CACHE": {
+          "wall_log": "12-03 08:21:47.267",
+          "round": 1,
+          "tick": 10039,
+          "event": "PICKUP_LABEL_CACHE"
+        }
+      },
+      "last_lua_with_native_clock": {
+        "wall_log": "12-03 08:25:04.533",
+        "round": 2,
+        "tick": 3660,
+        "event": "NATURAL_POP",
+        "qpc": 68290.7424722
+      },
+      "replicated_event_at_P4_last_tick": {
+        "ENEMY_CREATED": {
+          "target": "258",
+          "kind": "EN_001",
+          "reused": "1"
+        },
+        "EXPEDITION_SPAWN": {
+          "attempt": "336",
+          "actor": "258",
+          "result": "ok",
+          "point": "inner_ne"
+        }
+      },
+      "last_process_sample_qpc": 68295.2106331,
+      "last_process_private_B": 1567019008,
+      "last_process_working_set_B": 1335873536,
+      "last_primary_present_qpc": 68291.2304007,
+      "last_5s_frame_count": 301,
+      "last_5s_max_present_ms": 20.1973,
+      "last_process_unix": 1796257535.9508543,
+      "main_frames_after_P4_last": 0
+    }
+  },
+  "p1_source": {
+    "pid": 198480,
+    "completed_camps": [
+      0,
+      1
+    ],
+    "source_rows": 7285,
+    "loss_free": true,
+    "omitted_P1": 0,
+    "last_available_full_normal_camp": 1
+  },
+  "four_seat_vm": {
+    "rows": {
+      "3": 6712,
+      "2": 6290,
+      "4": 6521,
+      "1": 7285
+    },
+    "after_exit_omitted": {
+      "4": 961
+    },
+    "events_lost": 0
+  }
+}

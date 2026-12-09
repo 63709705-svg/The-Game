@@ -1,0 +1,10 @@
+--- nightspores/mifa_arena.lua
++++ delivery/mifa_arena.lua
+@@ -987,6 +987,7 @@
+             growth.activate_pending()
+             growth_view.step(tick)
+             rescue_view.update(rescue.state())
++            world.feedback.flush_tracking()
+             freeze_world(growth.paused())
+             choice_view.step()
+             return

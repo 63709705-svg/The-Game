@@ -1,0 +1,43 @@
+test_common_refine_offline
+MEASURE P1 stacks=0 actual normal=10.00 critical=15.00
+MEASURE P2 stacks=0 actual normal=10.00 critical=15.00
+MEASURE P1 stacks=0 actual normal=10.00 critical=15.00
+MEASURE P1 stacks=1 actual normal=10.00 critical=15.10
+MEASURE P2 stacks=0 actual normal=10.00 critical=15.00
+MEASURE P1 stacks=2 actual normal=10.00 critical=15.20
+PASS held only, tier-1 manual confirmation only, redisplay/reroll/stale/refined/peer/timeout/duplicate submissions, restart and old-round rejection
+MEASURE P1 stacks=0 actual normal=10.00 critical=15.00
+MEASURE P2 stacks=0 actual normal=10.00 critical=15.00
+MEASURE P1 stacks=0 actual normal=10.00 critical=15.00
+MEASURE P1 stacks=1 actual normal=10.00 critical=15.10
+MEASURE P2 stacks=0 actual normal=10.00 critical=15.00
+MEASURE P1 stacks=1 actual normal=11.00 critical=19.91
+PASS one completed rescue and one confirmed common choice add independently
+PASS identical tier-1 UG_010: event fallback gives +10 card/+0 relic, ordinary level adds +10 card/+1 relic; measured critical 16 then 17.1, normal 10
+test_potion_relic_pools_offline
+PASS solo natural, renewal and extra pools exclude RL_007. RL_008 and RL_009 both obtainable, held item removed from extra.
+PASS two seats: all eight relics individually acquired from natural, scroll and extra pools. Replayed selections award no extra relic.
+test_companion_armor_offline
+PASS solo: ordinary, bonus and physical-extra pools exclude party-only relics; forged selection denied
+PASS two seats actually acquire RL_021 through three distinct paths. Each pays one owner, who gets +20 beside a living ally and 0 when left alone
+PASS center distance in cm: 0/100=20, 100.001/120=19, 120.001=18, 180:240 diagonal=10, 288:384 diagonal=1, 480.001/500/far=0
+MEASURE armor=0 incoming=30.000000 outgoing=10.000000 movement=200.000
+MEASURE armor=20 incoming=24.537208 outgoing=12.000000 movement=190.000
+MEASURE armor=40 incoming=20.069153 outgoing=14.000000 movement=180.000
+PASS 3 actual seats / 2 contributions; isolated double ownership, no stacking on repeated refresh, current-position hit, dead/locked/ghost/offline source, revival, exit, new round
+PASS four seats: three separate living allies grant up to 60 in total, one departure from range leaves 40
+MEASURE WASD lane 20 ticks armor=0 displacement=200.000cm
+MEASURE WASD lane 20 ticks armor=20 displacement=190.000cm
+MEASURE WASD lane 20 ticks armor=40 displacement=180.000cm
+test_rescue_power_offline
+PASS completion tick 60: late entrant exactly 240 cm from ghost receives once, disconnected original helper and non-holder in ring receive nothing. Acquiring the relic later cannot replay that receipt.
+PASS 2 seats: interrupted/replayed rescue gives zero, P1 starter spell hits 10/15, 11/19.8 and 12/25.2 at stacks 0/1/2. Reset removes all gains.
+PASS 3 seats: interrupted/replayed rescue gives zero, P1 starter spell hits 10/15, 11/19.8 and 12/25.2 at stacks 0/1/2. Reset removes all gains.
+PASS second holder leaves first rescue before completion, earns just one stack on joint rescue; rescued seat gains zero.
+test_common_crit_inputs_offline
+MEASURE ordinary hand 1: confirmed UG_001 tier=1; redisplay / duplicate add no receipt
+MEASURE ordinary hand 2: confirmed UG_011 tier=2; redisplay / duplicate add no receipt
+MEASURE ordinary hand 3: confirmed UG_011 tier=1; redisplay / duplicate add no receipt
+MEASURE calibrated +0 critical damage points: starter normal 10.00, critical 15.00
+MEASURE calibrated +1 critical damage points: starter normal 10.00, critical 15.10
+MEASURE calibrated +2 critical damage points: starter normal 10.00, critical 15.20

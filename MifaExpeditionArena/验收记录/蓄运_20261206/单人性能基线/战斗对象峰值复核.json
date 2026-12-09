@@ -1,0 +1,330 @@
+{
+  "run": "7e89f3dc038a412fb215ac28e2eb2a7e",
+  "source_log": "D:\\Y3\\秘法远征_开发迁移包_20261127\\MifaExpeditionArena\\验收记录\\蓄运_20261206\\单人性能基线\\7e89f3dc038a412fb215ac28e2eb2a7e\\lua_player01_test_account1.log",
+  "logical_hz": 20,
+  "start": {
+    "wall_s": "1796572682",
+    "counter_ns": "231549526989900",
+    "stamp": "12-06 23:58:02.333"
+  },
+  "end": null,
+  "native_phase_marks": {
+    "PACE_RUN": {
+      "counter_ns": 231551141974700,
+      "wall_s": 1796572683,
+      "tick": 1
+    },
+    "BOSS_SPAWN": {
+      "counter_ns": 232056639522500,
+      "wall_s": 1796573189,
+      "tick": 9600
+    },
+    "BOSS_DEATH": {
+      "counter_ns": 232081034562000,
+      "wall_s": 1796573213,
+      "tick": 10088
+    },
+    "ART_TEST_END": {
+      "counter_ns": 232089525881600,
+      "wall_s": 1796573222,
+      "tick": 10088
+    }
+  },
+  "display_at_start_and_end": [
+    {
+      "window_mode": "full_screen",
+      "game_x_resolution": "1920.0",
+      "game_y_resolution": "991.0",
+      "window_real_x_size": "1902",
+      "window_real_y_size": "1033",
+      "screen_x_resolution": "1920",
+      "screen_y_resolution": "1080"
+    }
+  ],
+  "campaign": {
+    "windows": 606,
+    "samples": 10800,
+    "peaks": {
+      "enemies": 28,
+      "projectiles": 12,
+      "particles": 48,
+      "hero_shots": 2,
+      "spit_shots": 2,
+      "boss_shots": 11,
+      "areas": 3
+    }
+  },
+  "by_phase": {
+    "prepare": {
+      "windows": 2,
+      "samples": 32,
+      "peaks": {
+        "enemies": 0,
+        "projectiles": 0,
+        "particles": 0,
+        "hero_shots": 0,
+        "spit_shots": 0,
+        "boss_shots": 0,
+        "areas": 0
+      }
+    },
+    "field": {
+      "windows": 479,
+      "samples": 8877,
+      "peaks": {
+        "enemies": 28,
+        "projectiles": 4,
+        "particles": 48,
+        "hero_shots": 2,
+        "spit_shots": 2,
+        "boss_shots": 0,
+        "areas": 3
+      }
+    },
+    "choice": {
+      "windows": 50,
+      "samples": 510,
+      "peaks": {
+        "enemies": 27,
+        "projectiles": 2,
+        "particles": 37,
+        "hero_shots": 1,
+        "spit_shots": 2,
+        "boss_shots": 0,
+        "areas": 3
+      }
+    },
+    "seal": {
+      "windows": 37,
+      "samples": 722,
+      "peaks": {
+        "enemies": 19,
+        "projectiles": 3,
+        "particles": 19,
+        "hero_shots": 1,
+        "spit_shots": 2,
+        "boss_shots": 0,
+        "areas": 2
+      }
+    },
+    "boss1": {
+      "windows": 9,
+      "samples": 167,
+      "peaks": {
+        "enemies": 1,
+        "projectiles": 5,
+        "particles": 21,
+        "hero_shots": 2,
+        "spit_shots": 0,
+        "boss_shots": 3,
+        "areas": 3
+      }
+    },
+    "boss2": {
+      "windows": 9,
+      "samples": 170,
+      "peaks": {
+        "enemies": 1,
+        "projectiles": 7,
+        "particles": 20,
+        "hero_shots": 2,
+        "spit_shots": 0,
+        "boss_shots": 5,
+        "areas": 3
+      }
+    },
+    "boss3": {
+      "windows": 9,
+      "samples": 151,
+      "peaks": {
+        "enemies": 1,
+        "projectiles": 12,
+        "particles": 25,
+        "hero_shots": 2,
+        "spit_shots": 0,
+        "boss_shots": 11,
+        "areas": 3
+      }
+    },
+    "confirm": {
+      "windows": 2,
+      "samples": 24,
+      "peaks": {
+        "enemies": 0,
+        "projectiles": 1,
+        "particles": 10,
+        "hero_shots": 1,
+        "spit_shots": 0,
+        "boss_shots": 0,
+        "areas": 2
+      }
+    },
+    "saving": {
+      "windows": 1,
+      "samples": 1,
+      "peaks": {
+        "enemies": 0,
+        "projectiles": 0,
+        "particles": 0,
+        "hero_shots": 0,
+        "spit_shots": 0,
+        "boss_shots": 0,
+        "areas": 0
+      }
+    },
+    "result": {
+      "windows": 8,
+      "samples": 146,
+      "peaks": {
+        "enemies": 0,
+        "projectiles": 0,
+        "particles": 0,
+        "hero_shots": 0,
+        "spit_shots": 0,
+        "boss_shots": 0,
+        "areas": 0
+      }
+    }
+  },
+  "first_window_at_peak": {
+    "enemies": {
+      "first": 8541,
+      "last": 8560,
+      "samples": 20,
+      "first_tick": 8025,
+      "last_tick": 8044,
+      "wall_s": 1796573110,
+      "enemies": 28,
+      "projectiles": 3,
+      "particles": 40,
+      "hero_shots": 2,
+      "spit_shots": 1,
+      "boss_shots": 0,
+      "areas": 2,
+      "phase": "field",
+      "counter_ns": 231977537683800,
+      "log_time": "12-07 00:05:10.333"
+    },
+    "projectiles": {
+      "first": 10581,
+      "last": 10600,
+      "samples": 20,
+      "first_tick": 10039,
+      "last_tick": 10058,
+      "wall_s": 1796573212,
+      "enemies": 1,
+      "projectiles": 12,
+      "particles": 20,
+      "hero_shots": 2,
+      "spit_shots": 0,
+      "boss_shots": 11,
+      "areas": 1,
+      "phase": "boss3",
+      "counter_ns": 232079527654100,
+      "log_time": "12-07 00:06:52.333"
+    },
+    "particles": {
+      "first": 9321,
+      "last": 9340,
+      "samples": 20,
+      "first_tick": 8792,
+      "last_tick": 8811,
+      "wall_s": 1796573149,
+      "enemies": 26,
+      "projectiles": 3,
+      "particles": 48,
+      "hero_shots": 1,
+      "spit_shots": 2,
+      "boss_shots": 0,
+      "areas": 3,
+      "phase": "field",
+      "counter_ns": 232016534106300,
+      "log_time": "12-07 00:05:49.333"
+    },
+    "hero_shots": {
+      "first": 3941,
+      "last": 3960,
+      "samples": 20,
+      "first_tick": 3726,
+      "last_tick": 3745,
+      "wall_s": 1796572880,
+      "enemies": 19,
+      "projectiles": 2,
+      "particles": 8,
+      "hero_shots": 2,
+      "spit_shots": 0,
+      "boss_shots": 0,
+      "areas": 2,
+      "phase": "field",
+      "counter_ns": 231747540874000,
+      "log_time": "12-07 00:01:20.333"
+    },
+    "spit_shots": {
+      "first": 2981,
+      "last": 3000,
+      "samples": 20,
+      "first_tick": 2832,
+      "last_tick": 2851,
+      "wall_s": 1796572832,
+      "enemies": 17,
+      "projectiles": 3,
+      "particles": 16,
+      "hero_shots": 1,
+      "spit_shots": 2,
+      "boss_shots": 0,
+      "areas": 1,
+      "phase": "field",
+      "counter_ns": 231699541812400,
+      "log_time": "12-07 00:00:32.333"
+    },
+    "boss_shots": {
+      "first": 10561,
+      "last": 10580,
+      "samples": 20,
+      "first_tick": 10019,
+      "last_tick": 10038,
+      "wall_s": 1796573211,
+      "enemies": 1,
+      "projectiles": 11,
+      "particles": 24,
+      "hero_shots": 2,
+      "spit_shots": 0,
+      "boss_shots": 11,
+      "areas": 2,
+      "phase": "boss3",
+      "counter_ns": 232078528819000,
+      "log_time": "12-07 00:06:51.333"
+    },
+    "areas": {
+      "first": 4501,
+      "last": 4520,
+      "samples": 20,
+      "first_tick": 4247,
+      "last_tick": 4266,
+      "wall_s": 1796572908,
+      "enemies": 15,
+      "projectiles": 3,
+      "particles": 24,
+      "hero_shots": 1,
+      "spit_shots": 2,
+      "boss_shots": 0,
+      "areas": 3,
+      "phase": "field",
+      "counter_ns": 231775541643600,
+      "log_time": "12-07 00:01:48.333"
+    }
+  },
+  "definitions": {
+    "enemies": "存活普通敌人加存活首领，排除封像、灵屑与玩家。按全战场统计，包含镜头外。",
+    "projectiles": "在同一控制拍将逐影珠（含分裂）、喷兽飞弹与首领弹体的在途实例相加。预警、区域、排队施法单列或排除。",
+    "particles": "经 y3.particle.create 创建且 GameAPI.sfx_is_exist 返回存在的粒子特效实例。含弹体外观，不含 HUD、静态环境、模型内置效果与单颗 GPU 粒子；各指标可有重叠。",
+    "areas": "伏燃印与蚀光涡的逻辑区域数，排除已经结束后仍在播放的尾迹。",
+    "windows": "每 0.05 游戏秒采样一次。每 20 拍或阶段切换记录各列独立最大值；同段各分项峰值可在不同拍发生。",
+    "timing": "first/last 为控制拍序号，first_tick/last_tick 为战斗拍；选卡期间战斗拍停走。wall_s 为本机 Unix 秒，counter_ns 为引擎高精度时钟读数。"
+  },
+  "native_checks": {
+    "cases": "4",
+    "failures": "1",
+    "owners": "1"
+  }
+}

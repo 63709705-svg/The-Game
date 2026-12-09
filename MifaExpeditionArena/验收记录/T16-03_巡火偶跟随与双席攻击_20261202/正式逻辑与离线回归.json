@@ -1,0 +1,18 @@
+{
+  "lua": "lua54.dll",
+  "source_sha256": {
+    "maps\\EntryMap\\script\\mifa_familiar.lua": "e9c0a23b747ba3dbadef15879d586148c4d5151aaafcb360ded776ea201fd2ad",
+    "maps\\EntryMap\\script\\mifa_familiar_view.lua": "b38bcb464397839ff68373b925aa3f5a0d707b47160367e65c3432a37c40fd16",
+    "maps\\EntryMap\\script\\mifa_familiar_check.lua": "e2124945a907885023c1450290d4c36f30ba037ebab197b51b3474372a0a2b00",
+    "playtest_assets\\test_familiar_edges_offline.lua": "e02c8c1d289ba99ba80baf6a2212dc9bbac3b2a2726cfffd9f120440cbd46c41",
+    "playtest_assets\\verify_familiar.py": "2a439832f54dd723de1cb9fc8eae64a9ef939d1c974aed8fecff32e099b90c00"
+  },
+  "cases": [
+    "PASS expiry at 88 active ticks; four 128-damage strikes; nearest enemy and tie ID, no ally/objective/immune hits; pause preserves actors and timers.",
+    "PASS no-target casting, 25 cm follow step, target entering/leaving the closed 480 cm circle is considered anew each attack.",
+    "PASS simultaneous summons keep distinct visuals, snapshots and holder damage; departure clears only that seat, settlement clears the peer and attack flashes.",
+    "PASS lethal native damage can synchronously end the round, remove the holder, open the boss or restart; no duplicate final attack or retained effect.",
+    "PASS ordinary 0.21/s summoning scheduler at ticks 96 and 191, including an empty arena; demo candidate pool excludes the full-version spell."
+  ],
+  "initial_fixture_sha256": "4f95bddeb0446574c85f8761fdfe752cd3a68f63ff081b5267f71a8ddd4d7b4d"
+}

@@ -1,0 +1,98 @@
+{
+  "cases": [
+    {
+      "case": "异目录完整包",
+      "result": "通过",
+      "accepted": true,
+      "messages": []
+    },
+    {
+      "case": "贴图缺失",
+      "result": "通过",
+      "accepted": false,
+      "messages": [
+        "CH001_ImportGauge.fbx：包内找不到文件 gauge_base.png"
+      ]
+    },
+    {
+      "case": "轮廓预览缺失",
+      "result": "通过",
+      "accepted": false,
+      "messages": [
+        "交付参数待补或映射无效：包内找不到文件 校准件正侧视.png"
+      ]
+    },
+    {
+      "case": "模型缺失",
+      "result": "通过",
+      "accepted": false,
+      "messages": [
+        "未找到可自动检查的模型。其他格式可按原交付单人工检查。",
+        "交付参数待补或映射无效：'CH001_ImportGauge.fbx'"
+      ]
+    },
+    {
+      "case": "施法片段名写错",
+      "result": "通过",
+      "accepted": false,
+      "messages": [
+        "施法未找到有关键帧的动作 ('CH001_ImportGauge.fbx', 'MissingTake')"
+      ]
+    },
+    {
+      "case": "施法挂点写错",
+      "result": "通过",
+      "accepted": false,
+      "messages": [
+        "释放挂点节点不存在 MissingSocket"
+      ]
+    },
+    {
+      "case": "时长误填为帧数",
+      "result": "通过",
+      "accepted": false,
+      "messages": [
+        "移动时长不符，FBX 0.8000 秒，登记 24 秒"
+      ]
+    },
+    {
+      "case": "释放超过片段末帧",
+      "result": "通过",
+      "accepted": false,
+      "messages": [
+        "施法释放时刻超出片段"
+      ]
+    },
+    {
+      "case": "死亡误填为循环",
+      "result": "通过",
+      "accepted": false,
+      "messages": [
+        "死亡循环标记不符"
+      ]
+    },
+    {
+      "case": "同一片段误填两次",
+      "result": "通过",
+      "accepted": false,
+      "messages": [
+        "移动重复使用已分配动作 ('CH001_ImportGauge.fbx', 'Gauge_Idle')",
+        "移动时长不符，FBX 1.2000 秒，登记 0.8 秒"
+      ]
+    },
+    {
+      "case": "预览引用包外",
+      "result": "通过",
+      "accepted": false,
+      "messages": [
+        "交付参数待补或映射无效：包内找不到文件 ../outside.png"
+      ]
+    }
+  ],
+  "source_sha256": {
+    "CH001_ImportGauge.fbx": "f3184201440d0bbb61af0901f9e197cb5c1d2880aefec5505670ae49b3023c7c",
+    "gauge_base.png": "be7eea8a76e801a119326161eab63444f09bba16c0ffad212397f34bae1c25a9",
+    "交付参数.json": "8dfee48659819a07716684969e4e56cdb7d706e593ebe0020b09e3aadbc4d199",
+    "校准件正侧视.png": "cd8a90f2ad50c13c605c0553271cbf2f715beee4872a650c7b673655a9511e20"
+  }
+}

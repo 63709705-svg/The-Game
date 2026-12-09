@@ -1,0 +1,65 @@
+{
+  "runtime": "Y3 Lua 5.4",
+  "suites": [
+    {
+      "suite": "test_scythe_edges_offline",
+      "exit_code": 0,
+      "output": [
+        "PASS 250-cm orbit, 45-cm contact disk, both radial boundaries, grazing between ticks, ally, objective, immunity and three complete turns in 60 ticks.",
+        "PASS continuous movement and contact, one hit every ten effective ticks against the same target; closed receipts cannot be replayed.",
+        "PASS target and holder can cross the swept arc between sampled positions; displacement during pause never creates a phantom hit.",
+        "PASS overlapping casts retain independent rank/size/element snapshots, owner cleanup and paused restart.",
+        "PASS synchronous death, ghost, seat departure, boss, settlement and restart stop the current sweep and release the blade.",
+        "PASS natural 0.2/s scheduling on an empty field, correct lifetime and unchanged demo spell pool."
+      ]
+    },
+    {
+      "suite": "test_orbit_edges_offline",
+      "exit_code": 0,
+      "output": [
+        "PASS two complete 360-degree turns, swept contact between samples, per-lap unique keys, ally 10%, objectives, inner/outer misses and invulnerability.",
+        "PASS moving target and moving caster cross the capsule within one tick, including movement of the orbit center.",
+        "PASS frozen clock/displacement, cast-time damage/radius snapshot, and independent upgraded cast.",
+        "PASS two holders each hit the same target once per revolution with separate receipts.",
+        "PASS death/contact callbacks that disconnect or kill the owner, ghost, enter boss, settle or restart; no late damage.",
+        "PASS automatic no-target cadence 100/200, and unchanged demo spell pool."
+      ]
+    },
+    {
+      "suite": "test_scepter_edges_offline",
+      "exit_code": 0,
+      "output": [
+        "PASS inclusive capsule and end caps, allied and objective native damage, immunity, pause and 30 pulses through 200 ticks.",
+        "PASS diagonal 600-cm half damage, cast-time radius/power/elements, one endpoint removed, no further beam damage and paused restart.",
+        "PASS continuous attenuation to 25% floor, direction reversal at the boundary for an idle holder.",
+        "PASS independent simultaneous holders, prelink removal, surviving peer and owner cleanup.",
+        "PASS synchronous death, leave, ghost, boss, settle, reset and endpoint removal interrupt the current pulse immediately.",
+        "PASS ordinary no-target scheduler emits every 12.5 seconds and automatically puts down both endpoints; demo pool unchanged."
+      ]
+    },
+    {
+      "suite": "test_returnblade_edges_offline",
+      "exit_code": 0,
+      "output": [
+        "PASS full 485 cm outward/return legs, closed sweep boundary, per-leg deduplication, 10% allied hit, objective and forged-receipt rejection.",
+        "PASS returning flight follows the moving native owner on every tick, reaching a point away from launch and striking distinct legs.",
+        "PASS a moving target crossing between ticks is hit; pause keeps age and damage frozen and discards movement during the pause.",
+        "PASS target at exact range, loss after launch, coincident launch/facing fallback and independent concurrent cast snapshots.",
+        "PASS native caster death, departure, ghost, boss entry, settlement and restart interrupt even a reentrant damage sweep.",
+        "PASS 0.53/s automatic scheduling over 200 combat ticks, complete-edition ownership and demo exclusion."
+      ]
+    },
+    {
+      "suite": "test_hexbomb_edges_offline",
+      "exit_code": 0,
+      "output": [
+        "PASS stationary launch, movement/turn after release, cast-time stats/imprints, exact radius boundary, ally/objective damage, pause and spent receipt rejection.",
+        "PASS both imprints: original + one bounce + two split children only; all inherit original elements and damage, same target once per explosion, never recursive.",
+        "PASS boundary clamps parent and bounce landing inside arena; empty blasts can finish without targets.",
+        "PASS synchronous lethal-hit callbacks: owner disconnect, ghost, native death, boss, settlement and restart cancel descendants and release effects.",
+        "PASS reset while children are paused; next expedition starts unpaused and IDs restart.",
+        "PASS automatic 0.28 throws per second at ticks 72,143,215,286 even with no target; unchanged demo roster."
+      ]
+    }
+  ]
+}

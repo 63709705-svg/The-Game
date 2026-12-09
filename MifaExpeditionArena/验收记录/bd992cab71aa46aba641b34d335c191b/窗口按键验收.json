@@ -1,0 +1,418 @@
+{
+  "核对时间": "2026-11-24T14:45:46+08:00",
+  "验收范围": "核对来自实际游戏窗口的键盘事件。source=hardware 表示进入游戏窗口按键回调，来源玩家取自 Y3 同步通道。记录无法区分人手键盘与桌面键盘自动化。自动回归的 source=injected 另见 WASD专项验收.json。",
+  "核对口径": "每个玩家的 INPUT 要在四份日志逐条一致，仅忽略接收端 client 号。mask 的 W/A/S/D 位分别为 1/2/4/8，零表示方向清零。位移和命中另核对四端 STATE、CAST、HIT，输入清零可来自抬键或焦点保护。",
+  "最终轮": {
+    "run": "bd992cab71aa46aba641b34d335c191b",
+    "镜头版本": "校准后，屏幕上为世界+X，屏幕右为世界+Y",
+    "日志": [
+      "maps/EntryMap/script/.log/bd992cab71aa46aba641b34d335c191b/lua_player01_Mifa-P1.log",
+      "maps/EntryMap/script/.log/bd992cab71aa46aba641b34d335c191b/lua_player02_Mifa-P2.log",
+      "maps/EntryMap/script/.log/bd992cab71aa46aba641b34d335c191b/lua_player03_Mifa-P3.log",
+      "maps/EntryMap/script/.log/bd992cab71aa46aba641b34d335c191b/lua_player04_Mifa-P4.log"
+    ],
+    "每端已读取到的逻辑刻": [
+      5990,
+      5990,
+      5990,
+      5990
+    ],
+    "每端网络玩家": [
+      [
+        1,
+        2,
+        3,
+        4
+      ],
+      [
+        1,
+        2,
+        3,
+        4
+      ],
+      [
+        1,
+        2,
+        3,
+        4
+      ],
+      [
+        1,
+        2,
+        3,
+        4
+      ]
+    ],
+    "玩家": [
+      {
+        "玩家": 1,
+        "各端窗口输入条数": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "状态": "未测",
+        "按键": "未测",
+        "四端输入一致": "未测",
+        "实际位移": "未测",
+        "持键移动同一发施法并命中": "未测"
+      },
+      {
+        "玩家": 2,
+        "各端窗口输入条数": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "状态": "未测",
+        "按键": "未测",
+        "四端输入一致": "未测",
+        "实际位移": "未测",
+        "持键移动同一发施法并命中": "未测"
+      },
+      {
+        "玩家": 3,
+        "各端窗口输入条数": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "状态": "未测",
+        "按键": "未测",
+        "四端输入一致": "未测",
+        "实际位移": "未测",
+        "持键移动同一发施法并命中": "未测"
+      },
+      {
+        "玩家": 4,
+        "各端窗口输入条数": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "状态": "未测",
+        "按键": "未测",
+        "四端输入一致": "未测",
+        "实际位移": "未测",
+        "持键移动同一发施法并命中": "未测"
+      }
+    ]
+  },
+  "旧轮补充": {
+    "run": "f5687a702af94175901896b7c84cde93",
+    "镜头版本": "校准前，W指向世界+Y，D指向世界+X。仅作旧版窗口输入证据。",
+    "日志": [
+      "maps/EntryMap/script/.log/lua_player01_Mifa-P1.log",
+      "maps/EntryMap/script/.log/lua_player02_Mifa-P2.log",
+      "maps/EntryMap/script/.log/lua_player03_Mifa-P3.log",
+      "maps/EntryMap/script/.log/lua_player04_Mifa-P4.log"
+    ],
+    "每端已读取到的逻辑刻": [
+      13368,
+      13370,
+      13370,
+      13370
+    ],
+    "每端网络玩家": [
+      [
+        1,
+        2,
+        3,
+        4
+      ],
+      [
+        1,
+        2,
+        3,
+        4
+      ],
+      [
+        1,
+        2,
+        3,
+        4
+      ],
+      [
+        1,
+        2,
+        3,
+        4
+      ]
+    ],
+    "玩家": [
+      {
+        "玩家": 1,
+        "各端窗口输入条数": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "状态": "未测",
+        "按键": "未测",
+        "四端输入一致": "未测",
+        "实际位移": "未测",
+        "持键移动同一发施法并命中": "未测"
+      },
+      {
+        "玩家": 2,
+        "各端窗口输入条数": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "状态": "未测",
+        "按键": "未测",
+        "四端输入一致": "未测",
+        "实际位移": "未测",
+        "持键移动同一发施法并命中": "未测"
+      },
+      {
+        "玩家": 3,
+        "各端窗口输入条数": [
+          18,
+          18,
+          18,
+          18
+        ],
+        "四端输入一致": true,
+        "状态": "已验证窗口输入",
+        "按键": [
+          "A",
+          "AS",
+          "D",
+          "W",
+          "WA",
+          "WD",
+          "全部松开"
+        ],
+        "实际位移": "四端同刻坐标发生变化",
+        "四端共同坐标样本": [
+          {
+            "tick": "6210",
+            "x": "1335.00",
+            "y": "1435.00",
+            "moving": "0"
+          },
+          {
+            "tick": "6220",
+            "x": "1395.00",
+            "y": "1435.00",
+            "moving": "1"
+          }
+        ],
+        "持键移动同一发施法并命中": "未测",
+        "时间段内仅命中时移动的已核对记录": [
+          {
+            "tick": "6269",
+            "cast": "315",
+            "target": "79",
+            "before": "10.00",
+            "after": "0.00"
+          }
+        ],
+        "四端相同的输入序列": [
+          {
+            "tick": "6213",
+            "seq": "57",
+            "mask": "8",
+            "dx": "1",
+            "dy": "0"
+          },
+          {
+            "tick": "6220",
+            "seq": "58",
+            "mask": "0",
+            "dx": "0",
+            "dy": "0"
+          },
+          {
+            "tick": "6221",
+            "seq": "59",
+            "mask": "2",
+            "dx": "-1",
+            "dy": "0"
+          },
+          {
+            "tick": "6229",
+            "seq": "60",
+            "mask": "0",
+            "dx": "0",
+            "dy": "0"
+          },
+          {
+            "tick": "6231",
+            "seq": "61",
+            "mask": "2",
+            "dx": "-1",
+            "dy": "0"
+          },
+          {
+            "tick": "6233",
+            "seq": "62",
+            "mask": "0",
+            "dx": "0",
+            "dy": "0"
+          },
+          {
+            "tick": "6236",
+            "seq": "63",
+            "mask": "8",
+            "dx": "1",
+            "dy": "0"
+          },
+          {
+            "tick": "6249",
+            "seq": "64",
+            "mask": "0",
+            "dx": "0",
+            "dy": "0"
+          },
+          {
+            "tick": "6276",
+            "seq": "65",
+            "mask": "2",
+            "dx": "-1",
+            "dy": "0"
+          },
+          {
+            "tick": "6285",
+            "seq": "66",
+            "mask": "6",
+            "dx": "-1",
+            "dy": "-1"
+          },
+          {
+            "tick": "6294",
+            "seq": "67",
+            "mask": "2",
+            "dx": "-1",
+            "dy": "0"
+          },
+          {
+            "tick": "6297",
+            "seq": "68",
+            "mask": "3",
+            "dx": "-1",
+            "dy": "1"
+          },
+          {
+            "tick": "6302",
+            "seq": "69",
+            "mask": "1",
+            "dx": "0",
+            "dy": "1"
+          },
+          {
+            "tick": "6315",
+            "seq": "70",
+            "mask": "9",
+            "dx": "1",
+            "dy": "1"
+          },
+          {
+            "tick": "6325",
+            "seq": "71",
+            "mask": "8",
+            "dx": "1",
+            "dy": "0"
+          },
+          {
+            "tick": "6351",
+            "seq": "72",
+            "mask": "0",
+            "dx": "0",
+            "dy": "0"
+          },
+          {
+            "tick": "6436",
+            "seq": "73",
+            "mask": "8",
+            "dx": "1",
+            "dy": "0"
+          },
+          {
+            "tick": "6461",
+            "seq": "74",
+            "mask": "0",
+            "dx": "0",
+            "dy": "0"
+          }
+        ],
+        "原始按下与方向清零样本": [
+          {
+            "client": 1,
+            "原始行": [
+              {
+                "行号": 4930,
+                "行": "[11-24 14:39:28.033][ info][.../MifaExpeditionArena/maps/EntryMap/script/mifa_arena.lua:30]: [MIFA] client=1 round=1 mode=manual tick=6213 event=INPUT player=3 seq=57 dx=1 dy=0 mask=8 source=hardware run=f5687a702af94175901896b7c84cde93"
+              },
+              {
+                "行号": 4935,
+                "行": "[11-24 14:39:28.367][ info][.../MifaExpeditionArena/maps/EntryMap/script/mifa_arena.lua:30]: [MIFA] client=1 round=1 mode=manual tick=6220 event=INPUT player=3 seq=58 dx=0 dy=0 mask=0 source=hardware run=f5687a702af94175901896b7c84cde93"
+              }
+            ]
+          },
+          {
+            "client": 2,
+            "原始行": [
+              {
+                "行号": 4926,
+                "行": "[11-24 14:39:28.033][ info][.../MifaExpeditionArena/maps/EntryMap/script/mifa_arena.lua:30]: [MIFA] client=2 round=1 mode=manual tick=6213 event=INPUT player=3 seq=57 dx=1 dy=0 mask=8 source=hardware run=f5687a702af94175901896b7c84cde93"
+              },
+              {
+                "行号": 4931,
+                "行": "[11-24 14:39:28.367][ info][.../MifaExpeditionArena/maps/EntryMap/script/mifa_arena.lua:30]: [MIFA] client=2 round=1 mode=manual tick=6220 event=INPUT player=3 seq=58 dx=0 dy=0 mask=0 source=hardware run=f5687a702af94175901896b7c84cde93"
+              }
+            ]
+          },
+          {
+            "client": 3,
+            "原始行": [
+              {
+                "行号": 4928,
+                "行": "[11-24 14:39:28.033][ info][.../MifaExpeditionArena/maps/EntryMap/script/mifa_arena.lua:30]: [MIFA] client=3 round=1 mode=manual tick=6213 event=INPUT player=3 seq=57 dx=1 dy=0 mask=8 source=hardware run=f5687a702af94175901896b7c84cde93"
+              },
+              {
+                "行号": 4936,
+                "行": "[11-24 14:39:28.367][ info][.../MifaExpeditionArena/maps/EntryMap/script/mifa_arena.lua:30]: [MIFA] client=3 round=1 mode=manual tick=6220 event=INPUT player=3 seq=58 dx=0 dy=0 mask=0 source=hardware run=f5687a702af94175901896b7c84cde93"
+              }
+            ]
+          },
+          {
+            "client": 4,
+            "原始行": [
+              {
+                "行号": 4930,
+                "行": "[11-24 14:39:28.033][ info][.../MifaExpeditionArena/maps/EntryMap/script/mifa_arena.lua:30]: [MIFA] client=4 round=1 mode=manual tick=6213 event=INPUT player=3 seq=57 dx=1 dy=0 mask=8 source=hardware run=f5687a702af94175901896b7c84cde93"
+              },
+              {
+                "行号": 4935,
+                "行": "[11-24 14:39:28.367][ info][.../MifaExpeditionArena/maps/EntryMap/script/mifa_arena.lua:30]: [MIFA] client=4 round=1 mode=manual tick=6220 event=INPUT player=3 seq=58 dx=0 dy=0 mask=0 source=hardware run=f5687a702af94175901896b7c84cde93"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "玩家": 4,
+        "各端窗口输入条数": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "状态": "未测",
+        "按键": "未测",
+        "四端输入一致": "未测",
+        "实际位移": "未测",
+        "持键移动同一发施法并命中": "未测"
+      }
+    ]
+  }
+}

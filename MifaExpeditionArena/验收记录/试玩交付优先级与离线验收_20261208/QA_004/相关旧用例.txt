@@ -1,0 +1,124 @@
+=== test_sync05_damage_offline ===
+SYNC05_POTION tick=61 target=1 id=r1.e12.l1.potion base=20.000000000 factor=1.300000000 requested=26.000000000 hp=50.000000->76.000000 actual=26.000000000 overflow=0.000000000 share_overflow=13.000000000 replay=gone
+SYNC05_POTION tick=62 target=1 id=r1.e13.l1.potion base=20.000000000 factor=1.300000000 requested=26.000000000 hp=76.000000->100.000000 actual=24.000000000 overflow=2.000000000 share_overflow=12.000000000 replay=gone
+SYNC05_IMMUNITY target=1 death=r1.m10.1 overkill=50 revived=50 applied_tick=60 last_tick=79 expired_tick=80 blocked_melee=r1.m10.2 blocked_ranged=r1.v11.1 post_expiry_draws=0 immune_sweep_hp=100 downstream_hp=650
+SYNC05_DAMAGE target=1 raw=40 armor=16 actual=34.058310855 after=65.941689145 dodge_key=r1.m10.5 dodge_actual=0 heal=8.855160821 friendly_raw=140 friendly_factor=0.1 friendly_actual=11.920408799 final_hp=62.876441168
+SYNC05_DAMAGE PASS
+exit=0
+=== test_piercing_missile_offline ===
+PASS historical damage range level 6/7 ownership and four slots; original base pool and level 3/5 cardinal offers.
+PASS straight swept missile: 6 contacts in path-distance/actor-ID order in 2 ticks, once per actor; enemy 140 and ally 14; no homing; full range 900 cm; terrain wins ties.
+PASS separate shots independently applied 140 and 154 HP; level 7 with power rank 1 applied 246.4 and ignited. Four synchronous source/encounter closures stopped the remainder of the segment.
+PASS pause, ghost/rescue, real death, departure, boss entry, settlement, reset and full effect release. Automatic starts in 200 ticks: 46, 91, 137, 182.
+exit=0
+=== test_crit_heal_offline ===
+PASS single/two seats: ordinary chest, renewal bonus and extra chest each grant a single owner
+MEASURE normal seat=1 target_loss=10.000000 actual_heal=0.000000 hp=40.000000
+MEASURE critical seat=1 target_loss=15.000000 actual_heal=0.045000 hp=40.045000
+MEASURE non_owner seat=2 target_loss=18.000000 actual_heal=0.000000 hp=35.000000
+MEASURE overkill seat=1 target_loss=1.250000 actual_heal=0.003750 hp=39.309050
+MEASURE cap seat=1 target_loss=150.000000 actual_heal=0.010000 hp=100.000000
+MEASURE full seat=1 target_loss=15.000000 actual_heal=0.000000 hp=100.000000
+MEASURE no_hp_loss seat=1 target_loss=0.000000 actual_heal=0.000000 hp=100.000000
+PASS one piercing flight: friendly critical costs 21 HP, two enemy losses 210 and 4 return 0.642 HP total; replay unchanged
+PASS three burn pulses inherited the original critical damage; no extra roll or healing on pulses
+PASS no healing after owner death and no carried-over healing in a fresh round
+PASS two holders crit the same 20-HP target on one tick: 15+5 actual damage, personal heals 0.045+0.015; duplicate submissions give no more healing
+exit=0
+=== test_dodge_heal_offline ===
+MEASURE unarmored_hit attack=40 before=65.000000 after=25.000000 delta=-40.000000 roll=100 replay=refused
+MEASURE unarmored_dodge attack=40 before=65.000000 after=73.000000 delta=+8.000000 roll=1 replay=refused
+MEASURE otherwise_lethal attack=40 before=2.000000 after=10.000000 delta=+8.000000 roll=1 replay=refused
+MEASURE teammate_dodge attack=40 before=65.000000 after=65.000000 delta=+0.000000 roll=1 replay=refused
+MEASURE armored_hit attack=40 before=65.000000 after=30.941689 delta=-34.058311 roll=100 replay=refused
+MEASURE armored_dodge attack=40 before=65.000000 after=71.811662 delta=+6.811662 roll=1 replay=refused
+MEASURE near_max attack=40 before=98.000000 after=100.000000 delta=+2.000000 roll=1 replay=refused
+MEASURE full attack=40 before=100.000000 after=100.000000 delta=+0.000000 roll=1 replay=refused
+MEASURE cross_tier attack=40 before=60.000000 after=65.038589 delta=+5.038589 roll=1 replay=refused
+MEASURE after_tier attack=1 before=65.038589 after=64.187131 delta=-0.851458 roll=100 replay=refused
+MEASURE new_run attack=40 before=65.000000 after=65.000000 delta=+0.000000 roll=1 replay=refused
+PASS ordinary and ranged enemy hits, armor and HP tier sampling, friendly dodge exclusion, seat ownership, capped healing, replay and reset.
+exit=0
+=== test_health_potion_offline ===
+PASS natural death roll 50/1000, WenZhu 55/1000, one drop per life, radius 96.000/96.001 cm, two-seat tie, full-health exclusion, 7 actual heal, CH_012 +24 and no pickup XP, boss clear.
+PASS trio contested real pickup: actual 10, ally heal 5/2, owner max +40 last; no cascading with another dual holder, reentrant retries gone. Full health +0/+40, two bottles +80, nearest-seat win, departed exclusion, role and run reset.
+PASS production combat.resolve spell kill credited to P1, roll 55 eligible; duplicate hit cannot drop twice; round settlement removes ground item once and disables old claims.
+exit=0
+=== test_sync04_matrix_offline ===
+SYNC04_MATRIX spell=SP_001 scenario=equal point=180,0 A=10 B=11 lock=10 cast_hits=1 hits=A hp=9896,10000 end=round_ended replays=1 keys=r1.b1.p1@0
+SYNC04_MATRIX spell=SP_001 scenario=first_dead point=180,0 A=10 B=11 lock=10 cast_hits=1 hits=A hp=0,10000 end=target_dead replays=1 keys=r1.b1.p1@0
+SYNC04_MATRIX spell=SP_001 scenario=owner_left point=180,0 A=10 B=11 lock=10 cast_hits=1 hits=A hp=9896,10000 end=left replays=1 keys=r1.b1.p1@0
+SYNC04_MATRIX spell=SP_002 scenario=equal point=120,0 A=10 B=11 lock=- cast_hits=2 hits=ABAB hp=9744,9744 end=completed replays=4 keys=r1.o1.l1.t10@0,r1.o1.l1.t11@0,r1.o1.l2.t10@21,r1.o1.l2.t11@21
+SYNC04_MATRIX spell=SP_002 scenario=first_dead point=120,0 A=10 B=11 lock=- cast_hits=2 hits=ABB hp=0,9744 end=completed replays=3 keys=r1.o1.l1.t10@0,r1.o1.l1.t11@0,r1.o1.l2.t11@21
+SYNC04_MATRIX spell=SP_002 scenario=owner_left point=120,0 A=10 B=11 lock=- cast_hits=2 hits=AB hp=9872,9872 end=left replays=2 keys=r1.o1.l1.t10@0,r1.o1.l1.t11@0
+SYNC04_MATRIX spell=SP_003 scenario=equal point=240,0 A=10 B=11 lock=10 cast_hits=0 hits=A hp=9990,10000 end=hit replays=1 keys=r1.s1@4
+SYNC04_MATRIX spell=SP_003 scenario=first_dead point=240,0 A=10 B=11 lock=10 cast_hits=0 hits=- hp=0,10000 end=target_dead replays=0 keys=-
+SYNC04_MATRIX spell=SP_003 scenario=owner_left point=240,0 A=10 B=11 lock=10 cast_hits=0 hits=A hp=9990,10000 end=hit replays=1 keys=r1.s1@4
+SYNC04_MATRIX spell=SP_004 scenario=equal point=240,0 A=10 B=11 lock=10 cast_hits=0 hits=AB hp=9835,9835 end=no_target replays=2 keys=r1.w1.t10@4,r1.w1.t11@5
+SYNC04_MATRIX spell=SP_004 scenario=first_dead point=240,0 A=10 B=11 lock=10 cast_hits=0 hits=B hp=0,9835 end=no_target replays=1 keys=r1.w1.t11@4
+SYNC04_MATRIX spell=SP_004 scenario=owner_left point=240,0 A=10 B=11 lock=10 cast_hits=0 hits=- hp=10000,10000 end=left replays=0 keys=-
+SYNC04_MATRIX spell=SP_005 scenario=equal point=160,0 A=10 B=11 lock=- cast_hits=0 hits=AB hp=9980,9980 end=owner_contact replays=2 keys=r1.a1.p1.t10@1,r1.a1.p1.t11@1
+SYNC04_MATRIX spell=SP_005 scenario=first_dead point=160,0 A=10 B=11 lock=- cast_hits=0 hits=B hp=0,9980 end=owner_contact replays=1 keys=r1.a1.p1.t11@1
+SYNC04_MATRIX spell=SP_005 scenario=owner_left point=160,0 A=10 B=11 lock=- cast_hits=0 hits=- hp=10000,10000 end=left replays=0 keys=-
+SYNC04_MATRIX spell=SP_006 scenario=equal point=240,0 A=10 B=11 lock=- cast_hits=0 hits=A hp=9882,10000 end=hit,range,range,range replays=1 keys=r1.s1@6
+SYNC04_MATRIX spell=SP_006 scenario=first_dead point=240,0 A=10 B=11 lock=- cast_hits=0 hits=B hp=0,9882 end=hit,range,range,range replays=1 keys=r1.s1@6
+SYNC04_MATRIX spell=SP_006 scenario=owner_left point=240,0 A=10 B=11 lock=- cast_hits=0 hits=A hp=9882,10000 end=hit,range,range,range replays=1 keys=r1.s1@6
+SYNC04_MATRIX spell=SP_007 scenario=equal point=-160,0 A=10 B=11 lock=- cast_hits=0 hits=AB hp=9980,9980 end=contact replays=2 keys=r1.a1.p1.t10@1,r1.a1.p1.t11@1
+SYNC04_MATRIX spell=SP_007 scenario=first_dead point=-160,0 A=10 B=11 lock=- cast_hits=0 hits=B hp=0,9980 end=contact replays=1 keys=r1.a1.p1.t11@1
+SYNC04_MATRIX spell=SP_007 scenario=owner_left point=-160,0 A=10 B=11 lock=- cast_hits=0 hits=- hp=10000,10000 end=left replays=0 keys=-
+SYNC04_MATRIX spell=SP_008 scenario=equal point=240,0 A=10 B=11 lock=10 cast_hits=0 hits=AB hp=9799,9799 end=landed replays=2 keys=r1.f1.t10@12,r1.f1.t11@12
+SYNC04_MATRIX spell=SP_008 scenario=first_dead point=240,0 A=10 B=11 lock=10 cast_hits=0 hits=B hp=0,9799 end=landed replays=1 keys=r1.f1.t11@12
+SYNC04_MATRIX spell=SP_008 scenario=owner_left point=240,0 A=10 B=11 lock=10 cast_hits=0 hits=- hp=10000,10000 end=left replays=0 keys=-
+SYNC04_MATRIX spell=SP_009 scenario=equal point=-360,0 A=10 B=11 lock=- cast_hits=0 hits=AB hp=9851,9851 end=completed replays=2 keys=r1.hx1.n1.t10@12,r1.hx1.n1.t11@12
+SYNC04_MATRIX spell=SP_009 scenario=first_dead point=-360,0 A=10 B=11 lock=- cast_hits=0 hits=B hp=0,9851 end=completed replays=1 keys=r1.hx1.n1.t11@12
+SYNC04_MATRIX spell=SP_009 scenario=owner_left point=-360,0 A=10 B=11 lock=- cast_hits=0 hits=- hp=10000,10000 end=left replays=0 keys=-
+SYNC04_MATRIX spell=SP_010 scenario=equal point=160,0 A=10 B=11 lock=- cast_hits=0 hits=AAAA hp=9488,10000 end=expired replays=4 keys=r1.pet1.a20.t10@20,r1.pet1.a40.t10@40,r1.pet1.a60.t10@60,r1.pet1.a80.t10@80
+SYNC04_MATRIX spell=SP_010 scenario=first_dead point=160,0 A=10 B=11 lock=- cast_hits=0 hits=BBBB hp=0,9488 end=expired replays=4 keys=r1.pet1.a20.t11@20,r1.pet1.a40.t11@40,r1.pet1.a60.t11@60,r1.pet1.a80.t11@80
+SYNC04_MATRIX spell=SP_010 scenario=owner_left point=160,0 A=10 B=11 lock=- cast_hits=0 hits=- hp=10000,10000 end=left replays=0 keys=-
+SYNC04_MATRIX spell=SP_011 scenario=equal point=240,0 A=10 B=11 lock=10 cast_hits=0 hits=AB hp=9860,9860 end=range replays=2 keys=r1.s1.t10@4,r1.s1.t11@4
+SYNC04_MATRIX spell=SP_011 scenario=first_dead point=240,0 A=10 B=11 lock=10 cast_hits=0 hits=B hp=0,9860 end=range replays=1 keys=r1.s1.t11@4
+SYNC04_MATRIX spell=SP_011 scenario=owner_left point=240,0 A=10 B=11 lock=10 cast_hits=0 hits=- hp=10000,10000 end=left replays=0 keys=-
+SYNC04_MATRIX spell=SP_012 scenario=equal point=240,0 A=10 B=11 lock=10 cast_hits=0 hits=ABAB hp=9886,9886 end=returned replays=4 keys=r1.rb1.l1.t10@3,r1.rb1.l1.t11@3,r1.rb1.l2.t10@12,r1.rb1.l2.t11@12
+SYNC04_MATRIX spell=SP_012 scenario=first_dead point=240,0 A=10 B=11 lock=10 cast_hits=0 hits=BB hp=0,9886 end=returned replays=2 keys=r1.rb1.l1.t11@3,r1.rb1.l2.t11@12
+SYNC04_MATRIX spell=SP_012 scenario=owner_left point=240,0 A=10 B=11 lock=10 cast_hits=0 hits=- hp=10000,10000 end=left replays=0 keys=-
+SYNC04_MATRIX spell=SP_013 scenario=equal point=240,0 A=10 B=11 lock=10 cast_hits=0 hits=ABABAB hp=9970,9970 end=expired replays=6 keys=r1.a1.p1.t10@10,r1.a1.p1.t11@10,r1.a1.p2.t10@20,r1.a1.p2.t11@20,r1.a1.p3.t10@30,r1.a1.p3.t11@30
+SYNC04_MATRIX spell=SP_013 scenario=first_dead point=240,0 A=10 B=11 lock=10 cast_hits=0 hits=BBB hp=0,9970 end=expired replays=3 keys=r1.a1.p1.t11@10,r1.a1.p2.t11@20,r1.a1.p3.t11@30
+SYNC04_MATRIX spell=SP_013 scenario=owner_left point=240,0 A=10 B=11 lock=10 cast_hits=0 hits=- hp=10000,10000 end=left replays=0 keys=-
+SYNC04_MATRIX spell=SP_014 scenario=equal point=240,0 A=10 B=11 lock=- cast_hits=0 hits=A hp=9958,10000 end=range replays=1 keys=r1.ph1.b2.t10@4
+SYNC04_MATRIX spell=SP_014 scenario=first_dead point=240,0 A=10 B=11 lock=- cast_hits=0 hits=B hp=0,9958 end=range replays=1 keys=r1.ph1.b2.t11@4
+SYNC04_MATRIX spell=SP_014 scenario=owner_left point=240,0 A=10 B=11 lock=- cast_hits=0 hits=- hp=10000,10000 end=left replays=0 keys=-
+SYNC04_MATRIX spell=SP_015 scenario=equal point=60,0 A=10 B=11 lock=- cast_hits=0 hits=ABABABABABABABAB hp=9616,9616 end=expired replays=16 keys=r1.road1.a6.t10@6,r1.road1.a6.t11@6,r1.road1.a12.t10@12,r1.road1.a12.t11@12,r1.road1.a18.t10@18,r1.road1.a18.t11@18,r1.road1.a24.t10@24,r1.road1.a24.t11@24,r1.road1.a30.t10@30,r1.road1.a30.t11@30,r1.road1.a36.t10@36,r1.road1.a36.t11@36,r1.road1.a42.t10@42,r1.road1.a42.t11@42,r1.road1.a48.t10@48,r1.road1.a48.t11@48
+SYNC04_MATRIX spell=SP_015 scenario=first_dead point=60,0 A=10 B=11 lock=- cast_hits=0 hits=BBBBBBBB hp=0,9616 end=expired replays=8 keys=r1.road1.a6.t11@6,r1.road1.a12.t11@12,r1.road1.a18.t11@18,r1.road1.a24.t11@24,r1.road1.a30.t11@30,r1.road1.a36.t11@36,r1.road1.a42.t11@42,r1.road1.a48.t11@48
+SYNC04_MATRIX spell=SP_015 scenario=owner_left point=60,0 A=10 B=11 lock=- cast_hits=0 hits=- hp=10000,10000 end=left replays=0 keys=-
+SYNC04_MATRIX spell=SP_016 scenario=equal point=60,0 A=10 B=11 lock=- cast_hits=0 hits=ABABABABABABABABABABABABABABABABABABABABABABABABABABABABABAB hp=8590,8590 end=expired replays=60 keys=r1.sc1.p1.t10@27,r1.sc1.p1.t11@27,r1.sc1.p2.t10@34,r1.sc1.p2.t11@34,r1.sc1.p3.t10@40,r1.sc1.p3.t11@40,r1.sc1.p4.t10@47,r1.sc1.p4.t11@47,r1.sc1.p5.t10@54,r1.sc1.p5.t11@54,r1.sc1.p6.t10@60,r1.sc1.p6.t11@60,r1.sc1.p7.t10@67,r1.sc1.p7.t11@67,r1.sc1.p8.t10@74,r1.sc1.p8.t11@74,r1.sc1.p9.t10@80,r1.sc1.p9.t11@80,r1.sc1.p10.t10@87,r1.sc1.p10.t11@87,r1.sc1.p11.t10@94,r1.sc1.p11.t11@94,r1.sc1.p12.t10@100,r1.sc1.p12.t11@100,r1.sc1.p13.t10@107,r1.sc1.p13.t11@107,r1.sc1.p14.t10@114,r1.sc1.p14.t11@114,r1.sc1.p15.t10@120,r1.sc1.p15.t11@120,r1.sc1.p16.t10@127,r1.sc1.p16.t11@127,r1.sc1.p17.t10@134,r1.sc1.p17.t11@134,r1.sc1.p18.t10@140,r1.sc1.p18.t11@140,r1.sc1.p19.t10@147,r1.sc1.p19.t11@147,r1.sc1.p20.t10@154,r1.sc1.p20.t11@154,r1.sc1.p21.t10@160,r1.sc1.p21.t11@160,r1.sc1.p22.t10@167,r1.sc1.p22.t11@167,r1.sc1.p23.t10@174,r1.sc1.p23.t11@174,r1.sc1.p24.t10@180,r1.sc1.p24.t11@180,r1.sc1.p25.t10@187,r1.sc1.p25.t11@187,r1.sc1.p26.t10@194,r1.sc1.p26.t11@194,r1.sc1.p27.t10@200,r1.sc1.p27.t11@200,r1.sc1.p28.t10@207,r1.sc1.p28.t11@207,r1.sc1.p29.t10@214,r1.sc1.p29.t11@214,r1.sc1.p30.t10@220,r1.sc1.p30.t11@220
+SYNC04_MATRIX spell=SP_016 scenario=first_dead point=60,0 A=10 B=11 lock=- cast_hits=0 hits=BBBBBBBBBBBBBBBBBBBBBBBBBBBBBB hp=0,8590 end=expired replays=30 keys=r1.sc1.p1.t11@27,r1.sc1.p2.t11@34,r1.sc1.p3.t11@40,r1.sc1.p4.t11@47,r1.sc1.p5.t11@54,r1.sc1.p6.t11@60,r1.sc1.p7.t11@67,r1.sc1.p8.t11@74,r1.sc1.p9.t11@80,r1.sc1.p10.t11@87,r1.sc1.p11.t11@94,r1.sc1.p12.t11@100,r1.sc1.p13.t11@107,r1.sc1.p14.t11@114,r1.sc1.p15.t11@120,r1.sc1.p16.t11@127,r1.sc1.p17.t11@134,r1.sc1.p18.t11@140,r1.sc1.p19.t11@147,r1.sc1.p20.t11@154,r1.sc1.p21.t11@160,r1.sc1.p22.t11@167,r1.sc1.p23.t11@174,r1.sc1.p24.t11@180,r1.sc1.p25.t11@187,r1.sc1.p26.t11@194,r1.sc1.p27.t11@200,r1.sc1.p28.t11@207,r1.sc1.p29.t11@214,r1.sc1.p30.t11@220
+SYNC04_MATRIX spell=SP_016 scenario=owner_left point=60,0 A=10 B=11 lock=- cast_hits=0 hits=- hp=10000,10000 end=left replays=0 keys=-
+SYNC04_MATRIX spell=SP_017 scenario=equal point=240,0 A=10 B=11 lock=10 cast_hits=0 hits=AB hp=9820,9820 end=closed replays=2 keys=r1.slam1.t10@4,r1.slam1.t11@4
+SYNC04_MATRIX spell=SP_017 scenario=first_dead point=240,0 A=10 B=11 lock=10 cast_hits=0 hits=B hp=0,9820 end=closed replays=1 keys=r1.slam1.t11@4
+SYNC04_MATRIX spell=SP_017 scenario=owner_left point=240,0 A=10 B=11 lock=10 cast_hits=0 hits=- hp=10000,10000 end=left replays=0 keys=-
+SYNC04_MATRIX spell=SP_018 scenario=equal point=140,0 A=10 B=11 lock=- cast_hits=2 hits=AB hp=9949,9949 end=expired replays=2 keys=r1.a1.p1.t10@0,r1.a1.p1.t11@0
+SYNC04_MATRIX spell=SP_018 scenario=first_dead point=140,0 A=10 B=11 lock=- cast_hits=2 hits=AB hp=0,9949 end=expired replays=2 keys=r1.a1.p1.t10@0,r1.a1.p1.t11@0
+SYNC04_MATRIX spell=SP_018 scenario=owner_left point=140,0 A=10 B=11 lock=- cast_hits=2 hits=AB hp=9949,9949 end=left replays=2 keys=r1.a1.p1.t10@0,r1.a1.p1.t11@0
+SYNC04_MATRIX spell=SP_019 scenario=equal point=130,0 A=10 B=11 lock=10 cast_hits=0 hits=AB hp=9920,9920 end=expired replays=2 keys=r1.barrage1.r1.t10@6,r1.barrage1.r1.t11@6
+SYNC04_MATRIX spell=SP_019 scenario=first_dead point=130,0 A=10 B=11 lock=10 cast_hits=0 hits=B hp=0,9920 end=expired replays=1 keys=r1.barrage1.r1.t11@6
+SYNC04_MATRIX spell=SP_019 scenario=owner_left point=130,0 A=10 B=11 lock=10 cast_hits=0 hits=- hp=10000,10000 end=left replays=0 keys=-
+SYNC04_MATRIX spell=SP_020 scenario=equal point=250,0 A=10 B=11 lock=- cast_hits=2 hits=ABABABAB hp=9440,9440 end=expired replays=8 keys=r1.sy1.a0.t10@0,r1.sy1.a0.t11@0,r1.sy1.a20.t10@20,r1.sy1.a20.t11@20,r1.sy1.a40.t10@40,r1.sy1.a40.t11@40,r1.sy1.a60.t10@60,r1.sy1.a60.t11@60
+SYNC04_MATRIX spell=SP_020 scenario=first_dead point=250,0 A=10 B=11 lock=- cast_hits=2 hits=ABBBB hp=0,9440 end=expired replays=5 keys=r1.sy1.a0.t10@0,r1.sy1.a0.t11@0,r1.sy1.a20.t11@20,r1.sy1.a40.t11@40,r1.sy1.a60.t11@60
+SYNC04_MATRIX spell=SP_020 scenario=owner_left point=250,0 A=10 B=11 lock=- cast_hits=2 hits=AB hp=9860,9860 end=left replays=2 keys=r1.sy1.a0.t10@0,r1.sy1.a0.t11@0
+SYNC04_MATRIX spell=SP_021 scenario=equal point=130,0 A=10 B=11 lock=- cast_hits=0 hits=AB hp=9862,9862 end=completed replays=2 keys=r1.sw1.t10@5,r1.sw1.t11@5
+SYNC04_MATRIX spell=SP_021 scenario=first_dead point=130,0 A=10 B=11 lock=- cast_hits=0 hits=B hp=0,9862 end=completed replays=1 keys=r1.sw1.t11@5
+SYNC04_MATRIX spell=SP_021 scenario=owner_left point=130,0 A=10 B=11 lock=- cast_hits=0 hits=- hp=10000,10000 end=left replays=0 keys=-
+SYNC04_MATRIX spell=SP_022 scenario=equal point=160,0 A=10 B=11 lock=- cast_hits=0 hits=AAAAAA hp=9286,10000 end=expired replays=6 keys=r1.vine1.a15.t10@15,r1.vine1.a30.t10@30,r1.vine1.a45.t10@45,r1.vine1.a60.t10@60,r1.vine1.a75.t10@75,r1.vine1.a89.t10@89
+SYNC04_MATRIX spell=SP_022 scenario=first_dead point=160,0 A=10 B=11 lock=- cast_hits=0 hits=BBBBBB hp=0,9286 end=expired replays=6 keys=r1.vine1.a15.t11@15,r1.vine1.a30.t11@30,r1.vine1.a45.t11@45,r1.vine1.a60.t11@60,r1.vine1.a75.t11@75,r1.vine1.a89.t11@89
+SYNC04_MATRIX spell=SP_022 scenario=owner_left point=160,0 A=10 B=11 lock=- cast_hits=0 hits=- hp=10000,10000 end=left replays=0 keys=-
+SYNC04_MATRIX spell=SP_023 scenario=equal point=360,0 A=10 B=11 lock=- cast_hits=0 hits=AB hp=9846,9846 end=completed replays=2 keys=r1.die1.t10@13,r1.die1.t11@13
+SYNC04_MATRIX spell=SP_023 scenario=first_dead point=360,0 A=10 B=11 lock=- cast_hits=0 hits=B hp=0,9846 end=completed replays=1 keys=r1.die1.t11@13
+SYNC04_MATRIX spell=SP_023 scenario=owner_left point=360,0 A=10 B=11 lock=- cast_hits=0 hits=- hp=10000,10000 end=left replays=0 keys=-
+SYNC04_MATRIX spell=SP_024 scenario=equal point=240,0 A=10 B=11 lock=10 cast_hits=0 hits=AB hp=9952,9952 end=completed replays=2 keys=r1.tr1.q1.t10@4,r1.tr1.q1.t11@4
+SYNC04_MATRIX spell=SP_024 scenario=first_dead point=240,0 A=10 B=11 lock=10 cast_hits=0 hits=B hp=0,9952 end=completed replays=1 keys=r1.tr1.q1.t11@4
+SYNC04_MATRIX spell=SP_024 scenario=owner_left point=240,0 A=10 B=11 lock=10 cast_hits=0 hits=- hp=10000,10000 end=left replays=0 keys=-
+SYNC04_MATRIX spell=SP_025 scenario=equal point=240,0 A=10 B=11 lock=10 cast_hits=0 hits=AB hp=9904,9904 end=arrived replays=2 keys=r1.buzz1.t10@9,r1.buzz1.t11@9
+SYNC04_MATRIX spell=SP_025 scenario=first_dead point=240,0 A=10 B=11 lock=10 cast_hits=0 hits=- hp=0,10000 end=target_lost replays=0 keys=-
+SYNC04_MATRIX spell=SP_025 scenario=owner_left point=240,0 A=10 B=11 lock=10 cast_hits=0 hits=- hp=10000,10000 end=left replays=0 keys=-
+SYNC04_MATRIX PASS spells=25 scenarios=3 rooms=75
+exit=0

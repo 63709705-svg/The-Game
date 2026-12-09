@@ -1,0 +1,72 @@
+local fixture,unit,point=assert(loadfile('playtest_assets/test_piercing_missile_offline.lua'))('fixtures_only')
+local SPELL='SP_019'
+local function scene()
+    local f=fixture(true,4000)
+    f.c.set_autocast(false)
+    local h=f:hero(1);assert(f.c.apply_upgrade(h,SPELL))
+    return f,f.c,h
+end
+local f,c,h=scene()
+local ally=f:hero(2,60,0)
+local objective=c.register_objective(unit(22,0),'EV_002',8000)
+local immune=f:enemy(30,0);immune.unit.flags['无敌']=true
+local out=f:enemy(1500.1,0)
+assert(not c.cast_spell(h,SPELL))
+local edge=f:enemy(1500,0);local tie=f:enemy(-1500,0)
+local cast=assert(c.cast_spell(h,SPELL))
+assert(cast.target==edge and cast.rows[3].points[2].x==1740)
+out.unit.p=point(1500,400);f:step(6)
+assert(edge.hits==1 and tie.hits==0 and immune.hits==0 and ally.hits==0 and objective.hits==0)
+print('PASS closed 1500 cm acquisition, rejected empty/outside and immune/ally/objective; deterministic tie-break.')
+
+f,c,h=scene()
+local aim=f:enemy(130,0);local joint=f:enemy(130,45);local edge2=f:enemy(250,-140)
+local beyond=f:enemy(250,-140.2);local gap=f:enemy(190,0);local arriving=f:enemy(440,340)
+cast=assert(c.cast_spell(h,SPELL));h.unit.p=point(0,320);aim.unit.p=point(-400,-400)
+f:step(5);assert(joint.hits==0 and cast.rows[1].height==30)
+c.set_paused(true);f:step(20);assert(cast.age==5 and not c.cast_spell(h,SPELL));c.set_paused(false)
+f:step(1);assert(cast.landed==1 and joint.hits==1 and aim.hits==0 and cast.rows[1].height==7)
+assert(not c.resolve(cast.key..'.r1.t'..joint.id,'spell',h,joint,80))
+arriving.unit.p=point(250,90);f:step(4)
+assert(cast.landed==2 and edge2.hits==1 and beyond.hits==0 and arriving.hits==1)
+arriving.unit.p=point(370,-90);f:step(4)
+assert(arriving.hits==2 and joint.hits==1 and beyond.hits==0 and gap.hits==0)
+f:step(4);assert(cast.age==18 and cast.ended=='expired' and #c.barrage.instances()==0)
+print('PASS all three fixed rows, ticks 6/10/14, pause, closed 50cm disk, same-row overlap dedup, movement between two rows, expiry.')
+
+f,c,h=scene()
+aim=f:enemy(0,0);cast=assert(c.cast_spell(h,SPELL))
+local q=cast.rows[2].points[2]
+assert(math.abs(q.x-120)<.001 and math.abs(q.y)<.001)
+local p=f:hero(2,0,5);assert(c.apply_upgrade(p,SPELL) and c.apply_upgrade(p,SPELL))
+local peer=assert(c.cast_spell(p,SPELL));assert(peer.damage>cast.damage and peer.key~=cast.key)
+c.leave_seat(1,'fixture');f:step(6)
+assert(cast.ended=='left' and peer.landed==1 and aim.hits==1 and #c.barrage.instances()==1)
+print('PASS coincident target uses the facing vector; two owners have independent snapshots and cleanup.')
+
+for _,reason in ipairs({'left','source_dead','boss_entry','round_ended','restart'}) do
+    f,c,h=scene()
+    local victim=f:enemy(120,0,10);local next_target=f:enemy(125,10)
+    cast=assert(c.cast_spell(h,SPELL))
+    f.world.on_enemy_death=function(target)
+        assert(target==victim)
+        if reason=='left' then c.leave_seat(1,'fixture')
+        elseif reason=='source_dead' then c.set_ghost(h,true)
+        elseif reason=='boss_entry' then c.begin_boss()
+        elseif reason=='round_ended' then c.finish_round()
+        else c.clear(reason) end
+    end
+    f:step(16)
+    local ends=f:records('BARRAGE_END',SPELL)
+    assert(cast.ended==reason and #ends==1 and ends[1].hits=='1' and next_target.hits==0)
+    assert(#f:records('BARRAGE_LAND',SPELL)==3 and #c.barrage.instances()==0)
+end
+print('PASS synchronous lethal impact cannot resume later enemies or rows after departure, ghost, boss, finish or restart.')
+
+f,c,h=scene()
+local target=f:enemy(90,0,50000)
+c.set_autocast(true);f:step(114)
+local starts=f:records('BARRAGE_START',SPELL)
+assert(#starts==3 and starts[1].tick==38 and starts[2].tick==76 and starts[3].tick==114)
+local demo=fixture(false);assert(not demo.c.apply_upgrade(demo:hero(1),SPELL))
+print('PASS natural 0.53/s schedule at effective ticks 38, 76, 114; demo pool excludes SP_019.')

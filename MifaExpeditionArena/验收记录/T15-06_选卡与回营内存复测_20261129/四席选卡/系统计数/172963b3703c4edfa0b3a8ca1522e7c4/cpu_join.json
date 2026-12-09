@@ -1,0 +1,923 @@
+{
+  "sample_period_s": 0.25,
+  "thread_row_format": "<dIIQQIHH",
+  "row_fields": [
+    "qpc_s",
+    "pid",
+    "tid",
+    "kernel_100ns",
+    "user_100ns",
+    "context_switches",
+    "state",
+    "wait_reason"
+  ],
+  "cpu_sample_wall_cost_ms": {
+    "288400": {
+      "median": 23.556,
+      "max": 59.49,
+      "samples": 2038
+    },
+    "286008": {
+      "median": 23.615,
+      "max": 59.546,
+      "samples": 2039
+    },
+    "293360": {
+      "median": 23.655,
+      "max": 59.589,
+      "samples": 2038
+    },
+    "285624": {
+      "median": 23.705,
+      "max": 59.631,
+      "samples": 2038
+    }
+  },
+  "menu_peaks_at_least_250ms": [
+    {
+      "seat": "2",
+      "pid": "286008",
+      "begin_qpc_s": "1947716.3712636",
+      "end_qpc_s": "1947717.8893706",
+      "ms": "1518.107",
+      "choice_relation": "inside_choice",
+      "choice_tick": "8730",
+      "counter_window_s": 2.03382,
+      "minimum_available_MiB": 233.37,
+      "delta_total_process_page_faults": 4940,
+      "delta_process_read_bytes": 140440,
+      "delta_process_read_operations": 87,
+      "peak_system_page_reads_per_s": 15.992,
+      "peak_system_pages_input_per_s": 127.935,
+      "cpu_outer_window_s": 1.7518,
+      "process_user_cpu_ms": 562.5,
+      "process_kernel_cpu_ms": 2437.5,
+      "process_hard_fault_delta": 0,
+      "thread_samples_including_bounds": 8,
+      "most_cpu_threads": [
+        {
+          "tid": 286632,
+          "cpu_ms": 1343.75,
+          "context_switches": 9761,
+          "states": [
+            [
+              0.0,
+              5,
+              15
+            ],
+            [
+              0.25,
+              2,
+              null
+            ],
+            [
+              0.5,
+              2,
+              null
+            ],
+            [
+              0.75,
+              2,
+              null
+            ],
+            [
+              1.001,
+              2,
+              null
+            ],
+            [
+              1.251,
+              2,
+              null
+            ],
+            [
+              1.501,
+              2,
+              null
+            ],
+            [
+              1.752,
+              2,
+              null
+            ]
+          ]
+        },
+        {
+          "tid": 285900,
+          "cpu_ms": 1187.5,
+          "context_switches": 339,
+          "states": [
+            [
+              0.0,
+              5,
+              15
+            ],
+            [
+              0.25,
+              2,
+              null
+            ],
+            [
+              0.5,
+              2,
+              null
+            ],
+            [
+              0.75,
+              2,
+              null
+            ],
+            [
+              1.001,
+              2,
+              null
+            ],
+            [
+              1.251,
+              2,
+              null
+            ],
+            [
+              1.501,
+              5,
+              15
+            ],
+            [
+              1.752,
+              5,
+              15
+            ]
+          ]
+        },
+        {
+          "tid": 292912,
+          "cpu_ms": 218.75,
+          "context_switches": 108,
+          "states": [
+            [
+              0.0,
+              5,
+              15
+            ],
+            [
+              0.25,
+              5,
+              15
+            ],
+            [
+              0.5,
+              5,
+              15
+            ],
+            [
+              0.75,
+              5,
+              15
+            ],
+            [
+              1.001,
+              5,
+              15
+            ],
+            [
+              1.251,
+              5,
+              15
+            ],
+            [
+              1.501,
+              2,
+              null
+            ],
+            [
+              1.752,
+              5,
+              6
+            ]
+          ]
+        },
+        {
+          "tid": 292916,
+          "cpu_ms": 140.625,
+          "context_switches": 357,
+          "states": [
+            [
+              0.0,
+              5,
+              15
+            ],
+            [
+              0.25,
+              5,
+              15
+            ],
+            [
+              0.5,
+              5,
+              15
+            ],
+            [
+              0.75,
+              5,
+              15
+            ],
+            [
+              1.001,
+              5,
+              15
+            ],
+            [
+              1.251,
+              5,
+              15
+            ],
+            [
+              1.501,
+              5,
+              15
+            ],
+            [
+              1.752,
+              5,
+              15
+            ]
+          ]
+        },
+        {
+          "tid": 293048,
+          "cpu_ms": 46.875,
+          "context_switches": 159,
+          "states": [
+            [
+              0.0,
+              5,
+              15
+            ],
+            [
+              0.25,
+              5,
+              15
+            ],
+            [
+              0.5,
+              5,
+              15
+            ],
+            [
+              0.75,
+              5,
+              15
+            ],
+            [
+              1.001,
+              5,
+              15
+            ],
+            [
+              1.251,
+              5,
+              15
+            ],
+            [
+              1.501,
+              5,
+              15
+            ],
+            [
+              1.752,
+              5,
+              15
+            ]
+          ]
+        },
+        {
+          "tid": 292868,
+          "cpu_ms": 15.625,
+          "context_switches": 192,
+          "states": [
+            [
+              0.0,
+              5,
+              15
+            ],
+            [
+              0.25,
+              5,
+              15
+            ],
+            [
+              0.5,
+              5,
+              15
+            ],
+            [
+              0.75,
+              5,
+              15
+            ],
+            [
+              1.001,
+              5,
+              15
+            ],
+            [
+              1.251,
+              5,
+              15
+            ],
+            [
+              1.501,
+              5,
+              15
+            ],
+            [
+              1.752,
+              5,
+              15
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "seat": "3",
+      "pid": "293360",
+      "begin_qpc_s": "1947351.2470654",
+      "end_qpc_s": "1947352.5023624",
+      "ms": "1255.297",
+      "choice_relation": "inside_choice",
+      "choice_tick": "1710",
+      "counter_window_s": 2.01051,
+      "minimum_available_MiB": 209.51,
+      "delta_total_process_page_faults": 4478,
+      "delta_process_read_bytes": 227655,
+      "delta_process_read_operations": 90,
+      "peak_system_page_reads_per_s": 17.997,
+      "peak_system_pages_input_per_s": 73.988,
+      "cpu_outer_window_s": 1.5263,
+      "process_user_cpu_ms": 359.38,
+      "process_kernel_cpu_ms": 2156.25,
+      "process_hard_fault_delta": 0,
+      "thread_samples_including_bounds": 7,
+      "most_cpu_threads": [
+        {
+          "tid": 293364,
+          "cpu_ms": 1109.375,
+          "context_switches": 12561,
+          "states": [
+            [
+              0.0,
+              2,
+              null
+            ],
+            [
+              0.272,
+              1,
+              null
+            ],
+            [
+              0.524,
+              2,
+              null
+            ],
+            [
+              0.775,
+              2,
+              null
+            ],
+            [
+              1.026,
+              2,
+              null
+            ],
+            [
+              1.276,
+              2,
+              null
+            ],
+            [
+              1.526,
+              5,
+              15
+            ]
+          ]
+        },
+        {
+          "tid": 293388,
+          "cpu_ms": 1000.0,
+          "context_switches": 375,
+          "states": [
+            [
+              0.0,
+              5,
+              15
+            ],
+            [
+              0.272,
+              2,
+              null
+            ],
+            [
+              0.524,
+              2,
+              null
+            ],
+            [
+              0.775,
+              2,
+              null
+            ],
+            [
+              1.026,
+              2,
+              null
+            ],
+            [
+              1.276,
+              5,
+              15
+            ],
+            [
+              1.526,
+              5,
+              15
+            ]
+          ]
+        },
+        {
+          "tid": 286868,
+          "cpu_ms": 171.875,
+          "context_switches": 190,
+          "states": [
+            [
+              0.0,
+              2,
+              null
+            ],
+            [
+              0.272,
+              5,
+              15
+            ],
+            [
+              0.524,
+              5,
+              15
+            ],
+            [
+              0.775,
+              5,
+              15
+            ],
+            [
+              1.026,
+              5,
+              15
+            ],
+            [
+              1.276,
+              2,
+              null
+            ],
+            [
+              1.526,
+              5,
+              6
+            ]
+          ]
+        },
+        {
+          "tid": 287724,
+          "cpu_ms": 125.0,
+          "context_switches": 754,
+          "states": [
+            [
+              0.0,
+              5,
+              15
+            ],
+            [
+              0.272,
+              5,
+              15
+            ],
+            [
+              0.524,
+              5,
+              15
+            ],
+            [
+              0.775,
+              5,
+              15
+            ],
+            [
+              1.026,
+              5,
+              15
+            ],
+            [
+              1.276,
+              5,
+              15
+            ],
+            [
+              1.526,
+              5,
+              15
+            ]
+          ]
+        },
+        {
+          "tid": 293632,
+          "cpu_ms": 62.5,
+          "context_switches": 201,
+          "states": [
+            [
+              0.0,
+              5,
+              15
+            ],
+            [
+              0.272,
+              5,
+              15
+            ],
+            [
+              0.524,
+              5,
+              15
+            ],
+            [
+              0.775,
+              5,
+              15
+            ],
+            [
+              1.026,
+              5,
+              15
+            ],
+            [
+              1.276,
+              5,
+              15
+            ],
+            [
+              1.526,
+              5,
+              15
+            ]
+          ]
+        },
+        {
+          "tid": 293028,
+          "cpu_ms": 31.25,
+          "context_switches": 136,
+          "states": [
+            [
+              0.0,
+              5,
+              6
+            ],
+            [
+              0.272,
+              5,
+              6
+            ],
+            [
+              0.524,
+              5,
+              6
+            ],
+            [
+              0.775,
+              5,
+              6
+            ],
+            [
+              1.026,
+              5,
+              6
+            ],
+            [
+              1.276,
+              5,
+              6
+            ],
+            [
+              1.526,
+              5,
+              6
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "seat": "4",
+      "pid": "285624",
+      "begin_qpc_s": "1947466.8182948",
+      "end_qpc_s": "1947468.2349838",
+      "ms": "1416.689",
+      "choice_relation": "inside_choice",
+      "choice_tick": "3952",
+      "counter_window_s": 2.04374,
+      "minimum_available_MiB": 201.78,
+      "delta_total_process_page_faults": 4602,
+      "delta_process_read_bytes": 8124,
+      "delta_process_read_operations": 10,
+      "peak_system_page_reads_per_s": 32.326,
+      "peak_system_pages_input_per_s": 171.138,
+      "cpu_outer_window_s": 1.7721,
+      "process_user_cpu_ms": 296.88,
+      "process_kernel_cpu_ms": 2265.62,
+      "process_hard_fault_delta": 0,
+      "thread_samples_including_bounds": 8,
+      "most_cpu_threads": [
+        {
+          "tid": 288372,
+          "cpu_ms": 1156.25,
+          "context_switches": 368,
+          "states": [
+            [
+              0.0,
+              5,
+              15
+            ],
+            [
+              0.255,
+              5,
+              15
+            ],
+            [
+              0.51,
+              2,
+              null
+            ],
+            [
+              0.76,
+              2,
+              null
+            ],
+            [
+              1.011,
+              2,
+              null
+            ],
+            [
+              1.272,
+              2,
+              null
+            ],
+            [
+              1.522,
+              5,
+              15
+            ],
+            [
+              1.772,
+              5,
+              15
+            ]
+          ]
+        },
+        {
+          "tid": 285948,
+          "cpu_ms": 1015.625,
+          "context_switches": 29541,
+          "states": [
+            [
+              0.0,
+              5,
+              15
+            ],
+            [
+              0.255,
+              5,
+              15
+            ],
+            [
+              0.51,
+              2,
+              null
+            ],
+            [
+              0.76,
+              2,
+              null
+            ],
+            [
+              1.011,
+              2,
+              null
+            ],
+            [
+              1.272,
+              2,
+              null
+            ],
+            [
+              1.522,
+              2,
+              null
+            ],
+            [
+              1.772,
+              2,
+              null
+            ]
+          ]
+        },
+        {
+          "tid": 293928,
+          "cpu_ms": 156.25,
+          "context_switches": 103,
+          "states": [
+            [
+              0.0,
+              5,
+              6
+            ],
+            [
+              0.255,
+              5,
+              15
+            ],
+            [
+              0.51,
+              5,
+              15
+            ],
+            [
+              0.76,
+              5,
+              15
+            ],
+            [
+              1.011,
+              5,
+              15
+            ],
+            [
+              1.272,
+              5,
+              15
+            ],
+            [
+              1.522,
+              2,
+              null
+            ],
+            [
+              1.772,
+              5,
+              6
+            ]
+          ]
+        },
+        {
+          "tid": 293948,
+          "cpu_ms": 109.375,
+          "context_switches": 540,
+          "states": [
+            [
+              0.0,
+              5,
+              15
+            ],
+            [
+              0.255,
+              2,
+              null
+            ],
+            [
+              0.51,
+              5,
+              15
+            ],
+            [
+              0.76,
+              5,
+              15
+            ],
+            [
+              1.011,
+              5,
+              15
+            ],
+            [
+              1.272,
+              5,
+              15
+            ],
+            [
+              1.522,
+              5,
+              15
+            ],
+            [
+              1.772,
+              5,
+              15
+            ]
+          ]
+        },
+        {
+          "tid": 294236,
+          "cpu_ms": 46.875,
+          "context_switches": 78,
+          "states": [
+            [
+              0.0,
+              5,
+              15
+            ],
+            [
+              0.255,
+              5,
+              15
+            ],
+            [
+              0.51,
+              5,
+              15
+            ],
+            [
+              0.76,
+              5,
+              15
+            ],
+            [
+              1.011,
+              5,
+              15
+            ],
+            [
+              1.272,
+              5,
+              15
+            ],
+            [
+              1.522,
+              5,
+              15
+            ],
+            [
+              1.772,
+              5,
+              15
+            ]
+          ]
+        },
+        {
+          "tid": 294564,
+          "cpu_ms": 31.25,
+          "context_switches": 60,
+          "states": [
+            [
+              0.0,
+              5,
+              15
+            ],
+            [
+              0.255,
+              5,
+              15
+            ],
+            [
+              0.51,
+              5,
+              15
+            ],
+            [
+              0.76,
+              5,
+              15
+            ],
+            [
+              1.011,
+              5,
+              15
+            ],
+            [
+              1.272,
+              5,
+              15
+            ],
+            [
+              1.522,
+              5,
+              15
+            ],
+            [
+              1.772,
+              5,
+              15
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

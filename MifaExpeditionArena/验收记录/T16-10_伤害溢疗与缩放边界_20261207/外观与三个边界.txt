@@ -1,0 +1,351 @@
+TRACE 1 0 UNIT_ACTION kind=EN_001 actor=10 life=1 unit=101 model=203042 action=spawn clip=idle1 socket=none key=none fx=0
+TRACE 1 0 ENEMY_CREATED target=10 template=201339863 model=203042 hp=30.00 invulnerable=0 kind=EN_001 model_path=swap
+TRACE 1 0 UNIT_ACTION kind=EN_001 actor=11 life=1 unit=102 model=203042 action=spawn clip=idle1 socket=none key=none fx=0
+TRACE 1 0 ENEMY_CREATED target=11 template=201339863 model=203042 hp=30.00 invulnerable=0 kind=EN_001 model_path=swap
+TRACE 1 0 UNIT_ACTION kind=EN_001 actor=12 life=1 unit=103 model=203042 action=spawn clip=idle1 socket=none key=none fx=0
+TRACE 1 0 ENEMY_CREATED target=12 template=201339863 model=203042 hp=30.00 invulnerable=0 kind=EN_001 model_path=swap
+TRACE 1 0 UNIT_ACTION kind=EN_001 actor=13 life=1 unit=104 model=203042 action=spawn clip=idle1 socket=none key=none fx=0
+TRACE 1 0 ENEMY_CREATED target=13 template=201339863 model=203042 hp=30.00 invulnerable=0 kind=EN_001 model_path=swap
+TRACE 1 0 ACTOR_REMOVED target=10 team=enemy reason=fixture
+TRACE 1 0 ACTOR_REMOVED target=11 team=enemy reason=fixture
+TRACE 1 0 ACTOR_REMOVED target=12 team=enemy reason=fixture
+TRACE 1 0 ACTOR_REMOVED target=13 team=enemy reason=fixture
+TRACE 1 0 ACTOR_REMOVED target=2 team=hero reason=fixture
+TRACE 1 0 ACTOR_REMOVED target=3 team=hero reason=fixture
+TRACE 1 0 ACTOR_REMOVED target=4 team=hero reason=fixture
+GEOMETRY_SDK api=api_get_x_scale status=read detail=1
+GEOMETRY_SDK api=api_get_y_scale status=read detail=1
+GEOMETRY_SDK api=api_get_z_scale status=read detail=1
+GEOMETRY_SDK api=api_get_scale status=unavailable detail=playtest_assets/test_sync05_geometry_offline.lua:27:_unavailable_on_this_native_creature
+GEOMETRY_SDK api=api_get_model_scale status=read detail=1
+GEOMETRY_SDK api=api_get_unit_collision_radius status=read detail=70
+GEOMETRY_SDK api=api_set_unit_scale status=written input=0.600000,0.600000,0.600000 detail=nil
+GEOMETRY_SDK api=api_set_unit_scale status=written input=1.000000,1.000000,1.000000 detail=nil
+GEOMETRY_PREFLIGHT method=axes requested=0.600 axis_x=0.600000 axis_y=0.600000 axis_z=0.600000 navigation=42.000000
+GEOMETRY_SDK api=api_get_x_scale status=read detail=1
+GEOMETRY_SDK api=api_get_y_scale status=read detail=1
+GEOMETRY_SDK api=api_get_z_scale status=read detail=1
+GEOMETRY_SDK api=api_get_scale status=unavailable detail=playtest_assets/test_sync05_geometry_offline.lua:27:_unavailable_on_this_native_creature
+GEOMETRY_SDK api=api_get_model_scale status=read detail=1
+GEOMETRY_SDK api=api_get_unit_collision_radius status=read detail=70
+GEOMETRY_SDK api=api_set_unit_scale status=written input=1.000000,1.000000,1.000000 detail=nil
+GEOMETRY_PROBE case=geometry_100 method=axes axis_x=1.000000 axis_y=1.000000 axis_z=1.000000 unit_scale=unavailable model_scalar=1.000000 navigation=70.000000 kind=model requested=1.000
+TRACE 1 5 UNIT_ACTION kind=EN_001 actor=14 life=1 unit=105 model=203042 action=spawn clip=idle1 socket=none key=none fx=0
+TRACE 1 5 ENEMY_CREATED target=14 template=201339863 model=203042 hp=30.00 invulnerable=0 kind=EN_001 model_path=swap
+TRACE 1 10 ENEMY_TARGET enemy=14 player=1 distance=109.00 previous=0 kind=EN_001 life=1
+TRACE 1 10 ENEMY_MELEE_WINDUP enemy=14 player=1 resolve=20 distance=109.00
+TRACE 1 20 HIT_RESOLVED key=r1.m14.1 kind=melee source=14 target=1 cast=0 source_life=1 target_life=1 raw=6.000000000 armor=0 x=0.00 y=0.00 moving=0 target_moving=0 source_alive=1 message_id=hit.r1.m14.1 parent_message_id=- match_id=local.r1
+TRACE 1 20 DAMAGE_APPLIED key=r1.m14.1 kind=melee source=14 target=1 cast=0 source_life=1 target_life=1 raw=6.000000000 armor=0 before=100.00 after=94.00 actual=94.00 amount=6.00 hits=1 direct=6.000000000 after_armor=6.000000000 friendly_multiplier=1 invulnerable=0 hp_before=100.000000000 hp_after=94.000000000 hp_loss=6.000000000 overkill=0.000000000 message_id=damage.r1.m14.1 parent_message_id=hit.r1.m14.1 match_id=local.r1
+TRACE 1 20 UNIT_ACTION kind=EN_001 actor=14 life=1 unit=105 model=203042 action=melee clip=attack1 socket=none key=r1.m14.1 fx=0
+TRACE 1 20 ENEMY_MELEE enemy=14 player=1 distance=109.00 damage=6 next=50 reach_cm=110
+GEOMETRY_PROBE case=geometry_100_hit1 method=axes axis_x=1.000000 axis_y=1.000000 axis_z=1.000000 unit_scale=unavailable model_scalar=1.000000 navigation=70.000000 kind=crawler requested=109.000 measured=109.000000000 limit=110 before=100.000 after=94.000
+TRACE 1 26 ACTOR_REMOVED target=14 team=enemy reason=geometry
+TRACE 1 26 UNIT_ACTION kind=EN_001 actor=15 life=1 unit=106 model=203042 action=spawn clip=idle1 socket=none key=none fx=0
+TRACE 1 26 ENEMY_CREATED target=15 template=201339863 model=203042 hp=30.00 invulnerable=0 kind=EN_001 model_path=swap
+TRACE 1 30 ENEMY_TARGET enemy=15 player=1 distance=110.00 previous=0 kind=EN_001 life=1
+TRACE 1 30 ENEMY_MELEE_WINDUP enemy=15 player=1 resolve=40 distance=110.00
+TRACE 1 40 HIT_RESOLVED key=r1.m15.1 kind=melee source=15 target=1 cast=0 source_life=1 target_life=1 raw=6.000000000 armor=0 x=0.00 y=0.00 moving=0 target_moving=0 source_alive=1 message_id=hit.r1.m15.1 parent_message_id=- match_id=local.r1
+TRACE 1 40 DAMAGE_APPLIED key=r1.m15.1 kind=melee source=15 target=1 cast=0 source_life=1 target_life=1 raw=6.000000000 armor=0 before=94.00 after=88.00 actual=88.00 amount=6.00 hits=2 direct=6.000000000 after_armor=6.000000000 friendly_multiplier=1 invulnerable=0 hp_before=94.000000000 hp_after=88.000000000 hp_loss=6.000000000 overkill=0.000000000 message_id=damage.r1.m15.1 parent_message_id=hit.r1.m15.1 match_id=local.r1
+TRACE 1 40 UNIT_ACTION kind=EN_001 actor=15 life=1 unit=106 model=203042 action=melee clip=attack1 socket=none key=r1.m15.1 fx=0
+TRACE 1 40 ENEMY_MELEE enemy=15 player=1 distance=110.00 damage=6 next=70 reach_cm=110
+GEOMETRY_PROBE case=geometry_100_hit2 method=axes axis_x=1.000000 axis_y=1.000000 axis_z=1.000000 unit_scale=unavailable model_scalar=1.000000 navigation=70.000000 kind=crawler requested=110.000 measured=110.000000000 limit=110 before=94.000 after=88.000
+TRACE 1 47 ACTOR_REMOVED target=15 team=enemy reason=geometry
+TRACE 1 47 UNIT_ACTION kind=EN_001 actor=16 life=1 unit=107 model=203042 action=spawn clip=idle1 socket=none key=none fx=0
+TRACE 1 47 ENEMY_CREATED target=16 template=201339863 model=203042 hp=30.00 invulnerable=0 kind=EN_001 model_path=swap
+TRACE 1 50 ENEMY_TARGET enemy=16 player=1 distance=111.00 previous=0 kind=EN_001 life=1
+TRACE 1 50 UNIT_ACTION kind=EN_001 actor=16 life=1 unit=107 model=203042 action=walk clip=walk socket=none key=none fx=0
+GEOMETRY_PROBE case=geometry_100_hit3 method=axes axis_x=1.000000 axis_y=1.000000 axis_z=1.000000 unit_scale=unavailable model_scalar=1.000000 navigation=70.000000 kind=crawler requested=111.000 measured=111.000000000 limit=110 before=88.000 after=88.000
+TRACE 1 68 ACTOR_REMOVED target=16 team=enemy reason=geometry
+TRACE 1 68 UNIT_ACTION kind=EN_001 actor=17 life=1 unit=108 model=203042 action=spawn clip=idle1 socket=none key=none fx=0
+TRACE 1 68 ENEMY_CREATED target=17 template=201339863 model=203042 hp=30.00 invulnerable=0 kind=EN_001 model_path=swap
+TRACE 1 68 HIT_RESOLVED key=geometry.geometry_100_shard1 kind=spell source=1 target=17 cast=0 source_life=1 target_life=1 raw=30.000000000 armor=0 x=0.00 y=350.00 moving=0 target_moving=0 source_alive=1 message_id=hit.actor17.l1.geometry.geometry_100_shard1 parent_message_id=- match_id=local.r1
+TRACE 1 68 DAMAGE_APPLIED key=geometry.geometry_100_shard1 kind=spell source=1 target=17 cast=0 source_life=1 target_life=1 raw=30.000000000 armor=0 before=30.00 after=0.00 actual=0.00 amount=30.00 hits=1 direct=30.000000000 after_armor=30.000000000 friendly_multiplier=1 invulnerable=0 hp_before=30.000000000 hp_after=0.000000000 hp_loss=30.000000000 overkill=0.000000000 message_id=damage.actor17.l1.geometry.geometry_100_shard1 parent_message_id=hit.actor17.l1.geometry.geometry_100_shard1 match_id=local.r1
+TRACE 1 68 UNIT_ACTION kind=EN_001 actor=17 life=1 unit=108 model=203042 action=death clip=die socket=none key=geometry.geometry_100_shard1 fx=0
+TRACE 1 68 UNIT_DIED key=geometry.geometry_100_shard1 kind=spell source=1 target=17 team=enemy deaths=1 hits=1 life=1 message_id=death.enemy.17.l1 parent_message_id=damage.actor17.l1.geometry.geometry_100_shard1 match_id=local.r1
+TRACE 1 68 XP_ORB_DROP id=r1.e17.l1 source=17 kind=EN_001 x=-32.00 y=350.00 death_x=0.00 death_y=350.00 amount=4 offset=32.00 message_id=drop.e17.l1 parent_message_id=death.enemy.17.l1 match_id=local.r1
+TRACE 1 69 XP_ATTRACT id=r1.e17.l1 player=1 contenders=1 count=1 x=-32.000 y=350.000 target_x=207.000 target_y=350.000
+GEOMETRY_PROBE case=geometry_100_shard1 method=axes axis_x=1.000000 axis_y=1.000000 axis_z=1.000000 unit_scale=unavailable model_scalar=1.000000 navigation=70.000000 kind=shard requested=239.000 measured=239.000000000 limit=240 birth=newborn result=attracting xp_before=0 xp_after=0 paused=0
+TRACE 1 69 ACTOR_REMOVED target=17 team=enemy reason=geometry
+TRACE 1 69 UNIT_ACTION kind=EN_001 actor=18 life=1 unit=109 model=203042 action=spawn clip=idle1 socket=none key=none fx=0
+TRACE 1 69 ENEMY_CREATED target=18 template=201339863 model=203042 hp=30.00 invulnerable=0 kind=EN_001 model_path=swap
+TRACE 1 69 HIT_RESOLVED key=geometry.geometry_100_shard2 kind=spell source=1 target=18 cast=0 source_life=1 target_life=1 raw=30.000000000 armor=0 x=0.00 y=350.00 moving=0 target_moving=0 source_alive=1 message_id=hit.actor18.l1.geometry.geometry_100_shard2 parent_message_id=- match_id=local.r1
+TRACE 1 69 DAMAGE_APPLIED key=geometry.geometry_100_shard2 kind=spell source=1 target=18 cast=0 source_life=1 target_life=1 raw=30.000000000 armor=0 before=30.00 after=0.00 actual=0.00 amount=30.00 hits=1 direct=30.000000000 after_armor=30.000000000 friendly_multiplier=1 invulnerable=0 hp_before=30.000000000 hp_after=0.000000000 hp_loss=30.000000000 overkill=0.000000000 message_id=damage.actor18.l1.geometry.geometry_100_shard2 parent_message_id=hit.actor18.l1.geometry.geometry_100_shard2 match_id=local.r1
+TRACE 1 69 UNIT_ACTION kind=EN_001 actor=18 life=1 unit=109 model=203042 action=death clip=die socket=none key=geometry.geometry_100_shard2 fx=0
+TRACE 1 69 UNIT_DIED key=geometry.geometry_100_shard2 kind=spell source=1 target=18 team=enemy deaths=1 hits=1 life=1 message_id=death.enemy.18.l1 parent_message_id=damage.actor18.l1.geometry.geometry_100_shard2 match_id=local.r1
+TRACE 1 69 XP_ORB_DROP id=r1.e18.l1 source=18 kind=EN_001 x=24.49 y=290.87 death_x=0.00 death_y=350.00 amount=4 offset=64.00 message_id=drop.e18.l1 parent_message_id=death.enemy.18.l1 match_id=local.r1
+TRACE 1 70 XP_ATTRACT id=r1.e18.l1 player=1 contenders=1 count=1 x=24.492 y=290.872 target_x=264.492 target_y=290.872
+GEOMETRY_PROBE case=geometry_100_shard2 method=axes axis_x=1.000000 axis_y=1.000000 axis_z=1.000000 unit_scale=unavailable model_scalar=1.000000 navigation=70.000000 kind=shard requested=240.000 measured=240.000000000 limit=240 birth=newborn result=attracting xp_before=0 xp_after=0 paused=0
+TRACE 1 70 ACTOR_REMOVED target=18 team=enemy reason=geometry
+TRACE 1 70 UNIT_ACTION kind=EN_001 actor=19 life=1 unit=110 model=203042 action=spawn clip=idle1 socket=none key=none fx=0
+TRACE 1 70 ENEMY_CREATED target=19 template=201339863 model=203042 hp=30.00 invulnerable=0 kind=EN_001 model_path=swap
+TRACE 1 70 HIT_RESOLVED key=geometry.geometry_100_shard3 kind=spell source=1 target=19 cast=0 source_life=1 target_life=1 raw=30.000000000 armor=0 x=0.00 y=350.00 moving=0 target_moving=0 source_alive=1 message_id=hit.actor19.l1.geometry.geometry_100_shard3 parent_message_id=- match_id=local.r1
+TRACE 1 70 DAMAGE_APPLIED key=geometry.geometry_100_shard3 kind=spell source=1 target=19 cast=0 source_life=1 target_life=1 raw=30.000000000 armor=0 before=30.00 after=0.00 actual=0.00 amount=30.00 hits=1 direct=30.000000000 after_armor=30.000000000 friendly_multiplier=1 invulnerable=0 hp_before=30.000000000 hp_after=0.000000000 hp_loss=30.000000000 overkill=0.000000000 message_id=damage.actor19.l1.geometry.geometry_100_shard3 parent_message_id=hit.actor19.l1.geometry.geometry_100_shard3 match_id=local.r1
+TRACE 1 70 UNIT_ACTION kind=EN_001 actor=19 life=1 unit=110 model=203042 action=death clip=die socket=none key=geometry.geometry_100_shard3 fx=0
+TRACE 1 70 UNIT_DIED key=geometry.geometry_100_shard3 kind=spell source=1 target=19 team=enemy deaths=1 hits=1 life=1 message_id=death.enemy.19.l1 parent_message_id=damage.actor19.l1.geometry.geometry_100_shard3 match_id=local.r1
+TRACE 1 70 XP_ORB_DROP id=r1.e19.l1 source=19 kind=EN_001 x=-88.69 y=386.74 death_x=0.00 death_y=350.00 amount=4 offset=96.00 message_id=drop.e19.l1 parent_message_id=death.enemy.19.l1 match_id=local.r1
+GEOMETRY_PROBE case=geometry_100_shard3 method=axes axis_x=1.000000 axis_y=1.000000 axis_z=1.000000 unit_scale=unavailable model_scalar=1.000000 navigation=70.000000 kind=shard requested=241.000 measured=241.000000000 limit=240 birth=newborn result=out_of_range xp_before=0 xp_after=0 paused=0
+TRACE 1 71 ACTOR_REMOVED target=19 team=enemy reason=geometry
+TRACE 1 71 UNIT_ACTION kind=EN_001 actor=20 life=1 unit=111 model=203042 action=spawn clip=idle1 socket=none key=none fx=0
+TRACE 1 71 ENEMY_CREATED target=20 template=201339863 model=203042 hp=30.00 invulnerable=0 kind=EN_001 model_path=swap
+TRACE 1 71 UNIT_ACTION kind=EN_001 actor=21 life=1 unit=112 model=203042 action=spawn clip=idle1 socket=none key=none fx=0
+TRACE 1 71 ENEMY_CREATED target=21 template=201339863 model=203042 hp=30.00 invulnerable=0 kind=EN_001 model_path=swap
+TRACE 1 71 CAST_COMMITTED key=r1.s1 kind=spell source=1 target=20 cast=1 x=0.00 y=0.00 tx=480.00 ty=0.00 moving=0 expires=131 damage=10.000 radius=50.000 frequency=1.0000 scale=0.27500 burst=1 shot=1 shots=1 fx=1 spell=SP_003 generation=0 parent=0 instance=r1.p1.SP_003 element1=none element2=none recipe=none level=1 source_life=1 target_life=1 message_id=cast.r1.s1 parent_message_id=- match_id=local.r1
+TRACE 1 74 SPELL_CONTACT cast=1 source=1 target=21 aim=20 relation=enemy radius=50.000 travel=30.050 x=150.050 y=0.000 tx=160.000 ty=49.000
+TRACE 1 74 HIT_RESOLVED key=r1.s1 kind=spell source=1 target=21 cast=1 source_life=1 target_life=1 raw=10.000000000 armor=0 aim=20 relation=enemy spell=SP_003 instance=r1.p1.SP_003 x=160.00 y=49.00 moving=0 target_moving=0 source_alive=1 message_id=hit.r1.s1 parent_message_id=cast.r1.s1 match_id=local.r1
+TRACE 1 74 DAMAGE_APPLIED key=r1.s1 kind=spell source=1 target=21 cast=1 source_life=1 target_life=1 raw=10.000000000 armor=0 aim=20 relation=enemy spell=SP_003 instance=r1.p1.SP_003 before=30.00 after=20.00 actual=20.00 amount=10.00 hits=1 direct=10.000000000 after_armor=10.000000000 friendly_multiplier=1 invulnerable=0 hp_before=30.000000000 hp_after=20.000000000 hp_loss=10.000000000 overkill=0.000000000 message_id=damage.r1.s1 parent_message_id=hit.r1.s1 match_id=local.r1
+GEOMETRY_PROBE case=geometry_100_spell1 method=axes axis_x=1.000000 axis_y=1.000000 axis_z=1.000000 unit_scale=unavailable model_scalar=1.000000 navigation=70.000000 kind=spell requested=49.000 measured=49.000000000 limit=50.000 aim=20 probe=21 hit=21 before=30.000 after=20.000
+TRACE 1 83 ACTOR_REMOVED target=21 team=enemy reason=geometry
+TRACE 1 83 ACTOR_REMOVED target=20 team=enemy reason=geometry
+TRACE 1 83 UNIT_ACTION kind=EN_001 actor=22 life=1 unit=113 model=203042 action=spawn clip=idle1 socket=none key=none fx=0
+TRACE 1 83 ENEMY_CREATED target=22 template=201339863 model=203042 hp=30.00 invulnerable=0 kind=EN_001 model_path=swap
+TRACE 1 83 UNIT_ACTION kind=EN_001 actor=23 life=1 unit=114 model=203042 action=spawn clip=idle1 socket=none key=none fx=0
+TRACE 1 83 ENEMY_CREATED target=23 template=201339863 model=203042 hp=30.00 invulnerable=0 kind=EN_001 model_path=swap
+TRACE 1 83 CAST_COMMITTED key=r1.s2 kind=spell source=1 target=22 cast=2 x=0.00 y=0.00 tx=480.00 ty=0.00 moving=0 expires=143 damage=10.000 radius=50.000 frequency=1.0000 scale=0.27500 burst=2 shot=1 shots=1 fx=1 spell=SP_003 generation=0 parent=0 instance=r1.p1.SP_003 element1=none element2=none recipe=none level=1 source_life=1 target_life=1 message_id=cast.r1.s2 parent_message_id=- match_id=local.r1
+TRACE 1 86 SPELL_CONTACT cast=2 source=1 target=23 aim=22 relation=enemy radius=50.000 travel=40.000 x=160.000 y=0.000 tx=160.000 ty=50.000
+TRACE 1 86 HIT_RESOLVED key=r1.s2 kind=spell source=1 target=23 cast=2 source_life=1 target_life=1 raw=10.000000000 armor=0 aim=22 relation=enemy spell=SP_003 instance=r1.p1.SP_003 x=160.00 y=50.00 moving=0 target_moving=0 source_alive=1 message_id=hit.r1.s2 parent_message_id=cast.r1.s2 match_id=local.r1
+TRACE 1 86 DAMAGE_APPLIED key=r1.s2 kind=spell source=1 target=23 cast=2 source_life=1 target_life=1 raw=10.000000000 armor=0 aim=22 relation=enemy spell=SP_003 instance=r1.p1.SP_003 before=30.00 after=20.00 actual=20.00 amount=10.00 hits=1 direct=10.000000000 after_armor=10.000000000 friendly_multiplier=1 invulnerable=0 hp_before=30.000000000 hp_after=20.000000000 hp_loss=10.000000000 overkill=0.000000000 message_id=damage.r1.s2 parent_message_id=hit.r1.s2 match_id=local.r1
+GEOMETRY_PROBE case=geometry_100_spell2 method=axes axis_x=1.000000 axis_y=1.000000 axis_z=1.000000 unit_scale=unavailable model_scalar=1.000000 navigation=70.000000 kind=spell requested=50.000 measured=50.000000000 limit=50.000 aim=22 probe=23 hit=23 before=30.000 after=20.000
+TRACE 1 95 ACTOR_REMOVED target=23 team=enemy reason=geometry
+TRACE 1 95 ACTOR_REMOVED target=22 team=enemy reason=geometry
+TRACE 1 95 UNIT_ACTION kind=EN_001 actor=24 life=1 unit=115 model=203042 action=spawn clip=idle1 socket=none key=none fx=0
+TRACE 1 95 ENEMY_CREATED target=24 template=201339863 model=203042 hp=30.00 invulnerable=0 kind=EN_001 model_path=swap
+TRACE 1 95 UNIT_ACTION kind=EN_001 actor=25 life=1 unit=116 model=203042 action=spawn clip=idle1 socket=none key=none fx=0
+TRACE 1 95 ENEMY_CREATED target=25 template=201339863 model=203042 hp=30.00 invulnerable=0 kind=EN_001 model_path=swap
+TRACE 1 95 CAST_COMMITTED key=r1.s3 kind=spell source=1 target=24 cast=3 x=0.00 y=0.00 tx=480.00 ty=0.00 moving=0 expires=155 damage=10.000 radius=50.000 frequency=1.0000 scale=0.27500 burst=3 shot=1 shots=1 fx=1 spell=SP_003 generation=0 parent=0 instance=r1.p1.SP_003 element1=none element2=none recipe=none level=1 source_life=1 target_life=1 message_id=cast.r1.s3 parent_message_id=- match_id=local.r1
+TRACE 1 103 SPELL_CONTACT cast=3 source=1 target=24 aim=24 relation=enemy radius=50.000 travel=10.000 x=430.000 y=0.000 tx=480.000 ty=0.000
+TRACE 1 103 HIT_RESOLVED key=r1.s3 kind=spell source=1 target=24 cast=3 source_life=1 target_life=1 raw=10.000000000 armor=0 aim=24 relation=enemy spell=SP_003 instance=r1.p1.SP_003 x=480.00 y=0.00 moving=0 target_moving=0 source_alive=1 message_id=hit.r1.s3 parent_message_id=cast.r1.s3 match_id=local.r1
+TRACE 1 103 DAMAGE_APPLIED key=r1.s3 kind=spell source=1 target=24 cast=3 source_life=1 target_life=1 raw=10.000000000 armor=0 aim=24 relation=enemy spell=SP_003 instance=r1.p1.SP_003 before=30.00 after=20.00 actual=20.00 amount=10.00 hits=1 direct=10.000000000 after_armor=10.000000000 friendly_multiplier=1 invulnerable=0 hp_before=30.000000000 hp_after=20.000000000 hp_loss=10.000000000 overkill=0.000000000 message_id=damage.r1.s3 parent_message_id=hit.r1.s3 match_id=local.r1
+GEOMETRY_PROBE case=geometry_100_spell3 method=axes axis_x=1.000000 axis_y=1.000000 axis_z=1.000000 unit_scale=unavailable model_scalar=1.000000 navigation=70.000000 kind=spell requested=51.000 measured=51.000000000 limit=50.000 aim=24 probe=25 hit=24 before=30.000 after=30.000
+TRACE 1 107 ACTOR_REMOVED target=25 team=enemy reason=geometry
+TRACE 1 107 ACTOR_REMOVED target=24 team=enemy reason=geometry
+GEOMETRY_SDK api=api_set_unit_scale status=written input=0.600000,0.600000,0.600000 detail=nil
+GEOMETRY_PROBE case=geometry_060 method=axes axis_x=0.600000 axis_y=0.600000 axis_z=0.600000 unit_scale=unavailable model_scalar=1.000000 navigation=42.000000 kind=model requested=0.600
+TRACE 1 108 UNIT_ACTION kind=EN_001 actor=26 life=1 unit=117 model=203042 action=spawn clip=idle1 socket=none key=none fx=0
+TRACE 1 108 ENEMY_CREATED target=26 template=201339863 model=203042 hp=30.00 invulnerable=0 kind=EN_001 model_path=swap
+TRACE 1 110 ENEMY_TARGET enemy=26 player=1 distance=109.00 previous=0 kind=EN_001 life=1
+TRACE 1 110 ENEMY_MELEE_WINDUP enemy=26 player=1 resolve=120 distance=109.00
+TRACE 1 120 HIT_RESOLVED key=r1.m26.1 kind=melee source=26 target=1 cast=0 source_life=1 target_life=1 raw=6.000000000 armor=0 x=0.00 y=0.00 moving=0 target_moving=0 source_alive=1 message_id=hit.r1.m26.1 parent_message_id=- match_id=local.r1
+TRACE 1 120 DAMAGE_APPLIED key=r1.m26.1 kind=melee source=26 target=1 cast=0 source_life=1 target_life=1 raw=6.000000000 armor=0 before=88.00 after=82.00 actual=82.00 amount=6.00 hits=3 direct=6.000000000 after_armor=6.000000000 friendly_multiplier=1 invulnerable=0 hp_before=88.000000000 hp_after=82.000000000 hp_loss=6.000000000 overkill=0.000000000 message_id=damage.r1.m26.1 parent_message_id=hit.r1.m26.1 match_id=local.r1
+TRACE 1 120 UNIT_ACTION kind=EN_001 actor=26 life=1 unit=117 model=203042 action=melee clip=attack1 socket=none key=r1.m26.1 fx=0
+TRACE 1 120 ENEMY_MELEE enemy=26 player=1 distance=109.00 damage=6 next=150 reach_cm=110
+GEOMETRY_PROBE case=geometry_060_hit1 method=axes axis_x=0.600000 axis_y=0.600000 axis_z=0.600000 unit_scale=unavailable model_scalar=1.000000 navigation=42.000000 kind=crawler requested=109.000 measured=109.000000000 limit=110 before=88.000 after=82.000
+TRACE 1 129 ACTOR_REMOVED target=26 team=enemy reason=geometry
+TRACE 1 129 UNIT_ACTION kind=EN_001 actor=27 life=1 unit=118 model=203042 action=spawn clip=idle1 socket=none key=none fx=0
+TRACE 1 129 ENEMY_CREATED target=27 template=201339863 model=203042 hp=30.00 invulnerable=0 kind=EN_001 model_path=swap
+TRACE 1 130 ENEMY_TARGET enemy=27 player=1 distance=110.00 previous=0 kind=EN_001 life=1
+TRACE 1 130 ENEMY_MELEE_WINDUP enemy=27 player=1 resolve=140 distance=110.00
+TRACE 1 140 HIT_RESOLVED key=r1.m27.1 kind=melee source=27 target=1 cast=0 source_life=1 target_life=1 raw=6.000000000 armor=0 x=0.00 y=0.00 moving=0 target_moving=0 source_alive=1 message_id=hit.r1.m27.1 parent_message_id=- match_id=local.r1
+TRACE 1 140 DAMAGE_APPLIED key=r1.m27.1 kind=melee source=27 target=1 cast=0 source_life=1 target_life=1 raw=6.000000000 armor=0 before=82.00 after=76.00 actual=76.00 amount=6.00 hits=4 direct=6.000000000 after_armor=6.000000000 friendly_multiplier=1 invulnerable=0 hp_before=82.000000000 hp_after=76.000000000 hp_loss=6.000000000 overkill=0.000000000 message_id=damage.r1.m27.1 parent_message_id=hit.r1.m27.1 match_id=local.r1
+TRACE 1 140 UNIT_ACTION kind=EN_001 actor=27 life=1 unit=118 model=203042 action=melee clip=attack1 socket=none key=r1.m27.1 fx=0
+TRACE 1 140 ENEMY_MELEE enemy=27 player=1 distance=110.00 damage=6 next=170 reach_cm=110
+GEOMETRY_PROBE case=geometry_060_hit2 method=axes axis_x=0.600000 axis_y=0.600000 axis_z=0.600000 unit_scale=unavailable model_scalar=1.000000 navigation=42.000000 kind=crawler requested=110.000 measured=110.000000000 limit=110 before=82.000 after=76.000
+TRACE 1 150 ACTOR_REMOVED target=27 team=enemy reason=geometry
+TRACE 1 150 UNIT_ACTION kind=EN_001 actor=28 life=1 unit=119 model=203042 action=spawn clip=idle1 socket=none key=none fx=0
+TRACE 1 150 ENEMY_CREATED target=28 template=201339863 model=203042 hp=30.00 invulnerable=0 kind=EN_001 model_path=swap
+TRACE 1 155 ENEMY_TARGET enemy=28 player=1 distance=111.00 previous=0 kind=EN_001 life=1
+TRACE 1 155 UNIT_ACTION kind=EN_001 actor=28 life=1 unit=119 model=203042 action=walk clip=walk socket=none key=none fx=0
+GEOMETRY_PROBE case=geometry_060_hit3 method=axes axis_x=0.600000 axis_y=0.600000 axis_z=0.600000 unit_scale=unavailable model_scalar=1.000000 navigation=42.000000 kind=crawler requested=111.000 measured=111.000000000 limit=110 before=76.000 after=76.000
+TRACE 1 171 ACTOR_REMOVED target=28 team=enemy reason=geometry
+TRACE 1 171 UNIT_ACTION kind=EN_001 actor=29 life=1 unit=120 model=203042 action=spawn clip=idle1 socket=none key=none fx=0
+TRACE 1 171 ENEMY_CREATED target=29 template=201339863 model=203042 hp=30.00 invulnerable=0 kind=EN_001 model_path=swap
+TRACE 1 171 HIT_RESOLVED key=geometry.geometry_060_shard1 kind=spell source=1 target=29 cast=0 source_life=1 target_life=1 raw=30.000000000 armor=0 x=0.00 y=350.00 moving=0 target_moving=0 source_alive=1 message_id=hit.actor29.l1.geometry.geometry_060_shard1 parent_message_id=- match_id=local.r1
+TRACE 1 171 DAMAGE_APPLIED key=geometry.geometry_060_shard1 kind=spell source=1 target=29 cast=0 source_life=1 target_life=1 raw=30.000000000 armor=0 before=30.00 after=0.00 actual=0.00 amount=30.00 hits=1 direct=30.000000000 after_armor=30.000000000 friendly_multiplier=1 invulnerable=0 hp_before=30.000000000 hp_after=0.000000000 hp_loss=30.000000000 overkill=0.000000000 message_id=damage.actor29.l1.geometry.geometry_060_shard1 parent_message_id=hit.actor29.l1.geometry.geometry_060_shard1 match_id=local.r1
+TRACE 1 171 UNIT_ACTION kind=EN_001 actor=29 life=1 unit=120 model=203042 action=death clip=die socket=none key=geometry.geometry_060_shard1 fx=0
+TRACE 1 171 UNIT_DIED key=geometry.geometry_060_shard1 kind=spell source=1 target=29 team=enemy deaths=1 hits=1 life=1 message_id=death.enemy.29.l1 parent_message_id=damage.actor29.l1.geometry.geometry_060_shard1 match_id=local.r1
+TRACE 1 171 XP_ORB_DROP id=r1.e29.l1 source=29 kind=EN_001 x=-0.00 y=382.00 death_x=0.00 death_y=350.00 amount=4 offset=32.00 message_id=drop.e29.l1 parent_message_id=death.enemy.29.l1 match_id=local.r1
+TRACE 1 172 XP_ATTRACT id=r1.e29.l1 player=1 contenders=1 count=1 x=-0.000 y=382.000 target_x=239.000 target_y=382.000
+GEOMETRY_PROBE case=geometry_060_shard1 method=axes axis_x=0.600000 axis_y=0.600000 axis_z=0.600000 unit_scale=unavailable model_scalar=1.000000 navigation=42.000000 kind=shard requested=239.000 measured=239.000000000 limit=240 birth=newborn result=attracting xp_before=0 xp_after=0 paused=0
+TRACE 1 172 ACTOR_REMOVED target=29 team=enemy reason=geometry
+TRACE 1 172 UNIT_ACTION kind=EN_001 actor=30 life=1 unit=121 model=203042 action=spawn clip=idle1 socket=none key=none fx=0
+TRACE 1 172 ENEMY_CREATED target=30 template=201339863 model=203042 hp=30.00 invulnerable=0 kind=EN_001 model_path=swap
+TRACE 1 172 HIT_RESOLVED key=geometry.geometry_060_shard2 kind=spell source=1 target=30 cast=0 source_life=1 target_life=1 raw=30.000000000 armor=0 x=0.00 y=350.00 moving=0 target_moving=0 source_alive=1 message_id=hit.actor30.l1.geometry.geometry_060_shard2 parent_message_id=- match_id=local.r1
+TRACE 1 172 DAMAGE_APPLIED key=geometry.geometry_060_shard2 kind=spell source=1 target=30 cast=0 source_life=1 target_life=1 raw=30.000000000 armor=0 before=30.00 after=0.00 actual=0.00 amount=30.00 hits=1 direct=30.000000000 after_armor=30.000000000 friendly_multiplier=1 invulnerable=0 hp_before=30.000000000 hp_after=0.000000000 hp_loss=30.000000000 overkill=0.000000000 message_id=damage.actor30.l1.geometry.geometry_060_shard2 parent_message_id=hit.actor30.l1.geometry.geometry_060_shard2 match_id=local.r1
+TRACE 1 172 UNIT_ACTION kind=EN_001 actor=30 life=1 unit=121 model=203042 action=death clip=die socket=none key=geometry.geometry_060_shard2 fx=0
+TRACE 1 172 UNIT_DIED key=geometry.geometry_060_shard2 kind=spell source=1 target=30 team=enemy deaths=1 hits=1 life=1 message_id=death.enemy.30.l1 parent_message_id=damage.actor30.l1.geometry.geometry_060_shard2 match_id=local.r1
+TRACE 1 172 XP_ORB_DROP id=r1.e30.l1 source=30 kind=EN_001 x=-59.13 y=325.51 death_x=0.00 death_y=350.00 amount=4 offset=64.00 message_id=drop.e30.l1 parent_message_id=death.enemy.30.l1 match_id=local.r1
+TRACE 1 173 XP_ATTRACT id=r1.e30.l1 player=1 contenders=1 count=1 x=-59.128 y=325.508 target_x=180.872 target_y=325.508
+GEOMETRY_PROBE case=geometry_060_shard2 method=axes axis_x=0.600000 axis_y=0.600000 axis_z=0.600000 unit_scale=unavailable model_scalar=1.000000 navigation=42.000000 kind=shard requested=240.000 measured=240.000000000 limit=240 birth=newborn result=attracting xp_before=0 xp_after=0 paused=0
+TRACE 1 173 ACTOR_REMOVED target=30 team=enemy reason=geometry
+TRACE 1 173 UNIT_ACTION kind=EN_001 actor=31 life=1 unit=122 model=203042 action=spawn clip=idle1 socket=none key=none fx=0
+TRACE 1 173 ENEMY_CREATED target=31 template=201339863 model=203042 hp=30.00 invulnerable=0 kind=EN_001 model_path=swap
+TRACE 1 173 HIT_RESOLVED key=geometry.geometry_060_shard3 kind=spell source=1 target=31 cast=0 source_life=1 target_life=1 raw=30.000000000 armor=0 x=0.00 y=350.00 moving=0 target_moving=0 source_alive=1 message_id=hit.actor31.l1.geometry.geometry_060_shard3 parent_message_id=- match_id=local.r1
+TRACE 1 173 DAMAGE_APPLIED key=geometry.geometry_060_shard3 kind=spell source=1 target=31 cast=0 source_life=1 target_life=1 raw=30.000000000 armor=0 before=30.00 after=0.00 actual=0.00 amount=30.00 hits=1 direct=30.000000000 after_armor=30.000000000 friendly_multiplier=1 invulnerable=0 hp_before=30.000000000 hp_after=0.000000000 hp_loss=30.000000000 overkill=0.000000000 message_id=damage.actor31.l1.geometry.geometry_060_shard3 parent_message_id=hit.actor31.l1.geometry.geometry_060_shard3 match_id=local.r1
+TRACE 1 173 UNIT_ACTION kind=EN_001 actor=31 life=1 unit=122 model=203042 action=death clip=die socket=none key=geometry.geometry_060_shard3 fx=0
+TRACE 1 173 UNIT_DIED key=geometry.geometry_060_shard3 kind=spell source=1 target=31 team=enemy deaths=1 hits=1 life=1 message_id=death.enemy.31.l1 parent_message_id=damage.actor31.l1.geometry.geometry_060_shard3 match_id=local.r1
+TRACE 1 173 XP_ORB_DROP id=r1.e31.l1 source=31 kind=EN_001 x=36.74 y=438.69 death_x=0.00 death_y=350.00 amount=4 offset=96.00 message_id=drop.e31.l1 parent_message_id=death.enemy.31.l1 match_id=local.r1
+GEOMETRY_PROBE case=geometry_060_shard3 method=axes axis_x=0.600000 axis_y=0.600000 axis_z=0.600000 unit_scale=unavailable model_scalar=1.000000 navigation=42.000000 kind=shard requested=241.000 measured=241.000000000 limit=240 birth=newborn result=out_of_range xp_before=0 xp_after=0 paused=0
+TRACE 1 174 ACTOR_REMOVED target=31 team=enemy reason=geometry
+TRACE 1 174 UNIT_ACTION kind=EN_001 actor=32 life=1 unit=123 model=203042 action=spawn clip=idle1 socket=none key=none fx=0
+TRACE 1 174 ENEMY_CREATED target=32 template=201339863 model=203042 hp=30.00 invulnerable=0 kind=EN_001 model_path=swap
+TRACE 1 174 UNIT_ACTION kind=EN_001 actor=33 life=1 unit=124 model=203042 action=spawn clip=idle1 socket=none key=none fx=0
+TRACE 1 174 ENEMY_CREATED target=33 template=201339863 model=203042 hp=30.00 invulnerable=0 kind=EN_001 model_path=swap
+TRACE 1 174 CAST_COMMITTED key=r1.s4 kind=spell source=1 target=32 cast=4 x=0.00 y=0.00 tx=480.00 ty=0.00 moving=0 expires=234 damage=10.000 radius=50.000 frequency=1.0000 scale=0.27500 burst=4 shot=1 shots=1 fx=1 spell=SP_003 generation=0 parent=0 instance=r1.p1.SP_003 element1=none element2=none recipe=none level=1 source_life=1 target_life=1 message_id=cast.r1.s4 parent_message_id=- match_id=local.r1
+TRACE 1 177 SPELL_CONTACT cast=4 source=1 target=33 aim=32 relation=enemy radius=50.000 travel=30.050 x=150.050 y=0.000 tx=160.000 ty=49.000
+TRACE 1 177 HIT_RESOLVED key=r1.s4 kind=spell source=1 target=33 cast=4 source_life=1 target_life=1 raw=10.000000000 armor=0 aim=32 relation=enemy spell=SP_003 instance=r1.p1.SP_003 x=160.00 y=49.00 moving=0 target_moving=0 source_alive=1 message_id=hit.r1.s4 parent_message_id=cast.r1.s4 match_id=local.r1
+TRACE 1 177 DAMAGE_APPLIED key=r1.s4 kind=spell source=1 target=33 cast=4 source_life=1 target_life=1 raw=10.000000000 armor=0 aim=32 relation=enemy spell=SP_003 instance=r1.p1.SP_003 before=30.00 after=20.00 actual=20.00 amount=10.00 hits=1 direct=10.000000000 after_armor=10.000000000 friendly_multiplier=1 invulnerable=0 hp_before=30.000000000 hp_after=20.000000000 hp_loss=10.000000000 overkill=0.000000000 message_id=damage.r1.s4 parent_message_id=hit.r1.s4 match_id=local.r1
+GEOMETRY_PROBE case=geometry_060_spell1 method=axes axis_x=0.600000 axis_y=0.600000 axis_z=0.600000 unit_scale=unavailable model_scalar=1.000000 navigation=42.000000 kind=spell requested=49.000 measured=49.000000000 limit=50.000 aim=32 probe=33 hit=33 before=30.000 after=20.000
+TRACE 1 186 ACTOR_REMOVED target=33 team=enemy reason=geometry
+TRACE 1 186 ACTOR_REMOVED target=32 team=enemy reason=geometry
+TRACE 1 186 UNIT_ACTION kind=EN_001 actor=34 life=1 unit=125 model=203042 action=spawn clip=idle1 socket=none key=none fx=0
+TRACE 1 186 ENEMY_CREATED target=34 template=201339863 model=203042 hp=30.00 invulnerable=0 kind=EN_001 model_path=swap
+TRACE 1 186 UNIT_ACTION kind=EN_001 actor=35 life=1 unit=126 model=203042 action=spawn clip=idle1 socket=none key=none fx=0
+TRACE 1 186 ENEMY_CREATED target=35 template=201339863 model=203042 hp=30.00 invulnerable=0 kind=EN_001 model_path=swap
+TRACE 1 186 CAST_COMMITTED key=r1.s5 kind=spell source=1 target=34 cast=5 x=0.00 y=0.00 tx=480.00 ty=0.00 moving=0 expires=246 damage=10.000 radius=50.000 frequency=1.0000 scale=0.27500 burst=5 shot=1 shots=1 fx=1 spell=SP_003 generation=0 parent=0 instance=r1.p1.SP_003 element1=none element2=none recipe=none level=1 source_life=1 target_life=1 message_id=cast.r1.s5 parent_message_id=- match_id=local.r1
+TRACE 1 189 SPELL_CONTACT cast=5 source=1 target=35 aim=34 relation=enemy radius=50.000 travel=40.000 x=160.000 y=0.000 tx=160.000 ty=50.000
+TRACE 1 189 HIT_RESOLVED key=r1.s5 kind=spell source=1 target=35 cast=5 source_life=1 target_life=1 raw=10.000000000 armor=0 aim=34 relation=enemy spell=SP_003 instance=r1.p1.SP_003 x=160.00 y=50.00 moving=0 target_moving=0 source_alive=1 message_id=hit.r1.s5 parent_message_id=cast.r1.s5 match_id=local.r1
+TRACE 1 189 DAMAGE_APPLIED key=r1.s5 kind=spell source=1 target=35 cast=5 source_life=1 target_life=1 raw=10.000000000 armor=0 aim=34 relation=enemy spell=SP_003 instance=r1.p1.SP_003 before=30.00 after=20.00 actual=20.00 amount=10.00 hits=1 direct=10.000000000 after_armor=10.000000000 friendly_multiplier=1 invulnerable=0 hp_before=30.000000000 hp_after=20.000000000 hp_loss=10.000000000 overkill=0.000000000 message_id=damage.r1.s5 parent_message_id=hit.r1.s5 match_id=local.r1
+GEOMETRY_PROBE case=geometry_060_spell2 method=axes axis_x=0.600000 axis_y=0.600000 axis_z=0.600000 unit_scale=unavailable model_scalar=1.000000 navigation=42.000000 kind=spell requested=50.000 measured=50.000000000 limit=50.000 aim=34 probe=35 hit=35 before=30.000 after=20.000
+TRACE 1 198 ACTOR_REMOVED target=35 team=enemy reason=geometry
+TRACE 1 198 ACTOR_REMOVED target=34 team=enemy reason=geometry
+TRACE 1 198 UNIT_ACTION kind=EN_001 actor=36 life=1 unit=127 model=203042 action=spawn clip=idle1 socket=none key=none fx=0
+TRACE 1 198 ENEMY_CREATED target=36 template=201339863 model=203042 hp=30.00 invulnerable=0 kind=EN_001 model_path=swap
+TRACE 1 198 UNIT_ACTION kind=EN_001 actor=37 life=1 unit=128 model=203042 action=spawn clip=idle1 socket=none key=none fx=0
+TRACE 1 198 ENEMY_CREATED target=37 template=201339863 model=203042 hp=30.00 invulnerable=0 kind=EN_001 model_path=swap
+TRACE 1 198 CAST_COMMITTED key=r1.s6 kind=spell source=1 target=36 cast=6 x=0.00 y=0.00 tx=480.00 ty=0.00 moving=0 expires=258 damage=10.000 radius=50.000 frequency=1.0000 scale=0.27500 burst=6 shot=1 shots=1 fx=1 spell=SP_003 generation=0 parent=0 instance=r1.p1.SP_003 element1=none element2=none recipe=none level=1 source_life=1 target_life=1 message_id=cast.r1.s6 parent_message_id=- match_id=local.r1
+TRACE 1 206 SPELL_CONTACT cast=6 source=1 target=36 aim=36 relation=enemy radius=50.000 travel=10.000 x=430.000 y=0.000 tx=480.000 ty=0.000
+TRACE 1 206 HIT_RESOLVED key=r1.s6 kind=spell source=1 target=36 cast=6 source_life=1 target_life=1 raw=10.000000000 armor=0 aim=36 relation=enemy spell=SP_003 instance=r1.p1.SP_003 x=480.00 y=0.00 moving=0 target_moving=0 source_alive=1 message_id=hit.r1.s6 parent_message_id=cast.r1.s6 match_id=local.r1
+TRACE 1 206 DAMAGE_APPLIED key=r1.s6 kind=spell source=1 target=36 cast=6 source_life=1 target_life=1 raw=10.000000000 armor=0 aim=36 relation=enemy spell=SP_003 instance=r1.p1.SP_003 before=30.00 after=20.00 actual=20.00 amount=10.00 hits=1 direct=10.000000000 after_armor=10.000000000 friendly_multiplier=1 invulnerable=0 hp_before=30.000000000 hp_after=20.000000000 hp_loss=10.000000000 overkill=0.000000000 message_id=damage.r1.s6 parent_message_id=hit.r1.s6 match_id=local.r1
+GEOMETRY_PROBE case=geometry_060_spell3 method=axes axis_x=0.600000 axis_y=0.600000 axis_z=0.600000 unit_scale=unavailable model_scalar=1.000000 navigation=42.000000 kind=spell requested=51.000 measured=51.000000000 limit=50.000 aim=36 probe=37 hit=36 before=30.000 after=30.000
+TRACE 1 210 ACTOR_REMOVED target=37 team=enemy reason=geometry
+TRACE 1 210 ACTOR_REMOVED target=36 team=enemy reason=geometry
+GEOMETRY_PROBE case=geometry_spell_upgrade method=axes axis_x=0.600000 axis_y=0.600000 axis_z=0.600000 unit_scale=unavailable model_scalar=1.000000 navigation=42.000000 kind=spell_upgrade base=50.000 upgraded=54.800 card=UG_007 tier=2
+TRACE 1 210 UNIT_ACTION kind=EN_001 actor=38 life=1 unit=129 model=203042 action=spawn clip=idle1 socket=none key=none fx=0
+TRACE 1 210 ENEMY_CREATED target=38 template=201339863 model=203042 hp=30.00 invulnerable=0 kind=EN_001 model_path=swap
+TRACE 1 210 UNIT_ACTION kind=EN_001 actor=39 life=1 unit=130 model=203042 action=spawn clip=idle1 socket=none key=none fx=0
+TRACE 1 210 ENEMY_CREATED target=39 template=201339863 model=203042 hp=30.00 invulnerable=0 kind=EN_001 model_path=swap
+TRACE 1 210 CAST_COMMITTED key=r1.s7 kind=spell source=1 target=38 cast=7 x=0.00 y=0.00 tx=480.00 ty=0.00 moving=0 expires=270 damage=10.000 radius=54.800 frequency=1.0000 scale=0.30140 burst=7 shot=1 shots=1 fx=1 spell=SP_003 generation=0 parent=0 instance=r1.p1.SP_003 element1=none element2=none recipe=none level=1 source_life=1 target_life=1 message_id=cast.r1.s7 parent_message_id=- match_id=local.r1
+TRACE 1 213 SPELL_CONTACT cast=7 source=1 target=39 aim=38 relation=enemy radius=54.800 travel=29.579 x=149.579 y=0.000 tx=160.000 ty=53.800
+TRACE 1 213 HIT_RESOLVED key=r1.s7 kind=spell source=1 target=39 cast=7 source_life=1 target_life=1 raw=10.000000000 armor=0 aim=38 relation=enemy spell=SP_003 instance=r1.p1.SP_003 x=160.00 y=53.80 moving=0 target_moving=0 source_alive=1 message_id=hit.r1.s7 parent_message_id=cast.r1.s7 match_id=local.r1
+TRACE 1 213 DAMAGE_APPLIED key=r1.s7 kind=spell source=1 target=39 cast=7 source_life=1 target_life=1 raw=10.000000000 armor=0 aim=38 relation=enemy spell=SP_003 instance=r1.p1.SP_003 before=30.00 after=20.00 actual=20.00 amount=10.00 hits=1 direct=10.000000000 after_armor=10.000000000 friendly_multiplier=1 invulnerable=0 hp_before=30.000000000 hp_after=20.000000000 hp_loss=10.000000000 overkill=0.000000000 message_id=damage.r1.s7 parent_message_id=hit.r1.s7 match_id=local.r1
+GEOMETRY_PROBE case=geometry_upgrade_spell1 method=axes axis_x=0.600000 axis_y=0.600000 axis_z=0.600000 unit_scale=unavailable model_scalar=1.000000 navigation=42.000000 kind=spell requested=53.800 measured=53.800000000 limit=54.800 aim=38 probe=39 hit=39 before=30.000 after=20.000
+TRACE 1 222 ACTOR_REMOVED target=39 team=enemy reason=geometry
+TRACE 1 222 ACTOR_REMOVED target=38 team=enemy reason=geometry
+TRACE 1 222 UNIT_ACTION kind=EN_001 actor=40 life=1 unit=131 model=203042 action=spawn clip=idle1 socket=none key=none fx=0
+TRACE 1 222 ENEMY_CREATED target=40 template=201339863 model=203042 hp=30.00 invulnerable=0 kind=EN_001 model_path=swap
+TRACE 1 222 UNIT_ACTION kind=EN_001 actor=41 life=1 unit=132 model=203042 action=spawn clip=idle1 socket=none key=none fx=0
+TRACE 1 222 ENEMY_CREATED target=41 template=201339863 model=203042 hp=30.00 invulnerable=0 kind=EN_001 model_path=swap
+TRACE 1 222 CAST_COMMITTED key=r1.s8 kind=spell source=1 target=40 cast=8 x=0.00 y=0.00 tx=480.00 ty=0.00 moving=0 expires=282 damage=10.000 radius=54.800 frequency=1.0000 scale=0.30140 burst=8 shot=1 shots=1 fx=1 spell=SP_003 generation=0 parent=0 instance=r1.p1.SP_003 element1=none element2=none recipe=none level=1 source_life=1 target_life=1 message_id=cast.r1.s8 parent_message_id=- match_id=local.r1
+TRACE 1 225 SPELL_CONTACT cast=8 source=1 target=41 aim=40 relation=enemy radius=54.800 travel=40.000 x=160.000 y=0.000 tx=160.000 ty=54.800
+TRACE 1 225 HIT_RESOLVED key=r1.s8 kind=spell source=1 target=41 cast=8 source_life=1 target_life=1 raw=10.000000000 armor=0 aim=40 relation=enemy spell=SP_003 instance=r1.p1.SP_003 x=160.00 y=54.80 moving=0 target_moving=0 source_alive=1 message_id=hit.r1.s8 parent_message_id=cast.r1.s8 match_id=local.r1
+TRACE 1 225 DAMAGE_APPLIED key=r1.s8 kind=spell source=1 target=41 cast=8 source_life=1 target_life=1 raw=10.000000000 armor=0 aim=40 relation=enemy spell=SP_003 instance=r1.p1.SP_003 before=30.00 after=20.00 actual=20.00 amount=10.00 hits=1 direct=10.000000000 after_armor=10.000000000 friendly_multiplier=1 invulnerable=0 hp_before=30.000000000 hp_after=20.000000000 hp_loss=10.000000000 overkill=0.000000000 message_id=damage.r1.s8 parent_message_id=hit.r1.s8 match_id=local.r1
+GEOMETRY_PROBE case=geometry_upgrade_spell2 method=axes axis_x=0.600000 axis_y=0.600000 axis_z=0.600000 unit_scale=unavailable model_scalar=1.000000 navigation=42.000000 kind=spell requested=54.800 measured=54.800000000 limit=54.800 aim=40 probe=41 hit=41 before=30.000 after=20.000
+TRACE 1 234 ACTOR_REMOVED target=41 team=enemy reason=geometry
+TRACE 1 234 ACTOR_REMOVED target=40 team=enemy reason=geometry
+TRACE 1 234 UNIT_ACTION kind=EN_001 actor=42 life=1 unit=133 model=203042 action=spawn clip=idle1 socket=none key=none fx=0
+TRACE 1 234 ENEMY_CREATED target=42 template=201339863 model=203042 hp=30.00 invulnerable=0 kind=EN_001 model_path=swap
+TRACE 1 234 UNIT_ACTION kind=EN_001 actor=43 life=1 unit=134 model=203042 action=spawn clip=idle1 socket=none key=none fx=0
+TRACE 1 234 ENEMY_CREATED target=43 template=201339863 model=203042 hp=30.00 invulnerable=0 kind=EN_001 model_path=swap
+TRACE 1 234 CAST_COMMITTED key=r1.s9 kind=spell source=1 target=42 cast=9 x=0.00 y=0.00 tx=480.00 ty=0.00 moving=0 expires=294 damage=10.000 radius=54.800 frequency=1.0000 scale=0.30140 burst=9 shot=1 shots=1 fx=1 spell=SP_003 generation=0 parent=0 instance=r1.p1.SP_003 element1=none element2=none recipe=none level=1 source_life=1 target_life=1 message_id=cast.r1.s9 parent_message_id=- match_id=local.r1
+TRACE 1 242 SPELL_CONTACT cast=9 source=1 target=42 aim=42 relation=enemy radius=54.800 travel=5.200 x=425.200 y=0.000 tx=480.000 ty=0.000
+TRACE 1 242 HIT_RESOLVED key=r1.s9 kind=spell source=1 target=42 cast=9 source_life=1 target_life=1 raw=10.000000000 armor=0 aim=42 relation=enemy spell=SP_003 instance=r1.p1.SP_003 x=480.00 y=0.00 moving=0 target_moving=0 source_alive=1 message_id=hit.r1.s9 parent_message_id=cast.r1.s9 match_id=local.r1
+TRACE 1 242 DAMAGE_APPLIED key=r1.s9 kind=spell source=1 target=42 cast=9 source_life=1 target_life=1 raw=10.000000000 armor=0 aim=42 relation=enemy spell=SP_003 instance=r1.p1.SP_003 before=30.00 after=20.00 actual=20.00 amount=10.00 hits=1 direct=10.000000000 after_armor=10.000000000 friendly_multiplier=1 invulnerable=0 hp_before=30.000000000 hp_after=20.000000000 hp_loss=10.000000000 overkill=0.000000000 message_id=damage.r1.s9 parent_message_id=hit.r1.s9 match_id=local.r1
+GEOMETRY_PROBE case=geometry_upgrade_spell3 method=axes axis_x=0.600000 axis_y=0.600000 axis_z=0.600000 unit_scale=unavailable model_scalar=1.000000 navigation=42.000000 kind=spell requested=55.800 measured=55.800000000 limit=54.800 aim=42 probe=43 hit=42 before=30.000 after=30.000
+TRACE 1 246 ACTOR_REMOVED target=43 team=enemy reason=geometry
+TRACE 1 246 ACTOR_REMOVED target=42 team=enemy reason=geometry
+TRACE 1 246 UNIT_ACTION kind=EN_001 actor=44 life=1 unit=135 model=203042 action=spawn clip=idle1 socket=none key=none fx=0
+TRACE 1 246 ENEMY_CREATED target=44 template=201339863 model=203042 hp=30.00 invulnerable=0 kind=EN_001 model_path=swap
+TRACE 1 250 ENEMY_TARGET enemy=44 player=1 distance=111.00 previous=0 kind=EN_001 life=1
+TRACE 1 250 UNIT_ACTION kind=EN_001 actor=44 life=1 unit=135 model=203042 action=walk clip=walk socket=none key=none fx=0
+GEOMETRY_PROBE case=geometry_upgrade_hit_out method=axes axis_x=0.600000 axis_y=0.600000 axis_z=0.600000 unit_scale=unavailable model_scalar=1.000000 navigation=42.000000 kind=crawler requested=111.000 measured=111.000000000 limit=110 before=76.000 after=76.000
+TRACE 1 267 ACTOR_REMOVED target=44 team=enemy reason=geometry
+TRACE 1 267 UNIT_ACTION kind=EN_001 actor=45 life=1 unit=136 model=203042 action=spawn clip=idle1 socket=none key=none fx=0
+TRACE 1 267 ENEMY_CREATED target=45 template=201339863 model=203042 hp=30.00 invulnerable=0 kind=EN_001 model_path=swap
+TRACE 1 267 HIT_RESOLVED key=geometry.geometry_upgrade_shard_out kind=spell source=1 target=45 cast=0 source_life=1 target_life=1 raw=30.000000000 armor=0 x=0.00 y=350.00 moving=0 target_moving=0 source_alive=1 message_id=hit.actor45.l1.geometry.geometry_upgrade_shard_out parent_message_id=- match_id=local.r1
+TRACE 1 267 DAMAGE_APPLIED key=geometry.geometry_upgrade_shard_out kind=spell source=1 target=45 cast=0 source_life=1 target_life=1 raw=30.000000000 armor=0 before=30.00 after=0.00 actual=0.00 amount=30.00 hits=1 direct=30.000000000 after_armor=30.000000000 friendly_multiplier=1 invulnerable=0 hp_before=30.000000000 hp_after=0.000000000 hp_loss=30.000000000 overkill=0.000000000 message_id=damage.actor45.l1.geometry.geometry_upgrade_shard_out parent_message_id=hit.actor45.l1.geometry.geometry_upgrade_shard_out match_id=local.r1
+TRACE 1 267 UNIT_ACTION kind=EN_001 actor=45 life=1 unit=136 model=203042 action=death clip=die socket=none key=geometry.geometry_upgrade_shard_out fx=0
+TRACE 1 267 UNIT_DIED key=geometry.geometry_upgrade_shard_out kind=spell source=1 target=45 team=enemy deaths=1 hits=1 life=1 message_id=death.enemy.45.l1 parent_message_id=damage.actor45.l1.geometry.geometry_upgrade_shard_out match_id=local.r1
+TRACE 1 267 XP_ORB_DROP id=r1.e45.l1 source=45 kind=EN_001 x=-0.00 y=414.00 death_x=0.00 death_y=350.00 amount=4 offset=64.00 message_id=drop.e45.l1 parent_message_id=death.enemy.45.l1 match_id=local.r1
+GEOMETRY_PROBE case=geometry_upgrade_shard_out method=axes axis_x=0.600000 axis_y=0.600000 axis_z=0.600000 unit_scale=unavailable model_scalar=1.000000 navigation=42.000000 kind=shard requested=241.000 measured=241.000000000 limit=240 birth=newborn result=out_of_range xp_before=0 xp_after=0 paused=0
+TRACE 1 268 ACTOR_REMOVED target=45 team=enemy reason=geometry
+GEOMETRY_SDK api=api_set_unit_scale status=written input=1.000000,1.000000,1.000000 detail=nil
+GEOMETRY_PROBE case=geometry_restored method=axes axis_x=1.000000 axis_y=1.000000 axis_z=1.000000 unit_scale=unavailable model_scalar=1.000000 navigation=70.000000 kind=restore original_axes=1.000000,1.000000,1.000000 original_unit=unavailable original_model=1.000000 original_nav=70.000000 shots=0 orbs=0
+TRACE 1 0 UNIT_ACTION kind=EN_001 actor=10 life=1 unit=101 model=203042 action=spawn clip=idle1 socket=none key=none fx=0
+TRACE 1 0 ENEMY_CREATED target=10 template=201339863 model=203042 hp=30.00 invulnerable=0 kind=EN_001 model_path=swap
+TRACE 1 0 UNIT_ACTION kind=EN_001 actor=11 life=1 unit=102 model=203042 action=spawn clip=idle1 socket=none key=none fx=0
+TRACE 1 0 ENEMY_CREATED target=11 template=201339863 model=203042 hp=30.00 invulnerable=0 kind=EN_001 model_path=swap
+TRACE 1 0 UNIT_ACTION kind=EN_001 actor=12 life=1 unit=103 model=203042 action=spawn clip=idle1 socket=none key=none fx=0
+TRACE 1 0 ENEMY_CREATED target=12 template=201339863 model=203042 hp=30.00 invulnerable=0 kind=EN_001 model_path=swap
+TRACE 1 0 UNIT_ACTION kind=EN_001 actor=13 life=1 unit=104 model=203042 action=spawn clip=idle1 socket=none key=none fx=0
+TRACE 1 0 ENEMY_CREATED target=13 template=201339863 model=203042 hp=30.00 invulnerable=0 kind=EN_001 model_path=swap
+TRACE 1 5 ENEMY_TARGET enemy=10 player=1 distance=97.49 previous=0 kind=EN_001 life=1
+TRACE 1 5 ENEMY_MELEE_WINDUP enemy=10 player=1 resolve=15 distance=97.49
+TRACE 1 5 ENEMY_TARGET enemy=11 player=2 distance=97.49 previous=0 kind=EN_001 life=1
+TRACE 1 5 ENEMY_MELEE_WINDUP enemy=11 player=2 resolve=15 distance=97.49
+TRACE 1 5 ENEMY_TARGET enemy=12 player=3 distance=97.49 previous=0 kind=EN_001 life=1
+TRACE 1 5 ENEMY_MELEE_WINDUP enemy=12 player=3 resolve=15 distance=97.49
+TRACE 1 5 ENEMY_TARGET enemy=13 player=4 distance=97.49 previous=0 kind=EN_001 life=1
+TRACE 1 5 ENEMY_MELEE_WINDUP enemy=13 player=4 resolve=15 distance=97.49
+TRACE 1 15 HIT_RESOLVED key=r1.m10.1 kind=melee source=10 target=1 cast=0 source_life=1 target_life=1 raw=6.000000000 armor=0 x=97.49 y=-900.00 moving=0 target_moving=0 source_alive=1 message_id=hit.r1.m10.1 parent_message_id=- match_id=local.r1
+TRACE 1 15 DAMAGE_APPLIED key=r1.m10.1 kind=melee source=10 target=1 cast=0 source_life=1 target_life=1 raw=6.000000000 armor=0 before=100.00 after=94.00 actual=94.00 amount=6.00 hits=1 direct=6.000000000 after_armor=6.000000000 friendly_multiplier=1 invulnerable=0 hp_before=100.000000000 hp_after=94.000000000 hp_loss=6.000000000 overkill=0.000000000 message_id=damage.r1.m10.1 parent_message_id=hit.r1.m10.1 match_id=local.r1
+TRACE 1 15 UNIT_ACTION kind=EN_001 actor=10 life=1 unit=101 model=203042 action=melee clip=attack1 socket=none key=r1.m10.1 fx=0
+TRACE 1 15 ENEMY_MELEE enemy=10 player=1 distance=97.49 damage=6 next=45 reach_cm=110
+TRACE 1 15 HIT_RESOLVED key=r1.m11.1 kind=melee source=11 target=2 cast=0 source_life=1 target_life=1 raw=6.000000000 armor=0 dodge_roll=100 crit_roll=0 critical=0 x=97.49 y=-300.00 moving=0 target_moving=0 source_alive=1 message_id=hit.r1.m11.1 parent_message_id=- match_id=local.r1
+TRACE 1 15 DAMAGE_APPLIED key=r1.m11.1 kind=melee source=11 target=2 cast=0 source_life=1 target_life=1 raw=6.000000000 armor=0 dodge_roll=100 crit_roll=0 critical=0 before=100.00 after=94.00 actual=94.00 amount=6.00 hits=1 direct=6.000000000 after_armor=6.000000000 friendly_multiplier=1 invulnerable=0 hp_before=100.000000000 hp_after=94.000000000 hp_loss=6.000000000 overkill=0.000000000 message_id=damage.r1.m11.1 parent_message_id=hit.r1.m11.1 match_id=local.r1
+TRACE 1 15 UNIT_ACTION kind=EN_001 actor=11 life=1 unit=102 model=203042 action=melee clip=attack1 socket=none key=r1.m11.1 fx=0
+TRACE 1 15 ENEMY_MELEE enemy=11 player=2 distance=97.49 damage=6 next=45 reach_cm=97.5
+TRACE 1 15 HIT_RESOLVED key=r1.m12.1 kind=melee source=12 target=3 cast=0 source_life=1 target_life=1 raw=6.000000000 armor=0 x=97.49 y=300.00 moving=0 target_moving=0 source_alive=1 message_id=hit.r1.m12.1 parent_message_id=- match_id=local.r1
+TRACE 1 15 DAMAGE_APPLIED key=r1.m12.1 kind=melee source=12 target=3 cast=0 source_life=1 target_life=1 raw=6.000000000 armor=0 before=100.00 after=94.00 actual=94.00 amount=6.00 hits=1 direct=6.000000000 after_armor=6.000000000 friendly_multiplier=1 invulnerable=0 hp_before=100.000000000 hp_after=94.000000000 hp_loss=6.000000000 overkill=0.000000000 message_id=damage.r1.m12.1 parent_message_id=hit.r1.m12.1 match_id=local.r1
+TRACE 1 15 UNIT_ACTION kind=EN_001 actor=12 life=1 unit=103 model=203042 action=melee clip=attack1 socket=none key=r1.m12.1 fx=0
+TRACE 1 15 ENEMY_MELEE enemy=12 player=3 distance=97.49 damage=6 next=45 reach_cm=110
+TRACE 1 15 HIT_RESOLVED key=r1.m13.1 kind=melee source=13 target=4 cast=0 source_life=1 target_life=1 raw=6.000000000 armor=0 dodge_roll=100 crit_roll=0 critical=0 x=97.49 y=900.00 moving=0 target_moving=0 source_alive=1 message_id=hit.r1.m13.1 parent_message_id=- match_id=local.r1
+TRACE 1 15 DAMAGE_APPLIED key=r1.m13.1 kind=melee source=13 target=4 cast=0 source_life=1 target_life=1 raw=6.000000000 armor=0 dodge_roll=100 crit_roll=0 critical=0 before=100.00 after=94.00 actual=94.00 amount=6.00 hits=1 direct=6.000000000 after_armor=6.000000000 friendly_multiplier=1 invulnerable=0 hp_before=100.000000000 hp_after=94.000000000 hp_loss=6.000000000 overkill=0.000000000 message_id=damage.r1.m13.1 parent_message_id=hit.r1.m13.1 match_id=local.r1
+TRACE 1 15 UNIT_ACTION kind=EN_001 actor=13 life=1 unit=104 model=203042 action=melee clip=attack1 socket=none key=r1.m13.1 fx=0
+TRACE 1 15 ENEMY_MELEE enemy=13 player=4 distance=97.49 damage=6 next=45 reach_cm=97.5
+GEOMETRY_ROLE distance=97.49 navigation=50 ch001_reach=110 ch001_hp=94 ch002_reach=97.5 ch002_hp=94
+TRACE 1 0 UNIT_ACTION kind=EN_001 actor=10 life=1 unit=101 model=203042 action=spawn clip=idle1 socket=none key=none fx=0
+TRACE 1 0 ENEMY_CREATED target=10 template=201339863 model=203042 hp=30.00 invulnerable=0 kind=EN_001 model_path=swap
+TRACE 1 0 UNIT_ACTION kind=EN_001 actor=11 life=1 unit=102 model=203042 action=spawn clip=idle1 socket=none key=none fx=0
+TRACE 1 0 ENEMY_CREATED target=11 template=201339863 model=203042 hp=30.00 invulnerable=0 kind=EN_001 model_path=swap
+TRACE 1 0 UNIT_ACTION kind=EN_001 actor=12 life=1 unit=103 model=203042 action=spawn clip=idle1 socket=none key=none fx=0
+TRACE 1 0 ENEMY_CREATED target=12 template=201339863 model=203042 hp=30.00 invulnerable=0 kind=EN_001 model_path=swap
+TRACE 1 0 UNIT_ACTION kind=EN_001 actor=13 life=1 unit=104 model=203042 action=spawn clip=idle1 socket=none key=none fx=0
+TRACE 1 0 ENEMY_CREATED target=13 template=201339863 model=203042 hp=30.00 invulnerable=0 kind=EN_001 model_path=swap
+TRACE 1 5 ENEMY_TARGET enemy=10 player=1 distance=97.50 previous=0 kind=EN_001 life=1
+TRACE 1 5 ENEMY_MELEE_WINDUP enemy=10 player=1 resolve=15 distance=97.50
+TRACE 1 5 ENEMY_TARGET enemy=11 player=2 distance=97.50 previous=0 kind=EN_001 life=1
+TRACE 1 5 ENEMY_MELEE_WINDUP enemy=11 player=2 resolve=15 distance=97.50
+TRACE 1 5 ENEMY_TARGET enemy=12 player=3 distance=97.50 previous=0 kind=EN_001 life=1
+TRACE 1 5 ENEMY_MELEE_WINDUP enemy=12 player=3 resolve=15 distance=97.50
+TRACE 1 5 ENEMY_TARGET enemy=13 player=4 distance=97.50 previous=0 kind=EN_001 life=1
+TRACE 1 5 ENEMY_MELEE_WINDUP enemy=13 player=4 resolve=15 distance=97.50
+TRACE 1 15 HIT_RESOLVED key=r1.m10.1 kind=melee source=10 target=1 cast=0 source_life=1 target_life=1 raw=6.000000000 armor=0 x=97.50 y=-900.00 moving=0 target_moving=0 source_alive=1 message_id=hit.r1.m10.1 parent_message_id=- match_id=local.r1
+TRACE 1 15 DAMAGE_APPLIED key=r1.m10.1 kind=melee source=10 target=1 cast=0 source_life=1 target_life=1 raw=6.000000000 armor=0 before=100.00 after=94.00 actual=94.00 amount=6.00 hits=1 direct=6.000000000 after_armor=6.000000000 friendly_multiplier=1 invulnerable=0 hp_before=100.000000000 hp_after=94.000000000 hp_loss=6.000000000 overkill=0.000000000 message_id=damage.r1.m10.1 parent_message_id=hit.r1.m10.1 match_id=local.r1
+TRACE 1 15 UNIT_ACTION kind=EN_001 actor=10 life=1 unit=101 model=203042 action=melee clip=attack1 socket=none key=r1.m10.1 fx=0
+TRACE 1 15 ENEMY_MELEE enemy=10 player=1 distance=97.50 damage=6 next=45 reach_cm=110
+TRACE 1 15 HIT_RESOLVED key=r1.m11.1 kind=melee source=11 target=2 cast=0 source_life=1 target_life=1 raw=6.000000000 armor=0 dodge_roll=100 crit_roll=0 critical=0 x=97.50 y=-300.00 moving=0 target_moving=0 source_alive=1 message_id=hit.r1.m11.1 parent_message_id=- match_id=local.r1
+TRACE 1 15 DAMAGE_APPLIED key=r1.m11.1 kind=melee source=11 target=2 cast=0 source_life=1 target_life=1 raw=6.000000000 armor=0 dodge_roll=100 crit_roll=0 critical=0 before=100.00 after=94.00 actual=94.00 amount=6.00 hits=1 direct=6.000000000 after_armor=6.000000000 friendly_multiplier=1 invulnerable=0 hp_before=100.000000000 hp_after=94.000000000 hp_loss=6.000000000 overkill=0.000000000 message_id=damage.r1.m11.1 parent_message_id=hit.r1.m11.1 match_id=local.r1
+TRACE 1 15 UNIT_ACTION kind=EN_001 actor=11 life=1 unit=102 model=203042 action=melee clip=attack1 socket=none key=r1.m11.1 fx=0
+TRACE 1 15 ENEMY_MELEE enemy=11 player=2 distance=97.50 damage=6 next=45 reach_cm=97.5
+TRACE 1 15 HIT_RESOLVED key=r1.m12.1 kind=melee source=12 target=3 cast=0 source_life=1 target_life=1 raw=6.000000000 armor=0 x=97.50 y=300.00 moving=0 target_moving=0 source_alive=1 message_id=hit.r1.m12.1 parent_message_id=- match_id=local.r1
+TRACE 1 15 DAMAGE_APPLIED key=r1.m12.1 kind=melee source=12 target=3 cast=0 source_life=1 target_life=1 raw=6.000000000 armor=0 before=100.00 after=94.00 actual=94.00 amount=6.00 hits=1 direct=6.000000000 after_armor=6.000000000 friendly_multiplier=1 invulnerable=0 hp_before=100.000000000 hp_after=94.000000000 hp_loss=6.000000000 overkill=0.000000000 message_id=damage.r1.m12.1 parent_message_id=hit.r1.m12.1 match_id=local.r1
+TRACE 1 15 UNIT_ACTION kind=EN_001 actor=12 life=1 unit=103 model=203042 action=melee clip=attack1 socket=none key=r1.m12.1 fx=0
+TRACE 1 15 ENEMY_MELEE enemy=12 player=3 distance=97.50 damage=6 next=45 reach_cm=110
+TRACE 1 15 HIT_RESOLVED key=r1.m13.1 kind=melee source=13 target=4 cast=0 source_life=1 target_life=1 raw=6.000000000 armor=0 dodge_roll=100 crit_roll=0 critical=0 x=97.50 y=900.00 moving=0 target_moving=0 source_alive=1 message_id=hit.r1.m13.1 parent_message_id=- match_id=local.r1
+TRACE 1 15 DAMAGE_APPLIED key=r1.m13.1 kind=melee source=13 target=4 cast=0 source_life=1 target_life=1 raw=6.000000000 armor=0 dodge_roll=100 crit_roll=0 critical=0 before=100.00 after=94.00 actual=94.00 amount=6.00 hits=1 direct=6.000000000 after_armor=6.000000000 friendly_multiplier=1 invulnerable=0 hp_before=100.000000000 hp_after=94.000000000 hp_loss=6.000000000 overkill=0.000000000 message_id=damage.r1.m13.1 parent_message_id=hit.r1.m13.1 match_id=local.r1
+TRACE 1 15 UNIT_ACTION kind=EN_001 actor=13 life=1 unit=104 model=203042 action=melee clip=attack1 socket=none key=r1.m13.1 fx=0
+TRACE 1 15 ENEMY_MELEE enemy=13 player=4 distance=97.50 damage=6 next=45 reach_cm=97.5
+GEOMETRY_ROLE distance=97.50 navigation=50 ch001_reach=110 ch001_hp=94 ch002_reach=97.5 ch002_hp=94
+TRACE 1 0 UNIT_ACTION kind=EN_001 actor=10 life=1 unit=101 model=203042 action=spawn clip=idle1 socket=none key=none fx=0
+TRACE 1 0 ENEMY_CREATED target=10 template=201339863 model=203042 hp=30.00 invulnerable=0 kind=EN_001 model_path=swap
+TRACE 1 0 UNIT_ACTION kind=EN_001 actor=11 life=1 unit=102 model=203042 action=spawn clip=idle1 socket=none key=none fx=0
+TRACE 1 0 ENEMY_CREATED target=11 template=201339863 model=203042 hp=30.00 invulnerable=0 kind=EN_001 model_path=swap
+TRACE 1 0 UNIT_ACTION kind=EN_001 actor=12 life=1 unit=103 model=203042 action=spawn clip=idle1 socket=none key=none fx=0
+TRACE 1 0 ENEMY_CREATED target=12 template=201339863 model=203042 hp=30.00 invulnerable=0 kind=EN_001 model_path=swap
+TRACE 1 0 UNIT_ACTION kind=EN_001 actor=13 life=1 unit=104 model=203042 action=spawn clip=idle1 socket=none key=none fx=0
+TRACE 1 0 ENEMY_CREATED target=13 template=201339863 model=203042 hp=30.00 invulnerable=0 kind=EN_001 model_path=swap
+TRACE 1 5 ENEMY_TARGET enemy=10 player=1 distance=97.51 previous=0 kind=EN_001 life=1
+TRACE 1 5 ENEMY_MELEE_WINDUP enemy=10 player=1 resolve=15 distance=97.51
+TRACE 1 5 ENEMY_TARGET enemy=11 player=2 distance=97.51 previous=0 kind=EN_001 life=1
+TRACE 1 5 ENEMY_TARGET enemy=12 player=3 distance=97.51 previous=0 kind=EN_001 life=1
+TRACE 1 5 ENEMY_MELEE_WINDUP enemy=12 player=3 resolve=15 distance=97.51
+TRACE 1 5 ENEMY_TARGET enemy=13 player=4 distance=97.51 previous=0 kind=EN_001 life=1
+TRACE 1 15 HIT_RESOLVED key=r1.m10.1 kind=melee source=10 target=1 cast=0 source_life=1 target_life=1 raw=6.000000000 armor=0 x=97.51 y=-900.00 moving=0 target_moving=0 source_alive=1 message_id=hit.r1.m10.1 parent_message_id=- match_id=local.r1
+TRACE 1 15 DAMAGE_APPLIED key=r1.m10.1 kind=melee source=10 target=1 cast=0 source_life=1 target_life=1 raw=6.000000000 armor=0 before=100.00 after=94.00 actual=94.00 amount=6.00 hits=1 direct=6.000000000 after_armor=6.000000000 friendly_multiplier=1 invulnerable=0 hp_before=100.000000000 hp_after=94.000000000 hp_loss=6.000000000 overkill=0.000000000 message_id=damage.r1.m10.1 parent_message_id=hit.r1.m10.1 match_id=local.r1
+TRACE 1 15 UNIT_ACTION kind=EN_001 actor=10 life=1 unit=101 model=203042 action=melee clip=attack1 socket=none key=r1.m10.1 fx=0
+TRACE 1 15 ENEMY_MELEE enemy=10 player=1 distance=97.51 damage=6 next=45 reach_cm=110
+TRACE 1 15 HIT_RESOLVED key=r1.m12.1 kind=melee source=12 target=3 cast=0 source_life=1 target_life=1 raw=6.000000000 armor=0 x=97.51 y=300.00 moving=0 target_moving=0 source_alive=1 message_id=hit.r1.m12.1 parent_message_id=- match_id=local.r1
+TRACE 1 15 DAMAGE_APPLIED key=r1.m12.1 kind=melee source=12 target=3 cast=0 source_life=1 target_life=1 raw=6.000000000 armor=0 before=100.00 after=94.00 actual=94.00 amount=6.00 hits=1 direct=6.000000000 after_armor=6.000000000 friendly_multiplier=1 invulnerable=0 hp_before=100.000000000 hp_after=94.000000000 hp_loss=6.000000000 overkill=0.000000000 message_id=damage.r1.m12.1 parent_message_id=hit.r1.m12.1 match_id=local.r1
+TRACE 1 15 UNIT_ACTION kind=EN_001 actor=12 life=1 unit=103 model=203042 action=melee clip=attack1 socket=none key=r1.m12.1 fx=0
+TRACE 1 15 ENEMY_MELEE enemy=12 player=3 distance=97.51 damage=6 next=45 reach_cm=110
+GEOMETRY_ROLE distance=97.51 navigation=50 ch001_reach=110 ch001_hp=94 ch002_reach=97.5 ch002_hp=100
+SYNC05_GEOMETRY PASS cases=27 spell=SP_003 role=CH_001 original=1 reduced=0.60 restored=1

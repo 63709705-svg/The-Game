@@ -1,0 +1,7 @@
+PASS same tick level,event,relic,attune; own spell follow-up and newly earned attunement counted once, objective deduplicated
+PASS same tick event,level,attune,relic; own spell follow-up and newly earned attunement counted once, objective deduplicated
+PASS same tick relic,level,attune,event; own spell follow-up and newly earned attunement counted once, objective deduplicated
+PASS four chests in stable order: three cards, own/ban filtering, one empty seat, all empty, replay, stale/foreign claims and reentrant notice
+PASS old session closed, fresh round opens same physical ID with fresh inventory and ban list; disconnected seat forfeits its claim
+PASS previous-tick chest before two levels earned on the following tick; same-tick event and chest follow levels 2 and 3, ten unique awards
+PASS terminal tick records earned level before settlement and cancels the unopened upgrade, event and chest

@@ -1,0 +1,283 @@
+{
+  "run": "865c25320cf6450b89de610688cfcf3c",
+  "native_clients": 1,
+  "fixture_checks": 47,
+  "native_seals": 9,
+  "deadline_imprint_confirmed_by_native_ui": true,
+  "timeout_imprint_rewards": 0,
+  "frozen_battle_tick": 424,
+  "paused_control_ticks": 27,
+  "simultaneous_cases": {
+    "hero_native_units": [
+      10000001,
+      10000008
+    ],
+    "contested_tick": 456,
+    "lethal_source": 2,
+    "contested_breaks": 1,
+    "deadline_success_tick": 2200,
+    "late_cancel_tick": 2201
+  },
+  "rounds": [
+    {
+      "round": 1,
+      "activation_tick": 400,
+      "rejected": {
+        "reason": "rock",
+        "xy": [
+          1152.0,
+          -1664.0
+        ]
+      },
+      "sites": [
+        {
+          "site": "west_outer",
+          "native_unit": 10000002,
+          "xy": [
+            -1090.0,
+            -2560.0
+          ]
+        },
+        {
+          "site": "east_center",
+          "native_unit": 10000003,
+          "xy": [
+            2040.0,
+            1730.0
+          ]
+        },
+        {
+          "site": "east_outer",
+          "native_unit": 10000004,
+          "xy": [
+            2460.0,
+            1730.0
+          ]
+        }
+      ],
+      "model": 100065,
+      "spell_contacts": 9,
+      "destroyed": 3,
+      "remaining": 0,
+      "outcome": "success",
+      "end_tick": 2200
+    },
+    {
+      "round": 2,
+      "activation_tick": 400,
+      "rejected": {
+        "reason": "boundary",
+        "xy": [
+          -6122.0,
+          -6122.0
+        ]
+      },
+      "sites": [
+        {
+          "site": "west_outer",
+          "native_unit": 10000012,
+          "xy": [
+            -1090.0,
+            -2560.0
+          ]
+        },
+        {
+          "site": "east_center",
+          "native_unit": 10000013,
+          "xy": [
+            2040.0,
+            1730.0
+          ]
+        },
+        {
+          "site": "east_outer",
+          "native_unit": 10000014,
+          "xy": [
+            2460.0,
+            1730.0
+          ]
+        }
+      ],
+      "model": 100065,
+      "spell_contacts": 0,
+      "destroyed": 0,
+      "remaining": 3,
+      "outcome": "round_ended",
+      "end_tick": 401
+    },
+    {
+      "round": 3,
+      "activation_tick": 400,
+      "rejected": {
+        "reason": "passage",
+        "xy": [
+          -3540.0,
+          -2440.0
+        ]
+      },
+      "sites": [
+        {
+          "site": "west_outer",
+          "native_unit": 10000018,
+          "xy": [
+            -1090.0,
+            -2560.0
+          ]
+        },
+        {
+          "site": "east_center",
+          "native_unit": 10000019,
+          "xy": [
+            2040.0,
+            1730.0
+          ]
+        },
+        {
+          "site": "east_outer",
+          "native_unit": 10000020,
+          "xy": [
+            2460.0,
+            1730.0
+          ]
+        }
+      ],
+      "model": 100065,
+      "spell_contacts": 6,
+      "destroyed": 2,
+      "remaining": 1,
+      "outcome": "timeout",
+      "end_tick": 2200
+    }
+  ],
+  "scenario": "单人三局训练专项，400拍激活、2200拍截止。实际远征另按导演时钟。",
+  "native_state_transitions": [
+    {
+      "round": 1,
+      "slot": 1,
+      "actor": 10,
+      "xy": [
+        -1090,
+        -2560
+      ],
+      "states": [
+        "intact",
+        "damaged",
+        "destroyed"
+      ],
+      "cleanup": "destroyed"
+    },
+    {
+      "round": 1,
+      "slot": 2,
+      "actor": 11,
+      "xy": [
+        2040,
+        1730
+      ],
+      "states": [
+        "intact",
+        "damaged",
+        "destroyed"
+      ],
+      "cleanup": "destroyed"
+    },
+    {
+      "round": 1,
+      "slot": 3,
+      "actor": 12,
+      "xy": [
+        2460,
+        1730
+      ],
+      "states": [
+        "intact",
+        "damaged",
+        "destroyed"
+      ],
+      "cleanup": "destroyed"
+    },
+    {
+      "round": 2,
+      "slot": 1,
+      "actor": 10,
+      "xy": [
+        -1090,
+        -2560
+      ],
+      "states": [
+        "intact"
+      ],
+      "cleanup": "round_ended"
+    },
+    {
+      "round": 2,
+      "slot": 2,
+      "actor": 11,
+      "xy": [
+        2040,
+        1730
+      ],
+      "states": [
+        "intact"
+      ],
+      "cleanup": "round_ended"
+    },
+    {
+      "round": 2,
+      "slot": 3,
+      "actor": 12,
+      "xy": [
+        2460,
+        1730
+      ],
+      "states": [
+        "intact"
+      ],
+      "cleanup": "round_ended"
+    },
+    {
+      "round": 3,
+      "slot": 1,
+      "actor": 10,
+      "xy": [
+        -1090,
+        -2560
+      ],
+      "states": [
+        "intact",
+        "damaged",
+        "destroyed"
+      ],
+      "cleanup": "destroyed"
+    },
+    {
+      "round": 3,
+      "slot": 2,
+      "actor": 11,
+      "xy": [
+        2040,
+        1730
+      ],
+      "states": [
+        "intact",
+        "damaged",
+        "destroyed"
+      ],
+      "cleanup": "destroyed"
+    },
+    {
+      "round": 3,
+      "slot": 3,
+      "actor": 12,
+      "xy": [
+        2460,
+        1730
+      ],
+      "states": [
+        "intact"
+      ],
+      "cleanup": "timeout"
+    }
+  ],
+  "destruction_effect": 102702
+}

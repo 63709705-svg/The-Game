@@ -1,0 +1,108 @@
+{
+  "run": "574d534a92e0434abdecf6a317605fe3",
+  "wav_sha256": "d5708edf65724abd3a4db5cf03a6e12aebcb350da82bf44899fb07e18f447125",
+  "recording_sample_rate_hz": 44100,
+  "source_files": {
+    "mark_cast": {
+      "path": "playtest_assets\\feedback_audio\\Sounds\\LooseFiles\\Sound_Effect\\Magic\\Fire\\comfx_lava_small.ogg",
+      "sound_object": 134299894,
+      "sha256": "dcae356271e3a3bd7aeaa330c1406209ce68106a7b43d5746aa1b3f893fd89fd",
+      "duration_s": 1.6835
+    },
+    "mark_fire": {
+      "path": "playtest_assets\\feedback_audio\\Sounds\\LooseFiles\\Sound_Effect\\Magic\\Fire\\comfx_lava_big.ogg",
+      "sound_object": 134299895,
+      "sha256": "ecbb6e2a649cbf0d4ad18c9d1891938dbfc944925da988e03b32dc15608c3429",
+      "duration_s": 2.04333
+    }
+  },
+  "source_comparison": {
+    "rate_hz": 12000,
+    "method": "Decoded mono, no gain or EQ, zero-lag Pearson r; fire-minus-cast RMS level in dB.",
+    "windows": [
+      {
+        "seconds": [
+          0,
+          0.16
+        ],
+        "pearson_zero_lag": 0.98027,
+        "fire_minus_cast_db_rms": 1.795
+      },
+      {
+        "seconds": [
+          0.16,
+          0.4
+        ],
+        "pearson_zero_lag": 0.99457,
+        "fire_minus_cast_db_rms": 1.695
+      },
+      {
+        "seconds": [
+          0.4,
+          0.8
+        ],
+        "pearson_zero_lag": 0.9753,
+        "fire_minus_cast_db_rms": 2.22
+      },
+      {
+        "seconds": [
+          0.8,
+          1.25
+        ],
+        "pearson_zero_lag": 0.46743,
+        "fire_minus_cast_db_rms": 14.257
+      }
+    ]
+  },
+  "mix_method": "25 samples per logged cue from the prior report. Align using the highest normalized pre-emphasized onset template peak at either cue. The label is withheld for prediction. Score the unfiltered 0.80–1.25 s section of both sources within +/-12ms. Call a cue only if onset and tail each reach 0.46 and separated by >0.075 from runner-up. Counts describe this fixed recording and criterion, not human listening or general classification accuracy.",
+  "classification": {
+    "mark_cast": {
+      "unresolved": 22,
+      "mark_fire": 2,
+      "mark_cast": 1
+    },
+    "mark_fire": {
+      "unresolved": 11,
+      "mark_fire": 14
+    }
+  },
+  "ab_order_and_original_times": [
+    {
+      "label": "A",
+      "cue": "mark_fire",
+      "token": "r1.area.260",
+      "tick": 8070,
+      "log_stamp": "11-26 15:10:07.467",
+      "sound": 134299895,
+      "native": "1",
+      "ordinary": 2,
+      "loops": 1,
+      "clip_output_s": 0.0,
+      "clip_duration_s": 1.6,
+      "clip_wav_start_s": 426.91551,
+      "clip_video_start_s": 418.38881,
+      "family_waveform_onset_wav_s": 427.0355,
+      "family_waveform_onset_video_s": 418.5088
+    },
+    {
+      "label": "B",
+      "cue": "mark_cast",
+      "token": "r1.area.260",
+      "tick": 8030,
+      "log_stamp": "11-26 15:10:05.467",
+      "sound": 134299894,
+      "native": "1",
+      "ordinary": 1,
+      "loops": 0,
+      "clip_output_s": 2.25,
+      "clip_duration_s": 1.6,
+      "clip_wav_start_s": 424.9315,
+      "clip_video_start_s": 416.4048,
+      "family_waveform_onset_wav_s": 425.0515,
+      "family_waveform_onset_video_s": 416.5248
+    }
+  ],
+  "video_start_s": 415.9548,
+  "video_duration_s": 4.28401,
+  "original_video_offset_from_wav_s": -8.526698350906372
+}

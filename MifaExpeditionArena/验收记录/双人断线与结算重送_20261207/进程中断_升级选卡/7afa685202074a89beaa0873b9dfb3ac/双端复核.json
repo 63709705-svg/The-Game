@@ -1,0 +1,102 @@
+{
+  "passed": false,
+  "voluntary_departure_verified": false,
+  "room": "7afa685202074a89beaa0873b9dfb3ac",
+  "suite": "dropchoice",
+  "session": "1796612016",
+  "batch": "r1.level2",
+  "intervention": {
+    "method": "abrupt_p2_process_only",
+    "p2_pid": 331076,
+    "p1_pid": 333592,
+    "job_pid": 332136,
+    "transport_cut": false,
+    "both_processes_cleaned": true,
+    "cleanup_qpc_s": 270941.1210534,
+    "p2_alive_before_cleanup": false,
+    "action_start_qpc_s": 270905.068971,
+    "outcome": "process_exit_only",
+    "p2_loopback_rows": 0,
+    "p1_zero_exit_before_cleanup": true,
+    "p1_exit_phase": "result"
+  },
+  "waiting": {
+    "deadline_clock": 408,
+    "p1_card": "UG_006",
+    "p2_card_awards": 1,
+    "p2_native_events": [],
+    "p2_game_departures": [],
+    "p2_states": [
+      "1"
+    ],
+    "resumed_tick": 9,
+    "closed_clock": 408,
+    "outcome": "choice_timeout",
+    "p2_state_on_resume": 1,
+    "card_rank": 1,
+    "p2_state_after": 1,
+    "p2_present_after": 1
+  },
+  "settlement": {
+    "outcome": "host_once_peer_no_disk_receipt",
+    "recipients": [
+      "1",
+      "2"
+    ],
+    "seats": {
+      "1": {
+        "owner_present": true,
+        "slot_present": true,
+        "revision": 1,
+        "balance": 40,
+        "settlements": 1,
+        "match": "7afa685202074a89beaa0873b9dfb3ac.r1",
+        "checksum": "ea7ca11f"
+      },
+      "2": {
+        "owner_present": false,
+        "slot_present": false,
+        "settlements": 0,
+        "reported_commits": 1,
+        "balance": null,
+        "revision": null
+      }
+    },
+    "return_ready": 0,
+    "p2_save_status": "failed",
+    "host_retry_and_replay": true,
+    "returned_and_reloaded": false,
+    "missing_camp_evidence": [
+      "native_return_button",
+      "return_sent",
+      "next_round_prepare",
+      "return_accepted",
+      "next_round_account_load",
+      "camp_confirmed"
+    ]
+  },
+  "scenario_errors": [],
+  "input_sha256": {
+    "lua_player01_test_account1.log": "73fd40dc4520427bd4e5e9c82213e92a9bd90583a90fd4b7087454a3ad5be1c1",
+    "lua_player02_玩家_2.log": "a0369c32a42123a852e829931f44a2a6c2d44cb67766d903e11863698ff635e4",
+    "peer-transport.json": "0de48dd98ed5da60128d9a775f133b372a1d95dacc39633b6ccefff16cb90d09",
+    "cleanup.json": "949f2b685efc84e85d6cbf7d5bff75148c97f70f2b994feaebcc59481cbf3d1e",
+    "peer-accounts-before.json": "c2907011cad8be48660ce7afd5c00a45359e520eee94d2e5ec82b505b179f4f8",
+    "peer-accounts-after.json": "c6ecc70bb118ae7bc9b342477e021c13f725bee69028ded38830aa957493ee8f",
+    "session-exit.json": "2757f84d22342274627e1014a8a4a06d87c06a22c2b396bcb1ae9d6f37463f9e"
+  },
+  "cold_replay": {
+    "engine": "offline_fresh_lua54_vm",
+    "physical_fields_read_only": true,
+    "observations": [
+      "PASS P1 room=7afa685202074a89beaa0873b9dfb3ac balance=40 revision=1 receipt=7afa685202074a89beaa0873b9dfb3ac.r1 status=already_present setters=0",
+      "P2 room=7afa685202074a89beaa0873b9dfb3ac no account fields in snapshot; replay skipped"
+    ]
+  },
+  "screenshots_sha256": {
+    "dropchoice_7afa685202074a89beaa0873b9dfb3ac_p1_retry.png": "939a5e3baafc9ca4fef9a1b2607f50296c65948dabd20a71d7cc78f55456d5b7",
+    "dropchoice_7afa685202074a89beaa0873b9dfb3ac_p1_saved.png": "d3e9b1d5ece9e218e1697ec17ba072ee1a564c038e60ed31469bc3273ebd66c8",
+    "dropchoice_7afa685202074a89beaa0873b9dfb3ac_p1_wait.png": "f465c370c16107fb1acedebc5bc3946d65a80af04e83d98c7cc32ffdc53f2c7d",
+    "dropchoice_7afa685202074a89beaa0873b9dfb3ac_p2_wait.png": "d5ee7c8c3b997f3862c763d6d44a0d01a591da07cebc5c63d766b169c259aad9"
+  }
+}

@@ -1,0 +1,1912 @@
+<Root>
+	<Sub />
+	<Entity type="ParticleSystem">
+		<Name />
+		<Emitters count="5" ordered="true"><Element index="0">
+				<Root>
+					<Sub />
+					<Entity type="ParticleEmitter">
+						<Name>ExplosionFireballBlue</Name>
+						<Enable>true</Enable>
+						<Elements count="14" ordered="true"><Element index="0"><Root>
+									<Sub />
+									<Entity type="TwParticleElementSource">
+										<Name />
+										<Enable>true</Enable>
+										<EmissionRate>10</EmissionRate>
+										<EmissionDuration>1</EmissionDuration>
+										<EmissionDelay>0</EmissionDelay>
+										<EmissionBurst>9</EmissionBurst>
+										<TimeTriggered>false</TimeTriggered>
+										<ActiveDuration>1</ActiveDuration>
+										<SleepDuration>0</SleepDuration>
+									</Entity>
+								</Root>
+							</Element><Element index="1"><Root>
+									<Sub />
+									<Entity type="ParticleElementProperty">
+										<Name />
+										<Enable>true</Enable>
+										<Local>false</Local>
+										<MaxParticles>64</MaxParticles>
+										<DepthTest>true</DepthTest>
+										<LODGroup>Low</LODGroup>
+										<DepthWrite>false</DepthWrite>
+										<SortMode>ByDistance</SortMode>
+										<Scale>(1, 1, 1)</Scale>
+										<Rotation>(0, 0, 0)</Rotation>
+										<Translation>(0, 0, 0)</Translation>
+										<FadeDistance>0.0</FadeDistance>
+										<DepthOffset>0.0</DepthOffset>
+										<DelayTime>0.0</DelayTime>
+										<DelayTimeRandom>0.0</DelayTimeRandom>
+										<WarmUpTime>0.0</WarmUpTime>
+										<RandomSeed>0</RandomSeed>
+										<MaterialInfo>
+											<Shader>Particle</Shader>
+											<Flags>1048608</Flags>
+											<Parameters>
+												<Item key="Distortion">false</Item>
+												<Item key="InvFadeDistance">0</Item>
+												<Item key="Local">false</Item>
+												<Item key="Soft">false</Item>
+												<Item key="ModulateColor">(1.0, 1.0, 1.0, 1.0)</Item>
+												<Item key="HDRScale">1</Item>
+												<Item key="UVScale">(1, 1)</Item>
+												<Item key="BloomScale">0.5</Item>
+												<Item key="FogStrength">0</Item>
+												<Item key="DepthBias">0</Item>
+											</Parameters>
+											<Textures>
+												<Item key="DiffuseTexture">81b0df2b-0490-5c2b-85f5-81e05cd98adf</Item>
+											</Textures>
+											<BaseMaterial>00000000-0000-0000-0000-000000000000</BaseMaterial>
+											<InactiveParameters />
+										</MaterialInfo>
+										<Distortion>false</Distortion>
+										<LowRate>1</LowRate>
+										<MediumRate>1</MediumRate>
+										<HightRate>1</HightRate>
+										<LogicalScale>1</LogicalScale>
+										<IsWar3>false</IsWar3>
+										<IsVisibleInFog>true</IsVisibleInFog>
+									</Entity>
+								</Root>
+							</Element><Element index="2"><Root>
+									<Sub />
+									<Entity type="ParticleElementTypeDataSprite">
+										<Name />
+										<Enable>true</Enable>
+										<RepeatU>3</RepeatU>
+										<RepeatV>3</RepeatV>
+										<Scale>(1, 1)</Scale>
+										<Pivot>(0, 0)</Pivot>
+										<Patch count="4" ordered="true">
+											<Element index="0">(-1, 1, 0, 0)</Element>
+											<Element index="1">(1, 1, 1, 0)</Element>
+											<Element index="2">(1, -1, 1, 1)</Element>
+											<Element index="3">(-1, -1, 0, 1)</Element>
+										</Patch>
+										<Facing>Camera</Facing>
+									</Entity>
+								</Root>
+							</Element><Element index="3"><Root>
+	<Sub />
+	<Entity type="ParticleElementInitColor">
+		<Name />
+		<Enable>true</Enable>
+		<ColorDistribution>
+			<Root>
+				<Sub />
+				<Entity type="DistributionConstantVector4">
+					<Name />
+					<Value rawdata="AACAPwAAgD8AAIA/AACAPw==">(1,1,1,1)</Value>
+				</Entity>
+			</Root>
+		</ColorDistribution>
+		<ColorParameter />
+	</Entity>
+</Root></Element><Element index="4"><Root>
+	<Sub />
+	<Entity type="ParticleElementInitLife">
+		<Name />
+		<Enable>true</Enable>
+		<LifeDistribution>
+			<Root>
+				<Sub />
+				<Entity type="DistributionUniformFloat">
+					<Name />
+					<MinValue rawdata="mpkZPg==">0.14999999999999999</MinValue>
+					<MaxValue rawdata="AAAAPw==">0.5</MaxValue>
+				</Entity>
+			</Root>
+		</LifeDistribution>
+	</Entity>
+</Root></Element><Element index="5"><Root>
+	<Sub />
+	<Entity type="ParticleElementInitSize">
+		<Name />
+		<Enable>true</Enable>
+		<SizeDistribution>
+			<Root>
+				<Sub />
+				<Entity type="DistributionUniformFloat">
+					<Name />
+					<MinValue rawdata="AACAPg==">0.25</MinValue>
+					<MaxValue rawdata="pHAdPw==">0.61499999999999999</MaxValue>
+				</Entity>
+			</Root>
+		</SizeDistribution>
+	</Entity>
+</Root></Element><Element index="6"><Root>
+	<Sub />
+	<Entity type="ParticleElementInitRotation">
+		<Name />
+		<Enable>true</Enable>
+		<RotationDistribution>
+			<Root>
+				<Sub />
+				<Entity type="DistributionUniformFloat">
+					<Name />
+					<MinValue rawdata="2g/JwA==">-6.28318499999999958</MinValue>
+					<MaxValue rawdata="2g/JQA==">6.28318499999999958</MaxValue>
+				</Entity>
+			</Root>
+		</RotationDistribution>
+	</Entity>
+</Root></Element><Element index="7"><Root>
+	<Sub />
+	<Entity type="ParticleElementInitVelocity">
+		<Name />
+		<Enable>true</Enable>
+		<VelocityDistribution>
+			<Root>
+				<Sub />
+				<Entity type="DistributionSphere">
+					<Name />
+					<Center rawdata="AAAAAAAAAAAAAAAA">(0,0,0)</Center>
+					<MinRadius rawdata="AABAQA==">3</MinRadius>
+					<MaxRadius rawdata="AADAQA==">6</MaxRadius>
+				</Entity>
+			</Root>
+		</VelocityDistribution>
+	</Entity>
+</Root></Element><Element index="8"><Root>
+	<Sub />
+	<Entity type="ParticleElementInitPosition">
+		<Name />
+		<Enable>true</Enable>
+		<PositionDistribution>
+			<Root>
+				<Sub />
+				<Entity type="DistributionSphere">
+					<Name />
+					<Center rawdata="AAAAAAAAAAAAAAAA">(0,0,0)</Center>
+					<MinRadius rawdata="AAAAAA==">0</MinRadius>
+					<MaxRadius rawdata="CtcjPA==">0.01</MaxRadius>
+				</Entity>
+			</Root>
+		</PositionDistribution>
+	</Entity>
+</Root></Element><Element index="9"><Root>
+	<Sub />
+	<Entity type="ParticleElementColorByLife">
+		<Name />
+		<Enable>true</Enable>
+		<ColorCurve>
+			<Nodes count="5" ordered="true">
+				<Element index="0">
+					<Time rawdata="AAAAAA==">0</Time>
+					<Value rawdata="AACAPwAAgD8AAIA/AACAPw==">(1,1,1,1)</Value>
+				</Element>
+				<Element index="1">
+					<Time rawdata="wjTCPg==">0.37930876630807964</Time>
+					<Value rawdata="AACAPwAAgD8AAIA/AACAPw==">(1,1,1,1)</Value>
+				</Element>
+				<Element index="2">
+					<Time rawdata="r8kuPw==">0.68276493476768141</Time>
+					<Value rawdata="AAAAAAAAgD8AAIA/AACAPw==">(0,1,1,1)</Value>
+				</Element>
+				<Element index="3">
+					<Time rawdata="5mZmPw==">0.90000762951094837</Time>
+					<Value rawdata="AAAAAGDB+j4AAIA/AACAPw==">(0,0.4897565891899951,1,1)</Value>
+				</Element>
+				<Element index="4">
+					<Time rawdata="AACAPw==">1</Time>
+					<Value rawdata="AAAAAIOCgj4AAIA/AACAPw==">(0,0.25490197999999997,1,1)</Value>
+				</Element>
+			</Nodes>
+		</ColorCurve>
+		<CurveGuid>00000000-0000-0000-0000-000000000000</CurveGuid>
+		<CoupledMode>false</CoupledMode>
+	</Entity>
+</Root></Element><Element index="10"><Root>
+	<Sub />
+	<Entity type="ParticleElementSizeByLife">
+		<Name />
+		<Enable>true</Enable>
+		<SizeCurve>
+			<Nodes count="33" ordered="true">
+				<Element index="0">
+					<Time rawdata="AAAAAA==">0</Time>
+					<Value rawdata="QyU1Pw==">0.7075998</Value>
+				</Element>
+				<Element index="1">
+					<Time rawdata="AAAAPQ==">0.03125</Time>
+					<Value rawdata="lrE6Pw==">0.72927225980407717</Value>
+				</Element>
+				<Element index="2">
+					<Time rawdata="AACAPQ==">0.0625</Time>
+					<Value rawdata="2Pk/Pw==">0.74990606530761728</Value>
+				</Element>
+				<Element index="3">
+					<Time rawdata="AADAPQ==">0.09375</Time>
+					<Value rawdata="iv9EPw==">0.76952421127258308</Value>
+				</Element>
+				<Element index="4">
+					<Time rawdata="AAAAPg==">0.125</Time>
+					<Value rawdata="LsRJPw==">0.78814969246093747</Value>
+				</Element>
+				<Element index="5">
+					<Time rawdata="AAAgPg==">0.15625</Time>
+					<Value rawdata="RUlOPw==">0.80580550363464354</Value>
+				</Element>
+				<Element index="6">
+					<Time rawdata="AABAPg==">0.1875</Time>
+					<Value rawdata="UpBSPw==">0.82251463955566406</Value>
+				</Element>
+				<Element index="7">
+					<Time rawdata="AABgPg==">0.21875</Time>
+					<Value rawdata="1ppWPw==">0.83830009498596192</Value>
+				</Element>
+				<Element index="8">
+					<Time rawdata="AACAPg==">0.25</Time>
+					<Value rawdata="U2paPw==">0.85318486468749999</Value>
+				</Element>
+				<Element index="9">
+					<Time rawdata="AACQPg==">0.28125</Time>
+					<Value rawdata="SwBePw==">0.86719194342224126</Value>
+				</Element>
+				<Element index="10">
+					<Time rawdata="AACgPg==">0.3125</Time>
+					<Value rawdata="P15hPw==">0.8803443259521484</Value>
+				</Element>
+				<Element index="11">
+					<Time rawdata="AACwPg==">0.34375</Time>
+					<Value rawdata="soVkPw==">0.89266500703918461</Value>
+				</Element>
+				<Element index="12">
+					<Time rawdata="AADAPg==">0.375</Time>
+					<Value rawdata="JXhnPw==">0.90417698144531256</Value>
+				</Element>
+				<Element index="13">
+					<Time rawdata="AADQPg==">0.40625</Time>
+					<Value rawdata="GTdqPw==">0.91490324393249511</Value>
+				</Element>
+				<Element index="14">
+					<Time rawdata="AADgPg==">0.4375</Time>
+					<Value rawdata="EsRsPw==">0.92486678926269528</Value>
+				</Element>
+				<Element index="15">
+					<Time rawdata="AADwPg==">0.46875</Time>
+					<Value rawdata="kCBvPw==">0.93409061219787604</Value>
+				</Element>
+				<Element index="16">
+					<Time rawdata="AAAAPw==">0.5</Time>
+					<Value rawdata="FU5xPw==">0.94259770750000005</Value>
+				</Element>
+				<Element index="17">
+					<Time rawdata="AAAIPw==">0.53125</Time>
+					<Value rawdata="JE5zPw==">0.95041106993103019</Value>
+				</Element>
+				<Element index="18">
+					<Time rawdata="AAAQPw==">0.5625</Time>
+					<Value rawdata="PSJ1Pw==">0.95755369425292969</Value>
+				</Element>
+				<Element index="19">
+					<Time rawdata="AAAYPw==">0.59375</Time>
+					<Value rawdata="48t2Pw==">0.96404857522766119</Value>
+				</Element>
+				<Element index="20">
+					<Time rawdata="AAAgPw==">0.625</Time>
+					<Value rawdata="mEx4Pw==">0.96991870761718757</Value>
+				</Element>
+				<Element index="21">
+					<Time rawdata="AAAoPw==">0.65625</Time>
+					<Value rawdata="3KV5Pw==">0.97518708618347172</Value>
+				</Element>
+				<Element index="22">
+					<Time rawdata="AAAwPw==">0.6875</Time>
+					<Value rawdata="M9l6Pw==">0.97987670568847651</Value>
+				</Element>
+				<Element index="23">
+					<Time rawdata="AAA4Pw==">0.71875</Time>
+					<Value rawdata="Huh7Pw==">0.98401056089416505</Value>
+				</Element>
+				<Element index="24">
+					<Time rawdata="AABAPw==">0.75</Time>
+					<Value rawdata="HtR8Pw==">0.9876116465625</Value>
+				</Element>
+				<Element index="25">
+					<Time rawdata="AABIPw==">0.78125</Time>
+					<Value rawdata="tp59Pw==">0.99070295745544434</Value>
+				</Element>
+				<Element index="26">
+					<Time rawdata="AABQPw==">0.8125</Time>
+					<Value rawdata="Zkl+Pw==">0.99330748833496096</Value>
+				</Element>
+				<Element index="27">
+					<Time rawdata="AABYPw==">0.84375</Time>
+					<Value rawdata="stV+Pw==">0.99544823396301274</Value>
+				</Element>
+				<Element index="28">
+					<Time rawdata="AABgPw==">0.875</Time>
+					<Value rawdata="G0V/Pw==">0.99714818910156255</Value>
+				</Element>
+				<Element index="29">
+					<Time rawdata="AABoPw==">0.90625</Time>
+					<Value rawdata="Ipl/Pw==">0.99843034851257328</Value>
+				</Element>
+				<Element index="30">
+					<Time rawdata="AABwPw==">0.9375</Time>
+					<Value rawdata="SdN/Pw==">0.99931770695800781</Value>
+				</Element>
+				<Element index="31">
+					<Time rawdata="AAB4Pw==">0.96875</Time>
+					<Value rawdata="E/V/Pw==">0.99983325919982913</Value>
+				</Element>
+				<Element index="32">
+					<Time rawdata="AACAPw==">1</Time>
+					<Value rawdata="AACAPw==">1</Value>
+				</Element>
+			</Nodes>
+		</SizeCurve>
+		<CurveGuid>00000000-0000-0000-0000-000000000000</CurveGuid>
+		<CoupledMode>true</CoupledMode>
+	</Entity>
+</Root></Element><Element index="11"><Root>
+	<Sub />
+	<Entity type="ParticleElementInitSubUV">
+		<Name />
+		<Enable>true</Enable>
+		<TileIndexMin>0</TileIndexMin>
+		<TileIndexMax>0</TileIndexMax>
+	</Entity>
+</Root></Element><Element index="12"><Root>
+	<Sub />
+	<Entity type="ParticleElementSubUVCurve">
+		<Name />
+		<Enable>true</Enable>
+		<SubUVCurve>
+			<Nodes count="33" ordered="true">
+				<Element index="0">
+					<Time rawdata="AAAAAA==">0</Time>
+					<Value rawdata="AAAAAA==">0</Value>
+				</Element>
+				<Element index="1">
+					<Time rawdata="AAAAPQ==">0.03125</Time>
+					<Value rawdata="AAAAAA==">0</Value>
+				</Element>
+				<Element index="2">
+					<Time rawdata="AACAPQ==">0.0625</Time>
+					<Value rawdata="AAAAAA==">0</Value>
+				</Element>
+				<Element index="3">
+					<Time rawdata="AADAPQ==">0.09375</Time>
+					<Value rawdata="AAAAAA==">0</Value>
+				</Element>
+				<Element index="4">
+					<Time rawdata="AAAAPg==">0.125</Time>
+					<Value rawdata="AAAAAA==">0</Value>
+				</Element>
+				<Element index="5">
+					<Time rawdata="AAAgPg==">0.15625</Time>
+					<Value rawdata="AAAAAA==">0</Value>
+				</Element>
+				<Element index="6">
+					<Time rawdata="AABAPg==">0.1875</Time>
+					<Value rawdata="AAAAAA==">0</Value>
+				</Element>
+				<Element index="7">
+					<Time rawdata="AABgPg==">0.21875</Time>
+					<Value rawdata="AAAAAA==">0</Value>
+				</Element>
+				<Element index="8">
+					<Time rawdata="AACAPg==">0.25</Time>
+					<Value rawdata="AAAAAA==">0</Value>
+				</Element>
+				<Element index="9">
+					<Time rawdata="AACQPg==">0.28125</Time>
+					<Value rawdata="AAAAAA==">0</Value>
+				</Element>
+				<Element index="10">
+					<Time rawdata="AACgPg==">0.3125</Time>
+					<Value rawdata="KSNpPg==">0.22767319244675907</Value>
+				</Element>
+				<Element index="11">
+					<Time rawdata="AACwPg==">0.34375</Time>
+					<Value rawdata="jrsPPw==">0.5614556341838014</Value>
+				</Element>
+				<Element index="12">
+					<Time rawdata="AADAPg==">0.375</Time>
+					<Value rawdata="NkFlPw==">0.8955262921240722</Value>
+				</Element>
+				<Element index="13">
+					<Time rawdata="AADQPg==">0.40625</Time>
+					<Value rawdata="KIidPw==">1.23071763189808903</Value>
+				</Element>
+				<Element index="14">
+					<Time rawdata="AADgPg==">0.4375</Time>
+					<Value rawdata="ta/IPw==">1.56786211913636864</Value>
+				</Element>
+				<Element index="15">
+					<Time rawdata="AADwPg==">0.46875</Time>
+					<Value rawdata="iTL0Pw==">1.90779221946942834</Value>
+				</Element>
+				<Element index="16">
+					<Time rawdata="AAAAPw==">0.5</Time>
+					<Value rawdata="9hUQQA==">2.25134039852778489</Value>
+				</Element>
+				<Element index="17">
+					<Time rawdata="AAAIPw==">0.53125</Time>
+					<Value rawdata="klsmQA==">2.59933912194195704</Value>
+				</Element>
+				<Element index="18">
+					<Time rawdata="AAAQPw==">0.5625</Time>
+					<Value rawdata="vfc8QA==">2.95262085534246088</Value>
+				</Element>
+				<Element index="19">
+					<Time rawdata="AAAYPw==">0.59375</Time>
+					<Value rawdata="G/hTQA==">3.31201806435981361</Value>
+				</Element>
+				<Element index="20">
+					<Time rawdata="AAAgPw==">0.625</Time>
+					<Value rawdata="TmprQA==">3.67836321462453242</Value>
+				</Element>
+				<Element index="21">
+					<Time rawdata="AAAoPw==">0.65625</Time>
+					<Value rawdata="/a2BQA==">4.05248877176713496</Value>
+				</Element>
+				<Element index="22">
+					<Time rawdata="AAAwPw==">0.6875</Time>
+					<Value rawdata="Yu2NQA==">4.43522720141813664</Value>
+				</Element>
+				<Element index="23">
+					<Time rawdata="AAA4Pw==">0.71875</Time>
+					<Value rawdata="J3qaQA==">4.82741096920805912</Value>
+				</Element>
+				<Element index="24">
+					<Time rawdata="AABAPw==">0.75</Time>
+					<Value rawdata="HlunQA==">5.22987254076741603</Value>
+				</Element>
+				<Element index="25">
+					<Time rawdata="AABIPw==">0.78125</Time>
+					<Value rawdata="GZe0QA==">5.64344438172672458</Value>
+				</Element>
+				<Element index="26">
+					<Time rawdata="AABQPw==">0.8125</Time>
+					<Value rawdata="6TTCQA==">6.06895895771650551</Value>
+				</Element>
+				<Element index="27">
+					<Time rawdata="AABYPw==">0.84375</Time>
+					<Value rawdata="YjvQQA==">6.5072487343672698</Value>
+				</Element>
+				<Element index="28">
+					<Time rawdata="AABgPw==">0.875</Time>
+					<Value rawdata="U7HeQA==">6.95914617730953466</Value>
+				</Element>
+				<Element index="29">
+					<Time rawdata="AABoPw==">0.90625</Time>
+					<Value rawdata="kJ3tQA==">7.42548375217382617</Value>
+				</Element>
+				<Element index="30">
+					<Time rawdata="AABwPw==">0.9375</Time>
+					<Value rawdata="6gb9QA==">7.90709392459065619</Value>
+				</Element>
+				<Element index="31">
+					<Time rawdata="AAB4Pw==">0.96875</Time>
+					<Value rawdata="AAAAQQ==">8</Value>
+				</Element>
+				<Element index="32">
+					<Time rawdata="AACAPw==">1</Time>
+					<Value rawdata="AAAAQQ==">8</Value>
+				</Element>
+			</Nodes>
+		</SubUVCurve>
+		<CurveGuid>00000000-0000-0000-0000-000000000000</CurveGuid>
+		<Loop>false</Loop>
+	</Entity>
+</Root></Element><Element index="13"><Root>
+	<Sub />
+	<Entity type="ParticleElementDynamics">
+		<Name />
+		<Enable>true</Enable>
+		<Gravity rawdata="AAAAAAAAAIAAAAAA">(0,-0,0)</Gravity>
+		<DragCoefficient rawdata="AADAQA==">6</DragCoefficient>
+		<Attractor rawdata="AAAAAAAAAAAAAAAA">(0,0,0)</Attractor>
+		<AttractorScale rawdata="AACAPwAAgD8AAIA/">(1,1,1)</AttractorScale>
+		<AttractorStrength rawdata="AAAAAA==">0</AttractorStrength>
+		<AttractorAttenuation rawdata="AAAAAA==">0</AttractorAttenuation>
+	</Entity>
+</Root></Element></Elements></Entity>
+				</Root>
+			</Element>
+		<Element index="1">
+				<Root>
+					<Sub />
+					<Entity type="ParticleEmitter">
+						<Name>Glow</Name>
+						<Enable>true</Enable>
+						<Elements count="12" ordered="true"><Element index="0"><Root>
+									<Sub />
+									<Entity type="TwParticleElementSource">
+										<Name />
+										<Enable>true</Enable>
+										<EmissionRate>10</EmissionRate>
+										<EmissionDuration>1</EmissionDuration>
+										<EmissionDelay>0</EmissionDelay>
+										<EmissionBurst>1</EmissionBurst>
+										<TimeTriggered>false</TimeTriggered>
+										<ActiveDuration>1</ActiveDuration>
+										<SleepDuration>0</SleepDuration>
+									</Entity>
+								</Root>
+							</Element><Element index="1"><Root>
+									<Sub />
+									<Entity type="ParticleElementProperty">
+										<Name />
+										<Enable>true</Enable>
+										<Local>false</Local>
+										<MaxParticles>64</MaxParticles>
+										<DepthTest>true</DepthTest>
+										<LODGroup>Low</LODGroup>
+										<DepthWrite>false</DepthWrite>
+										<SortMode>ByDistance</SortMode>
+										<Scale>(1, 1, 1)</Scale>
+										<Rotation>(0, 0, 0)</Rotation>
+										<Translation>(0, 0, 0)</Translation>
+										<FadeDistance>0.0</FadeDistance>
+										<DepthOffset>0.0</DepthOffset>
+										<DelayTime>0.0</DelayTime>
+										<DelayTimeRandom>0.0</DelayTimeRandom>
+										<WarmUpTime>0.0</WarmUpTime>
+										<RandomSeed>0</RandomSeed>
+										<MaterialInfo>
+											<Shader>Particle</Shader>
+											<Flags>1048608</Flags>
+											<Parameters>
+												<Item key="Distortion">false</Item>
+												<Item key="InvFadeDistance">0</Item>
+												<Item key="Local">false</Item>
+												<Item key="Soft">false</Item>
+												<Item key="ModulateColor">(1.0, 1.0, 1.0, 1.0)</Item>
+												<Item key="HDRScale">1</Item>
+												<Item key="UVScale">(1, 1)</Item>
+												<Item key="BloomScale">0.5</Item>
+												<Item key="FogStrength">0</Item>
+												<Item key="DepthBias">0</Item>
+											</Parameters>
+											<Textures>
+												<Item key="DiffuseTexture">5684d9d5-bac7-58f2-b585-658128df160f</Item>
+											</Textures>
+											<BaseMaterial>00000000-0000-0000-0000-000000000000</BaseMaterial>
+											<InactiveParameters />
+										</MaterialInfo>
+										<Distortion>false</Distortion>
+										<LowRate>1</LowRate>
+										<MediumRate>1</MediumRate>
+										<HightRate>1</HightRate>
+										<LogicalScale>1</LogicalScale>
+										<IsWar3>false</IsWar3>
+										<IsVisibleInFog>true</IsVisibleInFog>
+									</Entity>
+								</Root>
+							</Element><Element index="2"><Root>
+									<Sub />
+									<Entity type="ParticleElementTypeDataSprite">
+										<Name />
+										<Enable>true</Enable>
+										<RepeatU>0</RepeatU>
+										<RepeatV>0</RepeatV>
+										<Scale>(1, 1)</Scale>
+										<Pivot>(0, 0)</Pivot>
+										<Patch count="4" ordered="true">
+											<Element index="0">(-1, 1, 0, 0)</Element>
+											<Element index="1">(1, 1, 1, 0)</Element>
+											<Element index="2">(1, -1, 1, 1)</Element>
+											<Element index="3">(-1, -1, 0, 1)</Element>
+										</Patch>
+										<Facing>Camera</Facing>
+									</Entity>
+								</Root>
+							</Element><Element index="3"><Root>
+	<Sub />
+	<Entity type="ParticleElementInitColor">
+		<Name />
+		<Enable>true</Enable>
+		<ColorDistribution>
+			<Root>
+				<Sub />
+				<Entity type="DistributionConstantVector4">
+					<Name />
+					<Value rawdata="AACAPwAAgD8AAIA/AACAPw==">(1,1,1,1)</Value>
+				</Entity>
+			</Root>
+		</ColorDistribution>
+		<ColorParameter />
+	</Entity>
+</Root></Element><Element index="4"><Root>
+	<Sub />
+	<Entity type="ParticleElementInitLife">
+		<Name />
+		<Enable>true</Enable>
+		<LifeDistribution>
+			<Root>
+				<Sub />
+				<Entity type="DistributionUniformFloat">
+					<Name />
+					<MinValue rawdata="zczMPg==">0.40000000000000002</MinValue>
+					<MaxValue rawdata="zczMPg==">0.40000000000000002</MaxValue>
+				</Entity>
+			</Root>
+		</LifeDistribution>
+	</Entity>
+</Root></Element><Element index="5"><Root>
+	<Sub />
+	<Entity type="ParticleElementInitSize">
+		<Name />
+		<Enable>true</Enable>
+		<SizeDistribution>
+			<Root>
+				<Sub />
+				<Entity type="DistributionUniformFloat">
+					<Name />
+					<MinValue rawdata="AAAwQA==">2.75</MinValue>
+					<MaxValue rawdata="AAAwQA==">2.75</MaxValue>
+				</Entity>
+			</Root>
+		</SizeDistribution>
+	</Entity>
+</Root></Element><Element index="6"><Root>
+	<Sub />
+	<Entity type="ParticleElementInitRotation">
+		<Name />
+		<Enable>true</Enable>
+		<RotationDistribution>
+			<Root>
+				<Sub />
+				<Entity type="DistributionUniformFloat">
+					<Name />
+					<MinValue rawdata="AAAAAA==">0</MinValue>
+					<MaxValue rawdata="2g/JQA==">6.28318499999999958</MaxValue>
+				</Entity>
+			</Root>
+		</RotationDistribution>
+	</Entity>
+</Root></Element><Element index="7"><Root>
+	<Sub />
+	<Entity type="ParticleElementInitVelocity">
+		<Name />
+		<Enable>true</Enable>
+		<VelocityDistribution>
+			<Root>
+				<Sub />
+				<Entity type="DistributionSphere">
+					<Name />
+					<Center rawdata="AAAAAAAAAAAAAAAA">(0,0,0)</Center>
+					<MinRadius rawdata="AAAAAA==">0</MinRadius>
+					<MaxRadius rawdata="AAAAAA==">0</MaxRadius>
+				</Entity>
+			</Root>
+		</VelocityDistribution>
+	</Entity>
+</Root></Element><Element index="8"><Root>
+	<Sub />
+	<Entity type="ParticleElementInitPosition">
+		<Name />
+		<Enable>true</Enable>
+		<PositionDistribution>
+			<Root>
+				<Sub />
+				<Entity type="DistributionSphere">
+					<Name />
+					<Center rawdata="AAAAAAAAAAAAAAAA">(0,0,0)</Center>
+					<MinRadius rawdata="AAAAAA==">0</MinRadius>
+					<MaxRadius rawdata="AAAAAA==">0</MaxRadius>
+				</Entity>
+			</Root>
+		</PositionDistribution>
+	</Entity>
+</Root></Element><Element index="9"><Root>
+	<Sub />
+	<Entity type="ParticleElementColorByLife">
+		<Name />
+		<Enable>true</Enable>
+		<ColorCurve>
+			<Nodes count="3" ordered="true">
+				<Element index="0">
+					<Time rawdata="AAAAAA==">0</Time>
+					<Value rawdata="AAAAAAAAgD8AAIA/AACAPw==">(0,1,1,1)</Value>
+				</Element>
+				<Element index="1">
+					<Time rawdata="5mZmPw==">0.90000762951094837</Time>
+					<Value rawdata="AAAAAEhuVj4AAIA/AAAAAA==">(0,0.20940506499824518,1,0)</Value>
+				</Element>
+				<Element index="2">
+					<Time rawdata="AACAPw==">1</Time>
+					<Value rawdata="AAAAAPn4+D0AAIA/AAAAAA==">(0,0.12156863,1,0)</Value>
+				</Element>
+			</Nodes>
+		</ColorCurve>
+		<CurveGuid>00000000-0000-0000-0000-000000000000</CurveGuid>
+		<CoupledMode>false</CoupledMode>
+	</Entity>
+</Root></Element><Element index="10"><Root>
+	<Sub />
+	<Entity type="ParticleElementSizeByLife">
+		<Name />
+		<Enable>true</Enable>
+		<SizeCurve>
+			<Nodes count="33" ordered="true">
+				<Element index="0">
+					<Time rawdata="AAAAAA==">0</Time>
+					<Value rawdata="AACAPw==">1</Value>
+				</Element>
+				<Element index="1">
+					<Time rawdata="AAAAPQ==">0.03125</Time>
+					<Value rawdata="b/F/Pw==">0.99977774958496091</Value>
+				</Element>
+				<Element index="2">
+					<Time rawdata="AACAPQ==">0.0625</Time>
+					<Value rawdata="FMV/Pw==">0.99910090410156249</Value>
+				</Element>
+				<Element index="3">
+					<Time rawdata="AADAPQ==">0.09375</Time>
+					<Value rawdata="73l/Pw==">0.99795432219238278</Value>
+				</Element>
+				<Element index="4">
+					<Time rawdata="AAAAPg==">0.125</Time>
+					<Value rawdata="BA9/Pw==">0.99632286250000002</Value>
+				</Element>
+				<Element index="5">
+					<Time rawdata="AAAgPg==">0.15625</Time>
+					<Value rawdata="VIN+Pw==">0.99419138366699222</Value>
+				</Element>
+				<Element index="6">
+					<Time rawdata="AABAPg==">0.1875</Time>
+					<Value rawdata="4NV9Pw==">0.99154474433593753</Value>
+				</Element>
+				<Element index="7">
+					<Time rawdata="AABgPg==">0.21875</Time>
+					<Value rawdata="rAV9Pw==">0.98836780314941397</Value>
+				</Element>
+				<Element index="8">
+					<Time rawdata="AACAPg==">0.25</Time>
+					<Value rawdata="uRF8Pw==">0.98464541875</Value>
+				</Element>
+				<Element index="9">
+					<Time rawdata="AACQPg==">0.28125</Time>
+					<Value rawdata="Cfl6Pw==">0.98036244978027343</Value>
+				</Element>
+				<Element index="10">
+					<Time rawdata="AACgPg==">0.3125</Time>
+					<Value rawdata="nbp5Pw==">0.9755037548828126</Value>
+				</Element>
+				<Element index="11">
+					<Time rawdata="AACwPg==">0.34375</Time>
+					<Value rawdata="eVV4Pw==">0.97005419270019533</Value>
+				</Element>
+				<Element index="12">
+					<Time rawdata="AADAPg==">0.375</Time>
+					<Value rawdata="nch2Pw==">0.96399862187500007</Value>
+				</Element>
+				<Element index="13">
+					<Time rawdata="AADQPg==">0.40625</Time>
+					<Value rawdata="DBN1Pw==">0.95732190104980475</Value>
+				</Element>
+				<Element index="14">
+					<Time rawdata="AADgPg==">0.4375</Time>
+					<Value rawdata="yDNzPw==">0.95000888886718748</Value>
+				</Element>
+				<Element index="15">
+					<Time rawdata="AADwPg==">0.46875</Time>
+					<Value rawdata="0ylxPw==">0.94204444396972664</Value>
+				</Element>
+				<Element index="16">
+					<Time rawdata="AAAAPw==">0.5</Time>
+					<Value rawdata="L/RuPw==">0.93341342500000002</Value>
+				</Element>
+				<Element index="17">
+					<Time rawdata="AAAIPw==">0.53125</Time>
+					<Value rawdata="3ZFsPw==">0.92410069060058586</Value>
+				</Element>
+				<Element index="18">
+					<Time rawdata="AAAQPw==">0.5625</Time>
+					<Value rawdata="4AFqPw==">0.91409109941406252</Value>
+				</Element>
+				<Element index="19">
+					<Time rawdata="AAAYPw==">0.59375</Time>
+					<Value rawdata="OUNnPw==">0.9033695100830077</Value>
+				</Element>
+				<Element index="20">
+					<Time rawdata="AAAgPw==">0.625</Time>
+					<Value rawdata="7FRkPw==">0.89192078124999996</Value>
+				</Element>
+				<Element index="21">
+					<Time rawdata="AAAoPw==">0.65625</Time>
+					<Value rawdata="+DVhPw==">0.87972977155761722</Value>
+				</Element>
+				<Element index="22">
+					<Time rawdata="AAAwPw==">0.6875</Time>
+					<Value rawdata="YuVdPw==">0.86678133964843751</Value>
+				</Element>
+				<Element index="23">
+					<Time rawdata="AAA4Pw==">0.71875</Time>
+					<Value rawdata="KmJaPw==">0.85306034416503906</Value>
+				</Element>
+				<Element index="24">
+					<Time rawdata="AABAPw==">0.75</Time>
+					<Value rawdata="UqtWPw==">0.83855164375000002</Value>
+				</Element>
+				<Element index="25">
+					<Time rawdata="AABIPw==">0.78125</Time>
+					<Value rawdata="3b9SPw==">0.8232400970458984</Value>
+				</Element>
+				<Element index="26">
+					<Time rawdata="AABQPw==">0.8125</Time>
+					<Value rawdata="zJ5OPw==">0.80711056269531245</Value>
+				</Element>
+				<Element index="27">
+					<Time rawdata="AABYPw==">0.84375</Time>
+					<Value rawdata="IkdKPw==">0.79014789934082019</Value>
+				</Element>
+				<Element index="28">
+					<Time rawdata="AABgPw==">0.875</Time>
+					<Value rawdata="4LdFPw==">0.77233696562499998</Value>
+				</Element>
+				<Element index="29">
+					<Time rawdata="AABoPw==">0.90625</Time>
+					<Value rawdata="CfBAPw==">0.75366262019042962</Value>
+				</Element>
+				<Element index="30">
+					<Time rawdata="AABwPw==">0.9375</Time>
+					<Value rawdata="ne47Pw==">0.73410972167968747</Value>
+				</Element>
+				<Element index="31">
+					<Time rawdata="AAB4Pw==">0.96875</Time>
+					<Value rawdata="oLI2Pw==">0.71366312873535154</Value>
+				</Element>
+				<Element index="32">
+					<Time rawdata="AACAPw==">1</Time>
+					<Value rawdata="FDsxPw==">0.69230769999999997</Value>
+				</Element>
+			</Nodes>
+		</SizeCurve>
+		<CurveGuid>00000000-0000-0000-0000-000000000000</CurveGuid>
+		<CoupledMode>true</CoupledMode>
+	</Entity>
+</Root></Element><Element index="11"><Root>
+	<Sub />
+	<Entity type="ParticleElementDynamics">
+		<Name />
+		<Enable>true</Enable>
+		<Gravity rawdata="AAAAAAAAAIAAAAAA">(0,-0,0)</Gravity>
+		<DragCoefficient rawdata="AAAAAA==">0</DragCoefficient>
+		<Attractor rawdata="AAAAAAAAAAAAAAAA">(0,0,0)</Attractor>
+		<AttractorScale rawdata="AACAPwAAgD8AAIA/">(1,1,1)</AttractorScale>
+		<AttractorStrength rawdata="AAAAAA==">0</AttractorStrength>
+		<AttractorAttenuation rawdata="AAAAAA==">0</AttractorAttenuation>
+	</Entity>
+</Root></Element></Elements></Entity>
+				</Root>
+			</Element>
+		<Element index="2">
+				<Root>
+					<Sub />
+					<Entity type="ParticleEmitter">
+						<Name>Smoke</Name>
+						<Enable>true</Enable>
+						<Elements count="13" ordered="true"><Element index="0"><Root>
+									<Sub />
+									<Entity type="TwParticleElementSource">
+										<Name />
+										<Enable>true</Enable>
+										<EmissionRate>10</EmissionRate>
+										<EmissionDuration>1</EmissionDuration>
+										<EmissionDelay>0</EmissionDelay>
+										<EmissionBurst>12</EmissionBurst>
+										<TimeTriggered>false</TimeTriggered>
+										<ActiveDuration>1</ActiveDuration>
+										<SleepDuration>0</SleepDuration>
+									</Entity>
+								</Root>
+							</Element><Element index="1"><Root>
+									<Sub />
+									<Entity type="ParticleElementProperty">
+										<Name />
+										<Enable>true</Enable>
+										<Local>false</Local>
+										<MaxParticles>64</MaxParticles>
+										<DepthTest>true</DepthTest>
+										<LODGroup>Low</LODGroup>
+										<DepthWrite>false</DepthWrite>
+										<SortMode>ByDistance</SortMode>
+										<Scale>(1, 1, 1)</Scale>
+										<Rotation>(0, 0, 0)</Rotation>
+										<Translation>(0, 0, 0)</Translation>
+										<FadeDistance>0.0</FadeDistance>
+										<DepthOffset>0.0</DepthOffset>
+										<DelayTime>0.0</DelayTime>
+										<DelayTimeRandom>0.0</DelayTimeRandom>
+										<WarmUpTime>0.0</WarmUpTime>
+										<RandomSeed>0</RandomSeed>
+										<MaterialInfo>
+											<Shader>Particle</Shader>
+											<Flags>1048608</Flags>
+											<Parameters>
+												<Item key="Distortion">false</Item>
+												<Item key="InvFadeDistance">0</Item>
+												<Item key="Local">false</Item>
+												<Item key="Soft">false</Item>
+												<Item key="ModulateColor">(1.0, 1.0, 1.0, 1.0)</Item>
+												<Item key="HDRScale">1</Item>
+												<Item key="UVScale">(1, 1)</Item>
+												<Item key="BloomScale">0.5</Item>
+												<Item key="FogStrength">0</Item>
+												<Item key="DepthBias">0</Item>
+											</Parameters>
+											<Textures>
+												<Item key="DiffuseTexture">5c204e3f-1158-51bc-be59-cfed945f5160</Item>
+											</Textures>
+											<BaseMaterial>00000000-0000-0000-0000-000000000000</BaseMaterial>
+											<InactiveParameters />
+										</MaterialInfo>
+										<Distortion>false</Distortion>
+										<LowRate>1</LowRate>
+										<MediumRate>1</MediumRate>
+										<HightRate>1</HightRate>
+										<LogicalScale>1</LogicalScale>
+										<IsWar3>false</IsWar3>
+										<IsVisibleInFog>true</IsVisibleInFog>
+									</Entity>
+								</Root>
+							</Element><Element index="2"><Root>
+									<Sub />
+									<Entity type="ParticleElementTypeDataSprite">
+										<Name />
+										<Enable>true</Enable>
+										<RepeatU>2</RepeatU>
+										<RepeatV>2</RepeatV>
+										<Scale>(1, 1)</Scale>
+										<Pivot>(0, 0)</Pivot>
+										<Patch count="4" ordered="true">
+											<Element index="0">(-1, 1, 0, 0)</Element>
+											<Element index="1">(1, 1, 1, 0)</Element>
+											<Element index="2">(1, -1, 1, 1)</Element>
+											<Element index="3">(-1, -1, 0, 1)</Element>
+										</Patch>
+										<Facing>Camera</Facing>
+									</Entity>
+								</Root>
+							</Element><Element index="3"><Root>
+	<Sub />
+	<Entity type="ParticleElementInitColor">
+		<Name />
+		<Enable>true</Enable>
+		<ColorDistribution>
+			<Root>
+				<Sub />
+				<Entity type="DistributionConstantVector4">
+					<Name />
+					<Value rawdata="AACAPwAAgD8AAIA/AACAPw==">(1,1,1,1)</Value>
+				</Entity>
+			</Root>
+		</ColorDistribution>
+		<ColorParameter />
+	</Entity>
+</Root></Element><Element index="4"><Root>
+	<Sub />
+	<Entity type="ParticleElementInitLife">
+		<Name />
+		<Enable>true</Enable>
+		<LifeDistribution>
+			<Root>
+				<Sub />
+				<Entity type="DistributionUniformFloat">
+					<Name />
+					<MinValue rawdata="zczMPg==">0.40000000000000002</MinValue>
+					<MaxValue rawdata="zcxMPw==">0.80000000000000004</MaxValue>
+				</Entity>
+			</Root>
+		</LifeDistribution>
+	</Entity>
+</Root></Element><Element index="5"><Root>
+	<Sub />
+	<Entity type="ParticleElementInitSize">
+		<Name />
+		<Enable>true</Enable>
+		<SizeDistribution>
+			<Root>
+				<Sub />
+				<Entity type="DistributionUniformFloat">
+					<Name />
+					<MinValue rawdata="AAAAPw==">0.5</MinValue>
+					<MaxValue rawdata="ZmYmPw==">0.65000000000000002</MaxValue>
+				</Entity>
+			</Root>
+		</SizeDistribution>
+	</Entity>
+</Root></Element><Element index="6"><Root>
+	<Sub />
+	<Entity type="ParticleElementInitRotation">
+		<Name />
+		<Enable>true</Enable>
+		<RotationDistribution>
+			<Root>
+				<Sub />
+				<Entity type="DistributionUniformFloat">
+					<Name />
+					<MinValue rawdata="AAAAAA==">0</MinValue>
+					<MaxValue rawdata="2g/JQA==">6.28318499999999958</MaxValue>
+				</Entity>
+			</Root>
+		</RotationDistribution>
+	</Entity>
+</Root></Element><Element index="7"><Root>
+	<Sub />
+	<Entity type="ParticleElementInitVelocity">
+		<Name />
+		<Enable>true</Enable>
+		<VelocityDistribution>
+			<Root>
+				<Sub />
+				<Entity type="DistributionSphere">
+					<Name />
+					<Center rawdata="AAAAAAAAAAAAAAAA">(0,0,0)</Center>
+					<MinRadius rawdata="AACAQA==">4</MinRadius>
+					<MaxRadius rawdata="AAAwQQ==">11</MaxRadius>
+				</Entity>
+			</Root>
+		</VelocityDistribution>
+	</Entity>
+</Root></Element><Element index="8"><Root>
+	<Sub />
+	<Entity type="ParticleElementInitPosition">
+		<Name />
+		<Enable>true</Enable>
+		<PositionDistribution>
+			<Root>
+				<Sub />
+				<Entity type="DistributionSphere">
+					<Name />
+					<Center rawdata="AAAAAAAAAAAAAAAA">(0,0,0)</Center>
+					<MinRadius rawdata="AAAAAA==">0</MinRadius>
+					<MaxRadius rawdata="CtcjPA==">0.01</MaxRadius>
+				</Entity>
+			</Root>
+		</PositionDistribution>
+	</Entity>
+</Root></Element><Element index="9"><Root>
+	<Sub />
+	<Entity type="ParticleElementColorByLife">
+		<Name />
+		<Enable>true</Enable>
+		<ColorCurve>
+			<Nodes count="5" ordered="true">
+				<Element index="0">
+					<Time rawdata="AAAAAA==">0</Time>
+					<Value rawdata="AAAAAAAAgD8AAIA/AACAPw==">(0,1,1,1)</Value>
+				</Element>
+				<Element index="1">
+					<Time rawdata="p6qmPg==">0.32552071412222477</Time>
+					<Value rawdata="ubi4PWq8tD6opyc/AACAPw==">(0.09019608,0.35299999999999998,0.65490199999999998,1)</Value>
+				</Element>
+				<Element index="2">
+					<Time rawdata="ua04Pw==">0.72140077821011672</Time>
+					<Value rawdata="8JN5Pmsjiz4uLa0+AACAPw==">(0.24372840000000001,0.27175460000000001,0.33823532000000001,1)</Value>
+				</Element>
+				<Element index="3">
+					<Time rawdata="5mZmPw==">0.90000762951094837</Time>
+					<Value rawdata="8JN5Pmsjiz4uLa0+AACAPw==">(0.24372840000000001,0.27175460000000001,0.33823532000000001,1)</Value>
+				</Element>
+				<Element index="4">
+					<Time rawdata="AACAPw==">1</Time>
+					<Value rawdata="8JN5Pmsjiz4uLa0+AAAAAA==">(0.24372840000000001,0.27175460000000001,0.33823532000000001,0)</Value>
+				</Element>
+			</Nodes>
+		</ColorCurve>
+		<CurveGuid>00000000-0000-0000-0000-000000000000</CurveGuid>
+		<CoupledMode>false</CoupledMode>
+	</Entity>
+</Root></Element><Element index="10"><Root>
+	<Sub />
+	<Entity type="ParticleElementSizeByLife">
+		<Name />
+		<Enable>true</Enable>
+		<SizeCurve>
+			<Nodes count="33" ordered="true">
+				<Element index="0">
+					<Time rawdata="AAAAAA==">0</Time>
+					<Value rawdata="AACAPw==">1</Value>
+				</Element>
+				<Element index="1">
+					<Time rawdata="AAAAPQ==">0.03125</Time>
+					<Value rawdata="AMB/Pw==">0.9990234375</Value>
+				</Element>
+				<Element index="2">
+					<Time rawdata="AACAPQ==">0.0625</Time>
+					<Value rawdata="AAB/Pw==">0.99609375</Value>
+				</Element>
+				<Element index="3">
+					<Time rawdata="AADAPQ==">0.09375</Time>
+					<Value rawdata="AMB9Pw==">0.9912109375</Value>
+				</Element>
+				<Element index="4">
+					<Time rawdata="AAAAPg==">0.125</Time>
+					<Value rawdata="AAB8Pw==">0.984375</Value>
+				</Element>
+				<Element index="5">
+					<Time rawdata="AAAgPg==">0.15625</Time>
+					<Value rawdata="AMB5Pw==">0.9755859375</Value>
+				</Element>
+				<Element index="6">
+					<Time rawdata="AABAPg==">0.1875</Time>
+					<Value rawdata="AAB3Pw==">0.96484375</Value>
+				</Element>
+				<Element index="7">
+					<Time rawdata="AABgPg==">0.21875</Time>
+					<Value rawdata="AMBzPw==">0.9521484375</Value>
+				</Element>
+				<Element index="8">
+					<Time rawdata="AACAPg==">0.25</Time>
+					<Value rawdata="AABwPw==">0.9375</Value>
+				</Element>
+				<Element index="9">
+					<Time rawdata="AACQPg==">0.28125</Time>
+					<Value rawdata="AMBrPw==">0.9208984375</Value>
+				</Element>
+				<Element index="10">
+					<Time rawdata="AACgPg==">0.3125</Time>
+					<Value rawdata="AABnPw==">0.90234375</Value>
+				</Element>
+				<Element index="11">
+					<Time rawdata="AACwPg==">0.34375</Time>
+					<Value rawdata="AMBhPw==">0.8818359375</Value>
+				</Element>
+				<Element index="12">
+					<Time rawdata="AADAPg==">0.375</Time>
+					<Value rawdata="AABcPw==">0.859375</Value>
+				</Element>
+				<Element index="13">
+					<Time rawdata="AADQPg==">0.40625</Time>
+					<Value rawdata="AMBVPw==">0.8349609375</Value>
+				</Element>
+				<Element index="14">
+					<Time rawdata="AADgPg==">0.4375</Time>
+					<Value rawdata="AABPPw==">0.80859375</Value>
+				</Element>
+				<Element index="15">
+					<Time rawdata="AADwPg==">0.46875</Time>
+					<Value rawdata="AMBHPw==">0.7802734375</Value>
+				</Element>
+				<Element index="16">
+					<Time rawdata="AAAAPw==">0.5</Time>
+					<Value rawdata="AABAPw==">0.75</Value>
+				</Element>
+				<Element index="17">
+					<Time rawdata="AAAIPw==">0.53125</Time>
+					<Value rawdata="AMA3Pw==">0.7177734375</Value>
+				</Element>
+				<Element index="18">
+					<Time rawdata="AAAQPw==">0.5625</Time>
+					<Value rawdata="AAAvPw==">0.68359375</Value>
+				</Element>
+				<Element index="19">
+					<Time rawdata="AAAYPw==">0.59375</Time>
+					<Value rawdata="AMAlPw==">0.6474609375</Value>
+				</Element>
+				<Element index="20">
+					<Time rawdata="AAAgPw==">0.625</Time>
+					<Value rawdata="AAAcPw==">0.609375</Value>
+				</Element>
+				<Element index="21">
+					<Time rawdata="AAAoPw==">0.65625</Time>
+					<Value rawdata="AMARPw==">0.5693359375</Value>
+				</Element>
+				<Element index="22">
+					<Time rawdata="AAAwPw==">0.6875</Time>
+					<Value rawdata="AAAHPw==">0.52734375</Value>
+				</Element>
+				<Element index="23">
+					<Time rawdata="AAA4Pw==">0.71875</Time>
+					<Value rawdata="AID3Pg==">0.4833984375</Value>
+				</Element>
+				<Element index="24">
+					<Time rawdata="AABAPw==">0.75</Time>
+					<Value rawdata="AADgPg==">0.4375</Value>
+				</Element>
+				<Element index="25">
+					<Time rawdata="AABIPw==">0.78125</Time>
+					<Value rawdata="AIDHPg==">0.3896484375</Value>
+				</Element>
+				<Element index="26">
+					<Time rawdata="AABQPw==">0.8125</Time>
+					<Value rawdata="AACuPg==">0.33984375</Value>
+				</Element>
+				<Element index="27">
+					<Time rawdata="AABYPw==">0.84375</Time>
+					<Value rawdata="AICTPg==">0.2880859375</Value>
+				</Element>
+				<Element index="28">
+					<Time rawdata="AABgPw==">0.875</Time>
+					<Value rawdata="AABwPg==">0.234375</Value>
+				</Element>
+				<Element index="29">
+					<Time rawdata="AABoPw==">0.90625</Time>
+					<Value rawdata="AAA3Pg==">0.1787109375</Value>
+				</Element>
+				<Element index="30">
+					<Time rawdata="AABwPw==">0.9375</Time>
+					<Value rawdata="AAD4PQ==">0.12109375</Value>
+				</Element>
+				<Element index="31">
+					<Time rawdata="AAB4Pw==">0.96875</Time>
+					<Value rawdata="AAB8PQ==">0.0615234375</Value>
+				</Element>
+				<Element index="32">
+					<Time rawdata="AACAPw==">1</Time>
+					<Value rawdata="AAAAAA==">0</Value>
+				</Element>
+			</Nodes>
+		</SizeCurve>
+		<CurveGuid>00000000-0000-0000-0000-000000000000</CurveGuid>
+		<CoupledMode>true</CoupledMode>
+	</Entity>
+</Root></Element><Element index="11"><Root>
+	<Sub />
+	<Entity type="ParticleElementInitSubUV">
+		<Name />
+		<Enable>true</Enable>
+		<TileIndexMin>0</TileIndexMin>
+		<TileIndexMax>3</TileIndexMax>
+	</Entity>
+</Root></Element><Element index="12"><Root>
+	<Sub />
+	<Entity type="ParticleElementDynamics">
+		<Name />
+		<Enable>true</Enable>
+		<Gravity rawdata="AAAAANEi+0AAAAAA">(0,7.84800000000000075,0)</Gravity>
+		<DragCoefficient rawdata="AADAQA==">6</DragCoefficient>
+		<Attractor rawdata="AAAAAAAAAAAAAAAA">(0,0,0)</Attractor>
+		<AttractorScale rawdata="AACAPwAAgD8AAIA/">(1,1,1)</AttractorScale>
+		<AttractorStrength rawdata="AAAAAA==">0</AttractorStrength>
+		<AttractorAttenuation rawdata="AAAAAA==">0</AttractorAttenuation>
+	</Entity>
+</Root></Element></Elements></Entity>
+				</Root>
+			</Element>
+		<Element index="3">
+				<Root>
+					<Sub />
+					<Entity type="ParticleEmitter">
+						<Name>Sparks</Name>
+						<Enable>true</Enable>
+						<Elements count="11" ordered="true"><Element index="0"><Root>
+									<Sub />
+									<Entity type="TwParticleElementSource">
+										<Name />
+										<Enable>true</Enable>
+										<EmissionRate>10</EmissionRate>
+										<EmissionDuration>1</EmissionDuration>
+										<EmissionDelay>0</EmissionDelay>
+										<EmissionBurst>16</EmissionBurst>
+										<TimeTriggered>false</TimeTriggered>
+										<ActiveDuration>1</ActiveDuration>
+										<SleepDuration>0</SleepDuration>
+									</Entity>
+								</Root>
+							</Element><Element index="1"><Root>
+									<Sub />
+									<Entity type="ParticleElementProperty">
+										<Name />
+										<Enable>true</Enable>
+										<Local>false</Local>
+										<MaxParticles>64</MaxParticles>
+										<DepthTest>true</DepthTest>
+										<LODGroup>Low</LODGroup>
+										<DepthWrite>false</DepthWrite>
+										<SortMode>ByDistance</SortMode>
+										<Scale>(1, 1, 1)</Scale>
+										<Rotation>(0, 0, 0)</Rotation>
+										<Translation>(0, 0, 0)</Translation>
+										<FadeDistance>0.0</FadeDistance>
+										<DepthOffset>0.0</DepthOffset>
+										<DelayTime>0.0</DelayTime>
+										<DelayTimeRandom>0.0</DelayTimeRandom>
+										<WarmUpTime>0.0</WarmUpTime>
+										<RandomSeed>0</RandomSeed>
+										<MaterialInfo>
+											<Shader>Particle</Shader>
+											<Flags>1048608</Flags>
+											<Parameters>
+												<Item key="Distortion">false</Item>
+												<Item key="InvFadeDistance">0</Item>
+												<Item key="Local">false</Item>
+												<Item key="Soft">false</Item>
+												<Item key="ModulateColor">(1.0, 1.0, 1.0, 1.0)</Item>
+												<Item key="HDRScale">1</Item>
+												<Item key="UVScale">(1, 1)</Item>
+												<Item key="BloomScale">0.5</Item>
+												<Item key="FogStrength">0</Item>
+												<Item key="DepthBias">0</Item>
+											</Parameters>
+											<Textures>
+												<Item key="DiffuseTexture">da4eeedc-9d67-5ed5-9452-46d4541d3783</Item>
+											</Textures>
+											<BaseMaterial>00000000-0000-0000-0000-000000000000</BaseMaterial>
+											<InactiveParameters />
+										</MaterialInfo>
+										<Distortion>false</Distortion>
+										<LowRate>1</LowRate>
+										<MediumRate>1</MediumRate>
+										<HightRate>1</HightRate>
+										<LogicalScale>1</LogicalScale>
+										<IsWar3>false</IsWar3>
+										<IsVisibleInFog>true</IsVisibleInFog>
+									</Entity>
+								</Root>
+							</Element><Element index="2"><Root>
+									<Sub />
+									<Entity type="ParticleElementTypeDataSprite">
+										<Name />
+										<Enable>true</Enable>
+										<RepeatU>0</RepeatU>
+										<RepeatV>0</RepeatV>
+										<Scale>(1, 8)</Scale>
+										<Pivot>(0, 0)</Pivot>
+										<Patch count="4" ordered="true">
+											<Element index="0">(-1, 1, 0, 0)</Element>
+											<Element index="1">(1, 1, 1, 0)</Element>
+											<Element index="2">(1, -1, 1, 1)</Element>
+											<Element index="3">(-1, -1, 0, 1)</Element>
+										</Patch>
+										<Facing>VelocityCamera</Facing>
+									</Entity>
+								</Root>
+							</Element><Element index="3"><Root>
+	<Sub />
+	<Entity type="ParticleElementInitColor">
+		<Name />
+		<Enable>true</Enable>
+		<ColorDistribution>
+			<Root>
+				<Sub />
+				<Entity type="DistributionConstantVector4">
+					<Name />
+					<Value rawdata="AACAPwAAgD8AAIA/AACAPw==">(1,1,1,1)</Value>
+				</Entity>
+			</Root>
+		</ColorDistribution>
+		<ColorParameter />
+	</Entity>
+</Root></Element><Element index="4"><Root>
+	<Sub />
+	<Entity type="ParticleElementInitLife">
+		<Name />
+		<Enable>true</Enable>
+		<LifeDistribution>
+			<Root>
+				<Sub />
+				<Entity type="DistributionUniformFloat">
+					<Name />
+					<MinValue rawdata="mpmZPg==">0.29999999999999999</MinValue>
+					<MaxValue rawdata="ZmZmPw==">0.90000000000000002</MaxValue>
+				</Entity>
+			</Root>
+		</LifeDistribution>
+	</Entity>
+</Root></Element><Element index="5"><Root>
+	<Sub />
+	<Entity type="ParticleElementInitSize">
+		<Name />
+		<Enable>true</Enable>
+		<SizeDistribution>
+			<Root>
+				<Sub />
+				<Entity type="DistributionUniformFloat">
+					<Name />
+					<MinValue rawdata="zczMPA==">0.025</MinValue>
+					<MaxValue rawdata="zczMPA==">0.025</MaxValue>
+				</Entity>
+			</Root>
+		</SizeDistribution>
+	</Entity>
+</Root></Element><Element index="6"><Root>
+	<Sub />
+	<Entity type="ParticleElementInitRotation">
+		<Name />
+		<Enable>true</Enable>
+		<RotationDistribution>
+			<Root>
+				<Sub />
+				<Entity type="DistributionUniformFloat">
+					<Name />
+					<MinValue rawdata="AAAAAA==">0</MinValue>
+					<MaxValue rawdata="AAAAAA==">0</MaxValue>
+				</Entity>
+			</Root>
+		</RotationDistribution>
+	</Entity>
+</Root></Element><Element index="7"><Root>
+	<Sub />
+	<Entity type="ParticleElementInitVelocity">
+		<Name />
+		<Enable>true</Enable>
+		<VelocityDistribution>
+			<Root>
+				<Sub />
+				<Entity type="DistributionSphere">
+					<Name />
+					<Center rawdata="AAAAAAAAAAAAAAAA">(0,0,0)</Center>
+					<MinRadius rawdata="AABAQQ==">12</MinRadius>
+					<MaxRadius rawdata="AADAQQ==">24</MaxRadius>
+				</Entity>
+			</Root>
+		</VelocityDistribution>
+	</Entity>
+</Root></Element><Element index="8"><Root>
+	<Sub />
+	<Entity type="ParticleElementInitPosition">
+		<Name />
+		<Enable>true</Enable>
+		<PositionDistribution>
+			<Root>
+				<Sub />
+				<Entity type="DistributionSphere">
+					<Name />
+					<Center rawdata="AAAAAAAAAAAAAAAA">(0,0,0)</Center>
+					<MinRadius rawdata="AAAAAA==">0</MinRadius>
+					<MaxRadius rawdata="AACAPg==">0.25</MaxRadius>
+				</Entity>
+			</Root>
+		</PositionDistribution>
+	</Entity>
+</Root></Element><Element index="9"><Root>
+	<Sub />
+	<Entity type="ParticleElementColorByLife">
+		<Name />
+		<Enable>true</Enable>
+		<ColorCurve>
+			<Nodes count="4" ordered="true">
+				<Element index="0">
+					<Time rawdata="AAAAAA==">0</Time>
+					<Value rawdata="AAAAAAAAgD8AAIA/AAAAAA==">(0,1,1,0)</Value>
+				</Element>
+				<Element index="1">
+					<Time rawdata="5eRkPg==">0.22352941176470589</Time>
+					<Value rawdata="AAAAAAAAgD8AAIA/AACAPw==">(0,1,1,1)</Value>
+				</Element>
+				<Element index="2">
+					<Time rawdata="1rlVPw==">0.83486686503395136</Time>
+					<Value rawdata="AAAAAAAAgD8AAIA/AACAPw==">(0,1,1,1)</Value>
+				</Element>
+				<Element index="3">
+					<Time rawdata="AACAPw==">1</Time>
+					<Value rawdata="AAAAAAAAgD8AAIA/AAAAAA==">(0,1,1,0)</Value>
+				</Element>
+			</Nodes>
+		</ColorCurve>
+		<CurveGuid>00000000-0000-0000-0000-000000000000</CurveGuid>
+		<CoupledMode>false</CoupledMode>
+	</Entity>
+</Root></Element><Element index="10"><Root>
+	<Sub />
+	<Entity type="ParticleElementDynamics">
+		<Name />
+		<Enable>true</Enable>
+		<Gravity rawdata="AAAAAMP1HMEAAAAA">(0,-9.8100000000000005,0)</Gravity>
+		<DragCoefficient rawdata="AADAQA==">6</DragCoefficient>
+		<Attractor rawdata="AAAAAAAAAAAAAAAA">(0,0,0)</Attractor>
+		<AttractorScale rawdata="AACAPwAAgD8AAIA/">(1,1,1)</AttractorScale>
+		<AttractorStrength rawdata="AAAAAA==">0</AttractorStrength>
+		<AttractorAttenuation rawdata="AAAAAA==">0</AttractorAttenuation>
+	</Entity>
+</Root></Element></Elements></Entity>
+				</Root>
+			</Element>
+		<Element index="4">
+				<Root>
+					<Sub />
+					<Entity type="ParticleEmitter">
+						<Name>FireCurve</Name>
+						<Enable>true</Enable>
+						<Elements count="12" ordered="true"><Element index="0"><Root>
+									<Sub />
+									<Entity type="TwParticleElementSource">
+										<Name />
+										<Enable>true</Enable>
+										<EmissionRate>10</EmissionRate>
+										<EmissionDuration>1</EmissionDuration>
+										<EmissionDelay>0</EmissionDelay>
+										<EmissionBurst>9</EmissionBurst>
+										<TimeTriggered>false</TimeTriggered>
+										<ActiveDuration>1</ActiveDuration>
+										<SleepDuration>0</SleepDuration>
+									</Entity>
+								</Root>
+							</Element><Element index="1"><Root>
+									<Sub />
+									<Entity type="ParticleElementProperty">
+										<Name />
+										<Enable>true</Enable>
+										<Local>false</Local>
+										<MaxParticles>64</MaxParticles>
+										<DepthTest>true</DepthTest>
+										<LODGroup>Low</LODGroup>
+										<DepthWrite>false</DepthWrite>
+										<SortMode>ByDistance</SortMode>
+										<Scale>(1, 1, 1)</Scale>
+										<Rotation>(0, 0, 0)</Rotation>
+										<Translation>(0, 0, 0)</Translation>
+										<FadeDistance>0.0</FadeDistance>
+										<DepthOffset>0.0</DepthOffset>
+										<DelayTime>0.0</DelayTime>
+										<DelayTimeRandom>0.0</DelayTimeRandom>
+										<WarmUpTime>0.0</WarmUpTime>
+										<RandomSeed>0</RandomSeed>
+										<MaterialInfo>
+											<Shader>Particle</Shader>
+											<Flags>1048608</Flags>
+											<Parameters>
+												<Item key="Distortion">false</Item>
+												<Item key="InvFadeDistance">0</Item>
+												<Item key="Local">false</Item>
+												<Item key="Soft">false</Item>
+												<Item key="ModulateColor">(1.0, 1.0, 1.0, 1.0)</Item>
+												<Item key="HDRScale">1</Item>
+												<Item key="UVScale">(1, 1)</Item>
+												<Item key="BloomScale">0.5</Item>
+												<Item key="FogStrength">0</Item>
+												<Item key="DepthBias">0</Item>
+											</Parameters>
+											<Textures>
+												<Item key="DiffuseTexture">7d83c088-8e60-59da-92a6-a8d864c37473</Item>
+											</Textures>
+											<BaseMaterial>00000000-0000-0000-0000-000000000000</BaseMaterial>
+											<InactiveParameters />
+										</MaterialInfo>
+										<Distortion>false</Distortion>
+										<LowRate>1</LowRate>
+										<MediumRate>1</MediumRate>
+										<HightRate>1</HightRate>
+										<LogicalScale>1</LogicalScale>
+										<IsWar3>false</IsWar3>
+										<IsVisibleInFog>true</IsVisibleInFog>
+									</Entity>
+								</Root>
+							</Element><Element index="2"><Root>
+									<Sub />
+									<Entity type="ParticleElementTypeDataSprite">
+										<Name />
+										<Enable>true</Enable>
+										<RepeatU>0</RepeatU>
+										<RepeatV>0</RepeatV>
+										<Scale>(1, 2)</Scale>
+										<Pivot>(0, 0)</Pivot>
+										<Patch count="4" ordered="true">
+											<Element index="0">(-1, 1, 0, 0)</Element>
+											<Element index="1">(1, 1, 1, 0)</Element>
+											<Element index="2">(1, -1, 1, 1)</Element>
+											<Element index="3">(-1, -1, 0, 1)</Element>
+										</Patch>
+										<Facing>VelocityCamera</Facing>
+									</Entity>
+								</Root>
+							</Element><Element index="3"><Root>
+	<Sub />
+	<Entity type="ParticleElementInitColor">
+		<Name />
+		<Enable>true</Enable>
+		<ColorDistribution>
+			<Root>
+				<Sub />
+				<Entity type="DistributionConstantVector4">
+					<Name />
+					<Value rawdata="AACAPwAAgD8AAIA/AACAPw==">(1,1,1,1)</Value>
+				</Entity>
+			</Root>
+		</ColorDistribution>
+		<ColorParameter />
+	</Entity>
+</Root></Element><Element index="4"><Root>
+	<Sub />
+	<Entity type="ParticleElementInitLife">
+		<Name />
+		<Enable>true</Enable>
+		<LifeDistribution>
+			<Root>
+				<Sub />
+				<Entity type="DistributionUniformFloat">
+					<Name />
+					<MinValue rawdata="zcxMPg==">0.20000000000000001</MinValue>
+					<MaxValue rawdata="mpmZPg==">0.29999999999999999</MaxValue>
+				</Entity>
+			</Root>
+		</LifeDistribution>
+	</Entity>
+</Root></Element><Element index="5"><Root>
+	<Sub />
+	<Entity type="ParticleElementInitSize">
+		<Name />
+		<Enable>true</Enable>
+		<SizeDistribution>
+			<Root>
+				<Sub />
+				<Entity type="DistributionUniformFloat">
+					<Name />
+					<MinValue rawdata="zcxMPg==">0.20000000000000001</MinValue>
+					<MaxValue rawdata="zcyMPg==">0.27500000000000002</MaxValue>
+				</Entity>
+			</Root>
+		</SizeDistribution>
+	</Entity>
+</Root></Element><Element index="6"><Root>
+	<Sub />
+	<Entity type="ParticleElementInitRotation">
+		<Name />
+		<Enable>true</Enable>
+		<RotationDistribution>
+			<Root>
+				<Sub />
+				<Entity type="DistributionUniformFloat">
+					<Name />
+					<MinValue rawdata="AAAAAA==">0</MinValue>
+					<MaxValue rawdata="AAAAAA==">0</MaxValue>
+				</Entity>
+			</Root>
+		</RotationDistribution>
+	</Entity>
+</Root></Element><Element index="7"><Root>
+	<Sub />
+	<Entity type="ParticleElementInitVelocity">
+		<Name />
+		<Enable>true</Enable>
+		<VelocityDistribution>
+			<Root>
+				<Sub />
+				<Entity type="DistributionSphere">
+					<Name />
+					<Center rawdata="AAAAAAAAAAAAAAAA">(0,0,0)</Center>
+					<MinRadius rawdata="AAAAQQ==">8</MinRadius>
+					<MaxRadius rawdata="AACAQQ==">16</MaxRadius>
+				</Entity>
+			</Root>
+		</VelocityDistribution>
+	</Entity>
+</Root></Element><Element index="8"><Root>
+	<Sub />
+	<Entity type="ParticleElementInitPosition">
+		<Name />
+		<Enable>true</Enable>
+		<PositionDistribution>
+			<Root>
+				<Sub />
+				<Entity type="DistributionSphere">
+					<Name />
+					<Center rawdata="AAAAAAAAAAAAAAAA">(0,0,0)</Center>
+					<MinRadius rawdata="AAAAAA==">0</MinRadius>
+					<MaxRadius rawdata="AAAAPw==">0.5</MaxRadius>
+				</Entity>
+			</Root>
+		</PositionDistribution>
+	</Entity>
+</Root></Element><Element index="9"><Root>
+	<Sub />
+	<Entity type="ParticleElementColorByLife">
+		<Name />
+		<Enable>true</Enable>
+		<ColorCurve>
+			<Nodes count="4" ordered="true">
+				<Element index="0">
+					<Time rawdata="AAAAAA==">0</Time>
+					<Value rawdata="AAAAAPf2dj/083M/AACAPw==">(0,0.96470590000000001,0.95294120000000004,1)</Value>
+				</Element>
+				<Element index="1">
+					<Time rawdata="7NhrPg==">0.23031967650873578</Time>
+					<Value rawdata="AAAAAPf2dj/083M/AACAPw==">(0,0.96470590000000001,0.95294120000000004,1)</Value>
+				</Element>
+				<Element index="2">
+					<Time rawdata="xgVGPw==">0.77352559700923174</Time>
+					<Value rawdata="AAAAAMslKT+JdHw/AACAPw==">(0,0.66073295469558491,0.98615319463135154,1)</Value>
+				</Element>
+				<Element index="3">
+					<Time rawdata="AACAPw==">1</Time>
+					<Value rawdata="AAAAADm0CD8AAIA/AAAAAA==">(0,0.53400000000000003,1,0)</Value>
+				</Element>
+			</Nodes>
+		</ColorCurve>
+		<CurveGuid>00000000-0000-0000-0000-000000000000</CurveGuid>
+		<CoupledMode>false</CoupledMode>
+	</Entity>
+</Root></Element><Element index="10"><Root>
+	<Sub />
+	<Entity type="ParticleElementSizeByLife">
+		<Name />
+		<Enable>true</Enable>
+		<SizeCurve>
+			<Nodes count="33" ordered="true">
+				<Element index="0">
+					<Time rawdata="AAAAAA==">0</Time>
+					<Value rawdata="AACAPw==">1</Value>
+				</Element>
+				<Element index="1">
+					<Time rawdata="AAAAPQ==">0.03125</Time>
+					<Value rawdata="AACAPw==">1</Value>
+				</Element>
+				<Element index="2">
+					<Time rawdata="AACAPQ==">0.0625</Time>
+					<Value rawdata="AACAPw==">1</Value>
+				</Element>
+				<Element index="3">
+					<Time rawdata="AADAPQ==">0.09375</Time>
+					<Value rawdata="AACAPw==">1</Value>
+				</Element>
+				<Element index="4">
+					<Time rawdata="AAAAPg==">0.125</Time>
+					<Value rawdata="AACAPw==">1</Value>
+				</Element>
+				<Element index="5">
+					<Time rawdata="AAAgPg==">0.15625</Time>
+					<Value rawdata="AACAPw==">1</Value>
+				</Element>
+				<Element index="6">
+					<Time rawdata="AABAPg==">0.1875</Time>
+					<Value rawdata="AACAPw==">1</Value>
+				</Element>
+				<Element index="7">
+					<Time rawdata="AABgPg==">0.21875</Time>
+					<Value rawdata="AACAPw==">1</Value>
+				</Element>
+				<Element index="8">
+					<Time rawdata="AACAPg==">0.25</Time>
+					<Value rawdata="AACAPw==">1</Value>
+				</Element>
+				<Element index="9">
+					<Time rawdata="AACQPg==">0.28125</Time>
+					<Value rawdata="AACAPw==">1</Value>
+				</Element>
+				<Element index="10">
+					<Time rawdata="AACgPg==">0.3125</Time>
+					<Value rawdata="AACAPw==">1</Value>
+				</Element>
+				<Element index="11">
+					<Time rawdata="AACwPg==">0.34375</Time>
+					<Value rawdata="AACAPw==">1</Value>
+				</Element>
+				<Element index="12">
+					<Time rawdata="AADAPg==">0.375</Time>
+					<Value rawdata="AACAPw==">1</Value>
+				</Element>
+				<Element index="13">
+					<Time rawdata="AADQPg==">0.40625</Time>
+					<Value rawdata="AACAPw==">1</Value>
+				</Element>
+				<Element index="14">
+					<Time rawdata="AADgPg==">0.4375</Time>
+					<Value rawdata="AACAPw==">1</Value>
+				</Element>
+				<Element index="15">
+					<Time rawdata="AADwPg==">0.46875</Time>
+					<Value rawdata="AACAPw==">1</Value>
+				</Element>
+				<Element index="16">
+					<Time rawdata="AAAAPw==">0.5</Time>
+					<Value rawdata="AACAPw==">1</Value>
+				</Element>
+				<Element index="17">
+					<Time rawdata="AAAIPw==">0.53125</Time>
+					<Value rawdata="AACAPw==">1</Value>
+				</Element>
+				<Element index="18">
+					<Time rawdata="AAAQPw==">0.5625</Time>
+					<Value rawdata="AACAPw==">1</Value>
+				</Element>
+				<Element index="19">
+					<Time rawdata="AAAYPw==">0.59375</Time>
+					<Value rawdata="AACAPw==">1</Value>
+				</Element>
+				<Element index="20">
+					<Time rawdata="AAAgPw==">0.625</Time>
+					<Value rawdata="AACAPw==">1</Value>
+				</Element>
+				<Element index="21">
+					<Time rawdata="AAAoPw==">0.65625</Time>
+					<Value rawdata="AACAPw==">1</Value>
+				</Element>
+				<Element index="22">
+					<Time rawdata="AAAwPw==">0.6875</Time>
+					<Value rawdata="8z9/Pw==">0.99706953545960553</Value>
+				</Element>
+				<Element index="23">
+					<Time rawdata="AAA4Pw==">0.71875</Time>
+					<Value rawdata="eYd6Pw==">0.97862963065917874</Value>
+				</Element>
+				<Element index="24">
+					<Time rawdata="AABAPw==">0.75</Time>
+					<Value rawdata="HbVxPw==">0.94416984647838176</Value>
+				</Element>
+				<Element index="25">
+					<Time rawdata="AABIPw==">0.78125</Time>
+					<Value rawdata="dg9lPw==">0.89476717562272579</Value>
+				</Element>
+				<Element index="26">
+					<Time rawdata="AABQPw==">0.8125</Time>
+					<Value rawdata="GN1UPw==">0.83149861079772136</Value>
+				</Element>
+				<Element index="27">
+					<Time rawdata="AABYPw==">0.84375</Time>
+					<Value rawdata="l2RBPw==">0.75544114470888002</Value>
+				</Element>
+				<Element index="28">
+					<Time rawdata="AABgPw==">0.875</Time>
+					<Value rawdata="iuwqPw==">0.66767177006171263</Value>
+				</Element>
+				<Element index="29">
+					<Time rawdata="AABoPw==">0.90625</Time>
+					<Value rawdata="g7sRPw==">0.56926747956172985</Value>
+				</Element>
+				<Element index="30">
+					<Time rawdata="AABwPw==">0.9375</Time>
+					<Value rawdata="NDDsPg==">0.46130526591444276</Value>
+				</Element>
+				<Element index="31">
+					<Time rawdata="AAB4Pw==">0.96875</Time>
+					<Value rawdata="xZGwPg==">0.3448621218253628</Value>
+				</Element>
+				<Element index="32">
+					<Time rawdata="AACAPw==">1</Time>
+					<Value rawdata="xFFiPg==">0.22101504</Value>
+				</Element>
+			</Nodes>
+		</SizeCurve>
+		<CurveGuid>00000000-0000-0000-0000-000000000000</CurveGuid>
+		<CoupledMode>true</CoupledMode>
+	</Entity>
+</Root></Element><Element index="11"><Root>
+	<Sub />
+	<Entity type="ParticleElementDynamics">
+		<Name />
+		<Enable>true</Enable>
+		<Gravity rawdata="AAAAAAAAAIAAAAAA">(0,-0,0)</Gravity>
+		<DragCoefficient rawdata="AADAQA==">6</DragCoefficient>
+		<Attractor rawdata="AAAAAAAAAAAAAAAA">(0,0,0)</Attractor>
+		<AttractorScale rawdata="AACAPwAAgD8AAIA/">(1,1,1)</AttractorScale>
+		<AttractorStrength rawdata="AAAAAA==">0</AttractorStrength>
+		<AttractorAttenuation rawdata="AAAAAA==">0</AttractorAttenuation>
+	</Entity>
+</Root></Element></Elements></Entity>
+				</Root>
+			</Element>
+		</Emitters><Property>
+			<Enable>true</Enable>
+			<Events count="0" ordered="true" />
+			<Switches count="0" ordered="true" />
+			<Bias>(0, 0, 0)</Bias>
+			<FollowEntity>false</FollowEntity>
+			<StopEnd>false</StopEnd>
+			<ForcePrinciple>false</ForcePrinciple>
+			<InheritVisibility>false</InheritVisibility>
+			<StopImmediately>false</StopImmediately>
+			<PreviewRotation>(0, 0, 0)</PreviewRotation>
+			<PreviewTranslation>(0, 0, 0)</PreviewTranslation>
+			<PreviewLODGroup>High</PreviewLODGroup>
+			<PreviewCameraAttaching>None</PreviewCameraAttaching>
+			<PreviewLight>true</PreviewLight>
+			<AudioPlayMode>All</AudioPlayMode>
+			<EventParam />
+			<DelayTime>0</DelayTime>
+			<FadeOutTime>0</FadeOutTime>
+			<FadeOutType>Linear</FadeOutType>
+		</Property>
+	</Entity>
+</Root>

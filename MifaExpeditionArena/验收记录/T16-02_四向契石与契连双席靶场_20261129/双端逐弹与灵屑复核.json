@@ -1,0 +1,69 @@
+{
+  "run": "d195b77ababc46a6b55963952206d80c",
+  "seats": 2,
+  "cases_per_client": 13,
+  "rays_per_client": 156,
+  "contact_receipts_per_client": 13,
+  "cancelled_rays_per_client": 143,
+  "compared_events": 386,
+  "equal_per_peer": true,
+  "ordinary_kill_xp": 4,
+  "automatic_group_starts_per_200_ticks": 14,
+  "explicit_design_values": {
+    "damage": 118,
+    "repeat_gap_ticks": 4,
+    "world_axes": true
+  },
+  "cancel": {
+    "range": 131,
+    "round_ended": 12
+  },
+  "lethal_route": [
+    {
+      "event": "CAST_COMMITTED",
+      "tick": "55",
+      "key": "r1.s33"
+    },
+    {
+      "event": "HIT_RESOLVED",
+      "tick": "58",
+      "key": "r1.s33"
+    },
+    {
+      "event": "DAMAGE_APPLIED",
+      "tick": "58",
+      "key": "r1.s33",
+      "before": "30.00",
+      "actual": "0.00",
+      "amount": "30.00"
+    },
+    {
+      "event": "UNIT_DIED",
+      "tick": "58",
+      "key": "r1.s33"
+    },
+    {
+      "event": "XP_ORB_DROP",
+      "tick": "58",
+      "id": "r1.e16.l1",
+      "amount": "4"
+    },
+    {
+      "event": "XP_ATTRACT",
+      "tick": "60",
+      "id": "r1.e16.l1"
+    },
+    {
+      "event": "XP_PICKUP",
+      "tick": "66",
+      "id": "r1.e16.l1",
+      "amount": "4"
+    },
+    {
+      "event": "XP_TEAM",
+      "tick": "66",
+      "id": "r1.e16.l1",
+      "gained": "4"
+    }
+  ]
+}

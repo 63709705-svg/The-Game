@@ -1,0 +1,194 @@
+T16-10 独立构筑配置校验
+日期 2026-12-07T12:01:17+08:00
+解释器 tools/python/python.exe -B -X utf8
+Lua 运行器 MifaExpeditionArena/验收记录/T16-02_贯烛矢穿透与构筑_20261130/离线复跑/run_lua54.py
+项目 MifaExpeditionArena
+用例 playtest_assets/test_build_config_offline.lua
+Y3 Engine DLL D:/Program Files/y3/games/2.0/game/Engine/Binaries/Win64/lua54.dll
+SHA256 4a377a8c21fb1a697ad34e9f98fb87f9d8b5f0349997ee8083d989cfb78bd711
+Y3 bundled mock Lua DLL D:/Program Files/y3/games/2.0/game/Package/ExternalResource/mock_mls/lua54.dll
+SHA256 35463ef72de8e5791df6f76362b40f670429affb7bc00275419c9f3700d939f6
+复跑（仓库根目录的 PowerShell）
+$env:MIFA_BUILD_CONFIG_CASE = 'combined'
+& './tools/python/python.exe' -B -X utf8 'MifaExpeditionArena/验收记录/T16-02_贯烛矢穿透与构筑_20261130/离线复跑/run_lua54.py' MifaExpeditionArena test_build_config_offline 'D:/Program Files/y3/games/2.0/game/Engine/Binaries/Win64/lua54.dll'
+用下列 case 名替换 combined 可分别复跑。IEEE NaN 另使用 mock Lua 的 DLL。清除该变量可在同一 VM 运行所有用例。
+
+=== positive | Y3 Engine | independent VM ===
+CONFIG_OFFLINE baseline spells=25 upgrades=13 roles=2 order=preserved default=CH_001
+CONFIG_OFFLINE legal spell_damage=0 upgrade_tiers=absent,0,15,18 opening=2 hitbox_pct=-17 starter=SP_018
+CONFIG_OFFLINE PASS positive
+EXIT 0
+
+=== missing_unit | Y3 Engine | independent VM ===
+CONFIG_OFFLINE reject case=missing_unit entry=mifa_spell_build diagnostic=构筑配置未载入
+upgrades[4](UG_004).unit — 缺失或错误的单位，应为 %
+CONFIG_OFFLINE reject case=missing_unit entry=loader diagnostic=构筑配置未载入
+upgrades[4](UG_004).unit — 缺失或错误的单位，应为 %
+CONFIG_OFFLINE PASS missing_unit
+EXIT 0
+
+=== duplicate_id | Y3 Engine | independent VM ===
+CONFIG_OFFLINE reject case=duplicate_id entry=mifa_spell_build diagnostic=构筑配置未载入
+spells[26](SP_003).id — 稳定 ID 重复
+CONFIG_OFFLINE reject case=duplicate_id entry=loader diagnostic=构筑配置未载入
+spells[26](SP_003).id — 稳定 ID 重复
+CONFIG_OFFLINE PASS duplicate_id
+EXIT 0
+
+=== unknown_spell | Y3 Engine | independent VM ===
+CONFIG_OFFLINE reject case=unknown_spell entry=mifa_spell_build diagnostic=构筑配置未载入
+roles[1](CH_001).spell — 引用不存在 SP_999
+CONFIG_OFFLINE reject case=unknown_spell entry=loader diagnostic=构筑配置未载入
+roles[1](CH_001).spell — 引用不存在 SP_999
+CONFIG_OFFLINE PASS unknown_spell
+EXIT 0
+
+=== missing_number | Y3 Engine | independent VM ===
+CONFIG_OFFLINE reject case=missing_number entry=mifa_spell_build diagnostic=构筑配置未载入
+spells[1](SP_003).damage — 必需为有限数值
+CONFIG_OFFLINE reject case=missing_number entry=loader diagnostic=构筑配置未载入
+spells[1](SP_003).damage — 必需为有限数值
+CONFIG_OFFLINE PASS missing_number
+EXIT 0
+
+=== unknown_trait_card | Y3 Engine | independent VM ===
+CONFIG_OFFLINE reject case=unknown_trait_card entry=mifa_spell_build diagnostic=构筑配置未载入
+roles[2](CH_002).trait.card — 引用不存在 UG_999
+CONFIG_OFFLINE reject case=unknown_trait_card entry=loader diagnostic=构筑配置未载入
+roles[2](CH_002).trait.card — 引用不存在 UG_999
+CONFIG_OFFLINE PASS unknown_trait_card
+EXIT 0
+
+=== missing_opening_tier | Y3 Engine | independent VM ===
+CONFIG_OFFLINE reject case=missing_opening_tier entry=mifa_spell_build diagnostic=构筑配置未载入
+upgrades[12](UG_007).opening — 起始稀有度必须指向已定义的档位
+CONFIG_OFFLINE reject case=missing_opening_tier entry=loader diagnostic=构筑配置未载入
+upgrades[12](UG_007).opening — 起始稀有度必须指向已定义的档位
+CONFIG_OFFLINE PASS missing_opening_tier
+EXIT 0
+
+=== negative_damage | Y3 Engine | independent VM ===
+CONFIG_OFFLINE reject case=negative_damage entry=mifa_spell_build diagnostic=构筑配置未载入
+spells[1](SP_003).damage — 伤害必须非负
+CONFIG_OFFLINE reject case=negative_damage entry=loader diagnostic=构筑配置未载入
+spells[1](SP_003).damage — 伤害必须非负
+CONFIG_OFFLINE PASS negative_damage
+EXIT 0
+
+=== missing_spell_unit | Y3 Engine | independent VM ===
+CONFIG_OFFLINE reject case=missing_spell_unit entry=mifa_spell_build diagnostic=构筑配置未载入
+spell_units.damage — 单位必须为 点
+CONFIG_OFFLINE reject case=missing_spell_unit entry=loader diagnostic=构筑配置未载入
+spell_units.damage — 单位必须为 点
+CONFIG_OFFLINE PASS missing_spell_unit
+EXIT 0
+
+=== missing_provenance | Y3 Engine | independent VM ===
+CONFIG_OFFLINE reject case=missing_provenance entry=mifa_spell_build diagnostic=构筑配置未载入
+sources.upgrades.source_version — 缺少必填文本
+CONFIG_OFFLINE reject case=missing_provenance entry=loader diagnostic=构筑配置未载入
+sources.upgrades.source_version — 缺少必填文本
+CONFIG_OFFLINE PASS missing_provenance
+EXIT 0
+
+=== wrong_unit | Y3 Engine | independent VM ===
+CONFIG_OFFLINE reject case=wrong_unit entry=mifa_spell_build diagnostic=构筑配置未载入
+upgrades[4](UG_004).unit — 缺失或错误的单位，应为 %
+CONFIG_OFFLINE reject case=wrong_unit entry=loader diagnostic=构筑配置未载入
+upgrades[4](UG_004).unit — 缺失或错误的单位，应为 %
+CONFIG_OFFLINE PASS wrong_unit
+EXIT 0
+
+=== wrong_type | Y3 Engine | independent VM ===
+CONFIG_OFFLINE reject case=wrong_type entry=mifa_spell_build diagnostic=构筑配置未载入
+spells[1](SP_003).damage — 必需为有限数值
+CONFIG_OFFLINE reject case=wrong_type entry=loader diagnostic=构筑配置未载入
+spells[1](SP_003).damage — 必需为有限数值
+CONFIG_OFFLINE PASS wrong_type
+EXIT 0
+
+=== nan | Y3 Engine | independent VM ===
+CONFIG_OFFLINE numeric representation=y3_fixed value=-70368744177664.0 reflexive=true
+CONFIG_OFFLINE reject case=nan entry=mifa_spell_build diagnostic=构筑配置未载入
+spells[2](SP_007).frequency — 必须大于零
+CONFIG_OFFLINE reject case=nan entry=loader diagnostic=构筑配置未载入
+spells[2](SP_007).frequency — 必须大于零
+CONFIG_OFFLINE PASS nan
+EXIT 0
+
+=== unknown_imprint | Y3 Engine | independent VM ===
+CONFIG_OFFLINE reject case=unknown_imprint entry=mifa_spell_build diagnostic=构筑配置未载入
+SP_006.imprint — 需要引用本术式的连发刻印，实际为 AU_999
+CONFIG_OFFLINE reject case=unknown_imprint entry=loader diagnostic=构筑配置未载入
+SP_006.imprint — 需要引用本术式的连发刻印，实际为 AU_999
+CONFIG_OFFLINE PASS unknown_imprint
+EXIT 0
+
+=== wrong_imprint_effect | Y3 Engine | independent VM ===
+CONFIG_OFFLINE reject case=wrong_imprint_effect entry=mifa_spell_build diagnostic=构筑配置未载入
+SP_006.imprint — 需要引用本术式的连发刻印，实际为 AU_013
+CONFIG_OFFLINE reject case=wrong_imprint_effect entry=loader diagnostic=构筑配置未载入
+SP_006.imprint — 需要引用本术式的连发刻印，实际为 AU_013
+CONFIG_OFFLINE PASS wrong_imprint_effect
+EXIT 0
+
+=== missing_bound_upgrade | Y3 Engine | independent VM ===
+CONFIG_OFFLINE reject case=missing_bound_upgrade entry=mifa_spell_build diagnostic=构筑配置未载入
+upgrades[UG_001].id — 引用不存在 UG_001
+CONFIG_OFFLINE reject case=missing_bound_upgrade entry=loader diagnostic=构筑配置未载入
+upgrades[UG_001].id — 引用不存在 UG_001
+CONFIG_OFFLINE PASS missing_bound_upgrade
+EXIT 0
+
+=== swapped_bound_stat | Y3 Engine | independent VM ===
+CONFIG_OFFLINE reject case=swapped_bound_stat entry=mifa_spell_build diagnostic=构筑配置未载入
+upgrades[1](UG_001).stat — 此稳定 ID 的战斗属性必须为 max_health
+CONFIG_OFFLINE reject case=swapped_bound_stat entry=loader diagnostic=构筑配置未载入
+upgrades[1](UG_001).stat — 此稳定 ID 的战斗属性必须为 max_health
+CONFIG_OFFLINE PASS swapped_bound_stat
+EXIT 0
+
+=== too_many_directions | Y3 Engine | independent VM ===
+CONFIG_OFFLINE reject case=too_many_directions entry=mifa_spell_build diagnostic=构筑配置未载入
+spells[4](SP_006).projectiles — 加上增契全部层数后，发射数不能超过 10 个方向
+CONFIG_OFFLINE reject case=too_many_directions entry=loader diagnostic=构筑配置未载入
+spells[4](SP_006).projectiles — 加上增契全部层数后，发射数不能超过 10 个方向
+CONFIG_OFFLINE PASS too_many_directions
+EXIT 0
+
+=== combined | Y3 Engine | independent VM ===
+CONFIG_OFFLINE reject case=combined entry=mifa_spell_build diagnostic=构筑配置未载入
+SP_006.imprint — 需要引用本术式的连发刻印，实际为 AU_013
+roles[1](CH_001).spell — 引用不存在 SP_999
+sources.upgrades.source_version — 缺少必填文本
+spells[1](SP_003).damage — 必需为有限数值
+spells[26](SP_003).id — 稳定 ID 重复
+upgrades[4](UG_004).unit — 缺失或错误的单位，应为 %
+CONFIG_OFFLINE reject case=combined entry=loader diagnostic=构筑配置未载入
+SP_006.imprint — 需要引用本术式的连发刻印，实际为 AU_013
+roles[1](CH_001).spell — 引用不存在 SP_999
+sources.upgrades.source_version — 缺少必填文本
+spells[1](SP_003).damage — 必需为有限数值
+spells[26](SP_003).id — 稳定 ID 重复
+upgrades[4](UG_004).unit — 缺失或错误的单位，应为 %
+CONFIG_OFFLINE recovered faults=6 same_vm=1 same_input=1 cached_modules_evicted=0
+CONFIG_OFFLINE PASS combined
+EXIT 0
+
+=== arena_start | Y3 Engine | independent VM ===
+CONFIG_OFFLINE reject case=unknown_spell entry=Arena.start diagnostic=构筑配置未载入
+roles[1](CH_001).spell — 引用不存在 SP_999
+CONFIG_OFFLINE arena_start invalid_engine_reads=0 repaired_engine_reads=1 first=get_game_init_time_stamp same_arena=1
+CONFIG_OFFLINE PASS arena_start
+EXIT 0
+
+=== nan | Y3 bundled mock Lua | independent VM ===
+CONFIG_OFFLINE numeric representation=ieee_nan value=nan reflexive=false
+CONFIG_OFFLINE reject case=nan entry=mifa_spell_build diagnostic=构筑配置未载入
+spells[2](SP_007).frequency — 必需为有限数值
+CONFIG_OFFLINE reject case=nan entry=loader diagnostic=构筑配置未载入
+spells[2](SP_007).frequency — 必需为有限数值
+CONFIG_OFFLINE PASS nan
+EXIT 0
+
+RESULT 21/21 independent VMs passed

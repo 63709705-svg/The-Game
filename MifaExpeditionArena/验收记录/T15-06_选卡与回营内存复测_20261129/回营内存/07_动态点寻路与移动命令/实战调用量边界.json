@@ -1,0 +1,38 @@
+{
+  "scope": "first archived solo field, ticks 1..9600, ordinary chase and solo survey pilot only",
+  "ordinary_mobs": 550,
+  "sampled_seconds": 480,
+  "crawler_initial_move_lower": 541,
+  "spitter_initial_move_lower": 8,
+  "enemy_move_orders_lower_upper": [
+    549,
+    37433
+  ],
+  "crawler_flank_walk_query_lower_upper": [
+    0,
+    33222
+  ],
+  "pilot_steer_calls_upper": 1067,
+  "pilot_walk_query_lower_upper": [
+    0,
+    17072
+  ],
+  "pilot_move_orders_lower_upper": [
+    0,
+    1067
+  ],
+  "spawn_attempts_entering_validation": 550,
+  "spawn_walk_query_lower_upper": [
+    550,
+    6427
+  ],
+  "spawn_flank_pilot_walk_query_lower_upper": [
+    550,
+    56721
+  ],
+  "enemy_plus_pilot_move_orders_lower_upper": [
+    549,
+    38500
+  ],
+  "note": "Spawn upper uses the logged accepted center, rounded distance to the sole hero, pack anchor and cyclic placement offsets to exclude impossible earlier candidates; other engine consumers excluded. Lower order count uses first acquired single hero strictly beyond unrounded attack range; upper assumes one order for each eligible five-tick AI slot."
+}

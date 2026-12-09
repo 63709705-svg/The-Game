@@ -1,0 +1,37 @@
+{
+  "native_room": {
+    "run": "effceaaf4c7d4cc39e3022cbf91fd3b3",
+    "seats": 2,
+    "cases_per_client": 13,
+    "equal_events_per_client": 123,
+    "missiles_per_client": 2,
+    "unique_target_hits_per_client": 6,
+    "level_one_damage": 140,
+    "level_two_damage": 154
+  },
+  "post_merge_tests_on_live_project": {
+    "default_integration_regression": "DEFAULT levels=2..9 seats=4 active_ticks=360 waiting_ticks=30 orb=76 mark=44 vortex=16 damage_receipts=260 native_test_double_loads=3 native_test_double_uploads=1",
+    "test_expanded_cardinal_offline": "PASS production reward queue and combat with simulated SDK objects: base and expanded pools, seat ownership, rank cap, four slots, attunement, first hit, orb isolation, pause, repeat snapshot, ghost, boss entry, departure, reset, and autocast",
+    "test_piercing_missile_offline": "PASS pause, ghost/rescue, real death, departure, boss entry, settlement, reset and full effect release. Automatic starts in 200 ticks: 46, 91, 137, 182.",
+    "test_piercing_room_offline": "PASS full two-seat scenario control flow on simulated SDK: six level choices per seat, separate HUDs, 13 cases, 2 missiles, 6 ordered damage receipts. Native rendering, buttons, timing and network require Y3.",
+    "test_boss_attacks_offline": "Native renderer binding: capsule edges, moving tracking label/foot ring and full warning teardown passed"
+  },
+  "source_sha256": {
+    "maps/EntryMap/script/mifa_combat.lua": "d1f03f3cdbe413d9c66d5c294f2fb68d40eb0d3fe9b403d8d666f1ced8712df1",
+    "maps/EntryMap/script/mifa_spell_build.lua": "7d2593211c65329853558a2574e206d62cc4a4ad8b7df160e8ac3b79380842c6",
+    "maps/EntryMap/script/mifa_progression.lua": "73e0741c8077cff21298b034b0732d7915e48242a46f8d5ec5389f7f4ccc0a6d",
+    "maps/EntryMap/script/mifa_choice_view.lua": "6f5f2413d1e1e399e966e86e40bcb9a8ab3377b1624602b3a03d0665a3930c71",
+    "maps/EntryMap/script/mifa_spell_icons.lua": "03de9f9ebcf4975ef7eaf80fb1e4ad88ef7bef85fdba54e66f0533cba7319943",
+    "maps/EntryMap/script/mifa_arena.lua": "70edd749cba84e5362394a5c374fb46c8f1f128fd6f15d3e27b10868f8f74e3d",
+    "maps/EntryMap/script/mifa_training.lua": "d27b98ab6d837d36d94623b31dd1910114f17de633831192e46f717e45bdcab0",
+    "maps/EntryMap/script/mifa_cardinal_check.lua": "d5b418aed2a173bccf3d6d9a98535b6238a1f6a3543e8039b3b4e7bd485473c7",
+    "maps/EntryMap/script/mifa_piercing_check.lua": "295a53cc704a481a51976cfe83c3cc4d5af677023531d5c372ca3bccc48a712f",
+    "Playtest.ps1": "817726d48bfdc1c15e8a21143763d398f248e3742778b70e735d297f43415081",
+    "playtest_assets/run_check.py": "52b2a308d8928be47fd7afa7cfbc38fcb684b5973202748d74ba96d59d5816cc",
+    "playtest_assets/verify_piercing.py": "3752c0a428aca7f8e40fbfd595b107799a1b833eb9116f7c845cbf7e0a7e1083",
+    "playtest_assets/test_piercing_missile_offline.lua": "9cb64e6c1789e3563acdcb5d90cc516397aef3898c564f751ccfc68c93ef84e9",
+    "playtest_assets/test_piercing_room_offline.lua": "4f6b0e0702ae2448b886c74748985fda9138add52311cd43e7fd67c86581108d"
+  },
+  "default_demo_compared_events": 1261,
+  "prior_expanded_cardinal_compared_events": 372
+}

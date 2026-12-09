@@ -1,0 +1,1173 @@
+{
+  "choice": [
+    "PASS 01 camp                  P1 batch=- kind=- offer=- tick_left=0 seconds=0 own_rerolls=nil text=- / - / -",
+    "PASS 02 normal_open           P1 batch=r1.level2 kind=level offer=level tick_left=400 seconds=20 own_rerolls=2 text=选择成长方向 / 选择剩余 20 秒 / 重抽 2 次",
+    "PASS 03 other_allowance       P2 batch=r1.level2 kind=level offer=level tick_left=400 seconds=20 own_rerolls=1 text=选择成长方向 / 选择剩余 20 秒 / 重抽 1 次",
+    "PASS 04 reopen_normal         P1 batch=r1.level2 kind=level offer=level tick_left=400 seconds=20 own_rerolls=2 text=选择成长方向 / 选择剩余 20 秒 / 重抽 2 次",
+    "PASS 05 21_ticks_elapsed      P1 batch=r1.level2 kind=level offer=level tick_left=379 seconds=19 own_rerolls=2 text=选择成长方向 / 选择剩余 19 秒 / 重抽 2 次",
+    "PASS 06 waiting               P1 batch=r1.level2 kind=level offer=level tick_left=379 seconds=19 own_rerolls=nil text=已确认升级 / 选择剩余 19 秒 / -",
+    "PASS 07 other_still_choosing  P2 batch=r1.level2 kind=level offer=level tick_left=379 seconds=19 own_rerolls=1 text=选择成长方向 / 选择剩余 19 秒 / 重抽 1 次",
+    "PASS 08 off_after_level       P1 batch=- kind=- offer=- tick_left=0 seconds=0 own_rerolls=nil text=- / - / -",
+    "PASS 09 target_eligible       P1 batch=r1.EV_002 kind=event offer=imprint tick_left=400 seconds=20 own_rerolls=nil text=选择本次刻印 / 选择剩余 20 秒 / -",
+    "PASS 10 target_fallback       P2 batch=r1.EV_002 kind=event offer=generic tick_left=400 seconds=20 own_rerolls=nil text=选择成长方向 / 选择剩余 20 秒 / -",
+    "PASS 11 reopen_reward         P1 batch=r1.EV_002 kind=event offer=imprint tick_left=400 seconds=20 own_rerolls=nil text=选择本次刻印 / 选择剩余 20 秒 / -",
+    "PASS 12 target_claimed        P1 batch=r1.EV_002 kind=event offer=imprint tick_left=400 seconds=20 own_rerolls=nil text=已领取刻印 / 选择剩余 20 秒 / -",
+    "PASS 13 off_after_claim       P1 batch=- kind=- offer=- tick_left=0 seconds=0 own_rerolls=nil text=- / - / -",
+    "PASS 14 duplicate_target      P1 batch=- kind=- offer=- tick_left=0 seconds=0 own_rerolls=nil text=- / - / -",
+    "术语 调律 P1 node=7 buttons=2 title=为术式调律 description=逐影珠 · 术式 7 级 · 首次调律",
+    "PASS 15 attune_7              P1 batch=r1.attune1.7 kind=attune offer=attune tick_left=400 seconds=20 own_rerolls=nil text=为术式调律 / 选择剩余 20 秒 / -",
+    "PASS 16 other_not_eligible    P2 batch=r1.attune1.7 kind=attune offer=- tick_left=400 seconds=20 own_rerolls=nil text=- / - / -",
+    "术语 调律 P1 node=7 buttons=2 title=为术式调律 description=逐影珠 · 术式 7 级 · 首次调律",
+    "PASS 17 reopen_attune_7       P1 batch=r1.attune1.7 kind=attune offer=attune tick_left=400 seconds=20 own_rerolls=nil text=为术式调律 / 选择剩余 20 秒 / -",
+    "PASS 18 off_after_attune      P1 batch=- kind=- offer=- tick_left=0 seconds=0 own_rerolls=nil text=- / - / -",
+    "术语 调律 P1 node=14 buttons=1 title=为术式调律 description=逐影珠 · 术式 14 级 · 第二次调律",
+    "PASS 19 attune_14             P1 batch=r1.attune2.14 kind=attune offer=attune tick_left=400 seconds=20 own_rerolls=nil text=为术式调律 / 选择剩余 20 秒 / -",
+    "PASS 20 other_not_eligible    P2 batch=r1.attune2.14 kind=attune offer=- tick_left=400 seconds=20 own_rerolls=nil text=- / - / -",
+    "术语 调律 P1 node=14 buttons=1 title=为术式调律 description=逐影珠 · 术式 14 级 · 第二次调律",
+    "PASS 21 reopen_attune_14      P1 batch=r1.attune2.14 kind=attune offer=attune tick_left=400 seconds=20 own_rerolls=nil text=为术式调律 / 选择剩余 20 秒 / -",
+    "PASS 22 off_after_attune      P1 batch=- kind=- offer=- tick_left=0 seconds=0 own_rerolls=nil text=- / - / -",
+    "PASS 23 reroll_1              P1 batch=r1.level4 kind=level offer=level tick_left=400 seconds=20 own_rerolls=1 text=选择成长方向 / 选择剩余 20 秒 / 重抽 1 次",
+    "PASS 24 reopen_balance_1      P1 batch=r1.level4 kind=level offer=level tick_left=400 seconds=20 own_rerolls=1 text=选择成长方向 / 选择剩余 20 秒 / 重抽 1 次",
+    "PASS 25 other_after_reroll    P2 batch=r1.level4 kind=level offer=level tick_left=400 seconds=20 own_rerolls=1 text=选择成长方向 / 选择剩余 20 秒 / 重抽 1 次",
+    "PASS 26 reroll_0              P1 batch=r1.level4 kind=level offer=level tick_left=400 seconds=20 own_rerolls=0 text=选择成长方向 / 选择剩余 20 秒 / 重抽次数不足",
+    "PASS 27 reopen_balance_0      P1 batch=r1.level4 kind=level offer=level tick_left=400 seconds=20 own_rerolls=0 text=选择成长方向 / 选择剩余 20 秒 / 重抽次数不足",
+    "PASS 28 other_after_reroll    P2 batch=r1.level4 kind=level offer=level tick_left=400 seconds=20 own_rerolls=1 text=选择成长方向 / 选择剩余 20 秒 / 重抽 1 次",
+    "PASS 29 reroll_rejected       P1 batch=r1.level4 kind=level offer=level tick_left=400 seconds=20 own_rerolls=0 text=选择成长方向 / 选择剩余 20 秒 / 重抽次数不足",
+    "PASS 29 display samples; actual texts read from visible production-rendered controls",
+    "PASS two seats, 7/14 attune=4, imprint=3, non-imprint event=1, waiting=2"
+  ],
+  "camp_and_results": [
+    "研习 RS_001 锋研 price=100 actual=下一级永久伤害  +7% | 下局逐影珠起始伤害  10 → 10.7 | 铸辉币不足，还差 100 枚。",
+    "研习 RS_002 引屑研 price=100 actual=灵屑吸取距离  +20% | 与本局「广引」的加成相加。 | 铸辉币不足，还差 100 枚。",
+    "研习 RS_004 生息研 price=100 actual=最大生命  +150 点 | 出征时补足新增生命，可与本局「壮息」叠加。 | 铸辉币不足，还差 100 枚。",
+    "研习 RS_014 重择研 price=250 actual=每次出征  +1 次重抽 | 升级选卡时更换候选，仅消耗自己的次数。 | 铸辉币不足，还差 250 枚。",
+    "研习 RS_018 弃择研 price=300 actual=每次出征  +1 次屏蔽 | 本局后续普通升级与事件奖励不再出现这张牌。 | 铸辉币不足，还差 300 枚。",
+    "研习 RS_019 留择研 price=300 actual=每次出征  +1 次固定 | 本次选卡重抽时保留这张牌，失去资格时解除。 | 铸辉币不足，还差 300 枚。",
+    "PASS camp buys 100 coins at rank 1, four owners, interrupted P4 save/retry, P2 replay, previous damage/pull/hunt kept; base HP 100/250/100/250",
+    "PASS normal level-four card adds 100 only for P3/P4; HP and max HP 100/250/200/350",
+    "PASS two genuine 60-tick rescues restore 125/250 and 175/350 HP; quota 2 -> 0",
+    "PASS cold camp reload and next departure 100/250/100/250, P2/P4 wallets 100/0, each health purchase charged once",
+    "PASS 01 P1 choose_host phase=prepare expedition=true enabled=false text=准备出发 · 选择一位巡灯者进入营地",
+    "PASS 02 P2 choose_guest phase=prepare expedition=true enabled=false text=准备出发 · 选择一位巡灯者进入营地",
+    "PASS 03 P1 reopen_role phase=prepare expedition=true enabled=false text=准备出发 · 选择一位巡灯者进入营地",
+    "PASS 04 P1 host_waits phase=prepare expedition=true enabled=false text=开始远征 | 等待队友准备 · 尚有队友未选择角色。",
+    "PASS 05 P2 guest_still_choosing phase=prepare expedition=true enabled=false text=准备出发 · 选择一位巡灯者进入营地",
+    "PASS 06 P1 reopen_wait phase=prepare expedition=true enabled=false text=开始远征 | 等待队友准备 · 尚有队友未选择角色。",
+    "PASS 07 P2 guest_cannot_start phase=prepare expedition=true enabled=false text=开始远征",
+    "PASS 08 P1 all_chosen phase=prepare expedition=true enabled=true text=开始远征",
+    "PASS 09 P1 research_tab phase=prepare expedition=true enabled=false text=",
+    "PASS research names: P1 wallet 59, P2 wallet 241, price 100, shortage 41, shard pickup radius +20%",
+    "PASS 10 P1 back_to_camp phase=prepare expedition=true enabled=true text=开始远征",
+    "PASS 11 P1 confirming_roles phase=prepare expedition=true enabled=false text=开始远征",
+    "PASS 12 P1 battle phase=battle expedition=true enabled=false text=",
+    "PASS 13 P2 battle_other phase=battle expedition=true enabled=false text=",
+    "PASS 14 P1 boss_alive phase=boss expedition=true enabled=false text=",
+    "PASS 15 P1 boss_death_scene phase=confirm expedition=true enabled=false text=",
+    "PASS 16 P1 saving phase=saving expedition=true enabled=false text=此地灯路已恢复  ·  击败渊脊长君  ·  战斗用时 08:05",
+    "PASS 17 P2 saving phase=saving expedition=true enabled=false text=此地灯路已恢复  ·  击败渊脊长君  ·  战斗用时 08:05",
+    "PASS 18 P1 result phase=result expedition=true enabled=false text=此地灯路已恢复  ·  击败渊脊长君  ·  战斗用时 08:05",
+    "PASS 19 P1 reopen_result phase=result expedition=true enabled=false text=此地灯路已恢复  ·  击败渊脊长君  ·  战斗用时 08:05",
+    "PASS 20 P2 result phase=result expedition=true enabled=false text=此地灯路已恢复  ·  击败渊脊长君  ·  战斗用时 08:05",
+    "PASS 21 P2 reopen_result phase=result expedition=true enabled=false text=此地灯路已恢复  ·  击败渊脊长君  ·  战斗用时 08:05",
+    "PASS 22 P1 return_to_camp phase=prepare expedition=true enabled=true text=开始远征",
+    "PASS 23 P1 choose_host phase=prepare expedition=true enabled=false text=准备出发 · 选择一位巡灯者进入营地",
+    "PASS 24 P2 choose_guest phase=prepare expedition=true enabled=false text=准备出发 · 选择一位巡灯者进入营地",
+    "PASS 25 P1 reopen_role phase=prepare expedition=true enabled=false text=准备出发 · 选择一位巡灯者进入营地",
+    "PASS 26 P1 host_waits phase=prepare expedition=true enabled=false text=开始远征 | 等待队友准备 · 尚有队友未选择角色。",
+    "PASS 27 P2 guest_still_choosing phase=prepare expedition=true enabled=false text=准备出发 · 选择一位巡灯者进入营地",
+    "PASS 28 P1 reopen_wait phase=prepare expedition=true enabled=false text=开始远征 | 等待队友准备 · 尚有队友未选择角色。",
+    "PASS 29 P2 guest_cannot_start phase=prepare expedition=true enabled=false text=开始远征",
+    "PASS 30 P1 all_chosen phase=prepare expedition=true enabled=true text=开始远征",
+    "PASS 31 P1 research_tab phase=prepare expedition=true enabled=false text=",
+    "PASS research names: P1 wallet 59, P2 wallet 241, price 100, shortage 41, shard pickup radius +20%",
+    "PASS 32 P1 back_to_camp phase=prepare expedition=true enabled=true text=开始远征",
+    "PASS 33 P1 confirming_roles phase=prepare expedition=true enabled=false text=开始远征",
+    "PASS 34 P1 battle phase=battle expedition=true enabled=false text=",
+    "PASS 35 P2 battle_other phase=battle expedition=true enabled=false text=",
+    "PASS 36 P1 saving phase=saving expedition=true enabled=false text=本次远征结束  ·  队伍团灭  ·  战斗用时 00:25",
+    "PASS 37 P2 saving phase=saving expedition=true enabled=false text=本次远征结束  ·  队伍团灭  ·  战斗用时 00:25",
+    "PASS 38 P1 result phase=result expedition=true enabled=false text=本次远征结束  ·  队伍团灭  ·  战斗用时 00:25",
+    "PASS 39 P1 reopen_result phase=result expedition=true enabled=false text=本次远征结束  ·  队伍团灭  ·  战斗用时 00:25",
+    "PASS 40 P2 result phase=result expedition=true enabled=false text=本次远征结束  ·  队伍团灭  ·  战斗用时 00:25",
+    "PASS 41 P2 reopen_result phase=result expedition=true enabled=false text=本次远征结束  ·  队伍团灭  ·  战斗用时 00:25",
+    "PASS 42 P1 return_to_camp phase=prepare expedition=true enabled=true text=开始远征",
+    "PASS 43 P1 training_prepare phase=prepare expedition=false enabled=false text=",
+    "PASS 44 P1 battle phase=battle expedition=false enabled=false text=",
+    "PASS 45 P2 battle_other phase=battle expedition=false enabled=false text=",
+    "PASS 46 P1 saving phase=saving expedition=false enabled=false text=",
+    "PASS 47 P2 saving phase=saving expedition=false enabled=false text=",
+    "PASS 48 P1 result phase=result expedition=false enabled=false text=",
+    "PASS 49 P1 reopen_result phase=result expedition=false enabled=false text=",
+    "PASS 50 P2 result phase=result expedition=false enabled=false text=",
+    "PASS 51 P2 reopen_result phase=result expedition=false enabled=false text=",
+    "PASS 52 P1 return_to_training phase=prepare expedition=false enabled=false text=",
+    "PASS 53 P1 training_prepare phase=prepare expedition=false enabled=false text=",
+    "PASS 54 P1 battle phase=battle expedition=false enabled=false text=",
+    "PASS 55 P2 battle_other phase=battle expedition=false enabled=false text=",
+    "PASS 56 P1 saving phase=saving expedition=false enabled=false text=",
+    "PASS 57 P2 saving phase=saving expedition=false enabled=false text=",
+    "PASS 58 P1 result phase=result expedition=false enabled=false text=",
+    "PASS 59 P1 reopen_result phase=result expedition=false enabled=false text=",
+    "PASS 60 P2 result phase=result expedition=false enabled=false text=",
+    "PASS 61 P2 reopen_result phase=result expedition=false enabled=false text=",
+    "PASS 62 P1 return_to_training phase=prepare expedition=false enabled=false text=",
+    "PASS 62 complete widget snapshots across expedition wins/losses and training controls"
+  ],
+  "source_counts": {
+    "native_map": 37,
+    "lua_candidate": 4113,
+    "lua_internal": 5397,
+    "lua_catalog": 193,
+    "lua_debug": 6665,
+    "lua_dynamic": 52,
+    "lua_ui": 27,
+    "native_ui": 164,
+    "object_text": 1223,
+    "resource_metadata": 703,
+    "eca_literal": 2167,
+    "eca_ui": 91,
+    "localization": 1918
+  },
+  "active_display_uses": [
+    {
+      "source": "maps/EntryMap/script/mifa_build_config_data.lua",
+      "location": "17:20",
+      "text": "术式名称与机制对照目录 spell 条目。伤害、厘米尺寸、20 Hz 节奏与缺值采用本项目试玩参数。",
+      "category": "lua_candidate"
+    },
+    {
+      "source": "maps/EntryMap/script/mifa_build_config_data.lua",
+      "location": "25:20",
+      "text": "已开放两名角色对照目录 character 条目。起始术式、签名与特性按本项目已启用字段生效。",
+      "category": "lua_candidate"
+    },
+    {
+      "source": "maps/EntryMap/script/mifa_build_config_data.lua",
+      "location": "67:99",
+      "text": "提高术式暴击概率",
+      "category": "lua_catalog"
+    },
+    {
+      "source": "maps/EntryMap/script/mifa_build_config_loader.lua",
+      "location": "76:59",
+      "text": "发射器必须引用自身的术式 ID",
+      "category": "lua_candidate"
+    },
+    {
+      "source": "maps/EntryMap/script/mifa_build_config_loader.lua",
+      "location": "113:52",
+      "text": "缺少刻印规则表",
+      "category": "lua_candidate"
+    },
+    {
+      "source": "maps/EntryMap/script/mifa_build_config_loader.lua",
+      "location": "121:29",
+      "text": "刻印规则必须为表",
+      "category": "lua_candidate"
+    },
+    {
+      "source": "maps/EntryMap/script/mifa_build_config_loader.lua",
+      "location": "127:50",
+      "text": "刻印层数上限必须为正整数",
+      "category": "lua_candidate"
+    },
+    {
+      "source": "maps/EntryMap/script/mifa_build_config_loader.lua",
+      "location": "136:50",
+      "text": "缺少图标对应的刻印规则",
+      "category": "lua_candidate"
+    },
+    {
+      "source": "maps/EntryMap/script/mifa_build_config_loader.lua",
+      "location": "168:37",
+      "text": "需要引用本术式的连发刻印，实际为 ",
+      "category": "lua_candidate"
+    },
+    {
+      "source": "maps/EntryMap/script/mifa_choice_view.lua",
+      "location": "14:41",
+      "text": "提高全部术式伤害",
+      "category": "lua_catalog"
+    },
+    {
+      "source": "maps/EntryMap/script/mifa_choice_view.lua",
+      "location": "15:41",
+      "text": "扩大全部术式范围",
+      "category": "lua_catalog"
+    },
+    {
+      "source": "maps/EntryMap/script/mifa_choice_view.lua",
+      "location": "16:41",
+      "text": "加快全部术式施放",
+      "category": "lua_catalog"
+    },
+    {
+      "source": "maps/EntryMap/script/mifa_choice_view.lua",
+      "location": "72:28",
+      "text": "选择本次刻印",
+      "category": "lua_candidate"
+    },
+    {
+      "source": "maps/EntryMap/script/mifa_choice_view.lua",
+      "location": "76:24",
+      "text": "为术式调律",
+      "category": "lua_candidate"
+    },
+    {
+      "source": "maps/EntryMap/script/mifa_choice_view.lua",
+      "location": "326:35",
+      "text": "已领取刻印",
+      "category": "lua_candidate"
+    },
+    {
+      "source": "maps/EntryMap/script/mifa_choice_view.lua",
+      "location": "328:35",
+      "text": "已确认调律",
+      "category": "lua_candidate"
+    },
+    {
+      "source": "maps/EntryMap/script/mifa_choice_view.lua",
+      "location": "330:46",
+      "text": "新术式专属强化",
+      "category": "lua_candidate"
+    },
+    {
+      "source": "maps/EntryMap/script/mifa_choice_view.lua",
+      "location": "369:49",
+      "text": "进行调律",
+      "category": "lua_candidate"
+    },
+    {
+      "source": "maps/EntryMap/script/mifa_choice_view.lua",
+      "location": "475:39",
+      "text": "已选择%s，正在等待其他巡灯者。",
+      "category": "lua_candidate"
+    },
+    {
+      "source": "maps/EntryMap/script/mifa_choice_view.lua",
+      "location": "476:20",
+      "text": "你的选择已完成，正在等待其他巡灯者。",
+      "category": "lua_candidate"
+    },
+    {
+      "source": "maps/EntryMap/script/mifa_choice_view.lua",
+      "location": "477:51",
+      "text": "你已获得%s，正在等待其他巡灯者确认。",
+      "category": "lua_candidate"
+    },
+    {
+      "source": "maps/EntryMap/script/mifa_choice_view.lua",
+      "location": "477:91",
+      "text": "刻印",
+      "category": "lua_candidate"
+    },
+    {
+      "source": "maps/EntryMap/script/mifa_choice_view.lua",
+      "location": "481:29",
+      "text": "%s已调律为%s，等待其他巡灯者。",
+      "category": "lua_candidate"
+    },
+    {
+      "source": "maps/EntryMap/script/mifa_choice_view.lua",
+      "location": "485:37",
+      "text": "%s的%s已提升，等待其他巡灯者。",
+      "category": "lua_candidate"
+    },
+    {
+      "source": "maps/EntryMap/script/mifa_choice_view.lua",
+      "location": "492:29",
+      "text": "%s · 术式 %d 级 · %s",
+      "category": "lua_candidate"
+    },
+    {
+      "source": "maps/EntryMap/script/mifa_choice_view.lua",
+      "location": "492:101",
+      "text": "首次调律",
+      "category": "lua_candidate"
+    },
+    {
+      "source": "maps/EntryMap/script/mifa_choice_view.lua",
+      "location": "492:111",
+      "text": "第二次调律",
+      "category": "lua_candidate"
+    },
+    {
+      "source": "maps/EntryMap/script/mifa_choice_view.lua",
+      "location": "500:58",
+      "text": "本次没有可领取的刻印，选择一项通用提升",
+      "category": "lua_candidate"
+    },
+    {
+      "source": "maps/EntryMap/script/mifa_choice_view.lua",
+      "location": "515:59",
+      "text": "第 %d 槽 · 术式 %d 级",
+      "category": "lua_candidate"
+    },
+    {
+      "source": "maps/EntryMap/script/mifa_choice_view.lua",
+      "location": "518:65",
+      "text": "术式等级 %d → %d",
+      "category": "lua_candidate"
+    },
+    {
+      "source": "maps/EntryMap/script/mifa_choice_view.lua",
+      "location": "549:57",
+      "text": "本次没有可领取的刻印",
+      "category": "lua_candidate"
+    },
+    {
+      "source": "maps/EntryMap/script/mifa_choice_view.lua",
+      "location": "674:57",
+      "text": "%s已调律为%s",
+      "category": "lua_candidate"
+    },
+    {
+      "source": "maps/EntryMap/script/mifa_choice_view.lua",
+      "location": "680:23",
+      "text": "%s · 术式等级 %d",
+      "category": "lua_candidate"
+    },
+    {
+      "source": "maps/EntryMap/script/mifa_ghost.lua",
+      "location": "39:23",
+      "text": "所有巡灯者已倒下。在聊天框输入 mifa reset 可重新开始。",
+      "category": "lua_candidate"
+    },
+    {
+      "source": "maps/EntryMap/script/mifa_growth_view.lua",
+      "location": "202:31",
+      "text": "术式 %d/%d",
+      "category": "lua_candidate"
+    },
+    {
+      "source": "maps/EntryMap/script/mifa_meta_view.lua",
+      "location": "17:45",
+      "text": "研习已满级",
+      "category": "lua_candidate"
+    },
+    {
+      "source": "maps/EntryMap/script/mifa_meta_view.lua",
+      "location": "17:64",
+      "text": "研习等级已更新",
+      "category": "lua_candidate"
+    },
+    {
+      "source": "maps/EntryMap/script/mifa_meta_view.lua",
+      "location": "152:68",
+      "text": "术式效果 · 完整",
+      "category": "lua_candidate"
+    },
+    {
+      "source": "maps/EntryMap/script/mifa_meta_view.lua",
+      "location": "153:59",
+      "text": "研习",
+      "category": "lua_candidate"
+    },
+    {
+      "source": "maps/EntryMap/script/mifa_meta_view.lua",
+      "location": "223:73",
+      "text": "研习成功，下局将应用新的锋研加成。",
+      "category": "lua_candidate"
+    },
+    {
+      "source": "maps/EntryMap/script/mifa_meta_view.lua",
+      "location": "243:91",
+      "text": "术式效果 · 完整",
+      "category": "lua_candidate"
+    },
+    {
+      "source": "maps/EntryMap/script/mifa_meta_view.lua",
+      "location": "243:106",
+      "text": "术式效果 · 精简",
+      "category": "lua_candidate"
+    },
+    {
+      "source": "maps/EntryMap/script/mifa_meta_view.lua",
+      "location": "252:45",
+      "text": " · 选择一位巡灯者进入营地",
+      "category": "lua_candidate"
+    },
+    {
+      "source": "maps/EntryMap/script/mifa_meta_view.lua",
+      "location": "281:34",
+      "text": "选卡研习",
+      "category": "lua_candidate"
+    },
+    {
+      "source": "maps/EntryMap/script/mifa_meta_view.lua",
+      "location": "285:34",
+      "text": "生命研习",
+      "category": "lua_candidate"
+    },
+    {
+      "source": "maps/EntryMap/script/mifa_meta_view.lua",
+      "location": "289:34",
+      "text": "灵屑研习",
+      "category": "lua_candidate"
+    },
+    {
+      "source": "maps/EntryMap/script/mifa_meta_view.lua",
+      "location": "300:30",
+      "text": "术式研习",
+      "category": "lua_candidate"
+    },
+    {
+      "source": "maps/EntryMap/script/mifa_meta_view.lua",
+      "location": "316:22",
+      "text": "购买后，下次出征的所有术式获得加成。",
+      "category": "lua_candidate"
+    },
+    {
+      "source": "maps/EntryMap/script/mifa_meta_view.lua",
+      "location": "322:30",
+      "text": "逐影珠刻印",
+      "category": "lua_candidate"
+    },
+    {
+      "source": "maps/EntryMap/script/mifa_meta_view.lua",
+      "location": "332:69",
+      "text": "研习保存失败，可重试本次购买。",
+      "category": "lua_candidate"
+    },
+    {
+      "source": "maps/EntryMap/script/mifa_meta_view.lua",
+      "location": "335:64",
+      "text": "正在保存研习…",
+      "category": "lua_candidate"
+    },
+    {
+      "source": "maps/EntryMap/script/mifa_relics.lua",
+      "location": "6:18",
+      "text": "调律余势",
+      "category": "lua_catalog"
+    },
+    {
+      "source": "maps/EntryMap/script/mifa_relics.lua",
+      "location": "6:39",
+      "text": "各术式调律增元素伤害",
+      "category": "lua_catalog"
+    },
+    {
+      "source": "maps/EntryMap/script/mifa_slot_gate_check.lua",
+      "location": "133:79",
+      "text": "第 %d 槽 · 术式 %d 级",
+      "category": "lua_debug"
+    },
+    {
+      "source": "maps/EntryMap/script/mifa_training_view.lua",
+      "location": "180:31",
+      "text": "闻烛  ·  起始术式  逐影珠",
+      "category": "lua_candidate"
+    }
+  ],
+  "raw_alias_candidates": [
+    [
+      "术式",
+      "maps/EntryMap/script/mifa_account_check.lua",
+      "11:69",
+      "kind=spell source=1 "
+    ],
+    [
+      "术式",
+      "maps/EntryMap/script/mifa_account_check.lua",
+      "12:29",
+      "spell=SP_003"
+    ],
+    [
+      "术式",
+      "maps/EntryMap/script/mifa_action_check.lua",
+      "59:62",
+      "stop before stationary spell"
+    ],
+    [
+      "术式",
+      "maps/EntryMap/script/mifa_area_spells.lua",
+      "44:34",
+      "id=%d spell=%s source=%d reason=%s pulses=%d hits=%d began=%d"
+    ],
+    [
+      "术式",
+      "maps/EntryMap/script/mifa_area_spells.lua",
+      "139:23",
+      "id=%d spell=%s source=%d target=%d life=%d level=%d x=%.2f y=%.2f radius=%.2f trigger=%.2f damage=%.3f expires=%d interval=%d boundary_fx=%d body_fx=%d instance=%s element1=%s element2=%s recipe=%s"
+    ],
+    [
+      "术式",
+      "maps/EntryMap/script/mifa_area_spells.lua",
+      "151:23",
+      "id=%d spell=%s source=%d pulse=%d reason=%s activator=%d source_alive=%d"
+    ],
+    [
+      "术式",
+      "maps/EntryMap/script/mifa_arena.lua",
+      "182:13",
+      "short spell fixture requires the two-seat tuned expansion room without an account session"
+    ],
+    [
+      "术式",
+      "maps/EntryMap/script/mifa_attune_relic_check.lua",
+      "91:42",
+      "stage=%s seat=%d reward=%s kind=%s spell=%s node=%d options=%s wanted=%s"
+    ],
+    [
+      "术式",
+      "maps/EntryMap/script/mifa_barrage.lua",
+      "11:13",
+      "spell=SP_019 id=%d source=%d key=%s age=%d hits=%d rows=%d"
+    ],
+    [
+      "术式",
+      "maps/EntryMap/script/mifa_beam.lua",
+      "18:17",
+      "id=%d key=%s spell=%s source=%d target=%d"
+    ],
+    [
+      "术式",
+      "maps/EntryMap/script/mifa_beam_aura.lua",
+      "8:13",
+      "source=%d slot=%d target=%d key=%s spell=SP_001 tag=AU_062 x=%.3f y=%.3f radius=%.3f age=%d"
+    ],
+    [
+      "术式",
+      "maps/EntryMap/script/mifa_boss_core_check.lua",
+      "6:41",
+      "spell"
+    ],
+    [
+      "术式",
+      "maps/EntryMap/script/mifa_build_check.lua",
+      "103:63",
+      "spells"
+    ],
+    [
+      "术式",
+      "maps/EntryMap/script/mifa_build_config_data.lua",
+      "17:20",
+      "术式名称与机制对照目录 spell 条目。伤害、厘米尺寸、20 Hz 节奏与缺值采用本项目试玩参数。"
+    ],
+    [
+      "术式",
+      "maps/EntryMap/script/mifa_build_config_loader.lua",
+      "76:49",
+      ".spell"
+    ],
+    [
+      "术式",
+      "maps/EntryMap/script/mifa_build_config_loader.lua",
+      "104:22",
+      "spells["
+    ],
+    [
+      "术式",
+      "maps/EntryMap/script/mifa_build_config_loader.lua",
+      "162:19",
+      "spells[SP_006].projectiles"
+    ],
+    [
+      "术式",
+      "maps/EntryMap/script/mifa_build_config_loader.lua",
+      "206:47",
+      ".spell"
+    ],
+    [
+      "术式",
+      "maps/EntryMap/script/mifa_build_config_loader.lua",
+      "274:28",
+      "spells"
+    ],
+    [
+      "术式",
+      "maps/EntryMap/script/mifa_build_config_loader.lua",
+      "295:65",
+      "spells"
+    ],
+    [
+      "术式",
+      "maps/EntryMap/script/mifa_build_config_loader.lua",
+      "298:38",
+      "spells["
+    ],
+    [
+      "术式",
+      "maps/EntryMap/script/mifa_buzzsaw.lua",
+      "8:13",
+      "spell=SP_025 id=%d key=%s source=%d target=%d age=%d phase=%s x=%.4f y=%.4f angle=%d hits=%d"
+    ],
+    [
+      "术式",
+      "maps/EntryMap/script/mifa_cardinal.lua",
+      "25:41",
+      "spell=%s source=%d group=%d volley=%d directions=%d tick=%d x=%.3f y=%.3f"
+    ],
+    [
+      "术式",
+      "maps/EntryMap/script/mifa_cardinal_check.lua",
+      "133:45",
+      "spell=SP_006 imprint=AU_014"
+    ],
+    [
+      "术式",
+      "maps/EntryMap/script/mifa_cardinal_check.lua",
+      "206:14",
+      "player=1 spell=SP_006 level=2 shot=%.3f initial=800 final=%.3f hits=%d"
+    ],
+    [
+      "调律",
+      "maps/EntryMap/script/mifa_choice_view.lua",
+      "76:6",
+      "infusion.title"
+    ],
+    [
+      "调律",
+      "maps/EntryMap/script/mifa_choice_view.lua",
+      "328:58",
+      "infusion.title"
+    ],
+    [
+      "术式",
+      "maps/EntryMap/script/mifa_combat.lua",
+      "671:22",
+      "spell"
+    ],
+    [
+      "术式",
+      "maps/EntryMap/script/mifa_combat.lua",
+      "694:40",
+      "spell"
+    ],
+    [
+      "术式",
+      "maps/EntryMap/script/mifa_combat.lua",
+      "695:52",
+      "spell"
+    ],
+    [
+      "术式",
+      "maps/EntryMap/script/mifa_combat.lua",
+      "697:62",
+      "spell"
+    ],
+    [
+      "术式",
+      "maps/EntryMap/script/mifa_combat.lua",
+      "699:24",
+      "spell"
+    ],
+    [
+      "术式",
+      "maps/EntryMap/script/mifa_combat.lua",
+      "744:31",
+      "spell"
+    ],
+    [
+      "术式",
+      "maps/EntryMap/script/mifa_combat.lua",
+      "750:18",
+      "spell"
+    ],
+    [
+      "术式",
+      "maps/EntryMap/script/mifa_combat.lua",
+      "785:35",
+      " aim=%d relation=%s spell=%s"
+    ],
+    [
+      "术式",
+      "maps/EntryMap/script/mifa_combat.lua",
+      "795:31",
+      " spell=%s instance=%s status=%d pulse=%d"
+    ],
+    [
+      "术式",
+      "maps/EntryMap/script/mifa_combat.lua",
+      "889:26",
+      "spell"
+    ],
+    [
+      "术式",
+      "maps/EntryMap/script/mifa_combat.lua",
+      "974:39",
+      "key=%s kind=spell source=%d target=%d cast=%d x=%.2f y=%.2f tx=%.2f ty=%.2f moving=%d expires=%d damage=%.3f radius=%.3f frequency=%.4f scale=%.5f burst=%d shot=%d shots=%d fx=%s spell=%s generation=%d parent=%d instance=%s element1=%s element2=%s recipe=%s level=%d"
+    ],
+    [
+      "术式",
+      "maps/EntryMap/script/mifa_combat.lua",
+      "1067:27",
+      "key=%s kind=spell source=%d target=%d cast=%d reason=%s"
+    ],
+    [
+      "术式",
+      "maps/EntryMap/script/mifa_combat.lua",
+      "1140:22",
+      "spell"
+    ],
+    [
+      "术式",
+      "maps/EntryMap/script/mifa_combat.lua",
+      "1426:34",
+      "spell"
+    ],
+    [
+      "术式",
+      "maps/EntryMap/script/mifa_combat.lua",
+      "1460:30",
+      "spell"
+    ],
+    [
+      "术式",
+      "maps/EntryMap/script/mifa_combat.lua",
+      "1466:30",
+      "spell"
+    ],
+    [
+      "术式",
+      "maps/EntryMap/script/mifa_combat.lua",
+      "1473:30",
+      "spell"
+    ],
+    [
+      "术式",
+      "maps/EntryMap/script/mifa_combat.lua",
+      "1478:30",
+      "spell"
+    ],
+    [
+      "术式",
+      "maps/EntryMap/script/mifa_combat_check.lua",
+      "56:38",
+      "spell"
+    ],
+    [
+      "术式",
+      "maps/EntryMap/script/mifa_combat_check.lua",
+      "82:53",
+      "spell"
+    ],
+    [
+      "术式",
+      "maps/EntryMap/script/mifa_combat_check.lua",
+      "85:46",
+      "spell"
+    ],
+    [
+      "术式",
+      "maps/EntryMap/script/mifa_combat_check.lua",
+      "86:48",
+      "spell"
+    ],
+    [
+      "术式",
+      "maps/EntryMap/script/mifa_combat_check.lua",
+      "88:46",
+      "spell"
+    ],
+    [
+      "术式",
+      "maps/EntryMap/script/mifa_combat_check.lua",
+      "89:46",
+      "spell"
+    ],
+    [
+      "术式",
+      "maps/EntryMap/script/mifa_combat_check.lua",
+      "123:44",
+      "spell"
+    ],
+    [
+      "术式",
+      "maps/EntryMap/script/mifa_common_combat_probe.lua",
+      "69:48",
+      "native spell contact"
+    ],
+    [
+      "术式",
+      "maps/EntryMap/script/mifa_common_party_combat_probe.lua",
+      "48:46",
+      "phase=%s seat=%d owner=%d bonus=%g base_loss=%.6f native_loss=%.6f hp_before=%.6f hp_after=%.6f spell=%s hit=%s target=%d"
+    ],
+    [
+      "术式",
+      "maps/EntryMap/script/mifa_crit_heal_check.lua",
+      "140:40",
+      "spell"
+    ],
+    [
+      "术式",
+      "maps/EntryMap/script/mifa_dice.lua",
+      "6:13",
+      "spell=%s cast=%d key=%s source=%d age=%d"
+    ],
+    [
+      "术式",
+      "maps/EntryMap/script/mifa_duo_roles_check.lua",
+      "36:45",
+      "stage=%s player=%d role=%s spell=%s rank=%d slots=%d damage=%.3f radius=%.3f frequency=%.4f power=%d size=%d haste=%d life=%d native=%d template=%d model=%d label=%s signature_size_pct=%d"
+    ],
+    [
+      "术式",
+      "maps/EntryMap/script/mifa_duo_roles_check.lua",
+      "149:48",
+      "player=%d spell=%s key=%s x0=%.2f y0=%.2f x=%.2f y=%.2f"
+    ],
+    [
+      "术式",
+      "maps/EntryMap/script/mifa_duo_roles_check.lua",
+      "183:57",
+      "general preview spell "
+    ],
+    [
+      "术式",
+      "maps/EntryMap/script/mifa_duo_roles_check.lua",
+      "264:46",
+      " spell=(SP_%d+)"
+    ],
+    [
+      "术式",
+      "maps/EntryMap/script/mifa_echo_heal_check.lua",
+      "61:65",
+      "echo seal spell"
+    ],
+    [
+      "术式",
+      "maps/EntryMap/script/mifa_element_check.lua",
+      "69:44",
+      "stage=%s seat=%d reward=%s spell=%s node=%d options=%s"
+    ],
+    [
+      "术式",
+      "maps/EntryMap/script/mifa_element_mechanics_check.lua",
+      "250:37",
+      "spell"
+    ],
+    [
+      "术式",
+      "maps/EntryMap/script/mifa_elements.lua",
+      "59:29",
+      "state=%d element=%s source=%d target=%d instance=%s spell=%s level=%d strength=%.6f started=%d refreshed=%d expires=%d next_tick=%d pulse=%d hit=%s reason=%s"
+    ],
+    [
+      "术式",
+      "maps/EntryMap/script/mifa_elements.lua",
+      "131:39",
+      "source=%d target=%d spell=%s hit=%s from_x=%.3f from_y=%.3f to_x=%.3f to_y=%.3f distance=%.3f limit=%.2f reason=%s body_radius=%.3f dx=%.6f dy=%.6f"
+    ],
+    [
+      "术式",
+      "maps/EntryMap/script/mifa_elements.lua",
+      "204:54",
+      "state=%d element=%s source=%d target=%d instance=%s spell=%s key=%s pulse=%d amount=%.6f source_alive=%d source_left=%d"
+    ],
+    [
+      "术式",
+      "maps/EntryMap/script/mifa_enemy_life_check.lua",
+      "47:61",
+      "spell"
+    ],
+    [
+      "术式",
+      "maps/EntryMap/script/mifa_falling.lua",
+      "8:17",
+      "spell=%s id=%d key=%s source=%d target=%d age=%d x=%.3f y=%.3f"
+    ],
+    [
+      "术式",
+      "maps/EntryMap/script/mifa_falling.lua",
+      "35:47",
+      "spell=%s source=%d group=%s count=%d landed=%d hits=%d"
+    ],
+    [
+      "术式",
+      "maps/EntryMap/script/mifa_falling.lua",
+      "83:49",
+      "spell=%s source=%d group=%s count=%d eligible=%d total_damage=%.6f damage=%.6f"
+    ],
+    [
+      "术式",
+      "maps/EntryMap/script/mifa_familiar.lua",
+      "15:13",
+      "spell=SP_010 id=%d key=%s source=%d age=%d hits=%d x=%.3f y=%.3f"
+    ],
+    [
+      "术式",
+      "maps/EntryMap/script/mifa_feedback_check.lua",
+      "70:113",
+      "three spells complete"
+    ],
+    [
+      "术式",
+      "maps/EntryMap/script/mifa_geometry_check.lua",
+      "107:43",
+      "spell"
+    ],
+    [
+      "术式",
+      "maps/EntryMap/script/mifa_geometry_check.lua",
+      "136:14",
+      "kind=spell requested=%.3f measured=%.9f limit=%.3f aim=%d probe=%d hit=%d before=%.3f after=%.3f"
+    ],
+    [
+      "术式",
+      "maps/EntryMap/script/mifa_hexbomb.lua",
+      "11:13",
+      "spell=%s cast=%d key=%s source=%d"
+    ],
+    [
+      "术式",
+      "maps/EntryMap/script/mifa_luck_store_check.lua",
+      "181:94",
+      "unchanged spell hand"
+    ],
+    [
+      "术式",
+      "maps/EntryMap/script/mifa_orbit.lua",
+      "56:17",
+      "spell=%s id=%d key=%s source=%d age=%d lap=%d angle=%.2f cx=%.2f cy=%.2f"
+    ],
+    [
+      "术式",
+      "maps/EntryMap/script/mifa_phantom.lua",
+      "11:13",
+      "spell=%s id=%d blade=%d key=%s source=%d age=%d x=%.3f y=%.3f hits=%d"
+    ],
+    [
+      "术式",
+      "maps/EntryMap/script/mifa_phantom.lua",
+      "46:39",
+      "spell=%s id=%d key=%s source=%d level=%d imprint=%d cap=%d damage=%.3f speed=%.3f radius=%.3f range=%.3f x=%.3f y=%.3f heading=%.5f"
+    ],
+    [
+      "术式",
+      "maps/EntryMap/script/mifa_placed_attack_check.lua",
+      "187:86",
+      "hero spell failed to drop a shard"
+    ],
+    [
+      "术式",
+      "maps/EntryMap/script/mifa_progression.lua",
+      "594:44",
+      "batch=%s player=%d reward=%s reason=%s kind=%s spell=%s"
+    ],
+    [
+      "术式",
+      "maps/EntryMap/script/mifa_progression.lua",
+      "617:46",
+      "batch=%s player=%d parent=%s reward=%s spell=%s"
+    ],
+    [
+      "术式",
+      "maps/EntryMap/script/mifa_progression.lua",
+      "644:54",
+      "player=%d spell=%s node=%d before=%d after=%d"
+    ],
+    [
+      "术式",
+      "maps/EntryMap/script/mifa_progression.lua",
+      "927:44",
+      "batch=%s reward=%s player=%d spell=%s node=%d element=%s reaction=%s"
+    ],
+    [
+      "术式",
+      "maps/EntryMap/script/mifa_progression.lua",
+      "1304:79",
+      " spell=%s node=%d"
+    ],
+    [
+      "术式",
+      "maps/EntryMap/script/mifa_rescue_power_check.lua",
+      "56:44",
+      "stage=%d seat=%d foe=%d key=%s spell=SP_003 stacks=%d face=%d seed=%d before=%.6f after=%.6f base=%.6f"
+    ],
+    [
+      "术式",
+      "maps/EntryMap/script/mifa_returnblade.lua",
+      "12:13",
+      "spell=%s id=%d key=%s source=%d age=%d leg=%d x=%.3f y=%.3f"
+    ],
+    [
+      "术式",
+      "maps/EntryMap/script/mifa_rockyroad.lua",
+      "12:13",
+      "spell=SP_015 id=%d key=%s source=%d age=%d hits=%d length=%.3f nodes=%d"
+    ],
+    [
+      "术式",
+      "maps/EntryMap/script/mifa_round_check.lua",
+      "117:65",
+      "real spell kill missing"
+    ],
+    [
+      "术式",
+      "maps/EntryMap/script/mifa_scepter.lua",
+      "12:17",
+      "spell=%s cast=%d key=%s source=%d"
+    ],
+    [
+      "术式",
+      "maps/EntryMap/script/mifa_scythe.lua",
+      "38:13",
+      "spell=%s cast=%d key=%s source=%d age=%d"
+    ],
+    [
+      "术式",
+      "maps/EntryMap/script/mifa_seal.lua",
+      "186:25",
+      "spell"
+    ],
+    [
+      "术式",
+      "maps/EntryMap/script/mifa_sealrelease_check.lua",
+      "32:58",
+      "spell contact"
+    ],
+    [
+      "术式",
+      "maps/EntryMap/script/mifa_slam.lua",
+      "27:13",
+      "spell=%s id=%d key=%s source=%d age=%d gap=%.3f hits=%d"
+    ],
+    [
+      "术式",
+      "maps/EntryMap/script/mifa_slot_gate_check.lua",
+      "70:37",
+      "missing legal new spell for P"
+    ],
+    [
+      "术式",
+      "maps/EntryMap/script/mifa_slot_gate_check.lua",
+      "73:30",
+      "P2 was not offered a fourth spell at "
+    ],
+    [
+      "术式",
+      "maps/EntryMap/script/mifa_slot_gate_check.lua",
+      "76:63",
+      "missing owned spell at full slots"
+    ],
+    [
+      "术式",
+      "maps/EntryMap/script/mifa_slot_gate_check.lua",
+      "118:53",
+      "premature new spell "
+    ],
+    [
+      "术式",
+      "maps/EntryMap/script/mifa_slot_gate_check.lua",
+      "158:47",
+      "level=%d seat=%d slots=%d spells=%s"
+    ],
+    [
+      "术式",
+      "maps/EntryMap/script/mifa_soak_check.lua",
+      "248:38",
+      "spell=(SP_%d+)"
+    ],
+    [
+      "术式",
+      "maps/EntryMap/script/mifa_spell_attributes_check.lua",
+      "72:40",
+      "spell=%s seat=%d %s"
+    ],
+    [
+      "术式",
+      "maps/EntryMap/script/mifa_spell_attributes_check.lua",
+      "103:33",
+      "missing new spell "
+    ],
+    [
+      "术式",
+      "maps/EntryMap/script/mifa_spell_attributes_check.lua",
+      "120:55",
+      "seat=%d spell=%s option=%s before=%.3f after=%.3f tier=%d percent=%d preview=%s"
+    ],
+    [
+      "术式",
+      "maps/EntryMap/script/mifa_spell_attributes_check.lua",
+      "152:51",
+      "seat=%d spell=%s selected=%s old=%.3f current=%.3f unchanged=%d"
+    ],
+    [
+      "术式",
+      "maps/EntryMap/script/mifa_spell_controllers.lua",
+      "21:33",
+      "spells["
+    ],
+    [
+      "术式",
+      "maps/EntryMap/script/mifa_spell_pick_check.lua",
+      "55:40",
+      "missing new spell preview"
+    ],
+    [
+      "术式",
+      "maps/EntryMap/script/mifa_spell_pick_check.lua",
+      "66:51",
+      "stage=%s seat=%d spell=%s slot=%d starting_level=%d batch=%s parent=%s reward=%s option=%s stat=%s before=%.6f after=%.6f"
+    ],
+    [
+      "术式",
+      "maps/EntryMap/script/mifa_spell_pick_check.lua",
+      "121:59",
+      "special changed acquired spell level"
+    ],
+    [
+      "术式",
+      "maps/EntryMap/script/mifa_spell_pick_check.lua",
+      "122:45",
+      "stage=%s seat=%d spell=%s stat=%s value=%.6f level=%d slots=%d"
+    ],
+    [
+      "术式",
+      "maps/EntryMap/script/mifa_swipe.lua",
+      "10:13",
+      "spell=%s id=%d key=%s source=%d age=%d cx=%.4f cy=%.4f angle=%.6f hits=%d"
+    ],
+    [
+      "术式",
+      "maps/EntryMap/script/mifa_tremor.lua",
+      "10:13",
+      "spell=%s id=%d key=%s source=%d age=%d pulses=%d hits=%d"
+    ],
+    [
+      "术式",
+      "maps/EntryMap/script/mifa_unit_pool_check.lua",
+      "164:68",
+      "spell"
+    ],
+    [
+      "术式",
+      "maps/EntryMap/script/mifa_unit_pool_check.lua",
+      "168:93",
+      "native spell did not produce a drop"
+    ],
+    [
+      "术式",
+      "maps/EntryMap/script/mifa_unit_pool_check.lua",
+      "174:46",
+      "life=%d actor=%d spell=%s drop=%s hits=1 deaths=1 total=%d stale_alias=%d"
+    ],
+    [
+      "术式",
+      "maps/EntryMap/script/mifa_vine.lua",
+      "7:13",
+      "spell=SP_022 id=%d key=%s source=%d age=%d hits=%d x=%.3f y=%.3f"
+    ],
+    [
+      "术式",
+      "maps/EntryMap/script/mifa_wings.lua",
+      "21:13",
+      "spell=%s id=%d key=%s source=%d age=%d hits=%d x=%.3f y=%.3f"
+    ]
+  ],
+  "alias_categories": {
+    "lua_debug": 28,
+    "lua_internal": 38,
+    "lua_candidate": 50
+  },
+  "positive_controls": {
+    "巡灯者": true,
+    "术式": true,
+    "调律": true,
+    "刻印": true,
+    "研习": true
+  }
+}

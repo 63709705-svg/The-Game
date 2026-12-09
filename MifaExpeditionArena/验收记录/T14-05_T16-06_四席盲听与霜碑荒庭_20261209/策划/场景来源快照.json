@@ -1,0 +1,160 @@
+{
+  "source_mapping": {
+    "ART-175": {
+      "row": 182,
+      "evidence": [
+        "ART-175",
+        "地图道具集合",
+        "Map Props / Destructibles",
+        null,
+        "四个Realm新增视觉道具，部分可破坏",
+        "1.1新增",
+        "已找到公开说明/展示线索；未取得场景工程、Prefab、模型或贴图源文件",
+        "官方更新",
+        "官方未给单个道具名和数量，不展开虚构树/岩石/建筑数量"
+      ],
+      "plan_ids": [
+        "MP_001",
+        "MP_002",
+        "MP_003",
+        "MP_004"
+      ]
+    },
+    "ART-176": {
+      "row": 183,
+      "evidence": [
+        "ART-176",
+        "布局集合",
+        "Realm Layout Variants",
+        null,
+        "四个Realm各增加新布局变体",
+        "1.1新增",
+        "已找到公开说明/展示线索；未取得场景工程、Prefab、模型或贴图源文件",
+        "官方更新",
+        "具体每张地图布局数量未公布，不能视作4个新Realm"
+      ],
+      "plan_ids": [
+        "MP_001",
+        "MP_002",
+        "MP_003",
+        "MP_004"
+      ]
+    }
+  },
+  "source_gaps": {
+    "GAP_006": [
+      "GAP_006",
+      "两条地图集合不能换算单体资源",
+      "ART-175 / ART-176",
+      "按地图施工图拆模块、可破坏物、布局；复用已有物件",
+      "待处理",
+      "处理后同步需求、映射与数据快照"
+    ],
+    "GAP_011": [
+      "GAP_011",
+      "两个策划物件无源表直接参考",
+      "OB_008 / OB_013",
+      "已补双生隙门、返照晶制作需求；设计表现与交互状态",
+      "待处理",
+      "处理后同步需求、映射与数据快照"
+    ]
+  },
+  "requirements": {
+    "MP_001": {
+      "new_name": "苔灯原野",
+      "asset_family": "AF_MP_001",
+      "source_ids": [
+        "ART-163",
+        "ART-175",
+        "ART-176",
+        "ART-177"
+      ],
+      "physical_file_count": null,
+      "deliverable": "地形模块、地表材质、摆件族、灯光/雾/背景与环境音；布局引用模块；数量按施工图再拆",
+      "reuse": "模块化场景包；布局不是新增全套资产",
+      "catalog": {
+        "environment": "道路加速"
+      }
+    },
+    "MP_002": {
+      "new_name": "霜碑荒庭",
+      "asset_family": "AF_MP_002",
+      "source_ids": [
+        "ART-164",
+        "ART-175",
+        "ART-176",
+        "ART-177"
+      ],
+      "physical_file_count": null,
+      "deliverable": "地形模块、地表材质、摆件族、灯光/雾/背景与环境音；布局引用模块；数量按施工图再拆",
+      "reuse": "模块化场景包；布局不是新增全套资产",
+      "catalog": {
+        "environment": "冰面、可踩踏减弱的霜枝、击退并按比例伤害非首领的喷泉"
+      }
+    },
+    "MP_003": {
+      "new_name": "熔脉环坑",
+      "asset_family": "AF_MP_003",
+      "source_ids": [
+        "ART-165",
+        "ART-175",
+        "ART-176",
+        "ART-177"
+      ],
+      "physical_file_count": null,
+      "deliverable": "地形模块、地表材质、摆件族、灯光/雾/背景与环境音；布局引用模块；数量按施工图再拆",
+      "reuse": "模块化场景包；布局不是新增全套资产",
+      "catalog": {
+        "environment": "熔岩连续伤害递增；旋风可被元素调律"
+      }
+    },
+    "MP_004": {
+      "new_name": "浮隙群岛",
+      "asset_family": "AF_MP_004",
+      "source_ids": [
+        "ART-166",
+        "ART-175",
+        "ART-176",
+        "ART-177"
+      ],
+      "physical_file_count": null,
+      "deliverable": "地形模块、地表材质、摆件族、灯光/雾/背景与环境音；布局引用模块；数量按施工图再拆",
+      "reuse": "模块化场景包；布局不是新增全套资产",
+      "catalog": {
+        "environment": "第四领域；新增三类专属敌人"
+      }
+    },
+    "OB_008": {
+      "new_name": "双生隙门",
+      "asset_family": "AF_OB_008",
+      "source_ids": [],
+      "physical_file_count": null,
+      "deliverable": "主体或地表模块；碰撞与交互范围；默认/可用/触发/完成/消失状态，按对象功能取用",
+      "reuse": "物件包；与事件共用唯一主体",
+      "catalog": {
+        "role": "社区报道成对传送"
+      }
+    },
+    "OB_013": {
+      "new_name": "返照晶",
+      "asset_family": "AF_OB_013",
+      "source_ids": [],
+      "physical_file_count": null,
+      "deliverable": "主体或地表模块；碰撞与交互范围；默认/可用/触发/完成/消失状态，按对象功能取用",
+      "reuse": "物件包；与事件共用唯一主体",
+      "catalog": {
+        "role": "死亡复活相关物"
+      }
+    }
+  },
+  "approved_scope": "本地四图模块、布局、可破物复用；双生隙门和返照晶五状态设计，物理文件数待交付；落实规格见同目录说明。",
+  "source_sha256": {
+    "秘法远征_策划资料包_20261028\\参考资料\\原始美术资源表.xlsx": "73f3d5130653e1dc923e648e4ab0d4a005797ae3e30460e938f86e626f42c1bb",
+    "秘法远征_策划资料包_20261028\\美术资源\\秘法远征_策划与美术制作总表.xlsx": "85f031b8ec61cf9d97076f4f6c7d412a39eec0f6fdeca04890faca51e60e7112",
+    "秘法远征_策划资料包_20261028\\数据\\world_catalog.json": "d1ce9845d36e2aabd82a05a8bc0a1f545cc31bc074b5e52c216db6aea2f46ecc",
+    "秘法远征_策划资料包_20261028\\数据\\art_requirements.json": "895e604a1f0de1967812aac73267ae3fb6d8e6e44843966f89f9c9d3adde3eef",
+    "秘法远征_策划资料包_20261028\\策划正文\\05_关卡事件与刷怪.md": "a81a94cfd15d2925c4b7b847b74434e6f01533f6591b39b99c15f4fa1ef93d2c",
+    "MifaExpeditionArena\\maps\\EntryMap\\script\\mifa_map_layout.lua": "1b3533af432e19fda7ab3aede0e1e57ba1c59d739edb386616d9b33eeb6489bc",
+    "MifaExpeditionArena\\maps\\EntryMap\\script\\mifa_frost_layout.lua": "38716d0ddf16be7f83358472a6412d1274028b01cfb2097356ba6b8ebdd006c3"
+  }
+}

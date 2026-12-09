@@ -1,0 +1,588 @@
+{
+  "等待原回执": {
+    "原房": "fc42033229564b3388f5d6eeaa2ef731",
+    "原生会话": "1796805197",
+    "每席断言": 8,
+    "首个回执扣留秒数": 36.056,
+    "双方同步记录数": 28,
+    "第二次提交后的旧回执接收端命中": false,
+    "两份物理账户": {
+      "1": {
+        "revision": 1,
+        "balance": 40,
+        "settlements": 1,
+        "match": "fc42033229564b3388f5d6eeaa2ef731.r1",
+        "checksum": "0682e64b",
+        "owner_present": true,
+        "slot_present": true
+      },
+      "2": {
+        "revision": 1,
+        "balance": 40,
+        "settlements": 1,
+        "match": "fc42033229564b3388f5d6eeaa2ef731.r1",
+        "checksum": "3878d5ae",
+        "owner_present": true,
+        "slot_present": true
+      }
+    },
+    "原始记录": {
+      "1": {
+        "文件": "等待原回执/fc42033229564b3388f5d6eeaa2ef731/lua_player01_test_account1.log",
+        "SHA256": "e363e687ec959ec0b97dd55577748cfcf794a8bb94f6fa2848b1db2445bb5598",
+        "时间线": [
+          {
+            "行": 120,
+            "round": "1",
+            "event": "TRAINING_SAVE",
+            "match": "fc42033229564b3388f5d6eeaa2ef731.r1",
+            "player": "2",
+            "attempt": "1",
+            "status": "failed",
+            "code": "timeout"
+          },
+          {
+            "行": 123,
+            "round": "1",
+            "event": "LATEACK_OWNER",
+            "stage": "timeout",
+            "seat": "1",
+            "match": "fc42033229564b3388f5d6eeaa2ef731.r1",
+            "status": "saved",
+            "attempt": "1",
+            "retry_visible": "0",
+            "return_visible": "0",
+            "balance": "40",
+            "revision": "1"
+          },
+          {
+            "行": 126,
+            "round": "1",
+            "event": "LATEACK_PRESENCE_ALIVE",
+            "match": "fc42033229564b3388f5d6eeaa2ef731.r1",
+            "wait_ticks": "320",
+            "roster": "2",
+            "return_ready": "0"
+          },
+          {
+            "行": 130,
+            "round": "1",
+            "event": "TRAINING_SAVE",
+            "match": "fc42033229564b3388f5d6eeaa2ef731.r1",
+            "player": "2",
+            "attempt": "1",
+            "status": "saved",
+            "code": "submitted",
+            "late": "1",
+            "message_id": "ack.p2.a1.saved",
+            "parent_message_id": "credit.p2",
+            "match_id": "fc42033229564b3388f5d6eeaa2ef731.r1"
+          },
+          {
+            "行": 132,
+            "round": "1",
+            "event": "LATEACK_OWNER",
+            "stage": "saved",
+            "seat": "1",
+            "match": "fc42033229564b3388f5d6eeaa2ef731.r1",
+            "status": "saved",
+            "attempt": "1",
+            "retry_visible": "0",
+            "return_visible": "1",
+            "balance": "40",
+            "revision": "1"
+          },
+          {
+            "行": 135,
+            "round": "1",
+            "event": "ROUND_NATIVE_PROBE",
+            "source": "1",
+            "action": "return",
+            "path": "GameHUD.Button_00_10"
+          },
+          {
+            "行": 148,
+            "round": "1",
+            "event": "ROUND_INPUT_SYNC",
+            "source": "1",
+            "action": "return",
+            "origin": "ui",
+            "accepted": "1",
+            "reason": "ok",
+            "attempt": "1"
+          },
+          {
+            "行": 154,
+            "round": "2",
+            "event": "LATEACK_OWNER",
+            "stage": "camp",
+            "seat": "1",
+            "match": "fc42033229564b3388f5d6eeaa2ef731.r1",
+            "status": "none",
+            "attempt": "0",
+            "retry_visible": "0",
+            "return_visible": "0",
+            "balance": "40",
+            "revision": "1"
+          },
+          {
+            "行": 158,
+            "round": "2",
+            "event": "LATEACK_END",
+            "cases": "8",
+            "failures": "0",
+            "owners": "2"
+          }
+        ]
+      },
+      "2": {
+        "文件": "等待原回执/fc42033229564b3388f5d6eeaa2ef731/lua_player02_test_account2.log",
+        "SHA256": "cdb9c14f2cb15bd0a5ee6a0d3f2a67127c91bd0c7ea1a5ac34f4d1141daff581",
+        "时间线": [
+          {
+            "行": 111,
+            "round": "1",
+            "event": "LATEACK_HELD",
+            "source": "2",
+            "match": "fc42033229564b3388f5d6eeaa2ef731.r1",
+            "attempt": "1",
+            "status": "submitted",
+            "counter_ns": "63810313144400"
+          },
+          {
+            "行": 115,
+            "round": "1",
+            "event": "TRAINING_SAVE",
+            "match": "fc42033229564b3388f5d6eeaa2ef731.r1",
+            "player": "2",
+            "attempt": "1",
+            "status": "failed",
+            "code": "timeout"
+          },
+          {
+            "行": 119,
+            "round": "1",
+            "event": "LATEACK_OWNER",
+            "stage": "timeout",
+            "seat": "2",
+            "match": "fc42033229564b3388f5d6eeaa2ef731.r1",
+            "status": "failed",
+            "attempt": "1",
+            "retry_visible": "1",
+            "return_visible": "0",
+            "balance": "40",
+            "revision": "1"
+          },
+          {
+            "行": 130,
+            "round": "1",
+            "event": "LATEACK_PRESENCE_ALIVE",
+            "match": "fc42033229564b3388f5d6eeaa2ef731.r1",
+            "wait_ticks": "320",
+            "roster": "2",
+            "return_ready": "0"
+          },
+          {
+            "行": 131,
+            "round": "1",
+            "event": "LATEACK_RELEASED",
+            "source": "2",
+            "match": "fc42033229564b3388f5d6eeaa2ef731.r1",
+            "attempt": "1",
+            "status": "submitted",
+            "counter_ns": "63846369331000"
+          },
+          {
+            "行": 136,
+            "round": "1",
+            "event": "TRAINING_SAVE",
+            "match": "fc42033229564b3388f5d6eeaa2ef731.r1",
+            "player": "2",
+            "attempt": "1",
+            "status": "saved",
+            "code": "submitted",
+            "late": "1",
+            "message_id": "ack.p2.a1.saved",
+            "parent_message_id": "credit.p2",
+            "match_id": "fc42033229564b3388f5d6eeaa2ef731.r1"
+          },
+          {
+            "行": 139,
+            "round": "1",
+            "event": "LATEACK_OWNER",
+            "stage": "saved",
+            "seat": "2",
+            "match": "fc42033229564b3388f5d6eeaa2ef731.r1",
+            "status": "saved",
+            "attempt": "1",
+            "retry_visible": "0",
+            "return_visible": "0",
+            "balance": "40",
+            "revision": "1"
+          },
+          {
+            "行": 152,
+            "round": "1",
+            "event": "ROUND_INPUT_SYNC",
+            "source": "1",
+            "action": "return",
+            "origin": "ui",
+            "accepted": "1",
+            "reason": "ok",
+            "attempt": "1"
+          },
+          {
+            "行": 158,
+            "round": "2",
+            "event": "LATEACK_OWNER",
+            "stage": "camp",
+            "seat": "2",
+            "match": "fc42033229564b3388f5d6eeaa2ef731.r1",
+            "status": "none",
+            "attempt": "0",
+            "retry_visible": "0",
+            "return_visible": "0",
+            "balance": "40",
+            "revision": "1"
+          },
+          {
+            "行": 162,
+            "round": "2",
+            "event": "LATEACK_END",
+            "cases": "8",
+            "failures": "0",
+            "owners": "2"
+          }
+        ]
+      }
+    }
+  },
+  "点击重试": {
+    "原房": "4caa3ba320b142aa95e644422b83c260",
+    "原生会话": "1796805292",
+    "每席断言": 11,
+    "首个回执扣留秒数": 36.165,
+    "双方同步记录数": 36,
+    "第二次提交后的旧回执接收端命中": true,
+    "两份物理账户": {
+      "1": {
+        "revision": 1,
+        "balance": 40,
+        "settlements": 1,
+        "match": "4caa3ba320b142aa95e644422b83c260.r1",
+        "checksum": "d51bf99d",
+        "owner_present": true,
+        "slot_present": true
+      },
+      "2": {
+        "revision": 1,
+        "balance": 40,
+        "settlements": 1,
+        "match": "4caa3ba320b142aa95e644422b83c260.r1",
+        "checksum": "6b92c1bc",
+        "owner_present": true,
+        "slot_present": true
+      }
+    },
+    "原始记录": {
+      "1": {
+        "文件": "点击重试/4caa3ba320b142aa95e644422b83c260/lua_player01_test_account1.log",
+        "SHA256": "a236d8dff75d18b30134fbb7c5f3d613191b52d0238f98ea85874f2b64b400cd",
+        "时间线": [
+          {
+            "行": 120,
+            "round": "1",
+            "event": "TRAINING_SAVE",
+            "match": "4caa3ba320b142aa95e644422b83c260.r1",
+            "player": "2",
+            "attempt": "1",
+            "status": "failed",
+            "code": "timeout"
+          },
+          {
+            "行": 123,
+            "round": "1",
+            "event": "LATEACK_OWNER",
+            "stage": "timeout",
+            "seat": "1",
+            "match": "4caa3ba320b142aa95e644422b83c260.r1",
+            "status": "saved",
+            "attempt": "1",
+            "retry_visible": "0",
+            "return_visible": "0",
+            "balance": "40",
+            "revision": "1"
+          },
+          {
+            "行": 126,
+            "round": "1",
+            "event": "LATEACK_PRESENCE_ALIVE",
+            "match": "4caa3ba320b142aa95e644422b83c260.r1",
+            "wait_ticks": "320",
+            "roster": "2",
+            "return_ready": "0"
+          },
+          {
+            "行": 129,
+            "round": "1",
+            "event": "ROUND_INPUT_SYNC",
+            "source": "2",
+            "action": "retry",
+            "origin": "ui",
+            "accepted": "1",
+            "reason": "ok",
+            "attempt": "1"
+          },
+          {
+            "行": 134,
+            "round": "1",
+            "event": "TRAINING_STALE_ACK",
+            "match": "4caa3ba320b142aa95e644422b83c260.r1",
+            "player": "2",
+            "received": "1",
+            "current": "2",
+            "status": "saving"
+          },
+          {
+            "行": 141,
+            "round": "1",
+            "event": "TRAINING_SAVE",
+            "match": "4caa3ba320b142aa95e644422b83c260.r1",
+            "player": "2",
+            "attempt": "2",
+            "status": "saved",
+            "code": "already_present",
+            "message_id": "ack.p2.a2.saved",
+            "parent_message_id": "save.p2.a2",
+            "match_id": "4caa3ba320b142aa95e644422b83c260.r1",
+            "stored_credit_id": "credit.p2"
+          },
+          {
+            "行": 144,
+            "round": "1",
+            "event": "LATEACK_OWNER",
+            "stage": "saved",
+            "seat": "1",
+            "match": "4caa3ba320b142aa95e644422b83c260.r1",
+            "status": "saved",
+            "attempt": "1",
+            "retry_visible": "0",
+            "return_visible": "1",
+            "balance": "40",
+            "revision": "1"
+          },
+          {
+            "行": 147,
+            "round": "1",
+            "event": "ROUND_NATIVE_PROBE",
+            "source": "1",
+            "action": "return",
+            "path": "GameHUD.Button_00_10"
+          },
+          {
+            "行": 160,
+            "round": "1",
+            "event": "ROUND_INPUT_SYNC",
+            "source": "1",
+            "action": "return",
+            "origin": "ui",
+            "accepted": "1",
+            "reason": "ok",
+            "attempt": "1"
+          },
+          {
+            "行": 166,
+            "round": "2",
+            "event": "LATEACK_OWNER",
+            "stage": "camp",
+            "seat": "1",
+            "match": "4caa3ba320b142aa95e644422b83c260.r1",
+            "status": "none",
+            "attempt": "0",
+            "retry_visible": "0",
+            "return_visible": "0",
+            "balance": "40",
+            "revision": "1"
+          },
+          {
+            "行": 170,
+            "round": "2",
+            "event": "LATEACK_END",
+            "cases": "11",
+            "failures": "0",
+            "owners": "2"
+          }
+        ]
+      },
+      "2": {
+        "文件": "点击重试/4caa3ba320b142aa95e644422b83c260/lua_player02_test_account2.log",
+        "SHA256": "bfca9783a55c454cbaf43e5bff2f2ce3407b2a44d11c8733f4512a938c37d8d7",
+        "时间线": [
+          {
+            "行": 111,
+            "round": "1",
+            "event": "LATEACK_HELD",
+            "source": "2",
+            "match": "4caa3ba320b142aa95e644422b83c260.r1",
+            "attempt": "1",
+            "status": "submitted",
+            "counter_ns": "63904712069600"
+          },
+          {
+            "行": 115,
+            "round": "1",
+            "event": "TRAINING_SAVE",
+            "match": "4caa3ba320b142aa95e644422b83c260.r1",
+            "player": "2",
+            "attempt": "1",
+            "status": "failed",
+            "code": "timeout"
+          },
+          {
+            "行": 119,
+            "round": "1",
+            "event": "LATEACK_OWNER",
+            "stage": "timeout",
+            "seat": "2",
+            "match": "4caa3ba320b142aa95e644422b83c260.r1",
+            "status": "failed",
+            "attempt": "1",
+            "retry_visible": "1",
+            "return_visible": "0",
+            "balance": "40",
+            "revision": "1"
+          },
+          {
+            "行": 130,
+            "round": "1",
+            "event": "LATEACK_PRESENCE_ALIVE",
+            "match": "4caa3ba320b142aa95e644422b83c260.r1",
+            "wait_ticks": "320",
+            "roster": "2",
+            "return_ready": "0"
+          },
+          {
+            "行": 131,
+            "round": "1",
+            "event": "ROUND_NATIVE_PROBE",
+            "source": "2",
+            "action": "retry",
+            "path": "GameHUD.Button_00_8"
+          },
+          {
+            "行": 136,
+            "round": "1",
+            "event": "ROUND_INPUT_SYNC",
+            "source": "2",
+            "action": "retry",
+            "origin": "ui",
+            "accepted": "1",
+            "reason": "ok",
+            "attempt": "1"
+          },
+          {
+            "行": 139,
+            "round": "1",
+            "event": "LATEACK_HELD",
+            "source": "2",
+            "match": "4caa3ba320b142aa95e644422b83c260.r1",
+            "attempt": "2",
+            "status": "already_present",
+            "counter_ns": "63940876682800"
+          },
+          {
+            "行": 142,
+            "round": "1",
+            "event": "LATEACK_RELEASED",
+            "source": "2",
+            "match": "4caa3ba320b142aa95e644422b83c260.r1",
+            "attempt": "1",
+            "status": "submitted",
+            "counter_ns": "63940876944200"
+          },
+          {
+            "行": 145,
+            "round": "1",
+            "event": "TRAINING_STALE_ACK",
+            "match": "4caa3ba320b142aa95e644422b83c260.r1",
+            "player": "2",
+            "received": "1",
+            "current": "2",
+            "status": "saving"
+          },
+          {
+            "行": 149,
+            "round": "1",
+            "event": "LATEACK_RELEASED",
+            "source": "2",
+            "match": "4caa3ba320b142aa95e644422b83c260.r1",
+            "attempt": "2",
+            "status": "already_present",
+            "counter_ns": "63941674249600"
+          },
+          {
+            "行": 154,
+            "round": "1",
+            "event": "TRAINING_SAVE",
+            "match": "4caa3ba320b142aa95e644422b83c260.r1",
+            "player": "2",
+            "attempt": "2",
+            "status": "saved",
+            "code": "already_present",
+            "message_id": "ack.p2.a2.saved",
+            "parent_message_id": "save.p2.a2",
+            "match_id": "4caa3ba320b142aa95e644422b83c260.r1",
+            "stored_credit_id": "credit.p2"
+          },
+          {
+            "行": 158,
+            "round": "1",
+            "event": "LATEACK_OWNER",
+            "stage": "saved",
+            "seat": "2",
+            "match": "4caa3ba320b142aa95e644422b83c260.r1",
+            "status": "saved",
+            "attempt": "2",
+            "retry_visible": "0",
+            "return_visible": "0",
+            "balance": "40",
+            "revision": "1"
+          },
+          {
+            "行": 171,
+            "round": "1",
+            "event": "ROUND_INPUT_SYNC",
+            "source": "1",
+            "action": "return",
+            "origin": "ui",
+            "accepted": "1",
+            "reason": "ok",
+            "attempt": "1"
+          },
+          {
+            "行": 177,
+            "round": "2",
+            "event": "LATEACK_OWNER",
+            "stage": "camp",
+            "seat": "2",
+            "match": "4caa3ba320b142aa95e644422b83c260.r1",
+            "status": "none",
+            "attempt": "0",
+            "retry_visible": "0",
+            "return_visible": "0",
+            "balance": "40",
+            "revision": "1"
+          },
+          {
+            "行": 181,
+            "round": "2",
+            "event": "LATEACK_END",
+            "cases": "11",
+            "failures": "0",
+            "owners": "2"
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,1033 @@
+{
+  "run": "8194b4a3e1fc4a088b3d079ef134d9ff",
+  "identity": {
+    "run": "8194b4a3e1fc4a088b3d079ef134d9ff",
+    "pid": 330812,
+    "image": "Game_x64h.exe",
+    "creation_filetime": 134403990390696847,
+    "source": "single supervised client, limited-query handle and Windows memory counters"
+  },
+  "cleanup": {
+    "run": "8194b4a3e1fc4a088b3d079ef134d9ff",
+    "pid": 330812,
+    "remaining": 0,
+    "verified_after_supervisor_cleanup": true,
+    "qpc_s": 1958034.3413501
+  },
+  "grid_calls_per_arm": 38400,
+  "physical_move_blocks": [
+    {
+      "block": 3,
+      "moving_actors": 12
+    },
+    {
+      "block": 8,
+      "moving_actors": 12
+    },
+    {
+      "block": 10,
+      "moving_actors": 12
+    },
+    {
+      "block": 13,
+      "moving_actors": 12
+    }
+  ],
+  "point_native_calls_per_active_arm": 76800,
+  "fixture_ids": "10000002,10000003,10000004,10000005,10000006,10000007,10000008,10000009,10000010,10000011,10000012,10000013",
+  "blocks": [
+    {
+      "block": 1,
+      "group": 1,
+      "arm": "idle",
+      "native_points": 0,
+      "queries": 0,
+      "orders": 0,
+      "reachable": 0,
+      "unreachable": 0,
+      "max_travel_cm": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "moving_actors": 0,
+      "work_seconds": 42.01509790006094,
+      "active_work_seconds": 39.999210600042716,
+      "stable_before": {
+        "samples": 3,
+        "start_qpc_s": 1957116.5366427,
+        "end_qpc_s": 1957123.0496221,
+        "private_MiB": 1957.53125,
+        "working_set_MiB": 1709.01953125
+      },
+      "stable_after": {
+        "samples": 3,
+        "start_qpc_s": 1957166.0703512,
+        "end_qpc_s": 1957172.6489261,
+        "private_MiB": 1922.63671875,
+        "working_set_MiB": 1714.3046875
+      },
+      "lua_KiB": {
+        "before": 7774.401,
+        "after": 7764.743
+      },
+      "delta": {
+        "private_MiB": -34.89453125,
+        "working_set_MiB": 5.28515625,
+        "lua_KiB": -9.657999999999447
+      }
+    },
+    {
+      "block": 2,
+      "group": 1,
+      "arm": "point",
+      "native_points": 19200,
+      "queries": 0,
+      "orders": 0,
+      "reachable": 0,
+      "unreachable": 0,
+      "max_travel_cm": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "moving_actors": 0,
+      "work_seconds": 42.08287149993703,
+      "active_work_seconds": 39.999424799811095,
+      "stable_before": {
+        "samples": 3,
+        "start_qpc_s": 1957173.6357299,
+        "end_qpc_s": 1957180.1648267,
+        "private_MiB": 1923.1171875,
+        "working_set_MiB": 1714.6875
+      },
+      "stable_after": {
+        "samples": 3,
+        "start_qpc_s": 1957223.235197,
+        "end_qpc_s": 1957229.7637767,
+        "private_MiB": 1925.078125,
+        "working_set_MiB": 1716.6796875
+      },
+      "lua_KiB": {
+        "before": 7764.53,
+        "after": 7764.364
+      },
+      "delta": {
+        "private_MiB": 1.9609375,
+        "working_set_MiB": 1.9921875,
+        "lua_KiB": -0.16600000000016735
+      }
+    },
+    {
+      "block": 3,
+      "group": 1,
+      "arm": "move",
+      "native_points": 19200,
+      "queries": 9600,
+      "orders": 9600,
+      "reachable": 9586,
+      "unreachable": 14,
+      "max_travel_cm": [
+        264.0,
+        264.0,
+        276.0,
+        264.0,
+        264.0,
+        264.0,
+        264.0,
+        274.994,
+        264.0,
+        264.0,
+        264.0,
+        264.0
+      ],
+      "moving_actors": 12,
+      "work_seconds": 42.03213909990154,
+      "active_work_seconds": 39.999727400019765,
+      "stable_before": {
+        "samples": 4,
+        "start_qpc_s": 1957230.7683274,
+        "end_qpc_s": 1957237.3308371,
+        "private_MiB": 1899.25,
+        "working_set_MiB": 1690.91015625
+      },
+      "stable_after": {
+        "samples": 3,
+        "start_qpc_s": 1957280.3673294,
+        "end_qpc_s": 1957286.9305174,
+        "private_MiB": 1899.6953125,
+        "working_set_MiB": 1691.16015625
+      },
+      "lua_KiB": {
+        "before": 7764.364,
+        "after": 7784.188
+      },
+      "delta": {
+        "private_MiB": 0.4453125,
+        "working_set_MiB": 0.25,
+        "lua_KiB": 19.824000000000524
+      }
+    },
+    {
+      "block": 4,
+      "group": 1,
+      "arm": "path",
+      "native_points": 19200,
+      "queries": 9600,
+      "orders": 0,
+      "reachable": 9538,
+      "unreachable": 62,
+      "max_travel_cm": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "moving_actors": 0,
+      "work_seconds": 42.06599619984627,
+      "active_work_seconds": 39.99876350001432,
+      "stable_before": {
+        "samples": 3,
+        "start_qpc_s": 1957287.9350259,
+        "end_qpc_s": 1957294.4633725,
+        "private_MiB": 1899.6953125,
+        "working_set_MiB": 1691.17578125
+      },
+      "stable_after": {
+        "samples": 3,
+        "start_qpc_s": 1957337.5323491,
+        "end_qpc_s": 1957344.0623772,
+        "private_MiB": 1901.015625,
+        "working_set_MiB": 1691.20703125
+      },
+      "lua_KiB": {
+        "before": 7764.364,
+        "after": 7764.501
+      },
+      "delta": {
+        "private_MiB": 1.3203125,
+        "working_set_MiB": 0.03125,
+        "lua_KiB": 0.13700000000062573
+      }
+    },
+    {
+      "block": 5,
+      "group": 2,
+      "arm": "point",
+      "native_points": 19200,
+      "queries": 0,
+      "orders": 0,
+      "reachable": 0,
+      "unreachable": 0,
+      "max_travel_cm": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "moving_actors": 0,
+      "work_seconds": 42.03212080011144,
+      "active_work_seconds": 39.999331899918616,
+      "stable_before": {
+        "samples": 3,
+        "start_qpc_s": 1957345.08247,
+        "end_qpc_s": 1957351.6285427,
+        "private_MiB": 1901.015625,
+        "working_set_MiB": 1691.2109375
+      },
+      "stable_after": {
+        "samples": 4,
+        "start_qpc_s": 1957394.6819892,
+        "end_qpc_s": 1957401.2276772,
+        "private_MiB": 1901.33984375,
+        "working_set_MiB": 1691.58984375
+      },
+      "lua_KiB": {
+        "before": 7764.429,
+        "after": 7764.263
+      },
+      "delta": {
+        "private_MiB": 0.32421875,
+        "working_set_MiB": 0.37890625,
+        "lua_KiB": -0.16600000000016735
+      }
+    },
+    {
+      "block": 6,
+      "group": 2,
+      "arm": "path",
+      "native_points": 19200,
+      "queries": 9600,
+      "orders": 0,
+      "reachable": 9538,
+      "unreachable": 62,
+      "max_travel_cm": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "moving_actors": 0,
+      "work_seconds": 42.01567539991811,
+      "active_work_seconds": 40.017073299968615,
+      "stable_before": {
+        "samples": 3,
+        "start_qpc_s": 1957402.2494622,
+        "end_qpc_s": 1957408.7608471,
+        "private_MiB": 1901.33984375,
+        "working_set_MiB": 1691.625
+      },
+      "stable_after": {
+        "samples": 3,
+        "start_qpc_s": 1957451.7640098,
+        "end_qpc_s": 1957458.2776742,
+        "private_MiB": 1901.6875,
+        "working_set_MiB": 1691.91796875
+      },
+      "lua_KiB": {
+        "before": 7764.172,
+        "after": 7761.827
+      },
+      "delta": {
+        "private_MiB": 0.34765625,
+        "working_set_MiB": 0.29296875,
+        "lua_KiB": -2.344999999999345
+      }
+    },
+    {
+      "block": 7,
+      "group": 2,
+      "arm": "idle",
+      "native_points": 0,
+      "queries": 0,
+      "orders": 0,
+      "reachable": 0,
+      "unreachable": 0,
+      "max_travel_cm": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "moving_actors": 0,
+      "work_seconds": 42.000021500047296,
+      "active_work_seconds": 39.999432999873534,
+      "stable_before": {
+        "samples": 3,
+        "start_qpc_s": 1957459.2648254,
+        "end_qpc_s": 1957465.8434306,
+        "private_MiB": 1901.69140625,
+        "working_set_MiB": 1691.93359375
+      },
+      "stable_after": {
+        "samples": 3,
+        "start_qpc_s": 1957508.8305406,
+        "end_qpc_s": 1957515.3593076,
+        "private_MiB": 1901.83203125,
+        "working_set_MiB": 1692.0390625
+      },
+      "lua_KiB": {
+        "before": 7764.758,
+        "after": 7764.35
+      },
+      "delta": {
+        "private_MiB": 0.140625,
+        "working_set_MiB": 0.10546875,
+        "lua_KiB": -0.407999999999447
+      }
+    },
+    {
+      "block": 8,
+      "group": 2,
+      "arm": "move",
+      "native_points": 19200,
+      "queries": 9600,
+      "orders": 9600,
+      "reachable": 9586,
+      "unreachable": 14,
+      "max_travel_cm": [
+        264.0,
+        264.0,
+        276.0,
+        264.0,
+        264.0,
+        264.0,
+        264.0,
+        274.994,
+        264.0,
+        264.0,
+        264.0,
+        264.0
+      ],
+      "moving_actors": 12,
+      "work_seconds": 42.032385600032285,
+      "active_work_seconds": 39.99970209994353,
+      "stable_before": {
+        "samples": 4,
+        "start_qpc_s": 1957516.3799361,
+        "end_qpc_s": 1957522.9256611,
+        "private_MiB": 1901.83984375,
+        "working_set_MiB": 1692.046875
+      },
+      "stable_after": {
+        "samples": 4,
+        "start_qpc_s": 1957565.980979,
+        "end_qpc_s": 1957572.5255708,
+        "private_MiB": 1902.01171875,
+        "working_set_MiB": 1692.26953125
+      },
+      "lua_KiB": {
+        "before": 7764.516,
+        "after": 7784.188
+      },
+      "delta": {
+        "private_MiB": 0.171875,
+        "working_set_MiB": 0.22265625,
+        "lua_KiB": 19.67200000000048
+      }
+    },
+    {
+      "block": 9,
+      "group": 3,
+      "arm": "path",
+      "native_points": 19200,
+      "queries": 9600,
+      "orders": 0,
+      "reachable": 9538,
+      "unreachable": 62,
+      "max_travel_cm": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "moving_actors": 0,
+      "work_seconds": 42.06453889980912,
+      "active_work_seconds": 39.998576499987394,
+      "stable_before": {
+        "samples": 3,
+        "start_qpc_s": 1957573.5453597,
+        "end_qpc_s": 1957580.061868,
+        "private_MiB": 1902.09765625,
+        "working_set_MiB": 1692.3359375
+      },
+      "stable_after": {
+        "samples": 3,
+        "start_qpc_s": 1957623.1473223,
+        "end_qpc_s": 1957629.6594264,
+        "private_MiB": 1902.26953125,
+        "working_set_MiB": 1692.48046875
+      },
+      "lua_KiB": {
+        "before": 7764.122,
+        "after": 7764.259
+      },
+      "delta": {
+        "private_MiB": 0.171875,
+        "working_set_MiB": 0.14453125,
+        "lua_KiB": 0.13699999999971624
+      }
+    },
+    {
+      "block": 10,
+      "group": 3,
+      "arm": "move",
+      "native_points": 19200,
+      "queries": 9600,
+      "orders": 9600,
+      "reachable": 9586,
+      "unreachable": 14,
+      "max_travel_cm": [
+        264.0,
+        264.0,
+        276.0,
+        264.0,
+        264.0,
+        264.0,
+        264.0,
+        274.994,
+        264.0,
+        264.0,
+        264.0,
+        264.0
+      ],
+      "moving_actors": 12,
+      "work_seconds": 42.0151315999683,
+      "active_work_seconds": 40.01482930011116,
+      "stable_before": {
+        "samples": 3,
+        "start_qpc_s": 1957630.6808183,
+        "end_qpc_s": 1957637.2262416,
+        "private_MiB": 1902.26953125,
+        "working_set_MiB": 1692.48046875
+      },
+      "stable_after": {
+        "samples": 3,
+        "start_qpc_s": 1957680.2449836,
+        "end_qpc_s": 1957686.7741054,
+        "private_MiB": 1902.8671875,
+        "working_set_MiB": 1693.0703125
+      },
+      "lua_KiB": {
+        "before": 7764.277,
+        "after": 7785.021
+      },
+      "delta": {
+        "private_MiB": 0.59765625,
+        "working_set_MiB": 0.58984375,
+        "lua_KiB": 20.743999999999687
+      }
+    },
+    {
+      "block": 11,
+      "group": 3,
+      "arm": "point",
+      "native_points": 19200,
+      "queries": 0,
+      "orders": 0,
+      "reachable": 0,
+      "unreachable": 0,
+      "max_travel_cm": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "moving_actors": 0,
+      "work_seconds": 42.066075700102374,
+      "active_work_seconds": 39.998298700200394,
+      "stable_before": {
+        "samples": 4,
+        "start_qpc_s": 1957687.7618489,
+        "end_qpc_s": 1957694.2737166,
+        "private_MiB": 1902.8671875,
+        "working_set_MiB": 1693.0703125
+      },
+      "stable_after": {
+        "samples": 4,
+        "start_qpc_s": 1957737.3265006,
+        "end_qpc_s": 1957743.8386948,
+        "private_MiB": 1902.921875,
+        "working_set_MiB": 1693.15625
+      },
+      "lua_KiB": {
+        "before": 7761.72,
+        "after": 7762.099
+      },
+      "delta": {
+        "private_MiB": 0.0546875,
+        "working_set_MiB": 0.0859375,
+        "lua_KiB": 0.3789999999999054
+      }
+    },
+    {
+      "block": 12,
+      "group": 3,
+      "arm": "idle",
+      "native_points": 0,
+      "queries": 0,
+      "orders": 0,
+      "reachable": 0,
+      "unreachable": 0,
+      "max_travel_cm": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "moving_actors": 0,
+      "work_seconds": 42.08254800015129,
+      "active_work_seconds": 39.999041700037196,
+      "stable_before": {
+        "samples": 3,
+        "start_qpc_s": 1957744.8424213,
+        "end_qpc_s": 1957751.355174,
+        "private_MiB": 1902.921875,
+        "working_set_MiB": 1693.15625
+      },
+      "stable_after": {
+        "samples": 3,
+        "start_qpc_s": 1957794.4423139,
+        "end_qpc_s": 1957800.9542156,
+        "private_MiB": 1902.8671875,
+        "working_set_MiB": 1693.12890625
+      },
+      "lua_KiB": {
+        "before": 7764.187,
+        "after": 7764.021
+      },
+      "delta": {
+        "private_MiB": -0.0546875,
+        "working_set_MiB": -0.02734375,
+        "lua_KiB": -0.16600000000016735
+      }
+    },
+    {
+      "block": 13,
+      "group": 4,
+      "arm": "move",
+      "native_points": 19200,
+      "queries": 9600,
+      "orders": 9600,
+      "reachable": 9586,
+      "unreachable": 14,
+      "max_travel_cm": [
+        264.0,
+        264.0,
+        276.0,
+        264.0,
+        264.0,
+        264.0,
+        264.0,
+        274.994,
+        264.0,
+        264.0,
+        264.0,
+        264.0
+      ],
+      "moving_actors": 12,
+      "work_seconds": 42.016004600096494,
+      "active_work_seconds": 40.01538290013559,
+      "stable_before": {
+        "samples": 3,
+        "start_qpc_s": 1957801.9754463,
+        "end_qpc_s": 1957808.5210371,
+        "private_MiB": 1902.8671875,
+        "working_set_MiB": 1693.12890625
+      },
+      "stable_after": {
+        "samples": 4,
+        "start_qpc_s": 1957851.5423223,
+        "end_qpc_s": 1957858.0696468,
+        "private_MiB": 1903.0390625,
+        "working_set_MiB": 1693.33203125
+      },
+      "lua_KiB": {
+        "before": 7764.53,
+        "after": 7783.961
+      },
+      "delta": {
+        "private_MiB": 0.171875,
+        "working_set_MiB": 0.203125,
+        "lua_KiB": 19.431000000000495
+      }
+    },
+    {
+      "block": 14,
+      "group": 4,
+      "arm": "idle",
+      "native_points": 0,
+      "queries": 0,
+      "orders": 0,
+      "reachable": 0,
+      "unreachable": 0,
+      "max_travel_cm": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "moving_actors": 0,
+      "work_seconds": 42.0324095999822,
+      "active_work_seconds": 39.99961989978328,
+      "stable_before": {
+        "samples": 4,
+        "start_qpc_s": 1957859.074236,
+        "end_qpc_s": 1957865.6365831,
+        "private_MiB": 1903.0390625,
+        "working_set_MiB": 1693.33203125
+      },
+      "stable_after": {
+        "samples": 3,
+        "start_qpc_s": 1957908.6729051,
+        "end_qpc_s": 1957915.235711,
+        "private_MiB": 1903.43359375,
+        "working_set_MiB": 1693.7265625
+      },
+      "lua_KiB": {
+        "before": 7764.277,
+        "after": 7764.414
+      },
+      "delta": {
+        "private_MiB": 0.39453125,
+        "working_set_MiB": 0.39453125,
+        "lua_KiB": 0.13699999999971624
+      }
+    },
+    {
+      "block": 15,
+      "group": 4,
+      "arm": "path",
+      "native_points": 19200,
+      "queries": 9600,
+      "orders": 0,
+      "reachable": 9538,
+      "unreachable": 62,
+      "max_travel_cm": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "moving_actors": 0,
+      "work_seconds": 42.065811599837616,
+      "active_work_seconds": 39.9991417999845,
+      "stable_before": {
+        "samples": 3,
+        "start_qpc_s": 1957916.2391233,
+        "end_qpc_s": 1957922.7688451,
+        "private_MiB": 1903.43359375,
+        "working_set_MiB": 1693.734375
+      },
+      "stable_after": {
+        "samples": 3,
+        "start_qpc_s": 1957965.8386456,
+        "end_qpc_s": 1957972.3673805,
+        "private_MiB": 1903.69140625,
+        "working_set_MiB": 1693.95703125
+      },
+      "lua_KiB": {
+        "before": 7764.53,
+        "after": 7764.364
+      },
+      "delta": {
+        "private_MiB": 0.2578125,
+        "working_set_MiB": 0.22265625,
+        "lua_KiB": -0.16600000000016735
+      }
+    },
+    {
+      "block": 16,
+      "group": 4,
+      "arm": "point",
+      "native_points": 19200,
+      "queries": 0,
+      "orders": 0,
+      "reachable": 0,
+      "unreachable": 0,
+      "max_travel_cm": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "moving_actors": 0,
+      "work_seconds": 42.00020190002397,
+      "active_work_seconds": 39.99903180007823,
+      "stable_before": {
+        "samples": 4,
+        "start_qpc_s": 1957973.371616,
+        "end_qpc_s": 1957979.9346996,
+        "private_MiB": 1903.69140625,
+        "working_set_MiB": 1693.95703125
+      },
+      "stable_after": {
+        "samples": 4,
+        "start_qpc_s": 1958022.9378156,
+        "end_qpc_s": 1958029.4669909,
+        "private_MiB": 1903.69140625,
+        "working_set_MiB": 1694.01953125
+      },
+      "lua_KiB": {
+        "before": 7764.545,
+        "after": 7764.53
+      },
+      "delta": {
+        "private_MiB": 0.0,
+        "working_set_MiB": 0.0625,
+        "lua_KiB": -0.015000000000327418
+      }
+    }
+  ],
+  "duration_seconds_by_arm": {
+    "idle": {
+      "values": [
+        42.01509790006094,
+        42.000021500047296,
+        42.08254800015129,
+        42.0324095999822
+      ],
+      "median": 42.02375375002157,
+      "minimum": 42.000021500047296,
+      "maximum": 42.08254800015129
+    },
+    "point": {
+      "values": [
+        42.08287149993703,
+        42.03212080011144,
+        42.066075700102374,
+        42.00020190002397
+      ],
+      "median": 42.04909825010691,
+      "minimum": 42.00020190002397,
+      "maximum": 42.08287149993703
+    },
+    "move": {
+      "values": [
+        42.03213909990154,
+        42.032385600032285,
+        42.0151315999683,
+        42.016004600096494
+      ],
+      "median": 42.02407184999902,
+      "minimum": 42.0151315999683,
+      "maximum": 42.032385600032285
+    },
+    "path": {
+      "values": [
+        42.06599619984627,
+        42.01567539991811,
+        42.06453889980912,
+        42.065811599837616
+      ],
+      "median": 42.06517524982337,
+      "minimum": 42.01567539991811,
+      "maximum": 42.06599619984627
+    }
+  },
+  "idle_delta_per_block": {
+    "private_MiB": {
+      "values": [
+        -34.89453125,
+        0.140625,
+        -0.0546875,
+        0.39453125
+      ],
+      "median": 0.04296875,
+      "minimum": -34.89453125,
+      "maximum": 0.39453125
+    },
+    "working_set_MiB": {
+      "values": [
+        5.28515625,
+        0.10546875,
+        -0.02734375,
+        0.39453125
+      ],
+      "median": 0.25,
+      "minimum": -0.02734375,
+      "maximum": 5.28515625
+    },
+    "lua_KiB": {
+      "values": [
+        -9.657999999999447,
+        -0.407999999999447,
+        -0.16600000000016735,
+        0.13699999999971624
+      ],
+      "median": -0.2869999999998072,
+      "minimum": -9.657999999999447,
+      "maximum": 0.13699999999971624
+    }
+  },
+  "paired_delta_per_1000": {
+    "point_minus_idle": {
+      "private_MiB": {
+        "values": [
+          3.839111328125,
+          0.019124348958333332,
+          0.011393229166666666,
+          -0.041097005208333336
+        ],
+        "median": 0.0152587890625,
+        "minimum": -0.041097005208333336,
+        "maximum": 3.839111328125
+      },
+      "working_set_MiB": {
+        "values": [
+          -0.343017578125,
+          0.028483072916666668,
+          0.011800130208333334,
+          -0.034586588541666664
+        ],
+        "median": -0.011393229166666664,
+        "minimum": -0.343017578125,
+        "maximum": 0.028483072916666668
+      },
+      "lua_KiB": {
+        "values": [
+          0.988749999999925,
+          0.0252083333332583,
+          0.05677083333334091,
+          -0.01583333333333788
+        ],
+        "median": 0.040989583333299606,
+        "minimum": -0.01583333333333788,
+        "maximum": 0.988749999999925
+      }
+    },
+    "path_minus_point": {
+      "private_MiB": {
+        "values": [
+          -0.06673177083333333,
+          0.00244140625,
+          0.01220703125,
+          0.02685546875
+        ],
+        "median": 0.00732421875,
+        "minimum": -0.06673177083333333,
+        "maximum": 0.02685546875
+      },
+      "working_set_MiB": {
+        "values": [
+          -0.20426432291666666,
+          -0.008951822916666666,
+          0.006103515625,
+          0.016682942708333332
+        ],
+        "median": -0.001424153645833333,
+        "minimum": -0.20426432291666666,
+        "maximum": 0.016682942708333332
+      },
+      "lua_KiB": {
+        "values": [
+          0.031562500000082615,
+          -0.22697916666658102,
+          -0.02520833333335304,
+          -0.01572916666664999
+        ],
+        "median": -0.020468750000001514,
+        "minimum": -0.22697916666658102,
+        "maximum": 0.031562500000082615
+      }
+    },
+    "move_minus_path": {
+      "private_MiB": {
+        "values": [
+          -0.09114583333333333,
+          -0.018310546875,
+          0.044352213541666664,
+          -0.008951822916666666
+        ],
+        "median": -0.013631184895833332,
+        "minimum": -0.09114583333333333,
+        "maximum": 0.044352213541666664
+      },
+      "working_set_MiB": {
+        "values": [
+          0.022786458333333332,
+          -0.00732421875,
+          0.04638671875,
+          -0.0020345052083333335
+        ],
+        "median": 0.0103759765625,
+        "minimum": -0.00732421875,
+        "maximum": 0.04638671875
+      },
+      "lua_KiB": {
+        "values": [
+          2.050729166666656,
+          2.293437499999982,
+          2.146562499999997,
+          2.0413541666667356
+        ],
+        "median": 2.098645833333326,
+        "minimum": 2.0413541666667356,
+        "maximum": 2.293437499999982
+      }
+    }
+  },
+  "denominator": {
+    "point_minus_idle": "1,000 coordinate pairs (2,000 dynamic point constructions)",
+    "path_minus_point": "1,000 native can_walk_to calls",
+    "move_minus_path": "1,000 move_to_pos submissions including native path/movement updates"
+  }
+}

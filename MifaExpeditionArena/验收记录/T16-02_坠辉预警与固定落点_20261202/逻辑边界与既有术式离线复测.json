@@ -1,0 +1,49 @@
+{
+  "test_falling_edges_offline": [
+    "PASS inclusive 1300 cm search and 120 cm impact, ID tie, 12 active ticks, fixed ground, arriving target, ally/objective and pause.",
+    "PASS original enemy can disappear; overlapping independent ground strikes retain the cast-time damage, range and owner.",
+    "PASS synchronous settlement during the first impact suppresses remaining targets and clears all warning/impact effects.",
+    "PASS ghost/departure, boss transition and restart cancel every outstanding strike without stray effects or damage.",
+    "PASS natural 0.87/sec schedule at 20 Hz and original demo spell pool."
+  ],
+  "test_orbit_edges_offline": [
+    "PASS two complete 360-degree turns, swept contact between samples, per-lap unique keys, ally 10%, objectives, inner/outer misses and invulnerability.",
+    "PASS moving target and moving caster cross the capsule within one tick, including movement of the orbit center.",
+    "PASS frozen clock/displacement, cast-time damage/radius snapshot, and independent upgraded cast.",
+    "PASS two holders each hit the same target once per revolution with separate receipts.",
+    "PASS death/contact callbacks that disconnect or kill the owner, ghost, enter boss, settle or restart; no late damage.",
+    "PASS automatic no-target cadence 100/200, and unchanged demo spell pool."
+  ],
+  "test_wings_edges_offline": [
+    "PASS nearest living enemies, stable ID tie, exactly 60 cm per tick, three actual 165 HP hits in route order, allies/objectives untouched.",
+    "PASS loss during flight: death/removal/invulnerability/range exit all redirect before moving, with no phantom hit or quota spent; no eligible target ends immediately.",
+    "PASS exact 800 cm boundary for each jump, 896 cm upgraded range snapshot, and last-target removal ends before any more travel or damage.",
+    "PASS live steering and 40 effective ticks of flight; pause freezes age, location and damage, timeout leaves no instance.",
+    "PASS concurrent casts and two holders keep private visited sets, independent elemental snapshots and level-adjusted damage.",
+    "PASS death-hit reentrancy: disconnect, ghost, native caster death, boss entry, settlement and restart cause no later damage.",
+    "PASS natural scheduler at 0.4 casts/second on ticks 50 and 100; no exposure in demo mode."
+  ],
+  "test_piercing_missile_offline": [
+    "PASS normal expansion level 6/7 ownership and four slots; original base pool and level 3/5 cardinal offers.",
+    "PASS straight swept missile: 6 contacts in path-distance/actor-ID order in 2 ticks, once per actor; enemy 140 and ally 14; no homing; full range 900 cm; terrain wins ties.",
+    "PASS separate shots independently applied 140 and 154 HP; level 7 with power rank 1 applied 246.4 and ignited. Four synchronous source/encounter closures stopped the remainder of the segment.",
+    "PASS pause, ghost/rescue, real death, departure, boss entry, settlement, reset and full effect release. Automatic starts in 200 ticks: 46, 91, 137, 182."
+  ],
+  "test_lampfield_offline": [
+    "PASS 20 Hz scheduler: no target, 18 pulses over 200 active ticks; 12, 23, 34 ... 100 ... 200; 14 paused callbacks produce no pulses.",
+    "PASS two owners at the same tick: separate area and hit IDs, 51 each on a shared target (1000 to 898).",
+    "PASS first target ends the round during a pulse: later target receives no damage and area/effects are cleared.",
+    "PASS simulated SP_018 two-seat room: 21 cases, four pulses, four scored enemy hits."
+  ],
+  "test_aura_beam_edges_offline": [
+    "PASS expansion, parent-spell and rank-one gates; acquiring the field preserves direct beam damage",
+    "PASS growth, clamp and pause: one persistent field gains 3 cm per active tick, reaches 180 on tick 40; next due hit at 44, out-of-circle enemies and non-targets unharmed",
+    "PASS moving anchor: damage follows, old ground stops dealing damage; breaking range clears the field, relock starts small",
+    "PASS overlapping fork fields: two direct hits of 62.4; each flank and the shared bystander take 15.6 only once; replayed receipt refused",
+    "PASS field damage scales with parent spell; splash neither reapplies fire nor creates another field around the bystander",
+    "PASS two owners share targets with separate field receipts; one leaving leaves the other field active",
+    "PASS imprint learned on a mature lock grows from first empowered hit; a restarted ordinary beam cannot inherit the old field",
+    "PASS anchor dies on the second direct hit: field closes immediately with no lethal-tick or subsequent splash",
+    "PASS synchronous round finish during splash: one side-enemy death, no later damage and no retained beam"
+  ]
+}

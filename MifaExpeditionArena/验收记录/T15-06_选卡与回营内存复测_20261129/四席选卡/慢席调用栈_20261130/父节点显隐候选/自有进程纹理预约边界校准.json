@@ -1,0 +1,233 @@
+{
+  "private_15_8125": {
+    "example": {
+      "after_snapshots": true,
+      "begin_qpc": 56899.6211452,
+      "query_calls": 12,
+      "sample": "second",
+      "start_page_offset": 0,
+      "last_byte_page_offset": 4095,
+      "remaining_at_selected_sample": 3145728,
+      "current_page_offset": 0,
+      "current_on_page_boundary": true,
+      "start_current_last_same_reservation": true,
+      "sample_page_states": [
+        {
+          "state": "MEM_COMMIT",
+          "type": "MEM_PRIVATE",
+          "protect": 4
+        },
+        {
+          "state": "MEM_COMMIT",
+          "type": "MEM_PRIVATE",
+          "protect": 2
+        },
+        {
+          "state": "MEM_COMMIT",
+          "type": "MEM_PRIVATE",
+          "protect": 4
+        }
+      ],
+      "reservation_bytes": 16580608,
+      "committed_bytes": 6291456,
+      "segments": [
+        {
+          "state": "MEM_RESERVE",
+          "type": "MEM_PRIVATE",
+          "bytes": 1048576,
+          "protect": 0,
+          "allocation_protect": 4
+        },
+        {
+          "state": "MEM_COMMIT",
+          "type": "MEM_PRIVATE",
+          "bytes": 2097152,
+          "protect": 4,
+          "allocation_protect": 4
+        },
+        {
+          "state": "MEM_COMMIT",
+          "type": "MEM_PRIVATE",
+          "bytes": 4096,
+          "protect": 2,
+          "allocation_protect": 4
+        },
+        {
+          "state": "MEM_COMMIT",
+          "type": "MEM_PRIVATE",
+          "bytes": 4190208,
+          "protect": 4,
+          "allocation_protect": 4
+        },
+        {
+          "state": "MEM_RESERVE",
+          "type": "MEM_PRIVATE",
+          "bytes": 9240576,
+          "protect": 0,
+          "allocation_protect": 4
+        }
+      ],
+      "capacity_group": "15.8125 MiB",
+      "status": "verified_at_query_time",
+      "end_qpc": 56899.621298,
+      "query_ms": 0.1528
+    },
+    "repeat": 15,
+    "min_ms": 0.0897,
+    "median_ms": 0.0961,
+    "max_ms": 0.1528
+  },
+  "mapped_32": {
+    "example": {
+      "after_snapshots": true,
+      "begin_qpc": 56899.6227428,
+      "query_calls": 8,
+      "sample": "second",
+      "start_page_offset": 80,
+      "last_byte_page_offset": 79,
+      "remaining_at_selected_sample": 6291456,
+      "current_page_offset": 80,
+      "current_on_page_boundary": false,
+      "start_current_last_same_reservation": true,
+      "sample_page_states": [
+        {
+          "state": "MEM_COMMIT",
+          "type": "MEM_MAPPED",
+          "protect": 4
+        },
+        {
+          "state": "MEM_COMMIT",
+          "type": "MEM_MAPPED",
+          "protect": 4
+        },
+        {
+          "state": "MEM_COMMIT",
+          "type": "MEM_MAPPED",
+          "protect": 4
+        }
+      ],
+      "reservation_bytes": 33554432,
+      "committed_bytes": 33554432,
+      "segments": [
+        {
+          "state": "MEM_COMMIT",
+          "type": "MEM_MAPPED",
+          "bytes": 33554432,
+          "protect": 4,
+          "allocation_protect": 4
+        }
+      ],
+      "capacity_group": "32 MiB",
+      "status": "verified_at_query_time",
+      "end_qpc": 56899.622791,
+      "query_ms": 0.0482
+    },
+    "repeat": 15,
+    "min_ms": 0.0427,
+    "median_ms": 0.044,
+    "max_ms": 0.0482
+  },
+  "buffer_ends_on_reservation_boundary": {
+    "example": {
+      "after_snapshots": true,
+      "begin_qpc": 56899.6234773,
+      "query_calls": 8,
+      "sample": "second",
+      "start_page_offset": 0,
+      "last_byte_page_offset": 4095,
+      "remaining_at_selected_sample": 4194304,
+      "current_page_offset": 0,
+      "current_on_page_boundary": true,
+      "start_current_last_same_reservation": true,
+      "sample_page_states": [
+        {
+          "state": "MEM_COMMIT",
+          "type": "MEM_MAPPED",
+          "protect": 4
+        },
+        {
+          "state": "MEM_COMMIT",
+          "type": "MEM_MAPPED",
+          "protect": 4
+        },
+        {
+          "state": "MEM_COMMIT",
+          "type": "MEM_MAPPED",
+          "protect": 4
+        }
+      ],
+      "reservation_bytes": 33554432,
+      "committed_bytes": 33554432,
+      "segments": [
+        {
+          "state": "MEM_COMMIT",
+          "type": "MEM_MAPPED",
+          "bytes": 33554432,
+          "protect": 4,
+          "allocation_protect": 4
+        }
+      ],
+      "capacity_group": "32 MiB",
+      "status": "verified_at_query_time",
+      "end_qpc": 56899.6235225,
+      "query_ms": 0.0452
+    },
+    "repeat": 15,
+    "min_ms": 0.0414,
+    "median_ms": 0.0421,
+    "max_ms": 0.0452
+  },
+  "cross_reservation": {
+    "after_snapshots": true,
+    "begin_qpc": 56899.6241731,
+    "query_calls": 3,
+    "sample": "second",
+    "start_page_offset": 0,
+    "last_byte_page_offset": 4095,
+    "remaining_at_selected_sample": 2097152,
+    "current_page_offset": 0,
+    "current_on_page_boundary": true,
+    "status": "span_crosses_reservations",
+    "end_qpc": 56899.6241948,
+    "query_ms": 0.0217
+  },
+  "one_past_end": {
+    "after_snapshots": true,
+    "begin_qpc": 56899.6242016,
+    "query_calls": 0,
+    "sample": "second",
+    "start_page_offset": 0,
+    "last_byte_page_offset": 4095,
+    "remaining_at_selected_sample": 0,
+    "current_page_offset": 0,
+    "current_on_page_boundary": true,
+    "status": "destination_is_one_past_buffer",
+    "end_qpc": 56899.6242033,
+    "query_ms": 0.0017
+  },
+  "predicate_rejections_without_query": 5,
+  "different_sampled_fills": {
+    "after_snapshots": true,
+    "begin_qpc": 56899.6242171,
+    "query_calls": 0,
+    "status": "sampled_spans_differ",
+    "end_qpc": 56899.6242179,
+    "query_ms": 0.0008
+  },
+  "invalid_handle": {
+    "after_snapshots": true,
+    "begin_qpc": 56899.6242211,
+    "query_calls": 1,
+    "sample": "second",
+    "start_page_offset": 0,
+    "last_byte_page_offset": 4095,
+    "remaining_at_selected_sample": 7340032,
+    "current_page_offset": 0,
+    "current_on_page_boundary": true,
+    "status": "query_failed",
+    "winerror": 6,
+    "end_qpc": 56899.6242356,
+    "query_ms": 0.0145
+  },
+  "child_exit": 0
+}

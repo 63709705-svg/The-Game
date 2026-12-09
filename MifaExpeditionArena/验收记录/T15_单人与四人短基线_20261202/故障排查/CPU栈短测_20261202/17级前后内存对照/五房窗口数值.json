@@ -1,0 +1,285 @@
+{
+  "rule": "P4 last process sample at/before native cards_visible, first at/after native cards_visible + 0.700 s.",
+  "units": "MiB = 1,048,576 bytes. Deltas span the two observed Windows samples.",
+  "rooms": [
+    {
+      "run": "cb87f6dac33d4ffbb12f62f271be572d",
+      "pid": 104500,
+      "tick": 5454,
+      "cards_and_icons": [
+        "SP_018:905024",
+        "SP_002:905040",
+        "SP_006:905023"
+      ],
+      "cards_visible_qpc_s": 28539.6235951,
+      "first_csv_line": 263,
+      "last_csv_line": 264,
+      "original_window_rows": [
+        {
+          "unix_s": "1796217781.5283937",
+          "qpc_s": "28539.5132831",
+          "pid": "104500",
+          "working_set_B": "1235324928",
+          "private_B": "1472602112",
+          "peak_working_set_B": "1242857472",
+          "client_w": "1920",
+          "client_h": "1080",
+          "foreground": "1",
+          "minimized": "0",
+          "window_observed": "1"
+        },
+        {
+          "unix_s": "1796217782.4383285",
+          "qpc_s": "28540.4242319",
+          "pid": "104500",
+          "working_set_B": "1243426816",
+          "private_B": "1488875520",
+          "peak_working_set_B": "1249325056",
+          "client_w": "1920",
+          "client_h": "1080",
+          "foreground": "1",
+          "minimized": "0",
+          "window_observed": "1"
+        }
+      ],
+      "before_offset_s": -0.110312,
+      "after_offset_s": 0.800637,
+      "span_s": 0.910949,
+      "private_delta_B": 16273408,
+      "working_set_delta_B": 8101888,
+      "private_delta_MiB": 15.52,
+      "working_set_delta_MiB": 7.727
+    },
+    {
+      "run": "823727a69f464d2ab48bf775821a06ec",
+      "pid": 112424,
+      "tick": 4572,
+      "cards_and_icons": [
+        "SP_018:905024",
+        "SP_002:905040",
+        "SP_006:905023"
+      ],
+      "cards_visible_qpc_s": 31522.4070789,
+      "first_csv_line": 246,
+      "last_csv_line": 248,
+      "original_window_rows": [
+        {
+          "unix_s": "1796220763.9299586",
+          "qpc_s": "31521.9326879",
+          "pid": "112424",
+          "working_set_B": "1230217216",
+          "private_B": "1463566336",
+          "peak_working_set_B": "1232584704",
+          "client_w": "1920",
+          "client_h": "1080",
+          "foreground": "1",
+          "minimized": "0",
+          "window_observed": "1"
+        },
+        {
+          "unix_s": "1796220764.858977",
+          "qpc_s": "31522.8610666",
+          "pid": "112424",
+          "working_set_B": "1245298688",
+          "private_B": "1488773120",
+          "peak_working_set_B": "1249599488",
+          "client_w": "1920",
+          "client_h": "1080",
+          "foreground": "1",
+          "minimized": "0",
+          "window_observed": "1"
+        },
+        {
+          "unix_s": "1796220765.761506",
+          "qpc_s": "31523.7639791",
+          "pid": "112424",
+          "working_set_B": "1245298688",
+          "private_B": "1488773120",
+          "peak_working_set_B": "1249599488",
+          "client_w": "1920",
+          "client_h": "1080",
+          "foreground": "1",
+          "minimized": "0",
+          "window_observed": "1"
+        }
+      ],
+      "before_offset_s": -0.474391,
+      "after_offset_s": 1.3569,
+      "span_s": 1.831291,
+      "private_delta_B": 25206784,
+      "working_set_delta_B": 15081472,
+      "private_delta_MiB": 24.039,
+      "working_set_delta_MiB": 14.383
+    },
+    {
+      "run": "47a4e0f74bd44687b3857ed659ec5b45",
+      "pid": 115904,
+      "tick": 5106,
+      "cards_and_icons": [
+        "SP_018:905024",
+        "SP_002:905040",
+        "SP_006:905023"
+      ],
+      "cards_visible_qpc_s": 32196.6668545,
+      "first_csv_line": 259,
+      "last_csv_line": 260,
+      "original_window_rows": [
+        {
+          "unix_s": "1796221438.4087663",
+          "qpc_s": "32196.411145",
+          "pid": "115904",
+          "working_set_B": "1214230528",
+          "private_B": "1457651712",
+          "peak_working_set_B": "1214230528",
+          "client_w": "1920",
+          "client_h": "1080",
+          "foreground": "1",
+          "minimized": "0",
+          "window_observed": "1"
+        },
+        {
+          "unix_s": "1796221439.3984993",
+          "qpc_s": "32197.4011319",
+          "pid": "115904",
+          "working_set_B": "1231622144",
+          "private_B": "1485291520",
+          "peak_working_set_B": "1233207296",
+          "client_w": "1920",
+          "client_h": "1080",
+          "foreground": "1",
+          "minimized": "0",
+          "window_observed": "1"
+        }
+      ],
+      "before_offset_s": -0.25571,
+      "after_offset_s": 0.734277,
+      "span_s": 0.989987,
+      "private_delta_B": 27639808,
+      "working_set_delta_B": 17391616,
+      "private_delta_MiB": 26.359,
+      "working_set_delta_MiB": 16.586
+    },
+    {
+      "run": "81258e879d7046879715aa730b933eb0",
+      "pid": 131304,
+      "tick": 4940,
+      "cards_and_icons": [
+        "SP_018:905024",
+        "SP_002:905040",
+        "SP_006:905023"
+      ],
+      "cards_visible_qpc_s": 34996.1170107,
+      "first_csv_line": 244,
+      "last_csv_line": 246,
+      "original_window_rows": [
+        {
+          "unix_s": "1796224235.9653203",
+          "qpc_s": "34995.3146353",
+          "pid": "131304",
+          "working_set_B": "1250869248",
+          "private_B": "1493536768",
+          "peak_working_set_B": "1262784512",
+          "client_w": "1920",
+          "client_h": "1080",
+          "foreground": "1",
+          "minimized": "0",
+          "window_observed": "1"
+        },
+        {
+          "unix_s": "1796224236.8868778",
+          "qpc_s": "34996.2365755",
+          "pid": "131304",
+          "working_set_B": "1251127296",
+          "private_B": "1493786624",
+          "peak_working_set_B": "1262784512",
+          "client_w": "1920",
+          "client_h": "1080",
+          "foreground": "1",
+          "minimized": "0",
+          "window_observed": "1"
+        },
+        {
+          "unix_s": "1796224238.220003",
+          "qpc_s": "34997.5704139",
+          "pid": "131304",
+          "working_set_B": "1250787328",
+          "private_B": "1493438464",
+          "peak_working_set_B": "1262784512",
+          "client_w": "1920",
+          "client_h": "1080",
+          "foreground": "1",
+          "minimized": "0",
+          "window_observed": "1"
+        }
+      ],
+      "before_offset_s": -0.802375,
+      "after_offset_s": 1.453403,
+      "span_s": 2.255779,
+      "private_delta_B": -98304,
+      "working_set_delta_B": -81920,
+      "private_delta_MiB": -0.094,
+      "working_set_delta_MiB": -0.078
+    },
+    {
+      "run": "f87d283c13de4213a217fa5ba5a1c013",
+      "pid": 130212,
+      "tick": 4950,
+      "cards_and_icons": [
+        "SP_018:905024",
+        "SP_002:905040",
+        "SP_006:905023"
+      ],
+      "cards_visible_qpc_s": 35635.613383,
+      "first_csv_line": 277,
+      "last_csv_line": 279,
+      "original_window_rows": [
+        {
+          "unix_s": "1796224875.4065824",
+          "qpc_s": "35634.753317",
+          "pid": "130212",
+          "working_set_B": "1230548992",
+          "private_B": "1471488000",
+          "peak_working_set_B": "1241391104",
+          "client_w": "1920",
+          "client_h": "1080",
+          "foreground": "1",
+          "minimized": "0",
+          "window_observed": "1"
+        },
+        {
+          "unix_s": "1796224876.3994484",
+          "qpc_s": "35635.7487544",
+          "pid": "130212",
+          "working_set_B": "1231958016",
+          "private_B": "1472827392",
+          "peak_working_set_B": "1241391104",
+          "client_w": "1920",
+          "client_h": "1080",
+          "foreground": "1",
+          "minimized": "0",
+          "window_observed": "1"
+        },
+        {
+          "unix_s": "1796224877.3179674",
+          "qpc_s": "35636.6685558",
+          "pid": "130212",
+          "working_set_B": "1231888384",
+          "private_B": "1472757760",
+          "peak_working_set_B": "1241391104",
+          "client_w": "1920",
+          "client_h": "1080",
+          "foreground": "1",
+          "minimized": "0",
+          "window_observed": "1"
+        }
+      ],
+      "before_offset_s": -0.860066,
+      "after_offset_s": 1.055173,
+      "span_s": 1.915239,
+      "private_delta_B": 1269760,
+      "working_set_delta_B": 1339392,
+      "private_delta_MiB": 1.211,
+      "working_set_delta_MiB": 1.277
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "checked_at": "2026-12-02T21:22:29.3936796+08:00",
+  "execution": "测试脚本取自本归档，Lua 模块按工程正式路径加载。使用引擎 Lua DLL，仅模拟 GameAPI 及外部宿主服务；未启动 Y3 客户端。",
+  "runner": "正式源码与专项/run_lua54.py",
+  "command": "tools/python/python.exe -B -X utf8 <归档的run_lua54.py> MifaExpeditionArena TEST_NAME <本机Y3的lua54.dll> --external <归档的TEST_NAME.lua>",
+  "runner_sha256": "1bdd3f04100c273daf016d53a311c4a47a6f9428922050b382f577d58bad30bf",
+  "dll_name": "lua54.dll",
+  "dll_sha256": "4a377a8c21fb1a697ad34e9f98fb87f9d8b5f0349997ee8083d989cfb78bd711",
+  "loaded_sources": [
+    {
+      "project_path": "maps/EntryMap/script/y3/object/runtime_object/particle.lua",
+      "sha256": "7eb997de180278a4740703739f996f8a4efebeadb143370fa220001047a94da9"
+    },
+    {
+      "project_path": "maps/EntryMap/script/y3/tools/class.lua",
+      "sha256": "b516e166d732126ec2ddb2b66fe23b6ea4ed307cc63d3f939fb5d6c9531c2cfd"
+    },
+    {
+      "project_path": "maps/EntryMap/script/mifa_growth_view.lua",
+      "sha256": "f671550d7c30a7ed5695410fbe32289ae74f604fb1b0932864eb6a4bdf0fdd50"
+    },
+    {
+      "project_path": "maps/EntryMap/script/mifa_perf_check.lua",
+      "sha256": "fa8727f6a24066b8995a9a7d4179edcfd40a8fdf727d22137d2eb274a1e0069e"
+    },
+    {
+      "project_path": "maps/EntryMap/script/mifa_rescue_view.lua",
+      "sha256": "9fcd4d5447595aa85eda6c1dc687ebe09bc26310bb679258069f1fdd963abbbf"
+    },
+    {
+      "project_path": "maps/EntryMap/script/mifa_spell_build.lua",
+      "sha256": "2dd865dc26d39e3c553874b17292aeec15d317e0d6a75dd2c096b6466a22c58d"
+    }
+  ],
+  "tests": [
+    {
+      "test": "test_particle_release_offline",
+      "test_sha256": "a6382306101d8f201d3fc9153fce67167e876a595daa116382cf8660ae4eefff",
+      "exit_code": 0,
+      "stdout": [
+        "PASS Particle release: real Delete, expiry, absent handle, delayed aliases, handle reuse, GC, perf forwarding and census, rescue age/replace/reset"
+      ]
+    },
+    {
+      "test": "test_pickup_fx_lifetime_offline",
+      "test_sha256": "7e815ed67bcdc4e4119fa2889735a7d32d2918d7f5cae97157a43f2ada22b014",
+      "exit_code": 0,
+      "stdout": [
+        "PASS pickup FX: live to expired, live to removed, reset, repeated cleanup, missing handle, local labels, audit-off query count"
+      ]
+    }
+  ]
+}

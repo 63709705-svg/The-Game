@@ -1,0 +1,168 @@
+[
+  {
+    "源文件": "MifaExpeditionArena/maps/EntryMap/script/mifa_art_check.lua",
+    "位置": "85:43",
+    "字面值": "BOSS_FIRE",
+    "检索词": [
+      "Fire"
+    ],
+    "该行": "elseif present_ref and (kind=='BOSS_FIRE' or kind=='ART_TEST_END') then",
+    "原因": "专项的流程标识、复测按钮操作码、断言或诊断格式",
+    "指纹": "16f82c9eeb1abbd3ff7ed003b8f2813dafe73917d2dbd91b3a17cb65af9a17ec"
+  },
+  {
+    "源文件": "MifaExpeditionArena/maps/EntryMap/script/mifa_art_check.lua",
+    "位置": "100:81",
+    "字面值": "BOSS_FIRE",
+    "检索词": [
+      "Fire"
+    ],
+    "该行": "if arg.lua_mifa_tracking_warning=='yes' and (kind=='BOSS_WARN' or kind=='BOSS_FIRE') and",
+    "原因": "专项的流程标识、复测按钮操作码、断言或诊断格式",
+    "指纹": "c9f44af25081fd29ca8aaae274b487fa0bbc28529bfe6f8b84402955f6468e78"
+  },
+  {
+    "源文件": "MifaExpeditionArena/maps/EntryMap/script/mifa_art_tracking_check.lua",
+    "位置": "132:10",
+    "字面值": "lock",
+    "检索词": [
+      "Lock"
+    ],
+    "该行": "take('lock')",
+    "原因": "专项的流程标识、复测按钮操作码、断言或诊断格式",
+    "指纹": "5c16da7eb63cc9b5589b7e4d40b56d9a0918b7066c68b76be0ac421a809a10f6"
+  },
+  {
+    "源文件": "MifaExpeditionArena/maps/EntryMap/script/mifa_art_tracking_check.lua",
+    "位置": "165:11",
+    "字面值": "tracking36_native_fire",
+    "检索词": [
+      "Fire"
+    ],
+    "该行": "check('tracking36_native_fire',fired and fired.fired==lock.warned+36 and not find(b.state().attacks.warnings,lock.key,'tracking',stage))",
+    "原因": "专项的流程标识、复测按钮操作码、断言或诊断格式",
+    "指纹": "a07be05bf6a5b1eb3a0e3ff9d5081735a8eece66e02c29047ccce3cb248640ca"
+  },
+  {
+    "源文件": "MifaExpeditionArena/maps/EntryMap/script/mifa_boss_attacks.lua",
+    "位置": "74:30",
+    "字面值": "at=%d fire_at=%d span=%.3f speed=%d damage=%d hud_created=%d hud_edges=%d hud_prepared=%d",
+    "检索词": [
+      "Fire",
+      "Damage"
+    ],
+    "该行": "event('BOSS_WARN',s,('at=%d fire_at=%d span=%.3f speed=%d damage=%d hud_created=%d hud_edges=%d hud_prepared=%d')",
+    "原因": "战斗事件名、攻击数据索引、收据键或诊断格式",
+    "指纹": "2b70f6319079501ed0083e323cd3006daefe2f1a7da738e52b8a31759a7665f5"
+  },
+  {
+    "源文件": "MifaExpeditionArena/maps/EntryMap/script/mifa_choice_view.lua",
+    "位置": "77:6",
+    "字面值": "upgrade.reroll",
+    "检索词": [
+      "Reroll"
+    ],
+    "该行": "['upgrade.reroll']='重抽 %d 次',",
+    "原因": "构筑面板的内部控件索引，实际展示中文",
+    "指纹": "9c77bbb7d0e62e4da67a206be4de70a317cfacd6e0cd99b567ad6bcc10784ed4"
+  },
+  {
+    "源文件": "MifaExpeditionArena/maps/EntryMap/script/mifa_choice_view.lua",
+    "位置": "468:65",
+    "字面值": "upgrade.reroll",
+    "检索词": [
+      "Reroll"
+    ],
+    "该行": "p.reroll_caption=(s.rerolls or 0)>0 and CHOICE_TEXT['upgrade.reroll']:format(s.rerolls) or '重抽次数不足'",
+    "原因": "构筑面板的内部控件索引，实际展示中文",
+    "指纹": "060002aed36b91a59d3b5bb0a8ef0150bed086027dc470e90190583b62680099"
+  },
+  {
+    "源文件": "MifaExpeditionArena/maps/EntryMap/script/mifa_flow_text.lua",
+    "位置": "4:6",
+    "字面值": "lobby.ready",
+    "检索词": [
+      "Lobby"
+    ],
+    "该行": "['lobby.ready']='准备出发',",
+    "原因": "构筑面板的内部控件索引，实际展示中文",
+    "指纹": "050c656b95e2074443e4adbc9643c05d194993245b2155f0ec358a3366e1d4a3"
+  },
+  {
+    "源文件": "MifaExpeditionArena/maps/EntryMap/script/mifa_flow_text.lua",
+    "位置": "5:6",
+    "字面值": "lobby.wait",
+    "检索词": [
+      "Lobby"
+    ],
+    "该行": "['lobby.wait']='等待队友准备',",
+    "原因": "构筑面板的内部控件索引，实际展示中文",
+    "指纹": "b1a3b0907ea187e0f6472f6289188778026f6cfe377df143cb2c1e02a1d8b6e0"
+  },
+  {
+    "源文件": "MifaExpeditionArena/maps/EntryMap/script/mifa_flow_text.lua",
+    "位置": "10:6",
+    "字面值": "revive.ready",
+    "检索词": [
+      "Revive"
+    ],
+    "该行": "['revive.ready']='已重聚',",
+    "原因": "构筑面板的内部控件索引，实际展示中文",
+    "指纹": "99d8d1584c53c18747b757b21733aba4ae4df0d94d7fc3a2e59ec1060547eda6"
+  },
+  {
+    "源文件": "MifaExpeditionArena/maps/EntryMap/script/mifa_meta_view.lua",
+    "位置": "288:29",
+    "字面值": "lobby.ready",
+    "检索词": [
+      "Lobby"
+    ],
+    "该行": "or FlowText['lobby.ready']..' · 选择一位巡灯者进入营地')",
+    "原因": "构筑面板的内部控件索引，实际展示中文",
+    "指纹": "fd217c4b481f7b8508a1b2706bcc3ec70068f02491bf7a4fa8068560130e139f"
+  },
+  {
+    "源文件": "MifaExpeditionArena/maps/EntryMap/script/mifa_meta_view.lua",
+    "位置": "306:73",
+    "字面值": "lobby.wait",
+    "检索词": [
+      "Lobby"
+    ],
+    "该行": "feedback=ctx.roles.chosen(viewer:get_id()) and FlowText['lobby.wait']..' · 尚有队友未选择角色。' or '正在确认本席角色…'",
+    "原因": "构筑面板的内部控件索引，实际展示中文",
+    "指纹": "0ec90700d68c237765d6c6abf2708a338e05d1e7d6d0d21725a75a749ac3cc5a"
+  },
+  {
+    "源文件": "MifaExpeditionArena/maps/EntryMap/script/mifa_rescue_view.lua",
+    "位置": "130:47",
+    "字面值": "revive.ready",
+    "检索词": [
+      "Revive"
+    ],
+    "该行": "str=('P%d %s'):format(id,FlowText['revive.ready'])",
+    "原因": "构筑面板的内部控件索引，实际展示中文",
+    "指纹": "cf233bb295ea892ee7638f9688122401c764fc782d976599961ebb5f61808549"
+  },
+  {
+    "源文件": "MifaExpeditionArena/maps/EntryMap/script/mifa_training_view.lua",
+    "位置": "21:74",
+    "字面值": "saved_luck",
+    "检索词": [
+      "Luck"
+    ],
+    "该行": "RL_004={'objectives','完成目标 %d 次'},RL_005={'level','队伍 %d 级'},RL_006={'saved_luck','蓄运 +%d 幸运'},",
+    "原因": "构筑属性或配置验错字段的内部键",
+    "指纹": "5fb6a4c5563cad98da1fe92b7a8dd980be5762d452430b6972bb93f347b77202"
+  },
+  {
+    "源文件": "MifaExpeditionArena/maps/EntryMap/script/mifa_training_view.lua",
+    "位置": "22:47",
+    "字面值": "common_refine_stacks",
+    "检索词": [
+      "Common"
+    ],
+    "该行": "RL_012={'objectives','完成目标 %d 次'},RL_015={'common_refine_stacks','素炼 %d 层'},",
+    "原因": "构筑属性或配置验错字段的内部键",
+    "指纹": "e0366236e7b3405d06633be81f4f3ef0ac6768bae1dd1fcaa87fd8d5c5814a1f"
+  }
+]

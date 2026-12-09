@@ -1,0 +1,258 @@
+{
+  "run": "ccbc85d6f0f34e299fd6b958d647583d",
+  "captured_menu_count": 5,
+  "observed_texture_threads": 4,
+  "known_input_sizes_bytes": [
+    524288,
+    1048576,
+    2097152,
+    4194304,
+    8388608
+  ],
+  "records": [
+    {
+      "seat": "2",
+      "tick": 1888,
+      "tid": 134024,
+      "stack_status": "verified_two_contexts_and_bytes",
+      "minimum_sample_separation_ms": 1.2131,
+      "maximum_sample_separation_ms": 24.0677,
+      "first": {
+        "rcx_remaining_bytes": 835664,
+        "r8_input_bytes": 4194304,
+        "al_fill_byte": 0,
+        "matches_known_engine_size": true,
+        "remaining_within_input": true
+      },
+      "second": {
+        "rcx_remaining_bytes": 573520,
+        "r8_input_bytes": 4194304,
+        "al_fill_byte": 0,
+        "matches_known_engine_size": true,
+        "remaining_within_input": true
+      },
+      "change_in_remaining_bytes": -262144,
+      "observed_native_frame_contexts": [
+        {
+          "marker": "first_context",
+          "begin": 55097.6940773,
+          "end": 55097.7055676,
+          "frame_start": 55097.5843311,
+          "frame_end": 55097.8972591,
+          "frame_duration_ms": 312.928,
+          "elapsed_before_ms": 109.746,
+          "remaining_after_ms": 191.691,
+          "wholly_inside": true,
+          "prior_present_call_ms": 0.3182,
+          "present_tid": 134060,
+          "peer_presents_in_interval": {
+            "1": 19,
+            "3": 19,
+            "4": 18
+          }
+        },
+        {
+          "marker": "second_context",
+          "begin": 55097.7067807,
+          "end": 55097.718145,
+          "frame_start": 55097.5843311,
+          "frame_end": 55097.8972591,
+          "frame_duration_ms": 312.928,
+          "elapsed_before_ms": 122.45,
+          "remaining_after_ms": 179.114,
+          "wholly_inside": true,
+          "prior_present_call_ms": 0.3182,
+          "present_tid": 134060,
+          "peer_presents_in_interval": {
+            "1": 19,
+            "3": 19,
+            "4": 18
+          }
+        }
+      ]
+    },
+    {
+      "seat": "1",
+      "tick": 2114,
+      "tid": 133444,
+      "stack_status": "verified_two_contexts_and_bytes",
+      "minimum_sample_separation_ms": 1.0776,
+      "maximum_sample_separation_ms": 16.0274,
+      "first": {
+        "rcx_remaining_bytes": 708688,
+        "r8_input_bytes": 4194304,
+        "al_fill_byte": 0,
+        "matches_known_engine_size": true,
+        "remaining_within_input": true
+      },
+      "second": {
+        "rcx_remaining_bytes": 446544,
+        "r8_input_bytes": 4194304,
+        "al_fill_byte": 0,
+        "matches_known_engine_size": true,
+        "remaining_within_input": true
+      },
+      "change_in_remaining_bytes": -262144,
+      "observed_native_frame_contexts": [
+        {
+          "marker": "first_context",
+          "begin": 55109.6846024,
+          "end": 55109.6907637,
+          "frame_start": 55109.5283175,
+          "frame_end": 55109.8713154,
+          "frame_duration_ms": 342.9979,
+          "elapsed_before_ms": 156.285,
+          "remaining_after_ms": 180.552,
+          "wholly_inside": true,
+          "prior_present_call_ms": 0.2355,
+          "present_tid": 133476,
+          "peer_presents_in_interval": {
+            "2": 20,
+            "3": 21,
+            "4": 21
+          }
+        },
+        {
+          "marker": "second_context",
+          "begin": 55109.6918413,
+          "end": 55109.7006298,
+          "frame_start": 55109.5283175,
+          "frame_end": 55109.8713154,
+          "frame_duration_ms": 342.9979,
+          "elapsed_before_ms": 163.524,
+          "remaining_after_ms": 170.686,
+          "wholly_inside": true,
+          "prior_present_call_ms": 0.2355,
+          "present_tid": 133476,
+          "peer_presents_in_interval": {
+            "2": 20,
+            "3": 21,
+            "4": 21
+          }
+        }
+      ]
+    },
+    {
+      "seat": "3",
+      "tick": 4068,
+      "tid": 132916,
+      "stack_status": "verified_two_contexts_and_bytes",
+      "minimum_sample_separation_ms": 2.014,
+      "maximum_sample_separation_ms": 65.4409,
+      "first": {
+        "rcx_remaining_bytes": 3817552,
+        "r8_input_bytes": 8388608,
+        "al_fill_byte": 0,
+        "matches_known_engine_size": true,
+        "remaining_within_input": true
+      },
+      "second": {
+        "rcx_remaining_bytes": 3293264,
+        "r8_input_bytes": 8388608,
+        "al_fill_byte": 0,
+        "matches_known_engine_size": true,
+        "remaining_within_input": true
+      },
+      "change_in_remaining_bytes": -524288,
+      "observed_native_frame_contexts": [
+        {
+          "marker": "first_context",
+          "begin": 55213.9013186,
+          "end": 55213.9139481,
+          "frame_start": 55213.6643601,
+          "frame_end": 55214.2547452,
+          "frame_duration_ms": 590.3851,
+          "elapsed_before_ms": 236.958,
+          "remaining_after_ms": 340.797,
+          "wholly_inside": true,
+          "prior_present_call_ms": 0.2853,
+          "present_tid": 133500,
+          "peer_presents_in_interval": {
+            "1": 35,
+            "2": 35,
+            "4": 24
+          }
+        },
+        {
+          "marker": "second_context",
+          "begin": 55213.9159621,
+          "end": 55213.9667595,
+          "frame_start": 55213.6643601,
+          "frame_end": 55214.2547452,
+          "frame_duration_ms": 590.3851,
+          "elapsed_before_ms": 251.602,
+          "remaining_after_ms": 287.986,
+          "wholly_inside": true,
+          "prior_present_call_ms": 0.2853,
+          "present_tid": 133500,
+          "peer_presents_in_interval": {
+            "1": 35,
+            "2": 35,
+            "4": 24
+          }
+        }
+      ]
+    },
+    {
+      "seat": "1",
+      "tick": 5360,
+      "tid": 133424,
+      "stack_status": "verified_two_contexts_and_bytes",
+      "minimum_sample_separation_ms": 1.7007,
+      "maximum_sample_separation_ms": 18.7608,
+      "first": {
+        "rcx_remaining_bytes": 4251728,
+        "r8_input_bytes": 8388608,
+        "al_fill_byte": 0,
+        "matches_known_engine_size": true,
+        "remaining_within_input": true
+      },
+      "second": {
+        "rcx_remaining_bytes": 3989584,
+        "r8_input_bytes": 8388608,
+        "al_fill_byte": 0,
+        "matches_known_engine_size": true,
+        "remaining_within_input": true
+      },
+      "change_in_remaining_bytes": -262144,
+      "observed_native_frame_contexts": [
+        {
+          "marker": "first_context",
+          "begin": 55281.6325614,
+          "end": 55281.6433239,
+          "frame_start": 55281.4109912,
+          "frame_end": 55282.0844523,
+          "frame_duration_ms": 673.4611,
+          "elapsed_before_ms": 221.57,
+          "remaining_after_ms": 441.128,
+          "wholly_inside": true,
+          "prior_present_call_ms": 0.3751,
+          "present_tid": 133476,
+          "peer_presents_in_interval": {
+            "2": 41,
+            "3": 39,
+            "4": 40
+          }
+        },
+        {
+          "marker": "second_context",
+          "begin": 55281.6450246,
+          "end": 55281.6513222,
+          "frame_start": 55281.4109912,
+          "frame_end": 55282.0844523,
+          "frame_duration_ms": 673.4611,
+          "elapsed_before_ms": 234.033,
+          "remaining_after_ms": 433.13,
+          "wholly_inside": true,
+          "prior_present_call_ms": 0.3751,
+          "present_tid": 133476,
+          "peer_presents_in_interval": {
+            "2": 41,
+            "3": 39,
+            "4": 40
+          }
+        }
+      ]
+    }
+  ]
+}

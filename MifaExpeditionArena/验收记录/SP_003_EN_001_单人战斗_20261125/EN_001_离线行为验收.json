@@ -1,0 +1,45 @@
+{
+  "验收方式": "离线 Lua 5.4 行为回归",
+  "状态": "通过",
+  "运行库": "Y3 Engine/Binaries/Win64/lua54.dll",
+  "范围": "加载工程的战斗、敌人和地图原脚本。场景句柄、在线状态、可达返回及位置使用测试替身。目标选择用四个模拟槽位，未运行多人客户端。",
+  "用例说明": {
+    "目标": "登记顺序4、3、2、1。初次忽略离线3号和死亡4号。其后依次让2号死亡、恢复、离线、重连，最后1和2号距敌各50厘米。",
+    "补怪": "一名存活玩家，AI暂停。210帧满额跳刷，211帧腾一个空位，直到250帧才补一个。两名有效参战者上限7，离线一名回到5。",
+    "过滤": "用项目原生障碍几何计算。不可走用导航函数否定返回值替身，未在此项验证引擎真实路网。",
+    "近战": "西侧岩障边缘两端直线相距130厘米且被岩圆挡住。随后英雄移至同侧95厘米处，验证扣血与最小间隔。"
+  },
+  "断言数": 25,
+  "实际结果": {
+    "initial_closest_live": "2",
+    "retarget_after_death": "2,1",
+    "retarget_after_disconnect": "2,1,2,1",
+    "equal_distance_lower_player_id": "2,1,2,1,2,1",
+    "no_eligible_heroes": "0",
+    "moving_after_losing_all_targets": "false",
+    "natural_spawn_ticks_before_cap": "10,50,90,130,170",
+    "full_cap_skipped": "cap",
+    "full_cap_tick": "210",
+    "cap_one_player": "5",
+    "between_beats_no_refill": "4",
+    "next_beat_refills_one": "10,50,90,130,170,250",
+    "cap_two_players": "7",
+    "cap_after_disconnect": "5",
+    "reject_safe_zone": "safe_zone",
+    "reject_wall": "wall",
+    "reject_rock": "rock",
+    "reject_unwalkable": "unwalkable",
+    "reject_near_player": "near_player",
+    "reject_occupied": "occupied",
+    "reject_no_hero": "no_hero",
+    "rock_occluded_same_range_hp": "100",
+    "rock_occluded_issues_move": "true",
+    "melee_ticks": "10,40",
+    "melee_6hp_twice": "88"
+  },
+  "工程文件SHA256": {
+    "mifa_combat.lua": "7e6fc457df8fc6725efe6d9805793ff31e7313177293b23c10b50df39cab0a9f",
+    "mifa_enemy.lua": "63feff9f0458d4c33e9a24ca9bfe94f8fe1af06d6a38e9e7b7c12b520a10d6ab",
+    "mifa_map_layout.lua": "550f5df313f93b1df76f52e8babc356efb3d46cbaa21ef0f8c6fb93a28ab9d8b"
+  }
+}

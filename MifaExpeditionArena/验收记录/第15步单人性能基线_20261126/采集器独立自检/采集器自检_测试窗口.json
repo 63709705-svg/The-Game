@@ -1,0 +1,76 @@
+{
+  "application": "ffplay.exe",
+  "pid": 25664,
+  "input": "testsrc2, 160x90, 30 Hz, 6s",
+  "sdk_exit_code": 0,
+  "SDK": "NVIDIA FrameView Public SDK test case 6",
+  "count": 1540,
+  "headers": [
+    "ProcessId",
+    "SwapChainAddress",
+    "QpcTime",
+    "MsBetweenPresents",
+    "MsBetweenDisplayChange",
+    "MsPCLatency"
+  ],
+  "first_rows": [
+    {
+      "ProcessId": "25664",
+      "SwapChainAddress": "0x1386C6C3D58",
+      "QpcTime": "267718029606",
+      "MsBetweenPresents": "12.572",
+      "MsBetweenDisplayChange": "16.662",
+      "MsPCLatency": "0"
+    },
+    {
+      "ProcessId": "25664",
+      "SwapChainAddress": "0x1386C6C3D58",
+      "QpcTime": "267718393849",
+      "MsBetweenPresents": "36.424",
+      "MsBetweenDisplayChange": "16.663",
+      "MsPCLatency": "0"
+    },
+    {
+      "ProcessId": "25664",
+      "SwapChainAddress": "0x1386C6C3D58",
+      "QpcTime": "267718699135",
+      "MsBetweenPresents": "30.529",
+      "MsBetweenDisplayChange": "33.350",
+      "MsPCLatency": "0"
+    }
+  ],
+  "last_rows": [
+    {
+      "ProcessId": "25664",
+      "SwapChainAddress": "0x1386C6C3D58",
+      "QpcTime": "267773387920",
+      "MsBetweenPresents": "35.555",
+      "MsBetweenDisplayChange": "33.335",
+      "MsPCLatency": "0"
+    },
+    {
+      "ProcessId": "25664",
+      "SwapChainAddress": "0x1386C6C3D58",
+      "QpcTime": "267773688305",
+      "MsBetweenPresents": "30.038",
+      "MsBetweenDisplayChange": "33.347",
+      "MsPCLatency": "0"
+    },
+    {
+      "ProcessId": "25664",
+      "SwapChainAddress": "0x1386C6C3D58",
+      "QpcTime": "267773980477",
+      "MsBetweenPresents": "29.217",
+      "MsBetweenDisplayChange": "33.328",
+      "MsPCLatency": "0"
+    }
+  ],
+  "unique_pid_chain_qpc": 169,
+  "first_present_qpc_s": 26771.8029606,
+  "last_present_qpc_s": 26777.3980477,
+  "conservative_launch_exit_bounds_qpc_s": [
+    26769.7750784,
+    26785.2702167
+  ],
+  "bounds_method": "SDK probe working directory created before ffplay launch; proof JSON written after both child processes returned. Exact process birth/exit were not timestamped."
+}

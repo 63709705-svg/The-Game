@@ -1,0 +1,24 @@
+{
+  "scope": "Only Application Error, Windows Error Reporting and archived Report.wer signatures of the two identified Game_x64h.exe processes. No dump or process memory was opened.",
+  "shared": {
+    "application": "Game_x64h.exe", "application_version": "1.0.0.1", "application_timestamp": "6afc570e",
+    "event1000_module": "ntdll.dll", "module_version": "10.0.22000.2538", "module_timestamp": "8512d78c",
+    "event1000_exception_code": "c0000374", "event1000_module_offset": "000000000010c399",
+    "wer_type": "APPCRASH", "wer_exception_code": "c0000374", "wer_offset": "PCH_F6_FROM_ntdll+0x00000000000A4844"
+  },
+  "records": [
+    {
+      "room": "4e29acd327c24612a6e47ca0048cb678", "seat": "1", "pid": 77584, "creation_filetime": 134406845070017469,
+      "event1000_record": 43171, "event1000_local": "2026-12-02T19:30:40.3673622+08:00", "event1001_record": 43172,
+      "wer_filetime": 134406846408006101, "wer_application_session": "00012f10-0001-00a2-bd83-c73f5082dd01",
+      "wer_report_identifier": "5ea2ec4f-c33a-45d6-abb3-e1cb638c8ca1", "wer_stackhash": "StackHash_b86e", "wer_bucket": "27e31441ff53f30475e970fa26fbed16"
+    },
+    {
+      "room": "b7a3874119564a9b9ca9fb59c50a5860", "seat": "4", "pid": 199084, "creation_filetime": 134407303879173473,
+      "event1000_record": 43439, "event1000_local": "2026-12-03T08:25:32.6871472+08:00", "event1001_record": 43440,
+      "event1001_fault_tolerant_heap_record": 43441,
+      "wer_filetime": 134407311330693622, "wer_application_session": "000309ac-0001-00a2-61a5-ef12bb82dd01",
+      "wer_report_identifier": "873b0428-d388-4a6e-84b0-74a4d14ecf9e", "wer_stackhash": "StackHash_4b8a", "wer_bucket": "4c301696bc1a0c84def14fe2695cb397"
+    }
+  ]
+}

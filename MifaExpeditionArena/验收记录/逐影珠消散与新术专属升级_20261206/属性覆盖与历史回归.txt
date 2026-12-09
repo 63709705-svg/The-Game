@@ -1,0 +1,56 @@
+秘法远征 · 首获术式专属属性与历史扩展房复核
+日期为 2026-12-06。以下路径均从 MifaExpeditionArena 工程目录起算。
+
+本局专属属性
+25 个已经实现战斗模型的术式，各有伤害与施法频率。18 个术式另有一项与现有战斗参数相符的选项，共 68 个术式与属性组合。普通入口及当前角色仍遵从既有可学资格，扩展入口才开放完整目录。
+第三个选项为距离的有 SP_001、003、004、008、011、012、019。第三个选项为作用半径的有 SP_002、006、007、013、017、018、020、021。第三个选项为存续的有 SP_010、016、022。SP_005、009、014、015、023、024、025 各显示两项。
+本版采用的试玩档为伤害与施频各加 10 个百分点，距离加 10%，半径加 17%，烛桩或哨藤存续加 10%，巡火偶存续加 15%。火偶从 4.40 秒变为 5.05 秒，按原有攻击间隔可打出第五次攻击。存续以20 Hz战斗时钟取整。比例修订依据见策划第4章第103行。本次只采纳这些入口与参数，逐术正式四档数值、稀有度投放仍需核定。
+每个组合都通过现有 combat.preview_upgrade 和 combat.apply_upgrade 验证属性预览、层数、错误品质拒绝、本人的其他术式和同伴隔离、术式等级维持原值，以及清局重置。令旧有术式等级卡随后升一级，其既有伤害系数仍生效。更改前已施放箭矢保留旧伤害快照。
+
+Lua 5.4 离线专项
+入口为 playtest_assets/test_spell_attributes_offline.lua。工作区根目录执行 tools/python/python.exe -B -X utf8 "MifaExpeditionArena/验收记录/T16-02_贯烛矢穿透与构筑_20261130/离线复跑/run_lua54.py" MifaExpeditionArena test_spell_attributes_offline "<本机Y3>/Engine/Binaries/Win64/lua54.dll"。
+PASS 25 spell models, 68 eligible cards and 7 two-card pools; frozen values, ranks, forged tier, cooldown, remote seat and other spells isolated
+PASS live missile snapshots 140 / 154 damage, existing projectile not rewritten, range 900 -> 990 cm hits the outside target
+PASS base expedition trap: only the enlarged cast hits an enemy at 185 cm
+PASS familiar lifetime 88 -> 101 ticks and four -> five real attacks
+PASS real orb scheduler: ten versus eleven casts in 200 battle ticks with no generic cast-speed cards
+
+原生历史日志回放
+本次使用工作区随包 Python，在 sys.path 加入 playtest_assets 后逐项导入 verify_<专项>，调用 verify(原始房间目录, 2)。每个专项只列一场完整通过的原始双席记录。未重新启动这 25 场。每次核对原有完整拾取与选择序列、专项实战效果以及逐端同步。下列旧房由旧格式识别，说明兼容性，不能替代新版专属选择的实机取证。
+新增验收器 playtest_assets/verify_spell_upgrades.py 对新版扩展房按每次新学父奖励检查个人专属奖励、同术候选、本人原生按钮、同步回执、变化前后和层数；随后原有卡次、战斗和结算断言继续执行。
+
+专项          原房编号                         结果         原始目录
+piercing     effceaaf4c7d4cc39e3022cbf91fd3b3  两端通过  验收记录\T16-02_贯烛矢穿透与构筑_20261130\effceaaf4c7d4cc39e3022cbf91fd3b3
+lampfield    0a1c0fa961ca452bbb63c955e489b721  两端通过  验收记录\T16-02_炽灯域移动脉冲与构筑_20261130\0a1c0fa961ca452bbb63c955e489b721
+stepmark     8ece3f654ed24a1d9f3801aa4dec2ea6  两端通过  验收记录\T16-02_行震印踩印与余震_20261130\8ece3f654ed24a1d9f3801aa4dec2ea6
+beam         91161d7f55ca40a4b64b58a2fd2e0fff  两端通过  验收记录\T16-03_引灯束锁敌与断束_20261130\91161d7f55ca40a4b64b58a2fd2e0fff
+seeking      33422d59430f46138cb35ab5a7b1a16d  两端通过  验收记录\T16-03_索魁束选敌与伤害_20261130\33422d59430f46138cb35ab5a7b1a16d
+forkbeam     7cde5b829c7f4a318ed7b76a2d1f4841  两端通过  验收记录\T16-03_岔光束分摊与独立锁定_20261130\7cde5b829c7f4a318ed7b76a2d1f4841
+beamaura     ab3378ca3f05400c85759805bfaa64c9  两端通过  验收记录\T16-03_束域断束双端复测_20261202\ab3378ca3f05400c85759805bfaa64c9
+orbit        e031638df7274bda975ca7b2954b46fa  两端通过  验收记录\T16-03_巡刃环双圈与移动命中_20261202\e031638df7274bda975ca7b2954b46fa
+wings        1b1369ce51c247a783e241cd4c960dc6  两端通过  验收记录\T16-03_游翎连续追击与换靶_20261202\1b1369ce51c247a783e241cd4c960dc6
+cardinal     c1d8bcbbdeb84ee6af6fb40fc5fa70bd  两端通过  验收记录\T16-02_常规构筑四向契石与契连_20261130\c1d8bcbbdeb84ee6af6fb40fc5fa70bd
+falling      46f37f1deec74703b59020f140b0c56d  两端通过  验收记录\T16-02_坠辉预警与固定落点_20261202\46f37f1deec74703b59020f140b0c56d
+returnblade  ad61451efc33491da4d942a05cd38e39  两端通过  验收记录\T16-03_回弦刃去回程与移动回收_20261202\ad61451efc33491da4d942a05cd38e39
+familiar     2dff3585220b4b5688454abcb8fee3b3  两端通过  验收记录\T16-03_巡火偶跟随与双席攻击_20261202\2dff3585220b4b5688454abcb8fee3b3
+hexbomb      198141683b0244d8af544259879be558  两端通过  验收记录\T16-02_抛烬弹背投弹跳与分裂_20261202\198141683b0244d8af544259879be558
+phantom      c1ed3710783e4c4d8fcf5caeaaa7c2a9  两端通过  验收记录\T16-03_前驱刃扇射与穿刃_20261202\c1ed3710783e4c4d8fcf5caeaaa7c2a9
+rockyroad    96125ffcd7c7408ba1ee5bce0865a83e  两端通过  验收记录\T16-03_脊岩径移动布路与多靶伤害_20261202\96125ffcd7c7408ba1ee5bce0865a83e
+barrage      915441d4cf9e4749a9d2e60c0b3de95a  两端通过  验收记录\T16-02_落锥阵逐排落击与多靶_20261202\915441d4cf9e4749a9d2e60c0b3de95a
+scepter      ed618d6b57d74b08ad3fb43bf10985b1  两端通过  验收记录\T16-02_烛桩连阵桩距与消线_20261202\ed618d6b57d74b08ad3fb43bf10985b1
+slam         5214ad33c33948d393bbb0da7e5e7a7e  两端通过  验收记录\T16-03_夹岩击双壁收拢与命中_20261202\5214ad33c33948d393bbb0da7e5e7a7e
+scythe       178b4cbd72c94d148b314033c4a53ecd  两端通过  验收记录\T16-02_旋镰卫绕身与命中间隔_20261202\178b4cbd72c94d148b314033c4a53ecd
+swipe        734e06a2dcc3477ab3c75c66af997c0f  两端通过  验收记录\T16-03_掠幕斩近身横扫与边界_20261202\734e06a2dcc3477ab3c75c66af997c0f
+vine         867e4ee27f7f46e3b2901324b8a550f7  两端通过  验收记录\T16-02_哨藤归属与选敌间隔_20261202\867e4ee27f7f46e3b2901324b8a550f7
+dice         e7a1a3d212ec4b2c96a9b3cfbfe56768  两端通过  验收记录\T16-02_掷命方滚动点数与爆炸_20261202\e7a1a3d212ec4b2c96a9b3cfbfe56768
+tremor       e71a2ce902cf406b8d885e71c6762dd2  两端通过  验收记录\T16-03_碎地潮三震落点与重叠_20261202\e71a2ce902cf406b8d885e71c6762dd2
+buzzsaw      6dc4e68717fa4613808f5f507d659dbe  两端通过  验收记录\T16-03_追猎轮锁敌旋转与突进_20261202\6dc4e68717fa4613808f5f507d659dbe
+
+当日新增双端炽灯域实测
+实机房间 1d45d15f318d494598056df57d91ee15。原始目录 maps/EntryMap/script/.log/1d45d15f318d494598056df57d91ee15。
+重放 verify_lampfield.verify，双方各过 21 项，185 条原有同步事件一致。P1 原有 9 次按钮、专属 3 次，合计 12；P2 原有 9 次、专属 2 次，合计 11。4 个领域与 4 笔敌方命中照常，炽灯域等级 1/2 伤害 51/56.1。
+本席按钮 P1 第2槽 SP_006 frequency 1.460000 → 1.606000，父奖励 r1.p1.q2，专属奖励 r1.p1.q2.special。
+本席按钮 P1 第3槽 SP_011 frequency 0.440000 → 0.484000，父奖励 r1.p1.q5，专属奖励 r1.p1.q5.special。
+本席按钮 P1 第4槽 SP_018 frequency 1.800000 → 1.980000，父奖励 r1.p1.q8，专属奖励 r1.p1.q8.special。
+本席按钮 P2 第2槽 SP_006 frequency 1.460000 → 1.606000，父奖励 r1.p2.q2，专属奖励 r1.p2.q2.special。
+本席按钮 P2 第3槽 SP_007 frequency 0.600000 → 0.660000，父奖励 r1.p2.q6，专属奖励 r1.p2.q6.special。

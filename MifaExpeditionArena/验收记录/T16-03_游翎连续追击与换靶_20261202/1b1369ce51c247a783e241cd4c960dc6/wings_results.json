@@ -1,0 +1,166 @@
+{
+  "run": "1b1369ce51c247a783e241cd4c960dc6",
+  "seats": 2,
+  "matching_events": 883,
+  "cases_per_seat": 30,
+  "native_inputs_per_seat": 20,
+  "flights": [
+    {
+      "cast": 1,
+      "phase": "chain",
+      "rank": 1,
+      "damage": 247.5,
+      "start_tick": 151,
+      "end_tick": 168,
+      "reason": "target_cap",
+      "path_samples": 18,
+      "locks": [
+        {
+          "age": 0,
+          "role": "first",
+          "target": 148,
+          "previous": 0,
+          "reason": "cast"
+        },
+        {
+          "age": 6,
+          "role": "second",
+          "target": 149,
+          "previous": 148,
+          "reason": "hit"
+        },
+        {
+          "age": 12,
+          "role": "third",
+          "target": 150,
+          "previous": 149,
+          "reason": "hit"
+        }
+      ],
+      "external_deaths": [],
+      "hits": [
+        {
+          "age": 6,
+          "tick": 157,
+          "role": "first",
+          "target": 148,
+          "hp_after": 7752.5
+        },
+        {
+          "age": 12,
+          "tick": 163,
+          "role": "second",
+          "target": 149,
+          "hp_after": 7752.5
+        },
+        {
+          "age": 17,
+          "tick": 168,
+          "role": "third",
+          "target": 150,
+          "hp_after": 7752.5
+        }
+      ]
+    },
+    {
+      "cast": 2,
+      "phase": "redirect",
+      "rank": 2,
+      "damage": 272.25,
+      "start_tick": 197,
+      "end_tick": 217,
+      "reason": "target_cap",
+      "path_samples": 21,
+      "locks": [
+        {
+          "age": 0,
+          "role": "first",
+          "target": 185,
+          "previous": 0,
+          "reason": "cast"
+        },
+        {
+          "age": 7,
+          "role": "lost",
+          "target": 186,
+          "previous": 185,
+          "reason": "hit"
+        },
+        {
+          "age": 9,
+          "role": "next",
+          "target": 187,
+          "previous": 186,
+          "reason": "target_lost"
+        },
+        {
+          "age": 15,
+          "role": "last",
+          "target": 188,
+          "previous": 187,
+          "reason": "hit"
+        }
+      ],
+      "external_deaths": [
+        {
+          "role": "lost",
+          "target": 186,
+          "age": 8,
+          "tick": 205
+        }
+      ],
+      "hits": [
+        {
+          "age": 7,
+          "tick": 204,
+          "role": "first",
+          "target": 185,
+          "hp_after": 7727.75
+        },
+        {
+          "age": 15,
+          "tick": 212,
+          "role": "next",
+          "target": 187,
+          "hp_after": 7727.75
+        },
+        {
+          "age": 20,
+          "tick": 217,
+          "role": "last",
+          "target": 188,
+          "hp_after": 7727.75
+        }
+      ]
+    },
+    {
+      "cast": 3,
+      "phase": "empty",
+      "rank": 2,
+      "damage": 272.25,
+      "start_tick": 226,
+      "end_tick": 229,
+      "reason": "no_target",
+      "path_samples": 4,
+      "locks": [
+        {
+          "age": 0,
+          "role": "only",
+          "target": 190,
+          "previous": 0,
+          "reason": "cast"
+        }
+      ],
+      "external_deaths": [
+        {
+          "role": "only",
+          "target": 190,
+          "age": 2,
+          "tick": 228
+        }
+      ],
+      "hits": []
+    }
+  ],
+  "round_end_interrupted_age": 2
+}

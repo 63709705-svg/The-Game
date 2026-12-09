@@ -1,0 +1,20 @@
+PASS EV_001 tick=8 level2,level3,event,relic,attune inputs=event-first grants=10 p1=5 p2=5 queues=0/0
+PASS EV_001 tick=8 level2,level3,event,relic,attune inputs=chest-first grants=10 p1=5 p2=5 queues=0/0
+PASS EV_002 tick=8 level2,level3,event,relic,attune inputs=event-first grants=10 p1=5 p2=5 queues=0/0
+PASS EV_002 tick=8 level2,level3,event,relic,attune inputs=chest-first grants=10 p1=5 p2=5 queues=0/0
+PASS EV_004 tick=8 level2,level3,event,relic,attune inputs=event-first grants=10 p1=5 p2=5 queues=0/0
+PASS EV_004 tick=8 level2,level3,event,relic,attune inputs=chest-first grants=10 p1=5 p2=5 queues=0/0
+PASS EV_004 tick=8 event,level2,level3,attune,relic inputs=event-first grants=10 p1=5 p2=5 queues=0/0
+PASS EV_001 tick=8 relic,level2,level3,attune,event inputs=chest-first grants=10 p1=5 p2=5 queues=0/0
+PASS same tick level,event,relic,attune; own spell follow-up and newly earned attunement counted once, objective deduplicated
+PASS same tick event,level,attune,relic; own spell follow-up and newly earned attunement counted once, objective deduplicated
+PASS same tick relic,level,attune,event; own spell follow-up and newly earned attunement counted once, objective deduplicated
+PASS four chests in stable order: three cards, own/ban filtering, one empty seat, all empty, replay, stale/foreign claims and reentrant notice
+PASS old session closed, fresh round opens same physical ID with fresh inventory and ban list; disconnected seat forfeits its claim
+PASS previous-tick chest before two levels earned on the following tick; same-tick event and chest follow levels 2 and 3, ten unique awards
+PASS terminal tick records earned level before settlement and cancels the unopened upgrade, event and chest
+PASS seats 1/2: one reservation, one retry, natural retained, one extra at (0,500), actual projectile hit only extra; parent propagated, chains and old receipts rejected, pending cleared
+PASS seats 2/1: one reservation, one retry, natural retained, one extra at (0,500), actual projectile hit only extra; parent propagated, chains and old receipts rejected, pending cleared
+PASS boss: pause withheld extra; later natural spawned beside existing extra, cleanup retired both exactly once, no late damage or awards
+PASS round_ended: pause withheld extra; later natural spawned beside existing extra, cleanup retired both exactly once, no late damage or awards
+PASS ordinary expedition windows, four local progress and compass labels, seal and spore rewards 4+4; each seat earned Familiar ranks 1 then 2, stale and duplicate messages paid zero

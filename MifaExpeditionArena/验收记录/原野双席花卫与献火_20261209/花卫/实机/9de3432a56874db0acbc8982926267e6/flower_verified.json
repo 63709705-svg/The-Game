@@ -1,0 +1,73 @@
+{
+  "passed": true,
+  "native_clients": 1,
+  "uninterrupted_battle_clock": true,
+  "run": "9de3432a56874db0acbc8982926267e6",
+  "clients": [
+    {
+      "seat": 1,
+      "file": "lua_player01_test_account1.log",
+      "sha256": "905d614975ffb4b04f15968e6ec11ae7171061eedb961b04562dafbb0116b688",
+      "game_cases": 18,
+      "actor": "72",
+      "native": "10000065",
+      "spawn_tick": "4800",
+      "point": "start_southwest",
+      "home": [
+        "-530",
+        "-1320"
+      ],
+      "cancels": {
+        "range_761": {
+          "key": "r1.v72.1",
+          "warn": "4970",
+          "cancel": "5000"
+        },
+        "rock_cancel": {
+          "key": "r1.v72.2",
+          "warn": "5045",
+          "cancel": "5075"
+        }
+      },
+      "far_ticks": 110,
+      "first_hit": {
+        "1": {
+          "key": "r1.v72.3",
+          "warn": 5120,
+          "fire": 5150,
+          "hit": 5180,
+          "target_seat": 1,
+          "raw": 8,
+          "armor": 0.0,
+          "hp_before": 100.0,
+          "hp_after": 92.0,
+          "hp_loss": 8.0
+        }
+      },
+      "pause_tick": 5328,
+      "paused_shot": {
+        "key": "r1.v72.4",
+        "warn": 5295,
+        "fire": 5325,
+        "hit": 5355,
+        "target_seat": 1,
+        "raw": 8,
+        "armor": 0.0,
+        "hp_before": 92.0,
+        "hp_after": 84.0,
+        "hp_loss": 8.0
+      },
+      "root_samples": 606,
+      "max_motion_cm": 0.0,
+      "orb": "r1.e72.l1",
+      "xp": 6
+    }
+  ],
+  "cleanup": {
+    "run": "9de3432a56874db0acbc8982926267e6",
+    "pid": 123864,
+    "remaining": 0,
+    "verified_after_supervisor_cleanup": true,
+    "qpc_s": 69033.4998819
+  }
+}

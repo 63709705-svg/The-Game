@@ -1,0 +1,12 @@
+PASS single/two seats: ordinary chest, renewal bonus and extra chest each grant a single owner
+MEASURE normal seat=1 target_loss=10.000000 actual_heal=0.000000 hp=40.000000
+MEASURE critical seat=1 target_loss=15.000000 actual_heal=0.045000 hp=40.045000
+MEASURE non_owner seat=2 target_loss=18.000000 actual_heal=0.000000 hp=35.000000
+MEASURE overkill seat=1 target_loss=1.250000 actual_heal=0.003750 hp=39.309050
+MEASURE cap seat=1 target_loss=150.000000 actual_heal=0.010000 hp=100.000000
+MEASURE full seat=1 target_loss=15.000000 actual_heal=0.000000 hp=100.000000
+MEASURE no_hp_loss seat=1 target_loss=0.000000 actual_heal=0.000000 hp=100.000000
+PASS one piercing flight: friendly critical costs 21 HP, two enemy losses 210 and 4 return 0.642 HP total; replay unchanged
+PASS three burn pulses inherited the original critical damage; no extra roll or healing on pulses
+PASS no healing after owner death and no carried-over healing in a fresh round
+PASS two holders crit the same 20-HP target on one tick: 15+5 actual damage, personal heals 0.045+0.015; duplicate submissions give no more healing

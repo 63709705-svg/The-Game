@@ -1,0 +1,46 @@
+test_event_pin_offline
+PASS EV_001 P1 fixed slot 3 across 3->2->1, one spend, old click and latest replay rejected; P2/P3 revisions and balance unchanged.
+PASS same-tick locked imprint rejected; general fallback can be pinned, soft cap releases it, double-empty removes only P1 with one notice and zero grants.
+PASS capped pin refreshed to other legal imprints before common fallback, singleton cannot spend a spare pin, teammates awarded once.
+PASS EV_002 starts without a parent pin; EV_004 all seats empty, no award, no stuck pause or repeated empty notice.
+PASS fallback maintained original third slot and tier through shrink; restored priority pool released the fallback, and the subsequently chosen pinned imprint was awarded exactly once.
+test_banish_offline
+PASS personal ID list, foreign/empty/stale requests, basic banishment 3->2 without refill, clears pin, event general fallback, relic query contract only
+PASS imprint ban across successive events, last-card refusal keeps remaining use, same event after new round offers ID again
+PASS filtered-empty plus soft cap: only the affected seat advances, empty notice once, no compensation minted, queued event and team simulation resume
+PASS expanded levels 3-25 including slot milestones, late spell pools and personal ownership
+PASS same-batch paid reroll excludes the banished ID; peer can still choose it
+test_choice_pin_round_offline
+PASS ordinary level 2: two paid redraws kept slot 2 UG_007 tier 2, no duplicate, unchanged peer/deadline, fixed card selected
+PASS next round restores personal pin; control tick removes capped spell, fills available cards, keeps 2 redraws; old click rejected
+test_relic_chest_pin_offline
+PASS natural + extra: pin slot 3 remains at physical slot 3 with 2 then 1 card; duplicate and free reroll refused, one scroll bonus, independent child with exactly 1 pin left.
+PASS three independent hands: both personal pins survive 3->2 refresh; 2->1 removes only the ineligible pin, leaves its spent balance, rejects old revision, and completes the batch.
+PASS same-frame ownership change and banish of pinned candidate: both release cleanly; no refunded pin, no duplicate charge, no stale grant.
+test_relic_queue_offline
+PASS same tick level,event,relic,attune; own spell follow-up and newly earned attunement counted once, objective deduplicated
+PASS same tick event,level,attune,relic; own spell follow-up and newly earned attunement counted once, objective deduplicated
+PASS same tick relic,level,attune,event; own spell follow-up and newly earned attunement counted once, objective deduplicated
+PASS four chests in stable order: three cards, own/ban filtering, one empty seat, all empty, replay, stale/foreign claims and reentrant notice
+PASS old session closed, fresh round opens same physical ID with fresh inventory and ban list; disconnected seat forfeits its claim
+PASS previous-tick chest before two levels earned on the following tick; same-tick event and chest follow levels 2 and 3, ten unique awards
+PASS terminal tick records earned level before settlement and cancels the unopened upgrade, event and chest
+test_cardinal_imprint_offline
+MEASURE P1 rank=0 directions=4 volleys=1 hit_each=1 loss_each=118
+MEASURE P2 rank=1 directions=5 volleys=2 hit_each=2 loss_each=236
+MEASURE P3 rank=3 directions=7 volleys=1 hit_each=1 loss_each=118
+MEASURE P4 rank=6 directions=10 volleys=1 hit_each=1 loss_each=118
+PASS seal eligibility and owner isolation, three-choice pool, idempotent award, six-rank cap, four original axes, unique extra directions and cast-time repeat snapshot
+test_wings_imprint_offline
+PASS real seal awards, required spell, full three-choice pool, owner isolation and duplicate submission
+MEASURE P1 rank=0 distinct_targets=3 loss_each=165 remaining_untouched=4
+MEASURE P2 rank=1 distinct_targets=4 loss_each=165 remaining_untouched=3
+MEASURE P3 rank=2 distinct_targets=5 loss_each=165 remaining_untouched=2
+MEASURE P4 rank=3 distinct_targets=6 loss_each=165 remaining_untouched=1
+PASS cast snapshots keep their original cap, each target takes one hit per flight, and a cap-six flight ends after two available targets
+test_familiar_imprint_offline
+MEASURE P1 rank=0 pets=1 first_attack_tick=20 target_loss=128
+MEASURE P2 rank=1 pets=2 first_attack_tick=20 target_loss=256
+MEASURE P3 rank=3 pets=4 first_attack_tick=20 target_loss=512
+MEASURE P4 rank=6 pets=7 first_attack_tick=20 target_loss=896
+PASS P4 overlapped 7+7 summons, each batch expired at its own age 88. P3 departure removed its 8 summons only; per-owner positions and per-cast action counts verified.

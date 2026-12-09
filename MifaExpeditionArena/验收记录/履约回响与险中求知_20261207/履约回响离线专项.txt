@@ -1,0 +1,37 @@
+test_objective_healing_offline
+MEASURE objectives=0 potion=20.000 shared=10.000 capped=10.000 capped_share=5.000 CH012=24.000 dodge=8.000 critical=0.600 shard=1.000 level=10.000 regen=2.000 full=0.000 full_share=0 max_gain=40
+MEASURE objectives=1 potion=26.000 shared=13.000 capped=10.000 capped_share=5.000 CH012=31.200 dodge=10.400 critical=0.780 shard=1.300 level=13.000 regen=2.600 full=0.000 full_share=0 max_gain=40
+MEASURE objectives=2 potion=32.000 shared=16.000 capped=10.000 capped_share=5.000 CH012=38.400 dodge=12.800 critical=0.960 shard=1.600 level=16.000 regen=3.200 full=0.000 full_share=0 max_gain=40
+PASS 0/1/2 objectives, retroactive grants, all six direct healing sources, CH_012 role base, capped dual-holder shares, full HP +40 max last, duplicate receipt/claim/level/hit and run reset.
+test_objective_heal_inputs_offline
+PASS objective history before acquiring a relic: 0, 1, 2; repeated, stale and previous-round events ignored. Departed seat excluded; new run starts at zero.
+test_health_potion_offline
+PASS natural death roll 50/1000, WenZhu 55/1000, one drop per life, radius 96.000/96.001 cm, two-seat tie, full-health exclusion, 7 actual heal, CH_012 +24 and no pickup XP, boss clear.
+PASS trio contested real pickup: actual 10, ally heal 5/2, owner max +40 last; no cascading with another dual holder, reentrant retries gone. Full health +0/+40, two bottles +80, nearest-seat win, departed exclusion, role and run reset.
+PASS production combat.resolve spell kill credited to P1, roll 55 eligible; duplicate hit cannot drop twice; round settlement removes ground item once and disables old claims.
+test_dodge_heal_offline
+MEASURE unarmored_hit attack=40 before=65.000000 after=25.000000 delta=-40.000000 roll=100 replay=refused
+MEASURE unarmored_dodge attack=40 before=65.000000 after=73.000000 delta=+8.000000 roll=1 replay=refused
+MEASURE otherwise_lethal attack=40 before=2.000000 after=10.000000 delta=+8.000000 roll=1 replay=refused
+MEASURE teammate_dodge attack=40 before=65.000000 after=65.000000 delta=+0.000000 roll=1 replay=refused
+MEASURE armored_hit attack=40 before=65.000000 after=30.941689 delta=-34.058311 roll=100 replay=refused
+MEASURE armored_dodge attack=40 before=65.000000 after=71.811662 delta=+6.811662 roll=1 replay=refused
+MEASURE near_max attack=40 before=98.000000 after=100.000000 delta=+2.000000 roll=1 replay=refused
+MEASURE full attack=40 before=100.000000 after=100.000000 delta=+0.000000 roll=1 replay=refused
+MEASURE cross_tier attack=40 before=60.000000 after=65.038589 delta=+5.038589 roll=1 replay=refused
+MEASURE after_tier attack=1 before=65.038589 after=64.187131 delta=-0.851458 roll=100 replay=refused
+MEASURE new_run attack=40 before=65.000000 after=65.000000 delta=+0.000000 roll=1 replay=refused
+PASS ordinary and ranged enemy hits, armor and HP tier sampling, friendly dodge exclusion, seat ownership, capped healing, replay and reset.
+test_crit_heal_offline
+PASS single/two seats: ordinary chest, renewal bonus and extra chest each grant a single owner
+MEASURE normal seat=1 target_loss=10.000000 actual_heal=0.000000 hp=40.000000
+MEASURE critical seat=1 target_loss=15.000000 actual_heal=0.045000 hp=40.045000
+MEASURE non_owner seat=2 target_loss=18.000000 actual_heal=0.000000 hp=35.000000
+MEASURE overkill seat=1 target_loss=1.250000 actual_heal=0.003750 hp=39.309050
+MEASURE cap seat=1 target_loss=150.000000 actual_heal=0.010000 hp=100.000000
+MEASURE full seat=1 target_loss=15.000000 actual_heal=0.000000 hp=100.000000
+MEASURE no_hp_loss seat=1 target_loss=0.000000 actual_heal=0.000000 hp=100.000000
+PASS one piercing flight: friendly critical costs 21 HP, two enemy losses 210 and 4 return 0.642 HP total; replay unchanged
+PASS three burn pulses inherited the original critical damage; no extra roll or healing on pulses
+PASS no healing after owner death and no carried-over healing in a fresh round
+PASS two holders crit the same 20-HP target on one tick: 15+5 actual damage, personal heals 0.045+0.015; duplicate submissions give no more healing

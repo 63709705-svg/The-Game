@@ -1,0 +1,254 @@
+{
+  "run": "67856304ec3341e88815af978d9c04d3",
+  "matches": [
+    {
+      "seat": "4",
+      "tick": 330,
+      "tid": 157504,
+      "verified_stack": "verified_two_contexts_and_bytes",
+      "counts": [
+        {
+          "rcx_remaining_bytes": 1253456,
+          "r8_input_bytes": 4194304,
+          "al_fill_byte": 0,
+          "destination_page_offset": 0
+        },
+        {
+          "rcx_remaining_bytes": 1138768,
+          "r8_input_bytes": 4194304,
+          "al_fill_byte": 0,
+          "destination_page_offset": 0
+        }
+      ],
+      "reservation": {
+        "after_snapshots": true,
+        "begin_qpc": 62655.9849787,
+        "query_calls": 10,
+        "sample": "second",
+        "start_page_offset": 80,
+        "last_byte_page_offset": 79,
+        "remaining_at_selected_sample": 1138768,
+        "current_page_offset": 0,
+        "current_on_page_boundary": true,
+        "start_current_last_same_reservation": true,
+        "sample_page_states": [
+          {
+            "state": "MEM_COMMIT",
+            "type": "MEM_PRIVATE",
+            "protect": 4
+          },
+          {
+            "state": "MEM_COMMIT",
+            "type": "MEM_PRIVATE",
+            "protect": 4
+          },
+          {
+            "state": "MEM_COMMIT",
+            "type": "MEM_PRIVATE",
+            "protect": 4
+          }
+        ],
+        "reservation_bytes": 4210688,
+        "committed_bytes": 4198400,
+        "segments": [
+          {
+            "state": "MEM_RESERVE",
+            "type": "MEM_PRIVATE",
+            "bytes": 8192,
+            "protect": 0,
+            "allocation_protect": 4
+          },
+          {
+            "state": "MEM_COMMIT",
+            "type": "MEM_PRIVATE",
+            "bytes": 4198400,
+            "protect": 4,
+            "allocation_protect": 4
+          },
+          {
+            "state": "MEM_RESERVE",
+            "type": "MEM_PRIVATE",
+            "bytes": 4096,
+            "protect": 0,
+            "allocation_protect": 4
+          }
+        ],
+        "capacity_group": "other",
+        "status": "verified_at_query_time",
+        "end_qpc": 62655.9851343,
+        "query_ms": 0.1556,
+        "after_second_walk_ms": 0.6992
+      },
+      "inside_native_frame": [
+        {
+          "marker": "first_context",
+          "begin": 62655.9539489,
+          "end": 62655.9700595,
+          "frame_start": 62655.8741794,
+          "frame_end": 62656.0549004,
+          "frame_duration_ms": 180.721,
+          "elapsed_before_ms": 79.77,
+          "remaining_after_ms": 84.841,
+          "wholly_inside": true,
+          "prior_present_call_ms": 0.2881,
+          "present_tid": 164856,
+          "peer_presents_in_interval": {
+            "1": 12,
+            "2": 4,
+            "3": 11
+          }
+        },
+        {
+          "marker": "second_context",
+          "begin": 62655.9713167,
+          "end": 62655.9838424,
+          "frame_start": 62655.8741794,
+          "frame_end": 62656.0549004,
+          "frame_duration_ms": 180.721,
+          "elapsed_before_ms": 97.137,
+          "remaining_after_ms": 71.058,
+          "wholly_inside": true,
+          "prior_present_call_ms": 0.2881,
+          "present_tid": 164856,
+          "peer_presents_in_interval": {
+            "1": 12,
+            "2": 4,
+            "3": 11
+          }
+        }
+      ],
+      "query_started_after_second_walk": true,
+      "query_started_after_stability_checks": true,
+      "decrease_in_remaining_bytes": 114688,
+      "consistent_page_offsets": [
+        true,
+        true
+      ]
+    },
+    {
+      "seat": "4",
+      "tick": 5830,
+      "tid": 164984,
+      "verified_stack": "verified_two_contexts_and_bytes",
+      "counts": [
+        {
+          "rcx_remaining_bytes": 6590544,
+          "r8_input_bytes": 8388608,
+          "al_fill_byte": 0,
+          "destination_page_offset": 0
+        },
+        {
+          "rcx_remaining_bytes": 6066256,
+          "r8_input_bytes": 8388608,
+          "al_fill_byte": 0,
+          "destination_page_offset": 0
+        }
+      ],
+      "reservation": {
+        "after_snapshots": true,
+        "begin_qpc": 62941.5034752,
+        "query_calls": 10,
+        "sample": "second",
+        "start_page_offset": 80,
+        "last_byte_page_offset": 79,
+        "remaining_at_selected_sample": 6066256,
+        "current_page_offset": 0,
+        "current_on_page_boundary": true,
+        "start_current_last_same_reservation": true,
+        "sample_page_states": [
+          {
+            "state": "MEM_COMMIT",
+            "type": "MEM_PRIVATE",
+            "protect": 4
+          },
+          {
+            "state": "MEM_COMMIT",
+            "type": "MEM_PRIVATE",
+            "protect": 4
+          },
+          {
+            "state": "MEM_COMMIT",
+            "type": "MEM_PRIVATE",
+            "protect": 4
+          }
+        ],
+        "reservation_bytes": 8433664,
+        "committed_bytes": 8392704,
+        "segments": [
+          {
+            "state": "MEM_RESERVE",
+            "type": "MEM_PRIVATE",
+            "bytes": 36864,
+            "protect": 0,
+            "allocation_protect": 4
+          },
+          {
+            "state": "MEM_COMMIT",
+            "type": "MEM_PRIVATE",
+            "bytes": 8392704,
+            "protect": 4,
+            "allocation_protect": 4
+          },
+          {
+            "state": "MEM_RESERVE",
+            "type": "MEM_PRIVATE",
+            "bytes": 4096,
+            "protect": 0,
+            "allocation_protect": 4
+          }
+        ],
+        "capacity_group": "other",
+        "status": "verified_at_query_time",
+        "end_qpc": 62941.5037431,
+        "query_ms": 0.2679,
+        "after_second_walk_ms": 0.8268
+      },
+      "inside_native_frame": [
+        {
+          "marker": "first_context",
+          "begin": 62941.4598945,
+          "end": 62941.4864639,
+          "frame_start": 62941.336916199994,
+          "frame_end": 62942.198688,
+          "frame_duration_ms": 861.7718,
+          "elapsed_before_ms": 122.978,
+          "remaining_after_ms": 712.224,
+          "wholly_inside": true,
+          "prior_present_call_ms": 0.2474,
+          "present_tid": 164856,
+          "peer_presents_in_interval": {
+            "1": 51,
+            "2": 50,
+            "3": 49
+          }
+        },
+        {
+          "marker": "second_context",
+          "begin": 62941.4881621,
+          "end": 62941.5020125,
+          "frame_start": 62941.336916199994,
+          "frame_end": 62942.198688,
+          "frame_duration_ms": 861.7718,
+          "elapsed_before_ms": 151.246,
+          "remaining_after_ms": 696.675,
+          "wholly_inside": true,
+          "prior_present_call_ms": 0.2474,
+          "present_tid": 164856,
+          "peer_presents_in_interval": {
+            "1": 51,
+            "2": 50,
+            "3": 49
+          }
+        }
+      ],
+      "query_started_after_second_walk": true,
+      "query_started_after_stability_checks": true,
+      "decrease_in_remaining_bytes": 524288,
+      "consistent_page_offsets": [
+        true,
+        true
+      ]
+    }
+  ],
+  "interpretation": "记录位于两次快照之后。页边界、预约容量及提交属性可以核验；磁盘缺页、驻留状况与延迟占比需要额外实证。"
+}

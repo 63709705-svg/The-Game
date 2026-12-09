@@ -1,0 +1,60 @@
+{
+  "任务": "T15-05",
+  "范围": "占位版双端",
+  "场景": "dropevent",
+  "结果": "未通过",
+  "运行编号": "d6e634ff6dda4ad1b69273990e8f9f86",
+  "原生会话": "1795796085",
+  "断开方式": "terminate_verified_job_member",
+  "P2进程": 115932,
+  "P1进程": 126748,
+  "等待批次": "r1.EV_002",
+  "等待拍": 22,
+  "原始证据SHA256": {
+    "lua_player01_test_account1.log": "1a891df680c2675599701c85dd32ad8971cbfe426128cb91bafae9539ab0f25e",
+    "lua_player02_test_account2.log": "6182138ef348d5e366951b5ddd0dd7d7c8bb2f524a504fddbeb9741234e9a3bd",
+    "peer-interruption.json": "9f63dbbd0886ec355dbd7e39faa41d7c6998aa49b341915a82167b3d9a3a2d1e"
+  },
+  "诊断": "仅记实测，未确证锁步停滞",
+  "选卡期限拍数": 400,
+  "等待采样": [
+    {
+      "after": "5",
+      "p1": "1",
+      "p2": "1",
+      "tick_now": "22",
+      "paused": "1",
+      "choice_ticks_left": "280",
+      "counter_ns": "1827767670046400"
+    },
+    {
+      "after": "30",
+      "p1": "1",
+      "p2": "1",
+      "tick_now": "242",
+      "paused": "0",
+      "choice_ticks_left": "0",
+      "counter_ns": "1827792669077100"
+    },
+    {
+      "after": "90",
+      "p1": "1",
+      "p2": "1",
+      "tick_now": "1442",
+      "paused": "0",
+      "choice_ticks_left": "0",
+      "counter_ns": "1827852668263000"
+    }
+  ],
+  "关闭批次": true,
+  "P2离席通知": [],
+  "会话原生结束": false,
+  "P2实际获卡次数": 1,
+  "场景错误": [
+    ".../maps/EntryMap/script/mifa_native_scenario.lua:18:_missing_native_peer_loss"
+  ],
+  "原生截图SHA256": {
+    "dropevent_d6e634ff6dda4ad1b69273990e8f9f86_p1_wait.png": "acaf588925db04ebb3765c40b07802a980977b9a6ec9237cd4f018060164a3fa",
+    "dropevent_d6e634ff6dda4ad1b69273990e8f9f86_p2_wait.png": "051e81ecc491b2507413b2e4416e360d956d8b84198fa926d9f09e4c87e76deb"
+  }
+}

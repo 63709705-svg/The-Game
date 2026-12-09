@@ -1,0 +1,20 @@
+QA004 mode=default spell=SP_003 scenario=intercept owner_hp=100.000 ally_hp=98.400 enemy_hp=1000.000 owner_hits=0 ally_hits=1 enemy_hits=0 cast=r1.s1 receipts=p1>t2;enemy_burn=0;death_credit=0 activator=-
+QA004 mode=on spell=SP_003 scenario=clear owner_hp=100.000 ally_hp=100.000 enemy_hp=984.000 owner_hits=0 ally_hits=0 enemy_hits=1 cast=r1.s1 receipts=p1>t10;enemy_burn=1;death_credit=0 activator=-
+QA004 mode=on spell=SP_003 scenario=intercept owner_hp=100.000 ally_hp=98.400 enemy_hp=1000.000 owner_hits=0 ally_hits=1 enemy_hits=0 cast=r1.s1 receipts=p1>t2;enemy_burn=0;death_credit=0 activator=-
+QA004 mode=on spell=SP_003 scenario=ghost owner_hp=100.000 ally_hp=100.000 enemy_hp=984.000 owner_hits=0 ally_hits=0 enemy_hits=1 cast=r1.s1 receipts=p1>t10;enemy_burn=1;death_credit=0 activator=-
+QA004 mode=on spell=SP_003 scenario=immune owner_hp=100.000 ally_hp=100.000 enemy_hp=984.000 owner_hits=0 ally_hits=0 enemy_hits=1 cast=r1.s1 receipts=p1>t10;enemy_burn=1;death_credit=0 activator=-
+QA004 mode=on spell=SP_003 scenario=lethal owner_hp=100.000 ally_hp=0.000 enemy_hp=1.000 owner_hits=0 ally_hits=1 enemy_hits=0 cast=r1.s1 receipts=p1>t2;enemy_burn=0;death_credit=1 activator=-
+QA004 mode=on spell=SP_007 scenario=contact owner_hp=100.000 ally_hp=96.800 enemy_hp=968.000 owner_hits=0 ally_hits=1 enemy_hits=1 cast=1 receipts=p1>t10;ally_hits=1;enemy_burn=1 activator=10
+QA004 mode=on spell=SP_007 scenario=timeout owner_hp=100.000 ally_hp=96.800 enemy_hp=968.000 owner_hits=0 ally_hits=1 enemy_hits=1 cast=1 receipts=p1>t10;ally_hits=1;enemy_burn=1 activator=0
+QA004 mode=on spell=SP_009 scenario=impact owner_hp=100.000 ally_hp=76.160 enemy_hp=761.600 owner_hits=0 ally_hits=1 enemy_hits=1 cast=1 receipts=p1>t10;ally_hits=1;enemy_burn=1 activator=0
+QA004 mode=on spell=SP_003 scenario=armored_crit target=2 armor=16 direct=15 hp_loss=1.277186658 caster_heal=0.000000 draws=1
+QA004 mode=off spell=SP_003 scenario=clear owner_hp=100.000 ally_hp=100.000 enemy_hp=984.000 owner_hits=0 ally_hits=0 enemy_hits=1 cast=r1.s1 receipts=p1>t10;enemy_burn=1;death_credit=0 activator=-
+QA004 mode=off spell=SP_003 scenario=intercept owner_hp=100.000 ally_hp=100.000 enemy_hp=984.000 owner_hits=0 ally_hits=0 enemy_hits=1 cast=r1.s1 receipts=p1>t10;enemy_burn=1;death_credit=0 activator=-
+QA004 mode=off spell=SP_003 scenario=ghost owner_hp=100.000 ally_hp=100.000 enemy_hp=984.000 owner_hits=0 ally_hits=0 enemy_hits=1 cast=r1.s1 receipts=p1>t10;enemy_burn=1;death_credit=0 activator=-
+QA004 mode=off spell=SP_003 scenario=immune owner_hp=100.000 ally_hp=100.000 enemy_hp=984.000 owner_hits=0 ally_hits=0 enemy_hits=1 cast=r1.s1 receipts=p1>t10;enemy_burn=1;death_credit=0 activator=-
+QA004 mode=off spell=SP_003 scenario=lethal owner_hp=100.000 ally_hp=1.000 enemy_hp=0.000 owner_hits=0 ally_hits=0 enemy_hits=1 cast=r1.s1 receipts=p1>t10;enemy_burn=0;death_credit=1 activator=-
+QA004 mode=off spell=SP_007 scenario=contact owner_hp=100.000 ally_hp=100.000 enemy_hp=968.000 owner_hits=0 ally_hits=0 enemy_hits=1 cast=1 receipts=p1>t10;ally_hits=0;enemy_burn=1 activator=10
+QA004 mode=off spell=SP_007 scenario=timeout owner_hp=100.000 ally_hp=100.000 enemy_hp=968.000 owner_hits=0 ally_hits=0 enemy_hits=1 cast=1 receipts=p1>t10;ally_hits=0;enemy_burn=1 activator=0
+QA004 mode=off spell=SP_009 scenario=impact owner_hp=100.000 ally_hp=100.000 enemy_hp=761.600 owner_hits=0 ally_hits=0 enemy_hits=1 cast=1 receipts=p1>t10;ally_hits=0;enemy_burn=1 activator=0
+QA004 mode=off spell=SP_003 scenario=armored_crit target=10 armor=0 direct=15 hp_loss=15.000000000 caster_heal=0.045000 draws=1
+QA004 PASS 19 encounters

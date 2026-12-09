@@ -1,0 +1,1010 @@
+{
+  "protocol": "T02-06",
+  "units": "cm, 20 Hz",
+  "rules": {
+    "speed_relative_tolerance": 0.05,
+    "stop_stable_cm": 1.0,
+    "stop_latency_ticks": 2,
+    "wall_stable_cm": 5.0,
+    "choice_position_cm": 1.0,
+    "peer_agreement_cm": 0.1
+  },
+  "files": {
+    "P1": {
+      "file": "lua_player01_test_account1.log",
+      "run": "416f8fb71ef2429e9a345965d747d2a6",
+      "sha256": "30ed8427338ed20f884d47717150f68ea84d158b7e4f8b6fc38d462908b57847"
+    },
+    "P2": {
+      "file": "lua_player02_test_account2.log",
+      "run": "416f8fb71ef2429e9a345965d747d2a6",
+      "sha256": "354613f183a3da4cc2afdeb0d1dd6aed9551c06bca71909fd61c3df966c5ddbf"
+    }
+  },
+  "clients": {
+    "P1": {
+      "scenario_card_input": "external_mouse",
+      "suite_end": {
+        "status": "通过"
+      },
+      "owner_edges": {
+        "status": "通过",
+        "local_key_edges": 10,
+        "source": "local_handler_injection"
+      },
+      "native_choice_trace": {
+        "INPAIR_CARD_READY": [
+          {
+            "line": 991,
+            "log_time": "11-27 22:28:08.533",
+            "tick": "460",
+            "seat": "1",
+            "index": "1",
+            "batch": "r1.level2",
+            "option": "UG_006",
+            "x": "682.00",
+            "y": "555.00",
+            "width": "1920",
+            "height": "1080"
+          }
+        ],
+        "CHOICE_INPUT_SENT": [
+          {
+            "line": 2330,
+            "log_time": "11-27 22:28:41.867",
+            "tick": "460",
+            "source": "1",
+            "batch": "r1.level2",
+            "reward": "r1.p1.q1",
+            "option": "UG_006",
+            "origin": "ui"
+          }
+        ],
+        "CHOICE_INPUT_SYNC": [
+          {
+            "line": 2335,
+            "log_time": "11-27 22:28:41.933",
+            "tick": "460",
+            "source": "1",
+            "batch": "r1.level2",
+            "reward": "r1.p1.q1",
+            "option": "UG_006",
+            "origin": "ui",
+            "accepted": "1",
+            "reason": "applied"
+          },
+          {
+            "line": 2374,
+            "log_time": "11-27 22:28:42.833",
+            "tick": "460",
+            "source": "2",
+            "batch": "r1.level2",
+            "reward": "r1.p2.q1",
+            "option": "UG_006",
+            "origin": "ui",
+            "accepted": "1",
+            "reason": "applied"
+          }
+        ],
+        "INPAIR_ERROR": []
+      },
+      "P1": {
+        "speed": {
+          "status": "通过",
+          "duration_s": 1,
+          "comparable_conditions": true,
+          "direction_difference_deg": 45.0,
+          "ratio": 1.00001,
+          "axis": {
+            "ticks": [
+              38,
+              58
+            ],
+            "mask": 1,
+            "source": "injected",
+            "start_xy_cm": [
+              573.333,
+              800.0
+            ],
+            "end_xy_cm": [
+              773.333,
+              800.0
+            ],
+            "displacement_cm": 200.0,
+            "path_cm": 200.0,
+            "native_speeds_cm_s": [
+              200.0
+            ],
+            "road_states": [
+              0
+            ]
+          },
+          "diagonal": {
+            "ticks": [
+              131,
+              151
+            ],
+            "mask": 9,
+            "source": "injected",
+            "start_xy_cm": [
+              558.521,
+              851.854
+            ],
+            "end_xy_cm": [
+              699.943,
+              993.276
+            ],
+            "displacement_cm": 200.001,
+            "path_cm": 200.001,
+            "native_speeds_cm_s": [
+              200.0
+            ],
+            "road_states": [
+              0
+            ]
+          }
+        },
+        "stop_axis": {
+          "status": "通过",
+          "release_tick": 64,
+          "first_sample_tick": 65,
+          "native_stop_ticks": [
+            64
+          ],
+          "input_source": "injected",
+          "settled_after_ticks": 1,
+          "settled_after_ms": 50,
+          "max_travel_after_release_cm": 0.0,
+          "stable_window_steps": [
+            7,
+            25
+          ],
+          "stable_diameter_cm": 0
+        },
+        "stop_diagonal": {
+          "status": "通过",
+          "release_tick": 158,
+          "first_sample_tick": 158,
+          "native_stop_ticks": [
+            158
+          ],
+          "input_source": "injected",
+          "settled_after_ticks": 1,
+          "settled_after_ms": 50,
+          "max_travel_after_release_cm": 6.667,
+          "stable_window_steps": [
+            7,
+            25
+          ],
+          "stable_diameter_cm": 0
+        },
+        "wall_ns": {
+          "status": "通过",
+          "side": "north",
+          "pressed_mask": 1,
+          "samples": 90,
+          "stable_samples": 30,
+          "stable_tick_range": [
+            260,
+            289
+          ],
+          "advance_cm": 253.333,
+          "min_gap_cm": 46.667,
+          "stable_gap_range_cm": [
+            46.667,
+            46.667
+          ],
+          "normal_range_cm": 0.0,
+          "position_diameter_cm": 0,
+          "native_moving_state_transitions": 0
+        },
+        "wall_ew": {
+          "status": "通过",
+          "side": "east",
+          "pressed_mask": 8,
+          "samples": 90,
+          "stable_samples": 30,
+          "stable_tick_range": [
+            374,
+            403
+          ],
+          "advance_cm": 251.577,
+          "min_gap_cm": 48.423,
+          "stable_gap_range_cm": [
+            48.423,
+            48.423
+          ],
+          "normal_range_cm": 0.0,
+          "position_diameter_cm": 0,
+          "native_moving_state_transitions": 0
+        },
+        "choice": {
+          "status": "通过",
+          "option": "UG_006",
+          "batch": "r1.level2",
+          "input_tick": 460,
+          "positive_control_move_commands": 51,
+          "card_command_types": {
+            "5": 1
+          },
+          "move_commands": 0,
+          "before_samples": 17,
+          "open_samples": 691,
+          "after_samples": 45,
+          "post_click_ticks": 44,
+          "position_diameter_cm": 0
+        }
+      },
+      "P2": {
+        "speed": {
+          "status": "通过",
+          "duration_s": 1,
+          "comparable_conditions": true,
+          "direction_difference_deg": 45.0,
+          "ratio": 1.00001,
+          "axis": {
+            "ticks": [
+              38,
+              58
+            ],
+            "mask": 1,
+            "source": "injected",
+            "start_xy_cm": [
+              573.333,
+              1300.0
+            ],
+            "end_xy_cm": [
+              773.333,
+              1300.0
+            ],
+            "displacement_cm": 200.0,
+            "path_cm": 200.0,
+            "native_speeds_cm_s": [
+              200.0
+            ],
+            "road_states": [
+              0
+            ]
+          },
+          "diagonal": {
+            "ticks": [
+              131,
+              151
+            ],
+            "mask": 9,
+            "source": "injected",
+            "start_xy_cm": [
+              558.521,
+              1351.854
+            ],
+            "end_xy_cm": [
+              699.943,
+              1493.276
+            ],
+            "displacement_cm": 200.001,
+            "path_cm": 200.001,
+            "native_speeds_cm_s": [
+              200.0
+            ],
+            "road_states": [
+              0
+            ]
+          }
+        },
+        "stop_axis": {
+          "status": "通过",
+          "release_tick": 64,
+          "first_sample_tick": 65,
+          "native_stop_ticks": [
+            64
+          ],
+          "input_source": "injected",
+          "settled_after_ticks": 1,
+          "settled_after_ms": 50,
+          "max_travel_after_release_cm": 0.0,
+          "stable_window_steps": [
+            7,
+            25
+          ],
+          "stable_diameter_cm": 0
+        },
+        "stop_diagonal": {
+          "status": "通过",
+          "release_tick": 158,
+          "first_sample_tick": 158,
+          "native_stop_ticks": [
+            158
+          ],
+          "input_source": "injected",
+          "settled_after_ticks": 1,
+          "settled_after_ms": 50,
+          "max_travel_after_release_cm": 6.667,
+          "stable_window_steps": [
+            7,
+            25
+          ],
+          "stable_diameter_cm": 0
+        },
+        "wall_ns": {
+          "status": "通过",
+          "side": "south",
+          "pressed_mask": 4,
+          "samples": 90,
+          "stable_samples": 30,
+          "stable_tick_range": [
+            260,
+            289
+          ],
+          "advance_cm": 253.333,
+          "min_gap_cm": 46.667,
+          "stable_gap_range_cm": [
+            46.667,
+            46.667
+          ],
+          "normal_range_cm": 0.0,
+          "position_diameter_cm": 0,
+          "native_moving_state_transitions": 0
+        },
+        "wall_ew": {
+          "status": "通过",
+          "side": "west",
+          "pressed_mask": 2,
+          "samples": 90,
+          "stable_samples": 30,
+          "stable_tick_range": [
+            374,
+            403
+          ],
+          "advance_cm": 253.333,
+          "min_gap_cm": 46.667,
+          "stable_gap_range_cm": [
+            46.667,
+            46.667
+          ],
+          "normal_range_cm": 0.0,
+          "position_diameter_cm": 0,
+          "native_moving_state_transitions": 0
+        },
+        "choice": {
+          "status": "通过",
+          "option": "UG_006",
+          "batch": "r1.level2",
+          "input_tick": 460,
+          "positive_control_move_commands": 51,
+          "card_command_types": {
+            "5": 1
+          },
+          "move_commands": 0,
+          "before_samples": 17,
+          "open_samples": 691,
+          "after_samples": 45,
+          "post_click_ticks": 44,
+          "position_diameter_cm": 0
+        }
+      }
+    },
+    "P2": {
+      "scenario_card_input": "external_mouse",
+      "suite_end": {
+        "status": "通过"
+      },
+      "owner_edges": {
+        "status": "通过",
+        "local_key_edges": 10,
+        "source": "local_handler_injection"
+      },
+      "native_choice_trace": {
+        "INPAIR_CARD_READY": [
+          {
+            "line": 987,
+            "log_time": "11-27 22:28:08.533",
+            "tick": "460",
+            "seat": "2",
+            "index": "1",
+            "batch": "r1.level2",
+            "option": "UG_006",
+            "x": "682.00",
+            "y": "555.00",
+            "width": "1920",
+            "height": "1080"
+          }
+        ],
+        "CHOICE_INPUT_SENT": [
+          {
+            "line": 2362,
+            "log_time": "11-27 22:28:42.767",
+            "tick": "460",
+            "source": "2",
+            "batch": "r1.level2",
+            "reward": "r1.p2.q1",
+            "option": "UG_006",
+            "origin": "ui"
+          }
+        ],
+        "CHOICE_INPUT_SYNC": [
+          {
+            "line": 2323,
+            "log_time": "11-27 22:28:41.933",
+            "tick": "460",
+            "source": "1",
+            "batch": "r1.level2",
+            "reward": "r1.p1.q1",
+            "option": "UG_006",
+            "origin": "ui",
+            "accepted": "1",
+            "reason": "applied"
+          },
+          {
+            "line": 2368,
+            "log_time": "11-27 22:28:42.833",
+            "tick": "460",
+            "source": "2",
+            "batch": "r1.level2",
+            "reward": "r1.p2.q1",
+            "option": "UG_006",
+            "origin": "ui",
+            "accepted": "1",
+            "reason": "applied"
+          }
+        ],
+        "INPAIR_ERROR": []
+      },
+      "P1": {
+        "speed": {
+          "status": "通过",
+          "duration_s": 1,
+          "comparable_conditions": true,
+          "direction_difference_deg": 45.0,
+          "ratio": 1.00001,
+          "axis": {
+            "ticks": [
+              38,
+              58
+            ],
+            "mask": 1,
+            "source": "injected",
+            "start_xy_cm": [
+              573.333,
+              800.0
+            ],
+            "end_xy_cm": [
+              773.333,
+              800.0
+            ],
+            "displacement_cm": 200.0,
+            "path_cm": 200.0,
+            "native_speeds_cm_s": [
+              200.0
+            ],
+            "road_states": [
+              0
+            ]
+          },
+          "diagonal": {
+            "ticks": [
+              131,
+              151
+            ],
+            "mask": 9,
+            "source": "injected",
+            "start_xy_cm": [
+              558.521,
+              851.854
+            ],
+            "end_xy_cm": [
+              699.943,
+              993.276
+            ],
+            "displacement_cm": 200.001,
+            "path_cm": 200.001,
+            "native_speeds_cm_s": [
+              200.0
+            ],
+            "road_states": [
+              0
+            ]
+          }
+        },
+        "stop_axis": {
+          "status": "通过",
+          "release_tick": 64,
+          "first_sample_tick": 65,
+          "native_stop_ticks": [
+            64
+          ],
+          "input_source": "injected",
+          "settled_after_ticks": 1,
+          "settled_after_ms": 50,
+          "max_travel_after_release_cm": 0.0,
+          "stable_window_steps": [
+            7,
+            25
+          ],
+          "stable_diameter_cm": 0
+        },
+        "stop_diagonal": {
+          "status": "通过",
+          "release_tick": 158,
+          "first_sample_tick": 158,
+          "native_stop_ticks": [
+            158
+          ],
+          "input_source": "injected",
+          "settled_after_ticks": 1,
+          "settled_after_ms": 50,
+          "max_travel_after_release_cm": 6.667,
+          "stable_window_steps": [
+            7,
+            25
+          ],
+          "stable_diameter_cm": 0
+        },
+        "wall_ns": {
+          "status": "通过",
+          "side": "north",
+          "pressed_mask": 1,
+          "samples": 90,
+          "stable_samples": 30,
+          "stable_tick_range": [
+            260,
+            289
+          ],
+          "advance_cm": 253.333,
+          "min_gap_cm": 46.667,
+          "stable_gap_range_cm": [
+            46.667,
+            46.667
+          ],
+          "normal_range_cm": 0.0,
+          "position_diameter_cm": 0,
+          "native_moving_state_transitions": 0
+        },
+        "wall_ew": {
+          "status": "通过",
+          "side": "east",
+          "pressed_mask": 8,
+          "samples": 90,
+          "stable_samples": 30,
+          "stable_tick_range": [
+            374,
+            403
+          ],
+          "advance_cm": 251.577,
+          "min_gap_cm": 48.423,
+          "stable_gap_range_cm": [
+            48.423,
+            48.423
+          ],
+          "normal_range_cm": 0.0,
+          "position_diameter_cm": 0,
+          "native_moving_state_transitions": 0
+        },
+        "choice": {
+          "status": "通过",
+          "option": "UG_006",
+          "batch": "r1.level2",
+          "input_tick": 460,
+          "positive_control_move_commands": 51,
+          "card_command_types": {
+            "5": 1
+          },
+          "move_commands": 0,
+          "before_samples": 17,
+          "open_samples": 691,
+          "after_samples": 45,
+          "post_click_ticks": 44,
+          "position_diameter_cm": 0
+        }
+      },
+      "P2": {
+        "speed": {
+          "status": "通过",
+          "duration_s": 1,
+          "comparable_conditions": true,
+          "direction_difference_deg": 45.0,
+          "ratio": 1.00001,
+          "axis": {
+            "ticks": [
+              38,
+              58
+            ],
+            "mask": 1,
+            "source": "injected",
+            "start_xy_cm": [
+              573.333,
+              1300.0
+            ],
+            "end_xy_cm": [
+              773.333,
+              1300.0
+            ],
+            "displacement_cm": 200.0,
+            "path_cm": 200.0,
+            "native_speeds_cm_s": [
+              200.0
+            ],
+            "road_states": [
+              0
+            ]
+          },
+          "diagonal": {
+            "ticks": [
+              131,
+              151
+            ],
+            "mask": 9,
+            "source": "injected",
+            "start_xy_cm": [
+              558.521,
+              1351.854
+            ],
+            "end_xy_cm": [
+              699.943,
+              1493.276
+            ],
+            "displacement_cm": 200.001,
+            "path_cm": 200.001,
+            "native_speeds_cm_s": [
+              200.0
+            ],
+            "road_states": [
+              0
+            ]
+          }
+        },
+        "stop_axis": {
+          "status": "通过",
+          "release_tick": 64,
+          "first_sample_tick": 65,
+          "native_stop_ticks": [
+            64
+          ],
+          "input_source": "injected",
+          "settled_after_ticks": 1,
+          "settled_after_ms": 50,
+          "max_travel_after_release_cm": 0.0,
+          "stable_window_steps": [
+            7,
+            25
+          ],
+          "stable_diameter_cm": 0
+        },
+        "stop_diagonal": {
+          "status": "通过",
+          "release_tick": 158,
+          "first_sample_tick": 158,
+          "native_stop_ticks": [
+            158
+          ],
+          "input_source": "injected",
+          "settled_after_ticks": 1,
+          "settled_after_ms": 50,
+          "max_travel_after_release_cm": 6.667,
+          "stable_window_steps": [
+            7,
+            25
+          ],
+          "stable_diameter_cm": 0
+        },
+        "wall_ns": {
+          "status": "通过",
+          "side": "south",
+          "pressed_mask": 4,
+          "samples": 90,
+          "stable_samples": 30,
+          "stable_tick_range": [
+            260,
+            289
+          ],
+          "advance_cm": 253.333,
+          "min_gap_cm": 46.667,
+          "stable_gap_range_cm": [
+            46.667,
+            46.667
+          ],
+          "normal_range_cm": 0.0,
+          "position_diameter_cm": 0,
+          "native_moving_state_transitions": 0
+        },
+        "wall_ew": {
+          "status": "通过",
+          "side": "west",
+          "pressed_mask": 2,
+          "samples": 90,
+          "stable_samples": 30,
+          "stable_tick_range": [
+            374,
+            403
+          ],
+          "advance_cm": 253.333,
+          "min_gap_cm": 46.667,
+          "stable_gap_range_cm": [
+            46.667,
+            46.667
+          ],
+          "normal_range_cm": 0.0,
+          "position_diameter_cm": 0,
+          "native_moving_state_transitions": 0
+        },
+        "choice": {
+          "status": "通过",
+          "option": "UG_006",
+          "batch": "r1.level2",
+          "input_tick": 460,
+          "positive_control_move_commands": 51,
+          "card_command_types": {
+            "5": 1
+          },
+          "move_commands": 0,
+          "before_samples": 17,
+          "open_samples": 691,
+          "after_samples": 45,
+          "post_click_ticks": 44,
+          "position_diameter_cm": 0
+        }
+      }
+    }
+  },
+  "run": "416f8fb71ef2429e9a345965d747d2a6",
+  "agreement": {
+    "status": "通过",
+    "shared_actor_samples": 2126,
+    "different_ticks": 0,
+    "max_peer_error_cm": 0.0
+  },
+  "os_clicks": {
+    "status": "通过",
+    "method": "window_mouse",
+    "clicks": [
+      {
+        "seat": 1,
+        "slot": 1,
+        "button": "left",
+        "success": true,
+        "window_id": 1116662,
+        "pid": 93068,
+        "title": "英雄三国KK - 【玩家1】的游戏窗",
+        "foreground": 1116662,
+        "x": 682,
+        "y": 555,
+        "client_size": [
+          1920,
+          1080
+        ],
+        "screen_xy": [
+          682,
+          555
+        ],
+        "cursor_xy": [
+          682,
+          555
+        ],
+        "hit_root": 1116662,
+        "timestamp": "2026-11-27T14:29:05.382629+00:00",
+        "down": {
+          "accepted": 1,
+          "winerror": 0
+        },
+        "up": {
+          "accepted": 1,
+          "winerror": 0
+        },
+        "native_receipt": {
+          "before_count": 0,
+          "after_count": 1,
+          "line": 2330,
+          "option": "UG_006",
+          "batch": "r1.level2"
+        },
+        "native_ui_local_time": "2026-11-27T22:28:41.867000+08:00",
+        "native_minus_receipt_seconds": -23.516,
+        "native_option": "UG_006",
+        "correlation": "本次点击前后同一原生回执"
+      },
+      {
+        "seat": 2,
+        "slot": 1,
+        "button": "left",
+        "success": true,
+        "window_id": 68160,
+        "pid": 92704,
+        "title": "英雄三国KK - 【玩家2】的游戏窗",
+        "foreground": 68160,
+        "x": 682,
+        "y": 555,
+        "client_size": [
+          1920,
+          1080
+        ],
+        "screen_xy": [
+          682,
+          555
+        ],
+        "cursor_xy": [
+          682,
+          555
+        ],
+        "hit_root": 68160,
+        "timestamp": "2026-11-27T14:29:06.285377+00:00",
+        "down": {
+          "accepted": 1,
+          "winerror": 0
+        },
+        "up": {
+          "accepted": 1,
+          "winerror": 0
+        },
+        "native_receipt": {
+          "before_count": 0,
+          "after_count": 1,
+          "line": 2362,
+          "option": "UG_006",
+          "batch": "r1.level2"
+        },
+        "native_ui_local_time": "2026-11-27T22:28:42.767000+08:00",
+        "native_minus_receipt_seconds": -23.518,
+        "native_option": "UG_006",
+        "correlation": "本次点击前后同一原生回执"
+      }
+    ],
+    "file": "同权限窗口点击回执.json",
+    "sha256": "5ba7dd84a62f44d2a3882816b0572c7d0d85d85efe630302c08c6af8505fcdaf"
+  },
+  "captures": {
+    "status": "通过",
+    "images": {
+      "inpair_416f8fb71ef2429e9a345965d747d2a6_p1_camp.png": {
+        "tick": 0,
+        "width": 1280,
+        "height": 720,
+        "sha256": "b64b23e3d6035f3ab624a4d9ba0d65ba04a0b6b305bd2889744194f7fd6fd6d7"
+      },
+      "inpair_416f8fb71ef2429e9a345965d747d2a6_p1_axis.png": {
+        "tick": 64,
+        "width": 1280,
+        "height": 720,
+        "sha256": "451bb7e50a5d56bb9af3f7355908a744d142b61c2e974e0c0cadd5dafaa8881b"
+      },
+      "inpair_416f8fb71ef2429e9a345965d747d2a6_p1_stop_axis.png": {
+        "tick": 94,
+        "width": 1280,
+        "height": 720,
+        "sha256": "84103cb2a632059561d58ac2b11475339f1d57760df2ee493c714771c6c9ee82"
+      },
+      "inpair_416f8fb71ef2429e9a345965d747d2a6_p1_diagonal.png": {
+        "tick": 157,
+        "width": 1280,
+        "height": 720,
+        "sha256": "079fc6acd383279c260289c6f95a3d34c716af095c12e9a71be603252201bc6b"
+      },
+      "inpair_416f8fb71ef2429e9a345965d747d2a6_p1_stop_diagonal.png": {
+        "tick": 187,
+        "width": 1280,
+        "height": 720,
+        "sha256": "71c3bc3bdc4e3243ea2bbe600a72aef249e7db21b1e058d457875244aa3a2649"
+      },
+      "inpair_416f8fb71ef2429e9a345965d747d2a6_p1_wall_ns.png": {
+        "tick": 289,
+        "width": 1280,
+        "height": 720,
+        "sha256": "f1bc725ac09d26c1cca94ee6393e60a58b9abc801540c1c1f1bb532f6a3b0870"
+      },
+      "inpair_416f8fb71ef2429e9a345965d747d2a6_p1_wall_ew.png": {
+        "tick": 403,
+        "width": 1280,
+        "height": 720,
+        "sha256": "0d9d94004ffc9da9d263cc0e462f8c7c878a8185f04b555dc9b60f80fc109f67"
+      },
+      "inpair_416f8fb71ef2429e9a345965d747d2a6_p1_card_open.png": {
+        "tick": 460,
+        "width": 1280,
+        "height": 720,
+        "sha256": "59fc89bb7bd4a0a8a0c2a0d8ecd32b37ab605ebb9b2a8cd88c2ef99ac9a52b42"
+      },
+      "inpair_416f8fb71ef2429e9a345965d747d2a6_p1_card_after.png": {
+        "tick": 505,
+        "width": 1280,
+        "height": 720,
+        "sha256": "ff9ca8d6b30649ab4a63c7208565fc806ca86fc69be65bed436092aa97a14c99"
+      },
+      "inpair_416f8fb71ef2429e9a345965d747d2a6_p2_camp.png": {
+        "tick": 0,
+        "width": 1280,
+        "height": 720,
+        "sha256": "bd7dd01bd01ddbc46bc176062bb5a53c59c9bba404907500dff0344c39aff466"
+      },
+      "inpair_416f8fb71ef2429e9a345965d747d2a6_p2_axis.png": {
+        "tick": 64,
+        "width": 1280,
+        "height": 720,
+        "sha256": "f0dc054a2186e4d32c18a213aa00572225cf9ad38d81ede351ad0225f67d8e1a"
+      },
+      "inpair_416f8fb71ef2429e9a345965d747d2a6_p2_stop_axis.png": {
+        "tick": 94,
+        "width": 1280,
+        "height": 720,
+        "sha256": "67422a1397d1ccb88deb84fcab7549c63974ac84610ec4a8cc7494d43a0f0be1"
+      },
+      "inpair_416f8fb71ef2429e9a345965d747d2a6_p2_diagonal.png": {
+        "tick": 157,
+        "width": 1280,
+        "height": 720,
+        "sha256": "78b4a2744593a79d68b93b87251ff695b559326646c3cc85113ca1cbbe4be855"
+      },
+      "inpair_416f8fb71ef2429e9a345965d747d2a6_p2_stop_diagonal.png": {
+        "tick": 187,
+        "width": 1280,
+        "height": 720,
+        "sha256": "2bed4f48e1f86e58681888411add76342a7e46a554c3508dd3b74163287a2b44"
+      },
+      "inpair_416f8fb71ef2429e9a345965d747d2a6_p2_wall_ns.png": {
+        "tick": 289,
+        "width": 1280,
+        "height": 720,
+        "sha256": "e6b72548bde24b207a52c9b8406e767b78a695e5fcbe6e3dc56ca1f4eb2238d2"
+      },
+      "inpair_416f8fb71ef2429e9a345965d747d2a6_p2_wall_ew.png": {
+        "tick": 403,
+        "width": 1280,
+        "height": 720,
+        "sha256": "430e62f095503047e4cc958deb9f2beda3f5c64d09e2ed6ccd3160880e5602b8"
+      },
+      "inpair_416f8fb71ef2429e9a345965d747d2a6_p2_card_open.png": {
+        "tick": 460,
+        "width": 1280,
+        "height": 720,
+        "sha256": "05e5316ca3c85aa00aa1fb81b42e8484c40392681b9dc7c78097f4a153782b16"
+      },
+      "inpair_416f8fb71ef2429e9a345965d747d2a6_p2_card_after.png": {
+        "tick": 505,
+        "width": 1280,
+        "height": 720,
+        "sha256": "8b8c2f8830df57912c0b663c6048301c55128103131c1a4e6e67800c77d05b6f"
+      }
+    }
+  },
+  "checks": {
+    "双人停步": {
+      "status": "通过",
+      "peer": {
+        "status": "通过",
+        "shared_actor_samples": 120,
+        "different_ticks": 0,
+        "max_peer_error_cm": 0.0
+      }
+    },
+    "斜移速度": {
+      "status": "通过",
+      "peer": {
+        "status": "通过",
+        "shared_actor_samples": 140,
+        "different_ticks": 0,
+        "max_peer_error_cm": 0.0
+      }
+    },
+    "持续贴墙": {
+      "status": "通过",
+      "peer": {
+        "status": "通过",
+        "shared_actor_samples": 360,
+        "different_ticks": 0,
+        "max_peer_error_cm": 0.0
+      }
+    },
+    "选卡点击": {
+      "status": "通过",
+      "peer": {
+        "status": "通过",
+        "shared_actor_samples": 1506,
+        "different_ticks": 0,
+        "max_peer_error_cm": 0.0
+      }
+    }
+  },
+  "native_choice_observation": {
+    "status": "通过",
+    "scenario_input": "external_mouse",
+    "detail": "按席核对卡片就绪、本端 UI 发出、双端权威接受、原生移动订单及恢复战斗后45拍的位置"
+  },
+  "status": "通过"
+}

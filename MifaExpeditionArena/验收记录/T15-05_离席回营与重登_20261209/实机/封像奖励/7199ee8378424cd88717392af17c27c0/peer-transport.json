@@ -1,0 +1,42 @@
+{
+  "run": "7199ee8378424cd88717392af17c27c0",
+  "suite": "dropevent",
+  "mode": "transport",
+  "job_root_pid": 88920,
+  "seat": 2,
+  "seats": {
+    "1": {
+      "pid": 91376,
+      "creation_filetime": 134412685840663157,
+      "log": "lua_player01_test_account1.log"
+    },
+    "2": {
+      "pid": 92412,
+      "creation_filetime": 134412685870507204,
+      "log": "lua_player02_test_account2.log"
+    }
+  },
+  "endpoint_counts": {
+    "91376": {
+      "TCP4": 1,
+      "TCP6": 1
+    },
+    "92412": {
+      "TCP4": 1,
+      "TCP6": 1
+    }
+  },
+  "batch": "r1.EV_002",
+  "frozen": "22",
+  "armed_qpc_s": 53600.6299274,
+  "links_before": [],
+  "p2_loopback_rows": 0,
+  "method": "abrupt_p2_process_only",
+  "transport_cut": false,
+  "reason": "no_unique_room_tcp_link",
+  "p2_exit_code": 65,
+  "action_qpc_s": 53600.8214867,
+  "p2_observed_exit_qpc_s": 53601.2237694,
+  "before_cleanup": true,
+  "p2_alive_before_cleanup": false
+}

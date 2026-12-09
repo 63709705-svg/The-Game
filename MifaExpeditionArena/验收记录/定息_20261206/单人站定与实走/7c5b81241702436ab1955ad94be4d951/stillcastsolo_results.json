@@ -1,0 +1,125 @@
+{
+  "passed": true,
+  "room": "7c5b81241702436ab1955ad94be4d951",
+  "suite": "stillcastsolo",
+  "stages": {
+    "baseline": {
+      "1": {
+        "ticks": 100,
+        "casts": 5,
+        "cast_ticks": [
+          20,
+          40,
+          60,
+          80,
+          100
+        ],
+        "gaps": [
+          20,
+          20,
+          20,
+          20
+        ],
+        "frequency": 1,
+        "distance_cm": 0.0
+      }
+    },
+    "stand": {
+      "1": {
+        "ticks": 100,
+        "casts": 6,
+        "cast_ticks": [
+          1212,
+          1229,
+          1246,
+          1262,
+          1279,
+          1296
+        ],
+        "gaps": [
+          17,
+          17,
+          16,
+          17,
+          17
+        ],
+        "frequency": 1.2,
+        "distance_cm": 0.0
+      }
+    },
+    "walk": {
+      "1": {
+        "ticks": 100,
+        "casts": 5,
+        "cast_ticks": [
+          1331,
+          1351,
+          1371,
+          1391,
+          1411
+        ],
+        "gaps": [
+          20,
+          20,
+          20,
+          20
+        ],
+        "frequency": 1,
+        "distance_cm": 1000.0
+      }
+    },
+    "rest": {
+      "1": {
+        "ticks": 100,
+        "casts": 6,
+        "cast_ticks": [
+          1429,
+          1446,
+          1463,
+          1479,
+          1496,
+          1513
+        ],
+        "gaps": [
+          17,
+          17,
+          16,
+          17,
+          17
+        ],
+        "frequency": 1.2,
+        "distance_cm": 0.0
+      }
+    }
+  },
+  "choices": {
+    "1": "r1.p1.q1"
+  },
+  "edges": {
+    "1": [
+      {
+        "stage": "walk_edge",
+        "tick": 1319,
+        "before_credit": 720,
+        "after_credit": 820,
+        "before_pct": 20,
+        "after_pct": 0,
+        "distance_cm": 13.333
+      },
+      {
+        "stage": "rest_edge",
+        "tick": 1420,
+        "before_credit": 820,
+        "after_credit": 940,
+        "before_pct": 0,
+        "after_pct": 20,
+        "distance_cm": 0.0
+      }
+    ]
+  },
+  "pause_credit": {
+    "1": 600
+  },
+  "pause_frames": 15,
+  "shared_events": 487
+}

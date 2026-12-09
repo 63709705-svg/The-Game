@@ -1,0 +1,23 @@
+[test_relic_chest_offline]
+EN_005: 1 swept projectile hits, opened on tick 1235; lowest contacting seat 2; awards 1
+EN_012: 2 swept projectile hits, destroyed on tick 1300; lowest contacting seat 0; awards 0
+PASS first collision: rock wins tie with chest
+PASS first collision: nearer moving hero absorbs shot before chest
+PASS no valid spawn, retry, 121cm outside, ghost excluded, boss/round cleanup, round-scoped IDs and stale hits
+PASS actual reward dispatcher: concurrent two-seat contact opened one chest, four eligible owners each claimed once, replay rejected; 3600 skipped occupied slot, second box at 6000
+[test_flower_sentry_offline]
+MEASURE P1 761 cm / P2 behind rock / P3 visible at 760 cm / P4 ghost: HP 100/100/92/100
+PASS retargeted to P2 for 8 damage; moving outside the radius cancelled a pending shot; no chase or blind fire
+PASS four 10-damage hits killed one sentry, 1 shard, shared XP 6, duplicate death/collection rejected
+PASS stage 2 still spawns EN_005; stage 3 substitutes a single EN_012 within ranged capacity; reset cleared live projectile
+[test_field_event_rewards_offline]
+PASS ordinary expedition windows, four local progress and compass labels, seal and spore rewards 4+4; each seat earned Familiar ranks 1 then 2, stale and duplicate messages paid zero
+[test_fire_rite_offline]
+MEASURE deaths by seat at 290/320/300/301 cm: increments 1/0/1/0, 2/8, four normal shards worth 4/6/6/4
+PASS four local progress/direction HUDs and 300 cm rim; final kill at tick 9200 awards exactly once to each seat
+PASS timeout and invalid sites award zero; stale/duplicate deaths ignored; player departure preserves quota; fallback, exit and restart remove all marks
+[test_seal_release_offline]
+slot 1: blocked, retried, one EN_001 at (-1350, 660); one orb worth 4
+slot 2: blocked, retried, one EN_001 at (1000, 660); one orb worth 4
+slot 3: blocked, retried, one EN_001 at (1350, 660); one orb worth 4
+reset clears blocked release; no late enemy or reward

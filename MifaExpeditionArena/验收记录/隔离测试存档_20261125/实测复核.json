@@ -1,0 +1,90 @@
+{
+  "task": "T01-08",
+  "environment": "Y3 本机编辑器，单名测试玩家",
+  "pairs": [
+    {
+      "passed": true,
+      "writer_run": "89c1e36c61f9468182c608b34c71f29e",
+      "reader_run": "6dc54ef04ff34fe3a1cd87361e6b5181",
+      "same_test_token": true,
+      "same_player_slot": true,
+      "distinct_native_sessions": 2,
+      "test_errors_injected": [
+        "write_failed",
+        "upload_failed"
+      ],
+      "writer_cases": [
+        "fresh_test_key",
+        "seed_existing_progress",
+        "injected_write_failure_reported",
+        "failure_keeps_existing_progress",
+        "failure_leaves_new_key_empty",
+        "injected_upload_failure_reported",
+        "native_retry_requested",
+        "duplicate_preserves_value",
+        "conflicting_value_rejected",
+        "retry_keeps_existing_progress",
+        "same_session_probe"
+      ],
+      "reader_cases": [
+        "reopened_guard",
+        "reopened_probe"
+      ],
+      "archive_comparison": {
+        "added_test_fields": 2,
+        "other_archive_data_unchanged": true
+      }
+    },
+    {
+      "passed": true,
+      "writer_run": "6813c1f053fe4651856cb9d2b605cc97",
+      "reader_run": "42174071e4ff499f8eada4975d207b3f",
+      "same_test_token": true,
+      "same_player_slot": true,
+      "distinct_native_sessions": 2,
+      "test_errors_injected": [
+        "write_failed",
+        "upload_failed"
+      ],
+      "writer_cases": [
+        "fresh_test_key",
+        "seed_existing_progress",
+        "injected_write_failure_reported",
+        "failure_keeps_existing_progress",
+        "failure_leaves_new_key_empty",
+        "injected_upload_failure_reported",
+        "native_retry_requested",
+        "duplicate_preserves_value",
+        "conflicting_value_rejected",
+        "retry_keeps_existing_progress",
+        "same_session_probe"
+      ],
+      "reader_cases": [
+        "reopened_guard",
+        "reopened_probe"
+      ],
+      "archive_comparison": {
+        "added_test_fields": 2,
+        "other_archive_data_unchanged": true
+      }
+    }
+  ],
+  "normal_playtest": {
+    "run": "53ca22f073e34373a19702e5d3a73212",
+    "checks": 15,
+    "test_save_events": 0,
+    "archive_unchanged": true
+  },
+  "slot": {
+    "index": 1,
+    "name": "MIFA_T01_08_TEST",
+    "type": "玩家表格"
+  },
+  "scope": "两轮均注入写入和上传错误，在同一测试玩家的原生专用槽重试，再用新游戏进程核对落盘值。",
+  "snapshots_sha256": {
+    "before": "9fd0718a6c44dfb225d4fde9e31850249f4fb034f7c5ee141eb853124ac03d53",
+    "after-first": "1222f49f0bd9ea9faff05254f1d88a4086f45a2ba0b6697c8eb995ab4192de72",
+    "after-second": "6972e47b754b01fef0e3d96fd6a700f95cbf3f68abb6cf4d7a51aafd0aabdc7c"
+  },
+  "normal_after_sha256": "ab35e3df2d0a065e22aab27e20c13695edbd66ad6b9a667a29b7c40239cb02b7"
+}

@@ -1,0 +1,49 @@
+{
+  "run": "67fc57894a0440bf896e58297ca7ac87",
+  "pid": 263460,
+  "cases": [
+    "start",
+    "one_death_and_drop",
+    "ordinary_unit_reborn",
+    "old_receipts_blocked_and_new_life_moves",
+    "one_death_and_drop",
+    "foreign_kv_rejected",
+    "one_death_and_drop",
+    "foreign_move_lock_cleared",
+    "one_death_and_drop",
+    "pending_bolt_prevents_reuse",
+    "old_bolt_only_charged_once",
+    "return_touch_1",
+    "return",
+    "camp_clean"
+  ],
+  "source_actor_ids": [
+    10,
+    11,
+    12,
+    14
+  ],
+  "fallbacks": [
+    "kv",
+    "state"
+  ],
+  "native_cleanup": [
+    {
+      "round": 1,
+      "reason": "round_ended",
+      "native_created": 5,
+      "reused": 1,
+      "retired": 3,
+      "inactive_removed": 0,
+      "peak": 2,
+      "limit": 48
+    }
+  ],
+  "exit": {
+    "run": "67fc57894a0440bf896e58297ca7ac87",
+    "pid": 263460,
+    "remaining": 0,
+    "verified_after_supervisor_cleanup": true,
+    "qpc_s": 1947200.9586021
+  }
+}

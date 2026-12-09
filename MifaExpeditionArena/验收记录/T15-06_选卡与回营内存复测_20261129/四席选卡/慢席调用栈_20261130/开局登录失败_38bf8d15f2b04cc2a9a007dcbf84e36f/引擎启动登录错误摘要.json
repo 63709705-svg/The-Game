@@ -1,0 +1,20 @@
+{
+  "source_basename": "Log_2026_11_30_10_32_27_841153.log",
+  "source_sha256": "6814500d1c2e707b118e99759a19e1bdb65aa9182ed6e4430e6aa0d322a6977a",
+  "frames": [
+    "File \"engine/mobilerpc/SimpleHttpClient.py\", in _callback",
+    "File \"dm/commons/helper/plato_helper.py\", in callback",
+    "File \"dm/commons/helper/plato_helper.py\", in _do_cb",
+    "File \"dm/clients/helper/plato_helper/auth.py\", in <lambda>",
+    "File \"dm/clients/helper/plato_helper/auth.py\", in _on_get_account_profile_reply",
+    "File \"dm/clients/members/login_manager/imp_urs.py\", in <lambda>",
+    "File \"dm/clients/members/login_manager/imp_urs.py\", in _on_urs_auto_login",
+    "File \"dm/clients/manager/login_mgr.py\", in on_login_fail",
+    "File \"dm/clients/members/login_manager/imp_editor_login.py\", in editor_notify_login_fail",
+    "File \"dm/clients/members/login_manager/imp_editor_login.py\", in editor_send_login_finish_signal"
+  ],
+  "login_error_code": 50,
+  "logged_is_login": false,
+  "exception": "AttributeError: 'NoneType' object has no attribute 'signal_login_info_update'",
+  "accepted_as_playable": false
+}

@@ -1,0 +1,1352 @@
+{
+  "native": {
+    "调律单人": {
+      "states": {
+        "run": "f4fc80fd520346b7bc5e41f9766d6c5e",
+        "session": "1795659185",
+        "owners": 1,
+        "matching_records": 432,
+        "state_instances": 25,
+        "dot_receipts": 22,
+        "three_simultaneous_burns": [
+          {
+            "player": 1,
+            "spell": "SP_003",
+            "instance": "r2.p1.SP_003",
+            "state": 1,
+            "applications": 2,
+            "applied_at": 15,
+            "expires": 48,
+            "damage_per_tick": 5.333333,
+            "damage_ticks": [
+              25,
+              35,
+              45
+            ]
+          },
+          {
+            "player": 2,
+            "spell": "SP_003",
+            "instance": "r2.p2.SP_003",
+            "state": 2,
+            "applications": 1,
+            "applied_at": 21,
+            "expires": 51,
+            "damage_per_tick": 5.333333,
+            "damage_ticks": [
+              31,
+              41,
+              51
+            ]
+          },
+          {
+            "player": 1,
+            "spell": "SP_007",
+            "instance": "r2.p1.SP_007",
+            "state": 3,
+            "applications": 1,
+            "applied_at": 22,
+            "expires": 52,
+            "damage_per_tick": 10.666667,
+            "damage_ticks": [
+              32,
+              42,
+              52
+            ]
+          }
+        ],
+        "three_source_native_hp": {
+          "before": 1910.0,
+          "after": 1846.0
+        },
+        "native_movement_speed": [
+          {
+            "stage": "base",
+            "tick": 52,
+            "slow_percent": 0.0,
+            "speed_cm_s": 165.0,
+            "sources": 0
+          },
+          {
+            "stage": "weak",
+            "tick": 62,
+            "slow_percent": 27.0,
+            "speed_cm_s": 120.45,
+            "sources": 1
+          },
+          {
+            "stage": "strong",
+            "tick": 68,
+            "slow_percent": 34.0,
+            "speed_cm_s": 108.9,
+            "sources": 2
+          },
+          {
+            "stage": "refresh",
+            "tick": 82,
+            "slow_percent": 34.0,
+            "speed_cm_s": 108.9,
+            "sources": 2
+          },
+          {
+            "stage": "fallback",
+            "tick": 108,
+            "slow_percent": 27.0,
+            "speed_cm_s": 120.45,
+            "sources": 1
+          },
+          {
+            "stage": "restored",
+            "tick": 122,
+            "slow_percent": 0.0,
+            "speed_cm_s": 165.0,
+            "sources": 0
+          }
+        ],
+        "slow_sources": {
+          "weak": {
+            "state": 4,
+            "source": 2,
+            "spell": "SP_013",
+            "changes": [
+              [
+                62,
+                102
+              ],
+              [
+                72,
+                112
+              ],
+              [
+                82,
+                122
+              ]
+            ]
+          },
+          "strong": {
+            "state": 6,
+            "source": 1,
+            "spell": "SP_003",
+            "changes": [
+              [
+                68,
+                108
+              ]
+            ]
+          }
+        },
+        "boss_policy_proxy_speed": [
+          {
+            "tick": 141,
+            "slow_percent": 15.0,
+            "speed_cm_s": 140.25
+          },
+          {
+            "tick": 141,
+            "slow_percent": 0.0,
+            "speed_cm_s": 165.0
+          }
+        ],
+        "knockback": {
+          "clear": {
+            "target": 11,
+            "distance_cm": 120
+          },
+          "rock": {
+            "target": 12,
+            "distance_cm": 34.5
+          },
+          "wall": {
+            "target": 13,
+            "distance_cm": 19.5
+          },
+          "boss_immune": {
+            "target": 14,
+            "distance_cm": 0
+          }
+        },
+        "owner_death_and_revival": [
+          {
+            "round": 2,
+            "target": 21,
+            "source": 2,
+            "state": 18,
+            "tick": 228,
+            "key": "r2.e18.p1",
+            "owner": "dead",
+            "before": 868.0,
+            "after": 857.33
+          },
+          {
+            "round": 2,
+            "target": 21,
+            "source": 2,
+            "state": 18,
+            "tick": 238,
+            "key": "r2.e18.p2",
+            "owner": "alive",
+            "before": 857.33,
+            "after": 846.67
+          },
+          {
+            "round": 2,
+            "target": 21,
+            "source": 2,
+            "state": 18,
+            "tick": 248,
+            "key": "r2.e18.p3",
+            "owner": "alive",
+            "before": 846.67,
+            "after": 836.0
+          }
+        ],
+        "kill_after_simulated_departure": {
+          "seat": 2,
+          "synthetic_peer": true,
+          "key": "r2.e19.p1",
+          "target": 22,
+          "tick": 259,
+          "native_hp_before": 4.0,
+          "native_hp_after": 0,
+          "deaths": 1,
+          "xp_drops": 1
+        }
+      },
+      "impacts": {
+        "run": "f4fc80fd520346b7bc5e41f9766d6c5e",
+        "native_clients": 1,
+        "session": "1795659185",
+        "direct_hits": {
+          "SP_003": 24,
+          "SP_013": 11,
+          "SP_007": 3
+        },
+        "snapshot_source_checks": 35,
+        "child_casts": [
+          "r1.s9",
+          "r1.s10",
+          "r1.s12",
+          "r1.s13",
+          "r1.s15",
+          "r1.s16",
+          "r1.s18",
+          "r1.s19",
+          "r2.s12",
+          "r2.s13"
+        ],
+        "held_orb": "r1.s14",
+        "combined_orb": "r1.s17",
+        "held_vortex": "3",
+        "combined_vortex": "4",
+        "departed_owner_dot_kill": {
+          "key": "r2.e19.p1",
+          "source": 2,
+          "target": 22,
+          "instance": "r2.p2.SP_007",
+          "native_hp_before": 4.0,
+          "native_hp_after": 0.0,
+          "death_tick": 259,
+          "xp_orb": "r2.e22.l1",
+          "xp_amount": 4
+        }
+      },
+      "original_log_sha256": {
+        "调律单人P1.log": "73234f5792f4e6056b46b0ee7b23587090518e81b7e73f4bf35835a3390e147a"
+      }
+    },
+    "调律四端": {
+      "states": {
+        "run": "4ea261ce2bf84bca97e907de5b531f5e",
+        "session": "1795659072",
+        "owners": 4,
+        "matching_records": 448,
+        "state_instances": 26,
+        "dot_receipts": 22,
+        "three_simultaneous_burns": [
+          {
+            "player": 1,
+            "spell": "SP_003",
+            "instance": "r2.p1.SP_003",
+            "state": 1,
+            "applications": 2,
+            "applied_at": 16,
+            "expires": 49,
+            "damage_per_tick": 5.333333,
+            "damage_ticks": [
+              26,
+              36,
+              46
+            ]
+          },
+          {
+            "player": 4,
+            "spell": "SP_003",
+            "instance": "r2.p4.SP_003",
+            "state": 2,
+            "applications": 1,
+            "applied_at": 22,
+            "expires": 52,
+            "damage_per_tick": 5.333333,
+            "damage_ticks": [
+              32,
+              42,
+              52
+            ]
+          },
+          {
+            "player": 1,
+            "spell": "SP_007",
+            "instance": "r2.p1.SP_007",
+            "state": 3,
+            "applications": 1,
+            "applied_at": 23,
+            "expires": 53,
+            "damage_per_tick": 10.666667,
+            "damage_ticks": [
+              33,
+              43,
+              53
+            ]
+          }
+        ],
+        "three_source_native_hp": {
+          "before": 1910.0,
+          "after": 1846.0
+        },
+        "native_movement_speed": [
+          {
+            "stage": "base",
+            "tick": 53,
+            "slow_percent": 0.0,
+            "speed_cm_s": 165.0,
+            "sources": 0
+          },
+          {
+            "stage": "weak",
+            "tick": 63,
+            "slow_percent": 27.0,
+            "speed_cm_s": 120.45,
+            "sources": 1
+          },
+          {
+            "stage": "strong",
+            "tick": 69,
+            "slow_percent": 34.0,
+            "speed_cm_s": 108.9,
+            "sources": 2
+          },
+          {
+            "stage": "refresh",
+            "tick": 83,
+            "slow_percent": 34.0,
+            "speed_cm_s": 108.9,
+            "sources": 2
+          },
+          {
+            "stage": "fallback",
+            "tick": 109,
+            "slow_percent": 27.0,
+            "speed_cm_s": 120.45,
+            "sources": 1
+          },
+          {
+            "stage": "restored",
+            "tick": 123,
+            "slow_percent": 0.0,
+            "speed_cm_s": 165.0,
+            "sources": 0
+          }
+        ],
+        "slow_sources": {
+          "weak": {
+            "state": 4,
+            "source": 4,
+            "spell": "SP_013",
+            "changes": [
+              [
+                63,
+                103
+              ],
+              [
+                73,
+                113
+              ],
+              [
+                83,
+                123
+              ]
+            ]
+          },
+          "strong": {
+            "state": 6,
+            "source": 1,
+            "spell": "SP_003",
+            "changes": [
+              [
+                69,
+                109
+              ]
+            ]
+          }
+        },
+        "boss_policy_proxy_speed": [
+          {
+            "tick": 142,
+            "slow_percent": 15.0,
+            "speed_cm_s": 140.25
+          },
+          {
+            "tick": 142,
+            "slow_percent": 0.0,
+            "speed_cm_s": 165.0
+          }
+        ],
+        "knockback": {
+          "clear": {
+            "target": 11,
+            "distance_cm": 120
+          },
+          "rock": {
+            "target": 12,
+            "distance_cm": 34.5
+          },
+          "wall": {
+            "target": 13,
+            "distance_cm": 19.5
+          },
+          "boss_immune": {
+            "target": 14,
+            "distance_cm": 0
+          }
+        },
+        "owner_death_and_revival": [
+          {
+            "round": 2,
+            "target": 21,
+            "source": 4,
+            "state": 18,
+            "tick": 229,
+            "key": "r2.e18.p1",
+            "owner": "dead",
+            "before": 868.0,
+            "after": 857.33
+          },
+          {
+            "round": 2,
+            "target": 21,
+            "source": 4,
+            "state": 18,
+            "tick": 239,
+            "key": "r2.e18.p2",
+            "owner": "alive",
+            "before": 857.33,
+            "after": 846.67
+          },
+          {
+            "round": 2,
+            "target": 21,
+            "source": 4,
+            "state": 18,
+            "tick": 249,
+            "key": "r2.e18.p3",
+            "owner": "alive",
+            "before": 846.67,
+            "after": 836.0
+          }
+        ],
+        "kill_after_simulated_departure": {
+          "seat": 4,
+          "synthetic_peer": false,
+          "key": "r2.e19.p1",
+          "target": 22,
+          "tick": 260,
+          "native_hp_before": 4.0,
+          "native_hp_after": 0,
+          "deaths": 1,
+          "xp_drops": 1
+        }
+      },
+      "impacts": {
+        "run": "4ea261ce2bf84bca97e907de5b531f5e",
+        "native_clients": 4,
+        "session": "1795659072",
+        "direct_hits": {
+          "SP_003": 24,
+          "SP_013": 11,
+          "SP_007": 3
+        },
+        "snapshot_source_checks": 35,
+        "child_casts": [
+          "r1.s9",
+          "r1.s10",
+          "r1.s12",
+          "r1.s13",
+          "r1.s15",
+          "r1.s16",
+          "r1.s18",
+          "r1.s19",
+          "r2.s12",
+          "r2.s13"
+        ],
+        "held_orb": "r1.s14",
+        "combined_orb": "r1.s17",
+        "held_vortex": "3",
+        "combined_vortex": "4",
+        "departed_owner_dot_kill": {
+          "key": "r2.e19.p1",
+          "source": 4,
+          "target": 22,
+          "instance": "r2.p4.SP_007",
+          "native_hp_before": 4.0,
+          "native_hp_after": 0.0,
+          "death_tick": 260,
+          "xp_orb": "r2.e22.l1",
+          "xp_amount": 4
+        }
+      },
+      "original_log_sha256": {
+        "调律四端P1.log": "af4371db6364da5fefd3731488611c3b11be3844cd506fcff1b61ba7ffdfa486",
+        "调律四端P2.log": "e58d3b100c80e0b121ba6155b139e39bc2080c43cfd9d3f1b57157c0ec461449",
+        "调律四端P3.log": "157f655a7ee8a8bb20826a196837d89f1589573d0a66b1a6ff09b5c8f8826503",
+        "调律四端P4.log": "22751b3b830616c2bf188661624b2e4f25baea84a502799b38e829cd1e82c58b"
+      }
+    }
+  },
+  "seal_awards": {
+    "c9b910bbe0bf4c128364fbb1b295b287": {
+      "lua_player01_test_account1.log": {
+        "sha256": "5eb5be91c06a8d717d22c3edf7c5b0b2024fa56c24db946c0a010f32bc2c429e",
+        "offer": {
+          "client": "1",
+          "round": "1",
+          "mode": "manual",
+          "tick": "214",
+          "event": "CHOICE_OFFER",
+          "batch": "r1.EV_002",
+          "player": "1",
+          "reward": "r1.p1.q20",
+          "kind": "imprint",
+          "options": "AU_044,AU_007,AU_008",
+          "run": "c9b910bbe0bf4c128364fbb1b295b287"
+        },
+        "awarded": {
+          "client": "1",
+          "round": "1",
+          "mode": "manual",
+          "tick": "214",
+          "event": "CHOICE_APPLIED",
+          "batch": "r1.EV_002",
+          "reward": "r1.p1.q20",
+          "seq": "20",
+          "player": "1",
+          "option": "AU_044",
+          "origin": "ui",
+          "clock": "457",
+          "before": "0.0000",
+          "after": "20.0000",
+          "rank": "1",
+          "tier": "0",
+          "delta": "0",
+          "run": "c9b910bbe0bf4c128364fbb1b295b287"
+        },
+        "native_damage_after_award": 0
+      },
+      "lua_player02_test_account2.log": {
+        "sha256": "9dd6195573a92688bd0247894961667f5bf54475be308344386a80a464ba5244",
+        "offer": {
+          "client": "2",
+          "round": "1",
+          "mode": "manual",
+          "tick": "214",
+          "event": "CHOICE_OFFER",
+          "batch": "r1.EV_002",
+          "player": "1",
+          "reward": "r1.p1.q20",
+          "kind": "imprint",
+          "options": "AU_044,AU_007,AU_008",
+          "run": "c9b910bbe0bf4c128364fbb1b295b287"
+        },
+        "awarded": {
+          "client": "2",
+          "round": "1",
+          "mode": "manual",
+          "tick": "214",
+          "event": "CHOICE_APPLIED",
+          "batch": "r1.EV_002",
+          "reward": "r1.p1.q20",
+          "seq": "20",
+          "player": "1",
+          "option": "AU_044",
+          "origin": "ui",
+          "clock": "457",
+          "before": "0.0000",
+          "after": "20.0000",
+          "rank": "1",
+          "tier": "0",
+          "delta": "0",
+          "run": "c9b910bbe0bf4c128364fbb1b295b287"
+        },
+        "native_damage_after_award": 0
+      }
+    },
+    "de02412f8f1b42ed9a585f63337e830d": {
+      "lua_player01_test_account1.log": {
+        "sha256": "6bfc49b4954f8c65c95a3918af4e3c8c42e06b8e07badec717e80b6c911f76bb",
+        "offer": {
+          "client": "1",
+          "round": "1",
+          "mode": "manual",
+          "tick": "196",
+          "event": "CHOICE_OFFER",
+          "batch": "r1.EV_002",
+          "player": "1",
+          "reward": "r1.p1.q20",
+          "kind": "imprint",
+          "options": "AU_005,AU_044,AU_013",
+          "run": "de02412f8f1b42ed9a585f63337e830d"
+        },
+        "awarded": {
+          "client": "1",
+          "round": "1",
+          "mode": "manual",
+          "tick": "196",
+          "event": "CHOICE_APPLIED",
+          "batch": "r1.EV_002",
+          "reward": "r1.p1.q20",
+          "seq": "20",
+          "player": "1",
+          "option": "AU_005",
+          "origin": "ui",
+          "clock": "413",
+          "before": "191.3600",
+          "after": "239.2000",
+          "rank": "1",
+          "tier": "0",
+          "delta": "0",
+          "run": "de02412f8f1b42ed9a585f63337e830d"
+        },
+        "native_damage_after_award": 0
+      },
+      "lua_player02_test_account2.log": {
+        "sha256": "3c27b6c5685b0b330b4089329123290cb720cdc2a121ea2598ffa6bafa7026e6",
+        "offer": {
+          "client": "2",
+          "round": "1",
+          "mode": "manual",
+          "tick": "196",
+          "event": "CHOICE_OFFER",
+          "batch": "r1.EV_002",
+          "player": "1",
+          "reward": "r1.p1.q20",
+          "kind": "imprint",
+          "options": "AU_005,AU_044,AU_013",
+          "run": "de02412f8f1b42ed9a585f63337e830d"
+        },
+        "awarded": {
+          "client": "2",
+          "round": "1",
+          "mode": "manual",
+          "tick": "196",
+          "event": "CHOICE_APPLIED",
+          "batch": "r1.EV_002",
+          "reward": "r1.p1.q20",
+          "seq": "20",
+          "player": "1",
+          "option": "AU_005",
+          "origin": "ui",
+          "clock": "413",
+          "before": "191.3600",
+          "after": "239.2000",
+          "rank": "1",
+          "tier": "0",
+          "delta": "0",
+          "run": "de02412f8f1b42ed9a585f63337e830d"
+        },
+        "native_damage_after_award": 0
+      }
+    }
+  },
+  "three_late_spells": {
+    "SP_023": {
+      "room": "验收记录/T16-02_掷命方滚动点数与爆炸_20261202/e7a1a3d212ec4b2c96a9b3cfbfe56768",
+      "result": {
+        "run": "e7a1a3d212ec4b2c96a9b3cfbfe56768",
+        "seats": 2,
+        "matching_events": 851,
+        "cases_per_seat": 31,
+        "native_inputs_per_seat": 22,
+        "rolls": [
+          {
+            "phase": "low",
+            "seed": 20292878,
+            "native_rng_draws_then_cursor": [
+              1,
+              4
+            ],
+            "dice": [
+              {
+                "cast": 1,
+                "source": 1,
+                "rank": 1,
+                "face": 1,
+                "damage": 105.0,
+                "radius_cm": 112.0,
+                "endpoint_cm": [
+                  -220.0,
+                  220.0
+                ],
+                "hit_roles": [
+                  "center"
+                ]
+              }
+            ]
+          },
+          {
+            "phase": "pair",
+            "seed": 20459177,
+            "native_rng_draws_then_cursor": [
+              6,
+              3,
+              4
+            ],
+            "dice": [
+              {
+                "cast": 2,
+                "source": 1,
+                "rank": 2,
+                "face": 6,
+                "damage": 346.5,
+                "radius_cm": 168.0,
+                "endpoint_cm": [
+                  -220.0,
+                  220.0
+                ],
+                "hit_roles": [
+                  "band130",
+                  "band155",
+                  "center"
+                ]
+              },
+              {
+                "cast": 3,
+                "source": 2,
+                "rank": 1,
+                "face": 3,
+                "damage": 189.0,
+                "radius_cm": 134.4,
+                "endpoint_cm": [
+                  260.0,
+                  220.0
+                ],
+                "hit_roles": [
+                  "band130",
+                  "center"
+                ]
+              }
+            ]
+          },
+          {
+            "phase": "repeat",
+            "seed": 20292878,
+            "native_rng_draws_then_cursor": [
+              1,
+              4
+            ],
+            "dice": [
+              {
+                "cast": 4,
+                "source": 1,
+                "rank": 2,
+                "face": 1,
+                "damage": 115.5,
+                "radius_cm": 112.0,
+                "endpoint_cm": [
+                  -220.0,
+                  220.0
+                ],
+                "hit_roles": [
+                  "center"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "native_sha256": {
+        "lua_player01_test_account1.log": "3b5397e4539eb20876d967653d210ce817de04ceba95f891294b54f6b35c8703",
+        "lua_player02_test_account2.log": "6b1a6b2cf9d3cb91c0c31a45dbc6448a6d8a243fe67a897553231f40f03bcc45"
+      }
+    },
+    "SP_024": {
+      "room": "验收记录/T16-03_碎地潮三震落点与重叠_20261202/e71a2ce902cf406b8d885e71c6762dd2",
+      "result": {
+        "run": "e71a2ce902cf406b8d885e71c6762dd2",
+        "seats": 2,
+        "matching_events": 1099,
+        "cases_per_seat": 30,
+        "native_inputs_per_seat": 22,
+        "trials": [
+          {
+            "cast": 1,
+            "rank": 1,
+            "start_tick": 179,
+            "end_tick": 195,
+            "damage_per_quake": 72.0,
+            "quakes": [
+              {
+                "index": 1,
+                "tick": 183,
+                "age": 4,
+                "center_cm": [
+                  240.0,
+                  0.0
+                ],
+                "contacts": 4
+              },
+              {
+                "index": 2,
+                "tick": 188,
+                "age": 9,
+                "center_cm": [
+                  350.0,
+                  -70.0
+                ],
+                "contacts": 5
+              },
+              {
+                "index": 3,
+                "tick": 193,
+                "age": 14,
+                "center_cm": [
+                  350.0,
+                  70.0
+                ],
+                "contacts": 5
+              }
+            ],
+            "targets": {
+              "anchor": {
+                "id": 200,
+                "quakes": [
+                  1
+                ],
+                "hp_after": 7928.0
+              },
+              "a_b": {
+                "id": 201,
+                "quakes": [
+                  1,
+                  2
+                ],
+                "hp_after": 7856.0
+              },
+              "a_c": {
+                "id": 202,
+                "quakes": [
+                  1,
+                  3
+                ],
+                "hp_after": 7856.0
+              },
+              "all": {
+                "id": 203,
+                "quakes": [
+                  1,
+                  2,
+                  3
+                ],
+                "hp_after": 7784.0
+              },
+              "b_c": {
+                "id": 204,
+                "quakes": [
+                  2,
+                  3
+                ],
+                "hp_after": 7856.0
+              },
+              "b_only": {
+                "id": 205,
+                "quakes": [
+                  2
+                ],
+                "hp_after": 7928.0
+              },
+              "c_only": {
+                "id": 206,
+                "quakes": [
+                  3
+                ],
+                "hp_after": 7928.0
+              },
+              "b_edge": {
+                "id": 207,
+                "quakes": [
+                  2
+                ],
+                "hp_after": 7928.0
+              },
+              "b_out": {
+                "id": 208,
+                "quakes": [],
+                "hp_after": 8000.0
+              },
+              "outside": {
+                "id": 209,
+                "quakes": [],
+                "hp_after": 8000.0
+              },
+              "enter": {
+                "id": 210,
+                "quakes": [
+                  3
+                ],
+                "hp_after": 7928.0
+              },
+              "leave": {
+                "id": 211,
+                "quakes": [],
+                "hp_after": 8000.0
+              }
+            },
+            "native_walk": {
+              "enter": {
+                "quake": 3,
+                "initial_distance_cm": 142.636,
+                "impact_distance_cm": 60.415,
+                "walked_cm": 101.514
+              },
+              "leave": {
+                "quake": 2,
+                "initial_distance_cm": 89.14,
+                "impact_distance_cm": 242.539,
+                "walked_cm": 153.951
+              }
+            }
+          },
+          {
+            "cast": 2,
+            "rank": 2,
+            "start_tick": 214,
+            "end_tick": 230,
+            "damage_per_quake": 79.2,
+            "quakes": [
+              {
+                "index": 1,
+                "tick": 218,
+                "age": 4,
+                "center_cm": [
+                  -240.0,
+                  0.0
+                ],
+                "contacts": 4
+              },
+              {
+                "index": 2,
+                "tick": 223,
+                "age": 9,
+                "center_cm": [
+                  -350.0,
+                  70.0
+                ],
+                "contacts": 5
+              },
+              {
+                "index": 3,
+                "tick": 228,
+                "age": 14,
+                "center_cm": [
+                  -350.0,
+                  -70.0
+                ],
+                "contacts": 5
+              }
+            ],
+            "targets": {
+              "anchor": {
+                "id": 232,
+                "quakes": [
+                  1
+                ],
+                "hp_after": 7920.8
+              },
+              "a_b": {
+                "id": 233,
+                "quakes": [
+                  1,
+                  2
+                ],
+                "hp_after": 7841.6
+              },
+              "a_c": {
+                "id": 234,
+                "quakes": [
+                  1,
+                  3
+                ],
+                "hp_after": 7841.6
+              },
+              "all": {
+                "id": 235,
+                "quakes": [
+                  1,
+                  2,
+                  3
+                ],
+                "hp_after": 7762.4
+              },
+              "b_c": {
+                "id": 236,
+                "quakes": [
+                  2,
+                  3
+                ],
+                "hp_after": 7841.6
+              },
+              "b_only": {
+                "id": 237,
+                "quakes": [
+                  2
+                ],
+                "hp_after": 7920.8
+              },
+              "c_only": {
+                "id": 238,
+                "quakes": [
+                  3
+                ],
+                "hp_after": 7920.8
+              },
+              "b_edge": {
+                "id": 239,
+                "quakes": [
+                  2
+                ],
+                "hp_after": 7920.8
+              },
+              "b_out": {
+                "id": 240,
+                "quakes": [],
+                "hp_after": 8000.0
+              },
+              "outside": {
+                "id": 241,
+                "quakes": [],
+                "hp_after": 8000.0
+              },
+              "enter": {
+                "id": 242,
+                "quakes": [
+                  3
+                ],
+                "hp_after": 7920.8
+              },
+              "leave": {
+                "id": 243,
+                "quakes": [],
+                "hp_after": 8000.0
+              }
+            },
+            "native_walk": {
+              "enter": {
+                "quake": 3,
+                "initial_distance_cm": 142.636,
+                "impact_distance_cm": 37.202,
+                "walked_cm": 155.905
+              },
+              "leave": {
+                "quake": 2,
+                "initial_distance_cm": 89.14,
+                "impact_distance_cm": 242.539,
+                "walked_cm": 153.951
+              }
+            }
+          }
+        ],
+        "interrupted_age": 6
+      },
+      "native_sha256": {
+        "lua_player01_test_account1.log": "9e99b7ca3d2a3aa2a320d076303736bd2b095eb5581be9d4d4f69a6c7a5ed293",
+        "lua_player02_test_account2.log": "09cdacefa7b1e39cbfa47ee850ebe90fc25bf0217f37a5e1dd95f90e7a982ca7"
+      }
+    },
+    "SP_025": {
+      "room": "验收记录/T16-03_追猎轮锁敌旋转与突进_20261202/6dc4e68717fa4613808f5f507d659dbe",
+      "result": {
+        "run": "6dc4e68717fa4613808f5f507d659dbe",
+        "seats": 2,
+        "matching_events": 1010,
+        "cases_per_seat": 36,
+        "native_inputs_per_seat": 22,
+        "phases": {
+          "east": {
+            "level": 1,
+            "damage": 144,
+            "origin_xy": [
+              0.0,
+              0.0
+            ],
+            "lock_initial_xy": [
+              360.0,
+              0.0
+            ],
+            "committed_lock_xy": [
+              360.0,
+              0.0
+            ],
+            "end_xy": [
+              450.0,
+              0.0
+            ],
+            "distance_cm": 450.0,
+            "end_age": 13,
+            "contacts": [
+              {
+                "age": 8,
+                "role": "near",
+                "target": 201,
+                "fraction": 0.25,
+                "contact_xy": [
+                  90.0,
+                  0.0
+                ]
+              },
+              {
+                "age": 10,
+                "role": "edge",
+                "target": 202,
+                "fraction": 0.72222,
+                "contact_xy": [
+                  268.0,
+                  0.0
+                ]
+              },
+              {
+                "age": 11,
+                "role": "lock",
+                "target": 200,
+                "fraction": 0.33333,
+                "contact_xy": [
+                  312.0,
+                  0.0
+                ]
+              },
+              {
+                "age": 12,
+                "role": "past",
+                "target": 204,
+                "fraction": 0.02778,
+                "contact_xy": [
+                  362.0,
+                  0.0
+                ]
+              }
+            ],
+            "native_final_hp": {
+              "lock": 7856.0,
+              "near": 7856.0,
+              "edge": 7856.0,
+              "outside": 8000.0,
+              "past": 7856.0,
+              "beyond": 8000.0,
+              "cross": 8000.0
+            }
+          },
+          "north": {
+            "level": 2,
+            "damage": 158.4,
+            "origin_xy": [
+              0.0,
+              0.0
+            ],
+            "lock_initial_xy": [
+              310.0,
+              0.0
+            ],
+            "committed_lock_xy": [
+              0.0,
+              330.0
+            ],
+            "end_xy": [
+              0.0,
+              420.0
+            ],
+            "distance_cm": 420.0,
+            "end_age": 12,
+            "contacts": [
+              {
+                "age": 8,
+                "role": "near",
+                "target": 228,
+                "fraction": 0.25,
+                "contact_xy": [
+                  0.0,
+                  90.0
+                ]
+              },
+              {
+                "age": 10,
+                "role": "edge",
+                "target": 229,
+                "fraction": 0.72222,
+                "contact_xy": [
+                  0.0,
+                  268.0
+                ]
+              },
+              {
+                "age": 11,
+                "role": "past",
+                "target": 231,
+                "fraction": 0.65278,
+                "contact_xy": [
+                  0.0,
+                  335.0
+                ]
+              }
+            ],
+            "native_final_hp": {
+              "lock": 8000.0,
+              "near": 7841.6,
+              "edge": 7841.6,
+              "outside": 8000.0,
+              "past": 7841.6,
+              "beyond": 8000.0,
+              "cross": 8000.0
+            }
+          }
+        },
+        "early_exits": [
+          {
+            "reason": "target_lost",
+            "phase": "spin",
+            "age": 3,
+            "center": [
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "reason": "target_lost",
+            "phase": "dash",
+            "age": 9,
+            "center": [
+              144.0,
+              0.0
+            ]
+          },
+          {
+            "reason": "out_of_range",
+            "phase": "spin",
+            "age": 3,
+            "center": [
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "reason": "round_ended",
+            "phase": "dash",
+            "age": 8,
+            "center": [
+              144.0,
+              0.0
+            ]
+          }
+        ]
+      },
+      "native_sha256": {
+        "lua_player01_test_account1.log": "1887f964b2502a7c338d2c4607e1aa38260f25f90bbde60e9439763d81963de4",
+        "lua_player02_test_account2.log": "269b64a3ef41e2000b3c0b70cbdef9b306fb29aec85cfc453c7c79e7ebde14c4"
+      }
+    }
+  },
+  "current": {
+    "test_attune_relic_offline": [
+      "PASS three supply paths separately grant the owner RL_001 in solo and two-seat games; zero completed slots give zero bonus",
+      "MEASURE pre-acquisition flight: direct=16, burn=5.333333333 x3 after acquisition",
+      "MEASURE level-7 fire orb: direct=16 throughout, one slot=5.866666667 x3, two slots across spells=6.400000000 x3; old burn stays at its original strength",
+      "PASS before acquisition: card shows 每槽+10% 共+0%, 每槽+10% 共+10%, 每槽+10% 共+20% at zero, one and two cross-spell slots",
+      "PASS two equally attuned players: non-holder remains at 5.333333333 per burn tick",
+      "MEASURE level-14 dual element seat=1: direct=23.000000, burn=9.966667 x3, slow=34% for 40 ticks, clear knock=120 cm",
+      "MEASURE level-14 dual element seat=2: direct=23.000000, burn=7.666667 x3, slow=34% for 40 ticks, clear knock=120 cm",
+      "PASS round cleanup removed prior ownership, slots and pending burn; new target retained all 10000 HP"
+    ],
+    "test_stationary_blades_offline": [
+      "MEASURE P1 rank=0 moving=false loss=128",
+      "MEASURE P1 rank=1 moving=false loss=160",
+      "MEASURE P2 rank=0 moving=false loss=128",
+      "MEASURE P3 rank=0 moving=false loss=128",
+      "MEASURE P4 rank=0 moving=false loss=128",
+      "PASS one seal selection, three independent teammates, no hits while paused, moving on the second lap restores 128",
+      "MEASURE P1 rank=1 moving=true loss=128",
+      "MEASURE P1 rank=2 moving=false loss=192",
+      "MEASURE P1 rank=3 moving=false loss=224",
+      "MEASURE P1 rank=4 moving=false loss=256",
+      "MEASURE P1 rank=4 moving=true loss=128",
+      "MEASURE P2 rank=0 moving=false loss=128",
+      "MEASURE P3 rank=0 moving=false loss=128",
+      "MEASURE P4 rank=0 moving=false loss=128",
+      "PASS stops restore stationary damage, levels 1/2/3/4 hit for 160/192/224/256; cap, other spell, and all three allies isolated"
+    ],
+    "test_lamp_guard_offline": [
+      "PASS normal seal reward in four seats, only spell holders eligible, owner and duplicate validation; one guard granted",
+      "MEASURE empty_field_with_allies_and_objective seat=1 armor=0 raw=40 hp_after=60.000000 loss=40.000000",
+      "MEASURE edge_four_seats seat=1 armor=20 raw=40 hp_after=67.283722 loss=32.716278",
+      "MEASURE edge_four_seats seat=2 armor=0 raw=40 hp_after=60.000000 loss=40.000000",
+      "MEASURE edge_four_seats seat=3 armor=0 raw=40 hp_after=60.000000 loss=40.000000",
+      "MEASURE edge_four_seats seat=4 armor=0 raw=40 hp_after=60.000000 loss=40.000000",
+      "MEASURE two_enemies seat=1 armor=20 raw=40 hp_after=67.283722 loss=32.716278",
+      "MEASURE last_enemy_exits seat=1 armor=0 raw=40 hp_after=60.000000 loss=40.000000",
+      "MEASURE expanded_edge seat=1 armor=20 raw=40 hp_after=67.283722 loss=32.716278",
+      "MEASURE holder_moves_out seat=1 armor=0 raw=40 hp_after=60.000000 loss=40.000000",
+      "MEASURE with_16_armor seat=1 armor=36 raw=40 hp_after=72.143471 loss=27.856529",
+      "MEASURE dead_enemy seat=1 armor=16 raw=40 hp_after=65.941689 loss=34.058311",
+      "MEASURE living_boss seat=1 armor=36 raw=40 hp_after=72.143471 loss=27.856529",
+      "MEASURE removed_boss seat=1 armor=16 raw=40 hp_after=65.941689 loss=34.058311",
+      "MEASURE resume_empty seat=1 armor=16 raw=40 hp_after=65.941689 loss=34.058311",
+      "MEASURE revived_with_enemy seat=1 armor=36 raw=40 hp_after=72.143471 loss=27.856529",
+      "MEASURE revived_empty seat=1 armor=16 raw=40 hp_after=65.941689 loss=34.058311",
+      "MEASURE fresh_round seat=1 armor=0 raw=40 hp_after=60.000000 loss=40.000000",
+      "PASS learned field grants lamp guard to a different starter alongside both other eligible spell branches"
+    ],
+    "current_affinity": [
+      "BURN P1 critical/ordinary 34.5/23, refreshed ticks 11,21,31 x11.5; P2 ordinary 16, ticks 13,23,33 x5.333333333; independent states, 2 crit rolls; HP=4876.0000",
+      "FROSTASH open direct=23 dot=7.666666667 x3 knock=clear 120.000 cm slow=34% base=100.000 restored=100.000 beyond_wall_hp=1000",
+      "FROSTASH wall direct=23 dot=7.666666667 x3 knock=wall 39.500 cm slow=34% base=100.000 restored=100.000 beyond_wall_hp=1000",
+      "FROSTASH boss direct=23 dot=7.666666667 x3 knock=boss_immune 0.000 cm slow=15% base=100.000 restored=100.000 beyond_wall_hp=1000"
+    ],
+    "current_pools": [
+      "POOL expanded=false progressed=false role=CH_001 rank=0 balance=0 starter=SP_003 ids=SP_003,SP_007,SP_013",
+      "NORMAL progressed=false through_level=32 late_spells_offered=0",
+      "POOL expanded=false progressed=false role=CH_002 rank=0 balance=0 starter=SP_018 ids=SP_003,SP_007,SP_013,SP_018",
+      "POOL expanded=true progressed=false role=CH_002 rank=0 balance=0 starter=SP_018 ids=SP_001,SP_002,SP_003,SP_004,SP_005,SP_006,SP_007,SP_008,SP_009,SP_010,SP_011,SP_012,SP_013,SP_014,SP_015,SP_016,SP_017,SP_018,SP_019,SP_020,SP_021,SP_022,SP_023,SP_024,SP_025",
+      "POOL expanded=true progressed=false role=CH_001 rank=0 balance=0 starter=SP_003 ids=SP_001,SP_002,SP_003,SP_004,SP_005,SP_006,SP_007,SP_008,SP_009,SP_010,SP_011,SP_012,SP_013,SP_014,SP_015,SP_016,SP_017,SP_018,SP_019,SP_020,SP_021,SP_022,SP_023,SP_024,SP_025",
+      "LEARN progressed=false spell=SP_023 first_offer=22 team_level=22 slot=4 rank=4 xp=954 other_new_when_full=0",
+      "POOL expanded=true progressed=false role=CH_001 rank=0 balance=0 starter=SP_003 ids=SP_001,SP_002,SP_003,SP_004,SP_005,SP_006,SP_007,SP_008,SP_009,SP_010,SP_011,SP_012,SP_013,SP_014,SP_015,SP_016,SP_017,SP_018,SP_019,SP_020,SP_021,SP_022,SP_023,SP_024,SP_025",
+      "LEARN progressed=false spell=SP_024 first_offer=22 team_level=22 slot=4 rank=4 xp=954 other_new_when_full=0",
+      "POOL expanded=true progressed=false role=CH_001 rank=0 balance=0 starter=SP_003 ids=SP_001,SP_002,SP_003,SP_004,SP_005,SP_006,SP_007,SP_008,SP_009,SP_010,SP_011,SP_012,SP_013,SP_014,SP_015,SP_016,SP_017,SP_018,SP_019,SP_020,SP_021,SP_022,SP_023,SP_024,SP_025",
+      "LEARN progressed=false spell=SP_025 first_offer=23 team_level=23 slot=4 rank=4 xp=1056 other_new_when_full=0",
+      "POOL expanded=false progressed=true role=CH_001 rank=1 balance=320 starter=SP_003 ids=SP_003,SP_007,SP_013",
+      "NORMAL progressed=true through_level=32 late_spells_offered=0",
+      "POOL expanded=false progressed=true role=CH_002 rank=1 balance=320 starter=SP_018 ids=SP_003,SP_007,SP_013,SP_018",
+      "POOL expanded=true progressed=true role=CH_002 rank=1 balance=320 starter=SP_018 ids=SP_001,SP_002,SP_003,SP_004,SP_005,SP_006,SP_007,SP_008,SP_009,SP_010,SP_011,SP_012,SP_013,SP_014,SP_015,SP_016,SP_017,SP_018,SP_019,SP_020,SP_021,SP_022,SP_023,SP_024,SP_025",
+      "POOL expanded=true progressed=true role=CH_001 rank=1 balance=320 starter=SP_003 ids=SP_001,SP_002,SP_003,SP_004,SP_005,SP_006,SP_007,SP_008,SP_009,SP_010,SP_011,SP_012,SP_013,SP_014,SP_015,SP_016,SP_017,SP_018,SP_019,SP_020,SP_021,SP_022,SP_023,SP_024,SP_025",
+      "LEARN progressed=true spell=SP_023 first_offer=22 team_level=22 slot=4 rank=4 xp=954 other_new_when_full=0",
+      "POOL expanded=true progressed=true role=CH_001 rank=1 balance=320 starter=SP_003 ids=SP_001,SP_002,SP_003,SP_004,SP_005,SP_006,SP_007,SP_008,SP_009,SP_010,SP_011,SP_012,SP_013,SP_014,SP_015,SP_016,SP_017,SP_018,SP_019,SP_020,SP_021,SP_022,SP_023,SP_024,SP_025",
+      "LEARN progressed=true spell=SP_024 first_offer=22 team_level=22 slot=4 rank=4 xp=954 other_new_when_full=0",
+      "POOL expanded=true progressed=true role=CH_001 rank=1 balance=320 starter=SP_003 ids=SP_001,SP_002,SP_003,SP_004,SP_005,SP_006,SP_007,SP_008,SP_009,SP_010,SP_011,SP_012,SP_013,SP_014,SP_015,SP_016,SP_017,SP_018,SP_019,SP_020,SP_021,SP_022,SP_023,SP_024,SP_025",
+      "LEARN progressed=true spell=SP_025 first_offer=23 team_level=23 slot=4 rank=4 xp=1056 other_new_when_full=0"
+    ]
+  },
+  "hashes": {
+    "mifa_elements.lua": "8d540a76b292d0fae05c3a4b5157cd095c1da849c77b6accb58200bab5ee9418",
+    "mifa_combat.lua": "e7acd7a3dfefba4d5aae347acadb5c9dd263c8a54cfefa254e2c3f863205ecc5",
+    "mifa_spell_build.lua": "7bc23151ad06e776d715f21eba1b97d3f67417c810372a3018f5215d530db29a",
+    "mifa_progression.lua": "f31f8ff97d4ea98f8c3dc641ad3bfd3e33711939c312a5a1ab32d6ad16fdfe3f",
+    "mifa_arena.lua": "b4bc100c8f68d2a9bcd50d192040afb6e93a0bcebb0775e533187673ee3e3a08",
+    "mifa_account.lua": "545b041fafd9e14cfb2b8efce50dd279cb7b8c6d8236081bd163076976d56d9a",
+    "mifa_account_session.lua": "11cabe3e4c6ad53d8c6c1556cea6383e4b9987999c31591bb6b07ca35f660c31"
+  },
+  "lua_dll": "4a377a8c21fb1a697ad34e9f98fb87f9d8b5f0349997ee8083d989cfb78bd711"
+}

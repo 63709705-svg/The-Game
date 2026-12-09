@@ -1,0 +1,353 @@
+{
+  "原需求合计": 347,
+  "原需求分类": {
+    "基线": 330,
+    "候选": 17
+  },
+  "独立外观候选": 106,
+  "本次选组独立编号数": 15,
+  "代表组": {
+    "16.1 · T16-02": {
+      "主项": [
+        {
+          "content_id": "SP_005",
+          "requirement_id": "REQ_SP_005",
+          "new_name": "行震印",
+          "asset_family": "AF_SP_005",
+          "reuse": "术式表现包＋共享命中/状态",
+          "dependencies": [],
+          "目录数值": {
+            "base_damage": null,
+            "casts_per_second": null,
+            "size_source_unit": null,
+            "range_source_unit": null,
+            "lifetime_seconds": null,
+            "mechanic": "落地后由巡灯者接触激活的爆炸印记",
+            "current_version_verified": false
+          },
+          "目录缺值": [
+            "基础数值所对应版本未锁定",
+            "Y3长度换算、命中间隔、友伤倍率、治疗倍率需实机核验",
+            "普通玩家讨论说明接触触发，需实机复核"
+          ]
+        },
+        {
+          "content_id": "AU_072",
+          "requirement_id": "REQ_AU_072",
+          "new_name": "余震",
+          "asset_family": "AF_SP_005",
+          "reuse": "父术式增量；先判断能否参数复用",
+          "dependencies": [
+            "SP_005"
+          ],
+          "目录数值": {
+            "spell_id": "SP_005",
+            "behavior": "未激活印记寿终小范围爆破",
+            "max_stacks": null,
+            "coefficient": null
+          },
+          "目录缺值": [
+            "详细数值未披露"
+          ]
+        }
+      ],
+      "复用及规则": "共用 AF_SP_005 与地面印记生命周期。持有人踩印触发，符合余震条件的未触发印记在寿终时小爆。",
+      "采用与待核": "目录未给基础伤害和频率。工程采用伤害 20、每秒 0.60 次、寿命 2 秒、踩印触发距离 75 厘米、踩印和余震爆破半径分别为 170/85 厘米，余震最多一层。",
+      "通过条件": "双席分别试持有人踩印、队友踩印、折返和寿终。每枚只触发一次，未带余震的自然消散不伤人，暂停冻结、重开清印。"
+    },
+    "16.2 · T16-03": {
+      "主项": [
+        {
+          "content_id": "SP_001",
+          "requirement_id": "REQ_SP_001",
+          "new_name": "引灯束",
+          "asset_family": "AF_SP_001",
+          "reuse": "术式表现包＋共享命中/状态",
+          "dependencies": [],
+          "目录数值": {
+            "base_damage": 104,
+            "casts_per_second": 1.9,
+            "size_source_unit": null,
+            "range_source_unit": 7.5,
+            "lifetime_seconds": null,
+            "mechanic": "锁定近敌的持续光束",
+            "current_version_verified": false
+          },
+          "目录缺值": [
+            "基础数值所对应版本未锁定",
+            "Y3长度换算、命中间隔、友伤倍率、治疗倍率需实机核验"
+          ]
+        },
+        {
+          "content_id": "AU_002",
+          "requirement_id": "REQ_AU_002",
+          "new_name": "岔光束",
+          "asset_family": "AF_SP_001",
+          "reuse": "父术式增量；先判断能否参数复用",
+          "dependencies": [
+            "SP_001"
+          ],
+          "目录数值": {
+            "spell_id": "SP_001",
+            "behavior": "增加光束数",
+            "max_stacks": 6,
+            "coefficient": null,
+            "max_projectiles": 7,
+            "added_total_damage_per_stack_pct": 20
+          },
+          "目录缺值": [
+            "叠加上限及系数未逐项确认"
+          ]
+        }
+      ],
+      "复用及规则": "共用 AF_SP_001 锁敌、束体和伤害结算。多束分别选敌，各自中断。",
+      "采用与待核": "目录参考基础伤害 104、每秒 1.9 次。工程射程 750 厘米，岔光束每层增加一束、总伤加 20% 后均分，最多 6 层共 7 束。",
+      "通过条件": "两端记录同一命中序列。目标越界或死亡只断对应束，暂停无脉冲，重开清空旧锁；两靶总伤可按层数复算。"
+    },
+    "16.3 · T16-04": {
+      "主项": [
+        {
+          "content_id": "CH_001",
+          "requirement_id": "REQ_CH_001",
+          "new_name": "闻烛",
+          "asset_family": "AF_CH_001",
+          "reuse": "基础角色包；可共享骨架动作",
+          "dependencies": [],
+          "目录数值": {
+            "starter_spell_source": "Astral Orbs",
+            "trait": {
+              "luck": 2,
+              "potion_magnet_drop_bonus_pct": 10
+            },
+            "signature_bonus": {
+              "spell_size_pct": 25,
+              "cooldown_label_pct": -12
+            },
+            "unlock": "默认",
+            "base_health": null,
+            "base_move_speed": null,
+            "starter_spell_id": "SP_003"
+          },
+          "目录缺值": [
+            "基础属性、被动实际结算顺序需实机核验；有些页面沿用冷却旧术语"
+          ]
+        },
+        {
+          "content_id": "CH_002",
+          "requirement_id": "REQ_CH_002",
+          "new_name": "赫照",
+          "asset_family": "AF_CH_002",
+          "reuse": "基础角色包；可共享骨架动作",
+          "dependencies": [],
+          "目录数值": {
+            "starter_spell_source": "Solar Pulse",
+            "trait": {
+              "dodge_pct": 7,
+              "road_hazard_move_pct": 7,
+              "hitbox_pct": -25
+            },
+            "signature_bonus": {
+              "spell_size_pct": 33
+            },
+            "unlock": "累计闪避5次",
+            "base_health": null,
+            "base_move_speed": null,
+            "starter_spell_id": "SP_018"
+          },
+          "目录缺值": [
+            "基础属性、被动实际结算顺序需实机核验；有些页面沿用冷却旧术语"
+          ]
+        }
+      ],
+      "复用及规则": "复用选择、移动施法和复活流程。逐影珠与炽灯域分别由 SP_003、SP_018 提供；引用起手术不另计一份角色资源。",
+      "采用与待核": "起手和签名范围加成取角色目录，闻烛 25%、赫照 33%。两名角色的正式基础生命与移动速度仍待核，当前使用占位属性。",
+      "通过条件": "两席选同角和异角分别开局，选卡只改持有人，死亡复活后起手和签名加成各生效一次。正式模型另按四动作与挂点验收。"
+    },
+    "16.4 · T16-05": {
+      "主项": [
+        {
+          "content_id": "EV_002",
+          "requirement_id": "REQ_EV_002",
+          "new_name": "破除封像",
+          "asset_family": "AF_EVENT_COMMON",
+          "reuse": "引用场景物件＋共享目标UI",
+          "dependencies": [
+            "OB_009"
+          ],
+          "目录数值": {
+            "community_target_per_player": 8,
+            "action": "摧毁"
+          },
+          "目录缺值": [
+            "现行目标数量",
+            "时限",
+            "多人数缩放公式",
+            "失败后果"
+          ]
+        },
+        {
+          "content_id": "OB_009",
+          "requirement_id": "REQ_OB_009",
+          "new_name": "缚兽封像",
+          "asset_family": "AF_OB_009",
+          "reuse": "物件包；与事件共用唯一主体",
+          "dependencies": [],
+          "目录数值": {
+            "role": "事件目标"
+          },
+          "目录缺值": [
+            "尺寸",
+            "碰撞",
+            "交互半径",
+            "现行详细数值"
+          ]
+        },
+        {
+          "content_id": "EN_001",
+          "requirement_id": "REQ_EN_001",
+          "new_name": "灰壳爬兽",
+          "asset_family": "AF_EN_001",
+          "reuse": "模型族或变体；独立性待核",
+          "dependencies": [],
+          "目录数值": {
+            "reported_behavior": "名称见历史版本；基础行为未在所查公告完整列明",
+            "current_hp": null,
+            "current_damage": null,
+            "current_move_speed": null
+          },
+          "目录缺值": [
+            "现行数值",
+            "刷新权重",
+            "完整行为与动画事件"
+          ]
+        }
+      ],
+      "复用及规则": "事件引用独立物件和敌人；共享目标栏反馈。验证同拍破像的放怪、掉落及事件领奖。",
+      "采用与待核": "目录给出摧毁目标，放怪数及掉落按工程当前值，每像一只爬兽，每只 4 经验。",
+      "通过条件": "三座封像均可达；两席同拍破同像只产生一只爬兽；每只只掉一次，同拍达标和超时只结算一次，各席领奖后可继续战斗。"
+    },
+    "16.5 · T16-06": {
+      "主项": [
+        {
+          "content_id": "MP_001",
+          "requirement_id": "REQ_MP_001",
+          "new_name": "苔灯原野",
+          "asset_family": "AF_MP_001",
+          "reuse": "模块化场景包；布局不是新增全套资产",
+          "dependencies": [],
+          "目录数值": {
+            "environment": "道路加速"
+          },
+          "目录缺值": [
+            "布局尺寸",
+            "可选布局全集",
+            "敌人波次表",
+            "加速值"
+          ]
+        },
+        {
+          "content_id": "BS_001",
+          "requirement_id": "REQ_BS_001",
+          "new_name": "渊脊长君",
+          "asset_family": "AF_BS_001",
+          "reuse": "模型族或变体；独立性待核",
+          "dependencies": [],
+          "目录数值": {
+            "phases": 3,
+            "reported_attacks": [
+              "阶段弹幕",
+              "追踪弹"
+            ],
+            "current_hp": null
+          },
+          "目录缺值": [
+            "现行技能参数",
+            "各阶段阈值",
+            "伤害公式"
+          ]
+        },
+        {
+          "content_id": "MP_002",
+          "requirement_id": "REQ_MP_002",
+          "new_name": "霜碑荒庭",
+          "asset_family": "AF_MP_002",
+          "reuse": "模块化场景包；布局不是新增全套资产",
+          "dependencies": [],
+          "目录数值": {
+            "environment": "冰面、可踩踏减弱的霜枝、击退并按比例伤害非首领的喷泉"
+          },
+          "目录缺值": [
+            "布局尺寸",
+            "冰面物理参数",
+            "喷泉现行伤害公式"
+          ]
+        },
+        {
+          "content_id": "BS_002",
+          "requirement_id": "REQ_BS_002",
+          "new_name": "囊腹吞母",
+          "asset_family": "AF_BS_002",
+          "reuse": "模型族或变体；独立性待核",
+          "dependencies": [],
+          "目录数值": {
+            "realm_binding": "可在任意领域随机出现",
+            "unlock": "击败首个首领后加入池",
+            "current_hp": null
+          },
+          "目录缺值": [
+            "现行技能参数",
+            "抽取权重",
+            "阶段阈值"
+          ]
+        }
+      ],
+      "复用及规则": "先用原野三阶段验证危险显示与清场。下一图复用出生、事件和首领区流程，加入冰面、霜枝、喷泉。下一首领独立挂入首领池。",
+      "采用与待核": "当前原野首领工程预警为 28/36 拍，非正式平衡定值。下图地形强度、下一首领的生命和阶段阈值待核，不沿用原野值。",
+      "通过条件": "当前组四席能分别识别齐射与追踪，实际发射拍吻合。新组单人和多人各由出生走到结算，禁区与事件点可达性检查、喷泉对非首领的判定、暂停及死亡清除攻击均须通过。"
+    },
+    "16.6 · T16-07": {
+      "主项": [
+        {
+          "content_id": "RS_001",
+          "requirement_id": "REQ_RS_001",
+          "new_name": "锋研",
+          "asset_family": "AF_RS_001",
+          "reuse": "图标主体＋共用卡框",
+          "dependencies": [],
+          "目录数值": {
+            "level_values": [
+              7,
+              12,
+              15,
+              20,
+              25
+            ],
+            "unit": "pct",
+            "base_price": 100,
+            "price_curve": null
+          },
+          "目录缺值": [
+            "价格成长公式与当前版本数值待实测"
+          ]
+        }
+      ],
+      "复用及规则": "复用个人货币、购买回执及跨局读档。将同一笔确认重送，验证余额和等级。",
+      "采用与待核": "策划给出 7/12/15/20/25% 和首级 100 币；后四档 150/200/250/300 币为工程值。参考资料中价格曲线待核。",
+      "通过条件": "新档分别以不足、恰够和满级余额购买，两席独立。写入失败可重试，同键重送只扣一次，旧档重登保留已购等级与余额。"
+    },
+    "16.7 · T16-08，正式接入后转 T16-09": {
+      "主项": [
+        {
+          "id": "SK_001",
+          "parent_id": "CH_001",
+          "new_name": "闻烛·旅装01",
+          "asset_family": "AF_CH_001",
+          "source_id": "ART-017"
+        }
+      ],
+      "复用及规则": "归 CH_001，沿用 AF_CH_001。核对换色、附件和独立主体的复用范围，由用户确定是否入选。",
+      "采用与待核": "计划量、实际文件数和正式制作决定均待定。沿用基础角色属性，独立登记外观候选。",
+      "通过条件": "预检须能从候选号找到父角色、来源和资产族。正式入选后，才验角色预览、切换、移动施法、轮廓及不叠加属性。"
+    }
+  }
+}

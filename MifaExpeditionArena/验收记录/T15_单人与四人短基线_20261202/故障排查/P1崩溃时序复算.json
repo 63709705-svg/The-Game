@@ -1,0 +1,4852 @@
+{
+  "rooms": {
+    "4e29acd327c24612a6e47ca0048cb678": {
+      "1": {
+        "file": "lua_player01_test_account1.log",
+        "lua_errors_or_warnings_by_pattern": [],
+        "last_menu_close_before_1960": [
+          5434,
+          1892,
+          21794.3069428
+        ],
+        "last_choices": [
+          [
+            1892,
+            "1",
+            "SP_013",
+            "2"
+          ],
+          [
+            1892,
+            "4",
+            "SP_006",
+            "1"
+          ],
+          [
+            1892,
+            "2",
+            "SP_006",
+            "2"
+          ],
+          [
+            1892,
+            "3",
+            "SP_003",
+            "2"
+          ]
+        ],
+        "timeline_digest_1941_1960": "fd01ca2edbbf438a300b731f981ba664ea328d2fdc20b511360cbced2056f790",
+        "timeline_rows_1941_1960": 62,
+        "event_count_1941_1960": {
+          "ENEMY_TARGET": 2,
+          "ENEMY_SPAWN_SKIP": 1,
+          "EXPEDITION_SPAWN": 2,
+          "SPELL_CONTACT": 3,
+          "HIT_RESOLVED": 3,
+          "DAMAGE_APPLIED": 3,
+          "FEEDBACK_AUDIO": 4,
+          "UNIT_ACTION": 14,
+          "UNIT_DIED": 2,
+          "XP_ORB_DROP": 2,
+          "CAST_COMMITTED": 11,
+          "CARDINAL_VOLLEY": 2,
+          "AREA_CAST": 2,
+          "SHOT_CANCEL": 8,
+          "ACTOR_REMOVED": 1,
+          "AREA_PULSE": 2,
+          "AREA_END": 2,
+          "ENEMY_CREATED": 1,
+          "ENEMY_SPAWN": 1,
+          "PERF_OBJECTS": 1,
+          "NATURAL_POP": 1
+        },
+        "final20_tags_and_prior_usage": {
+          "body_fx=102547": [
+            2,
+            52
+          ],
+          "boundary_fx=101492": [
+            2,
+            61
+          ],
+          "fx=0": [
+            7,
+            855
+          ],
+          "fx=134267932": [
+            18,
+            1054
+          ],
+          "model=200801": [
+            7,
+            498
+          ],
+          "model=203042": [
+            8,
+            945
+          ],
+          "sound=134299892": [
+            1,
+            110
+          ],
+          "sound=134299893": [
+            2,
+            112
+          ],
+          "sound=134299895": [
+            1,
+            6
+          ],
+          "spell=SP_003": [
+            9,
+            946
+          ],
+          "spell=SP_006": [
+            10,
+            344
+          ],
+          "spell=SP_007": [
+            6,
+            164
+          ],
+          "unit=10000002": [
+            2,
+            166
+          ],
+          "unit=10000003": [
+            2,
+            132
+          ],
+          "unit=10000004": [
+            3,
+            143
+          ],
+          "unit=10000008": [
+            2,
+            47
+          ],
+          "unit=10000012": [
+            2,
+            31
+          ],
+          "unit=10000022": [
+            3,
+            34
+          ],
+          "unit=10000026": [
+            1,
+            31
+          ],
+          "unit=10000027": [
+            1,
+            24
+          ]
+        },
+        "object_windows_last5": [
+          {
+            "first_tick": 1892,
+            "last_tick": 1892,
+            "samples": 11,
+            "enemies": 21,
+            "projectiles": 5,
+            "particles": 16,
+            "areas": 2
+          },
+          {
+            "first_tick": 1892,
+            "last_tick": 1900,
+            "samples": 9,
+            "enemies": 21,
+            "projectiles": 8,
+            "particles": 19,
+            "areas": 2
+          },
+          {
+            "first_tick": 1901,
+            "last_tick": 1920,
+            "samples": 20,
+            "enemies": 21,
+            "projectiles": 15,
+            "particles": 29,
+            "areas": 4
+          },
+          {
+            "first_tick": 1921,
+            "last_tick": 1940,
+            "samples": 20,
+            "enemies": 21,
+            "projectiles": 15,
+            "particles": 26,
+            "areas": 4
+          },
+          {
+            "first_tick": 1941,
+            "last_tick": 1960,
+            "samples": 20,
+            "enemies": 21,
+            "projectiles": 14,
+            "particles": 27,
+            "areas": 4
+          }
+        ],
+        "population_1960": {
+          "tick": "1960",
+          "counter_ns": "21797715361400",
+          "mobs": "20",
+          "online": "4",
+          "living": "4",
+          "level": "5",
+          "xp": "152",
+          "shots": "11",
+          "hero_shots": "11",
+          "enemy_shots": "0",
+          "areas": "2"
+        },
+        "tick1960": [
+          {
+            "line": 5718,
+            "event": "ENEMY_TARGET",
+            "kind": "EN_001"
+          },
+          {
+            "line": 5719,
+            "event": "UNIT_ACTION",
+            "actor": "106",
+            "model": "203042",
+            "fx": "0",
+            "key": "none",
+            "action": "walk",
+            "kind": "EN_001"
+          },
+          {
+            "line": 5720,
+            "event": "UNIT_ACTION",
+            "actor": "2",
+            "model": "200801",
+            "fx": "134267932",
+            "key": "r1.s607",
+            "action": "cast_moving",
+            "kind": "CH_001"
+          },
+          {
+            "line": 5721,
+            "event": "FEEDBACK_AUDIO",
+            "sound": "134299892",
+            "source": "2",
+            "kind": "orb_cast"
+          },
+          {
+            "line": 5722,
+            "event": "CAST_COMMITTED",
+            "fx": "134267932",
+            "spell": "SP_003",
+            "key": "r1.s607",
+            "source": "2",
+            "target": "133",
+            "kind": "spell"
+          },
+          {
+            "line": 5723,
+            "event": "UNIT_ACTION",
+            "actor": "3",
+            "model": "200801",
+            "fx": "134267932",
+            "key": "r1.s608",
+            "action": "cast_moving",
+            "kind": "CH_001"
+          },
+          {
+            "line": 5724,
+            "event": "CAST_COMMITTED",
+            "fx": "134267932",
+            "spell": "SP_003",
+            "key": "r1.s608",
+            "source": "3",
+            "target": "138",
+            "kind": "spell"
+          },
+          {
+            "line": 5725,
+            "event": "UNIT_ACTION",
+            "actor": "4",
+            "model": "200801",
+            "fx": "134267932",
+            "key": "r1.s609",
+            "action": "cast_moving",
+            "kind": "CH_001"
+          },
+          {
+            "line": 5726,
+            "event": "CAST_COMMITTED",
+            "fx": "134267932",
+            "spell": "SP_003",
+            "key": "r1.s609",
+            "source": "4",
+            "target": "103",
+            "kind": "spell"
+          },
+          {
+            "line": 5727,
+            "event": "PERF_OBJECTS"
+          },
+          {
+            "line": 5728,
+            "event": "NATURAL_POP"
+          }
+        ],
+        "tick1960_wall_prefix": "12-02 19:30:11.333",
+        "tick1961": [],
+        "departure": [],
+        "following_choice_timeouts_p1": [],
+        "resource_reuse": [
+          {
+            "line": 5714,
+            "tick": 1958,
+            "unit": "10000022",
+            "model": "203042",
+            "actor": "143",
+            "retired": [
+              1951,
+              "134"
+            ]
+          }
+        ],
+        "reuse_history": {
+          "reused_by_1960": 111,
+          "reused_within_7_ticks_by_1960": 41
+        },
+        "recent_effects_and_lifecycle": [
+          {
+            "line": 5667,
+            "tick": 1946,
+            "event": "FEEDBACK_AUDIO",
+            "source": "3",
+            "sound": "134299893",
+            "kind": "hit"
+          },
+          {
+            "line": 5669,
+            "tick": 1946,
+            "event": "UNIT_DIED",
+            "key": "r1.s597",
+            "source": "3",
+            "target": "137",
+            "kind": "spell"
+          },
+          {
+            "line": 5676,
+            "tick": 1947,
+            "event": "CARDINAL_VOLLEY",
+            "source": "4",
+            "spell": "SP_006"
+          },
+          {
+            "line": 5677,
+            "tick": 1948,
+            "event": "AREA_CAST",
+            "id": "62",
+            "source": "3",
+            "target": "0",
+            "spell": "SP_007"
+          },
+          {
+            "line": 5679,
+            "tick": 1948,
+            "event": "AREA_CAST",
+            "id": "63",
+            "source": "4",
+            "target": "0",
+            "spell": "SP_007"
+          },
+          {
+            "line": 5685,
+            "tick": 1951,
+            "event": "ACTOR_REMOVED",
+            "target": "134",
+            "unit": "10000022",
+            "reason": "retired",
+            "retained": "1"
+          },
+          {
+            "line": 5690,
+            "tick": 1952,
+            "event": "FEEDBACK_AUDIO",
+            "source": "2",
+            "sound": "134299893",
+            "kind": "hit"
+          },
+          {
+            "line": 5692,
+            "tick": 1952,
+            "event": "UNIT_DIED",
+            "key": "r1.s596",
+            "source": "2",
+            "target": "129",
+            "kind": "spell"
+          },
+          {
+            "line": 5703,
+            "tick": 1953,
+            "event": "CARDINAL_VOLLEY",
+            "source": "2",
+            "spell": "SP_006"
+          },
+          {
+            "line": 5708,
+            "tick": 1955,
+            "event": "FEEDBACK_AUDIO",
+            "source": "3",
+            "sound": "134299895",
+            "kind": "mark_fire"
+          },
+          {
+            "line": 5710,
+            "tick": 1955,
+            "event": "AREA_END",
+            "id": "60",
+            "source": "3",
+            "spell": "SP_007",
+            "reason": "timeout"
+          },
+          {
+            "line": 5712,
+            "tick": 1955,
+            "event": "AREA_END",
+            "id": "61",
+            "source": "4",
+            "spell": "SP_007",
+            "reason": "timeout"
+          },
+          {
+            "line": 5714,
+            "tick": 1958,
+            "event": "ENEMY_CREATED",
+            "target": "143",
+            "model": "203042",
+            "unit": "10000022",
+            "kind": "EN_001",
+            "reused": "1"
+          },
+          {
+            "line": 5721,
+            "tick": 1960,
+            "event": "FEEDBACK_AUDIO",
+            "source": "2",
+            "sound": "134299892",
+            "kind": "orb_cast"
+          }
+        ],
+        "following_population_markers": [
+          [
+            1940,
+            21796.7174653
+          ],
+          [
+            1960,
+            21797.7153614
+          ]
+        ],
+        "following_choice_pauses": []
+      },
+      "2": {
+        "file": "lua_player02_test_account2.log",
+        "lua_errors_or_warnings_by_pattern": [],
+        "last_menu_close_before_1960": [
+          5430,
+          1892,
+          21794.3089009
+        ],
+        "last_choices": [
+          [
+            1892,
+            "1",
+            "SP_013",
+            "2"
+          ],
+          [
+            1892,
+            "4",
+            "SP_006",
+            "1"
+          ],
+          [
+            1892,
+            "2",
+            "SP_006",
+            "2"
+          ],
+          [
+            1892,
+            "3",
+            "SP_003",
+            "2"
+          ]
+        ],
+        "timeline_digest_1941_1960": "fd01ca2edbbf438a300b731f981ba664ea328d2fdc20b511360cbced2056f790",
+        "timeline_rows_1941_1960": 62,
+        "event_count_1941_1960": {
+          "ENEMY_TARGET": 2,
+          "ENEMY_SPAWN_SKIP": 1,
+          "EXPEDITION_SPAWN": 2,
+          "SPELL_CONTACT": 3,
+          "HIT_RESOLVED": 3,
+          "DAMAGE_APPLIED": 3,
+          "FEEDBACK_AUDIO": 4,
+          "UNIT_ACTION": 14,
+          "UNIT_DIED": 2,
+          "XP_ORB_DROP": 2,
+          "CAST_COMMITTED": 11,
+          "CARDINAL_VOLLEY": 2,
+          "AREA_CAST": 2,
+          "SHOT_CANCEL": 8,
+          "ACTOR_REMOVED": 1,
+          "AREA_PULSE": 2,
+          "AREA_END": 2,
+          "ENEMY_CREATED": 1,
+          "ENEMY_SPAWN": 1,
+          "PERF_OBJECTS": 1,
+          "NATURAL_POP": 1
+        },
+        "final20_tags_and_prior_usage": {
+          "body_fx=102547": [
+            2,
+            52
+          ],
+          "boundary_fx=101492": [
+            2,
+            61
+          ],
+          "fx=0": [
+            7,
+            855
+          ],
+          "fx=134267932": [
+            18,
+            1054
+          ],
+          "model=200801": [
+            7,
+            498
+          ],
+          "model=203042": [
+            8,
+            945
+          ],
+          "sound=134299892": [
+            1,
+            110
+          ],
+          "sound=134299893": [
+            2,
+            112
+          ],
+          "sound=134299895": [
+            1,
+            6
+          ],
+          "spell=SP_003": [
+            9,
+            946
+          ],
+          "spell=SP_006": [
+            10,
+            344
+          ],
+          "spell=SP_007": [
+            6,
+            164
+          ],
+          "unit=10000002": [
+            2,
+            166
+          ],
+          "unit=10000003": [
+            2,
+            132
+          ],
+          "unit=10000004": [
+            3,
+            143
+          ],
+          "unit=10000008": [
+            2,
+            47
+          ],
+          "unit=10000012": [
+            2,
+            31
+          ],
+          "unit=10000022": [
+            3,
+            34
+          ],
+          "unit=10000026": [
+            1,
+            31
+          ],
+          "unit=10000027": [
+            1,
+            24
+          ]
+        },
+        "object_windows_last5": [
+          {
+            "first_tick": 1892,
+            "last_tick": 1892,
+            "samples": 11,
+            "enemies": 21,
+            "projectiles": 5,
+            "particles": 15,
+            "areas": 2
+          },
+          {
+            "first_tick": 1892,
+            "last_tick": 1900,
+            "samples": 9,
+            "enemies": 21,
+            "projectiles": 8,
+            "particles": 18,
+            "areas": 2
+          },
+          {
+            "first_tick": 1901,
+            "last_tick": 1920,
+            "samples": 20,
+            "enemies": 21,
+            "projectiles": 15,
+            "particles": 29,
+            "areas": 4
+          },
+          {
+            "first_tick": 1921,
+            "last_tick": 1940,
+            "samples": 20,
+            "enemies": 21,
+            "projectiles": 15,
+            "particles": 26,
+            "areas": 4
+          },
+          {
+            "first_tick": 1941,
+            "last_tick": 1960,
+            "samples": 20,
+            "enemies": 21,
+            "projectiles": 14,
+            "particles": 27,
+            "areas": 4
+          }
+        ],
+        "population_1960": {
+          "tick": "1960",
+          "counter_ns": "21797716295800",
+          "mobs": "20",
+          "online": "4",
+          "living": "4",
+          "level": "5",
+          "xp": "152",
+          "shots": "11",
+          "hero_shots": "11",
+          "enemy_shots": "0",
+          "areas": "2"
+        },
+        "tick1960": [
+          {
+            "line": 5714,
+            "event": "ENEMY_TARGET",
+            "kind": "EN_001"
+          },
+          {
+            "line": 5715,
+            "event": "UNIT_ACTION",
+            "actor": "106",
+            "model": "203042",
+            "fx": "0",
+            "key": "none",
+            "action": "walk",
+            "kind": "EN_001"
+          },
+          {
+            "line": 5716,
+            "event": "UNIT_ACTION",
+            "actor": "2",
+            "model": "200801",
+            "fx": "134267932",
+            "key": "r1.s607",
+            "action": "cast_moving",
+            "kind": "CH_001"
+          },
+          {
+            "line": 5717,
+            "event": "FEEDBACK_AUDIO",
+            "sound": "134299892",
+            "source": "2",
+            "kind": "orb_cast"
+          },
+          {
+            "line": 5718,
+            "event": "CAST_COMMITTED",
+            "fx": "134267932",
+            "spell": "SP_003",
+            "key": "r1.s607",
+            "source": "2",
+            "target": "133",
+            "kind": "spell"
+          },
+          {
+            "line": 5719,
+            "event": "UNIT_ACTION",
+            "actor": "3",
+            "model": "200801",
+            "fx": "134267932",
+            "key": "r1.s608",
+            "action": "cast_moving",
+            "kind": "CH_001"
+          },
+          {
+            "line": 5720,
+            "event": "CAST_COMMITTED",
+            "fx": "134267932",
+            "spell": "SP_003",
+            "key": "r1.s608",
+            "source": "3",
+            "target": "138",
+            "kind": "spell"
+          },
+          {
+            "line": 5721,
+            "event": "UNIT_ACTION",
+            "actor": "4",
+            "model": "200801",
+            "fx": "134267932",
+            "key": "r1.s609",
+            "action": "cast_moving",
+            "kind": "CH_001"
+          },
+          {
+            "line": 5722,
+            "event": "CAST_COMMITTED",
+            "fx": "134267932",
+            "spell": "SP_003",
+            "key": "r1.s609",
+            "source": "4",
+            "target": "103",
+            "kind": "spell"
+          },
+          {
+            "line": 5723,
+            "event": "PERF_OBJECTS"
+          },
+          {
+            "line": 5724,
+            "event": "NATURAL_POP"
+          }
+        ],
+        "tick1960_wall_prefix": "12-02 19:30:11.333",
+        "tick1961": [
+          [
+            5725,
+            "UNIT_ACTION",
+            "r1.s610",
+            null,
+            null
+          ],
+          [
+            5726,
+            "CAST_COMMITTED",
+            "r1.s610",
+            "SP_006",
+            "4"
+          ],
+          [
+            5727,
+            "CAST_COMMITTED",
+            "r1.s611",
+            "SP_006",
+            "4"
+          ],
+          [
+            5728,
+            "CAST_COMMITTED",
+            "r1.s612",
+            "SP_006",
+            "4"
+          ],
+          [
+            5729,
+            "CAST_COMMITTED",
+            "r1.s613",
+            "SP_006",
+            "4"
+          ],
+          [
+            5730,
+            "CARDINAL_VOLLEY",
+            null,
+            "SP_006",
+            "4"
+          ]
+        ],
+        "departure": [
+          [
+            11098,
+            2749,
+            "1",
+            "native_disconnect",
+            "12-02 19:32:10.800"
+          ]
+        ],
+        "following_choice_timeouts_p1": [
+          [
+            6846,
+            2122,
+            "r1.level6",
+            "SP_003"
+          ],
+          [
+            7970,
+            2268,
+            "r1.level7",
+            "SP_011"
+          ],
+          [
+            9341,
+            2480,
+            "r1.level8",
+            "UG_006"
+          ],
+          [
+            10762,
+            2686,
+            "r1.level9",
+            "SP_011"
+          ]
+        ],
+        "resource_reuse": [
+          {
+            "line": 5710,
+            "tick": 1958,
+            "unit": "10000022",
+            "model": "203042",
+            "actor": "143",
+            "retired": [
+              1951,
+              "134"
+            ]
+          }
+        ],
+        "reuse_history": {
+          "reused_by_1960": 111,
+          "reused_within_7_ticks_by_1960": 41
+        },
+        "recent_effects_and_lifecycle": [
+          {
+            "line": 5663,
+            "tick": 1946,
+            "event": "FEEDBACK_AUDIO",
+            "source": "3",
+            "sound": "134299893",
+            "kind": "hit"
+          },
+          {
+            "line": 5665,
+            "tick": 1946,
+            "event": "UNIT_DIED",
+            "key": "r1.s597",
+            "source": "3",
+            "target": "137",
+            "kind": "spell"
+          },
+          {
+            "line": 5672,
+            "tick": 1947,
+            "event": "CARDINAL_VOLLEY",
+            "source": "4",
+            "spell": "SP_006"
+          },
+          {
+            "line": 5673,
+            "tick": 1948,
+            "event": "AREA_CAST",
+            "id": "62",
+            "source": "3",
+            "target": "0",
+            "spell": "SP_007"
+          },
+          {
+            "line": 5675,
+            "tick": 1948,
+            "event": "AREA_CAST",
+            "id": "63",
+            "source": "4",
+            "target": "0",
+            "spell": "SP_007"
+          },
+          {
+            "line": 5681,
+            "tick": 1951,
+            "event": "ACTOR_REMOVED",
+            "target": "134",
+            "unit": "10000022",
+            "reason": "retired",
+            "retained": "1"
+          },
+          {
+            "line": 5686,
+            "tick": 1952,
+            "event": "FEEDBACK_AUDIO",
+            "source": "2",
+            "sound": "134299893",
+            "kind": "hit"
+          },
+          {
+            "line": 5688,
+            "tick": 1952,
+            "event": "UNIT_DIED",
+            "key": "r1.s596",
+            "source": "2",
+            "target": "129",
+            "kind": "spell"
+          },
+          {
+            "line": 5699,
+            "tick": 1953,
+            "event": "CARDINAL_VOLLEY",
+            "source": "2",
+            "spell": "SP_006"
+          },
+          {
+            "line": 5704,
+            "tick": 1955,
+            "event": "FEEDBACK_AUDIO",
+            "source": "3",
+            "sound": "134299895",
+            "kind": "mark_fire"
+          },
+          {
+            "line": 5706,
+            "tick": 1955,
+            "event": "AREA_END",
+            "id": "60",
+            "source": "3",
+            "spell": "SP_007",
+            "reason": "timeout"
+          },
+          {
+            "line": 5708,
+            "tick": 1955,
+            "event": "AREA_END",
+            "id": "61",
+            "source": "4",
+            "spell": "SP_007",
+            "reason": "timeout"
+          },
+          {
+            "line": 5710,
+            "tick": 1958,
+            "event": "ENEMY_CREATED",
+            "target": "143",
+            "model": "203042",
+            "unit": "10000022",
+            "kind": "EN_001",
+            "reused": "1"
+          },
+          {
+            "line": 5717,
+            "tick": 1960,
+            "event": "FEEDBACK_AUDIO",
+            "source": "2",
+            "sound": "134299892",
+            "kind": "orb_cast"
+          }
+        ],
+        "following_population_markers": [
+          [
+            1940,
+            21796.7158831
+          ],
+          [
+            1960,
+            21797.7162958
+          ],
+          [
+            1980,
+            21798.7199542
+          ],
+          [
+            2000,
+            21799.7271628
+          ],
+          [
+            2020,
+            21800.7134617
+          ],
+          [
+            2040,
+            21801.7120857
+          ],
+          [
+            2060,
+            21802.7015899
+          ],
+          [
+            2740,
+            21916.7111174
+          ],
+          [
+            2760,
+            21917.7252242
+          ]
+        ],
+        "following_choice_pauses": [
+          {
+            "tick": 2122,
+            "qpc": [
+              21805.8122794,
+              21825.8067765
+            ]
+          },
+          {
+            "tick": 2268,
+            "qpc": [
+              21833.1169039,
+              21853.1064158
+            ]
+          },
+          {
+            "tick": 2480,
+            "qpc": [
+              21863.7154277,
+              21883.7052208
+            ]
+          },
+          {
+            "tick": 2686,
+            "qpc": [
+              21894.0099252,
+              21914.0035136
+            ]
+          }
+        ]
+      },
+      "3": {
+        "file": "lua_player03_test_account3.log",
+        "lua_errors_or_warnings_by_pattern": [],
+        "last_menu_close_before_1960": [
+          5430,
+          1892,
+          21794.3129966
+        ],
+        "last_choices": [
+          [
+            1892,
+            "1",
+            "SP_013",
+            "2"
+          ],
+          [
+            1892,
+            "4",
+            "SP_006",
+            "1"
+          ],
+          [
+            1892,
+            "2",
+            "SP_006",
+            "2"
+          ],
+          [
+            1892,
+            "3",
+            "SP_003",
+            "2"
+          ]
+        ],
+        "timeline_digest_1941_1960": "fd01ca2edbbf438a300b731f981ba664ea328d2fdc20b511360cbced2056f790",
+        "timeline_rows_1941_1960": 62,
+        "event_count_1941_1960": {
+          "ENEMY_TARGET": 2,
+          "ENEMY_SPAWN_SKIP": 1,
+          "EXPEDITION_SPAWN": 2,
+          "SPELL_CONTACT": 3,
+          "HIT_RESOLVED": 3,
+          "DAMAGE_APPLIED": 3,
+          "FEEDBACK_AUDIO": 4,
+          "UNIT_ACTION": 14,
+          "UNIT_DIED": 2,
+          "XP_ORB_DROP": 2,
+          "CAST_COMMITTED": 11,
+          "CARDINAL_VOLLEY": 2,
+          "AREA_CAST": 2,
+          "SHOT_CANCEL": 8,
+          "ACTOR_REMOVED": 1,
+          "AREA_PULSE": 2,
+          "AREA_END": 2,
+          "ENEMY_CREATED": 1,
+          "ENEMY_SPAWN": 1,
+          "PERF_OBJECTS": 1,
+          "NATURAL_POP": 1
+        },
+        "final20_tags_and_prior_usage": {
+          "body_fx=102547": [
+            2,
+            52
+          ],
+          "boundary_fx=101492": [
+            2,
+            61
+          ],
+          "fx=0": [
+            7,
+            855
+          ],
+          "fx=134267932": [
+            18,
+            1054
+          ],
+          "model=200801": [
+            7,
+            498
+          ],
+          "model=203042": [
+            8,
+            945
+          ],
+          "sound=134299892": [
+            1,
+            110
+          ],
+          "sound=134299893": [
+            2,
+            112
+          ],
+          "sound=134299895": [
+            1,
+            6
+          ],
+          "spell=SP_003": [
+            9,
+            946
+          ],
+          "spell=SP_006": [
+            10,
+            344
+          ],
+          "spell=SP_007": [
+            6,
+            164
+          ],
+          "unit=10000002": [
+            2,
+            166
+          ],
+          "unit=10000003": [
+            2,
+            132
+          ],
+          "unit=10000004": [
+            3,
+            143
+          ],
+          "unit=10000008": [
+            2,
+            47
+          ],
+          "unit=10000012": [
+            2,
+            31
+          ],
+          "unit=10000022": [
+            3,
+            34
+          ],
+          "unit=10000026": [
+            1,
+            31
+          ],
+          "unit=10000027": [
+            1,
+            24
+          ]
+        },
+        "object_windows_last5": [
+          {
+            "first_tick": 1892,
+            "last_tick": 1892,
+            "samples": 11,
+            "enemies": 21,
+            "projectiles": 5,
+            "particles": 15,
+            "areas": 2
+          },
+          {
+            "first_tick": 1892,
+            "last_tick": 1900,
+            "samples": 9,
+            "enemies": 21,
+            "projectiles": 8,
+            "particles": 20,
+            "areas": 2
+          },
+          {
+            "first_tick": 1901,
+            "last_tick": 1920,
+            "samples": 20,
+            "enemies": 21,
+            "projectiles": 15,
+            "particles": 29,
+            "areas": 4
+          },
+          {
+            "first_tick": 1921,
+            "last_tick": 1940,
+            "samples": 20,
+            "enemies": 21,
+            "projectiles": 15,
+            "particles": 26,
+            "areas": 4
+          },
+          {
+            "first_tick": 1941,
+            "last_tick": 1960,
+            "samples": 20,
+            "enemies": 21,
+            "projectiles": 14,
+            "particles": 27,
+            "areas": 4
+          }
+        ],
+        "population_1960": {
+          "tick": "1960",
+          "counter_ns": "21797720731600",
+          "mobs": "20",
+          "online": "4",
+          "living": "4",
+          "level": "5",
+          "xp": "152",
+          "shots": "11",
+          "hero_shots": "11",
+          "enemy_shots": "0",
+          "areas": "2"
+        },
+        "tick1960": [
+          {
+            "line": 5714,
+            "event": "ENEMY_TARGET",
+            "kind": "EN_001"
+          },
+          {
+            "line": 5715,
+            "event": "UNIT_ACTION",
+            "actor": "106",
+            "model": "203042",
+            "fx": "0",
+            "key": "none",
+            "action": "walk",
+            "kind": "EN_001"
+          },
+          {
+            "line": 5716,
+            "event": "UNIT_ACTION",
+            "actor": "2",
+            "model": "200801",
+            "fx": "134267932",
+            "key": "r1.s607",
+            "action": "cast_moving",
+            "kind": "CH_001"
+          },
+          {
+            "line": 5717,
+            "event": "FEEDBACK_AUDIO",
+            "sound": "134299892",
+            "source": "2",
+            "kind": "orb_cast"
+          },
+          {
+            "line": 5718,
+            "event": "CAST_COMMITTED",
+            "fx": "134267932",
+            "spell": "SP_003",
+            "key": "r1.s607",
+            "source": "2",
+            "target": "133",
+            "kind": "spell"
+          },
+          {
+            "line": 5719,
+            "event": "UNIT_ACTION",
+            "actor": "3",
+            "model": "200801",
+            "fx": "134267932",
+            "key": "r1.s608",
+            "action": "cast_moving",
+            "kind": "CH_001"
+          },
+          {
+            "line": 5720,
+            "event": "CAST_COMMITTED",
+            "fx": "134267932",
+            "spell": "SP_003",
+            "key": "r1.s608",
+            "source": "3",
+            "target": "138",
+            "kind": "spell"
+          },
+          {
+            "line": 5721,
+            "event": "UNIT_ACTION",
+            "actor": "4",
+            "model": "200801",
+            "fx": "134267932",
+            "key": "r1.s609",
+            "action": "cast_moving",
+            "kind": "CH_001"
+          },
+          {
+            "line": 5722,
+            "event": "CAST_COMMITTED",
+            "fx": "134267932",
+            "spell": "SP_003",
+            "key": "r1.s609",
+            "source": "4",
+            "target": "103",
+            "kind": "spell"
+          },
+          {
+            "line": 5723,
+            "event": "PERF_OBJECTS"
+          },
+          {
+            "line": 5724,
+            "event": "NATURAL_POP"
+          }
+        ],
+        "tick1960_wall_prefix": "12-02 19:30:11.333",
+        "tick1961": [
+          [
+            5725,
+            "UNIT_ACTION",
+            "r1.s610",
+            null,
+            null
+          ],
+          [
+            5726,
+            "CAST_COMMITTED",
+            "r1.s610",
+            "SP_006",
+            "4"
+          ],
+          [
+            5727,
+            "CAST_COMMITTED",
+            "r1.s611",
+            "SP_006",
+            "4"
+          ],
+          [
+            5728,
+            "CAST_COMMITTED",
+            "r1.s612",
+            "SP_006",
+            "4"
+          ],
+          [
+            5729,
+            "CAST_COMMITTED",
+            "r1.s613",
+            "SP_006",
+            "4"
+          ],
+          [
+            5730,
+            "CARDINAL_VOLLEY",
+            null,
+            "SP_006",
+            "4"
+          ]
+        ],
+        "departure": [
+          [
+            11098,
+            2749,
+            "1",
+            "native_disconnect",
+            "12-02 19:32:10.800"
+          ]
+        ],
+        "following_choice_timeouts_p1": [
+          [
+            6846,
+            2122,
+            "r1.level6",
+            "SP_003"
+          ],
+          [
+            7970,
+            2268,
+            "r1.level7",
+            "SP_011"
+          ],
+          [
+            9341,
+            2480,
+            "r1.level8",
+            "UG_006"
+          ],
+          [
+            10762,
+            2686,
+            "r1.level9",
+            "SP_011"
+          ]
+        ],
+        "resource_reuse": [
+          {
+            "line": 5710,
+            "tick": 1958,
+            "unit": "10000022",
+            "model": "203042",
+            "actor": "143",
+            "retired": [
+              1951,
+              "134"
+            ]
+          }
+        ],
+        "reuse_history": {
+          "reused_by_1960": 111,
+          "reused_within_7_ticks_by_1960": 41
+        },
+        "recent_effects_and_lifecycle": [
+          {
+            "line": 5663,
+            "tick": 1946,
+            "event": "FEEDBACK_AUDIO",
+            "source": "3",
+            "sound": "134299893",
+            "kind": "hit"
+          },
+          {
+            "line": 5665,
+            "tick": 1946,
+            "event": "UNIT_DIED",
+            "key": "r1.s597",
+            "source": "3",
+            "target": "137",
+            "kind": "spell"
+          },
+          {
+            "line": 5672,
+            "tick": 1947,
+            "event": "CARDINAL_VOLLEY",
+            "source": "4",
+            "spell": "SP_006"
+          },
+          {
+            "line": 5673,
+            "tick": 1948,
+            "event": "AREA_CAST",
+            "id": "62",
+            "source": "3",
+            "target": "0",
+            "spell": "SP_007"
+          },
+          {
+            "line": 5675,
+            "tick": 1948,
+            "event": "AREA_CAST",
+            "id": "63",
+            "source": "4",
+            "target": "0",
+            "spell": "SP_007"
+          },
+          {
+            "line": 5681,
+            "tick": 1951,
+            "event": "ACTOR_REMOVED",
+            "target": "134",
+            "unit": "10000022",
+            "reason": "retired",
+            "retained": "1"
+          },
+          {
+            "line": 5686,
+            "tick": 1952,
+            "event": "FEEDBACK_AUDIO",
+            "source": "2",
+            "sound": "134299893",
+            "kind": "hit"
+          },
+          {
+            "line": 5688,
+            "tick": 1952,
+            "event": "UNIT_DIED",
+            "key": "r1.s596",
+            "source": "2",
+            "target": "129",
+            "kind": "spell"
+          },
+          {
+            "line": 5699,
+            "tick": 1953,
+            "event": "CARDINAL_VOLLEY",
+            "source": "2",
+            "spell": "SP_006"
+          },
+          {
+            "line": 5704,
+            "tick": 1955,
+            "event": "FEEDBACK_AUDIO",
+            "source": "3",
+            "sound": "134299895",
+            "kind": "mark_fire"
+          },
+          {
+            "line": 5706,
+            "tick": 1955,
+            "event": "AREA_END",
+            "id": "60",
+            "source": "3",
+            "spell": "SP_007",
+            "reason": "timeout"
+          },
+          {
+            "line": 5708,
+            "tick": 1955,
+            "event": "AREA_END",
+            "id": "61",
+            "source": "4",
+            "spell": "SP_007",
+            "reason": "timeout"
+          },
+          {
+            "line": 5710,
+            "tick": 1958,
+            "event": "ENEMY_CREATED",
+            "target": "143",
+            "model": "203042",
+            "unit": "10000022",
+            "kind": "EN_001",
+            "reused": "1"
+          },
+          {
+            "line": 5717,
+            "tick": 1960,
+            "event": "FEEDBACK_AUDIO",
+            "source": "2",
+            "sound": "134299892",
+            "kind": "orb_cast"
+          }
+        ],
+        "following_population_markers": [
+          [
+            1940,
+            21796.7249495
+          ],
+          [
+            1960,
+            21797.7207316
+          ],
+          [
+            1980,
+            21798.7091948
+          ],
+          [
+            2000,
+            21799.7490244
+          ],
+          [
+            2020,
+            21800.7018617
+          ],
+          [
+            2040,
+            21801.7171624
+          ],
+          [
+            2060,
+            21802.7046355
+          ],
+          [
+            2740,
+            21916.7141975
+          ],
+          [
+            2760,
+            21917.712738
+          ]
+        ],
+        "following_choice_pauses": [
+          {
+            "tick": 2122,
+            "qpc": [
+              21805.8185249,
+              21825.8117646
+            ]
+          },
+          {
+            "tick": 2268,
+            "qpc": [
+              21833.1000105,
+              21853.1111304
+            ]
+          },
+          {
+            "tick": 2480,
+            "qpc": [
+              21863.7188637,
+              21883.709236
+            ]
+          },
+          {
+            "tick": 2686,
+            "qpc": [
+              21893.9973021,
+              21914.0084231
+            ]
+          }
+        ]
+      },
+      "4": {
+        "file": "lua_player04_test_account4.log",
+        "lua_errors_or_warnings_by_pattern": [],
+        "last_menu_close_before_1960": [
+          5430,
+          1892,
+          21794.3090139
+        ],
+        "last_choices": [
+          [
+            1892,
+            "1",
+            "SP_013",
+            "2"
+          ],
+          [
+            1892,
+            "4",
+            "SP_006",
+            "1"
+          ],
+          [
+            1892,
+            "2",
+            "SP_006",
+            "2"
+          ],
+          [
+            1892,
+            "3",
+            "SP_003",
+            "2"
+          ]
+        ],
+        "timeline_digest_1941_1960": "fd01ca2edbbf438a300b731f981ba664ea328d2fdc20b511360cbced2056f790",
+        "timeline_rows_1941_1960": 62,
+        "event_count_1941_1960": {
+          "ENEMY_TARGET": 2,
+          "ENEMY_SPAWN_SKIP": 1,
+          "EXPEDITION_SPAWN": 2,
+          "SPELL_CONTACT": 3,
+          "HIT_RESOLVED": 3,
+          "DAMAGE_APPLIED": 3,
+          "FEEDBACK_AUDIO": 4,
+          "UNIT_ACTION": 14,
+          "UNIT_DIED": 2,
+          "XP_ORB_DROP": 2,
+          "CAST_COMMITTED": 11,
+          "CARDINAL_VOLLEY": 2,
+          "AREA_CAST": 2,
+          "SHOT_CANCEL": 8,
+          "ACTOR_REMOVED": 1,
+          "AREA_PULSE": 2,
+          "AREA_END": 2,
+          "ENEMY_CREATED": 1,
+          "ENEMY_SPAWN": 1,
+          "PERF_OBJECTS": 1,
+          "NATURAL_POP": 1
+        },
+        "final20_tags_and_prior_usage": {
+          "body_fx=102547": [
+            2,
+            52
+          ],
+          "boundary_fx=101492": [
+            2,
+            61
+          ],
+          "fx=0": [
+            7,
+            855
+          ],
+          "fx=134267932": [
+            18,
+            1054
+          ],
+          "model=200801": [
+            7,
+            498
+          ],
+          "model=203042": [
+            8,
+            945
+          ],
+          "sound=134299892": [
+            1,
+            110
+          ],
+          "sound=134299893": [
+            2,
+            112
+          ],
+          "sound=134299895": [
+            1,
+            6
+          ],
+          "spell=SP_003": [
+            9,
+            946
+          ],
+          "spell=SP_006": [
+            10,
+            344
+          ],
+          "spell=SP_007": [
+            6,
+            164
+          ],
+          "unit=10000002": [
+            2,
+            166
+          ],
+          "unit=10000003": [
+            2,
+            132
+          ],
+          "unit=10000004": [
+            3,
+            143
+          ],
+          "unit=10000008": [
+            2,
+            47
+          ],
+          "unit=10000012": [
+            2,
+            31
+          ],
+          "unit=10000022": [
+            3,
+            34
+          ],
+          "unit=10000026": [
+            1,
+            31
+          ],
+          "unit=10000027": [
+            1,
+            24
+          ]
+        },
+        "object_windows_last5": [
+          {
+            "first_tick": 1892,
+            "last_tick": 1892,
+            "samples": 11,
+            "enemies": 21,
+            "projectiles": 5,
+            "particles": 15,
+            "areas": 2
+          },
+          {
+            "first_tick": 1892,
+            "last_tick": 1900,
+            "samples": 9,
+            "enemies": 21,
+            "projectiles": 8,
+            "particles": 20,
+            "areas": 2
+          },
+          {
+            "first_tick": 1901,
+            "last_tick": 1920,
+            "samples": 20,
+            "enemies": 21,
+            "projectiles": 15,
+            "particles": 29,
+            "areas": 4
+          },
+          {
+            "first_tick": 1921,
+            "last_tick": 1940,
+            "samples": 20,
+            "enemies": 21,
+            "projectiles": 15,
+            "particles": 26,
+            "areas": 4
+          },
+          {
+            "first_tick": 1941,
+            "last_tick": 1960,
+            "samples": 20,
+            "enemies": 21,
+            "projectiles": 14,
+            "particles": 27,
+            "areas": 4
+          }
+        ],
+        "population_1960": {
+          "tick": "1960",
+          "counter_ns": "21797715632900",
+          "mobs": "20",
+          "online": "4",
+          "living": "4",
+          "level": "5",
+          "xp": "152",
+          "shots": "11",
+          "hero_shots": "11",
+          "enemy_shots": "0",
+          "areas": "2"
+        },
+        "tick1960": [
+          {
+            "line": 5714,
+            "event": "ENEMY_TARGET",
+            "kind": "EN_001"
+          },
+          {
+            "line": 5715,
+            "event": "UNIT_ACTION",
+            "actor": "106",
+            "model": "203042",
+            "fx": "0",
+            "key": "none",
+            "action": "walk",
+            "kind": "EN_001"
+          },
+          {
+            "line": 5716,
+            "event": "UNIT_ACTION",
+            "actor": "2",
+            "model": "200801",
+            "fx": "134267932",
+            "key": "r1.s607",
+            "action": "cast_moving",
+            "kind": "CH_001"
+          },
+          {
+            "line": 5717,
+            "event": "FEEDBACK_AUDIO",
+            "sound": "134299892",
+            "source": "2",
+            "kind": "orb_cast"
+          },
+          {
+            "line": 5718,
+            "event": "CAST_COMMITTED",
+            "fx": "134267932",
+            "spell": "SP_003",
+            "key": "r1.s607",
+            "source": "2",
+            "target": "133",
+            "kind": "spell"
+          },
+          {
+            "line": 5719,
+            "event": "UNIT_ACTION",
+            "actor": "3",
+            "model": "200801",
+            "fx": "134267932",
+            "key": "r1.s608",
+            "action": "cast_moving",
+            "kind": "CH_001"
+          },
+          {
+            "line": 5720,
+            "event": "CAST_COMMITTED",
+            "fx": "134267932",
+            "spell": "SP_003",
+            "key": "r1.s608",
+            "source": "3",
+            "target": "138",
+            "kind": "spell"
+          },
+          {
+            "line": 5721,
+            "event": "UNIT_ACTION",
+            "actor": "4",
+            "model": "200801",
+            "fx": "134267932",
+            "key": "r1.s609",
+            "action": "cast_moving",
+            "kind": "CH_001"
+          },
+          {
+            "line": 5722,
+            "event": "CAST_COMMITTED",
+            "fx": "134267932",
+            "spell": "SP_003",
+            "key": "r1.s609",
+            "source": "4",
+            "target": "103",
+            "kind": "spell"
+          },
+          {
+            "line": 5723,
+            "event": "PERF_OBJECTS"
+          },
+          {
+            "line": 5724,
+            "event": "NATURAL_POP"
+          }
+        ],
+        "tick1960_wall_prefix": "12-02 19:30:11.333",
+        "tick1961": [
+          [
+            5725,
+            "UNIT_ACTION",
+            "r1.s610",
+            null,
+            null
+          ],
+          [
+            5726,
+            "CAST_COMMITTED",
+            "r1.s610",
+            "SP_006",
+            "4"
+          ],
+          [
+            5727,
+            "CAST_COMMITTED",
+            "r1.s611",
+            "SP_006",
+            "4"
+          ],
+          [
+            5728,
+            "CAST_COMMITTED",
+            "r1.s612",
+            "SP_006",
+            "4"
+          ],
+          [
+            5729,
+            "CAST_COMMITTED",
+            "r1.s613",
+            "SP_006",
+            "4"
+          ],
+          [
+            5730,
+            "CARDINAL_VOLLEY",
+            null,
+            "SP_006",
+            "4"
+          ]
+        ],
+        "departure": [
+          [
+            11098,
+            2749,
+            "1",
+            "native_disconnect",
+            "12-02 19:32:10.800"
+          ]
+        ],
+        "following_choice_timeouts_p1": [
+          [
+            6846,
+            2122,
+            "r1.level6",
+            "SP_003"
+          ],
+          [
+            7970,
+            2268,
+            "r1.level7",
+            "SP_011"
+          ],
+          [
+            9341,
+            2480,
+            "r1.level8",
+            "UG_006"
+          ],
+          [
+            10762,
+            2686,
+            "r1.level9",
+            "SP_011"
+          ]
+        ],
+        "resource_reuse": [
+          {
+            "line": 5710,
+            "tick": 1958,
+            "unit": "10000022",
+            "model": "203042",
+            "actor": "143",
+            "retired": [
+              1951,
+              "134"
+            ]
+          }
+        ],
+        "reuse_history": {
+          "reused_by_1960": 111,
+          "reused_within_7_ticks_by_1960": 41
+        },
+        "recent_effects_and_lifecycle": [
+          {
+            "line": 5663,
+            "tick": 1946,
+            "event": "FEEDBACK_AUDIO",
+            "source": "3",
+            "sound": "134299893",
+            "kind": "hit"
+          },
+          {
+            "line": 5665,
+            "tick": 1946,
+            "event": "UNIT_DIED",
+            "key": "r1.s597",
+            "source": "3",
+            "target": "137",
+            "kind": "spell"
+          },
+          {
+            "line": 5672,
+            "tick": 1947,
+            "event": "CARDINAL_VOLLEY",
+            "source": "4",
+            "spell": "SP_006"
+          },
+          {
+            "line": 5673,
+            "tick": 1948,
+            "event": "AREA_CAST",
+            "id": "62",
+            "source": "3",
+            "target": "0",
+            "spell": "SP_007"
+          },
+          {
+            "line": 5675,
+            "tick": 1948,
+            "event": "AREA_CAST",
+            "id": "63",
+            "source": "4",
+            "target": "0",
+            "spell": "SP_007"
+          },
+          {
+            "line": 5681,
+            "tick": 1951,
+            "event": "ACTOR_REMOVED",
+            "target": "134",
+            "unit": "10000022",
+            "reason": "retired",
+            "retained": "1"
+          },
+          {
+            "line": 5686,
+            "tick": 1952,
+            "event": "FEEDBACK_AUDIO",
+            "source": "2",
+            "sound": "134299893",
+            "kind": "hit"
+          },
+          {
+            "line": 5688,
+            "tick": 1952,
+            "event": "UNIT_DIED",
+            "key": "r1.s596",
+            "source": "2",
+            "target": "129",
+            "kind": "spell"
+          },
+          {
+            "line": 5699,
+            "tick": 1953,
+            "event": "CARDINAL_VOLLEY",
+            "source": "2",
+            "spell": "SP_006"
+          },
+          {
+            "line": 5704,
+            "tick": 1955,
+            "event": "FEEDBACK_AUDIO",
+            "source": "3",
+            "sound": "134299895",
+            "kind": "mark_fire"
+          },
+          {
+            "line": 5706,
+            "tick": 1955,
+            "event": "AREA_END",
+            "id": "60",
+            "source": "3",
+            "spell": "SP_007",
+            "reason": "timeout"
+          },
+          {
+            "line": 5708,
+            "tick": 1955,
+            "event": "AREA_END",
+            "id": "61",
+            "source": "4",
+            "spell": "SP_007",
+            "reason": "timeout"
+          },
+          {
+            "line": 5710,
+            "tick": 1958,
+            "event": "ENEMY_CREATED",
+            "target": "143",
+            "model": "203042",
+            "unit": "10000022",
+            "kind": "EN_001",
+            "reused": "1"
+          },
+          {
+            "line": 5717,
+            "tick": 1960,
+            "event": "FEEDBACK_AUDIO",
+            "source": "2",
+            "sound": "134299892",
+            "kind": "orb_cast"
+          }
+        ],
+        "following_population_markers": [
+          [
+            1940,
+            21796.7172465
+          ],
+          [
+            1960,
+            21797.7156329
+          ],
+          [
+            1980,
+            21798.7198892
+          ],
+          [
+            2000,
+            21799.744601
+          ],
+          [
+            2020,
+            21800.7136364
+          ],
+          [
+            2040,
+            21801.7128869
+          ],
+          [
+            2060,
+            21802.7151513
+          ],
+          [
+            2740,
+            21916.7108885
+          ],
+          [
+            2760,
+            21917.7253614
+          ]
+        ],
+        "following_choice_pauses": [
+          {
+            "tick": 2122,
+            "qpc": [
+              21805.8124357,
+              21825.8065929
+            ]
+          },
+          {
+            "tick": 2268,
+            "qpc": [
+              21833.1172364,
+              21853.1058173
+            ]
+          },
+          {
+            "tick": 2480,
+            "qpc": [
+              21863.7147276,
+              21883.70464
+            ]
+          },
+          {
+            "tick": 2686,
+            "qpc": [
+              21894.0125485,
+              21914.0032567
+            ]
+          }
+        ]
+      }
+    },
+    "70ee6c7740a6492b9aaedf6b1500a98a": {
+      "1": {
+        "file": "lua_player01_test_account1.log",
+        "lua_errors_or_warnings_by_pattern": [],
+        "last_menu_close_before_1960": [
+          5003,
+          1886,
+          22257.894087
+        ],
+        "last_choices": [
+          [
+            1886,
+            "2",
+            "SP_006",
+            "2"
+          ],
+          [
+            1886,
+            "1",
+            "SP_013",
+            "2"
+          ],
+          [
+            1886,
+            "3",
+            "SP_003",
+            "2"
+          ],
+          [
+            1886,
+            "4",
+            "SP_006",
+            "1"
+          ]
+        ],
+        "timeline_digest_1941_1960": "3f513ec6aa9b33d4e560e9f021e016a4c0490eb26ca71f19d3d7cb92c14e84bb",
+        "timeline_rows_1941_1960": 87,
+        "event_count_1941_1960": {
+          "UNIT_ACTION": 13,
+          "CAST_COMMITTED": 19,
+          "CARDINAL_VOLLEY": 4,
+          "XP_ATTRACT": 3,
+          "SHOT_CANCEL": 16,
+          "FEEDBACK_AUDIO": 3,
+          "SPELL_CONTACT": 3,
+          "HIT_RESOLVED": 3,
+          "DAMAGE_APPLIED": 3,
+          "UNIT_DIED": 1,
+          "XP_ORB_DROP": 1,
+          "ENEMY_CREATED": 2,
+          "ENEMY_SPAWN": 2,
+          "EXPEDITION_SPAWN": 2,
+          "AREA_PULSE": 3,
+          "AREA_END": 3,
+          "ACTOR_REMOVED": 2,
+          "XP_PICKUP": 2,
+          "XP_TEAM": 2,
+          "ENEMY_TARGET": 3,
+          "FEEDBACK_STOP": 1,
+          "PERF_OBJECTS": 1,
+          "NATURAL_POP": 1
+        },
+        "final20_tags_and_prior_usage": {
+          "fx=0": [
+            6,
+            684
+          ],
+          "fx=134267932": [
+            26,
+            993
+          ],
+          "model=200801": [
+            7,
+            466
+          ],
+          "model=203042": [
+            8,
+            761
+          ],
+          "sound=134299892": [
+            2,
+            117
+          ],
+          "sound=134299893": [
+            1,
+            101
+          ],
+          "spell=SP_003": [
+            9,
+            855
+          ],
+          "spell=SP_006": [
+            20,
+            344
+          ],
+          "spell=SP_007": [
+            4,
+            154
+          ],
+          "spell=SP_013": [
+            2,
+            80
+          ],
+          "unit=10000001": [
+            1,
+            110
+          ],
+          "unit=10000002": [
+            2,
+            157
+          ],
+          "unit=10000003": [
+            1,
+            119
+          ],
+          "unit=10000004": [
+            3,
+            141
+          ],
+          "unit=10000006": [
+            2,
+            59
+          ],
+          "unit=10000011": [
+            1,
+            34
+          ],
+          "unit=10000012": [
+            3,
+            40
+          ],
+          "unit=10000016": [
+            1,
+            60
+          ],
+          "unit=10000022": [
+            3,
+            22
+          ]
+        },
+        "object_windows_last5": [
+          {
+            "first_tick": 1886,
+            "last_tick": 1886,
+            "samples": 5,
+            "enemies": 21,
+            "projectiles": 7,
+            "particles": 15,
+            "areas": 2
+          },
+          {
+            "first_tick": 1886,
+            "last_tick": 1900,
+            "samples": 15,
+            "enemies": 21,
+            "projectiles": 11,
+            "particles": 21,
+            "areas": 2
+          },
+          {
+            "first_tick": 1901,
+            "last_tick": 1920,
+            "samples": 20,
+            "enemies": 21,
+            "projectiles": 15,
+            "particles": 27,
+            "areas": 4
+          },
+          {
+            "first_tick": 1921,
+            "last_tick": 1940,
+            "samples": 20,
+            "enemies": 21,
+            "projectiles": 12,
+            "particles": 29,
+            "areas": 5
+          },
+          {
+            "first_tick": 1941,
+            "last_tick": 1960,
+            "samples": 20,
+            "enemies": 21,
+            "projectiles": 15,
+            "particles": 33,
+            "areas": 5
+          }
+        ],
+        "population_1960": {
+          "tick": "1960",
+          "counter_ns": "22261584001900",
+          "mobs": "21",
+          "online": "4",
+          "living": "4",
+          "level": "5",
+          "xp": "160",
+          "shots": "11",
+          "hero_shots": "11",
+          "enemy_shots": "0",
+          "areas": "2"
+        },
+        "tick1960": [
+          {
+            "line": 5315,
+            "event": "ENEMY_TARGET",
+            "kind": "EN_001"
+          },
+          {
+            "line": 5316,
+            "event": "ENEMY_TARGET",
+            "kind": "EN_001"
+          },
+          {
+            "line": 5317,
+            "event": "UNIT_ACTION",
+            "actor": "1",
+            "model": "200801",
+            "fx": "134267932",
+            "key": "r1.s584",
+            "action": "cast_moving",
+            "kind": "CH_001"
+          },
+          {
+            "line": 5318,
+            "event": "CAST_COMMITTED",
+            "fx": "134267932",
+            "spell": "SP_003",
+            "key": "r1.s584",
+            "source": "1",
+            "target": "125",
+            "kind": "spell"
+          },
+          {
+            "line": 5319,
+            "event": "UNIT_ACTION",
+            "actor": "3",
+            "model": "200801",
+            "fx": "134267932",
+            "key": "r1.s585",
+            "action": "cast_moving",
+            "kind": "CH_001"
+          },
+          {
+            "line": 5320,
+            "event": "CAST_COMMITTED",
+            "fx": "134267932",
+            "spell": "SP_003",
+            "key": "r1.s585",
+            "source": "3",
+            "target": "125",
+            "kind": "spell"
+          },
+          {
+            "line": 5321,
+            "event": "UNIT_ACTION",
+            "actor": "4",
+            "model": "200801",
+            "fx": "134267932",
+            "key": "r1.s586",
+            "action": "cast_moving",
+            "kind": "CH_001"
+          },
+          {
+            "line": 5322,
+            "event": "CAST_COMMITTED",
+            "fx": "134267932",
+            "spell": "SP_003",
+            "key": "r1.s586",
+            "source": "4",
+            "target": "129",
+            "kind": "spell"
+          },
+          {
+            "line": 5323,
+            "event": "SHOT_CANCEL",
+            "key": "r1.s572",
+            "source": "2",
+            "target": "0",
+            "kind": "spell"
+          },
+          {
+            "line": 5324,
+            "event": "SHOT_CANCEL",
+            "key": "r1.s573",
+            "source": "2",
+            "target": "0",
+            "kind": "spell"
+          },
+          {
+            "line": 5325,
+            "event": "SHOT_CANCEL",
+            "key": "r1.s574",
+            "source": "2",
+            "target": "0",
+            "kind": "spell"
+          },
+          {
+            "line": 5326,
+            "event": "SHOT_CANCEL",
+            "key": "r1.s575",
+            "source": "2",
+            "target": "0",
+            "kind": "spell"
+          },
+          {
+            "line": 5327,
+            "event": "XP_ATTRACT"
+          },
+          {
+            "line": 5328,
+            "event": "PERF_OBJECTS"
+          },
+          {
+            "line": 5329,
+            "event": "NATURAL_POP"
+          }
+        ],
+        "tick1960_wall_prefix": "12-02 19:37:55.333",
+        "tick1961": [],
+        "departure": [],
+        "following_choice_timeouts_p1": [],
+        "resource_reuse": [
+          {
+            "line": 5264,
+            "tick": 1946,
+            "unit": "10000012",
+            "model": "203042",
+            "actor": "128",
+            "retired": [
+              1887,
+              "121"
+            ]
+          },
+          {
+            "line": 5303,
+            "tick": 1958,
+            "unit": "10000022",
+            "model": "203042",
+            "actor": "129",
+            "retired": [
+              1950,
+              "114"
+            ]
+          }
+        ],
+        "reuse_history": {
+          "reused_by_1960": 97,
+          "reused_within_7_ticks_by_1960": 31
+        },
+        "recent_effects_and_lifecycle": [
+          {
+            "line": 5243,
+            "tick": 1941,
+            "event": "CARDINAL_VOLLEY",
+            "source": "4",
+            "spell": "SP_006"
+          },
+          {
+            "line": 5251,
+            "tick": 1945,
+            "event": "FEEDBACK_AUDIO",
+            "source": "2",
+            "sound": "134299892",
+            "kind": "orb_cast"
+          },
+          {
+            "line": 5256,
+            "tick": 1945,
+            "event": "CARDINAL_VOLLEY",
+            "source": "2",
+            "spell": "SP_006"
+          },
+          {
+            "line": 5261,
+            "tick": 1945,
+            "event": "UNIT_DIED",
+            "key": "r1.s566",
+            "source": "3",
+            "target": "104",
+            "kind": "spell"
+          },
+          {
+            "line": 5264,
+            "tick": 1946,
+            "event": "ENEMY_CREATED",
+            "target": "128",
+            "model": "203042",
+            "unit": "10000012",
+            "kind": "EN_001",
+            "reused": "1"
+          },
+          {
+            "line": 5272,
+            "tick": 1947,
+            "event": "AREA_END",
+            "id": "58",
+            "source": "3",
+            "spell": "SP_007",
+            "reason": "timeout"
+          },
+          {
+            "line": 5274,
+            "tick": 1947,
+            "event": "AREA_END",
+            "id": "59",
+            "source": "4",
+            "spell": "SP_007",
+            "reason": "timeout"
+          },
+          {
+            "line": 5275,
+            "tick": 1947,
+            "event": "ACTOR_REMOVED",
+            "target": "122",
+            "unit": "10000016",
+            "reason": "retired",
+            "retained": "1"
+          },
+          {
+            "line": 5284,
+            "tick": 1950,
+            "event": "AREA_END",
+            "id": "60",
+            "source": "1",
+            "spell": "SP_013",
+            "reason": "expired"
+          },
+          {
+            "line": 5285,
+            "tick": 1950,
+            "event": "ACTOR_REMOVED",
+            "target": "114",
+            "unit": "10000022",
+            "reason": "retired",
+            "retained": "1"
+          },
+          {
+            "line": 5290,
+            "tick": 1952,
+            "event": "FEEDBACK_AUDIO",
+            "source": "4",
+            "sound": "134299893",
+            "kind": "hit"
+          },
+          {
+            "line": 5297,
+            "tick": 1955,
+            "event": "CARDINAL_VOLLEY",
+            "source": "4",
+            "spell": "SP_006"
+          },
+          {
+            "line": 5303,
+            "tick": 1958,
+            "event": "ENEMY_CREATED",
+            "target": "129",
+            "model": "203042",
+            "unit": "10000022",
+            "kind": "EN_001",
+            "reused": "1"
+          },
+          {
+            "line": 5307,
+            "tick": 1958,
+            "event": "FEEDBACK_AUDIO",
+            "source": "2",
+            "sound": "134299892",
+            "kind": "orb_cast"
+          },
+          {
+            "line": 5312,
+            "tick": 1958,
+            "event": "CARDINAL_VOLLEY",
+            "source": "2",
+            "spell": "SP_006"
+          }
+        ],
+        "following_population_markers": [
+          [
+            1940,
+            22260.603409
+          ],
+          [
+            1960,
+            22261.5840019
+          ],
+          [
+            1980,
+            22262.5991982
+          ],
+          [
+            2000,
+            22263.5816724
+          ],
+          [
+            2020,
+            22264.600631
+          ],
+          [
+            2040,
+            22265.583816
+          ],
+          [
+            2060,
+            22266.5991922
+          ],
+          [
+            2740,
+            22301.9898564
+          ],
+          [
+            2760,
+            22303.0018825
+          ]
+        ],
+        "following_choice_pauses": [
+          {
+            "tick": 2218,
+            "qpc": [
+              22274.4989457,
+              22275.1767354
+            ]
+          },
+          {
+            "tick": 2542,
+            "qpc": [
+              22291.4002028,
+              22292.0929068
+            ]
+          }
+        ]
+      },
+      "2": {
+        "file": "lua_player02_test_account2.log",
+        "lua_errors_or_warnings_by_pattern": [],
+        "last_menu_close_before_1960": [
+          4999,
+          1886,
+          22257.8872726
+        ],
+        "last_choices": [
+          [
+            1886,
+            "2",
+            "SP_006",
+            "2"
+          ],
+          [
+            1886,
+            "1",
+            "SP_013",
+            "2"
+          ],
+          [
+            1886,
+            "3",
+            "SP_003",
+            "2"
+          ],
+          [
+            1886,
+            "4",
+            "SP_006",
+            "1"
+          ]
+        ],
+        "timeline_digest_1941_1960": "3f513ec6aa9b33d4e560e9f021e016a4c0490eb26ca71f19d3d7cb92c14e84bb",
+        "timeline_rows_1941_1960": 87,
+        "event_count_1941_1960": {
+          "UNIT_ACTION": 13,
+          "CAST_COMMITTED": 19,
+          "CARDINAL_VOLLEY": 4,
+          "XP_ATTRACT": 3,
+          "SHOT_CANCEL": 16,
+          "FEEDBACK_AUDIO": 3,
+          "SPELL_CONTACT": 3,
+          "HIT_RESOLVED": 3,
+          "DAMAGE_APPLIED": 3,
+          "UNIT_DIED": 1,
+          "XP_ORB_DROP": 1,
+          "ENEMY_CREATED": 2,
+          "ENEMY_SPAWN": 2,
+          "EXPEDITION_SPAWN": 2,
+          "AREA_PULSE": 3,
+          "AREA_END": 3,
+          "ACTOR_REMOVED": 2,
+          "XP_PICKUP": 2,
+          "XP_TEAM": 2,
+          "ENEMY_TARGET": 3,
+          "FEEDBACK_STOP": 1,
+          "PERF_OBJECTS": 1,
+          "NATURAL_POP": 1
+        },
+        "final20_tags_and_prior_usage": {
+          "fx=0": [
+            6,
+            684
+          ],
+          "fx=134267932": [
+            26,
+            993
+          ],
+          "model=200801": [
+            7,
+            466
+          ],
+          "model=203042": [
+            8,
+            761
+          ],
+          "sound=134299892": [
+            2,
+            117
+          ],
+          "sound=134299893": [
+            1,
+            101
+          ],
+          "spell=SP_003": [
+            9,
+            855
+          ],
+          "spell=SP_006": [
+            20,
+            344
+          ],
+          "spell=SP_007": [
+            4,
+            154
+          ],
+          "spell=SP_013": [
+            2,
+            80
+          ],
+          "unit=10000001": [
+            1,
+            110
+          ],
+          "unit=10000002": [
+            2,
+            157
+          ],
+          "unit=10000003": [
+            1,
+            119
+          ],
+          "unit=10000004": [
+            3,
+            141
+          ],
+          "unit=10000006": [
+            2,
+            59
+          ],
+          "unit=10000011": [
+            1,
+            34
+          ],
+          "unit=10000012": [
+            3,
+            40
+          ],
+          "unit=10000016": [
+            1,
+            60
+          ],
+          "unit=10000022": [
+            3,
+            22
+          ]
+        },
+        "object_windows_last5": [
+          {
+            "first_tick": 1886,
+            "last_tick": 1886,
+            "samples": 5,
+            "enemies": 21,
+            "projectiles": 7,
+            "particles": 14,
+            "areas": 2
+          },
+          {
+            "first_tick": 1886,
+            "last_tick": 1900,
+            "samples": 15,
+            "enemies": 21,
+            "projectiles": 11,
+            "particles": 21,
+            "areas": 2
+          },
+          {
+            "first_tick": 1901,
+            "last_tick": 1920,
+            "samples": 20,
+            "enemies": 21,
+            "projectiles": 15,
+            "particles": 27,
+            "areas": 4
+          },
+          {
+            "first_tick": 1921,
+            "last_tick": 1940,
+            "samples": 20,
+            "enemies": 21,
+            "projectiles": 12,
+            "particles": 29,
+            "areas": 5
+          },
+          {
+            "first_tick": 1941,
+            "last_tick": 1960,
+            "samples": 20,
+            "enemies": 21,
+            "projectiles": 15,
+            "particles": 33,
+            "areas": 5
+          }
+        ],
+        "population_1960": {
+          "tick": "1960",
+          "counter_ns": "22261576123700",
+          "mobs": "21",
+          "online": "4",
+          "living": "4",
+          "level": "5",
+          "xp": "160",
+          "shots": "11",
+          "hero_shots": "11",
+          "enemy_shots": "0",
+          "areas": "2"
+        },
+        "tick1960": [
+          {
+            "line": 5311,
+            "event": "ENEMY_TARGET",
+            "kind": "EN_001"
+          },
+          {
+            "line": 5312,
+            "event": "ENEMY_TARGET",
+            "kind": "EN_001"
+          },
+          {
+            "line": 5313,
+            "event": "UNIT_ACTION",
+            "actor": "1",
+            "model": "200801",
+            "fx": "134267932",
+            "key": "r1.s584",
+            "action": "cast_moving",
+            "kind": "CH_001"
+          },
+          {
+            "line": 5314,
+            "event": "CAST_COMMITTED",
+            "fx": "134267932",
+            "spell": "SP_003",
+            "key": "r1.s584",
+            "source": "1",
+            "target": "125",
+            "kind": "spell"
+          },
+          {
+            "line": 5315,
+            "event": "UNIT_ACTION",
+            "actor": "3",
+            "model": "200801",
+            "fx": "134267932",
+            "key": "r1.s585",
+            "action": "cast_moving",
+            "kind": "CH_001"
+          },
+          {
+            "line": 5316,
+            "event": "CAST_COMMITTED",
+            "fx": "134267932",
+            "spell": "SP_003",
+            "key": "r1.s585",
+            "source": "3",
+            "target": "125",
+            "kind": "spell"
+          },
+          {
+            "line": 5317,
+            "event": "UNIT_ACTION",
+            "actor": "4",
+            "model": "200801",
+            "fx": "134267932",
+            "key": "r1.s586",
+            "action": "cast_moving",
+            "kind": "CH_001"
+          },
+          {
+            "line": 5318,
+            "event": "CAST_COMMITTED",
+            "fx": "134267932",
+            "spell": "SP_003",
+            "key": "r1.s586",
+            "source": "4",
+            "target": "129",
+            "kind": "spell"
+          },
+          {
+            "line": 5319,
+            "event": "SHOT_CANCEL",
+            "key": "r1.s572",
+            "source": "2",
+            "target": "0",
+            "kind": "spell"
+          },
+          {
+            "line": 5320,
+            "event": "SHOT_CANCEL",
+            "key": "r1.s573",
+            "source": "2",
+            "target": "0",
+            "kind": "spell"
+          },
+          {
+            "line": 5321,
+            "event": "SHOT_CANCEL",
+            "key": "r1.s574",
+            "source": "2",
+            "target": "0",
+            "kind": "spell"
+          },
+          {
+            "line": 5322,
+            "event": "SHOT_CANCEL",
+            "key": "r1.s575",
+            "source": "2",
+            "target": "0",
+            "kind": "spell"
+          },
+          {
+            "line": 5323,
+            "event": "XP_ATTRACT"
+          },
+          {
+            "line": 5324,
+            "event": "PERF_OBJECTS"
+          },
+          {
+            "line": 5325,
+            "event": "NATURAL_POP"
+          }
+        ],
+        "tick1960_wall_prefix": "12-02 19:37:55.333",
+        "tick1961": [],
+        "departure": [],
+        "following_choice_timeouts_p1": [],
+        "resource_reuse": [
+          {
+            "line": 5260,
+            "tick": 1946,
+            "unit": "10000012",
+            "model": "203042",
+            "actor": "128",
+            "retired": [
+              1887,
+              "121"
+            ]
+          },
+          {
+            "line": 5299,
+            "tick": 1958,
+            "unit": "10000022",
+            "model": "203042",
+            "actor": "129",
+            "retired": [
+              1950,
+              "114"
+            ]
+          }
+        ],
+        "reuse_history": {
+          "reused_by_1960": 97,
+          "reused_within_7_ticks_by_1960": 31
+        },
+        "recent_effects_and_lifecycle": [
+          {
+            "line": 5239,
+            "tick": 1941,
+            "event": "CARDINAL_VOLLEY",
+            "source": "4",
+            "spell": "SP_006"
+          },
+          {
+            "line": 5247,
+            "tick": 1945,
+            "event": "FEEDBACK_AUDIO",
+            "source": "2",
+            "sound": "134299892",
+            "kind": "orb_cast"
+          },
+          {
+            "line": 5252,
+            "tick": 1945,
+            "event": "CARDINAL_VOLLEY",
+            "source": "2",
+            "spell": "SP_006"
+          },
+          {
+            "line": 5257,
+            "tick": 1945,
+            "event": "UNIT_DIED",
+            "key": "r1.s566",
+            "source": "3",
+            "target": "104",
+            "kind": "spell"
+          },
+          {
+            "line": 5260,
+            "tick": 1946,
+            "event": "ENEMY_CREATED",
+            "target": "128",
+            "model": "203042",
+            "unit": "10000012",
+            "kind": "EN_001",
+            "reused": "1"
+          },
+          {
+            "line": 5268,
+            "tick": 1947,
+            "event": "AREA_END",
+            "id": "58",
+            "source": "3",
+            "spell": "SP_007",
+            "reason": "timeout"
+          },
+          {
+            "line": 5270,
+            "tick": 1947,
+            "event": "AREA_END",
+            "id": "59",
+            "source": "4",
+            "spell": "SP_007",
+            "reason": "timeout"
+          },
+          {
+            "line": 5271,
+            "tick": 1947,
+            "event": "ACTOR_REMOVED",
+            "target": "122",
+            "unit": "10000016",
+            "reason": "retired",
+            "retained": "1"
+          },
+          {
+            "line": 5280,
+            "tick": 1950,
+            "event": "AREA_END",
+            "id": "60",
+            "source": "1",
+            "spell": "SP_013",
+            "reason": "expired"
+          },
+          {
+            "line": 5281,
+            "tick": 1950,
+            "event": "ACTOR_REMOVED",
+            "target": "114",
+            "unit": "10000022",
+            "reason": "retired",
+            "retained": "1"
+          },
+          {
+            "line": 5286,
+            "tick": 1952,
+            "event": "FEEDBACK_AUDIO",
+            "source": "4",
+            "sound": "134299893",
+            "kind": "hit"
+          },
+          {
+            "line": 5293,
+            "tick": 1955,
+            "event": "CARDINAL_VOLLEY",
+            "source": "4",
+            "spell": "SP_006"
+          },
+          {
+            "line": 5299,
+            "tick": 1958,
+            "event": "ENEMY_CREATED",
+            "target": "129",
+            "model": "203042",
+            "unit": "10000022",
+            "kind": "EN_001",
+            "reused": "1"
+          },
+          {
+            "line": 5303,
+            "tick": 1958,
+            "event": "FEEDBACK_AUDIO",
+            "source": "2",
+            "sound": "134299892",
+            "kind": "orb_cast"
+          },
+          {
+            "line": 5308,
+            "tick": 1958,
+            "event": "CARDINAL_VOLLEY",
+            "source": "2",
+            "spell": "SP_006"
+          }
+        ],
+        "following_population_markers": [
+          [
+            1940,
+            22260.5927164
+          ],
+          [
+            1960,
+            22261.5761237
+          ],
+          [
+            1980,
+            22262.5920496
+          ],
+          [
+            2000,
+            22263.5743277
+          ],
+          [
+            2020,
+            22264.5909224
+          ],
+          [
+            2040,
+            22265.5758283
+          ],
+          [
+            2060,
+            22266.5918655
+          ],
+          [
+            2740,
+            22301.9776789
+          ],
+          [
+            2760,
+            22302.9936311
+          ]
+        ],
+        "following_choice_pauses": [
+          {
+            "tick": 2218,
+            "qpc": [
+              22274.4911228,
+              22275.1859698
+            ]
+          },
+          {
+            "tick": 2542,
+            "qpc": [
+              22291.3930716,
+              22292.0864839
+            ]
+          }
+        ]
+      },
+      "3": {
+        "file": "lua_player03_test_account3.log",
+        "lua_errors_or_warnings_by_pattern": [],
+        "last_menu_close_before_1960": [
+          4993,
+          1886,
+          22257.8904369
+        ],
+        "last_choices": [
+          [
+            1886,
+            "2",
+            "SP_006",
+            "2"
+          ],
+          [
+            1886,
+            "1",
+            "SP_013",
+            "2"
+          ],
+          [
+            1886,
+            "3",
+            "SP_003",
+            "2"
+          ],
+          [
+            1886,
+            "4",
+            "SP_006",
+            "1"
+          ]
+        ],
+        "timeline_digest_1941_1960": "3f513ec6aa9b33d4e560e9f021e016a4c0490eb26ca71f19d3d7cb92c14e84bb",
+        "timeline_rows_1941_1960": 87,
+        "event_count_1941_1960": {
+          "UNIT_ACTION": 13,
+          "CAST_COMMITTED": 19,
+          "CARDINAL_VOLLEY": 4,
+          "XP_ATTRACT": 3,
+          "SHOT_CANCEL": 16,
+          "FEEDBACK_AUDIO": 3,
+          "SPELL_CONTACT": 3,
+          "HIT_RESOLVED": 3,
+          "DAMAGE_APPLIED": 3,
+          "UNIT_DIED": 1,
+          "XP_ORB_DROP": 1,
+          "ENEMY_CREATED": 2,
+          "ENEMY_SPAWN": 2,
+          "EXPEDITION_SPAWN": 2,
+          "AREA_PULSE": 3,
+          "AREA_END": 3,
+          "ACTOR_REMOVED": 2,
+          "XP_PICKUP": 2,
+          "XP_TEAM": 2,
+          "ENEMY_TARGET": 3,
+          "FEEDBACK_STOP": 1,
+          "PERF_OBJECTS": 1,
+          "NATURAL_POP": 1
+        },
+        "final20_tags_and_prior_usage": {
+          "fx=0": [
+            6,
+            684
+          ],
+          "fx=134267932": [
+            26,
+            993
+          ],
+          "model=200801": [
+            7,
+            466
+          ],
+          "model=203042": [
+            8,
+            761
+          ],
+          "sound=134299892": [
+            2,
+            117
+          ],
+          "sound=134299893": [
+            1,
+            101
+          ],
+          "spell=SP_003": [
+            9,
+            855
+          ],
+          "spell=SP_006": [
+            20,
+            344
+          ],
+          "spell=SP_007": [
+            4,
+            154
+          ],
+          "spell=SP_013": [
+            2,
+            80
+          ],
+          "unit=10000001": [
+            1,
+            110
+          ],
+          "unit=10000002": [
+            2,
+            157
+          ],
+          "unit=10000003": [
+            1,
+            119
+          ],
+          "unit=10000004": [
+            3,
+            141
+          ],
+          "unit=10000006": [
+            2,
+            59
+          ],
+          "unit=10000011": [
+            1,
+            34
+          ],
+          "unit=10000012": [
+            3,
+            40
+          ],
+          "unit=10000016": [
+            1,
+            60
+          ],
+          "unit=10000022": [
+            3,
+            22
+          ]
+        },
+        "object_windows_last5": [
+          {
+            "first_tick": 1886,
+            "last_tick": 1886,
+            "samples": 5,
+            "enemies": 21,
+            "projectiles": 7,
+            "particles": 15,
+            "areas": 2
+          },
+          {
+            "first_tick": 1886,
+            "last_tick": 1900,
+            "samples": 15,
+            "enemies": 21,
+            "projectiles": 11,
+            "particles": 21,
+            "areas": 2
+          },
+          {
+            "first_tick": 1901,
+            "last_tick": 1920,
+            "samples": 20,
+            "enemies": 21,
+            "projectiles": 15,
+            "particles": 27,
+            "areas": 4
+          },
+          {
+            "first_tick": 1921,
+            "last_tick": 1940,
+            "samples": 20,
+            "enemies": 21,
+            "projectiles": 12,
+            "particles": 29,
+            "areas": 5
+          },
+          {
+            "first_tick": 1941,
+            "last_tick": 1960,
+            "samples": 20,
+            "enemies": 21,
+            "projectiles": 15,
+            "particles": 33,
+            "areas": 5
+          }
+        ],
+        "population_1960": {
+          "tick": "1960",
+          "counter_ns": "22261579517200",
+          "mobs": "21",
+          "online": "4",
+          "living": "4",
+          "level": "5",
+          "xp": "160",
+          "shots": "11",
+          "hero_shots": "11",
+          "enemy_shots": "0",
+          "areas": "2"
+        },
+        "tick1960": [
+          {
+            "line": 5305,
+            "event": "ENEMY_TARGET",
+            "kind": "EN_001"
+          },
+          {
+            "line": 5306,
+            "event": "ENEMY_TARGET",
+            "kind": "EN_001"
+          },
+          {
+            "line": 5307,
+            "event": "UNIT_ACTION",
+            "actor": "1",
+            "model": "200801",
+            "fx": "134267932",
+            "key": "r1.s584",
+            "action": "cast_moving",
+            "kind": "CH_001"
+          },
+          {
+            "line": 5308,
+            "event": "CAST_COMMITTED",
+            "fx": "134267932",
+            "spell": "SP_003",
+            "key": "r1.s584",
+            "source": "1",
+            "target": "125",
+            "kind": "spell"
+          },
+          {
+            "line": 5309,
+            "event": "UNIT_ACTION",
+            "actor": "3",
+            "model": "200801",
+            "fx": "134267932",
+            "key": "r1.s585",
+            "action": "cast_moving",
+            "kind": "CH_001"
+          },
+          {
+            "line": 5310,
+            "event": "CAST_COMMITTED",
+            "fx": "134267932",
+            "spell": "SP_003",
+            "key": "r1.s585",
+            "source": "3",
+            "target": "125",
+            "kind": "spell"
+          },
+          {
+            "line": 5311,
+            "event": "UNIT_ACTION",
+            "actor": "4",
+            "model": "200801",
+            "fx": "134267932",
+            "key": "r1.s586",
+            "action": "cast_moving",
+            "kind": "CH_001"
+          },
+          {
+            "line": 5312,
+            "event": "CAST_COMMITTED",
+            "fx": "134267932",
+            "spell": "SP_003",
+            "key": "r1.s586",
+            "source": "4",
+            "target": "129",
+            "kind": "spell"
+          },
+          {
+            "line": 5313,
+            "event": "SHOT_CANCEL",
+            "key": "r1.s572",
+            "source": "2",
+            "target": "0",
+            "kind": "spell"
+          },
+          {
+            "line": 5314,
+            "event": "SHOT_CANCEL",
+            "key": "r1.s573",
+            "source": "2",
+            "target": "0",
+            "kind": "spell"
+          },
+          {
+            "line": 5315,
+            "event": "SHOT_CANCEL",
+            "key": "r1.s574",
+            "source": "2",
+            "target": "0",
+            "kind": "spell"
+          },
+          {
+            "line": 5316,
+            "event": "SHOT_CANCEL",
+            "key": "r1.s575",
+            "source": "2",
+            "target": "0",
+            "kind": "spell"
+          },
+          {
+            "line": 5317,
+            "event": "XP_ATTRACT"
+          },
+          {
+            "line": 5318,
+            "event": "PERF_OBJECTS"
+          },
+          {
+            "line": 5319,
+            "event": "NATURAL_POP"
+          }
+        ],
+        "tick1960_wall_prefix": "12-02 19:37:55.333",
+        "tick1961": [],
+        "departure": [],
+        "following_choice_timeouts_p1": [],
+        "resource_reuse": [
+          {
+            "line": 5254,
+            "tick": 1946,
+            "unit": "10000012",
+            "model": "203042",
+            "actor": "128",
+            "retired": [
+              1887,
+              "121"
+            ]
+          },
+          {
+            "line": 5293,
+            "tick": 1958,
+            "unit": "10000022",
+            "model": "203042",
+            "actor": "129",
+            "retired": [
+              1950,
+              "114"
+            ]
+          }
+        ],
+        "reuse_history": {
+          "reused_by_1960": 97,
+          "reused_within_7_ticks_by_1960": 31
+        },
+        "recent_effects_and_lifecycle": [
+          {
+            "line": 5233,
+            "tick": 1941,
+            "event": "CARDINAL_VOLLEY",
+            "source": "4",
+            "spell": "SP_006"
+          },
+          {
+            "line": 5241,
+            "tick": 1945,
+            "event": "FEEDBACK_AUDIO",
+            "source": "2",
+            "sound": "134299892",
+            "kind": "orb_cast"
+          },
+          {
+            "line": 5246,
+            "tick": 1945,
+            "event": "CARDINAL_VOLLEY",
+            "source": "2",
+            "spell": "SP_006"
+          },
+          {
+            "line": 5251,
+            "tick": 1945,
+            "event": "UNIT_DIED",
+            "key": "r1.s566",
+            "source": "3",
+            "target": "104",
+            "kind": "spell"
+          },
+          {
+            "line": 5254,
+            "tick": 1946,
+            "event": "ENEMY_CREATED",
+            "target": "128",
+            "model": "203042",
+            "unit": "10000012",
+            "kind": "EN_001",
+            "reused": "1"
+          },
+          {
+            "line": 5262,
+            "tick": 1947,
+            "event": "AREA_END",
+            "id": "58",
+            "source": "3",
+            "spell": "SP_007",
+            "reason": "timeout"
+          },
+          {
+            "line": 5264,
+            "tick": 1947,
+            "event": "AREA_END",
+            "id": "59",
+            "source": "4",
+            "spell": "SP_007",
+            "reason": "timeout"
+          },
+          {
+            "line": 5265,
+            "tick": 1947,
+            "event": "ACTOR_REMOVED",
+            "target": "122",
+            "unit": "10000016",
+            "reason": "retired",
+            "retained": "1"
+          },
+          {
+            "line": 5274,
+            "tick": 1950,
+            "event": "AREA_END",
+            "id": "60",
+            "source": "1",
+            "spell": "SP_013",
+            "reason": "expired"
+          },
+          {
+            "line": 5275,
+            "tick": 1950,
+            "event": "ACTOR_REMOVED",
+            "target": "114",
+            "unit": "10000022",
+            "reason": "retired",
+            "retained": "1"
+          },
+          {
+            "line": 5280,
+            "tick": 1952,
+            "event": "FEEDBACK_AUDIO",
+            "source": "4",
+            "sound": "134299893",
+            "kind": "hit"
+          },
+          {
+            "line": 5287,
+            "tick": 1955,
+            "event": "CARDINAL_VOLLEY",
+            "source": "4",
+            "spell": "SP_006"
+          },
+          {
+            "line": 5293,
+            "tick": 1958,
+            "event": "ENEMY_CREATED",
+            "target": "129",
+            "model": "203042",
+            "unit": "10000022",
+            "kind": "EN_001",
+            "reused": "1"
+          },
+          {
+            "line": 5297,
+            "tick": 1958,
+            "event": "FEEDBACK_AUDIO",
+            "source": "2",
+            "sound": "134299892",
+            "kind": "orb_cast"
+          },
+          {
+            "line": 5302,
+            "tick": 1958,
+            "event": "CARDINAL_VOLLEY",
+            "source": "2",
+            "spell": "SP_006"
+          }
+        ],
+        "following_population_markers": [
+          [
+            1940,
+            22260.597339
+          ],
+          [
+            1960,
+            22261.5795172
+          ],
+          [
+            1980,
+            22262.59565
+          ],
+          [
+            2000,
+            22263.5778312
+          ],
+          [
+            2020,
+            22264.594162
+          ],
+          [
+            2040,
+            22265.597502
+          ],
+          [
+            2060,
+            22266.5962846
+          ],
+          [
+            2740,
+            22301.9836159
+          ],
+          [
+            2760,
+            22302.9971558
+          ]
+        ],
+        "following_choice_pauses": [
+          {
+            "tick": 2218,
+            "qpc": [
+              22274.495023,
+              22275.1726018
+            ]
+          },
+          {
+            "tick": 2542,
+            "qpc": [
+              22291.3956165,
+              22292.0887891
+            ]
+          }
+        ]
+      },
+      "4": {
+        "file": "lua_player04_test_account4.log",
+        "lua_errors_or_warnings_by_pattern": [],
+        "last_menu_close_before_1960": [
+          4999,
+          1886,
+          22257.8845154
+        ],
+        "last_choices": [
+          [
+            1886,
+            "2",
+            "SP_006",
+            "2"
+          ],
+          [
+            1886,
+            "1",
+            "SP_013",
+            "2"
+          ],
+          [
+            1886,
+            "3",
+            "SP_003",
+            "2"
+          ],
+          [
+            1886,
+            "4",
+            "SP_006",
+            "1"
+          ]
+        ],
+        "timeline_digest_1941_1960": "3f513ec6aa9b33d4e560e9f021e016a4c0490eb26ca71f19d3d7cb92c14e84bb",
+        "timeline_rows_1941_1960": 87,
+        "event_count_1941_1960": {
+          "UNIT_ACTION": 13,
+          "CAST_COMMITTED": 19,
+          "CARDINAL_VOLLEY": 4,
+          "XP_ATTRACT": 3,
+          "SHOT_CANCEL": 16,
+          "FEEDBACK_AUDIO": 3,
+          "SPELL_CONTACT": 3,
+          "HIT_RESOLVED": 3,
+          "DAMAGE_APPLIED": 3,
+          "UNIT_DIED": 1,
+          "XP_ORB_DROP": 1,
+          "ENEMY_CREATED": 2,
+          "ENEMY_SPAWN": 2,
+          "EXPEDITION_SPAWN": 2,
+          "AREA_PULSE": 3,
+          "AREA_END": 3,
+          "ACTOR_REMOVED": 2,
+          "XP_PICKUP": 2,
+          "XP_TEAM": 2,
+          "ENEMY_TARGET": 3,
+          "FEEDBACK_STOP": 1,
+          "PERF_OBJECTS": 1,
+          "NATURAL_POP": 1
+        },
+        "final20_tags_and_prior_usage": {
+          "fx=0": [
+            6,
+            684
+          ],
+          "fx=134267932": [
+            26,
+            993
+          ],
+          "model=200801": [
+            7,
+            466
+          ],
+          "model=203042": [
+            8,
+            761
+          ],
+          "sound=134299892": [
+            2,
+            117
+          ],
+          "sound=134299893": [
+            1,
+            101
+          ],
+          "spell=SP_003": [
+            9,
+            855
+          ],
+          "spell=SP_006": [
+            20,
+            344
+          ],
+          "spell=SP_007": [
+            4,
+            154
+          ],
+          "spell=SP_013": [
+            2,
+            80
+          ],
+          "unit=10000001": [
+            1,
+            110
+          ],
+          "unit=10000002": [
+            2,
+            157
+          ],
+          "unit=10000003": [
+            1,
+            119
+          ],
+          "unit=10000004": [
+            3,
+            141
+          ],
+          "unit=10000006": [
+            2,
+            59
+          ],
+          "unit=10000011": [
+            1,
+            34
+          ],
+          "unit=10000012": [
+            3,
+            40
+          ],
+          "unit=10000016": [
+            1,
+            60
+          ],
+          "unit=10000022": [
+            3,
+            22
+          ]
+        },
+        "object_windows_last5": [
+          {
+            "first_tick": 1886,
+            "last_tick": 1886,
+            "samples": 5,
+            "enemies": 21,
+            "projectiles": 7,
+            "particles": 14,
+            "areas": 2
+          },
+          {
+            "first_tick": 1886,
+            "last_tick": 1900,
+            "samples": 15,
+            "enemies": 21,
+            "projectiles": 11,
+            "particles": 21,
+            "areas": 2
+          },
+          {
+            "first_tick": 1901,
+            "last_tick": 1920,
+            "samples": 20,
+            "enemies": 21,
+            "projectiles": 15,
+            "particles": 27,
+            "areas": 4
+          },
+          {
+            "first_tick": 1921,
+            "last_tick": 1940,
+            "samples": 20,
+            "enemies": 21,
+            "projectiles": 12,
+            "particles": 29,
+            "areas": 5
+          },
+          {
+            "first_tick": 1941,
+            "last_tick": 1960,
+            "samples": 20,
+            "enemies": 21,
+            "projectiles": 15,
+            "particles": 33,
+            "areas": 5
+          }
+        ],
+        "population_1960": {
+          "tick": "1960",
+          "counter_ns": "22261589067400",
+          "mobs": "21",
+          "online": "4",
+          "living": "4",
+          "level": "5",
+          "xp": "160",
+          "shots": "11",
+          "hero_shots": "11",
+          "enemy_shots": "0",
+          "areas": "2"
+        },
+        "tick1960": [
+          {
+            "line": 5311,
+            "event": "ENEMY_TARGET",
+            "kind": "EN_001"
+          },
+          {
+            "line": 5312,
+            "event": "ENEMY_TARGET",
+            "kind": "EN_001"
+          },
+          {
+            "line": 5313,
+            "event": "UNIT_ACTION",
+            "actor": "1",
+            "model": "200801",
+            "fx": "134267932",
+            "key": "r1.s584",
+            "action": "cast_moving",
+            "kind": "CH_001"
+          },
+          {
+            "line": 5314,
+            "event": "CAST_COMMITTED",
+            "fx": "134267932",
+            "spell": "SP_003",
+            "key": "r1.s584",
+            "source": "1",
+            "target": "125",
+            "kind": "spell"
+          },
+          {
+            "line": 5315,
+            "event": "UNIT_ACTION",
+            "actor": "3",
+            "model": "200801",
+            "fx": "134267932",
+            "key": "r1.s585",
+            "action": "cast_moving",
+            "kind": "CH_001"
+          },
+          {
+            "line": 5316,
+            "event": "CAST_COMMITTED",
+            "fx": "134267932",
+            "spell": "SP_003",
+            "key": "r1.s585",
+            "source": "3",
+            "target": "125",
+            "kind": "spell"
+          },
+          {
+            "line": 5317,
+            "event": "UNIT_ACTION",
+            "actor": "4",
+            "model": "200801",
+            "fx": "134267932",
+            "key": "r1.s586",
+            "action": "cast_moving",
+            "kind": "CH_001"
+          },
+          {
+            "line": 5318,
+            "event": "CAST_COMMITTED",
+            "fx": "134267932",
+            "spell": "SP_003",
+            "key": "r1.s586",
+            "source": "4",
+            "target": "129",
+            "kind": "spell"
+          },
+          {
+            "line": 5319,
+            "event": "SHOT_CANCEL",
+            "key": "r1.s572",
+            "source": "2",
+            "target": "0",
+            "kind": "spell"
+          },
+          {
+            "line": 5320,
+            "event": "SHOT_CANCEL",
+            "key": "r1.s573",
+            "source": "2",
+            "target": "0",
+            "kind": "spell"
+          },
+          {
+            "line": 5321,
+            "event": "SHOT_CANCEL",
+            "key": "r1.s574",
+            "source": "2",
+            "target": "0",
+            "kind": "spell"
+          },
+          {
+            "line": 5322,
+            "event": "SHOT_CANCEL",
+            "key": "r1.s575",
+            "source": "2",
+            "target": "0",
+            "kind": "spell"
+          },
+          {
+            "line": 5323,
+            "event": "XP_ATTRACT"
+          },
+          {
+            "line": 5324,
+            "event": "PERF_OBJECTS"
+          },
+          {
+            "line": 5325,
+            "event": "NATURAL_POP"
+          }
+        ],
+        "tick1960_wall_prefix": "12-02 19:37:55.333",
+        "tick1961": [],
+        "departure": [],
+        "following_choice_timeouts_p1": [],
+        "resource_reuse": [
+          {
+            "line": 5260,
+            "tick": 1946,
+            "unit": "10000012",
+            "model": "203042",
+            "actor": "128",
+            "retired": [
+              1887,
+              "121"
+            ]
+          },
+          {
+            "line": 5299,
+            "tick": 1958,
+            "unit": "10000022",
+            "model": "203042",
+            "actor": "129",
+            "retired": [
+              1950,
+              "114"
+            ]
+          }
+        ],
+        "reuse_history": {
+          "reused_by_1960": 97,
+          "reused_within_7_ticks_by_1960": 31
+        },
+        "recent_effects_and_lifecycle": [
+          {
+            "line": 5239,
+            "tick": 1941,
+            "event": "CARDINAL_VOLLEY",
+            "source": "4",
+            "spell": "SP_006"
+          },
+          {
+            "line": 5247,
+            "tick": 1945,
+            "event": "FEEDBACK_AUDIO",
+            "source": "2",
+            "sound": "134299892",
+            "kind": "orb_cast"
+          },
+          {
+            "line": 5252,
+            "tick": 1945,
+            "event": "CARDINAL_VOLLEY",
+            "source": "2",
+            "spell": "SP_006"
+          },
+          {
+            "line": 5257,
+            "tick": 1945,
+            "event": "UNIT_DIED",
+            "key": "r1.s566",
+            "source": "3",
+            "target": "104",
+            "kind": "spell"
+          },
+          {
+            "line": 5260,
+            "tick": 1946,
+            "event": "ENEMY_CREATED",
+            "target": "128",
+            "model": "203042",
+            "unit": "10000012",
+            "kind": "EN_001",
+            "reused": "1"
+          },
+          {
+            "line": 5268,
+            "tick": 1947,
+            "event": "AREA_END",
+            "id": "58",
+            "source": "3",
+            "spell": "SP_007",
+            "reason": "timeout"
+          },
+          {
+            "line": 5270,
+            "tick": 1947,
+            "event": "AREA_END",
+            "id": "59",
+            "source": "4",
+            "spell": "SP_007",
+            "reason": "timeout"
+          },
+          {
+            "line": 5271,
+            "tick": 1947,
+            "event": "ACTOR_REMOVED",
+            "target": "122",
+            "unit": "10000016",
+            "reason": "retired",
+            "retained": "1"
+          },
+          {
+            "line": 5280,
+            "tick": 1950,
+            "event": "AREA_END",
+            "id": "60",
+            "source": "1",
+            "spell": "SP_013",
+            "reason": "expired"
+          },
+          {
+            "line": 5281,
+            "tick": 1950,
+            "event": "ACTOR_REMOVED",
+            "target": "114",
+            "unit": "10000022",
+            "reason": "retired",
+            "retained": "1"
+          },
+          {
+            "line": 5286,
+            "tick": 1952,
+            "event": "FEEDBACK_AUDIO",
+            "source": "4",
+            "sound": "134299893",
+            "kind": "hit"
+          },
+          {
+            "line": 5293,
+            "tick": 1955,
+            "event": "CARDINAL_VOLLEY",
+            "source": "4",
+            "spell": "SP_006"
+          },
+          {
+            "line": 5299,
+            "tick": 1958,
+            "event": "ENEMY_CREATED",
+            "target": "129",
+            "model": "203042",
+            "unit": "10000022",
+            "kind": "EN_001",
+            "reused": "1"
+          },
+          {
+            "line": 5303,
+            "tick": 1958,
+            "event": "FEEDBACK_AUDIO",
+            "source": "2",
+            "sound": "134299892",
+            "kind": "orb_cast"
+          },
+          {
+            "line": 5308,
+            "tick": 1958,
+            "event": "CARDINAL_VOLLEY",
+            "source": "2",
+            "spell": "SP_006"
+          }
+        ],
+        "following_population_markers": [
+          [
+            1940,
+            22260.5888339
+          ],
+          [
+            1960,
+            22261.5890674
+          ],
+          [
+            1980,
+            22262.5880752
+          ],
+          [
+            2000,
+            22263.5874796
+          ],
+          [
+            2020,
+            22264.58771
+          ],
+          [
+            2040,
+            22265.5899662
+          ],
+          [
+            2060,
+            22266.58772
+          ],
+          [
+            2740,
+            22301.993769
+          ],
+          [
+            2760,
+            22303.0073878
+          ]
+        ],
+        "following_choice_pauses": [
+          {
+            "tick": 2218,
+            "qpc": [
+              22274.5041172,
+              22275.1828138
+            ]
+          },
+          {
+            "tick": 2542,
+            "qpc": [
+              22291.3881642,
+              22292.0984812
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "crash_render_and_process": {
+    "qpc_anchor": {
+      "qpc": 216536039271,
+      "frequency_hz": 10000000,
+      "unix_ns": 1796210895618070500,
+      "wall_clock_bracket_ns": 0
+    },
+    "last_lua_qpc": 21797.7153614,
+    "last_lua_host_local": "2026-12-02T19:30:39.729505+08:00",
+    "last_success_entry_qpc": 21797.7369464,
+    "last_success_exit_qpc": 21797.73729,
+    "last_entry_host_local": "2026-12-02T19:30:39.751090+08:00",
+    "last_sdk_p1": [
+      21797.7369458,
+      16.773
+    ],
+    "sdk_stop_delta_us": 0.6,
+    "last_present_gap_ms": 16.7728,
+    "last_lua_to_present_ms": 21.585,
+    "window_error_after_final_present_ms": 616.272,
+    "last_seven_gaps_ms": [
+      16.6897,
+      16.6841,
+      16.6479,
+      16.6313,
+      16.7305,
+      16.5872,
+      16.7728
+    ],
+    "last_five_second_max_gap_ms": 17.0338,
+    "rejected": {},
+    "unclosed_calls": 0,
+    "seats": {
+      "3": {
+        "pid": 78188,
+        "creation_filetime": 134406845129864089,
+        "successful_calls": 17950,
+        "swapchains": {
+          "0x1e29ef3aab0": 17950
+        },
+        "last_present": 21989.7172845,
+        "next_entry_after_p1_final": 21797.753573,
+        "present_submissions_after_p1_last_1s": 60,
+        "present_submissions_after_p1_last_5s": 300,
+        "last_process_sample": {
+          "unix_s": "1796211230.5996583",
+          "qpc_s": "21988.5852413",
+          "pid": "78188",
+          "working_set_B": "1215270912",
+          "private_B": "1450086400",
+          "peak_working_set_B": "1215926272",
+          "client_w": "1920",
+          "client_h": "1080",
+          "foreground": "0",
+          "minimized": "0",
+          "window_observed": "1"
+        },
+        "near_crash_process_samples": [
+          {
+            "unix_s": "1796211037.5857484",
+            "qpc_s": "21795.5703649",
+            "pid": "78188",
+            "working_set_B": "1199796224",
+            "private_B": "1435394048",
+            "peak_working_set_B": "1199902720",
+            "client_w": "1920",
+            "client_h": "1080",
+            "foreground": "0",
+            "minimized": "0",
+            "window_observed": "1"
+          },
+          {
+            "unix_s": "1796211038.4920459",
+            "qpc_s": "21796.4766385",
+            "pid": "78188",
+            "working_set_B": "1199841280",
+            "private_B": "1435402240",
+            "peak_working_set_B": "1199902720",
+            "client_w": "1920",
+            "client_h": "1080",
+            "foreground": "0",
+            "minimized": "0",
+            "window_observed": "1"
+          },
+          {
+            "unix_s": "1796211039.3966398",
+            "qpc_s": "21797.3817974",
+            "pid": "78188",
+            "working_set_B": "1199509504",
+            "private_B": "1435029504",
+            "peak_working_set_B": "1199902720",
+            "client_w": "1920",
+            "client_h": "1080",
+            "foreground": "0",
+            "minimized": "0",
+            "window_observed": "1"
+          },
+          {
+            "unix_s": "1796211040.7156126",
+            "qpc_s": "21798.7005279",
+            "pid": "78188",
+            "working_set_B": "1200021504",
+            "private_B": "1435521024",
+            "peak_working_set_B": "1200074752",
+            "client_w": "1920",
+            "client_h": "1080",
+            "foreground": "0",
+            "minimized": "0",
+            "window_observed": "1"
+          },
+          {
+            "unix_s": "1796211041.639335",
+            "qpc_s": "21799.6233145",
+            "pid": "78188",
+            "working_set_B": "1200627712",
+            "private_B": "1436172288",
+            "peak_working_set_B": "1200726016",
+            "client_w": "1920",
+            "client_h": "1080",
+            "foreground": "0",
+            "minimized": "0",
+            "window_observed": "1"
+          },
+          {
+            "unix_s": "1796211042.9484437",
+            "qpc_s": "21800.9336843",
+            "pid": "78188",
+            "working_set_B": "1201049600",
+            "private_B": "1436557312",
+            "peak_working_set_B": "1201094656",
+            "client_w": "1920",
+            "client_h": "1080",
+            "foreground": "0",
+            "minimized": "0",
+            "window_observed": "1"
+          },
+          {
+            "unix_s": "1796211044.253723",
+            "qpc_s": "21802.2384576",
+            "pid": "78188",
+            "working_set_B": "1200058368",
+            "private_B": "1435496448",
+            "peak_working_set_B": "1201094656",
+            "client_w": "1920",
+            "client_h": "1080",
+            "foreground": "0",
+            "minimized": "0",
+            "window_observed": "1"
+          },
+          {
+            "unix_s": "1796211045.575553",
+            "qpc_s": "21803.5602714",
+            "pid": "78188",
+            "working_set_B": "1200435200",
+            "private_B": "1435963392",
+            "peak_working_set_B": "1201094656",
+            "client_w": "1920",
+            "client_h": "1080",
+            "foreground": "0",
+            "minimized": "0",
+            "window_observed": "1"
+          }
+        ],
+        "max_host_anchor_error_ms_near_crash": 1.877
+      },
+      "4": {
+        "pid": 77896,
+        "creation_filetime": 134406845159736209,
+        "successful_calls": 17949,
+        "swapchains": {
+          "0x14119a0af20": 17949
+        },
+        "last_present": 21989.716966,
+        "next_entry_after_p1_final": 21797.7535666,
+        "present_submissions_after_p1_last_1s": 60,
+        "present_submissions_after_p1_last_5s": 300,
+        "last_process_sample": {
+          "unix_s": "1796211230.6006682",
+          "qpc_s": "21988.5857496",
+          "pid": "77896",
+          "working_set_B": "1213407232",
+          "private_B": "1452965888",
+          "peak_working_set_B": "1214201856",
+          "client_w": "1920",
+          "client_h": "1080",
+          "foreground": "1",
+          "minimized": "0",
+          "window_observed": "1"
+        },
+        "near_crash_process_samples": [
+          {
+            "unix_s": "1796211037.5866828",
+            "qpc_s": "21795.5714843",
+            "pid": "77896",
+            "working_set_B": "1193590784",
+            "private_B": "1434828800",
+            "peak_working_set_B": "1193652224",
+            "client_w": "1920",
+            "client_h": "1080",
+            "foreground": "1",
+            "minimized": "0",
+            "window_observed": "1"
+          },
+          {
+            "unix_s": "1796211038.4930456",
+            "qpc_s": "21796.477567",
+            "pid": "77896",
+            "working_set_B": "1194631168",
+            "private_B": "1436315648",
+            "peak_working_set_B": "1194631168",
+            "client_w": "1920",
+            "client_h": "1080",
+            "foreground": "1",
+            "minimized": "0",
+            "window_observed": "1"
+          },
+          {
+            "unix_s": "1796211039.3971405",
+            "qpc_s": "21797.3822556",
+            "pid": "77896",
+            "working_set_B": "1194283008",
+            "private_B": "1435860992",
+            "peak_working_set_B": "1194631168",
+            "client_w": "1920",
+            "client_h": "1080",
+            "foreground": "1",
+            "minimized": "0",
+            "window_observed": "1"
+          },
+          {
+            "unix_s": "1796211040.7156126",
+            "qpc_s": "21798.7009776",
+            "pid": "77896",
+            "working_set_B": "1193701376",
+            "private_B": "1435377664",
+            "peak_working_set_B": "1194631168",
+            "client_w": "1920",
+            "client_h": "1080",
+            "foreground": "1",
+            "minimized": "0",
+            "window_observed": "1"
+          },
+          {
+            "unix_s": "1796211041.6412368",
+            "qpc_s": "21799.6248466",
+            "pid": "77896",
+            "working_set_B": "1192517632",
+            "private_B": "1434279936",
+            "peak_working_set_B": "1194631168",
+            "client_w": "1920",
+            "client_h": "1080",
+            "foreground": "1",
+            "minimized": "0",
+            "window_observed": "1"
+          },
+          {
+            "unix_s": "1796211042.9484437",
+            "qpc_s": "21800.934085",
+            "pid": "77896",
+            "working_set_B": "1192017920",
+            "private_B": "1433690112",
+            "peak_working_set_B": "1194631168",
+            "client_w": "1920",
+            "client_h": "1080",
+            "foreground": "1",
+            "minimized": "0",
+            "window_observed": "1"
+          },
+          {
+            "unix_s": "1796211044.254614",
+            "qpc_s": "21802.2393205",
+            "pid": "77896",
+            "working_set_B": "1191522304",
+            "private_B": "1433530368",
+            "peak_working_set_B": "1194631168",
+            "client_w": "1920",
+            "client_h": "1080",
+            "foreground": "1",
+            "minimized": "0",
+            "window_observed": "1"
+          },
+          {
+            "unix_s": "1796211045.5765526",
+            "qpc_s": "21803.5612339",
+            "pid": "77896",
+            "working_set_B": "1192112128",
+            "private_B": "1434075136",
+            "peak_working_set_B": "1194631168",
+            "client_w": "1920",
+            "client_h": "1080",
+            "foreground": "1",
+            "minimized": "0",
+            "window_observed": "1"
+          }
+        ],
+        "max_host_anchor_error_ms_near_crash": 2.247
+      },
+      "1": {
+        "pid": 77584,
+        "creation_filetime": 134406845070017469,
+        "successful_calls": 6430,
+        "swapchains": {
+          "0x2371736e020": 6430
+        },
+        "last_present": 21797.7369464,
+        "next_entry_after_p1_final": null,
+        "present_submissions_after_p1_last_1s": 0,
+        "present_submissions_after_p1_last_5s": 0,
+        "last_process_sample": {
+          "unix_s": "1796211042.9474335",
+          "qpc_s": "21800.9326666",
+          "pid": "77584",
+          "working_set_B": "1195061248",
+          "private_B": "1427214336",
+          "peak_working_set_B": "1202634752",
+          "client_w": "1920",
+          "client_h": "1080",
+          "foreground": "0",
+          "minimized": "0",
+          "window_observed": "1"
+        },
+        "near_crash_process_samples": [
+          {
+            "unix_s": "1796211037.583749",
+            "qpc_s": "21795.5688528",
+            "pid": "77584",
+            "working_set_B": "1200345088",
+            "private_B": "1437716480",
+            "peak_working_set_B": "1202634752",
+            "client_w": "1920",
+            "client_h": "1080",
+            "foreground": "0",
+            "minimized": "0",
+            "window_observed": "1"
+          },
+          {
+            "unix_s": "1796211038.489546",
+            "qpc_s": "21796.4729279",
+            "pid": "77584",
+            "working_set_B": "1200336896",
+            "private_B": "1437814784",
+            "peak_working_set_B": "1202634752",
+            "client_w": "1920",
+            "client_h": "1080",
+            "foreground": "0",
+            "minimized": "0",
+            "window_observed": "1"
+          },
+          {
+            "unix_s": "1796211039.3956401",
+            "qpc_s": "21797.3805002",
+            "pid": "77584",
+            "working_set_B": "1200943104",
+            "private_B": "1434558464",
+            "peak_working_set_B": "1202634752",
+            "client_w": "1920",
+            "client_h": "1080",
+            "foreground": "0",
+            "minimized": "0",
+            "window_observed": "1"
+          },
+          {
+            "unix_s": "1796211040.7146122",
+            "qpc_s": "21798.6994297",
+            "pid": "77584",
+            "working_set_B": "1202180096",
+            "private_B": "1434656768",
+            "peak_working_set_B": "1202634752",
+            "client_w": "1920",
+            "client_h": "1080",
+            "foreground": "0",
+            "minimized": "0",
+            "window_observed": "1"
+          },
+          {
+            "unix_s": "1796211041.6367373",
+            "qpc_s": "21799.6193675",
+            "pid": "77584",
+            "working_set_B": "1202503680",
+            "private_B": "1434656768",
+            "peak_working_set_B": "1202634752",
+            "client_w": "1920",
+            "client_h": "1080",
+            "foreground": "0",
+            "minimized": "0",
+            "window_observed": "1"
+          },
+          {
+            "unix_s": "1796211042.9474335",
+            "qpc_s": "21800.9326666",
+            "pid": "77584",
+            "working_set_B": "1195061248",
+            "private_B": "1427214336",
+            "peak_working_set_B": "1202634752",
+            "client_w": "1920",
+            "client_h": "1080",
+            "foreground": "0",
+            "minimized": "0",
+            "window_observed": "1"
+          }
+        ],
+        "max_host_anchor_error_ms_near_crash": 3.226
+      },
+      "2": {
+        "pid": 77100,
+        "creation_filetime": 134406845099690036,
+        "successful_calls": 17948,
+        "swapchains": {
+          "0x201517b4ff0": 17948
+        },
+        "last_present": 21989.7001087,
+        "next_entry_after_p1_final": 21797.7535796,
+        "present_submissions_after_p1_last_1s": 60,
+        "present_submissions_after_p1_last_5s": 300,
+        "last_process_sample": {
+          "unix_s": "1796211230.5996583",
+          "qpc_s": "21988.5833517",
+          "pid": "77100",
+          "working_set_B": "1220980736",
+          "private_B": "1455636480",
+          "peak_working_set_B": "1222795264",
+          "client_w": "1920",
+          "client_h": "1080",
+          "foreground": "0",
+          "minimized": "0",
+          "window_observed": "1"
+        },
+        "near_crash_process_samples": [
+          {
+            "unix_s": "1796211037.5848224",
+            "qpc_s": "21795.569418",
+            "pid": "77100",
+            "working_set_B": "1203195904",
+            "private_B": "1440202752",
+            "peak_working_set_B": "1206595584",
+            "client_w": "1920",
+            "client_h": "1080",
+            "foreground": "0",
+            "minimized": "0",
+            "window_observed": "1"
+          },
+          {
+            "unix_s": "1796211038.4910455",
+            "qpc_s": "21796.475521",
+            "pid": "77100",
+            "working_set_B": "1203138560",
+            "private_B": "1440145408",
+            "peak_working_set_B": "1206595584",
+            "client_w": "1920",
+            "client_h": "1080",
+            "foreground": "0",
+            "minimized": "0",
+            "window_observed": "1"
+          },
+          {
+            "unix_s": "1796211039.3961399",
+            "qpc_s": "21797.3812341",
+            "pid": "77100",
+            "working_set_B": "1203126272",
+            "private_B": "1436725248",
+            "peak_working_set_B": "1206595584",
+            "client_w": "1920",
+            "client_h": "1080",
+            "foreground": "0",
+            "minimized": "0",
+            "window_observed": "1"
+          },
+          {
+            "unix_s": "1796211040.7151098",
+            "qpc_s": "21798.7000465",
+            "pid": "77100",
+            "working_set_B": "1203113984",
+            "private_B": "1436692480",
+            "peak_working_set_B": "1206595584",
+            "client_w": "1920",
+            "client_h": "1080",
+            "foreground": "0",
+            "minimized": "0",
+            "window_observed": "1"
+          },
+          {
+            "unix_s": "1796211041.637738",
+            "qpc_s": "21799.6222527",
+            "pid": "77100",
+            "working_set_B": "1203109888",
+            "private_B": "1436692480",
+            "peak_working_set_B": "1206595584",
+            "client_w": "1920",
+            "client_h": "1080",
+            "foreground": "0",
+            "minimized": "0",
+            "window_observed": "1"
+          },
+          {
+            "unix_s": "1796211042.9474335",
+            "qpc_s": "21800.9332887",
+            "pid": "77100",
+            "working_set_B": "1200148480",
+            "private_B": "1433735168",
+            "peak_working_set_B": "1206595584",
+            "client_w": "1920",
+            "client_h": "1080",
+            "foreground": "0",
+            "minimized": "0",
+            "window_observed": "1"
+          },
+          {
+            "unix_s": "1796211044.2527235",
+            "qpc_s": "21802.2368647",
+            "pid": "77100",
+            "working_set_B": "1200791552",
+            "private_B": "1434619904",
+            "peak_working_set_B": "1206595584",
+            "client_w": "1920",
+            "client_h": "1080",
+            "foreground": "0",
+            "minimized": "0",
+            "window_observed": "1"
+          },
+          {
+            "unix_s": "1796211045.5746603",
+            "qpc_s": "21803.5577205",
+            "pid": "77100",
+            "working_set_B": "1200963584",
+            "private_B": "1434886144",
+            "peak_working_set_B": "1206595584",
+            "client_w": "1920",
+            "client_h": "1080",
+            "foreground": "0",
+            "minimized": "0",
+            "window_observed": "1"
+          }
+        ],
+        "max_host_anchor_error_ms_near_crash": 1.715
+      }
+    }
+  }
+}

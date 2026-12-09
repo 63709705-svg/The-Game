@@ -1,0 +1,48 @@
+--- control exit=0 ---
+TRACE match=sync03.r1 tick=6 event=CAST_COMMITTED message_id=cast.r1.s4 parent_message_id=- last_kill=- last_choice=-
+TRACE match=sync03.r1 tick=7 event=HIT_RESOLVED message_id=hit.r1.s4 parent_message_id=cast.r1.s4 last_kill=- last_choice=-
+TRACE match=sync03.r1 tick=7 event=DAMAGE_APPLIED message_id=damage.r1.s4 parent_message_id=hit.r1.s4 last_kill=- last_choice=-
+TRACE match=sync03.r1 tick=7 event=UNIT_DIED message_id=death.enemy.13.l1 parent_message_id=damage.r1.s4 last_kill=- last_choice=-
+TRACE match=sync03.r1 tick=7 event=TRAINING_KILL message_id=kill.death.enemy.13.l1 parent_message_id=death.enemy.13.l1 last_kill=- last_choice=-
+TRACE match=sync03.r1 tick=7 event=XP_ORB_DROP message_id=drop.e13.l1 parent_message_id=death.enemy.13.l1 last_kill=- last_choice=-
+TRACE match=sync03.r1 tick=8 event=XP_PICKUP message_id=pickup.e13.l1 parent_message_id=drop.e13.l1 last_kill=- last_choice=-
+TRACE match=sync03.r1 tick=8 event=XP_TEAM message_id=xp.e13.l1 parent_message_id=pickup.e13.l1 last_kill=- last_choice=-
+TRACE match=sync03.r1 tick=8 event=XP_LEVEL message_id=level.2 parent_message_id=xp.e13.l1 last_kill=- last_choice=-
+TRACE match=sync03.r1 tick=8 event=XP_REWARD_QUEUED message_id=reward.p1.q1 parent_message_id=level.2 last_kill=- last_choice=-
+TRACE match=sync03.r1 tick=8 event=CHOICE_APPLIED message_id=choice.p1.q1 parent_message_id=reward.p1.q1 last_kill=- last_choice=-
+TRACE match=sync03.r1 tick=9 event=PARTY_DEFEAT message_id=party.defeat parent_message_id=- last_kill=- last_choice=-
+TRACE match=sync03.r1 tick=9 event=TRAINING_LOCK message_id=settlement.lock parent_message_id=party.defeat last_kill=kill.death.enemy.13.l1 last_choice=-
+TRACE match=sync03.r1 tick=9 event=TRAINING_PAYLOAD message_id=settlement.p1 parent_message_id=settlement.lock last_kill=- last_choice=choice.p1.q1
+TRACE match=sync03.r1 tick=9 event=TRAINING_SAVE_REQUEST message_id=save.p1.a1 parent_message_id=settlement.p1 last_kill=- last_choice=-
+TRACE match=sync03.r1 tick=9 event=ACCOUNT_OPERATION message_id=credit.p1 parent_message_id=save.p1.a1 last_kill=- last_choice=-
+TRACE match=sync03.r1 tick=9 event=TRAINING_SAVE message_id=ack.p1.a1.saved parent_message_id=credit.p1 last_kill=- last_choice=-
+STATE match=sync03.r1 target=13 spell=SP_003 hp_before=10 hp_after=0 hits=1 kills=4 xp_before=18 total_xp=22 level=2 choice=UG_006 applied=1 balance=40 revision=1 head_writes=1
+
+--- replay exit=0 ---
+REPLAY damage=r1.s4 reason=duplicate target_hp=0 actual_hits=1 death_count=1 drops_after_repeat=1
+REPLAY drop_after_pickup=already_dropped pickups_per_shard=1 total_xp=22
+REPLAY option=UG_006 reward=r1.p1.q1 status=already_submitted build_changes=1 retained_bonus=10
+REPLAY settlement=sync03.r1 status=already_present ack_accepts=1 balance=40 revision=1
+TRACE match=sync03.r1 tick=6 event=CAST_COMMITTED message_id=cast.r1.s4 parent_message_id=- last_kill=- last_choice=-
+TRACE match=sync03.r1 tick=7 event=HIT_RESOLVED message_id=hit.r1.s4 parent_message_id=cast.r1.s4 last_kill=- last_choice=-
+TRACE match=sync03.r1 tick=7 event=DAMAGE_APPLIED message_id=damage.r1.s4 parent_message_id=hit.r1.s4 last_kill=- last_choice=-
+TRACE match=sync03.r1 tick=7 event=UNIT_DIED message_id=death.enemy.13.l1 parent_message_id=damage.r1.s4 last_kill=- last_choice=-
+TRACE match=sync03.r1 tick=7 event=TRAINING_KILL message_id=kill.death.enemy.13.l1 parent_message_id=death.enemy.13.l1 last_kill=- last_choice=-
+TRACE match=sync03.r1 tick=7 event=XP_ORB_DROP message_id=drop.e13.l1 parent_message_id=death.enemy.13.l1 last_kill=- last_choice=-
+TRACE match=sync03.r1 tick=8 event=XP_PICKUP message_id=pickup.e13.l1 parent_message_id=drop.e13.l1 last_kill=- last_choice=-
+TRACE match=sync03.r1 tick=8 event=XP_TEAM message_id=xp.e13.l1 parent_message_id=pickup.e13.l1 last_kill=- last_choice=-
+TRACE match=sync03.r1 tick=8 event=XP_LEVEL message_id=level.2 parent_message_id=xp.e13.l1 last_kill=- last_choice=-
+TRACE match=sync03.r1 tick=8 event=XP_REWARD_QUEUED message_id=reward.p1.q1 parent_message_id=level.2 last_kill=- last_choice=-
+TRACE match=sync03.r1 tick=8 event=CHOICE_APPLIED message_id=choice.p1.q1 parent_message_id=reward.p1.q1 last_kill=- last_choice=-
+TRACE match=sync03.r1 tick=9 event=PARTY_DEFEAT message_id=party.defeat parent_message_id=- last_kill=- last_choice=-
+TRACE match=sync03.r1 tick=9 event=TRAINING_LOCK message_id=settlement.lock parent_message_id=party.defeat last_kill=kill.death.enemy.13.l1 last_choice=-
+TRACE match=sync03.r1 tick=9 event=TRAINING_PAYLOAD message_id=settlement.p1 parent_message_id=settlement.lock last_kill=- last_choice=choice.p1.q1
+TRACE match=sync03.r1 tick=9 event=TRAINING_SAVE_REQUEST message_id=save.p1.a1 parent_message_id=settlement.p1 last_kill=- last_choice=-
+TRACE match=sync03.r1 tick=9 event=ACCOUNT_OPERATION message_id=credit.p1 parent_message_id=save.p1.a1 last_kill=- last_choice=-
+TRACE match=sync03.r1 tick=9 event=TRAINING_SAVE message_id=ack.p1.a1.saved parent_message_id=credit.p1 last_kill=- last_choice=-
+STATE match=sync03.r1 target=13 spell=SP_003 hp_before=10 hp_after=0 hits=1 kills=4 xp_before=18 total_xp=22 level=2 choice=UG_006 applied=1 balance=40 revision=1 head_writes=1
+
+--- cold exit=0 ---
+COLD_REPLAY match=sync03.r1 status=already_present balance=40 revision=1 new_head_writes=0
+
+PASS independent VMs=3 identical accepted events=44 payload_and_account_head=identical cold_replay=already_present

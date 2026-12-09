@@ -1,0 +1,301 @@
+{
+  "1/73201.8600941/73202.4861382": {
+    "native_frame_qpc": [
+      73201.8600941,
+      73202.4861382
+    ],
+    "native_ms": 626.0441,
+    "frame_inside_calibration": true,
+    "phase": "selectable",
+    "native_present_tids": [
+      249592,
+      249592
+    ],
+    "project_call_ending_before_frame": {
+      "name": "",
+      "source": "mifa_camera.lua",
+      "line": 203,
+      "qpc_start_ns": 73201859840896,
+      "qpc_end_ns": 73201859946880,
+      "inclusive_ms": 0.105984,
+      "in_frame_ms": 0.0
+    },
+    "union_completed_zones_ms": 0.158683,
+    "union_ms_by_source": {
+      "sdk_or_other_lua": 0.158683,
+      "lua_c_boundary": 0.111281,
+      "project_lua": 0.102257
+    },
+    "uncovered_ms": 625.884848,
+    "longest_uncovered": [
+      {
+        "qpc_range_ns": [
+          73201917679397,
+          73202486138200
+        ],
+        "ms": 568.458286,
+        "preceding_all": {
+          "name": "",
+          "source": "y3\\game\\game.lua",
+          "line": 1068,
+          "qpc_start_ns": 73201917676543,
+          "qpc_end_ns": 73201917679397,
+          "inclusive_ms": 0.002854,
+          "in_frame_ms": 0.002854
+        }
+      },
+      {
+        "qpc_range_ns": [
+          73201860094100,
+          73201917340195
+        ],
+        "ms": 57.246043,
+        "following_all": {
+          "name": "",
+          "source": "y3\\game\\game.lua",
+          "line": 1068,
+          "qpc_start_ns": 73201917340195,
+          "qpc_end_ns": 73201917492922,
+          "inclusive_ms": 0.152727,
+          "in_frame_ms": 0.152727
+        }
+      },
+      {
+        "qpc_range_ns": [
+          73201917535448,
+          73201917676543
+        ],
+        "ms": 0.141095,
+        "preceding_all": {
+          "name": "",
+          "source": "y3\\game\\game.lua",
+          "line": 1068,
+          "qpc_start_ns": 73201917532346,
+          "qpc_end_ns": 73201917535448,
+          "inclusive_ms": 0.003102,
+          "in_frame_ms": 0.003102
+        },
+        "following_all": {
+          "name": "",
+          "source": "y3\\game\\game.lua",
+          "line": 1068,
+          "qpc_start_ns": 73201917676543,
+          "qpc_end_ns": 73201917679397,
+          "inclusive_ms": 0.002854,
+          "in_frame_ms": 0.002854
+        }
+      },
+      {
+        "qpc_range_ns": [
+          73201917492922,
+          73201917532346
+        ],
+        "ms": 0.039424,
+        "preceding_all": {
+          "name": "",
+          "source": "y3\\game\\game.lua",
+          "line": 1068,
+          "qpc_start_ns": 73201917340195,
+          "qpc_end_ns": 73201917492922,
+          "inclusive_ms": 0.152727,
+          "in_frame_ms": 0.152727
+        },
+        "following_all": {
+          "name": "",
+          "source": "y3\\game\\game.lua",
+          "line": 1068,
+          "qpc_start_ns": 73201917532346,
+          "qpc_end_ns": 73201917535448,
+          "inclusive_ms": 0.003102,
+          "in_frame_ms": 0.003102
+        }
+      }
+    ],
+    "top_inclusive_zones": [
+      {
+        "name": "",
+        "source": "y3\\game\\game.lua",
+        "line": 1068,
+        "qpc_start_ns": 73201917340195,
+        "qpc_end_ns": 73201917492922,
+        "inclusive_ms": 0.152727,
+        "in_frame_ms": 0.152727
+      },
+      {
+        "name": "update_frame",
+        "source": "y3\\util\\client_timer.lua",
+        "line": 406,
+        "qpc_start_ns": 73201917346436,
+        "qpc_end_ns": 73201917492765,
+        "inclusive_ms": 0.146329,
+        "in_frame_ms": 0.146329
+      },
+      {
+        "name": "update_queue",
+        "source": "y3\\util\\client_timer.lua",
+        "line": 391,
+        "qpc_start_ns": 73201917359509,
+        "qpc_end_ns": 73201917492017,
+        "inclusive_ms": 0.132508,
+        "in_frame_ms": 0.132508
+      },
+      {
+        "name": "wakeup",
+        "source": "y3\\util\\client_timer.lua",
+        "line": 102,
+        "qpc_start_ns": 73201917366011,
+        "qpc_end_ns": 73201917491614,
+        "inclusive_ms": 0.125603,
+        "in_frame_ms": 0.125603
+      },
+      {
+        "name": "execute",
+        "source": "y3\\util\\client_timer.lua",
+        "line": 123,
+        "qpc_start_ns": 73201917369907,
+        "qpc_end_ns": 73201917481000,
+        "inclusive_ms": 0.111093,
+        "in_frame_ms": 0.111093
+      },
+      {
+        "name": "xpcall",
+        "source": "=[C]",
+        "line": 1,
+        "qpc_start_ns": 73201917376086,
+        "qpc_end_ns": 73201917480589,
+        "inclusive_ms": 0.104503,
+        "in_frame_ms": 0.104503
+      },
+      {
+        "name": "",
+        "source": "mifa_camera.lua",
+        "line": 203,
+        "qpc_start_ns": 73201917378001,
+        "qpc_end_ns": 73201917480258,
+        "inclusive_ms": 0.102257,
+        "in_frame_ms": 0.102257
+      },
+      {
+        "name": "get_attr_real",
+        "source": "y3\\object\\scene_object\\camera.lua",
+        "line": 291,
+        "qpc_start_ns": 73201917393124,
+        "qpc_end_ns": 73201917431600,
+        "inclusive_ms": 0.038476,
+        "in_frame_ms": 0.038476
+      },
+      {
+        "name": "get_camera_attr_real_num",
+        "source": "=[C]",
+        "line": 1,
+        "qpc_start_ns": 73201917395716,
+        "qpc_end_ns": 73201917425466,
+        "inclusive_ms": 0.02975,
+        "in_frame_ms": 0.02975
+      },
+      {
+        "name": "get_attr_integer",
+        "source": "y3\\object\\scene_object\\camera.lua",
+        "line": 305,
+        "qpc_start_ns": 73201917457523,
+        "qpc_end_ns": 73201917471057,
+        "inclusive_ms": 0.013534,
+        "in_frame_ms": 0.013534
+      },
+      {
+        "name": "get_camera_attr_integer",
+        "source": "=[C]",
+        "line": 1,
+        "qpc_start_ns": 73201917458934,
+        "qpc_end_ns": 73201917470358,
+        "inclusive_ms": 0.011424,
+        "in_frame_ms": 0.011424
+      },
+      {
+        "name": "is_exist",
+        "source": "y3\\object\\editable_object\\unit.lua",
+        "line": 117,
+        "qpc_start_ns": 73201917381530,
+        "qpc_end_ns": 73201917390455,
+        "inclusive_ms": 0.008925,
+        "in_frame_ms": 0.008925
+      },
+      {
+        "name": "set_time_out",
+        "source": "y3\\util\\client_timer.lua",
+        "line": 83,
+        "qpc_start_ns": 73201917482451,
+        "qpc_end_ns": 73201917491277,
+        "inclusive_ms": 0.008826,
+        "in_frame_ms": 0.008826
+      },
+      {
+        "name": "get_attr_real",
+        "source": "y3\\object\\scene_object\\camera.lua",
+        "line": 291,
+        "qpc_start_ns": 73201917435036,
+        "qpc_end_ns": 73201917442778,
+        "inclusive_ms": 0.007742,
+        "in_frame_ms": 0.007742
+      },
+      {
+        "name": "get_attr_real",
+        "source": "y3\\object\\scene_object\\camera.lua",
+        "line": 291,
+        "qpc_start_ns": 73201917446524,
+        "qpc_end_ns": 73201917453606,
+        "inclusive_ms": 0.007082,
+        "in_frame_ms": 0.007082
+      },
+      {
+        "name": "camera_is_following_target",
+        "source": "=[C]",
+        "line": 1,
+        "qpc_start_ns": 73201917474370,
+        "qpc_end_ns": 73201917479817,
+        "inclusive_ms": 0.005447,
+        "in_frame_ms": 0.005447
+      }
+    ],
+    "source_counts": {
+      "sdk_or_other_lua": 22,
+      "lua_c_boundary": 27,
+      "project_lua": 1
+    },
+    "native_related_windows": [
+      {
+        "round": 1,
+        "tick": 1740,
+        "batch": "r1.level3",
+        "same_level": 3,
+        "full_in_game_menu": true,
+        "full_in_own_visible": true,
+        "full_in_common_visible": false,
+        "pulse_trigger_opportunity": {
+          "available_ms": 416.562,
+          "local_silence_max_ms": 566.562
+        },
+        "pulse_counts": {
+          "1": 1,
+          "2": 13,
+          "3": 12,
+          "4": 12
+        }
+      }
+    ],
+    "confirmed_native_samples": [
+      {
+        "trigger": "pulse_gap",
+        "requested": 73202.1108792,
+        "start": 73202.1116378,
+        "end": 73202.1445672
+      },
+      {
+        "trigger": "pulse_gap",
+        "requested": 73202.364002,
+        "start": 73202.3641713,
+        "end": 73202.3855757
+      }
+    ]
+  }
+}

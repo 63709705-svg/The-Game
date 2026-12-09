@@ -1,0 +1,18 @@
+{
+  "runtime": "lua54.dll",
+  "results": [
+    "PASS nearest eligible enemy, inclusive 800 cm / excluded 800.1 cm, equal-distance tie; leaving the acquisition radius during spin closes on the next effective step.",
+    "PASS six fixed spin steps, paused timers, swept enemy crossing between samples, 48 cm inclusive boundary, one hit each, 90 cm pass-through and exact 450 cm endpoint.",
+    "PASS aiming uses the locked enemy at commitment, later movement cannot bend the line; coincident target uses holder facing.",
+    "PASS original lock loss in either phase; a lethal strike on the lock closes at contact with no substitute or rear-target damage.",
+    "PASS synchronous death callback release, ownership loss, boss, settlement and restart generate one final receipt and no later contacts.",
+    "PASS natural 0.55/s casts at 37, 73, 110 ticks and full-version candidate gating."
+  ],
+  "source_sha256": {
+    "maps/EntryMap/script/mifa_buzzsaw.lua": "9646c122110595d83c9410f6bd08b169162daf565da0cc992a1e53e96d6abc3c",
+    "maps/EntryMap/script/mifa_buzzsaw_check.lua": "e88e3747d588684f73923f8ccbce4cd4f90da961bd0fca6aac866f1abe6d8af0",
+    "maps/EntryMap/script/mifa_buzzsaw_view.lua": "2e563c978458abec9537ece94ab9fcf97400b18993e1825dec4ab41764f1a130",
+    "playtest_assets/verify_buzzsaw.py": "33e8b7b62bd8899ecd0c0b9bac0930dfcc3030f0e794ab136a0cec7090bfedff",
+    "playtest_assets/test_buzzsaw_edges_offline.lua": "dc23ac7c7dd64f1728c2851777c29aff0933c652421548f6d3242bcd3b7caa11"
+  }
+}

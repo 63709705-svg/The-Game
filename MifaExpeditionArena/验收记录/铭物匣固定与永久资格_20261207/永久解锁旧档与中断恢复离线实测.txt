@@ -1,0 +1,23 @@
+test_relic_quest_account_offline
+PASS v1 backup, old balance/rank/hunt. Two independent routes both completed, one RL_015 delivered at revision 1. Fresh handle recovered a delivery failure from the durable receipt after rules removal. Reversed/duplicate names, other-route replay, later purchase and historical replay verified.
+PASS two separate arrivals in either order with no clock advance: both task completions persisted, grant counts 1 then 0; replay left revision 2.
+PASS stable quest ID preserved partially completed progress after a name change. Repeated fact did not advance progress, unmatched content version without migration rejected, final fact unlocked RL_012 once.
+PASS P1 unlocked and P2/P3 locked in the same expedition: natural, renewal direct bonus and extra pools respect owner eligibility; P1 selected RL_015, both locked submissions refused.
+PASS transient write queued once, retried during play; another seat leaving received nothing. Mid-run access stayed frozen until departure after reloading the account.
+test_account
+PASS 43 account operations; 100 reads, 18 writes, 20 upload attempts
+PASS 20 interruptions across 10 native setters, longest value 112 bytes; UTF-8, missing/corrupt chunks, damaged historical receipt and legacy inline reads passed
+PASS isolated cold-read backend uses only its own slot-one namespace and preserves training receipts and the primary slot.
+audit_relic_legacy_eligibility
+PASS isolated profiles: P1 v1 -> v2 kept 186, rank 2, hunt and exact v1 backup; legacy settled match stayed paid. P2 v2 without optional research kept 40, hunt false. P3 fresh remained unwritten.
+PASS seats=1 normal=20 bonus=19 extra=18; each legal set identical across these account shapes, including actual bonus RL_015.
+PASS seats=3 normal=24 bonus=23 extra=22; each legal set identical across these account shapes, including actual bonus RL_015.
+PASS display, normal choice, renewal and extra chest did not write the accounts; corrupted account was refused intact.
+test_seal_release_offline
+slot 1: blocked, retried, one EN_001 at (-1350, 660); one orb worth 4
+slot 2: blocked, retried, one EN_001 at (1000, 660); one orb worth 4
+slot 3: blocked, retried, one EN_001 at (1350, 660); one orb worth 4
+PASS seat=1 receipt=offline-seal.r1.EV_002 status=submitted tasks=2/2 granted=RL_015 revision=1
+PASS seat=2 receipt=offline-seal.r1.EV_002 status=submitted tasks=2/2 granted=RL_015 revision=1
+PASS clearing an unfinished seal before the final hit made zero account submissions
+reset clears blocked release; no late enemy or reward

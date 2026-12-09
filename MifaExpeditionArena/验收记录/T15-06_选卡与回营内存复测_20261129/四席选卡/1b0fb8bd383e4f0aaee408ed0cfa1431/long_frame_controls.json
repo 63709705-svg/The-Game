@@ -1,0 +1,253 @@
+{
+  "run": "1b0fb8bd383e4f0aaee408ed0cfa1431",
+  "threshold_ms": 250,
+  "native_slow_gc": [],
+  "events": [
+    {
+      "seat": "1",
+      "pid": 347416,
+      "source": "sdk_no_matching_dxgi_end",
+      "zone": "camp",
+      "tick": null,
+      "start": 1958537.1386907,
+      "end": 1958537.5053007,
+      "ms": 366.61,
+      "dxgi_ms": null,
+      "end_since_battle_s": -11.43064,
+      "present_tid": null,
+      "dxgi_intervals_ending_inside": 0,
+      "overlapping_slow_lua_gc": []
+    },
+    {
+      "seat": "4",
+      "pid": 346416,
+      "source": "sdk_and_dxgi",
+      "zone": "battle",
+      "tick": null,
+      "start": 1958978.4019578001,
+      "end": 1958978.9043078,
+      "ms": 502.35,
+      "dxgi_ms": 502.35,
+      "end_since_battle_s": 429.96936,
+      "present_tid": 342036,
+      "dxgi_intervals_ending_inside": 0,
+      "outer_qpc": [
+        1958978.369707,
+        1958979.1219998
+      ],
+      "proc_kernel_ms": 343.75,
+      "proc_user_ms": 500.0,
+      "hard_fault_delta": 2,
+      "top_threads": [
+        {
+          "tid": 345852,
+          "cpu_ms": 546.875,
+          "kernel_ms": 343.75,
+          "user_ms": 203.125,
+          "is_present": false,
+          "description": "",
+          "entry_module": "Game_x64h.exe",
+          "entry_module_rva": "0xee6c54",
+          "lookup_status": "ok",
+          "high_bins_in_outer": 2,
+          "high_bins_elsewhere": 0
+        },
+        {
+          "tid": 348344,
+          "cpu_ms": 171.875,
+          "kernel_ms": 0.0,
+          "user_ms": 171.875,
+          "is_present": false,
+          "description": "",
+          "entry_module": "Game_x64h.exe",
+          "entry_module_rva": "0x85d0e0",
+          "lookup_status": "ok",
+          "high_bins_in_outer": 1,
+          "high_bins_elsewhere": 10
+        },
+        {
+          "tid": 331756,
+          "cpu_ms": 31.25,
+          "kernel_ms": 0.0,
+          "user_ms": 31.25,
+          "is_present": false,
+          "description": "",
+          "entry_module": "Game_x64h.exe",
+          "entry_module_rva": "0x85d0e0",
+          "lookup_status": "ok",
+          "high_bins_in_outer": 0,
+          "high_bins_elsewhere": 0
+        },
+        {
+          "tid": 342036,
+          "cpu_ms": 15.625,
+          "kernel_ms": 0.0,
+          "user_ms": 15.625,
+          "is_present": true,
+          "description": "0xdd100001",
+          "entry_module": "Game_x64h.exe",
+          "entry_module_rva": "0x85d0e0",
+          "lookup_status": "ok",
+          "high_bins_in_outer": 0,
+          "high_bins_elsewhere": 0
+        }
+      ],
+      "present_thread_rank": 4,
+      "overlapping_slow_lua_gc": []
+    },
+    {
+      "seat": "3",
+      "pid": 346356,
+      "source": "sdk_and_dxgi",
+      "zone": "battle",
+      "tick": null,
+      "start": 1958978.4822866,
+      "end": 1958978.9127546,
+      "ms": 430.468,
+      "dxgi_ms": 430.4682,
+      "end_since_battle_s": 429.98531,
+      "present_tid": 345104,
+      "dxgi_intervals_ending_inside": 0,
+      "outer_qpc": [
+        1958978.369707,
+        1958979.1219998
+      ],
+      "proc_kernel_ms": 328.125,
+      "proc_user_ms": 625.0,
+      "hard_fault_delta": 1,
+      "top_threads": [
+        {
+          "tid": 345648,
+          "cpu_ms": 437.5,
+          "kernel_ms": 312.5,
+          "user_ms": 125.0,
+          "is_present": false,
+          "description": "",
+          "entry_module": "Game_x64h.exe",
+          "entry_module_rva": "0x85d0e0",
+          "lookup_status": "ok",
+          "high_bins_in_outer": 2,
+          "high_bins_elsewhere": 0
+        },
+        {
+          "tid": 346632,
+          "cpu_ms": 234.375,
+          "kernel_ms": 0.0,
+          "user_ms": 234.375,
+          "is_present": false,
+          "description": "",
+          "entry_module": "Game_x64h.exe",
+          "entry_module_rva": "0x85d0e0",
+          "lookup_status": "ok",
+          "high_bins_in_outer": 1,
+          "high_bins_elsewhere": 1
+        },
+        {
+          "tid": 345104,
+          "cpu_ms": 46.875,
+          "kernel_ms": 0.0,
+          "user_ms": 46.875,
+          "is_present": true,
+          "description": "0xdd100001",
+          "entry_module": "Game_x64h.exe",
+          "entry_module_rva": "0x85d0e0",
+          "lookup_status": "ok",
+          "high_bins_in_outer": 0,
+          "high_bins_elsewhere": 0
+        },
+        {
+          "tid": 333924,
+          "cpu_ms": 46.875,
+          "kernel_ms": 0.0,
+          "user_ms": 46.875,
+          "is_present": false,
+          "description": "",
+          "entry_module": "Game_x64h.exe",
+          "entry_module_rva": "0xee6c54",
+          "lookup_status": "ok",
+          "high_bins_in_outer": 0,
+          "high_bins_elsewhere": 0
+        }
+      ],
+      "present_thread_rank": 3,
+      "overlapping_slow_lua_gc": []
+    },
+    {
+      "seat": "1",
+      "pid": 347416,
+      "source": "sdk_and_dxgi",
+      "zone": "battle",
+      "tick": null,
+      "start": 1958978.4083377998,
+      "end": 1958978.9363618,
+      "ms": 528.024,
+      "dxgi_ms": 528.0237,
+      "end_since_battle_s": 430.00042,
+      "present_tid": 342208,
+      "dxgi_intervals_ending_inside": 0,
+      "outer_qpc": [
+        1958978.369707,
+        1958979.1219998
+      ],
+      "proc_kernel_ms": 31.25,
+      "proc_user_ms": 328.125,
+      "hard_fault_delta": 9,
+      "top_threads": [
+        {
+          "tid": 343456,
+          "cpu_ms": 218.75,
+          "kernel_ms": 15.625,
+          "user_ms": 203.125,
+          "is_present": false,
+          "description": "",
+          "entry_module": "Game_x64h.exe",
+          "entry_module_rva": "0x85d0e0",
+          "lookup_status": "ok",
+          "high_bins_in_outer": 1,
+          "high_bins_elsewhere": 4
+        },
+        {
+          "tid": 340632,
+          "cpu_ms": 31.25,
+          "kernel_ms": 0.0,
+          "user_ms": 31.25,
+          "is_present": false,
+          "description": "",
+          "entry_module": "Game_x64h.exe",
+          "entry_module_rva": "0xee6c54",
+          "lookup_status": "ok",
+          "high_bins_in_outer": 0,
+          "high_bins_elsewhere": 0
+        },
+        {
+          "tid": 335624,
+          "cpu_ms": 31.25,
+          "kernel_ms": 0.0,
+          "user_ms": 31.25,
+          "is_present": false,
+          "description": "",
+          "entry_module": "Game_x64h.exe",
+          "entry_module_rva": "0x85d0e0",
+          "lookup_status": "ok",
+          "high_bins_in_outer": 0,
+          "high_bins_elsewhere": 0
+        },
+        {
+          "tid": 341096,
+          "cpu_ms": 15.625,
+          "kernel_ms": 15.625,
+          "user_ms": 0.0,
+          "is_present": false,
+          "description": "",
+          "entry_module": "Game_x64h.exe",
+          "entry_module_rva": "0x85d0e0",
+          "lookup_status": "ok",
+          "high_bins_in_outer": 0,
+          "high_bins_elsewhere": 0
+        }
+      ],
+      "present_thread_rank": 7,
+      "overlapping_slow_lua_gc": []
+    }
+  ]
+}

@@ -1,0 +1,1967 @@
+{
+  "lua_sha256": "4a377a8c21fb1a697ad34e9f98fb87f9d8b5f0349997ee8083d989cfb78bd711",
+  "runtime_sha256": {
+    "mifa_combat": "e7acd7a3dfefba4d5aae347acadb5c9dd263c8a54cfefa254e2c3f863205ecc5",
+    "mifa_area_spells": "b0cc9ef0b1ccdb90601fcc7232bdf7a32641e2c4b1c87c795a0255b5ee48e339",
+    "mifa_spell_build": "7bc23151ad06e776d715f21eba1b97d3f67417c810372a3018f5215d530db29a",
+    "mifa_build_config_data": "04ef5b6c2034de94001efa1347009b3c57d4f3f727489b811f417558113bb3de",
+    "mifa_build_config_loader": "932588336b306e441af6999445a7fad0cd7dc44c7f3a9cecd55f08e8312766c7",
+    "mifa_build_card_rules": "450c10259174298b4d402ec6003958692d60505edf5bcfd7d77201d42b55ed3f",
+    "mifa_progression": "f31f8ff97d4ea98f8c3dc641ad3bfd3e33711939c312a5a1ab32d6ad16fdfe3f",
+    "mifa_hexbomb": "7e9ef2b06da4f4c56dac8aa64837d82566313ebd475a6f50dffa376a0347834c",
+    "mifa_phantom": "767a037cc49a60c3efaf4181d14afb820120d87b08ade9a13b89533cf19e7d8d",
+    "mifa_familiar": "1eae91198435b211ea7c8bdc17c7cd9c5887253db5ffcb6a7d7de8d9c1ed8aec",
+    "mifa_rockyroad": "2da22e3cd43b2f39f4a3fed9655eb358572f6d6b7510698f820a81d76bbd0d61",
+    "mifa_vine": "35d4d4897f71816869e144361216ec6880ab705645ddb2c81cd4adcdb9bfd3d5",
+    "mifa_buzzsaw": "9646c122110595d83c9410f6bd08b169162daf565da0cc992a1e53e96d6abc3c"
+  },
+  "sheet_rows": {
+    "8": "SP_003",
+    "12": "SP_007",
+    "14": "SP_009",
+    "15": "SP_010",
+    "18": "SP_013",
+    "19": "SP_014",
+    "20": "SP_015",
+    "23": "SP_018",
+    "27": "SP_022",
+    "30": "SP_025",
+    "106": "AU_076",
+    "107": "AU_077"
+  },
+  "native": {
+    "hexbomb": {
+      "room": "验收记录/T16-02_抛烬弹背投弹跳与分裂_20261202/33ce99ada0524e89af520e974d5c6e98",
+      "log_sha256": {
+        "lua_player01_test_account1.log": "65bc95faac1179d28ecf65495f36759340b6c71e2aa5fe9a4d2eb1673ce36d03",
+        "lua_player02_test_account2.log": "47baded58928b8c878693be02b25346e88ed757bb2ccdad821dd752012776eb7"
+      },
+      "result": {
+        "run": "33ce99ada0524e89af520e974d5c6e98",
+        "seats": 2,
+        "matching_events": 1149,
+        "cases_per_seat": 34,
+        "native_inputs_per_seat": 23,
+        "casts": [
+          {
+            "phase": "plain1",
+            "cast": 1,
+            "facing": -180.0,
+            "facing_after": -90.0,
+            "arcs": [
+              {
+                "node": 1,
+                "kind": "base",
+                "age_at_impact": 12,
+                "xy": [
+                  0.0,
+                  360.0
+                ],
+                "damage": 223.5,
+                "radius": 144.0,
+                "hit_roles": [
+                  "base",
+                  "overlap"
+                ]
+              }
+            ]
+          },
+          {
+            "phase": "plain2",
+            "cast": 2,
+            "facing": -90.0,
+            "facing_after": 0.0,
+            "arcs": [
+              {
+                "node": 1,
+                "kind": "base",
+                "age_at_impact": 12,
+                "xy": [
+                  360.0,
+                  0.0
+                ],
+                "damage": 245.85,
+                "radius": 144.0,
+                "hit_roles": [
+                  "base",
+                  "overlap"
+                ]
+              }
+            ]
+          },
+          {
+            "phase": "bounce",
+            "cast": 3,
+            "facing": -180.0,
+            "facing_after": -90.0,
+            "arcs": [
+              {
+                "node": 1,
+                "kind": "base",
+                "age_at_impact": 12,
+                "xy": [
+                  0.0,
+                  360.0
+                ],
+                "damage": 245.85,
+                "radius": 144.0,
+                "hit_roles": [
+                  "base",
+                  "overlap"
+                ]
+              },
+              {
+                "node": 2,
+                "kind": "bounce",
+                "age_at_impact": 20,
+                "xy": [
+                  0.0,
+                  600.0
+                ],
+                "damage": 184.3875,
+                "radius": 108.0,
+                "hit_roles": [
+                  "overlap",
+                  "bounce"
+                ]
+              }
+            ]
+          },
+          {
+            "phase": "split",
+            "cast": 4,
+            "facing": -180.0,
+            "facing_after": -90.0,
+            "arcs": [
+              {
+                "node": 1,
+                "kind": "base",
+                "age_at_impact": 12,
+                "xy": [
+                  0.0,
+                  360.0
+                ],
+                "damage": 245.85,
+                "radius": 144.0,
+                "hit_roles": [
+                  "base",
+                  "overlap"
+                ]
+              },
+              {
+                "node": 3,
+                "kind": "left",
+                "age_at_impact": 20,
+                "xy": [
+                  -155.56,
+                  515.56
+                ],
+                "damage": 122.925,
+                "radius": 86.4,
+                "hit_roles": [
+                  "left"
+                ]
+              },
+              {
+                "node": 4,
+                "kind": "right",
+                "age_at_impact": 20,
+                "xy": [
+                  155.56,
+                  515.56
+                ],
+                "damage": 122.925,
+                "radius": 86.4,
+                "hit_roles": [
+                  "right"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "phantom": {
+      "room": "验收记录/T16-03_前驱刃扇射与穿刃_20261202/c1ed3710783e4c4d8fcf5caeaaa7c2a9",
+      "log_sha256": {
+        "lua_player01_test_account1.log": "568fd523ead192b92818b368948f16acd06b202da62fe932b46a406e89cf4763",
+        "lua_player02_test_account2.log": "762bb7c85c276bf856ee89f636f7ea41b4b2e9856a2458872c52e61dcf1da3b8"
+      },
+      "result": {
+        "run": "c1ed3710783e4c4d8fcf5caeaaa7c2a9",
+        "seats": 2,
+        "matching_events": 834,
+        "cases_per_seat": 32,
+        "native_inputs_per_seat": 23,
+        "trials": [
+          {
+            "cast": 1,
+            "owner": 2,
+            "imprint": 0,
+            "targets_per_blade": 1,
+            "start_tick": 3015,
+            "origin_cm": [
+              0.0,
+              0.0
+            ],
+            "damage": 69.3,
+            "end_ages": [
+              5,
+              5,
+              5
+            ],
+            "hit_ages": {
+              "5": [
+                223,
+                226,
+                229
+              ]
+            },
+            "targets_after": [
+              {
+                "actor": 223,
+                "lane": 1,
+                "depth": 1,
+                "hp": 7930.7
+              },
+              {
+                "actor": 224,
+                "lane": 1,
+                "depth": 2,
+                "hp": 8000.0
+              },
+              {
+                "actor": 225,
+                "lane": 1,
+                "depth": 3,
+                "hp": 8000.0
+              },
+              {
+                "actor": 226,
+                "lane": 2,
+                "depth": 1,
+                "hp": 7930.7
+              },
+              {
+                "actor": 227,
+                "lane": 2,
+                "depth": 2,
+                "hp": 8000.0
+              },
+              {
+                "actor": 228,
+                "lane": 2,
+                "depth": 3,
+                "hp": 8000.0
+              },
+              {
+                "actor": 229,
+                "lane": 3,
+                "depth": 1,
+                "hp": 7930.7
+              },
+              {
+                "actor": 230,
+                "lane": 3,
+                "depth": 2,
+                "hp": 8000.0
+              },
+              {
+                "actor": 231,
+                "lane": 3,
+                "depth": 3,
+                "hp": 8000.0
+              },
+              {
+                "actor": 232,
+                "lane": 0,
+                "depth": 0,
+                "hp": 8000.0
+              },
+              {
+                "actor": 233,
+                "lane": 0,
+                "depth": -1,
+                "hp": 8000.0
+              }
+            ]
+          },
+          {
+            "cast": 2,
+            "owner": 1,
+            "imprint": 1,
+            "targets_per_blade": 2,
+            "start_tick": 3028,
+            "origin_cm": [
+              0.0,
+              0.0
+            ],
+            "damage": 69.3,
+            "end_ages": [
+              8,
+              8,
+              8
+            ],
+            "hit_ages": {
+              "5": [
+                223,
+                226,
+                229
+              ],
+              "8": [
+                224,
+                227,
+                230
+              ]
+            },
+            "targets_after": [
+              {
+                "actor": 223,
+                "lane": 1,
+                "depth": 1,
+                "hp": 7861.4
+              },
+              {
+                "actor": 224,
+                "lane": 1,
+                "depth": 2,
+                "hp": 7930.7
+              },
+              {
+                "actor": 225,
+                "lane": 1,
+                "depth": 3,
+                "hp": 8000.0
+              },
+              {
+                "actor": 226,
+                "lane": 2,
+                "depth": 1,
+                "hp": 7861.4
+              },
+              {
+                "actor": 227,
+                "lane": 2,
+                "depth": 2,
+                "hp": 7930.7
+              },
+              {
+                "actor": 228,
+                "lane": 2,
+                "depth": 3,
+                "hp": 8000.0
+              },
+              {
+                "actor": 229,
+                "lane": 3,
+                "depth": 1,
+                "hp": 7861.4
+              },
+              {
+                "actor": 230,
+                "lane": 3,
+                "depth": 2,
+                "hp": 7930.7
+              },
+              {
+                "actor": 231,
+                "lane": 3,
+                "depth": 3,
+                "hp": 8000.0
+              },
+              {
+                "actor": 232,
+                "lane": 0,
+                "depth": 0,
+                "hp": 8000.0
+              },
+              {
+                "actor": 233,
+                "lane": 0,
+                "depth": -1,
+                "hp": 8000.0
+              }
+            ]
+          }
+        ],
+        "settlement_age": 2
+      }
+    },
+    "familiar": {
+      "room": "验收记录/T16-03_巡火偶跟随与双席攻击_20261202/2dff3585220b4b5688454abcb8fee3b3",
+      "log_sha256": {
+        "lua_player01_test_account1.log": "ec84a30f92bc99f52f32530bbe0b410f707ca3e178da79f30d5905403f077e85",
+        "lua_player02_test_account2.log": "63f43cd99ce892e16cd55dec99474622e18cfb83975f9fd57466aaf790c05f41"
+      },
+      "result": {
+        "run": "2dff3585220b4b5688454abcb8fee3b3",
+        "seats": 2,
+        "matching_events": 1057,
+        "cases_per_seat": 32,
+        "native_inputs_per_seat": 22,
+        "owners": [
+          {
+            "owner": 1,
+            "rank": 2,
+            "damage": 211.2,
+            "owner_displacement_cm": 200.0,
+            "familiar_displacement_cm": 200.0,
+            "hits": [
+              {
+                "age": 20,
+                "target": 220,
+                "hp_after": 7788.8
+              },
+              {
+                "age": 40,
+                "target": 220,
+                "hp_after": 7577.6
+              },
+              {
+                "age": 60,
+                "target": 220,
+                "hp_after": 7366.4
+              },
+              {
+                "age": 80,
+                "target": 220,
+                "hp_after": 7155.2
+              }
+            ]
+          },
+          {
+            "owner": 2,
+            "rank": 1,
+            "damage": 192.0,
+            "owner_displacement_cm": 0.0,
+            "familiar_displacement_cm": 0.0,
+            "hits": [
+              {
+                "age": 20,
+                "target": 221,
+                "hp_after": 7808.0
+              },
+              {
+                "age": 40,
+                "target": 221,
+                "hp_after": 7616.0
+              },
+              {
+                "age": 60,
+                "target": 221,
+                "hp_after": 7424.0
+              },
+              {
+                "age": 80,
+                "target": 221,
+                "hp_after": 7232.0
+              }
+            ]
+          }
+        ],
+        "effective_lifetime_ticks": 88,
+        "outside_target_final_hp": 8000.0,
+        "left_at_age": 3,
+        "surviving_owner_hit_age": 20
+      }
+    },
+    "rockyroad": {
+      "room": "验收记录/T16-03_脊岩径移动布路与多靶伤害_20261202/96125ffcd7c7408ba1ee5bce0865a83e",
+      "log_sha256": {
+        "lua_player01_test_account1.log": "83930706ef89f2ab111cd8eb57a56330ff49b1f3728adffbc78fd8a017bff582",
+        "lua_player02_test_account2.log": "fa735529cba84212fa21064713d9f613070d7222df3ee6ec374a13b0d33a91f6"
+      },
+      "result": {
+        "run": "96125ffcd7c7408ba1ee5bce0865a83e",
+        "seats": 2,
+        "matching_events": 993,
+        "cases_per_seat": 35,
+        "native_inputs_per_seat": 22,
+        "phases": {
+          "base": {
+            "level": 1,
+            "damage": 72.0,
+            "nodes": 14,
+            "length_cm": 165.0,
+            "gap_to_road_cm": 658.559,
+            "gap_to_chord_cm": 658.559,
+            "start_xy": [
+              0.0,
+              0.0
+            ],
+            "end_xy": [
+              165.0,
+              0.0
+            ],
+            "owner_final_xy": [
+              165.0,
+              0.0
+            ],
+            "post_write_distance_cm": 0.0,
+            "hits": {
+              "first": [
+                12,
+                18,
+                24,
+                30,
+                36,
+                42,
+                48
+              ],
+              "second": [
+                30,
+                36,
+                42,
+                48
+              ],
+              "gap": [],
+              "far": []
+            },
+            "final_hp": {
+              "first": 7496.0,
+              "second": 7712.0,
+              "gap": 8000.0,
+              "far": 8000.0
+            }
+          },
+          "turn": {
+            "level": 2,
+            "damage": 79.2,
+            "nodes": 26,
+            "length_cm": 316.666,
+            "gap_to_road_cm": 108.125,
+            "gap_to_chord_cm": 44.001,
+            "start_xy": [
+              0.0,
+              0.0
+            ],
+            "end_xy": [
+              155.949,
+              166.56
+            ],
+            "owner_final_xy": [
+              161.005,
+              308.137
+            ],
+            "post_write_distance_cm": 141.667,
+            "hits": {
+              "first": [
+                6,
+                12,
+                18,
+                24,
+                30,
+                36,
+                42,
+                48
+              ],
+              "second": [
+                30,
+                36,
+                42,
+                48
+              ],
+              "gap": [],
+              "far": []
+            },
+            "final_hp": {
+              "first": 7366.4,
+              "second": 7683.2,
+              "gap": 8000.0,
+              "far": 8000.0
+            }
+          }
+        },
+        "interrupted_age": 4,
+        "per_target_per_segment": {
+          "base": [
+            {
+              "age": 6,
+              "targets": {
+                "first": {
+                  "covering_segment_ids": [],
+                  "damage_receipts": 0
+                },
+                "second": {
+                  "covering_segment_ids": [],
+                  "damage_receipts": 0
+                },
+                "gap": {
+                  "covering_segment_ids": [],
+                  "damage_receipts": 0
+                },
+                "far": {
+                  "covering_segment_ids": [],
+                  "damage_receipts": 0
+                }
+              }
+            },
+            {
+              "age": 12,
+              "targets": {
+                "first": {
+                  "covering_segment_ids": [
+                    1,
+                    2,
+                    3
+                  ],
+                  "damage_receipts": 1
+                },
+                "second": {
+                  "covering_segment_ids": [],
+                  "damage_receipts": 0
+                },
+                "gap": {
+                  "covering_segment_ids": [],
+                  "damage_receipts": 0
+                },
+                "far": {
+                  "covering_segment_ids": [],
+                  "damage_receipts": 0
+                }
+              }
+            },
+            {
+              "age": 18,
+              "targets": {
+                "first": {
+                  "covering_segment_ids": [
+                    1,
+                    2,
+                    3
+                  ],
+                  "damage_receipts": 1
+                },
+                "second": {
+                  "covering_segment_ids": [],
+                  "damage_receipts": 0
+                },
+                "gap": {
+                  "covering_segment_ids": [],
+                  "damage_receipts": 0
+                },
+                "far": {
+                  "covering_segment_ids": [],
+                  "damage_receipts": 0
+                }
+              }
+            },
+            {
+              "age": 24,
+              "targets": {
+                "first": {
+                  "covering_segment_ids": [
+                    1,
+                    2,
+                    3
+                  ],
+                  "damage_receipts": 1
+                },
+                "second": {
+                  "covering_segment_ids": [],
+                  "damage_receipts": 0
+                },
+                "gap": {
+                  "covering_segment_ids": [],
+                  "damage_receipts": 0
+                },
+                "far": {
+                  "covering_segment_ids": [],
+                  "damage_receipts": 0
+                }
+              }
+            },
+            {
+              "age": 30,
+              "targets": {
+                "first": {
+                  "covering_segment_ids": [
+                    1,
+                    2,
+                    3
+                  ],
+                  "damage_receipts": 1
+                },
+                "second": {
+                  "covering_segment_ids": [
+                    10,
+                    11,
+                    12,
+                    13,
+                    14
+                  ],
+                  "damage_receipts": 1
+                },
+                "gap": {
+                  "covering_segment_ids": [],
+                  "damage_receipts": 0
+                },
+                "far": {
+                  "covering_segment_ids": [],
+                  "damage_receipts": 0
+                }
+              }
+            },
+            {
+              "age": 36,
+              "targets": {
+                "first": {
+                  "covering_segment_ids": [
+                    1,
+                    2,
+                    3
+                  ],
+                  "damage_receipts": 1
+                },
+                "second": {
+                  "covering_segment_ids": [
+                    10,
+                    11,
+                    12,
+                    13,
+                    14
+                  ],
+                  "damage_receipts": 1
+                },
+                "gap": {
+                  "covering_segment_ids": [],
+                  "damage_receipts": 0
+                },
+                "far": {
+                  "covering_segment_ids": [],
+                  "damage_receipts": 0
+                }
+              }
+            },
+            {
+              "age": 42,
+              "targets": {
+                "first": {
+                  "covering_segment_ids": [
+                    1,
+                    2,
+                    3
+                  ],
+                  "damage_receipts": 1
+                },
+                "second": {
+                  "covering_segment_ids": [
+                    10,
+                    11,
+                    12,
+                    13,
+                    14
+                  ],
+                  "damage_receipts": 1
+                },
+                "gap": {
+                  "covering_segment_ids": [],
+                  "damage_receipts": 0
+                },
+                "far": {
+                  "covering_segment_ids": [],
+                  "damage_receipts": 0
+                }
+              }
+            },
+            {
+              "age": 48,
+              "targets": {
+                "first": {
+                  "covering_segment_ids": [
+                    1,
+                    2,
+                    3
+                  ],
+                  "damage_receipts": 1
+                },
+                "second": {
+                  "covering_segment_ids": [
+                    10,
+                    11,
+                    12,
+                    13,
+                    14
+                  ],
+                  "damage_receipts": 1
+                },
+                "gap": {
+                  "covering_segment_ids": [],
+                  "damage_receipts": 0
+                },
+                "far": {
+                  "covering_segment_ids": [],
+                  "damage_receipts": 0
+                }
+              }
+            }
+          ],
+          "turn": [
+            {
+              "age": 6,
+              "targets": {
+                "first": {
+                  "covering_segment_ids": [
+                    1,
+                    2,
+                    3
+                  ],
+                  "damage_receipts": 1
+                },
+                "second": {
+                  "covering_segment_ids": [],
+                  "damage_receipts": 0
+                },
+                "gap": {
+                  "covering_segment_ids": [],
+                  "damage_receipts": 0
+                },
+                "far": {
+                  "covering_segment_ids": [],
+                  "damage_receipts": 0
+                }
+              }
+            },
+            {
+              "age": 12,
+              "targets": {
+                "first": {
+                  "covering_segment_ids": [
+                    1,
+                    2,
+                    3
+                  ],
+                  "damage_receipts": 1
+                },
+                "second": {
+                  "covering_segment_ids": [],
+                  "damage_receipts": 0
+                },
+                "gap": {
+                  "covering_segment_ids": [],
+                  "damage_receipts": 0
+                },
+                "far": {
+                  "covering_segment_ids": [],
+                  "damage_receipts": 0
+                }
+              }
+            },
+            {
+              "age": 18,
+              "targets": {
+                "first": {
+                  "covering_segment_ids": [
+                    1,
+                    2,
+                    3
+                  ],
+                  "damage_receipts": 1
+                },
+                "second": {
+                  "covering_segment_ids": [],
+                  "damage_receipts": 0
+                },
+                "gap": {
+                  "covering_segment_ids": [],
+                  "damage_receipts": 0
+                },
+                "far": {
+                  "covering_segment_ids": [],
+                  "damage_receipts": 0
+                }
+              }
+            },
+            {
+              "age": 24,
+              "targets": {
+                "first": {
+                  "covering_segment_ids": [
+                    1,
+                    2,
+                    3
+                  ],
+                  "damage_receipts": 1
+                },
+                "second": {
+                  "covering_segment_ids": [],
+                  "damage_receipts": 0
+                },
+                "gap": {
+                  "covering_segment_ids": [],
+                  "damage_receipts": 0
+                },
+                "far": {
+                  "covering_segment_ids": [],
+                  "damage_receipts": 0
+                }
+              }
+            },
+            {
+              "age": 30,
+              "targets": {
+                "first": {
+                  "covering_segment_ids": [
+                    1,
+                    2,
+                    3
+                  ],
+                  "damage_receipts": 1
+                },
+                "second": {
+                  "covering_segment_ids": [
+                    22,
+                    23,
+                    24,
+                    25,
+                    26
+                  ],
+                  "damage_receipts": 1
+                },
+                "gap": {
+                  "covering_segment_ids": [],
+                  "damage_receipts": 0
+                },
+                "far": {
+                  "covering_segment_ids": [],
+                  "damage_receipts": 0
+                }
+              }
+            },
+            {
+              "age": 36,
+              "targets": {
+                "first": {
+                  "covering_segment_ids": [
+                    1,
+                    2,
+                    3
+                  ],
+                  "damage_receipts": 1
+                },
+                "second": {
+                  "covering_segment_ids": [
+                    22,
+                    23,
+                    24,
+                    25,
+                    26
+                  ],
+                  "damage_receipts": 1
+                },
+                "gap": {
+                  "covering_segment_ids": [],
+                  "damage_receipts": 0
+                },
+                "far": {
+                  "covering_segment_ids": [],
+                  "damage_receipts": 0
+                }
+              }
+            },
+            {
+              "age": 42,
+              "targets": {
+                "first": {
+                  "covering_segment_ids": [
+                    1,
+                    2,
+                    3
+                  ],
+                  "damage_receipts": 1
+                },
+                "second": {
+                  "covering_segment_ids": [
+                    22,
+                    23,
+                    24,
+                    25,
+                    26
+                  ],
+                  "damage_receipts": 1
+                },
+                "gap": {
+                  "covering_segment_ids": [],
+                  "damage_receipts": 0
+                },
+                "far": {
+                  "covering_segment_ids": [],
+                  "damage_receipts": 0
+                }
+              }
+            },
+            {
+              "age": 48,
+              "targets": {
+                "first": {
+                  "covering_segment_ids": [
+                    1,
+                    2,
+                    3
+                  ],
+                  "damage_receipts": 1
+                },
+                "second": {
+                  "covering_segment_ids": [
+                    22,
+                    23,
+                    24,
+                    25,
+                    26
+                  ],
+                  "damage_receipts": 1
+                },
+                "gap": {
+                  "covering_segment_ids": [],
+                  "damage_receipts": 0
+                },
+                "far": {
+                  "covering_segment_ids": [],
+                  "damage_receipts": 0
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "vine": {
+      "room": "验收记录/T16-02_哨藤归属与选敌间隔_20261202/867e4ee27f7f46e3b2901324b8a550f7",
+      "log_sha256": {
+        "lua_player01_test_account1.log": "ce193d4a0206c556257ef703ea44856d28cecf9f9e081dce18ffa028ad263b74",
+        "lua_player02_test_account2.log": "122e4bbec8a33d9e15b7b345a9792eea4814f69064ca78978a8ca62c8b6d5da3"
+      },
+      "result": {
+        "run": "867e4ee27f7f46e3b2901324b8a550f7",
+        "seats": 2,
+        "matching_events": 1415,
+        "cases_per_seat": 32,
+        "native_inputs_per_seat": 22,
+        "attacks": {
+          "1": [
+            {
+              "age": 15,
+              "role": "near",
+              "target": 220,
+              "distance_cm": 130.0,
+              "hp_after": 7803.65
+            },
+            {
+              "age": 30,
+              "role": "edge",
+              "target": 222,
+              "distance_cm": 300.0,
+              "hp_after": 7803.65
+            },
+            {
+              "age": 45,
+              "role": null,
+              "target": 0
+            },
+            {
+              "age": 60,
+              "role": "near",
+              "target": 220,
+              "distance_cm": 285.0,
+              "hp_after": 7607.3
+            },
+            {
+              "age": 75,
+              "role": "near",
+              "target": 220,
+              "distance_cm": 285.0,
+              "hp_after": 7410.95
+            },
+            {
+              "age": 89,
+              "role": "near",
+              "target": 220,
+              "distance_cm": 285.0,
+              "hp_after": 7214.6
+            }
+          ],
+          "2": [
+            {
+              "age": 15,
+              "role": "peer",
+              "target": 221,
+              "distance_cm": 105.0,
+              "hp_after": 7821.5
+            },
+            {
+              "age": 30,
+              "role": "peer",
+              "target": 221,
+              "distance_cm": 105.0,
+              "hp_after": 7643.0
+            },
+            {
+              "age": 45,
+              "role": "peer",
+              "target": 221,
+              "distance_cm": 105.0,
+              "hp_after": 7464.5
+            },
+            {
+              "age": 60,
+              "role": "peer",
+              "target": 221,
+              "distance_cm": 105.0,
+              "hp_after": 7286.0
+            },
+            {
+              "age": 75,
+              "role": "peer",
+              "target": 221,
+              "distance_cm": 105.0,
+              "hp_after": 7107.5
+            },
+            {
+              "age": 89,
+              "role": "peer",
+              "target": 221,
+              "distance_cm": 105.0,
+              "hp_after": 6929.0
+            }
+          ]
+        },
+        "final_hp": {
+          "near": 7214.6,
+          "peer": 6929.0,
+          "edge": 7803.65,
+          "outside": 8000.0
+        },
+        "owner1_move_cm": 183.333,
+        "edge_from_root_cm": 301.0,
+        "edge_from_holder_cm": 117.667,
+        "left_age": 3,
+        "end_age": 100
+      }
+    },
+    "buzzsaw": {
+      "room": "验收记录/T16-03_追猎轮锁敌旋转与突进_20261202/6dc4e68717fa4613808f5f507d659dbe",
+      "log_sha256": {
+        "lua_player01_test_account1.log": "1887f964b2502a7c338d2c4607e1aa38260f25f90bbde60e9439763d81963de4",
+        "lua_player02_test_account2.log": "269b64a3ef41e2000b3c0b70cbdef9b306fb29aec85cfc453c7c79e7ebde14c4"
+      },
+      "result": {
+        "run": "6dc4e68717fa4613808f5f507d659dbe",
+        "seats": 2,
+        "matching_events": 1010,
+        "cases_per_seat": 36,
+        "native_inputs_per_seat": 22,
+        "phases": {
+          "east": {
+            "level": 1,
+            "damage": 144,
+            "origin_xy": [
+              0.0,
+              0.0
+            ],
+            "lock_initial_xy": [
+              360.0,
+              0.0
+            ],
+            "committed_lock_xy": [
+              360.0,
+              0.0
+            ],
+            "end_xy": [
+              450.0,
+              0.0
+            ],
+            "distance_cm": 450.0,
+            "end_age": 13,
+            "contacts": [
+              {
+                "age": 8,
+                "role": "near",
+                "target": 201,
+                "fraction": 0.25,
+                "contact_xy": [
+                  90.0,
+                  0.0
+                ]
+              },
+              {
+                "age": 10,
+                "role": "edge",
+                "target": 202,
+                "fraction": 0.72222,
+                "contact_xy": [
+                  268.0,
+                  0.0
+                ]
+              },
+              {
+                "age": 11,
+                "role": "lock",
+                "target": 200,
+                "fraction": 0.33333,
+                "contact_xy": [
+                  312.0,
+                  0.0
+                ]
+              },
+              {
+                "age": 12,
+                "role": "past",
+                "target": 204,
+                "fraction": 0.02778,
+                "contact_xy": [
+                  362.0,
+                  0.0
+                ]
+              }
+            ],
+            "native_final_hp": {
+              "lock": 7856.0,
+              "near": 7856.0,
+              "edge": 7856.0,
+              "outside": 8000.0,
+              "past": 7856.0,
+              "beyond": 8000.0,
+              "cross": 8000.0
+            }
+          },
+          "north": {
+            "level": 2,
+            "damage": 158.4,
+            "origin_xy": [
+              0.0,
+              0.0
+            ],
+            "lock_initial_xy": [
+              310.0,
+              0.0
+            ],
+            "committed_lock_xy": [
+              0.0,
+              330.0
+            ],
+            "end_xy": [
+              0.0,
+              420.0
+            ],
+            "distance_cm": 420.0,
+            "end_age": 12,
+            "contacts": [
+              {
+                "age": 8,
+                "role": "near",
+                "target": 228,
+                "fraction": 0.25,
+                "contact_xy": [
+                  0.0,
+                  90.0
+                ]
+              },
+              {
+                "age": 10,
+                "role": "edge",
+                "target": 229,
+                "fraction": 0.72222,
+                "contact_xy": [
+                  0.0,
+                  268.0
+                ]
+              },
+              {
+                "age": 11,
+                "role": "past",
+                "target": 231,
+                "fraction": 0.65278,
+                "contact_xy": [
+                  0.0,
+                  335.0
+                ]
+              }
+            ],
+            "native_final_hp": {
+              "lock": 8000.0,
+              "near": 7841.6,
+              "edge": 7841.6,
+              "outside": 8000.0,
+              "past": 7841.6,
+              "beyond": 8000.0,
+              "cross": 8000.0
+            }
+          }
+        },
+        "early_exits": [
+          {
+            "reason": "target_lost",
+            "phase": "spin",
+            "age": 3,
+            "center": [
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "reason": "target_lost",
+            "phase": "dash",
+            "age": 9,
+            "center": [
+              144.0,
+              0.0
+            ]
+          },
+          {
+            "reason": "out_of_range",
+            "phase": "spin",
+            "age": 3,
+            "center": [
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "reason": "round_ended",
+            "phase": "dash",
+            "age": 8,
+            "center": [
+              144.0,
+              0.0
+            ]
+          }
+        ]
+      }
+    },
+    "lampfield": {
+      "room": "验收记录/T16-02_炽灯域移动脉冲与构筑_20261130/0a1c0fa961ca452bbb63c955e489b721",
+      "log_sha256": {
+        "lua_player01_玩家_1.log": "59afef55f70152d4f163979b12f35e7ede0fce226faa1e9ec5f21f68aa72fb47",
+        "lua_player02_玩家_2.log": "714c8db6668fb85a216f511768c1fb2c348b1425546948377fa0ec46ed7a843c"
+      },
+      "result": {
+        "run": "0a1c0fa961ca452bbb63c955e489b721",
+        "seats": 2,
+        "cases_per_client": 21,
+        "matching_events_per_client": 185,
+        "native_card_inputs_per_client": 9,
+        "zones_per_client": 4,
+        "enemy_damage_receipts_per_client": 4,
+        "rank_damage": [
+          51,
+          56.1
+        ],
+        "battle_paused_callbacks": 14
+      }
+    },
+    "spell_attributes": {
+      "room": "验收记录/专属属性_封像放怪_重抽_20261206/专属属性/0aa11e0baf1e4250a9b0b00dae1fafe6",
+      "log_sha256": {
+        "lua_player01_test_account1.log": "e29ac5b2f0754fa24f8156e0b2c93fa54890510901a4b54612ef6079cf5786e3",
+        "lua_player02_test_account2.log": "68a2298e260618b63f483c02fb5b676a6b3ae4e9ae2d5a78225d9f4488c68eb4"
+      },
+      "result": {
+        "passed": true,
+        "run": "0aa11e0baf1e4250a9b0b00dae1fafe6",
+        "session": "1796531595",
+        "matched_events": 102,
+        "cases_per_client": 36,
+        "seats": {
+          "1": {
+            "SP_007": {
+              "card": "170_→_198.9_厘米",
+              "applied": "SP_007_SIZE",
+              "live_value": 198.9,
+              "other_values_checked": 9,
+              "combat": {
+                "mode": "manual",
+                "radius": "198.900",
+                "distance": "185",
+                "edge": "1",
+                "outer": "210",
+                "outside": "0",
+                "core": "1",
+                "edge_hp": "7978.000"
+              }
+            },
+            "SP_011": {
+              "card": "900_→_990_厘米",
+              "applied": "SP_011_RANGE",
+              "live_value": 990,
+              "other_values_checked": 14,
+              "combat": {
+                "mode": "manual",
+                "reach": "990.000",
+                "traveled": "990.000",
+                "distance": "950",
+                "edge": "1",
+                "outer": "1070",
+                "outside": "0",
+                "core": "1",
+                "edge_hp": "7664.000"
+              }
+            },
+            "SP_010": {
+              "card": "4.4_→_5.05_秒",
+              "applied": "SP_010_LIFE",
+              "live_value": 5.05,
+              "other_values_checked": 20,
+              "combat": {
+                "mode": "manual",
+                "duration": "5.050",
+                "ticks": "101",
+                "attacks": "5",
+                "target_hits": "5",
+                "target_hp": "6169.600"
+              }
+            }
+          },
+          "2": {
+            "SP_007": {
+              "card": "170_→_198.9_厘米",
+              "applied": "SP_007_RATE",
+              "live_value": 170,
+              "other_values_checked": 9,
+              "combat": {
+                "mode": "manual",
+                "radius": "170.000",
+                "distance": "185",
+                "edge": "0",
+                "outer": "210",
+                "outside": "0",
+                "core": "1",
+                "edge_hp": "8000.000"
+              }
+            },
+            "SP_011": {
+              "card": "900_→_990_厘米",
+              "applied": "SP_011_RATE",
+              "live_value": 900,
+              "other_values_checked": 14,
+              "combat": {
+                "mode": "manual",
+                "reach": "900.000",
+                "traveled": "900.000",
+                "distance": "950",
+                "edge": "0",
+                "outer": "1070",
+                "outside": "0",
+                "core": "1",
+                "edge_hp": "8000.000"
+              }
+            },
+            "SP_010": {
+              "card": "4.4_→_5.05_秒",
+              "applied": "SP_010_RATE",
+              "live_value": 4.4,
+              "other_values_checked": 20,
+              "combat": {
+                "mode": "manual",
+                "duration": "4.400",
+                "ticks": "88",
+                "attacks": "4",
+                "target_hits": "4",
+                "target_hp": "6535.680"
+              }
+            }
+          }
+        }
+      }
+    },
+    "orb_feedback": {
+      "room": "验收记录/逐影珠消散与新术专属升级_20261206/c1060c6c942d44a5b6ddca717a5eb8e5",
+      "log_sha256": {
+        "lua_player01_test_account1.log": "a6e8cbe2e6ea5b096c706c25251077393e64764896e29c75d399286511ac7c16",
+        "lua_player02_test_account2.log": "e5762f81b845b9c58461b54bec0684129d7c7290ad3e3ccbc1581f7e74fd7a05"
+      },
+      "result": {
+        "passed": true,
+        "run": "c1060c6c942d44a5b6ddca717a5eb8e5",
+        "session": "1796523204",
+        "peers": {
+          "1": "1796523204-1-1-300000",
+          "2": "1796523204-1-2-300000"
+        },
+        "simulation": [
+          {
+            "case": "hit",
+            "cast": "1",
+            "key": "r1.s1",
+            "tick": 31,
+            "target": "10",
+            "initial_hp": 40,
+            "observed_hp": 30.0,
+            "terminal_tick": 43,
+            "xy": [
+              340.0,
+              0.0
+            ],
+            "effect_id": 134267932,
+            "scale": 0.65,
+            "scheduled_fx_ticks": 24,
+            "observed_retire_ticks": 24,
+            "retired_by_tick": 197,
+            "own_damage": 10.0,
+            "own_hit_sound_requests": 1
+          },
+          {
+            "case": "lost",
+            "cast": "2",
+            "key": "r1.s2",
+            "tick": 71,
+            "target": "11",
+            "initial_hp": 10,
+            "observed_hp": 0.0,
+            "teammate_lethal_key": "r1.s3",
+            "terminal_tick": 77,
+            "xy": [
+              -50.0,
+              0.0
+            ],
+            "effect_id": 102724,
+            "scale": 0.44,
+            "scheduled_fx_ticks": 12,
+            "observed_retire_ticks": 12,
+            "retired_by_tick": 197,
+            "own_damage": 0,
+            "own_hit_sound_requests": 0
+          },
+          {
+            "case": "expired",
+            "cast": "4",
+            "key": "r1.s4",
+            "tick": 109,
+            "target": "12",
+            "initial_hp": 40,
+            "observed_hp": 40.0,
+            "terminal_tick": 169,
+            "xy": [
+              -50.0,
+              0.0
+            ],
+            "effect_id": 102724,
+            "scale": 0.33,
+            "scheduled_fx_ticks": 12,
+            "observed_retire_ticks": 12,
+            "retired_by_tick": 197,
+            "own_damage": 0,
+            "own_hit_sound_requests": 0
+          }
+        ],
+        "owners": [
+          {
+            "seat": 1,
+            "log": "lua_player01_test_account1.log",
+            "views": [
+              {
+                "case": "hit",
+                "density": "full",
+                "hit_volume": 24,
+                "capture_tick": 43,
+                "screenshot": {
+                  "file": "build_c1060c6c942d44a5b6ddca717a5eb8e5_p1_orb_hit.png",
+                  "width": 1600,
+                  "height": 900,
+                  "sha256": "c0913c11a4e604a3b462c51292aa0a86f6dd2d8654d4cab17bdeaea59b414846"
+                }
+              },
+              {
+                "case": "lost",
+                "density": "full",
+                "hit_volume": 24,
+                "capture_tick": 77,
+                "screenshot": {
+                  "file": "build_c1060c6c942d44a5b6ddca717a5eb8e5_p1_orb_lost.png",
+                  "width": 1600,
+                  "height": 900,
+                  "sha256": "7b1946255ede800897140eaf62e667d807b3e4d8c249554aea5843c90aedf466"
+                }
+              },
+              {
+                "case": "expired",
+                "density": "full",
+                "hit_volume": 24,
+                "capture_tick": 169,
+                "screenshot": {
+                  "file": "build_c1060c6c942d44a5b6ddca717a5eb8e5_p1_orb_expired.png",
+                  "width": 1600,
+                  "height": 900,
+                  "sha256": "5973474b644b36b55fb2598fec82a5888159c5dadc60c04da7cf476bee569f12"
+                }
+              }
+            ]
+          },
+          {
+            "seat": 2,
+            "log": "lua_player02_test_account2.log",
+            "views": [
+              {
+                "case": "hit",
+                "density": "low",
+                "hit_volume": 0,
+                "capture_tick": 43,
+                "screenshot": {
+                  "file": "build_c1060c6c942d44a5b6ddca717a5eb8e5_p2_orb_hit.png",
+                  "width": 1600,
+                  "height": 900,
+                  "sha256": "7d6426dc5a380aa8898d4d9a1ea81fe38ee19dd9d206214488dacdaf1ac65c4d"
+                }
+              },
+              {
+                "case": "lost",
+                "density": "low",
+                "hit_volume": 0,
+                "capture_tick": 77,
+                "screenshot": {
+                  "file": "build_c1060c6c942d44a5b6ddca717a5eb8e5_p2_orb_lost.png",
+                  "width": 1600,
+                  "height": 900,
+                  "sha256": "a743bf5ba665c54961a8e8be519c95153d9f842e1b7380795aa192d7a93f1998"
+                }
+              },
+              {
+                "case": "expired",
+                "density": "low",
+                "hit_volume": 0,
+                "capture_tick": 169,
+                "screenshot": {
+                  "file": "build_c1060c6c942d44a5b6ddca717a5eb8e5_p2_orb_expired.png",
+                  "width": 1600,
+                  "height": 900,
+                  "sha256": "15377f5c8c53880b620d7932cb1597d8c468e7a1b50fc82bca0e7066bd85163f"
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "areas": {
+      "room": "验收记录/三术与刻印_20261125",
+      "log_sha256": {
+        "三术四端P1.log": "d728fe8f821b44432d2a742a1bdc56c8d16e3454d554c8b91ea78be7ef7e4141",
+        "三术四端P2.log": "f9a994480eb48a0c7354afaeb6c14ddd8afcdd7d7e022418eea2632bcce7fefe",
+        "三术四端P3.log": "f461be05feb66eec4dcc5e8803b7746d9301aadda62b87fdc50212b1be592a65",
+        "三术四端P4.log": "6a0834eccbd8961bf34c0c5434d619ab6223597b545dc731b92494e54091277f"
+      },
+      "result": {
+        "passed": true,
+        "run": "1f93c5cbb9084b2facf9b301fe3bb936",
+        "round": 3,
+        "owners": 4,
+        "session": "1795601381",
+        "matching_records": 90,
+        "contact_on_expiry_targets": 3,
+        "timeout_targets": 1,
+        "vortex_pulse_targets": [
+          3,
+          1,
+          2
+        ],
+        "orphan_damage_receipts": 7,
+        "choice_pause_control_ticks": 14,
+        "temporary_seat_departure_checked": false,
+        "mark": {
+          "owner": 1,
+          "instance": 1,
+          "cast_tick": 1,
+          "contact_and_expiry_tick": 41,
+          "trigger_cm": 75.0,
+          "blast_cm": 170.0,
+          "damage": 20.0,
+          "native_hp": [
+            {
+              "actor": 2,
+              "relation": "ally",
+              "before": 100.0,
+              "after": 98.0
+            },
+            {
+              "actor": 10,
+              "relation": "objective",
+              "before": 900.0,
+              "after": 880.0
+            },
+            {
+              "actor": 11,
+              "relation": "enemy",
+              "before": 900.0,
+              "after": 880.0
+            }
+          ]
+        },
+        "vortex": {
+          "owner": 1,
+          "instance": 3,
+          "cast_tick": 99,
+          "pulse_ticks": [
+            109,
+            119,
+            129
+          ],
+          "radius_cm": 200.0,
+          "damage_per_pulse": 10.0,
+          "center_cm": [
+            510.0,
+            0.0
+          ]
+        },
+        "after_owner_death": {
+          "tick": 131,
+          "enemy": 11,
+          "native_hp_loss": 88.0,
+          "overlapping_vortices": [
+            5,
+            6
+          ]
+        }
+      }
+    }
+  },
+  "current": {
+    "test_hexbomb_edges_offline": {
+      "sha256": "516238ca257a9e8563e5ab3eddd314dd4d0c8ab6aab1d6c2d1d229cd5843267f",
+      "lines": [
+        "PASS stationary launch, movement/turn after release, cast-time stats/imprints, exact radius boundary, ally/objective damage, pause and spent receipt rejection.",
+        "PASS both imprints: original + one bounce + two split children only; all inherit original elements and damage, same target once per explosion, never recursive.",
+        "PASS boundary clamps parent and bounce landing inside arena; empty blasts can finish without targets.",
+        "PASS synchronous lethal-hit callbacks: owner disconnect, ghost, native death, boss, settlement and restart cancel descendants and release effects.",
+        "PASS reset while children are paused; next expedition starts unpaused and IDs restart.",
+        "PASS automatic 0.28 throws per second at ticks 72,143,215,286 even with no target; unchanged demo roster."
+      ]
+    },
+    "test_phantom_edges_offline": {
+      "sha256": "78c6588f34de2165705083cd1effc01e486904eb7fcea6fb360ee69627024cdd",
+      "lines": [
+        "PASS all seven penetration budgets, 3 distinct rays, independent ledgers, 24 ordered field targets, gap immunity and sixth-stack cap.",
+        "PASS empty-field casting, pause freezes flight, 720 cm maximum travel and empty cleanup.",
+        "PASS opposite native facing, nearby rear target and explicit target do not steer the fan; turning after launch keeps all original directions.",
+        "PASS launch snapshots, same-position tie ordered by actor ID, 10% allied damage, tangent objective hit, deduplication and surplus penetration rejection.",
+        "PASS two concurrent owners retain independent lifetime, penetration and hit attribution after one seat leaves.",
+        "PASS reentrant source death, ghost, boss entry, round settlement and restart stop remaining contacts and all sibling blades.",
+        "PASS 0.75/s baseline launch cadence and complete-edition spell/imprint eligibility."
+      ]
+    },
+    "test_familiar_edges_offline": {
+      "sha256": "e02c8c1d289ba99ba80baf6a2212dc9bbac3b2a2726cfffd9f120440cbd46c41",
+      "lines": [
+        "PASS expiry at 88 active ticks; four 128-damage strikes; nearest enemy and tie ID, no ally/objective/immune hits; pause preserves actors and timers.",
+        "PASS no-target casting, 25 cm follow step, target entering/leaving the closed 480 cm circle is considered anew each attack.",
+        "PASS simultaneous summons keep distinct visuals, snapshots and holder damage; departure clears only that seat, settlement clears the peer and attack flashes.",
+        "PASS lethal native damage can synchronously end the round, remove the holder, open the boss or restart; no duplicate final attack or retained effect.",
+        "PASS ordinary 0.21/s summoning scheduler at ticks 96 and 191, including an empty arena; demo candidate pool excludes the full-version spell."
+      ]
+    },
+    "test_rockyroad_edges_offline": {
+      "sha256": "387958bda4fcdcbe39f7bf97cdb6bebe0bef4ef1cd44c6bff379d5165dd63078",
+      "lines": [
+        "PASS idle source never lays a footprint or damages enemies; the empty instance expires.",
+        "PASS true L-turn, inclusive 55 cm edge, outside/gap miss, returning across the same segment hits once per pulse; pause, lingering and expiry.",
+        "PASS no line after a discontinuous reposition; hit pulses use current live enemy coordinates.",
+        "PASS synchronous lethal hit can remove the owner, open the boss, finish or reset mid-pulse; later targets and duplicate receipts are skipped.",
+        "PASS independent ranks and ownership; natural 0.32/s starts at 63 and 125 even in an empty arena; excluded from demo."
+      ]
+    },
+    "test_vine_edges_offline": {
+      "sha256": "d89d70f76fe26d853c596ac21dc23c91aec0d7cb5216dcedb919bb957768f35a",
+      "lines": [
+        "PASS independently rooted clock, six due attacks, empty slot, deterministic equal-distance tie, 300 cm inclusive edge, owner walks away, no allied/objective hits or duplicate damage.",
+        "PASS multiple plants from one owner snapshot independent ranks, both seats attack; departing holder removes only their own plants.",
+        "PASS lethal native damage can interrupt plants synchronously on departure, ghost, boss, finish or restart; one final hit and no retained vine.",
+        "PASS natural 0.27/s planting at ticks 75, 149 and 223, including an empty arena; full-version candidate only."
+      ]
+    },
+    "test_buzzsaw_edges_offline": {
+      "sha256": "dc23ac7c7dd64f1728c2851777c29aff0933c652421548f6d3242bcd3b7caa11",
+      "lines": [
+        "PASS nearest eligible enemy, inclusive 800 cm / excluded 800.1 cm, equal-distance tie; leaving the acquisition radius during spin closes on the next effective step.",
+        "PASS six fixed spin steps, paused timers, swept enemy crossing between samples, 48 cm inclusive boundary, one hit each, 90 cm pass-through and exact 450 cm endpoint.",
+        "PASS aiming uses the locked enemy at commitment, later movement cannot bend the line; coincident target uses holder facing.",
+        "PASS original lock loss in either phase; a lethal strike on the lock closes at contact with no substitute or rear-target damage.",
+        "PASS synchronous death callback release, ownership loss, boss, settlement and restart generate one final receipt and no later contacts.",
+        "PASS natural 0.55/s casts at 37, 73, 110 ticks and full-version candidate gating."
+      ]
+    },
+    "test_lampfield_offline": {
+      "sha256": "d7fb3dbb5a00d96f09a8ff8aa8cd71b1cf931ea39ce12b099db65f435be66d2e",
+      "lines": [
+        "PASS 20 Hz scheduler: no target, 18 pulses over 200 active ticks; 12, 23, 34 ... 100 ... 200; 14 paused callbacks produce no pulses.",
+        "PASS two owners at the same tick: separate area and hit IDs, 51 each on a shared target (1000 to 898).",
+        "PASS first target ends the round during a pulse: later target receives no damage and area/effects are cleared.",
+        "PASS simulated SP_018 two-seat room: 21 cases, four pulses, four scored enemy hits."
+      ]
+    },
+    "test_spell_attributes_offline": {
+      "sha256": "eb21cbbdb490379f611a825deeda1b3cc1ee72e8db26e33fe87081d236d910d8",
+      "lines": [
+        "PASS 25 spell models, 68 eligible cards and 7 two-card pools; frozen values, ranks, forged tier, cooldown, remote seat and other spells isolated",
+        "PASS live missile snapshots 140 / 154 damage, existing projectile not rewritten, range 900 -> 990 cm hits the outside target",
+        "PASS base expedition trap: only the enlarged cast hits an enemy at 185 cm",
+        "PASS familiar lifetime 88 -> 101 ticks and four -> five real attacks",
+        "PASS real orb scheduler: ten versus eleven casts in 200 battle ticks with no generic cast-speed cards"
+      ]
+    },
+    "test_orb_miss_feedback_offline": {
+      "sha256": "452154167c8774837eb965d68ab8fb4c0f4a482d9c5b7e8cedfd50da13da8b43",
+      "lines": [
+        "PASS SP_003: normal hit=10, teammate lethal=10, missed damage/hit sounds=0; target loss+expiry at last point, pause, 12-tick cleanup, expiry split=2 and restart"
+      ]
+    },
+    "test_stationary_blades_offline": {
+      "sha256": "d6ef8a479936a4c2036118b7c7ba3ba451188fb4de5273e57421781d11bff2c8",
+      "lines": [
+        "MEASURE P1 rank=0 moving=false loss=128",
+        "MEASURE P1 rank=1 moving=false loss=160",
+        "MEASURE P2 rank=0 moving=false loss=128",
+        "MEASURE P3 rank=0 moving=false loss=128",
+        "MEASURE P4 rank=0 moving=false loss=128",
+        "PASS one seal selection, three independent teammates, no hits while paused, moving on the second lap restores 128",
+        "MEASURE P1 rank=1 moving=true loss=128",
+        "MEASURE P1 rank=2 moving=false loss=192",
+        "MEASURE P1 rank=3 moving=false loss=224",
+        "MEASURE P1 rank=4 moving=false loss=256",
+        "MEASURE P1 rank=4 moving=true loss=128",
+        "MEASURE P2 rank=0 moving=false loss=128",
+        "MEASURE P3 rank=0 moving=false loss=128",
+        "MEASURE P4 rank=0 moving=false loss=128",
+        "PASS stops restore stationary damage, levels 1/2/3/4 hit for 160/192/224/256; cap, other spell, and all three allies isolated"
+      ]
+    },
+    "test_wings_imprint_offline": {
+      "sha256": "f28f6477feb2727fe96abcb61875e9c53152159c1d7af85d813b9c7a38e698aa",
+      "lines": [
+        "PASS real seal awards, required spell, full three-choice pool, owner isolation and duplicate submission",
+        "MEASURE P1 rank=0 distinct_targets=3 loss_each=165 remaining_untouched=4",
+        "MEASURE P2 rank=1 distinct_targets=4 loss_each=165 remaining_untouched=3",
+        "MEASURE P3 rank=2 distinct_targets=5 loss_each=165 remaining_untouched=2",
+        "MEASURE P4 rank=3 distinct_targets=6 loss_each=165 remaining_untouched=1",
+        "PASS cast snapshots keep their original cap, each target takes one hit per flight, and a cap-six flight ends after two available targets"
+      ]
+    },
+    "test_cardinal_imprint_offline": {
+      "sha256": "38a81daddeeae791d617079c9ea2a40c5849e0e7aaa50a04d681a9075da63f2c",
+      "lines": [
+        "MEASURE P1 rank=0 directions=4 volleys=1 hit_each=1 loss_each=118",
+        "MEASURE P2 rank=1 directions=5 volleys=2 hit_each=2 loss_each=236",
+        "MEASURE P3 rank=3 directions=7 volleys=1 hit_each=1 loss_each=118",
+        "MEASURE P4 rank=6 directions=10 volleys=1 hit_each=1 loss_each=118",
+        "PASS seal eligibility and owner isolation, three-choice pool, idempotent award, six-rank cap, four original axes, unique extra directions and cast-time repeat snapshot"
+      ]
+    },
+    "test_falling_multi_offline": {
+      "sha256": "96a31273b56d2e47906d2d28e947ee32951eea722da83733a2dd42480de90f17",
+      "lines": [
+        "MEASURE seat=1 stars=1 tick=12 near=201.0000 middle=0.0000 far=0.0000",
+        "MEASURE seat=2 stars=2 tick=12 near=110.5500 middle=110.5500 far=0.0000",
+        "MEASURE seat=3 stars=1 tick=12 near=0.0000 middle=0.0000 far=271.3500",
+        "MEASURE seat=4 stars=2 tick=12 near=0.0000 middle=149.2425 far=149.2425",
+        "MEASURE rank=6 targets=1 stars=7 share=45.942857 total=321.600000 hits=7",
+        "MEASURE rank=6 targets=2 stars=7 share=45.942857 total=321.600000 hits=7",
+        "MEASURE rank=6 targets=7 stars=7 share=45.942857 total=321.600000 hits=7",
+        "PASS independent seats, real event rewards, replay, cap, stable targeting and cycling, ground snapshots, pause, overlapping hits and departure",
+        "PASS synchronous settlement records one hit, cancels all siblings and releases every effect",
+        "PASS both starter paths can choose their own imprint alongside Hunt and Multi-Star after cross-learning and receiving the fire reward"
+      ]
+    },
+    "test_falling_hunt_offline": {
+      "sha256": "d013e910e92e86b56ef27d86a7fc17e45a154f96d3c879737a4ebff9b1f0746a",
+      "lines": [
+        "MEASURE P1 imprint=0 target=nearest impact_tick=12 near_loss=201.00 far_loss=0.00",
+        "MEASURE P2 imprint=1 target=high_current_hp impact_tick=12 near_loss=0.00 far_loss=271.35",
+        "MEASURE P3 imprint=0 target=nearest impact_tick=12 near_loss=201.00 far_loss=0.00",
+        "MEASURE P4 imprint=1 target=high_current_hp impact_tick=12 near_loss=0.00 far_loss=271.35",
+        "PASS EV_002 and EV_001 owner awards, duplicate and capped picks, current HP and stable ID ties, range boundary, untargetable enemies, fixed impact point, replacement damage and next cast snapshot"
+      ]
+    },
+    "test_familiar_imprint_offline": {
+      "sha256": "f0874a99e06a3859d2da3501bd8bd035ff8087a7a3a538983b19abe92e34a7e3",
+      "lines": [
+        "MEASURE P1 rank=0 pets=1 first_attack_tick=20 target_loss=128",
+        "MEASURE P2 rank=1 pets=2 first_attack_tick=20 target_loss=256",
+        "MEASURE P3 rank=3 pets=4 first_attack_tick=20 target_loss=512",
+        "MEASURE P4 rank=6 pets=7 first_attack_tick=20 target_loss=896",
+        "PASS P4 overlapped 7+7 summons, each batch expired at its own age 88. P3 departure removed its 8 summons only; per-owner positions and per-cast action counts verified."
+      ]
+    },
+    "test_lamp_guard_offline": {
+      "sha256": "2485ae744ee595339c6f9f399965661cc03ba7ed7a08835fa5654ee8f0c0f982",
+      "lines": [
+        "PASS normal seal reward in four seats, only spell holders eligible, owner and duplicate validation; one guard granted",
+        "MEASURE empty_field_with_allies_and_objective seat=1 armor=0 raw=40 hp_after=60.000000 loss=40.000000",
+        "MEASURE edge_four_seats seat=1 armor=20 raw=40 hp_after=67.283722 loss=32.716278",
+        "MEASURE edge_four_seats seat=2 armor=0 raw=40 hp_after=60.000000 loss=40.000000",
+        "MEASURE edge_four_seats seat=3 armor=0 raw=40 hp_after=60.000000 loss=40.000000",
+        "MEASURE edge_four_seats seat=4 armor=0 raw=40 hp_after=60.000000 loss=40.000000",
+        "MEASURE two_enemies seat=1 armor=20 raw=40 hp_after=67.283722 loss=32.716278",
+        "MEASURE last_enemy_exits seat=1 armor=0 raw=40 hp_after=60.000000 loss=40.000000",
+        "MEASURE expanded_edge seat=1 armor=20 raw=40 hp_after=67.283722 loss=32.716278",
+        "MEASURE holder_moves_out seat=1 armor=0 raw=40 hp_after=60.000000 loss=40.000000",
+        "MEASURE with_16_armor seat=1 armor=36 raw=40 hp_after=72.143471 loss=27.856529",
+        "MEASURE dead_enemy seat=1 armor=16 raw=40 hp_after=65.941689 loss=34.058311",
+        "MEASURE living_boss seat=1 armor=36 raw=40 hp_after=72.143471 loss=27.856529",
+        "MEASURE removed_boss seat=1 armor=16 raw=40 hp_after=65.941689 loss=34.058311",
+        "MEASURE resume_empty seat=1 armor=16 raw=40 hp_after=65.941689 loss=34.058311",
+        "MEASURE revived_with_enemy seat=1 armor=36 raw=40 hp_after=72.143471 loss=27.856529",
+        "MEASURE revived_empty seat=1 armor=16 raw=40 hp_after=65.941689 loss=34.058311",
+        "MEASURE fresh_round seat=1 armor=0 raw=40 hp_after=60.000000 loss=40.000000",
+        "PASS learned field grants lamp guard to a different starter alongside both other eligible spell branches"
+      ]
+    },
+    "test_signature_solar_offline": {
+      "sha256": "02c5d39d9dec775f7841d5382e6381366f5278245d3d0311335855ac7e9a9856",
+      "lines": [
+        "MEASURE four_sun P1 CH_002 radius=296.59 outer=297.59 pulse_loss=51/0 ranged_loss=32.716278/40.000000",
+        "MEASURE four_sun P2 CH_002 radius=296.59 outer=297.59 pulse_loss=51/0 ranged_loss=40.000000/40.000000",
+        "MEASURE four_sun P3 CH_002 radius=323.35 outer=324.35 pulse_loss=51/0 ranged_loss=32.716278/40.000000",
+        "MEASURE four_sun P4 CH_002 radius=296.59 outer=297.59 pulse_loss=51/0 ranged_loss=40.000000/40.000000",
+        "MEASURE mixed_learning P1 CH_002 radius=323.35 outer=324.35 pulse_loss=51/0 ranged_loss=32.716278/40.000000",
+        "MEASURE mixed_learning P2 CH_001 radius=249.76 outer=250.76 pulse_loss=51/0 ranged_loss=32.716278/40.000000",
+        "MEASURE mixed_learning P3 CH_002 radius=296.59 outer=297.59 pulse_loss=51/0 ranged_loss=32.716278/40.000000",
+        "MEASURE mixed_learning P4 CH_001 radius=223.00 outer=224.00 pulse_loss=51/0 ranged_loss=32.716278/40.000000",
+        "MEASURE revived P1 CH_002 radius=323.35 outer=324.35 pulse_loss=51/0 ranged_loss=32.716278/40.000000",
+        "MEASURE ally_left P2 CH_001 radius=249.76 outer=250.76 pulse_loss=51/0 ranged_loss=32.716278/40.000000",
+        "MEASURE new_round P1 CH_002 radius=296.59 outer=297.59 pulse_loss=51/0 ranged_loss=40.000000/40.000000",
+        "PASS four equal and mixed roles, mutual learning, card previews, actual pulse and armor at the edge and 1 cm outside, rescue, departure and fresh round"
+      ]
+    },
+    "常规领卡与两种刻印": {
+      "sha256": "149b2472d6d65c5cf41547c96cbfea14d3ab358add5b6d4cf4f6540a73121708",
+      "lines": [
+        "START spell=SP_003 level=1 expanded=false",
+        "LEARN spell=SP_007 expanded=false team_level=3 slot=2 rank=1",
+        "LEARN spell=SP_013 expanded=false team_level=3 slot=2 rank=1",
+        "LEARN spell=SP_010 expanded=true team_level=23 slot=3 rank=3",
+        "LEARN spell=SP_014 expanded=true team_level=25 slot=3 rank=3",
+        "LEARN spell=SP_015 expanded=true team_level=26 slot=3 rank=3",
+        "LEARN spell=SP_018 expanded=true team_level=17 slot=3 rank=3",
+        "LEARN spell=SP_022 expanded=true team_level=45 slot=3 rank=3",
+        "LEARN spell=SP_025 expanded=true team_level=49 slot=3 rank=3",
+        "LEARN spell=SP_009 expanded=true team_level=25 slot=3 rank=3",
+        "CAST imprint=base blasts=1 core=178.8000 bounce=0.0000 left=0.0000 right=0.0000 front=0.0000",
+        "LEARN spell=SP_009 expanded=true team_level=25 slot=3 rank=3",
+        "CAST imprint=AU_077 blasts=2 core=178.8000 bounce=134.1000 left=0.0000 right=0.0000 front=0.0000",
+        "LEARN spell=SP_009 expanded=true team_level=25 slot=3 rank=3",
+        "CAST imprint=AU_076 blasts=3 core=178.8000 bounce=0.0000 left=89.4000 right=89.4000 front=0.0000"
+      ]
+    },
+    "基础术式临界拍": {
+      "sha256": "217fe8ace8370d177138c2821dfcfb36863effdfeccfdbd6760b7b68e835aac6",
+      "lines": [
+        "ORB nearest=11 far=10 before=(120.0,0.0) after=(208.1,81.5) dead_hits=1 far_hits=0",
+        "MARK entry=7 tick=7 reason=contact ring_hp=980 entrant_hp=980 pulses=1",
+        "MARK entry=40 tick=40 reason=contact ring_hp=980 entrant_hp=980 pulses=1",
+        "MARK entry=0 tick=40 reason=timeout ring_hp=980 entrant_hp=1000 pulses=1",
+        "VORTEX two seats, two fields: at 10/20/30 standing HP loss=20/20/20, walking HP loss=20/0/20; six pulses total",
+        "VINE seat=1 close_target=10 lethal_tick=15 next_target=11 next_tick=30 hp_after=881",
+        "VINE seat=2 close_target=12 lethal_tick=15 next_target=13 next_tick=30 hp_after=881"
+      ]
+    }
+  },
+  "deployed_base_parameters": {
+    "SP_003": "{id='SP_003',name='逐影珠',damage=10,radius=40,frequency=1.0},",
+    "SP_007": "{id='SP_007',name='伏燃印',damage=20,radius=170,frequency=.60},",
+    "SP_009": "{id='SP_009',name='抛烬弹',damage=149,radius=144,range=360,frequency=.28},",
+    "SP_010": "{id='SP_010',name='巡火偶',damage=128,radius=480,frequency=.21,lifetime_ticks=88},",
+    "SP_013": "{id='SP_013',name='蚀光涡',damage=10,radius=200,frequency=.25},",
+    "SP_014": "{id='SP_014',name='前驱刃',damage=42,radius=22,range=720,frequency=.75},",
+    "SP_015": "{id='SP_015',name='脊岩径',damage=48,radius=55,frequency=.32},",
+    "SP_018": "{id='SP_018',name='炽灯域',damage=51,radius=223,frequency=1.8},",
+    "SP_022": "{id='SP_022',name='哨藤',damage=119,radius=300,frequency=.27,lifetime_ticks=100},",
+    "SP_025": "{id='SP_025',name='追猎轮',damage=96,radius=48,range=800,frequency=.55},"
+  }
+}

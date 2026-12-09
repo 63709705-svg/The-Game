@@ -1,0 +1,14 @@
+FLOWER scheduled=25 cancel=out_of_sight hidden_until=175 retarget=P2 fire=200 hit=8 movement_orders=0
+STUDY four simultaneous owners, 300 each, 100 per study; P1 refused write, P2 refused upload, P3 lost post-upload ACK, P4 saved
+STUDY failed owners displayed purchase_failed at 300/rev0; retry and replay preserved all four wallets at 200/rev1; cold replay already_present x4
+MEASURE P1 761 cm / P2 behind rock / P3 visible at 760 cm / P4 ghost: HP 100/100/92/100
+PASS retargeted to P2 for 8 damage; moving outside the radius cancelled a pending shot; no chase or blind fire
+PASS four 10-damage hits killed one sentry, 1 shard, shared XP 6, duplicate death/collection rejected
+PASS stage 2 still spawns EN_005; stage 3 substitutes a single EN_012 within ranged capacity; reset cleared live projectile
+PASS camp buys 100 coins at rank 1, four owners, interrupted P4 save/retry, P2 replay, previous damage/pull/hunt kept; base HP 100/250/100/250
+PASS normal level-four card adds 100 only for P3/P4; HP and max HP 100/250/200/350
+PASS two genuine 60-tick rescues restore 125/250 and 175/350 HP; quota 2 -> 0
+PASS cold camp reload and next departure 100/250/100/250, P2/P4 wallets 100/0, each health purchase charged once
+PASS camp pull rank 0 -> 1, each purchase 100 coins; old v1/v2 heads and damage ranks preserved, P2 replay and P4 failed upload/retry pay only once
+PASS four separate 270 cm drops -> 0/1/0/1; radii 240/288/240/288 cm; research + common 8%: preview 20 -> 28%, 307.20 in, 307.21 out
+PASS fresh camp load restores wallet 140/100/0/0, damage and unlocks; next round retains the bought 20% without the prior common card

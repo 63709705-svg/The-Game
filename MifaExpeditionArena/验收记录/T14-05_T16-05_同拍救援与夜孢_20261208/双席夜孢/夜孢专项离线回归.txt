@@ -1,0 +1,8 @@
+test_nightspores_offline
+PASS 4 seats / 16 spore markers on MP_001; radius 80.00 vs 80.01, shared progress 0->1->5->16, one success at tick 7800
+PASS reserve sites / reduced goal 16->2; ghost and departed seat collect 0; closest living hero wins; timeout once, no reward
+PASS zero reachable sites never grants success; end/exit/boss/restart release all effects; next two-seat round starts 0/8
+test_spore_level_overlap_offline
+PASS four seats tick 6016: P1 spore 16/16, P2 flying orb 4 XP (20 to 24, level 2 with 2 left); level then nightspores, 8 unique rewards and 8 builds applied, no intermediate battle tick; early/duplicate requests paid zero
+test_field_event_rewards_offline
+PASS ordinary expedition windows, four local progress and compass labels, seal and spore rewards 4+4; each seat earned Familiar ranks 1 then 2, stale and duplicate messages paid zero

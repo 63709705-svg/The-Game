@@ -1,0 +1,4570 @@
+{
+  "run": "272349f7140e4606a102bc6060d805ea",
+  "frequency_hz": 10000000,
+  "chains": {
+    "1": "0x198d12295c0",
+    "2": "0x256eb23f8b0",
+    "3": "0x2ef990f4260",
+    "4": "0x2046c0585e0"
+  },
+  "trace": {
+    "run": "272349f7140e4606a102bc6060d805ea",
+    "pids": [
+      228632,
+      229108,
+      228872,
+      234344
+    ],
+    "event_ids": [
+      42,
+      43,
+      55,
+      56
+    ],
+    "providers": {
+      "ca11c036-0102-4a2d-a6ad-f03cfed5d3c9": [
+        2,
+        [
+          42,
+          43,
+          55,
+          56
+        ]
+      ]
+    },
+    "rundown_status": null,
+    "started_qpc_s": 69385.2966231,
+    "stopped_qpc_s": 69423.2161248,
+    "buffers_written": 34,
+    "events_lost": 0,
+    "log_buffers_lost": 0
+  },
+  "vm_complete": true,
+  "completed_menus": {
+    "1": 1,
+    "2": 1,
+    "3": 1,
+    "4": 1
+  },
+  "unclosed_sample_windows": [],
+  "coverage": {
+    "all_overlapping": {
+      "total": 1,
+      "confirmed_pulse_trigger": 1,
+      "misses": [],
+      "no_request_nearby": [],
+      "no_pulse_request_during": []
+    },
+    "full_in_game_menu": {
+      "total": 1,
+      "confirmed_pulse_trigger": 1,
+      "misses": [],
+      "no_request_nearby": [],
+      "no_pulse_request_during": []
+    },
+    "full_in_own_visible": {
+      "total": 1,
+      "confirmed_pulse_trigger": 1,
+      "misses": [],
+      "no_request_nearby": [],
+      "no_pulse_request_during": []
+    },
+    "full_in_common_visible": {
+      "total": 0,
+      "confirmed_pulse_trigger": 0,
+      "misses": [],
+      "no_request_nearby": [],
+      "no_pulse_request_during": []
+    }
+  },
+  "trigger_quality": {
+    "requests": 2,
+    "double_snapshot_in_confirmed_frame": 2,
+    "unmatched": []
+  },
+  "unique_frames": {
+    "1/69413.3769489/69414.4537794": {
+      "start": 69413.3769489,
+      "end": 69414.4537794,
+      "ms": 1076.8305,
+      "tid_start": 227928,
+      "tid_end": 227928,
+      "previous_call_ms": 0.2294,
+      "peers": {
+        "2": 64,
+        "3": 64,
+        "4": 64
+      },
+      "frame_fully_before_touch": true,
+      "va": {
+        "events": 504,
+        "by_operation_and_flags": {
+          "98/0x2000": [
+            9,
+            102629376
+          ],
+          "98/0x1000": [
+            468,
+            106422272
+          ],
+          "98/0x3000": [
+            13,
+            28499968
+          ],
+          "99/0x4000": [
+            13,
+            229376
+          ],
+          "99/0x8000": [
+            1,
+            1679360
+          ]
+        },
+        "by_tid": {
+          "232516": {
+            "98/0x2000": [
+              9,
+              102629376
+            ],
+            "98/0x1000": [
+              440,
+              104755200
+            ],
+            "98/0x3000": [
+              7,
+              15904768
+            ],
+            "99/0x4000": [
+              13,
+              229376
+            ],
+            "99/0x8000": [
+              1,
+              1679360
+            ]
+          },
+          "235072": {
+            "98/0x1000": [
+              2,
+              32768
+            ],
+            "98/0x3000": [
+              2,
+              4198400
+            ]
+          },
+          "235096": {
+            "98/0x1000": [
+              1,
+              12288
+            ],
+            "98/0x3000": [
+              2,
+              4198400
+            ]
+          },
+          "234664": {
+            "98/0x1000": [
+              3,
+              65536
+            ],
+            "98/0x3000": [
+              2,
+              4198400
+            ]
+          },
+          "235304": {
+            "98/0x1000": [
+              4,
+              585728
+            ]
+          },
+          "230056": {
+            "98/0x1000": [
+              12,
+              503808
+            ]
+          },
+          "230376": {
+            "98/0x1000": [
+              1,
+              20480
+            ]
+          },
+          "232948": {
+            "98/0x1000": [
+              1,
+              20480
+            ]
+          },
+          "227928": {
+            "98/0x1000": [
+              4,
+              425984
+            ]
+          }
+        },
+        "interval_s": [
+          69413.3769489,
+          69414.4537794
+        ],
+        "unit": "event count and requested bytes; op98 allocation, op99 free"
+      },
+      "process_memory_inside": {
+        "samples": 27,
+        "first_qpc": 69413.4201909,
+        "last_qpc": 69414.4359248,
+        "first_private_B": 1489432576,
+        "last_private_B": 1618939904,
+        "first_working_set_B": 1184202752,
+        "last_working_set_B": 1296089088,
+        "private_delta_B": 129507328,
+        "working_set_delta_B": 111886336,
+        "page_faults_delta": 29191
+      },
+      "seat": "1",
+      "related_windows": [
+        {
+          "round": 1,
+          "tick": 330,
+          "batch": "r1.level2",
+          "same_level": 2,
+          "full_in_game_menu": true,
+          "full_in_own_visible": true,
+          "full_in_common_visible": false,
+          "pulse_trigger_opportunity": {
+            "available_ms": 918.987,
+            "local_silence_max_ms": 1068.987
+          },
+          "pulse_counts": {
+            "1": 3,
+            "2": 21,
+            "3": 22,
+            "4": 21
+          }
+        }
+      ],
+      "confirmed_samples": [
+        {
+          "trigger": "pulse_gap",
+          "requested": 69413.5295069,
+          "start": 69413.5303895,
+          "end": 69413.5393927
+        },
+        {
+          "trigger": "pulse_gap",
+          "requested": 69413.7836253,
+          "start": 69413.7837542,
+          "end": 69413.7878883
+        }
+      ],
+      "context_intervals_inside": [
+        {
+          "requested": 69413.5295069,
+          "trigger": "pulse_gap",
+          "parts": [
+            "first",
+            "second"
+          ]
+        },
+        {
+          "requested": 69413.7836253,
+          "trigger": "pulse_gap",
+          "parts": [
+            "first",
+            "second"
+          ]
+        }
+      ],
+      "scheduled_in_or_adjacent": [
+        {
+          "trigger": "pulse_gap",
+          "requested": 69413.5295069
+        },
+        {
+          "trigger": "pulse_gap",
+          "requested": 69413.7836253
+        }
+      ],
+      "cpu_samples_inside": {
+        "q": [
+          69413.442126,
+          69413.6931159,
+          69413.9447508,
+          69414.1953949,
+          69414.4458047
+        ],
+        "hot": [
+          {
+            "tid": 232516,
+            "cpu_ms": 765.625
+          },
+          {
+            "tid": 233560,
+            "cpu_ms": 15.625
+          },
+          {
+            "tid": 231952,
+            "cpu_ms": 15.625
+          },
+          {
+            "tid": 228416,
+            "cpu_ms": 15.625
+          },
+          {
+            "tid": 220552,
+            "cpu_ms": 15.625
+          }
+        ],
+        "hard_faults_between_inner_samples": 826,
+        "process_cpu_between_inner_samples_ms": 828.125
+      }
+    }
+  },
+  "windows": [
+    {
+      "seat": "1",
+      "round": 1,
+      "tick": 330,
+      "level": 2,
+      "batch": "r1.level2",
+      "start": 69413.3707413,
+      "visible": 69413.3726365,
+      "touch": 69414.6003546,
+      "end": 69414.8173493,
+      "cards": "UG_006:0,UG_007:0,UG_008:0",
+      "selected": "UG_006",
+      "participants": "1,2,3,4",
+      "pulse_count": 26,
+      "whole_menu_max_overlapping_ms": 1076.8305,
+      "long_frame_ids": [
+        "1/69413.3769489/69414.4537794"
+      ],
+      "samples": [
+        {
+          "trigger": "pulse_gap",
+          "requested": 69413.5295069,
+          "quiet_ms": 156.87039999465924,
+          "physical_frames_at_request": [
+            {
+              "start": 69413.3769489,
+              "end": 69414.4537794,
+              "ms": 1076.8305,
+              "tid_start": 227928,
+              "tid_end": 227928,
+              "previous_call_ms": 0.2294,
+              "peers": {
+                "2": 64,
+                "3": 64,
+                "4": 64
+              }
+            }
+          ],
+          "verified_peak_ids": [
+            "1/69413.3769489/69414.4537794"
+          ],
+          "capture": {
+            "start": 69413.5303895,
+            "end": 69413.5393927,
+            "first_capture_end": 69413.5367861,
+            "second_capture_begin": 69413.5379348,
+            "released": 69413.6352725,
+            "acquisition_ms": [
+              6.396600001608022,
+              1.457899998058565
+            ],
+            "threads": [
+              {
+                "tid": 231952,
+                "role": "initial_thread",
+                "stack": [
+                  {
+                    "module": "ntdll.dll",
+                    "rva": "0xa7864",
+                    "nearest_symbol": "NtWaitForAlertByThreadId",
+                    "symbol_offset": 20
+                  },
+                  {
+                    "module": "ntdll.dll",
+                    "rva": "0x1d89d",
+                    "nearest_symbol": "TpSimpleTryPost",
+                    "symbol_offset": 3101
+                  },
+                  {
+                    "module": "ntdll.dll",
+                    "rva": "0x5b33e",
+                    "nearest_symbol": "RtlWaitOnAddress",
+                    "symbol_offset": 206
+                  },
+                  {
+                    "module": "ntdll.dll",
+                    "rva": "0x5b283",
+                    "nearest_symbol": "RtlWaitOnAddress",
+                    "symbol_offset": 19
+                  },
+                  {
+                    "module": "KERNELBASE.dll",
+                    "rva": "0x6da9f",
+                    "nearest_symbol": "WaitOnAddress",
+                    "symbol_offset": 47
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0xeca317",
+                    "nearest_symbol": "?luaopen_cjson@@YAHPEAUlua_State@@@Z",
+                    "symbol_offset": 9255175
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x175fed3",
+                    "nearest_symbol": "?SetFileLocationResolver@StreamMgr@AK@@YAXPEAVIAkFileLocationResolver@12@@Z",
+                    "symbol_offset": 7161683
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x85f220",
+                    "nearest_symbol": "?luaopen_cjson@@YAHPEAUlua_State@@@Z",
+                    "symbol_offset": 2525200
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x340067",
+                    "nearest_symbol": "?SetCount@WriteBytesCount@AK@@UEAAXJ@Z",
+                    "symbol_offset": 124439
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x33b13f",
+                    "nearest_symbol": "?SetCount@WriteBytesCount@AK@@UEAAXJ@Z",
+                    "symbol_offset": 104175
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x2457c9",
+                    "nearest_symbol": "?GetTimeStamp@Monitor@AK@@YAJXZ",
+                    "symbol_offset": 300361
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x33b822",
+                    "nearest_symbol": "?SetCount@WriteBytesCount@AK@@UEAAXJ@Z",
+                    "symbol_offset": 105938
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x20d69c",
+                    "nearest_symbol": "?GetTimeStamp@Monitor@AK@@YAJXZ",
+                    "symbol_offset": 70684
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x337dbec",
+                    "nearest_symbol": "msgpack_object_print_buffer",
+                    "symbol_offset": 13031468
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x175ff97",
+                    "nearest_symbol": "?SetFileLocationResolver@StreamMgr@AK@@YAXPEAVIAkFileLocationResolver@12@@Z",
+                    "symbol_offset": 7161879
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x8bc4bd",
+                    "nearest_symbol": "?luaopen_cjson@@YAHPEAUlua_State@@@Z",
+                    "symbol_offset": 2906797
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x17c0816",
+                    "nearest_symbol": "?SetFileLocationResolver@StreamMgr@AK@@YAXPEAVIAkFileLocationResolver@12@@Z",
+                    "symbol_offset": 7557270
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x855909",
+                    "nearest_symbol": "?luaopen_cjson@@YAHPEAUlua_State@@@Z",
+                    "symbol_offset": 2486009
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x1745807",
+                    "nearest_symbol": "?SetFileLocationResolver@StreamMgr@AK@@YAXPEAVIAkFileLocationResolver@12@@Z",
+                    "symbol_offset": 7053447
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0xee6be6",
+                    "nearest_symbol": "?luaopen_cjson@@YAHPEAUlua_State@@@Z",
+                    "symbol_offset": 9372118
+                  },
+                  {
+                    "module": "KERNEL32.DLL",
+                    "rva": "0x153e0",
+                    "nearest_symbol": "BaseThreadInitThunk",
+                    "symbol_offset": 16
+                  },
+                  {
+                    "module": "ntdll.dll",
+                    "rva": "0x485b",
+                    "nearest_symbol": "RtlUserThreadStart",
+                    "symbol_offset": 43
+                  }
+                ],
+                "status": "verified_two_contexts_and_bytes",
+                "cpu_between_contexts_ms": 0.0,
+                "first_leaf": {
+                  "module": "ntdll.dll",
+                  "rva": "0xa7864",
+                  "nearest_symbol": "NtWaitForAlertByThreadId",
+                  "symbol_offset": 20
+                },
+                "second_leaf": {
+                  "module": "ntdll.dll",
+                  "rva": "0xa7864",
+                  "nearest_symbol": "NtWaitForAlertByThreadId",
+                  "symbol_offset": 20
+                },
+                "texture_clear": null
+              },
+              {
+                "tid": 232948,
+                "role": "game_dispatch_entry",
+                "stack": [
+                  {
+                    "module": "ntdll.dll",
+                    "rva": "0xa3e14",
+                    "nearest_symbol": "ZwRemoveIoCompletion",
+                    "symbol_offset": 20
+                  },
+                  {
+                    "module": "KERNELBASE.dll",
+                    "rva": "0x5e8f3",
+                    "nearest_symbol": "GetQueuedCompletionStatus",
+                    "symbol_offset": 83
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x20d60b",
+                    "nearest_symbol": "?GetTimeStamp@Monitor@AK@@YAJXZ",
+                    "symbol_offset": 70539
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x337dbec",
+                    "nearest_symbol": "msgpack_object_print_buffer",
+                    "symbol_offset": 13031468
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x175ff97",
+                    "nearest_symbol": "?SetFileLocationResolver@StreamMgr@AK@@YAXPEAVIAkFileLocationResolver@12@@Z",
+                    "symbol_offset": 7161879
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x8bc0c3",
+                    "nearest_symbol": "?luaopen_cjson@@YAHPEAUlua_State@@@Z",
+                    "symbol_offset": 2905779
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x85d10e",
+                    "nearest_symbol": "?luaopen_cjson@@YAHPEAUlua_State@@@Z",
+                    "symbol_offset": 2516734
+                  },
+                  {
+                    "module": "KERNEL32.DLL",
+                    "rva": "0x153e0",
+                    "nearest_symbol": "BaseThreadInitThunk",
+                    "symbol_offset": 16
+                  },
+                  {
+                    "module": "ntdll.dll",
+                    "rva": "0x485b",
+                    "nearest_symbol": "RtlUserThreadStart",
+                    "symbol_offset": 43
+                  }
+                ],
+                "status": "verified_two_contexts_and_bytes",
+                "cpu_between_contexts_ms": 0.0,
+                "first_leaf": {
+                  "module": "ntdll.dll",
+                  "rva": "0xa3e14",
+                  "nearest_symbol": "ZwRemoveIoCompletion",
+                  "symbol_offset": 20
+                },
+                "second_leaf": {
+                  "module": "ntdll.dll",
+                  "rva": "0xa3e14",
+                  "nearest_symbol": "ZwRemoveIoCompletion",
+                  "symbol_offset": 20
+                },
+                "texture_clear": null
+              },
+              {
+                "tid": 231480,
+                "role": "game_dispatch_entry",
+                "stack": [
+                  {
+                    "module": "ntdll.dll",
+                    "rva": "0xa3e14",
+                    "nearest_symbol": "ZwRemoveIoCompletion",
+                    "symbol_offset": 20
+                  },
+                  {
+                    "module": "KERNELBASE.dll",
+                    "rva": "0x5e8f3",
+                    "nearest_symbol": "GetQueuedCompletionStatus",
+                    "symbol_offset": 83
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x20d60b",
+                    "nearest_symbol": "?GetTimeStamp@Monitor@AK@@YAJXZ",
+                    "symbol_offset": 70539
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x337dbec",
+                    "nearest_symbol": "msgpack_object_print_buffer",
+                    "symbol_offset": 13031468
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x175ff97",
+                    "nearest_symbol": "?SetFileLocationResolver@StreamMgr@AK@@YAXPEAVIAkFileLocationResolver@12@@Z",
+                    "symbol_offset": 7161879
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x8bc0c3",
+                    "nearest_symbol": "?luaopen_cjson@@YAHPEAUlua_State@@@Z",
+                    "symbol_offset": 2905779
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x85d10e",
+                    "nearest_symbol": "?luaopen_cjson@@YAHPEAUlua_State@@@Z",
+                    "symbol_offset": 2516734
+                  },
+                  {
+                    "module": "KERNEL32.DLL",
+                    "rva": "0x153e0",
+                    "nearest_symbol": "BaseThreadInitThunk",
+                    "symbol_offset": 16
+                  },
+                  {
+                    "module": "ntdll.dll",
+                    "rva": "0x485b",
+                    "nearest_symbol": "RtlUserThreadStart",
+                    "symbol_offset": 43
+                  }
+                ],
+                "status": "verified_two_contexts_and_bytes",
+                "cpu_between_contexts_ms": 0.0,
+                "first_leaf": {
+                  "module": "ntdll.dll",
+                  "rva": "0xa3e14",
+                  "nearest_symbol": "ZwRemoveIoCompletion",
+                  "symbol_offset": 20
+                },
+                "second_leaf": {
+                  "module": "ntdll.dll",
+                  "rva": "0xa3e14",
+                  "nearest_symbol": "ZwRemoveIoCompletion",
+                  "symbol_offset": 20
+                },
+                "texture_clear": null
+              },
+              {
+                "tid": 230376,
+                "role": "game_dispatch_entry",
+                "stack": [
+                  {
+                    "module": "ntdll.dll",
+                    "rva": "0xa3e14",
+                    "nearest_symbol": "ZwRemoveIoCompletion",
+                    "symbol_offset": 20
+                  },
+                  {
+                    "module": "KERNELBASE.dll",
+                    "rva": "0x5e8f3",
+                    "nearest_symbol": "GetQueuedCompletionStatus",
+                    "symbol_offset": 83
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x20d60b",
+                    "nearest_symbol": "?GetTimeStamp@Monitor@AK@@YAJXZ",
+                    "symbol_offset": 70539
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x337dbec",
+                    "nearest_symbol": "msgpack_object_print_buffer",
+                    "symbol_offset": 13031468
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x175ff97",
+                    "nearest_symbol": "?SetFileLocationResolver@StreamMgr@AK@@YAXPEAVIAkFileLocationResolver@12@@Z",
+                    "symbol_offset": 7161879
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x8bc0c3",
+                    "nearest_symbol": "?luaopen_cjson@@YAHPEAUlua_State@@@Z",
+                    "symbol_offset": 2905779
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x85d10e",
+                    "nearest_symbol": "?luaopen_cjson@@YAHPEAUlua_State@@@Z",
+                    "symbol_offset": 2516734
+                  },
+                  {
+                    "module": "KERNEL32.DLL",
+                    "rva": "0x153e0",
+                    "nearest_symbol": "BaseThreadInitThunk",
+                    "symbol_offset": 16
+                  },
+                  {
+                    "module": "ntdll.dll",
+                    "rva": "0x485b",
+                    "nearest_symbol": "RtlUserThreadStart",
+                    "symbol_offset": 43
+                  }
+                ],
+                "status": "verified_two_contexts_and_bytes",
+                "cpu_between_contexts_ms": 0.0,
+                "first_leaf": {
+                  "module": "ntdll.dll",
+                  "rva": "0xa3e14",
+                  "nearest_symbol": "ZwRemoveIoCompletion",
+                  "symbol_offset": 20
+                },
+                "second_leaf": {
+                  "module": "ntdll.dll",
+                  "rva": "0xa3e14",
+                  "nearest_symbol": "ZwRemoveIoCompletion",
+                  "symbol_offset": 20
+                },
+                "texture_clear": null
+              },
+              {
+                "tid": 229636,
+                "role": "game_dispatch_entry",
+                "stack": [
+                  {
+                    "module": "ntdll.dll",
+                    "rva": "0xa3e14",
+                    "nearest_symbol": "ZwRemoveIoCompletion",
+                    "symbol_offset": 20
+                  },
+                  {
+                    "module": "KERNELBASE.dll",
+                    "rva": "0x5e8f3",
+                    "nearest_symbol": "GetQueuedCompletionStatus",
+                    "symbol_offset": 83
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x20d60b",
+                    "nearest_symbol": "?GetTimeStamp@Monitor@AK@@YAJXZ",
+                    "symbol_offset": 70539
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x337dbec",
+                    "nearest_symbol": "msgpack_object_print_buffer",
+                    "symbol_offset": 13031468
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x175ff97",
+                    "nearest_symbol": "?SetFileLocationResolver@StreamMgr@AK@@YAXPEAVIAkFileLocationResolver@12@@Z",
+                    "symbol_offset": 7161879
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x8bc0c3",
+                    "nearest_symbol": "?luaopen_cjson@@YAHPEAUlua_State@@@Z",
+                    "symbol_offset": 2905779
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x85d10e",
+                    "nearest_symbol": "?luaopen_cjson@@YAHPEAUlua_State@@@Z",
+                    "symbol_offset": 2516734
+                  },
+                  {
+                    "module": "KERNEL32.DLL",
+                    "rva": "0x153e0",
+                    "nearest_symbol": "BaseThreadInitThunk",
+                    "symbol_offset": 16
+                  },
+                  {
+                    "module": "ntdll.dll",
+                    "rva": "0x485b",
+                    "nearest_symbol": "RtlUserThreadStart",
+                    "symbol_offset": 43
+                  }
+                ],
+                "status": "verified_two_contexts_and_bytes",
+                "cpu_between_contexts_ms": 0.0,
+                "first_leaf": {
+                  "module": "ntdll.dll",
+                  "rva": "0xa3e14",
+                  "nearest_symbol": "ZwRemoveIoCompletion",
+                  "symbol_offset": 20
+                },
+                "second_leaf": {
+                  "module": "ntdll.dll",
+                  "rva": "0xa3e14",
+                  "nearest_symbol": "ZwRemoveIoCompletion",
+                  "symbol_offset": 20
+                },
+                "texture_clear": null
+              },
+              {
+                "tid": 232852,
+                "role": "game_dispatch_entry",
+                "stack": [
+                  {
+                    "module": "ntdll.dll",
+                    "rva": "0xa3e14",
+                    "nearest_symbol": "ZwRemoveIoCompletion",
+                    "symbol_offset": 20
+                  },
+                  {
+                    "module": "KERNELBASE.dll",
+                    "rva": "0x5e8f3",
+                    "nearest_symbol": "GetQueuedCompletionStatus",
+                    "symbol_offset": 83
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x20d60b",
+                    "nearest_symbol": "?GetTimeStamp@Monitor@AK@@YAJXZ",
+                    "symbol_offset": 70539
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x337dbec",
+                    "nearest_symbol": "msgpack_object_print_buffer",
+                    "symbol_offset": 13031468
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x175ff97",
+                    "nearest_symbol": "?SetFileLocationResolver@StreamMgr@AK@@YAXPEAVIAkFileLocationResolver@12@@Z",
+                    "symbol_offset": 7161879
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x8bc0c3",
+                    "nearest_symbol": "?luaopen_cjson@@YAHPEAUlua_State@@@Z",
+                    "symbol_offset": 2905779
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x85d10e",
+                    "nearest_symbol": "?luaopen_cjson@@YAHPEAUlua_State@@@Z",
+                    "symbol_offset": 2516734
+                  },
+                  {
+                    "module": "KERNEL32.DLL",
+                    "rva": "0x153e0",
+                    "nearest_symbol": "BaseThreadInitThunk",
+                    "symbol_offset": 16
+                  },
+                  {
+                    "module": "ntdll.dll",
+                    "rva": "0x485b",
+                    "nearest_symbol": "RtlUserThreadStart",
+                    "symbol_offset": 43
+                  }
+                ],
+                "status": "verified_two_contexts_and_bytes",
+                "cpu_between_contexts_ms": 0.0,
+                "first_leaf": {
+                  "module": "ntdll.dll",
+                  "rva": "0xa3e14",
+                  "nearest_symbol": "ZwRemoveIoCompletion",
+                  "symbol_offset": 20
+                },
+                "second_leaf": {
+                  "module": "ntdll.dll",
+                  "rva": "0xa3e14",
+                  "nearest_symbol": "ZwRemoveIoCompletion",
+                  "symbol_offset": 20
+                },
+                "texture_clear": null
+              },
+              {
+                "tid": 228316,
+                "role": "game_dispatch_entry",
+                "stack": [
+                  {
+                    "module": "ntdll.dll",
+                    "rva": "0xa3e14",
+                    "nearest_symbol": "ZwRemoveIoCompletion",
+                    "symbol_offset": 20
+                  },
+                  {
+                    "module": "KERNELBASE.dll",
+                    "rva": "0x5e8f3",
+                    "nearest_symbol": "GetQueuedCompletionStatus",
+                    "symbol_offset": 83
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x20d60b",
+                    "nearest_symbol": "?GetTimeStamp@Monitor@AK@@YAJXZ",
+                    "symbol_offset": 70539
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x337dbec",
+                    "nearest_symbol": "msgpack_object_print_buffer",
+                    "symbol_offset": 13031468
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x175ff97",
+                    "nearest_symbol": "?SetFileLocationResolver@StreamMgr@AK@@YAXPEAVIAkFileLocationResolver@12@@Z",
+                    "symbol_offset": 7161879
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x8bc0c3",
+                    "nearest_symbol": "?luaopen_cjson@@YAHPEAUlua_State@@@Z",
+                    "symbol_offset": 2905779
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x85d10e",
+                    "nearest_symbol": "?luaopen_cjson@@YAHPEAUlua_State@@@Z",
+                    "symbol_offset": 2516734
+                  },
+                  {
+                    "module": "KERNEL32.DLL",
+                    "rva": "0x153e0",
+                    "nearest_symbol": "BaseThreadInitThunk",
+                    "symbol_offset": 16
+                  },
+                  {
+                    "module": "ntdll.dll",
+                    "rva": "0x485b",
+                    "nearest_symbol": "RtlUserThreadStart",
+                    "symbol_offset": 43
+                  }
+                ],
+                "status": "verified_two_contexts_and_bytes",
+                "cpu_between_contexts_ms": 0.0,
+                "first_leaf": {
+                  "module": "ntdll.dll",
+                  "rva": "0xa3e14",
+                  "nearest_symbol": "ZwRemoveIoCompletion",
+                  "symbol_offset": 20
+                },
+                "second_leaf": {
+                  "module": "ntdll.dll",
+                  "rva": "0xa3e14",
+                  "nearest_symbol": "ZwRemoveIoCompletion",
+                  "symbol_offset": 20
+                },
+                "texture_clear": null
+              },
+              {
+                "tid": 226272,
+                "role": "game_dispatch_entry",
+                "stack": [
+                  {
+                    "module": "ntdll.dll",
+                    "rva": "0xa3e14",
+                    "nearest_symbol": "ZwRemoveIoCompletion",
+                    "symbol_offset": 20
+                  },
+                  {
+                    "module": "KERNELBASE.dll",
+                    "rva": "0x5e8f3",
+                    "nearest_symbol": "GetQueuedCompletionStatus",
+                    "symbol_offset": 83
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x20d60b",
+                    "nearest_symbol": "?GetTimeStamp@Monitor@AK@@YAJXZ",
+                    "symbol_offset": 70539
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x337dbec",
+                    "nearest_symbol": "msgpack_object_print_buffer",
+                    "symbol_offset": 13031468
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x175ff97",
+                    "nearest_symbol": "?SetFileLocationResolver@StreamMgr@AK@@YAXPEAVIAkFileLocationResolver@12@@Z",
+                    "symbol_offset": 7161879
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x8bc0c3",
+                    "nearest_symbol": "?luaopen_cjson@@YAHPEAUlua_State@@@Z",
+                    "symbol_offset": 2905779
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x85d10e",
+                    "nearest_symbol": "?luaopen_cjson@@YAHPEAUlua_State@@@Z",
+                    "symbol_offset": 2516734
+                  },
+                  {
+                    "module": "KERNEL32.DLL",
+                    "rva": "0x153e0",
+                    "nearest_symbol": "BaseThreadInitThunk",
+                    "symbol_offset": 16
+                  },
+                  {
+                    "module": "ntdll.dll",
+                    "rva": "0x485b",
+                    "nearest_symbol": "RtlUserThreadStart",
+                    "symbol_offset": 43
+                  }
+                ],
+                "status": "verified_two_contexts_and_bytes",
+                "cpu_between_contexts_ms": 0.0,
+                "first_leaf": {
+                  "module": "ntdll.dll",
+                  "rva": "0xa3e14",
+                  "nearest_symbol": "ZwRemoveIoCompletion",
+                  "symbol_offset": 20
+                },
+                "second_leaf": {
+                  "module": "ntdll.dll",
+                  "rva": "0xa3e14",
+                  "nearest_symbol": "ZwRemoveIoCompletion",
+                  "symbol_offset": 20
+                },
+                "texture_clear": null
+              },
+              {
+                "tid": 229516,
+                "role": "game_dispatch_entry",
+                "stack": [
+                  {
+                    "module": "ntdll.dll",
+                    "rva": "0xa3e14",
+                    "nearest_symbol": "ZwRemoveIoCompletion",
+                    "symbol_offset": 20
+                  },
+                  {
+                    "module": "KERNELBASE.dll",
+                    "rva": "0x5e8f3",
+                    "nearest_symbol": "GetQueuedCompletionStatus",
+                    "symbol_offset": 83
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x20d60b",
+                    "nearest_symbol": "?GetTimeStamp@Monitor@AK@@YAJXZ",
+                    "symbol_offset": 70539
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x337dbec",
+                    "nearest_symbol": "msgpack_object_print_buffer",
+                    "symbol_offset": 13031468
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x175ff97",
+                    "nearest_symbol": "?SetFileLocationResolver@StreamMgr@AK@@YAXPEAVIAkFileLocationResolver@12@@Z",
+                    "symbol_offset": 7161879
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x8bc0c3",
+                    "nearest_symbol": "?luaopen_cjson@@YAHPEAUlua_State@@@Z",
+                    "symbol_offset": 2905779
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x85d10e",
+                    "nearest_symbol": "?luaopen_cjson@@YAHPEAUlua_State@@@Z",
+                    "symbol_offset": 2516734
+                  },
+                  {
+                    "module": "KERNEL32.DLL",
+                    "rva": "0x153e0",
+                    "nearest_symbol": "BaseThreadInitThunk",
+                    "symbol_offset": 16
+                  },
+                  {
+                    "module": "ntdll.dll",
+                    "rva": "0x485b",
+                    "nearest_symbol": "RtlUserThreadStart",
+                    "symbol_offset": 43
+                  }
+                ],
+                "status": "verified_two_contexts_and_bytes",
+                "cpu_between_contexts_ms": 0.0,
+                "first_leaf": {
+                  "module": "ntdll.dll",
+                  "rva": "0xa3e14",
+                  "nearest_symbol": "ZwRemoveIoCompletion",
+                  "symbol_offset": 20
+                },
+                "second_leaf": {
+                  "module": "ntdll.dll",
+                  "rva": "0xa3e14",
+                  "nearest_symbol": "ZwRemoveIoCompletion",
+                  "symbol_offset": 20
+                },
+                "texture_clear": null
+              },
+              {
+                "tid": 229976,
+                "role": "game_dispatch_entry",
+                "stack": [
+                  {
+                    "module": "ntdll.dll",
+                    "rva": "0xa3e14",
+                    "nearest_symbol": "ZwRemoveIoCompletion",
+                    "symbol_offset": 20
+                  },
+                  {
+                    "module": "KERNELBASE.dll",
+                    "rva": "0x5e8f3",
+                    "nearest_symbol": "GetQueuedCompletionStatus",
+                    "symbol_offset": 83
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x20d60b",
+                    "nearest_symbol": "?GetTimeStamp@Monitor@AK@@YAJXZ",
+                    "symbol_offset": 70539
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x337dbec",
+                    "nearest_symbol": "msgpack_object_print_buffer",
+                    "symbol_offset": 13031468
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x175ff97",
+                    "nearest_symbol": "?SetFileLocationResolver@StreamMgr@AK@@YAXPEAVIAkFileLocationResolver@12@@Z",
+                    "symbol_offset": 7161879
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x8bc0c3",
+                    "nearest_symbol": "?luaopen_cjson@@YAHPEAUlua_State@@@Z",
+                    "symbol_offset": 2905779
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x85d10e",
+                    "nearest_symbol": "?luaopen_cjson@@YAHPEAUlua_State@@@Z",
+                    "symbol_offset": 2516734
+                  },
+                  {
+                    "module": "KERNEL32.DLL",
+                    "rva": "0x153e0",
+                    "nearest_symbol": "BaseThreadInitThunk",
+                    "symbol_offset": 16
+                  },
+                  {
+                    "module": "ntdll.dll",
+                    "rva": "0x485b",
+                    "nearest_symbol": "RtlUserThreadStart",
+                    "symbol_offset": 43
+                  }
+                ],
+                "status": "verified_two_contexts_and_bytes",
+                "cpu_between_contexts_ms": 0.0,
+                "first_leaf": {
+                  "module": "ntdll.dll",
+                  "rva": "0xa3e14",
+                  "nearest_symbol": "ZwRemoveIoCompletion",
+                  "symbol_offset": 20
+                },
+                "second_leaf": {
+                  "module": "ntdll.dll",
+                  "rva": "0xa3e14",
+                  "nearest_symbol": "ZwRemoveIoCompletion",
+                  "symbol_offset": 20
+                },
+                "texture_clear": null
+              },
+              {
+                "tid": 229608,
+                "role": "game_dispatch_entry",
+                "stack": [
+                  {
+                    "module": "ntdll.dll",
+                    "rva": "0xa3e14",
+                    "nearest_symbol": "ZwRemoveIoCompletion",
+                    "symbol_offset": 20
+                  },
+                  {
+                    "module": "KERNELBASE.dll",
+                    "rva": "0x5e8f3",
+                    "nearest_symbol": "GetQueuedCompletionStatus",
+                    "symbol_offset": 83
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x20d60b",
+                    "nearest_symbol": "?GetTimeStamp@Monitor@AK@@YAJXZ",
+                    "symbol_offset": 70539
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x337dbec",
+                    "nearest_symbol": "msgpack_object_print_buffer",
+                    "symbol_offset": 13031468
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x175ff97",
+                    "nearest_symbol": "?SetFileLocationResolver@StreamMgr@AK@@YAXPEAVIAkFileLocationResolver@12@@Z",
+                    "symbol_offset": 7161879
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x8bc0c3",
+                    "nearest_symbol": "?luaopen_cjson@@YAHPEAUlua_State@@@Z",
+                    "symbol_offset": 2905779
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x85d10e",
+                    "nearest_symbol": "?luaopen_cjson@@YAHPEAUlua_State@@@Z",
+                    "symbol_offset": 2516734
+                  },
+                  {
+                    "module": "KERNEL32.DLL",
+                    "rva": "0x153e0",
+                    "nearest_symbol": "BaseThreadInitThunk",
+                    "symbol_offset": 16
+                  },
+                  {
+                    "module": "ntdll.dll",
+                    "rva": "0x485b",
+                    "nearest_symbol": "RtlUserThreadStart",
+                    "symbol_offset": 43
+                  }
+                ],
+                "status": "verified_two_contexts_and_bytes",
+                "cpu_between_contexts_ms": 0.0,
+                "first_leaf": {
+                  "module": "ntdll.dll",
+                  "rva": "0xa3e14",
+                  "nearest_symbol": "ZwRemoveIoCompletion",
+                  "symbol_offset": 20
+                },
+                "second_leaf": {
+                  "module": "ntdll.dll",
+                  "rva": "0xa3e14",
+                  "nearest_symbol": "ZwRemoveIoCompletion",
+                  "symbol_offset": 20
+                },
+                "texture_clear": null
+              },
+              {
+                "tid": 229588,
+                "role": "game_dispatch_entry",
+                "stack": [
+                  {
+                    "module": "ntdll.dll",
+                    "rva": "0xa3e14",
+                    "nearest_symbol": "ZwRemoveIoCompletion",
+                    "symbol_offset": 20
+                  },
+                  {
+                    "module": "KERNELBASE.dll",
+                    "rva": "0x5e8f3",
+                    "nearest_symbol": "GetQueuedCompletionStatus",
+                    "symbol_offset": 83
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x20d60b",
+                    "nearest_symbol": "?GetTimeStamp@Monitor@AK@@YAJXZ",
+                    "symbol_offset": 70539
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x337dbec",
+                    "nearest_symbol": "msgpack_object_print_buffer",
+                    "symbol_offset": 13031468
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x175ff97",
+                    "nearest_symbol": "?SetFileLocationResolver@StreamMgr@AK@@YAXPEAVIAkFileLocationResolver@12@@Z",
+                    "symbol_offset": 7161879
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x8bc0c3",
+                    "nearest_symbol": "?luaopen_cjson@@YAHPEAUlua_State@@@Z",
+                    "symbol_offset": 2905779
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x85d10e",
+                    "nearest_symbol": "?luaopen_cjson@@YAHPEAUlua_State@@@Z",
+                    "symbol_offset": 2516734
+                  },
+                  {
+                    "module": "KERNEL32.DLL",
+                    "rva": "0x153e0",
+                    "nearest_symbol": "BaseThreadInitThunk",
+                    "symbol_offset": 16
+                  },
+                  {
+                    "module": "ntdll.dll",
+                    "rva": "0x485b",
+                    "nearest_symbol": "RtlUserThreadStart",
+                    "symbol_offset": 43
+                  }
+                ],
+                "status": "verified_two_contexts_and_bytes",
+                "cpu_between_contexts_ms": 0.0,
+                "first_leaf": {
+                  "module": "ntdll.dll",
+                  "rva": "0xa3e14",
+                  "nearest_symbol": "ZwRemoveIoCompletion",
+                  "symbol_offset": 20
+                },
+                "second_leaf": {
+                  "module": "ntdll.dll",
+                  "rva": "0xa3e14",
+                  "nearest_symbol": "ZwRemoveIoCompletion",
+                  "symbol_offset": 20
+                },
+                "texture_clear": null
+              },
+              {
+                "tid": 229116,
+                "role": "game_dispatch_entry",
+                "stack": [
+                  {
+                    "module": "ntdll.dll",
+                    "rva": "0xa3e14",
+                    "nearest_symbol": "ZwRemoveIoCompletion",
+                    "symbol_offset": 20
+                  },
+                  {
+                    "module": "KERNELBASE.dll",
+                    "rva": "0x5e8f3",
+                    "nearest_symbol": "GetQueuedCompletionStatus",
+                    "symbol_offset": 83
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x20d60b",
+                    "nearest_symbol": "?GetTimeStamp@Monitor@AK@@YAJXZ",
+                    "symbol_offset": 70539
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x337dbec",
+                    "nearest_symbol": "msgpack_object_print_buffer",
+                    "symbol_offset": 13031468
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x175ff97",
+                    "nearest_symbol": "?SetFileLocationResolver@StreamMgr@AK@@YAXPEAVIAkFileLocationResolver@12@@Z",
+                    "symbol_offset": 7161879
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x8bc0c3",
+                    "nearest_symbol": "?luaopen_cjson@@YAHPEAUlua_State@@@Z",
+                    "symbol_offset": 2905779
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x85d10e",
+                    "nearest_symbol": "?luaopen_cjson@@YAHPEAUlua_State@@@Z",
+                    "symbol_offset": 2516734
+                  },
+                  {
+                    "module": "KERNEL32.DLL",
+                    "rva": "0x153e0",
+                    "nearest_symbol": "BaseThreadInitThunk",
+                    "symbol_offset": 16
+                  },
+                  {
+                    "module": "ntdll.dll",
+                    "rva": "0x485b",
+                    "nearest_symbol": "RtlUserThreadStart",
+                    "symbol_offset": 43
+                  }
+                ],
+                "status": "verified_two_contexts_and_bytes",
+                "cpu_between_contexts_ms": 0.0,
+                "first_leaf": {
+                  "module": "ntdll.dll",
+                  "rva": "0xa3e14",
+                  "nearest_symbol": "ZwRemoveIoCompletion",
+                  "symbol_offset": 20
+                },
+                "second_leaf": {
+                  "module": "ntdll.dll",
+                  "rva": "0xa3e14",
+                  "nearest_symbol": "ZwRemoveIoCompletion",
+                  "symbol_offset": 20
+                },
+                "texture_clear": null
+              },
+              {
+                "tid": 220264,
+                "role": "game_dispatch_entry",
+                "stack": [
+                  {
+                    "module": "ntdll.dll",
+                    "rva": "0xa3e14",
+                    "nearest_symbol": "ZwRemoveIoCompletion",
+                    "symbol_offset": 20
+                  },
+                  {
+                    "module": "KERNELBASE.dll",
+                    "rva": "0x5e8f3",
+                    "nearest_symbol": "GetQueuedCompletionStatus",
+                    "symbol_offset": 83
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x20d60b",
+                    "nearest_symbol": "?GetTimeStamp@Monitor@AK@@YAJXZ",
+                    "symbol_offset": 70539
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x337dbec",
+                    "nearest_symbol": "msgpack_object_print_buffer",
+                    "symbol_offset": 13031468
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x175ff97",
+                    "nearest_symbol": "?SetFileLocationResolver@StreamMgr@AK@@YAXPEAVIAkFileLocationResolver@12@@Z",
+                    "symbol_offset": 7161879
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x8bc0c3",
+                    "nearest_symbol": "?luaopen_cjson@@YAHPEAUlua_State@@@Z",
+                    "symbol_offset": 2905779
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x85d10e",
+                    "nearest_symbol": "?luaopen_cjson@@YAHPEAUlua_State@@@Z",
+                    "symbol_offset": 2516734
+                  },
+                  {
+                    "module": "KERNEL32.DLL",
+                    "rva": "0x153e0",
+                    "nearest_symbol": "BaseThreadInitThunk",
+                    "symbol_offset": 16
+                  },
+                  {
+                    "module": "ntdll.dll",
+                    "rva": "0x485b",
+                    "nearest_symbol": "RtlUserThreadStart",
+                    "symbol_offset": 43
+                  }
+                ],
+                "status": "verified_two_contexts_and_bytes",
+                "cpu_between_contexts_ms": 0.0,
+                "first_leaf": {
+                  "module": "ntdll.dll",
+                  "rva": "0xa3e14",
+                  "nearest_symbol": "ZwRemoveIoCompletion",
+                  "symbol_offset": 20
+                },
+                "second_leaf": {
+                  "module": "ntdll.dll",
+                  "rva": "0xa3e14",
+                  "nearest_symbol": "ZwRemoveIoCompletion",
+                  "symbol_offset": 20
+                },
+                "texture_clear": null
+              },
+              {
+                "tid": 227928,
+                "role": "presenter",
+                "stack": [
+                  {
+                    "module": "ntdll.dll",
+                    "rva": "0xa3e14",
+                    "nearest_symbol": "ZwRemoveIoCompletion",
+                    "symbol_offset": 20
+                  },
+                  {
+                    "module": "KERNELBASE.dll",
+                    "rva": "0x5e8f3",
+                    "nearest_symbol": "GetQueuedCompletionStatus",
+                    "symbol_offset": 83
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x20d60b",
+                    "nearest_symbol": "?GetTimeStamp@Monitor@AK@@YAJXZ",
+                    "symbol_offset": 70539
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x337dbec",
+                    "nearest_symbol": "msgpack_object_print_buffer",
+                    "symbol_offset": 13031468
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x175ff97",
+                    "nearest_symbol": "?SetFileLocationResolver@StreamMgr@AK@@YAXPEAVIAkFileLocationResolver@12@@Z",
+                    "symbol_offset": 7161879
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x8bc4bd",
+                    "nearest_symbol": "?luaopen_cjson@@YAHPEAUlua_State@@@Z",
+                    "symbol_offset": 2906797
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x85d10e",
+                    "nearest_symbol": "?luaopen_cjson@@YAHPEAUlua_State@@@Z",
+                    "symbol_offset": 2516734
+                  },
+                  {
+                    "module": "KERNEL32.DLL",
+                    "rva": "0x153e0",
+                    "nearest_symbol": "BaseThreadInitThunk",
+                    "symbol_offset": 16
+                  },
+                  {
+                    "module": "ntdll.dll",
+                    "rva": "0x485b",
+                    "nearest_symbol": "RtlUserThreadStart",
+                    "symbol_offset": 43
+                  }
+                ],
+                "status": "verified_two_contexts_and_bytes",
+                "cpu_between_contexts_ms": 0.0,
+                "first_leaf": {
+                  "module": "ntdll.dll",
+                  "rva": "0xa3e14",
+                  "nearest_symbol": "ZwRemoveIoCompletion",
+                  "symbol_offset": 20
+                },
+                "second_leaf": {
+                  "module": "ntdll.dll",
+                  "rva": "0xa3e14",
+                  "nearest_symbol": "ZwRemoveIoCompletion",
+                  "symbol_offset": 20
+                },
+                "texture_clear": null
+              },
+              {
+                "tid": 230056,
+                "role": "game_dispatch_entry",
+                "stack": [
+                  {
+                    "module": "ntdll.dll",
+                    "rva": "0xa3e14",
+                    "nearest_symbol": "ZwRemoveIoCompletion",
+                    "symbol_offset": 20
+                  },
+                  {
+                    "module": "KERNELBASE.dll",
+                    "rva": "0x5e8f3",
+                    "nearest_symbol": "GetQueuedCompletionStatus",
+                    "symbol_offset": 83
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x20d60b",
+                    "nearest_symbol": "?GetTimeStamp@Monitor@AK@@YAJXZ",
+                    "symbol_offset": 70539
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x2ac80a",
+                    "nearest_symbol": "?GetTimeStamp@Monitor@AK@@YAJXZ",
+                    "symbol_offset": 722314
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x8bc33c",
+                    "nearest_symbol": "?luaopen_cjson@@YAHPEAUlua_State@@@Z",
+                    "symbol_offset": 2906412
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x85d10e",
+                    "nearest_symbol": "?luaopen_cjson@@YAHPEAUlua_State@@@Z",
+                    "symbol_offset": 2516734
+                  },
+                  {
+                    "module": "KERNEL32.DLL",
+                    "rva": "0x153e0",
+                    "nearest_symbol": "BaseThreadInitThunk",
+                    "symbol_offset": 16
+                  },
+                  {
+                    "module": "ntdll.dll",
+                    "rva": "0x485b",
+                    "nearest_symbol": "RtlUserThreadStart",
+                    "symbol_offset": 43
+                  }
+                ],
+                "status": "verified_two_contexts_and_bytes",
+                "cpu_between_contexts_ms": 0.0,
+                "first_leaf": {
+                  "module": "ntdll.dll",
+                  "rva": "0xa3e14",
+                  "nearest_symbol": "ZwRemoveIoCompletion",
+                  "symbol_offset": 20
+                },
+                "second_leaf": {
+                  "module": "ntdll.dll",
+                  "rva": "0xa3e14",
+                  "nearest_symbol": "ZwRemoveIoCompletion",
+                  "symbol_offset": 20
+                },
+                "texture_clear": null
+              },
+              {
+                "tid": 232516,
+                "role": "game_dispatch_entry",
+                "stack": [
+                  {
+                    "module": "ntdll.dll",
+                    "rva": "0xa4374",
+                    "nearest_symbol": "ZwDelayExecution",
+                    "symbol_offset": 20
+                  },
+                  {
+                    "module": "ntdll.dll",
+                    "rva": "0x5b843",
+                    "nearest_symbol": "RtlDelayExecution",
+                    "symbol_offset": 67
+                  },
+                  {
+                    "module": "KERNELBASE.dll",
+                    "rva": "0x2cef1",
+                    "nearest_symbol": "SleepEx",
+                    "symbol_offset": 113
+                  },
+                  {
+                    "module": "tracy_x64h.dll",
+                    "rva": "0x6ff7",
+                    "nearest_symbol": "??0?$ConcurrentVector@UQueueItem@tracy@@@tracy@@QEAA@_K@Z",
+                    "symbol_offset": 12423
+                  },
+                  {
+                    "module": "tracy_x64h.dll",
+                    "rva": "0x5088",
+                    "nearest_symbol": "??0?$ConcurrentVector@UQueueItem@tracy@@@tracy@@QEAA@_K@Z",
+                    "symbol_offset": 4376
+                  },
+                  {
+                    "module": "tracy_x64h.dll",
+                    "rva": "0x36b5c",
+                    "nearest_symbol": "___tracy_emit_zone_begin",
+                    "symbol_offset": 26956
+                  },
+                  {
+                    "module": "tracy_x64h.dll",
+                    "rva": "0x1765"
+                  },
+                  {
+                    "module": "tracy_x64h.dll",
+                    "rva": "0x36fdc",
+                    "nearest_symbol": "?StartupProfiler@tracy@@YAXXZ",
+                    "symbol_offset": 188
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x5fcd79",
+                    "nearest_symbol": "?luaopen_cjson@@YAHPEAUlua_State@@@Z",
+                    "symbol_offset": 25449
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x5ee0d9",
+                    "nearest_symbol": "?SetCount@WriteBytesCount@AK@@UEAAXJ@Z",
+                    "symbol_offset": 2934409
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0xb14a07",
+                    "nearest_symbol": "?luaopen_cjson@@YAHPEAUlua_State@@@Z",
+                    "symbol_offset": 5365751
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x7ca3e3",
+                    "nearest_symbol": "?luaopen_cjson@@YAHPEAUlua_State@@@Z",
+                    "symbol_offset": 1915347
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x7ca9bd",
+                    "nearest_symbol": "?luaopen_cjson@@YAHPEAUlua_State@@@Z",
+                    "symbol_offset": 1916845
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x7d51b8",
+                    "nearest_symbol": "?luaopen_cjson@@YAHPEAUlua_State@@@Z",
+                    "symbol_offset": 1959848
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x7c9a4d",
+                    "nearest_symbol": "?luaopen_cjson@@YAHPEAUlua_State@@@Z",
+                    "symbol_offset": 1912893
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x7c9b75",
+                    "nearest_symbol": "?luaopen_cjson@@YAHPEAUlua_State@@@Z",
+                    "symbol_offset": 1913189
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x7caa18",
+                    "nearest_symbol": "?luaopen_cjson@@YAHPEAUlua_State@@@Z",
+                    "symbol_offset": 1916936
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x5f3969",
+                    "nearest_symbol": "?SetCount@WriteBytesCount@AK@@UEAAXJ@Z",
+                    "symbol_offset": 2957081
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x5f3a76",
+                    "nearest_symbol": "?SetCount@WriteBytesCount@AK@@UEAAXJ@Z",
+                    "symbol_offset": 2957350
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x5f3b83",
+                    "nearest_symbol": "?SetCount@WriteBytesCount@AK@@UEAAXJ@Z",
+                    "symbol_offset": 2957619
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x6064d3",
+                    "nearest_symbol": "?luaopen_cjson@@YAHPEAUlua_State@@@Z",
+                    "symbol_offset": 64195
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x611166",
+                    "nearest_symbol": "?luaopen_cjson@@YAHPEAUlua_State@@@Z",
+                    "symbol_offset": 108374
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x606049",
+                    "nearest_symbol": "?luaopen_cjson@@YAHPEAUlua_State@@@Z",
+                    "symbol_offset": 63033
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x606d45",
+                    "nearest_symbol": "?luaopen_cjson@@YAHPEAUlua_State@@@Z",
+                    "symbol_offset": 66357
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x60711a",
+                    "nearest_symbol": "?luaopen_cjson@@YAHPEAUlua_State@@@Z",
+                    "symbol_offset": 67338
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x5d258f",
+                    "nearest_symbol": "?SetCount@WriteBytesCount@AK@@UEAAXJ@Z",
+                    "symbol_offset": 2820927
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x898677",
+                    "nearest_symbol": "?luaopen_cjson@@YAHPEAUlua_State@@@Z",
+                    "symbol_offset": 2759783
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x606163",
+                    "nearest_symbol": "?luaopen_cjson@@YAHPEAUlua_State@@@Z",
+                    "symbol_offset": 63315
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x610bc5",
+                    "nearest_symbol": "?luaopen_cjson@@YAHPEAUlua_State@@@Z",
+                    "symbol_offset": 106933
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x606049",
+                    "nearest_symbol": "?luaopen_cjson@@YAHPEAUlua_State@@@Z",
+                    "symbol_offset": 63033
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x606d45",
+                    "nearest_symbol": "?luaopen_cjson@@YAHPEAUlua_State@@@Z",
+                    "symbol_offset": 66357
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x60711a",
+                    "nearest_symbol": "?luaopen_cjson@@YAHPEAUlua_State@@@Z",
+                    "symbol_offset": 67338
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x5d258f",
+                    "nearest_symbol": "?SetCount@WriteBytesCount@AK@@UEAAXJ@Z",
+                    "symbol_offset": 2820927
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x8985eb",
+                    "nearest_symbol": "?luaopen_cjson@@YAHPEAUlua_State@@@Z",
+                    "symbol_offset": 2759643
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x606163",
+                    "nearest_symbol": "?luaopen_cjson@@YAHPEAUlua_State@@@Z",
+                    "symbol_offset": 63315
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x610bc5",
+                    "nearest_symbol": "?luaopen_cjson@@YAHPEAUlua_State@@@Z",
+                    "symbol_offset": 106933
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x606049",
+                    "nearest_symbol": "?luaopen_cjson@@YAHPEAUlua_State@@@Z",
+                    "symbol_offset": 63033
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x606d45",
+                    "nearest_symbol": "?luaopen_cjson@@YAHPEAUlua_State@@@Z",
+                    "symbol_offset": 66357
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x60711a",
+                    "nearest_symbol": "?luaopen_cjson@@YAHPEAUlua_State@@@Z",
+                    "symbol_offset": 67338
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x5d258f",
+                    "nearest_symbol": "?SetCount@WriteBytesCount@AK@@UEAAXJ@Z",
+                    "symbol_offset": 2820927
+                  }
+                ],
+                "status": "verified_two_contexts_and_bytes",
+                "cpu_between_contexts_ms": 0.0,
+                "first_leaf": {
+                  "module": "ntdll.dll",
+                  "rva": "0xa4374",
+                  "nearest_symbol": "ZwDelayExecution",
+                  "symbol_offset": 20
+                },
+                "second_leaf": {
+                  "module": "ntdll.dll",
+                  "rva": "0xa4374",
+                  "nearest_symbol": "ZwDelayExecution",
+                  "symbol_offset": 20
+                },
+                "texture_clear": null
+              },
+              {
+                "tid": 232896,
+                "role": "game_dispatch_entry",
+                "stack": [
+                  {
+                    "module": "ntdll.dll",
+                    "rva": "0xa3e14",
+                    "nearest_symbol": "ZwRemoveIoCompletion",
+                    "symbol_offset": 20
+                  },
+                  {
+                    "module": "KERNELBASE.dll",
+                    "rva": "0x5e8f3",
+                    "nearest_symbol": "GetQueuedCompletionStatus",
+                    "symbol_offset": 83
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x20d60b",
+                    "nearest_symbol": "?GetTimeStamp@Monitor@AK@@YAJXZ",
+                    "symbol_offset": 70539
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x337dbec",
+                    "nearest_symbol": "msgpack_object_print_buffer",
+                    "symbol_offset": 13031468
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x175ff97",
+                    "nearest_symbol": "?SetFileLocationResolver@StreamMgr@AK@@YAXPEAVIAkFileLocationResolver@12@@Z",
+                    "symbol_offset": 7161879
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x8bc0c3",
+                    "nearest_symbol": "?luaopen_cjson@@YAHPEAUlua_State@@@Z",
+                    "symbol_offset": 2905779
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x85d10e",
+                    "nearest_symbol": "?luaopen_cjson@@YAHPEAUlua_State@@@Z",
+                    "symbol_offset": 2516734
+                  },
+                  {
+                    "module": "KERNEL32.DLL",
+                    "rva": "0x153e0",
+                    "nearest_symbol": "BaseThreadInitThunk",
+                    "symbol_offset": 16
+                  },
+                  {
+                    "module": "ntdll.dll",
+                    "rva": "0x485b",
+                    "nearest_symbol": "RtlUserThreadStart",
+                    "symbol_offset": 43
+                  }
+                ],
+                "status": "verified_two_contexts_and_bytes",
+                "cpu_between_contexts_ms": 0.0,
+                "first_leaf": {
+                  "module": "ntdll.dll",
+                  "rva": "0xa3e14",
+                  "nearest_symbol": "ZwRemoveIoCompletion",
+                  "symbol_offset": 20
+                },
+                "second_leaf": {
+                  "module": "ntdll.dll",
+                  "rva": "0xa3e14",
+                  "nearest_symbol": "ZwRemoveIoCompletion",
+                  "symbol_offset": 20
+                },
+                "texture_clear": null
+              },
+              {
+                "tid": 233144,
+                "role": "game_dispatch_entry",
+                "stack": [
+                  {
+                    "module": "ntdll.dll",
+                    "rva": "0xa3e14",
+                    "nearest_symbol": "ZwRemoveIoCompletion",
+                    "symbol_offset": 20
+                  },
+                  {
+                    "module": "KERNELBASE.dll",
+                    "rva": "0x5e8f3",
+                    "nearest_symbol": "GetQueuedCompletionStatus",
+                    "symbol_offset": 83
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x20d60b",
+                    "nearest_symbol": "?GetTimeStamp@Monitor@AK@@YAJXZ",
+                    "symbol_offset": 70539
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x337dbec",
+                    "nearest_symbol": "msgpack_object_print_buffer",
+                    "symbol_offset": 13031468
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x175ff97",
+                    "nearest_symbol": "?SetFileLocationResolver@StreamMgr@AK@@YAXPEAVIAkFileLocationResolver@12@@Z",
+                    "symbol_offset": 7161879
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x8bc0c3",
+                    "nearest_symbol": "?luaopen_cjson@@YAHPEAUlua_State@@@Z",
+                    "symbol_offset": 2905779
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x85d10e",
+                    "nearest_symbol": "?luaopen_cjson@@YAHPEAUlua_State@@@Z",
+                    "symbol_offset": 2516734
+                  },
+                  {
+                    "module": "KERNEL32.DLL",
+                    "rva": "0x153e0",
+                    "nearest_symbol": "BaseThreadInitThunk",
+                    "symbol_offset": 16
+                  },
+                  {
+                    "module": "ntdll.dll",
+                    "rva": "0x485b",
+                    "nearest_symbol": "RtlUserThreadStart",
+                    "symbol_offset": 43
+                  }
+                ],
+                "status": "verified_two_contexts_and_bytes",
+                "cpu_between_contexts_ms": 0.0,
+                "first_leaf": {
+                  "module": "ntdll.dll",
+                  "rva": "0xa3e14",
+                  "nearest_symbol": "ZwRemoveIoCompletion",
+                  "symbol_offset": 20
+                },
+                "second_leaf": {
+                  "module": "ntdll.dll",
+                  "rva": "0xa3e14",
+                  "nearest_symbol": "ZwRemoveIoCompletion",
+                  "symbol_offset": 20
+                },
+                "texture_clear": null
+              },
+              {
+                "tid": 221084,
+                "role": "game_dispatch_entry",
+                "stack": [
+                  {
+                    "module": "ntdll.dll",
+                    "rva": "0xa3e14",
+                    "nearest_symbol": "ZwRemoveIoCompletion",
+                    "symbol_offset": 20
+                  },
+                  {
+                    "module": "KERNELBASE.dll",
+                    "rva": "0x5e8f3",
+                    "nearest_symbol": "GetQueuedCompletionStatus",
+                    "symbol_offset": 83
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x20d60b",
+                    "nearest_symbol": "?GetTimeStamp@Monitor@AK@@YAJXZ",
+                    "symbol_offset": 70539
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x337dbec",
+                    "nearest_symbol": "msgpack_object_print_buffer",
+                    "symbol_offset": 13031468
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x175ff97",
+                    "nearest_symbol": "?SetFileLocationResolver@StreamMgr@AK@@YAXPEAVIAkFileLocationResolver@12@@Z",
+                    "symbol_offset": 7161879
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x8bc0c3",
+                    "nearest_symbol": "?luaopen_cjson@@YAHPEAUlua_State@@@Z",
+                    "symbol_offset": 2905779
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x85d10e",
+                    "nearest_symbol": "?luaopen_cjson@@YAHPEAUlua_State@@@Z",
+                    "symbol_offset": 2516734
+                  },
+                  {
+                    "module": "KERNEL32.DLL",
+                    "rva": "0x153e0",
+                    "nearest_symbol": "BaseThreadInitThunk",
+                    "symbol_offset": 16
+                  },
+                  {
+                    "module": "ntdll.dll",
+                    "rva": "0x485b",
+                    "nearest_symbol": "RtlUserThreadStart",
+                    "symbol_offset": 43
+                  }
+                ],
+                "status": "verified_two_contexts_and_bytes",
+                "cpu_between_contexts_ms": 0.0,
+                "first_leaf": {
+                  "module": "ntdll.dll",
+                  "rva": "0xa3e14",
+                  "nearest_symbol": "ZwRemoveIoCompletion",
+                  "symbol_offset": 20
+                },
+                "second_leaf": {
+                  "module": "ntdll.dll",
+                  "rva": "0xa3e14",
+                  "nearest_symbol": "ZwRemoveIoCompletion",
+                  "symbol_offset": 20
+                },
+                "texture_clear": null
+              },
+              {
+                "tid": 227680,
+                "role": "game_dispatch_entry",
+                "stack": [
+                  {
+                    "module": "ntdll.dll",
+                    "rva": "0xa3e14",
+                    "nearest_symbol": "ZwRemoveIoCompletion",
+                    "symbol_offset": 20
+                  },
+                  {
+                    "module": "KERNELBASE.dll",
+                    "rva": "0x5e8f3",
+                    "nearest_symbol": "GetQueuedCompletionStatus",
+                    "symbol_offset": 83
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x20d60b",
+                    "nearest_symbol": "?GetTimeStamp@Monitor@AK@@YAJXZ",
+                    "symbol_offset": 70539
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x337dbec",
+                    "nearest_symbol": "msgpack_object_print_buffer",
+                    "symbol_offset": 13031468
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x175ff97",
+                    "nearest_symbol": "?SetFileLocationResolver@StreamMgr@AK@@YAXPEAVIAkFileLocationResolver@12@@Z",
+                    "symbol_offset": 7161879
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x8bc0c3",
+                    "nearest_symbol": "?luaopen_cjson@@YAHPEAUlua_State@@@Z",
+                    "symbol_offset": 2905779
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x85d10e",
+                    "nearest_symbol": "?luaopen_cjson@@YAHPEAUlua_State@@@Z",
+                    "symbol_offset": 2516734
+                  },
+                  {
+                    "module": "KERNEL32.DLL",
+                    "rva": "0x153e0",
+                    "nearest_symbol": "BaseThreadInitThunk",
+                    "symbol_offset": 16
+                  },
+                  {
+                    "module": "ntdll.dll",
+                    "rva": "0x485b",
+                    "nearest_symbol": "RtlUserThreadStart",
+                    "symbol_offset": 43
+                  }
+                ],
+                "status": "verified_two_contexts_and_bytes",
+                "cpu_between_contexts_ms": 0.0,
+                "first_leaf": {
+                  "module": "ntdll.dll",
+                  "rva": "0xa3e14",
+                  "nearest_symbol": "ZwRemoveIoCompletion",
+                  "symbol_offset": 20
+                },
+                "second_leaf": {
+                  "module": "ntdll.dll",
+                  "rva": "0xa3e14",
+                  "nearest_symbol": "ZwRemoveIoCompletion",
+                  "symbol_offset": 20
+                },
+                "texture_clear": null
+              },
+              {
+                "tid": 227604,
+                "role": "game_dispatch_entry",
+                "stack": [
+                  {
+                    "module": "ntdll.dll",
+                    "rva": "0xa3e14",
+                    "nearest_symbol": "ZwRemoveIoCompletion",
+                    "symbol_offset": 20
+                  },
+                  {
+                    "module": "KERNELBASE.dll",
+                    "rva": "0x5e8f3",
+                    "nearest_symbol": "GetQueuedCompletionStatus",
+                    "symbol_offset": 83
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x20d60b",
+                    "nearest_symbol": "?GetTimeStamp@Monitor@AK@@YAJXZ",
+                    "symbol_offset": 70539
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x337dbec",
+                    "nearest_symbol": "msgpack_object_print_buffer",
+                    "symbol_offset": 13031468
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x175ff97",
+                    "nearest_symbol": "?SetFileLocationResolver@StreamMgr@AK@@YAXPEAVIAkFileLocationResolver@12@@Z",
+                    "symbol_offset": 7161879
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x8bc0c3",
+                    "nearest_symbol": "?luaopen_cjson@@YAHPEAUlua_State@@@Z",
+                    "symbol_offset": 2905779
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x85d10e",
+                    "nearest_symbol": "?luaopen_cjson@@YAHPEAUlua_State@@@Z",
+                    "symbol_offset": 2516734
+                  },
+                  {
+                    "module": "KERNEL32.DLL",
+                    "rva": "0x153e0",
+                    "nearest_symbol": "BaseThreadInitThunk",
+                    "symbol_offset": 16
+                  },
+                  {
+                    "module": "ntdll.dll",
+                    "rva": "0x485b",
+                    "nearest_symbol": "RtlUserThreadStart",
+                    "symbol_offset": 43
+                  }
+                ],
+                "status": "verified_two_contexts_and_bytes",
+                "cpu_between_contexts_ms": 0.0,
+                "first_leaf": {
+                  "module": "ntdll.dll",
+                  "rva": "0xa3e14",
+                  "nearest_symbol": "ZwRemoveIoCompletion",
+                  "symbol_offset": 20
+                },
+                "second_leaf": {
+                  "module": "ntdll.dll",
+                  "rva": "0xa3e14",
+                  "nearest_symbol": "ZwRemoveIoCompletion",
+                  "symbol_offset": 20
+                },
+                "texture_clear": null
+              }
+            ]
+          },
+          "native_max_overlapping_full_observer_work_ms": 1076.8305
+        },
+        {
+          "trigger": "pulse_gap",
+          "requested": 69413.7836253,
+          "quiet_ms": 410.9887999948114,
+          "physical_frames_at_request": [
+            {
+              "start": 69413.3769489,
+              "end": 69414.4537794,
+              "ms": 1076.8305,
+              "tid_start": 227928,
+              "tid_end": 227928,
+              "previous_call_ms": 0.2294,
+              "peers": {
+                "2": 64,
+                "3": 64,
+                "4": 64
+              }
+            }
+          ],
+          "verified_peak_ids": [
+            "1/69413.3769489/69414.4537794"
+          ],
+          "capture": {
+            "start": 69413.7837542,
+            "end": 69413.7878883,
+            "first_capture_end": 69413.7855252,
+            "second_capture_begin": 69413.7863452,
+            "released": 69413.8472081,
+            "acquisition_ms": [
+              1.7709999956423417,
+              1.5430999919772148
+            ],
+            "threads": [
+              {
+                "tid": 231952,
+                "role": "initial_thread",
+                "stack": [
+                  {
+                    "module": "ntdll.dll",
+                    "rva": "0xa7864",
+                    "nearest_symbol": "NtWaitForAlertByThreadId",
+                    "symbol_offset": 20
+                  },
+                  {
+                    "module": "ntdll.dll",
+                    "rva": "0x1d89d",
+                    "nearest_symbol": "TpSimpleTryPost",
+                    "symbol_offset": 3101
+                  },
+                  {
+                    "module": "ntdll.dll",
+                    "rva": "0x5b33e",
+                    "nearest_symbol": "RtlWaitOnAddress",
+                    "symbol_offset": 206
+                  },
+                  {
+                    "module": "ntdll.dll",
+                    "rva": "0x5b283",
+                    "nearest_symbol": "RtlWaitOnAddress",
+                    "symbol_offset": 19
+                  },
+                  {
+                    "module": "KERNELBASE.dll",
+                    "rva": "0x6da9f",
+                    "nearest_symbol": "WaitOnAddress",
+                    "symbol_offset": 47
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0xeca317",
+                    "nearest_symbol": "?luaopen_cjson@@YAHPEAUlua_State@@@Z",
+                    "symbol_offset": 9255175
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x175fed3",
+                    "nearest_symbol": "?SetFileLocationResolver@StreamMgr@AK@@YAXPEAVIAkFileLocationResolver@12@@Z",
+                    "symbol_offset": 7161683
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x85f220",
+                    "nearest_symbol": "?luaopen_cjson@@YAHPEAUlua_State@@@Z",
+                    "symbol_offset": 2525200
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x340067",
+                    "nearest_symbol": "?SetCount@WriteBytesCount@AK@@UEAAXJ@Z",
+                    "symbol_offset": 124439
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x33b13f",
+                    "nearest_symbol": "?SetCount@WriteBytesCount@AK@@UEAAXJ@Z",
+                    "symbol_offset": 104175
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x2457c9",
+                    "nearest_symbol": "?GetTimeStamp@Monitor@AK@@YAJXZ",
+                    "symbol_offset": 300361
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x33b822",
+                    "nearest_symbol": "?SetCount@WriteBytesCount@AK@@UEAAXJ@Z",
+                    "symbol_offset": 105938
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x20d69c",
+                    "nearest_symbol": "?GetTimeStamp@Monitor@AK@@YAJXZ",
+                    "symbol_offset": 70684
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x337dbec",
+                    "nearest_symbol": "msgpack_object_print_buffer",
+                    "symbol_offset": 13031468
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x175ff97",
+                    "nearest_symbol": "?SetFileLocationResolver@StreamMgr@AK@@YAXPEAVIAkFileLocationResolver@12@@Z",
+                    "symbol_offset": 7161879
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x8bc4bd",
+                    "nearest_symbol": "?luaopen_cjson@@YAHPEAUlua_State@@@Z",
+                    "symbol_offset": 2906797
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x17c0816",
+                    "nearest_symbol": "?SetFileLocationResolver@StreamMgr@AK@@YAXPEAVIAkFileLocationResolver@12@@Z",
+                    "symbol_offset": 7557270
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x855909",
+                    "nearest_symbol": "?luaopen_cjson@@YAHPEAUlua_State@@@Z",
+                    "symbol_offset": 2486009
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x1745807",
+                    "nearest_symbol": "?SetFileLocationResolver@StreamMgr@AK@@YAXPEAVIAkFileLocationResolver@12@@Z",
+                    "symbol_offset": 7053447
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0xee6be6",
+                    "nearest_symbol": "?luaopen_cjson@@YAHPEAUlua_State@@@Z",
+                    "symbol_offset": 9372118
+                  },
+                  {
+                    "module": "KERNEL32.DLL",
+                    "rva": "0x153e0",
+                    "nearest_symbol": "BaseThreadInitThunk",
+                    "symbol_offset": 16
+                  },
+                  {
+                    "module": "ntdll.dll",
+                    "rva": "0x485b",
+                    "nearest_symbol": "RtlUserThreadStart",
+                    "symbol_offset": 43
+                  }
+                ],
+                "status": "verified_two_contexts_and_bytes",
+                "cpu_between_contexts_ms": 0.0,
+                "first_leaf": {
+                  "module": "ntdll.dll",
+                  "rva": "0xa7864",
+                  "nearest_symbol": "NtWaitForAlertByThreadId",
+                  "symbol_offset": 20
+                },
+                "second_leaf": {
+                  "module": "ntdll.dll",
+                  "rva": "0xa7864",
+                  "nearest_symbol": "NtWaitForAlertByThreadId",
+                  "symbol_offset": 20
+                },
+                "texture_clear": null
+              },
+              {
+                "tid": 232948,
+                "role": "game_dispatch_entry",
+                "stack": [
+                  {
+                    "module": "ntdll.dll",
+                    "rva": "0xa3e14",
+                    "nearest_symbol": "ZwRemoveIoCompletion",
+                    "symbol_offset": 20
+                  },
+                  {
+                    "module": "KERNELBASE.dll",
+                    "rva": "0x5e8f3",
+                    "nearest_symbol": "GetQueuedCompletionStatus",
+                    "symbol_offset": 83
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x20d60b",
+                    "nearest_symbol": "?GetTimeStamp@Monitor@AK@@YAJXZ",
+                    "symbol_offset": 70539
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x337dbec",
+                    "nearest_symbol": "msgpack_object_print_buffer",
+                    "symbol_offset": 13031468
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x175ff97",
+                    "nearest_symbol": "?SetFileLocationResolver@StreamMgr@AK@@YAXPEAVIAkFileLocationResolver@12@@Z",
+                    "symbol_offset": 7161879
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x8bc0c3",
+                    "nearest_symbol": "?luaopen_cjson@@YAHPEAUlua_State@@@Z",
+                    "symbol_offset": 2905779
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x85d10e",
+                    "nearest_symbol": "?luaopen_cjson@@YAHPEAUlua_State@@@Z",
+                    "symbol_offset": 2516734
+                  },
+                  {
+                    "module": "KERNEL32.DLL",
+                    "rva": "0x153e0",
+                    "nearest_symbol": "BaseThreadInitThunk",
+                    "symbol_offset": 16
+                  },
+                  {
+                    "module": "ntdll.dll",
+                    "rva": "0x485b",
+                    "nearest_symbol": "RtlUserThreadStart",
+                    "symbol_offset": 43
+                  }
+                ],
+                "status": "verified_two_contexts_and_bytes",
+                "cpu_between_contexts_ms": 0.0,
+                "first_leaf": {
+                  "module": "ntdll.dll",
+                  "rva": "0xa3e14",
+                  "nearest_symbol": "ZwRemoveIoCompletion",
+                  "symbol_offset": 20
+                },
+                "second_leaf": {
+                  "module": "ntdll.dll",
+                  "rva": "0xa3e14",
+                  "nearest_symbol": "ZwRemoveIoCompletion",
+                  "symbol_offset": 20
+                },
+                "texture_clear": null
+              },
+              {
+                "tid": 231480,
+                "role": "game_dispatch_entry",
+                "stack": [
+                  {
+                    "module": "ntdll.dll",
+                    "rva": "0xa3e14",
+                    "nearest_symbol": "ZwRemoveIoCompletion",
+                    "symbol_offset": 20
+                  },
+                  {
+                    "module": "KERNELBASE.dll",
+                    "rva": "0x5e8f3",
+                    "nearest_symbol": "GetQueuedCompletionStatus",
+                    "symbol_offset": 83
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x20d60b",
+                    "nearest_symbol": "?GetTimeStamp@Monitor@AK@@YAJXZ",
+                    "symbol_offset": 70539
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x337dbec",
+                    "nearest_symbol": "msgpack_object_print_buffer",
+                    "symbol_offset": 13031468
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x175ff97",
+                    "nearest_symbol": "?SetFileLocationResolver@StreamMgr@AK@@YAXPEAVIAkFileLocationResolver@12@@Z",
+                    "symbol_offset": 7161879
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x8bc0c3",
+                    "nearest_symbol": "?luaopen_cjson@@YAHPEAUlua_State@@@Z",
+                    "symbol_offset": 2905779
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x85d10e",
+                    "nearest_symbol": "?luaopen_cjson@@YAHPEAUlua_State@@@Z",
+                    "symbol_offset": 2516734
+                  },
+                  {
+                    "module": "KERNEL32.DLL",
+                    "rva": "0x153e0",
+                    "nearest_symbol": "BaseThreadInitThunk",
+                    "symbol_offset": 16
+                  },
+                  {
+                    "module": "ntdll.dll",
+                    "rva": "0x485b",
+                    "nearest_symbol": "RtlUserThreadStart",
+                    "symbol_offset": 43
+                  }
+                ],
+                "status": "verified_two_contexts_and_bytes",
+                "cpu_between_contexts_ms": 0.0,
+                "first_leaf": {
+                  "module": "ntdll.dll",
+                  "rva": "0xa3e14",
+                  "nearest_symbol": "ZwRemoveIoCompletion",
+                  "symbol_offset": 20
+                },
+                "second_leaf": {
+                  "module": "ntdll.dll",
+                  "rva": "0xa3e14",
+                  "nearest_symbol": "ZwRemoveIoCompletion",
+                  "symbol_offset": 20
+                },
+                "texture_clear": null
+              },
+              {
+                "tid": 230376,
+                "role": "game_dispatch_entry",
+                "stack": [
+                  {
+                    "module": "ntdll.dll",
+                    "rva": "0xa3e14",
+                    "nearest_symbol": "ZwRemoveIoCompletion",
+                    "symbol_offset": 20
+                  },
+                  {
+                    "module": "KERNELBASE.dll",
+                    "rva": "0x5e8f3",
+                    "nearest_symbol": "GetQueuedCompletionStatus",
+                    "symbol_offset": 83
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x20d60b",
+                    "nearest_symbol": "?GetTimeStamp@Monitor@AK@@YAJXZ",
+                    "symbol_offset": 70539
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x337dbec",
+                    "nearest_symbol": "msgpack_object_print_buffer",
+                    "symbol_offset": 13031468
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x175ff97",
+                    "nearest_symbol": "?SetFileLocationResolver@StreamMgr@AK@@YAXPEAVIAkFileLocationResolver@12@@Z",
+                    "symbol_offset": 7161879
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x8bc0c3",
+                    "nearest_symbol": "?luaopen_cjson@@YAHPEAUlua_State@@@Z",
+                    "symbol_offset": 2905779
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x85d10e",
+                    "nearest_symbol": "?luaopen_cjson@@YAHPEAUlua_State@@@Z",
+                    "symbol_offset": 2516734
+                  },
+                  {
+                    "module": "KERNEL32.DLL",
+                    "rva": "0x153e0",
+                    "nearest_symbol": "BaseThreadInitThunk",
+                    "symbol_offset": 16
+                  },
+                  {
+                    "module": "ntdll.dll",
+                    "rva": "0x485b",
+                    "nearest_symbol": "RtlUserThreadStart",
+                    "symbol_offset": 43
+                  }
+                ],
+                "status": "verified_two_contexts_and_bytes",
+                "cpu_between_contexts_ms": 0.0,
+                "first_leaf": {
+                  "module": "ntdll.dll",
+                  "rva": "0xa3e14",
+                  "nearest_symbol": "ZwRemoveIoCompletion",
+                  "symbol_offset": 20
+                },
+                "second_leaf": {
+                  "module": "ntdll.dll",
+                  "rva": "0xa3e14",
+                  "nearest_symbol": "ZwRemoveIoCompletion",
+                  "symbol_offset": 20
+                },
+                "texture_clear": null
+              },
+              {
+                "tid": 229636,
+                "role": "game_dispatch_entry",
+                "stack": [
+                  {
+                    "module": "ntdll.dll",
+                    "rva": "0xa3e14",
+                    "nearest_symbol": "ZwRemoveIoCompletion",
+                    "symbol_offset": 20
+                  },
+                  {
+                    "module": "KERNELBASE.dll",
+                    "rva": "0x5e8f3",
+                    "nearest_symbol": "GetQueuedCompletionStatus",
+                    "symbol_offset": 83
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x20d60b",
+                    "nearest_symbol": "?GetTimeStamp@Monitor@AK@@YAJXZ",
+                    "symbol_offset": 70539
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x337dbec",
+                    "nearest_symbol": "msgpack_object_print_buffer",
+                    "symbol_offset": 13031468
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x175ff97",
+                    "nearest_symbol": "?SetFileLocationResolver@StreamMgr@AK@@YAXPEAVIAkFileLocationResolver@12@@Z",
+                    "symbol_offset": 7161879
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x8bc0c3",
+                    "nearest_symbol": "?luaopen_cjson@@YAHPEAUlua_State@@@Z",
+                    "symbol_offset": 2905779
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x85d10e",
+                    "nearest_symbol": "?luaopen_cjson@@YAHPEAUlua_State@@@Z",
+                    "symbol_offset": 2516734
+                  },
+                  {
+                    "module": "KERNEL32.DLL",
+                    "rva": "0x153e0",
+                    "nearest_symbol": "BaseThreadInitThunk",
+                    "symbol_offset": 16
+                  },
+                  {
+                    "module": "ntdll.dll",
+                    "rva": "0x485b",
+                    "nearest_symbol": "RtlUserThreadStart",
+                    "symbol_offset": 43
+                  }
+                ],
+                "status": "verified_two_contexts_and_bytes",
+                "cpu_between_contexts_ms": 0.0,
+                "first_leaf": {
+                  "module": "ntdll.dll",
+                  "rva": "0xa3e14",
+                  "nearest_symbol": "ZwRemoveIoCompletion",
+                  "symbol_offset": 20
+                },
+                "second_leaf": {
+                  "module": "ntdll.dll",
+                  "rva": "0xa3e14",
+                  "nearest_symbol": "ZwRemoveIoCompletion",
+                  "symbol_offset": 20
+                },
+                "texture_clear": null
+              },
+              {
+                "tid": 232852,
+                "role": "game_dispatch_entry",
+                "stack": [
+                  {
+                    "module": "ntdll.dll",
+                    "rva": "0xa3e14",
+                    "nearest_symbol": "ZwRemoveIoCompletion",
+                    "symbol_offset": 20
+                  },
+                  {
+                    "module": "KERNELBASE.dll",
+                    "rva": "0x5e8f3",
+                    "nearest_symbol": "GetQueuedCompletionStatus",
+                    "symbol_offset": 83
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x20d60b",
+                    "nearest_symbol": "?GetTimeStamp@Monitor@AK@@YAJXZ",
+                    "symbol_offset": 70539
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x337dbec",
+                    "nearest_symbol": "msgpack_object_print_buffer",
+                    "symbol_offset": 13031468
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x175ff97",
+                    "nearest_symbol": "?SetFileLocationResolver@StreamMgr@AK@@YAXPEAVIAkFileLocationResolver@12@@Z",
+                    "symbol_offset": 7161879
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x8bc0c3",
+                    "nearest_symbol": "?luaopen_cjson@@YAHPEAUlua_State@@@Z",
+                    "symbol_offset": 2905779
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x85d10e",
+                    "nearest_symbol": "?luaopen_cjson@@YAHPEAUlua_State@@@Z",
+                    "symbol_offset": 2516734
+                  },
+                  {
+                    "module": "KERNEL32.DLL",
+                    "rva": "0x153e0",
+                    "nearest_symbol": "BaseThreadInitThunk",
+                    "symbol_offset": 16
+                  },
+                  {
+                    "module": "ntdll.dll",
+                    "rva": "0x485b",
+                    "nearest_symbol": "RtlUserThreadStart",
+                    "symbol_offset": 43
+                  }
+                ],
+                "status": "verified_two_contexts_and_bytes",
+                "cpu_between_contexts_ms": 0.0,
+                "first_leaf": {
+                  "module": "ntdll.dll",
+                  "rva": "0xa3e14",
+                  "nearest_symbol": "ZwRemoveIoCompletion",
+                  "symbol_offset": 20
+                },
+                "second_leaf": {
+                  "module": "ntdll.dll",
+                  "rva": "0xa3e14",
+                  "nearest_symbol": "ZwRemoveIoCompletion",
+                  "symbol_offset": 20
+                },
+                "texture_clear": null
+              },
+              {
+                "tid": 228316,
+                "role": "game_dispatch_entry",
+                "stack": [
+                  {
+                    "module": "ntdll.dll",
+                    "rva": "0xa3e14",
+                    "nearest_symbol": "ZwRemoveIoCompletion",
+                    "symbol_offset": 20
+                  },
+                  {
+                    "module": "KERNELBASE.dll",
+                    "rva": "0x5e8f3",
+                    "nearest_symbol": "GetQueuedCompletionStatus",
+                    "symbol_offset": 83
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x20d60b",
+                    "nearest_symbol": "?GetTimeStamp@Monitor@AK@@YAJXZ",
+                    "symbol_offset": 70539
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x337dbec",
+                    "nearest_symbol": "msgpack_object_print_buffer",
+                    "symbol_offset": 13031468
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x175ff97",
+                    "nearest_symbol": "?SetFileLocationResolver@StreamMgr@AK@@YAXPEAVIAkFileLocationResolver@12@@Z",
+                    "symbol_offset": 7161879
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x8bc0c3",
+                    "nearest_symbol": "?luaopen_cjson@@YAHPEAUlua_State@@@Z",
+                    "symbol_offset": 2905779
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x85d10e",
+                    "nearest_symbol": "?luaopen_cjson@@YAHPEAUlua_State@@@Z",
+                    "symbol_offset": 2516734
+                  },
+                  {
+                    "module": "KERNEL32.DLL",
+                    "rva": "0x153e0",
+                    "nearest_symbol": "BaseThreadInitThunk",
+                    "symbol_offset": 16
+                  },
+                  {
+                    "module": "ntdll.dll",
+                    "rva": "0x485b",
+                    "nearest_symbol": "RtlUserThreadStart",
+                    "symbol_offset": 43
+                  }
+                ],
+                "status": "verified_two_contexts_and_bytes",
+                "cpu_between_contexts_ms": 0.0,
+                "first_leaf": {
+                  "module": "ntdll.dll",
+                  "rva": "0xa3e14",
+                  "nearest_symbol": "ZwRemoveIoCompletion",
+                  "symbol_offset": 20
+                },
+                "second_leaf": {
+                  "module": "ntdll.dll",
+                  "rva": "0xa3e14",
+                  "nearest_symbol": "ZwRemoveIoCompletion",
+                  "symbol_offset": 20
+                },
+                "texture_clear": null
+              },
+              {
+                "tid": 226272,
+                "role": "game_dispatch_entry",
+                "stack": [
+                  {
+                    "module": "ntdll.dll",
+                    "rva": "0xa3e14",
+                    "nearest_symbol": "ZwRemoveIoCompletion",
+                    "symbol_offset": 20
+                  },
+                  {
+                    "module": "KERNELBASE.dll",
+                    "rva": "0x5e8f3",
+                    "nearest_symbol": "GetQueuedCompletionStatus",
+                    "symbol_offset": 83
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x20d60b",
+                    "nearest_symbol": "?GetTimeStamp@Monitor@AK@@YAJXZ",
+                    "symbol_offset": 70539
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x337dbec",
+                    "nearest_symbol": "msgpack_object_print_buffer",
+                    "symbol_offset": 13031468
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x175ff97",
+                    "nearest_symbol": "?SetFileLocationResolver@StreamMgr@AK@@YAXPEAVIAkFileLocationResolver@12@@Z",
+                    "symbol_offset": 7161879
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x8bc0c3",
+                    "nearest_symbol": "?luaopen_cjson@@YAHPEAUlua_State@@@Z",
+                    "symbol_offset": 2905779
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x85d10e",
+                    "nearest_symbol": "?luaopen_cjson@@YAHPEAUlua_State@@@Z",
+                    "symbol_offset": 2516734
+                  },
+                  {
+                    "module": "KERNEL32.DLL",
+                    "rva": "0x153e0",
+                    "nearest_symbol": "BaseThreadInitThunk",
+                    "symbol_offset": 16
+                  },
+                  {
+                    "module": "ntdll.dll",
+                    "rva": "0x485b",
+                    "nearest_symbol": "RtlUserThreadStart",
+                    "symbol_offset": 43
+                  }
+                ],
+                "status": "verified_two_contexts_and_bytes",
+                "cpu_between_contexts_ms": 0.0,
+                "first_leaf": {
+                  "module": "ntdll.dll",
+                  "rva": "0xa3e14",
+                  "nearest_symbol": "ZwRemoveIoCompletion",
+                  "symbol_offset": 20
+                },
+                "second_leaf": {
+                  "module": "ntdll.dll",
+                  "rva": "0xa3e14",
+                  "nearest_symbol": "ZwRemoveIoCompletion",
+                  "symbol_offset": 20
+                },
+                "texture_clear": null
+              },
+              {
+                "tid": 229516,
+                "role": "game_dispatch_entry",
+                "stack": [
+                  {
+                    "module": "ntdll.dll",
+                    "rva": "0xa3e14",
+                    "nearest_symbol": "ZwRemoveIoCompletion",
+                    "symbol_offset": 20
+                  },
+                  {
+                    "module": "KERNELBASE.dll",
+                    "rva": "0x5e8f3",
+                    "nearest_symbol": "GetQueuedCompletionStatus",
+                    "symbol_offset": 83
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x20d60b",
+                    "nearest_symbol": "?GetTimeStamp@Monitor@AK@@YAJXZ",
+                    "symbol_offset": 70539
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x337dbec",
+                    "nearest_symbol": "msgpack_object_print_buffer",
+                    "symbol_offset": 13031468
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x175ff97",
+                    "nearest_symbol": "?SetFileLocationResolver@StreamMgr@AK@@YAXPEAVIAkFileLocationResolver@12@@Z",
+                    "symbol_offset": 7161879
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x8bc0c3",
+                    "nearest_symbol": "?luaopen_cjson@@YAHPEAUlua_State@@@Z",
+                    "symbol_offset": 2905779
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x85d10e",
+                    "nearest_symbol": "?luaopen_cjson@@YAHPEAUlua_State@@@Z",
+                    "symbol_offset": 2516734
+                  },
+                  {
+                    "module": "KERNEL32.DLL",
+                    "rva": "0x153e0",
+                    "nearest_symbol": "BaseThreadInitThunk",
+                    "symbol_offset": 16
+                  },
+                  {
+                    "module": "ntdll.dll",
+                    "rva": "0x485b",
+                    "nearest_symbol": "RtlUserThreadStart",
+                    "symbol_offset": 43
+                  }
+                ],
+                "status": "verified_two_contexts_and_bytes",
+                "cpu_between_contexts_ms": 0.0,
+                "first_leaf": {
+                  "module": "ntdll.dll",
+                  "rva": "0xa3e14",
+                  "nearest_symbol": "ZwRemoveIoCompletion",
+                  "symbol_offset": 20
+                },
+                "second_leaf": {
+                  "module": "ntdll.dll",
+                  "rva": "0xa3e14",
+                  "nearest_symbol": "ZwRemoveIoCompletion",
+                  "symbol_offset": 20
+                },
+                "texture_clear": null
+              },
+              {
+                "tid": 229976,
+                "role": "game_dispatch_entry",
+                "stack": [
+                  {
+                    "module": "ntdll.dll",
+                    "rva": "0xa3e14",
+                    "nearest_symbol": "ZwRemoveIoCompletion",
+                    "symbol_offset": 20
+                  },
+                  {
+                    "module": "KERNELBASE.dll",
+                    "rva": "0x5e8f3",
+                    "nearest_symbol": "GetQueuedCompletionStatus",
+                    "symbol_offset": 83
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x20d60b",
+                    "nearest_symbol": "?GetTimeStamp@Monitor@AK@@YAJXZ",
+                    "symbol_offset": 70539
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x337dbec",
+                    "nearest_symbol": "msgpack_object_print_buffer",
+                    "symbol_offset": 13031468
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x175ff97",
+                    "nearest_symbol": "?SetFileLocationResolver@StreamMgr@AK@@YAXPEAVIAkFileLocationResolver@12@@Z",
+                    "symbol_offset": 7161879
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x8bc0c3",
+                    "nearest_symbol": "?luaopen_cjson@@YAHPEAUlua_State@@@Z",
+                    "symbol_offset": 2905779
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x85d10e",
+                    "nearest_symbol": "?luaopen_cjson@@YAHPEAUlua_State@@@Z",
+                    "symbol_offset": 2516734
+                  },
+                  {
+                    "module": "KERNEL32.DLL",
+                    "rva": "0x153e0",
+                    "nearest_symbol": "BaseThreadInitThunk",
+                    "symbol_offset": 16
+                  },
+                  {
+                    "module": "ntdll.dll",
+                    "rva": "0x485b",
+                    "nearest_symbol": "RtlUserThreadStart",
+                    "symbol_offset": 43
+                  }
+                ],
+                "status": "verified_two_contexts_and_bytes",
+                "cpu_between_contexts_ms": 0.0,
+                "first_leaf": {
+                  "module": "ntdll.dll",
+                  "rva": "0xa3e14",
+                  "nearest_symbol": "ZwRemoveIoCompletion",
+                  "symbol_offset": 20
+                },
+                "second_leaf": {
+                  "module": "ntdll.dll",
+                  "rva": "0xa3e14",
+                  "nearest_symbol": "ZwRemoveIoCompletion",
+                  "symbol_offset": 20
+                },
+                "texture_clear": null
+              },
+              {
+                "tid": 229608,
+                "role": "game_dispatch_entry",
+                "stack": [
+                  {
+                    "module": "ntdll.dll",
+                    "rva": "0xa3e14",
+                    "nearest_symbol": "ZwRemoveIoCompletion",
+                    "symbol_offset": 20
+                  },
+                  {
+                    "module": "KERNELBASE.dll",
+                    "rva": "0x5e8f3",
+                    "nearest_symbol": "GetQueuedCompletionStatus",
+                    "symbol_offset": 83
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x20d60b",
+                    "nearest_symbol": "?GetTimeStamp@Monitor@AK@@YAJXZ",
+                    "symbol_offset": 70539
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x337dbec",
+                    "nearest_symbol": "msgpack_object_print_buffer",
+                    "symbol_offset": 13031468
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x175ff97",
+                    "nearest_symbol": "?SetFileLocationResolver@StreamMgr@AK@@YAXPEAVIAkFileLocationResolver@12@@Z",
+                    "symbol_offset": 7161879
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x8bc0c3",
+                    "nearest_symbol": "?luaopen_cjson@@YAHPEAUlua_State@@@Z",
+                    "symbol_offset": 2905779
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x85d10e",
+                    "nearest_symbol": "?luaopen_cjson@@YAHPEAUlua_State@@@Z",
+                    "symbol_offset": 2516734
+                  },
+                  {
+                    "module": "KERNEL32.DLL",
+                    "rva": "0x153e0",
+                    "nearest_symbol": "BaseThreadInitThunk",
+                    "symbol_offset": 16
+                  },
+                  {
+                    "module": "ntdll.dll",
+                    "rva": "0x485b",
+                    "nearest_symbol": "RtlUserThreadStart",
+                    "symbol_offset": 43
+                  }
+                ],
+                "status": "verified_two_contexts_and_bytes",
+                "cpu_between_contexts_ms": 0.0,
+                "first_leaf": {
+                  "module": "ntdll.dll",
+                  "rva": "0xa3e14",
+                  "nearest_symbol": "ZwRemoveIoCompletion",
+                  "symbol_offset": 20
+                },
+                "second_leaf": {
+                  "module": "ntdll.dll",
+                  "rva": "0xa3e14",
+                  "nearest_symbol": "ZwRemoveIoCompletion",
+                  "symbol_offset": 20
+                },
+                "texture_clear": null
+              },
+              {
+                "tid": 229588,
+                "role": "game_dispatch_entry",
+                "stack": [
+                  {
+                    "module": "ntdll.dll",
+                    "rva": "0xa3e14",
+                    "nearest_symbol": "ZwRemoveIoCompletion",
+                    "symbol_offset": 20
+                  },
+                  {
+                    "module": "KERNELBASE.dll",
+                    "rva": "0x5e8f3",
+                    "nearest_symbol": "GetQueuedCompletionStatus",
+                    "symbol_offset": 83
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x20d60b",
+                    "nearest_symbol": "?GetTimeStamp@Monitor@AK@@YAJXZ",
+                    "symbol_offset": 70539
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x337dbec",
+                    "nearest_symbol": "msgpack_object_print_buffer",
+                    "symbol_offset": 13031468
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x175ff97",
+                    "nearest_symbol": "?SetFileLocationResolver@StreamMgr@AK@@YAXPEAVIAkFileLocationResolver@12@@Z",
+                    "symbol_offset": 7161879
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x8bc0c3",
+                    "nearest_symbol": "?luaopen_cjson@@YAHPEAUlua_State@@@Z",
+                    "symbol_offset": 2905779
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x85d10e",
+                    "nearest_symbol": "?luaopen_cjson@@YAHPEAUlua_State@@@Z",
+                    "symbol_offset": 2516734
+                  },
+                  {
+                    "module": "KERNEL32.DLL",
+                    "rva": "0x153e0",
+                    "nearest_symbol": "BaseThreadInitThunk",
+                    "symbol_offset": 16
+                  },
+                  {
+                    "module": "ntdll.dll",
+                    "rva": "0x485b",
+                    "nearest_symbol": "RtlUserThreadStart",
+                    "symbol_offset": 43
+                  }
+                ],
+                "status": "verified_two_contexts_and_bytes",
+                "cpu_between_contexts_ms": 0.0,
+                "first_leaf": {
+                  "module": "ntdll.dll",
+                  "rva": "0xa3e14",
+                  "nearest_symbol": "ZwRemoveIoCompletion",
+                  "symbol_offset": 20
+                },
+                "second_leaf": {
+                  "module": "ntdll.dll",
+                  "rva": "0xa3e14",
+                  "nearest_symbol": "ZwRemoveIoCompletion",
+                  "symbol_offset": 20
+                },
+                "texture_clear": null
+              },
+              {
+                "tid": 229116,
+                "role": "game_dispatch_entry",
+                "stack": [
+                  {
+                    "module": "ntdll.dll",
+                    "rva": "0xa3e14",
+                    "nearest_symbol": "ZwRemoveIoCompletion",
+                    "symbol_offset": 20
+                  },
+                  {
+                    "module": "KERNELBASE.dll",
+                    "rva": "0x5e8f3",
+                    "nearest_symbol": "GetQueuedCompletionStatus",
+                    "symbol_offset": 83
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x20d60b",
+                    "nearest_symbol": "?GetTimeStamp@Monitor@AK@@YAJXZ",
+                    "symbol_offset": 70539
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x337dbec",
+                    "nearest_symbol": "msgpack_object_print_buffer",
+                    "symbol_offset": 13031468
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x175ff97",
+                    "nearest_symbol": "?SetFileLocationResolver@StreamMgr@AK@@YAXPEAVIAkFileLocationResolver@12@@Z",
+                    "symbol_offset": 7161879
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x8bc0c3",
+                    "nearest_symbol": "?luaopen_cjson@@YAHPEAUlua_State@@@Z",
+                    "symbol_offset": 2905779
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x85d10e",
+                    "nearest_symbol": "?luaopen_cjson@@YAHPEAUlua_State@@@Z",
+                    "symbol_offset": 2516734
+                  },
+                  {
+                    "module": "KERNEL32.DLL",
+                    "rva": "0x153e0",
+                    "nearest_symbol": "BaseThreadInitThunk",
+                    "symbol_offset": 16
+                  },
+                  {
+                    "module": "ntdll.dll",
+                    "rva": "0x485b",
+                    "nearest_symbol": "RtlUserThreadStart",
+                    "symbol_offset": 43
+                  }
+                ],
+                "status": "verified_two_contexts_and_bytes",
+                "cpu_between_contexts_ms": 0.0,
+                "first_leaf": {
+                  "module": "ntdll.dll",
+                  "rva": "0xa3e14",
+                  "nearest_symbol": "ZwRemoveIoCompletion",
+                  "symbol_offset": 20
+                },
+                "second_leaf": {
+                  "module": "ntdll.dll",
+                  "rva": "0xa3e14",
+                  "nearest_symbol": "ZwRemoveIoCompletion",
+                  "symbol_offset": 20
+                },
+                "texture_clear": null
+              },
+              {
+                "tid": 220264,
+                "role": "game_dispatch_entry",
+                "stack": [
+                  {
+                    "module": "ntdll.dll",
+                    "rva": "0xa3e14",
+                    "nearest_symbol": "ZwRemoveIoCompletion",
+                    "symbol_offset": 20
+                  },
+                  {
+                    "module": "KERNELBASE.dll",
+                    "rva": "0x5e8f3",
+                    "nearest_symbol": "GetQueuedCompletionStatus",
+                    "symbol_offset": 83
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x20d60b",
+                    "nearest_symbol": "?GetTimeStamp@Monitor@AK@@YAJXZ",
+                    "symbol_offset": 70539
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x337dbec",
+                    "nearest_symbol": "msgpack_object_print_buffer",
+                    "symbol_offset": 13031468
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x175ff97",
+                    "nearest_symbol": "?SetFileLocationResolver@StreamMgr@AK@@YAXPEAVIAkFileLocationResolver@12@@Z",
+                    "symbol_offset": 7161879
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x8bc0c3",
+                    "nearest_symbol": "?luaopen_cjson@@YAHPEAUlua_State@@@Z",
+                    "symbol_offset": 2905779
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x85d10e",
+                    "nearest_symbol": "?luaopen_cjson@@YAHPEAUlua_State@@@Z",
+                    "symbol_offset": 2516734
+                  },
+                  {
+                    "module": "KERNEL32.DLL",
+                    "rva": "0x153e0",
+                    "nearest_symbol": "BaseThreadInitThunk",
+                    "symbol_offset": 16
+                  },
+                  {
+                    "module": "ntdll.dll",
+                    "rva": "0x485b",
+                    "nearest_symbol": "RtlUserThreadStart",
+                    "symbol_offset": 43
+                  }
+                ],
+                "status": "verified_two_contexts_and_bytes",
+                "cpu_between_contexts_ms": 0.0,
+                "first_leaf": {
+                  "module": "ntdll.dll",
+                  "rva": "0xa3e14",
+                  "nearest_symbol": "ZwRemoveIoCompletion",
+                  "symbol_offset": 20
+                },
+                "second_leaf": {
+                  "module": "ntdll.dll",
+                  "rva": "0xa3e14",
+                  "nearest_symbol": "ZwRemoveIoCompletion",
+                  "symbol_offset": 20
+                },
+                "texture_clear": null
+              },
+              {
+                "tid": 227928,
+                "role": "presenter",
+                "stack": [
+                  {
+                    "module": "ntdll.dll",
+                    "rva": "0xa3e14",
+                    "nearest_symbol": "ZwRemoveIoCompletion",
+                    "symbol_offset": 20
+                  },
+                  {
+                    "module": "KERNELBASE.dll",
+                    "rva": "0x5e8f3",
+                    "nearest_symbol": "GetQueuedCompletionStatus",
+                    "symbol_offset": 83
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x20d60b",
+                    "nearest_symbol": "?GetTimeStamp@Monitor@AK@@YAJXZ",
+                    "symbol_offset": 70539
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x337dbec",
+                    "nearest_symbol": "msgpack_object_print_buffer",
+                    "symbol_offset": 13031468
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x175ff97",
+                    "nearest_symbol": "?SetFileLocationResolver@StreamMgr@AK@@YAXPEAVIAkFileLocationResolver@12@@Z",
+                    "symbol_offset": 7161879
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x8bc4bd",
+                    "nearest_symbol": "?luaopen_cjson@@YAHPEAUlua_State@@@Z",
+                    "symbol_offset": 2906797
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x85d10e",
+                    "nearest_symbol": "?luaopen_cjson@@YAHPEAUlua_State@@@Z",
+                    "symbol_offset": 2516734
+                  },
+                  {
+                    "module": "KERNEL32.DLL",
+                    "rva": "0x153e0",
+                    "nearest_symbol": "BaseThreadInitThunk",
+                    "symbol_offset": 16
+                  },
+                  {
+                    "module": "ntdll.dll",
+                    "rva": "0x485b",
+                    "nearest_symbol": "RtlUserThreadStart",
+                    "symbol_offset": 43
+                  }
+                ],
+                "status": "verified_two_contexts_and_bytes",
+                "cpu_between_contexts_ms": 0.0,
+                "first_leaf": {
+                  "module": "ntdll.dll",
+                  "rva": "0xa3e14",
+                  "nearest_symbol": "ZwRemoveIoCompletion",
+                  "symbol_offset": 20
+                },
+                "second_leaf": {
+                  "module": "ntdll.dll",
+                  "rva": "0xa3e14",
+                  "nearest_symbol": "ZwRemoveIoCompletion",
+                  "symbol_offset": 20
+                },
+                "texture_clear": null
+              },
+              {
+                "tid": 230056,
+                "role": "game_dispatch_entry",
+                "stack": [
+                  {
+                    "module": "ntdll.dll",
+                    "rva": "0xa3e14",
+                    "nearest_symbol": "ZwRemoveIoCompletion",
+                    "symbol_offset": 20
+                  },
+                  {
+                    "module": "KERNELBASE.dll",
+                    "rva": "0x5e8f3",
+                    "nearest_symbol": "GetQueuedCompletionStatus",
+                    "symbol_offset": 83
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x20d60b",
+                    "nearest_symbol": "?GetTimeStamp@Monitor@AK@@YAJXZ",
+                    "symbol_offset": 70539
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x2ac80a",
+                    "nearest_symbol": "?GetTimeStamp@Monitor@AK@@YAJXZ",
+                    "symbol_offset": 722314
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x8bc33c",
+                    "nearest_symbol": "?luaopen_cjson@@YAHPEAUlua_State@@@Z",
+                    "symbol_offset": 2906412
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x85d10e",
+                    "nearest_symbol": "?luaopen_cjson@@YAHPEAUlua_State@@@Z",
+                    "symbol_offset": 2516734
+                  },
+                  {
+                    "module": "KERNEL32.DLL",
+                    "rva": "0x153e0",
+                    "nearest_symbol": "BaseThreadInitThunk",
+                    "symbol_offset": 16
+                  },
+                  {
+                    "module": "ntdll.dll",
+                    "rva": "0x485b",
+                    "nearest_symbol": "RtlUserThreadStart",
+                    "symbol_offset": 43
+                  }
+                ],
+                "status": "verified_two_contexts_and_bytes",
+                "cpu_between_contexts_ms": 0.0,
+                "first_leaf": {
+                  "module": "ntdll.dll",
+                  "rva": "0xa3e14",
+                  "nearest_symbol": "ZwRemoveIoCompletion",
+                  "symbol_offset": 20
+                },
+                "second_leaf": {
+                  "module": "ntdll.dll",
+                  "rva": "0xa3e14",
+                  "nearest_symbol": "ZwRemoveIoCompletion",
+                  "symbol_offset": 20
+                },
+                "texture_clear": null
+              },
+              {
+                "tid": 232516,
+                "role": "game_dispatch_entry",
+                "stack": [
+                  {
+                    "module": "ntdll.dll",
+                    "rva": "0xa44d4",
+                    "nearest_symbol": "NtReadVirtualMemory",
+                    "symbol_offset": 20
+                  }
+                ],
+                "status": "leaf_only_changed_or_unreadable",
+                "cpu_between_contexts_ms": 15.625,
+                "first_leaf": {
+                  "module": "ntdll.dll",
+                  "rva": "0xa44d4",
+                  "nearest_symbol": "NtReadVirtualMemory",
+                  "symbol_offset": 20
+                },
+                "second_leaf": {
+                  "module": "dbghelp.dll",
+                  "rva": "0x122a07",
+                  "nearest_symbol": "RangeMapRead",
+                  "symbol_offset": 3703
+                },
+                "texture_clear": null
+              },
+              {
+                "tid": 232896,
+                "role": "game_dispatch_entry",
+                "stack": [
+                  {
+                    "module": "ntdll.dll",
+                    "rva": "0xa3e14",
+                    "nearest_symbol": "ZwRemoveIoCompletion",
+                    "symbol_offset": 20
+                  },
+                  {
+                    "module": "KERNELBASE.dll",
+                    "rva": "0x5e8f3",
+                    "nearest_symbol": "GetQueuedCompletionStatus",
+                    "symbol_offset": 83
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x20d60b",
+                    "nearest_symbol": "?GetTimeStamp@Monitor@AK@@YAJXZ",
+                    "symbol_offset": 70539
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x337dbec",
+                    "nearest_symbol": "msgpack_object_print_buffer",
+                    "symbol_offset": 13031468
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x175ff97",
+                    "nearest_symbol": "?SetFileLocationResolver@StreamMgr@AK@@YAXPEAVIAkFileLocationResolver@12@@Z",
+                    "symbol_offset": 7161879
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x8bc0c3",
+                    "nearest_symbol": "?luaopen_cjson@@YAHPEAUlua_State@@@Z",
+                    "symbol_offset": 2905779
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x85d10e",
+                    "nearest_symbol": "?luaopen_cjson@@YAHPEAUlua_State@@@Z",
+                    "symbol_offset": 2516734
+                  },
+                  {
+                    "module": "KERNEL32.DLL",
+                    "rva": "0x153e0",
+                    "nearest_symbol": "BaseThreadInitThunk",
+                    "symbol_offset": 16
+                  },
+                  {
+                    "module": "ntdll.dll",
+                    "rva": "0x485b",
+                    "nearest_symbol": "RtlUserThreadStart",
+                    "symbol_offset": 43
+                  }
+                ],
+                "status": "verified_two_contexts_and_bytes",
+                "cpu_between_contexts_ms": 0.0,
+                "first_leaf": {
+                  "module": "ntdll.dll",
+                  "rva": "0xa3e14",
+                  "nearest_symbol": "ZwRemoveIoCompletion",
+                  "symbol_offset": 20
+                },
+                "second_leaf": {
+                  "module": "ntdll.dll",
+                  "rva": "0xa3e14",
+                  "nearest_symbol": "ZwRemoveIoCompletion",
+                  "symbol_offset": 20
+                },
+                "texture_clear": null
+              },
+              {
+                "tid": 233144,
+                "role": "game_dispatch_entry",
+                "stack": [
+                  {
+                    "module": "ntdll.dll",
+                    "rva": "0xa3e14",
+                    "nearest_symbol": "ZwRemoveIoCompletion",
+                    "symbol_offset": 20
+                  },
+                  {
+                    "module": "KERNELBASE.dll",
+                    "rva": "0x5e8f3",
+                    "nearest_symbol": "GetQueuedCompletionStatus",
+                    "symbol_offset": 83
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x20d60b",
+                    "nearest_symbol": "?GetTimeStamp@Monitor@AK@@YAJXZ",
+                    "symbol_offset": 70539
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x337dbec",
+                    "nearest_symbol": "msgpack_object_print_buffer",
+                    "symbol_offset": 13031468
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x175ff97",
+                    "nearest_symbol": "?SetFileLocationResolver@StreamMgr@AK@@YAXPEAVIAkFileLocationResolver@12@@Z",
+                    "symbol_offset": 7161879
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x8bc0c3",
+                    "nearest_symbol": "?luaopen_cjson@@YAHPEAUlua_State@@@Z",
+                    "symbol_offset": 2905779
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x85d10e",
+                    "nearest_symbol": "?luaopen_cjson@@YAHPEAUlua_State@@@Z",
+                    "symbol_offset": 2516734
+                  },
+                  {
+                    "module": "KERNEL32.DLL",
+                    "rva": "0x153e0",
+                    "nearest_symbol": "BaseThreadInitThunk",
+                    "symbol_offset": 16
+                  },
+                  {
+                    "module": "ntdll.dll",
+                    "rva": "0x485b",
+                    "nearest_symbol": "RtlUserThreadStart",
+                    "symbol_offset": 43
+                  }
+                ],
+                "status": "verified_two_contexts_and_bytes",
+                "cpu_between_contexts_ms": 0.0,
+                "first_leaf": {
+                  "module": "ntdll.dll",
+                  "rva": "0xa3e14",
+                  "nearest_symbol": "ZwRemoveIoCompletion",
+                  "symbol_offset": 20
+                },
+                "second_leaf": {
+                  "module": "ntdll.dll",
+                  "rva": "0xa3e14",
+                  "nearest_symbol": "ZwRemoveIoCompletion",
+                  "symbol_offset": 20
+                },
+                "texture_clear": null
+              },
+              {
+                "tid": 221084,
+                "role": "game_dispatch_entry",
+                "stack": [
+                  {
+                    "module": "ntdll.dll",
+                    "rva": "0xa3e14",
+                    "nearest_symbol": "ZwRemoveIoCompletion",
+                    "symbol_offset": 20
+                  },
+                  {
+                    "module": "KERNELBASE.dll",
+                    "rva": "0x5e8f3",
+                    "nearest_symbol": "GetQueuedCompletionStatus",
+                    "symbol_offset": 83
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x20d60b",
+                    "nearest_symbol": "?GetTimeStamp@Monitor@AK@@YAJXZ",
+                    "symbol_offset": 70539
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x337dbec",
+                    "nearest_symbol": "msgpack_object_print_buffer",
+                    "symbol_offset": 13031468
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x175ff97",
+                    "nearest_symbol": "?SetFileLocationResolver@StreamMgr@AK@@YAXPEAVIAkFileLocationResolver@12@@Z",
+                    "symbol_offset": 7161879
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x8bc0c3",
+                    "nearest_symbol": "?luaopen_cjson@@YAHPEAUlua_State@@@Z",
+                    "symbol_offset": 2905779
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x85d10e",
+                    "nearest_symbol": "?luaopen_cjson@@YAHPEAUlua_State@@@Z",
+                    "symbol_offset": 2516734
+                  },
+                  {
+                    "module": "KERNEL32.DLL",
+                    "rva": "0x153e0",
+                    "nearest_symbol": "BaseThreadInitThunk",
+                    "symbol_offset": 16
+                  },
+                  {
+                    "module": "ntdll.dll",
+                    "rva": "0x485b",
+                    "nearest_symbol": "RtlUserThreadStart",
+                    "symbol_offset": 43
+                  }
+                ],
+                "status": "verified_two_contexts_and_bytes",
+                "cpu_between_contexts_ms": 0.0,
+                "first_leaf": {
+                  "module": "ntdll.dll",
+                  "rva": "0xa3e14",
+                  "nearest_symbol": "ZwRemoveIoCompletion",
+                  "symbol_offset": 20
+                },
+                "second_leaf": {
+                  "module": "ntdll.dll",
+                  "rva": "0xa3e14",
+                  "nearest_symbol": "ZwRemoveIoCompletion",
+                  "symbol_offset": 20
+                },
+                "texture_clear": null
+              },
+              {
+                "tid": 227680,
+                "role": "game_dispatch_entry",
+                "stack": [
+                  {
+                    "module": "ntdll.dll",
+                    "rva": "0xa3e14",
+                    "nearest_symbol": "ZwRemoveIoCompletion",
+                    "symbol_offset": 20
+                  },
+                  {
+                    "module": "KERNELBASE.dll",
+                    "rva": "0x5e8f3",
+                    "nearest_symbol": "GetQueuedCompletionStatus",
+                    "symbol_offset": 83
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x20d60b",
+                    "nearest_symbol": "?GetTimeStamp@Monitor@AK@@YAJXZ",
+                    "symbol_offset": 70539
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x337dbec",
+                    "nearest_symbol": "msgpack_object_print_buffer",
+                    "symbol_offset": 13031468
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x175ff97",
+                    "nearest_symbol": "?SetFileLocationResolver@StreamMgr@AK@@YAXPEAVIAkFileLocationResolver@12@@Z",
+                    "symbol_offset": 7161879
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x8bc0c3",
+                    "nearest_symbol": "?luaopen_cjson@@YAHPEAUlua_State@@@Z",
+                    "symbol_offset": 2905779
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x85d10e",
+                    "nearest_symbol": "?luaopen_cjson@@YAHPEAUlua_State@@@Z",
+                    "symbol_offset": 2516734
+                  },
+                  {
+                    "module": "KERNEL32.DLL",
+                    "rva": "0x153e0",
+                    "nearest_symbol": "BaseThreadInitThunk",
+                    "symbol_offset": 16
+                  },
+                  {
+                    "module": "ntdll.dll",
+                    "rva": "0x485b",
+                    "nearest_symbol": "RtlUserThreadStart",
+                    "symbol_offset": 43
+                  }
+                ],
+                "status": "verified_two_contexts_and_bytes",
+                "cpu_between_contexts_ms": 0.0,
+                "first_leaf": {
+                  "module": "ntdll.dll",
+                  "rva": "0xa3e14",
+                  "nearest_symbol": "ZwRemoveIoCompletion",
+                  "symbol_offset": 20
+                },
+                "second_leaf": {
+                  "module": "ntdll.dll",
+                  "rva": "0xa3e14",
+                  "nearest_symbol": "ZwRemoveIoCompletion",
+                  "symbol_offset": 20
+                },
+                "texture_clear": null
+              },
+              {
+                "tid": 227604,
+                "role": "game_dispatch_entry",
+                "stack": [
+                  {
+                    "module": "ntdll.dll",
+                    "rva": "0xa3e14",
+                    "nearest_symbol": "ZwRemoveIoCompletion",
+                    "symbol_offset": 20
+                  },
+                  {
+                    "module": "KERNELBASE.dll",
+                    "rva": "0x5e8f3",
+                    "nearest_symbol": "GetQueuedCompletionStatus",
+                    "symbol_offset": 83
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x20d60b",
+                    "nearest_symbol": "?GetTimeStamp@Monitor@AK@@YAJXZ",
+                    "symbol_offset": 70539
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x337dbec",
+                    "nearest_symbol": "msgpack_object_print_buffer",
+                    "symbol_offset": 13031468
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x175ff97",
+                    "nearest_symbol": "?SetFileLocationResolver@StreamMgr@AK@@YAXPEAVIAkFileLocationResolver@12@@Z",
+                    "symbol_offset": 7161879
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x8bc0c3",
+                    "nearest_symbol": "?luaopen_cjson@@YAHPEAUlua_State@@@Z",
+                    "symbol_offset": 2905779
+                  },
+                  {
+                    "module": "Game_x64h.exe",
+                    "rva": "0x85d10e",
+                    "nearest_symbol": "?luaopen_cjson@@YAHPEAUlua_State@@@Z",
+                    "symbol_offset": 2516734
+                  },
+                  {
+                    "module": "KERNEL32.DLL",
+                    "rva": "0x153e0",
+                    "nearest_symbol": "BaseThreadInitThunk",
+                    "symbol_offset": 16
+                  },
+                  {
+                    "module": "ntdll.dll",
+                    "rva": "0x485b",
+                    "nearest_symbol": "RtlUserThreadStart",
+                    "symbol_offset": 43
+                  }
+                ],
+                "status": "verified_two_contexts_and_bytes",
+                "cpu_between_contexts_ms": 0.0,
+                "first_leaf": {
+                  "module": "ntdll.dll",
+                  "rva": "0xa3e14",
+                  "nearest_symbol": "ZwRemoveIoCompletion",
+                  "symbol_offset": 20
+                },
+                "second_leaf": {
+                  "module": "ntdll.dll",
+                  "rva": "0xa3e14",
+                  "nearest_symbol": "ZwRemoveIoCompletion",
+                  "symbol_offset": 20
+                },
+                "texture_clear": null
+              }
+            ]
+          },
+          "native_max_overlapping_full_observer_work_ms": 1076.8305
+        }
+      ],
+      "visible_to_touch_max_inside_ms": 1076.8305,
+      "vm_around_visible": {
+        "events": 401,
+        "by_operation_and_flags": {
+          "98/0x3000": [
+            20,
+            115916800
+          ],
+          "99/0x4000": [
+            15,
+            274432
+          ],
+          "99/0x8000": [
+            2,
+            3092480
+          ],
+          "98/0x2000": [
+            8,
+            86048768
+          ],
+          "98/0x1000": [
+            356,
+            88637440
+          ]
+        },
+        "by_tid": {
+          "232516": {
+            "98/0x3000": [
+              14,
+              103321600
+            ],
+            "99/0x4000": [
+              15,
+              274432
+            ],
+            "99/0x8000": [
+              2,
+              3092480
+            ],
+            "98/0x2000": [
+              8,
+              86048768
+            ],
+            "98/0x1000": [
+              352,
+              88580096
+            ]
+          },
+          "235072": {
+            "98/0x1000": [
+              2,
+              32768
+            ],
+            "98/0x3000": [
+              2,
+              4198400
+            ]
+          },
+          "235096": {
+            "98/0x1000": [
+              1,
+              12288
+            ],
+            "98/0x3000": [
+              2,
+              4198400
+            ]
+          },
+          "234664": {
+            "98/0x1000": [
+              1,
+              12288
+            ],
+            "98/0x3000": [
+              2,
+              4198400
+            ]
+          }
+        },
+        "interval_s": [
+          69413.1226365,
+          69414.1226365
+        ],
+        "unit": "event count and requested bytes; op98 allocation, op99 free"
+      }
+    }
+  ],
+  "all_menus": [
+    {
+      "seat": "1",
+      "round": 1,
+      "tick": 330,
+      "batch": "r1.level2",
+      "level": 2,
+      "cards": "UG_006:0,UG_007:0,UG_008:0",
+      "selected": "UG_006",
+      "participants": "1,2,3,4",
+      "common_qpc": [
+        69413.3874481,
+        69413.9584981
+      ],
+      "own_range": [
+        69413.3726365,
+        69414.6003546
+      ],
+      "whole_menu": [
+        69413.3707413,
+        69414.8173493
+      ],
+      "own_max_ms": 1076.8305,
+      "common_max_ms": null,
+      "reserves_ge_1MiB_in_own_window": [
+        {
+          "qpc": 69413.3727196,
+          "tid": 232516,
+          "requested_B": 4194304,
+          "thread_window_activity": {
+            "98/0x3000": [
+              13,
+              101908480
+            ],
+            "98/0x2000": [
+              9,
+              102629376
+            ],
+            "98/0x1000": [
+              440,
+              104755200
+            ],
+            "99/0x4000": [
+              13,
+              229376
+            ],
+            "99/0x8000": [
+              1,
+              1679360
+            ]
+          }
+        },
+        {
+          "qpc": 69413.376618,
+          "tid": 232516,
+          "requested_B": 12587008,
+          "thread_window_activity": {
+            "98/0x3000": [
+              13,
+              101908480
+            ],
+            "98/0x2000": [
+              9,
+              102629376
+            ],
+            "98/0x1000": [
+              440,
+              104755200
+            ],
+            "99/0x4000": [
+              13,
+              229376
+            ],
+            "99/0x8000": [
+              1,
+              1679360
+            ]
+          }
+        },
+        {
+          "qpc": 69413.3766417,
+          "tid": 232516,
+          "requested_B": 33558528,
+          "thread_window_activity": {
+            "98/0x3000": [
+              13,
+              101908480
+            ],
+            "98/0x2000": [
+              9,
+              102629376
+            ],
+            "98/0x1000": [
+              440,
+              104755200
+            ],
+            "99/0x4000": [
+              13,
+              229376
+            ],
+            "99/0x8000": [
+              1,
+              1679360
+            ]
+          }
+        },
+        {
+          "qpc": 69413.3766437,
+          "tid": 232516,
+          "requested_B": 33558528,
+          "thread_window_activity": {
+            "98/0x3000": [
+              13,
+              101908480
+            ],
+            "98/0x2000": [
+              9,
+              102629376
+            ],
+            "98/0x1000": [
+              440,
+              104755200
+            ],
+            "99/0x4000": [
+              13,
+              229376
+            ],
+            "99/0x8000": [
+              1,
+              1679360
+            ]
+          }
+        },
+        {
+          "qpc": 69413.3766486,
+          "tid": 232516,
+          "requested_B": 2101248,
+          "thread_window_activity": {
+            "98/0x3000": [
+              13,
+              101908480
+            ],
+            "98/0x2000": [
+              9,
+              102629376
+            ],
+            "98/0x1000": [
+              440,
+              104755200
+            ],
+            "99/0x4000": [
+              13,
+              229376
+            ],
+            "99/0x8000": [
+              1,
+              1679360
+            ]
+          }
+        },
+        {
+          "qpc": 69413.5857205,
+          "tid": 235096,
+          "requested_B": 4194304,
+          "thread_window_activity": {
+            "98/0x1000": [
+              1,
+              12288
+            ],
+            "98/0x3000": [
+              2,
+              4198400
+            ]
+          }
+        },
+        {
+          "qpc": 69413.5859879,
+          "tid": 235072,
+          "requested_B": 4194304,
+          "thread_window_activity": {
+            "98/0x1000": [
+              2,
+              32768
+            ],
+            "98/0x3000": [
+              2,
+              4198400
+            ]
+          }
+        },
+        {
+          "qpc": 69413.5862556,
+          "tid": 234664,
+          "requested_B": 4194304,
+          "thread_window_activity": {
+            "98/0x1000": [
+              3,
+              65536
+            ],
+            "98/0x3000": [
+              2,
+              4198400
+            ]
+          }
+        },
+        {
+          "qpc": 69413.6856267,
+          "tid": 232516,
+          "requested_B": 2007040,
+          "thread_window_activity": {
+            "98/0x3000": [
+              13,
+              101908480
+            ],
+            "98/0x2000": [
+              9,
+              102629376
+            ],
+            "98/0x1000": [
+              440,
+              104755200
+            ],
+            "99/0x4000": [
+              13,
+              229376
+            ],
+            "99/0x8000": [
+              1,
+              1679360
+            ]
+          }
+        },
+        {
+          "qpc": 69413.705767,
+          "tid": 232516,
+          "requested_B": 1679360,
+          "thread_window_activity": {
+            "98/0x3000": [
+              13,
+              101908480
+            ],
+            "98/0x2000": [
+              9,
+              102629376
+            ],
+            "98/0x1000": [
+              440,
+              104755200
+            ],
+            "99/0x4000": [
+              13,
+              229376
+            ],
+            "99/0x8000": [
+              1,
+              1679360
+            ]
+          }
+        },
+        {
+          "qpc": 69413.7373595,
+          "tid": 232516,
+          "requested_B": 5771264,
+          "thread_window_activity": {
+            "98/0x3000": [
+              13,
+              101908480
+            ],
+            "98/0x2000": [
+              9,
+              102629376
+            ],
+            "98/0x1000": [
+              440,
+              104755200
+            ],
+            "99/0x4000": [
+              13,
+              229376
+            ],
+            "99/0x8000": [
+              1,
+              1679360
+            ]
+          }
+        },
+        {
+          "qpc": 69413.8151629,
+          "tid": 232516,
+          "requested_B": 2232320,
+          "thread_window_activity": {
+            "98/0x3000": [
+              13,
+              101908480
+            ],
+            "98/0x2000": [
+              9,
+              102629376
+            ],
+            "98/0x1000": [
+              440,
+              104755200
+            ],
+            "99/0x4000": [
+              13,
+              229376
+            ],
+            "99/0x8000": [
+              1,
+              1679360
+            ]
+          }
+        },
+        {
+          "qpc": 69413.8667613,
+          "tid": 232516,
+          "requested_B": 1474560,
+          "thread_window_activity": {
+            "98/0x3000": [
+              13,
+              101908480
+            ],
+            "98/0x2000": [
+              9,
+              102629376
+            ],
+            "98/0x1000": [
+              440,
+              104755200
+            ],
+            "99/0x4000": [
+              13,
+              229376
+            ],
+            "99/0x8000": [
+              1,
+              1679360
+            ]
+          }
+        },
+        {
+          "qpc": 69413.882555,
+          "tid": 232516,
+          "requested_B": 1626112,
+          "thread_window_activity": {
+            "98/0x3000": [
+              13,
+              101908480
+            ],
+            "98/0x2000": [
+              9,
+              102629376
+            ],
+            "98/0x1000": [
+              440,
+              104755200
+            ],
+            "99/0x4000": [
+              13,
+              229376
+            ],
+            "99/0x8000": [
+              1,
+              1679360
+            ]
+          }
+        },
+        {
+          "qpc": 69413.9227167,
+          "tid": 232516,
+          "requested_B": 1114112,
+          "thread_window_activity": {
+            "98/0x3000": [
+              13,
+              101908480
+            ],
+            "98/0x2000": [
+              9,
+              102629376
+            ],
+            "98/0x1000": [
+              440,
+              104755200
+            ],
+            "99/0x4000": [
+              13,
+              229376
+            ],
+            "99/0x8000": [
+              1,
+              1679360
+            ]
+          }
+        }
+      ],
+      "menu_max_overlapping_ms": 1076.8305,
+      "frames_inside_own": 10,
+      "frames_inside_common": 0
+    },
+    {
+      "seat": "2",
+      "round": 1,
+      "tick": 330,
+      "batch": "r1.level2",
+      "level": 2,
+      "cards": "UG_006:0,UG_007:0,UG_008:0",
+      "selected": "UG_006",
+      "participants": "1,2,3,4",
+      "common_qpc": [
+        69413.3874481,
+        69413.9584981
+      ],
+      "own_range": [
+        69413.3729893,
+        69413.9661629
+      ],
+      "whole_menu": [
+        69413.3711196,
+        69414.6659079
+      ],
+      "own_max_ms": 30.2179,
+      "common_max_ms": 30.2179,
+      "reserves_ge_1MiB_in_own_window": [],
+      "menu_max_overlapping_ms": 30.2179,
+      "frames_inside_own": 35,
+      "frames_inside_common": 33
+    },
+    {
+      "seat": "3",
+      "round": 1,
+      "tick": 330,
+      "batch": "r1.level2",
+      "level": 2,
+      "cards": "UG_006:0,UG_007:0,UG_008:0",
+      "selected": "UG_006",
+      "participants": "1,2,3,4",
+      "common_qpc": [
+        69413.3874481,
+        69413.9584981
+      ],
+      "own_range": [
+        69413.3874481,
+        69413.964192
+      ],
+      "whole_menu": [
+        69413.3854148,
+        69414.6799877
+      ],
+      "own_max_ms": 28.5134,
+      "common_max_ms": 28.5134,
+      "reserves_ge_1MiB_in_own_window": [],
+      "menu_max_overlapping_ms": 28.5134,
+      "frames_inside_own": 34,
+      "frames_inside_common": 33
+    },
+    {
+      "seat": "4",
+      "round": 1,
+      "tick": 330,
+      "batch": "r1.level2",
+      "level": 2,
+      "cards": "UG_006:0,UG_007:0,UG_008:0",
+      "selected": "UG_006",
+      "participants": "1,2,3,4",
+      "common_qpc": [
+        69413.3874481,
+        69413.9584981
+      ],
+      "own_range": [
+        69413.3839741,
+        69413.9584981
+      ],
+      "whole_menu": [
+        69413.3818514,
+        69414.6746492
+      ],
+      "own_max_ms": 32.2909,
+      "common_max_ms": 32.2909,
+      "reserves_ge_1MiB_in_own_window": [],
+      "menu_max_overlapping_ms": 32.2909,
+      "frames_inside_own": 33,
+      "frames_inside_common": 33
+    }
+  ]
+}

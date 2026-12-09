@@ -1,0 +1,10 @@
+stage=blocked ns=Teeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee slot=2 balance=186 rank=2 hunt=1 rev=3 keep=2 keep_v=1 scale=3 scale_v=1 earn=1 owned=1 reward=0 keys=500
+PASS capacity phase=write checks=9
+stage=cold_blocked ns=Teeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee slot=2 balance=186 rank=2 hunt=1 rev=3 keep=2 keep_v=1 scale=3 scale_v=1 earn=1 owned=1 reward=0 keys=500
+stage=restored ns=Teeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee slot=2 balance=186 rank=2 hunt=1 rev=4 keep=2 keep_v=1 scale=3 scale_v=1 earn=2 owned=1 reward=1 keys=382
+stage=migrated ns=Teeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee slot=2 balance=186 rank=2 hunt=1 rev=5 keep=2 keep_v=2 scale=4 scale_v=2 earn=2 owned=1 reward=1 keys=385
+PASS capacity phase=read checks=13
+stage=cold_migrated ns=Teeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee slot=2 balance=186 rank=2 hunt=1 rev=5 keep=2 keep_v=2 scale=4 scale_v=2 earn=2 owned=1 reward=1 keys=385
+PASS capacity phase=reopen checks=6
+PASS failed migration index write preserved the exact old head; retry completed two routes with one award, recovered after a delivery failure and cold open with removed definitions. Floor-to-zero progress, downgrade refusal and historical event replay verified.
+PASS exact scaling for the maximum supported integer range; invalid migration denominator refused.

@@ -1,0 +1,1114 @@
+{
+  "target": {
+    "run": "cf0d5c31b08341a89677fd3408fa9cac",
+    "pid": 249216,
+    "image": "Game_x64h.exe",
+    "creation_filetime": 134403242578861776,
+    "source": "supervised Y3 process handle",
+    "observed_utc": "2026-11-28T07:24:17.900575+00:00",
+    "observed_qpc_s": 1882314.4930202
+  },
+  "duration_seconds": 299.354603,
+  "ordered_arms": [
+    [
+      "swap",
+      "direct",
+      "idle"
+    ],
+    [
+      "direct",
+      "idle",
+      "swap"
+    ],
+    [
+      "idle",
+      "swap",
+      "direct"
+    ],
+    [
+      "idle",
+      "direct",
+      "swap"
+    ],
+    [
+      "direct",
+      "swap",
+      "idle"
+    ],
+    [
+      "swap",
+      "idle",
+      "direct"
+    ]
+  ],
+  "checked_blocks": 18,
+  "checked_windows": 36,
+  "blocks": [
+    {
+      "block": 1,
+      "group": 1,
+      "arm": "swap",
+      "change": {
+        "process_private_B": 3485696.0,
+        "private_commit_B": -38559744,
+        "process_ws_B": 3559424.0,
+        "lua_heap_B": 7293.952000000514
+      },
+      "before": {
+        "process_private_B": 2019524608,
+        "private_commit_B": 1963499520,
+        "process_ws_B": 1801166848,
+        "lua_heap_B": 7478175.744
+      },
+      "after": {
+        "process_private_B": 2023010304.0,
+        "private_commit_B": 1924939776,
+        "process_ws_B": 1804726272.0,
+        "lua_heap_B": 7485469.696
+      },
+      "native": {
+        "work_ticks": 160,
+        "ttl_ticks": 10,
+        "requested": 80,
+        "attempts": 80,
+        "schedule_updates": 80,
+        "scheduled_peak": 5,
+        "scoped_after": 0,
+        "alive_after": 0,
+        "peak": 5,
+        "created": 80,
+        "updated": 80,
+        "released": 80,
+        "observed_dead": 80,
+        "model_matches": 80,
+        "replacements": 80
+      },
+      "template_keys": [
+        201339863,
+        201339863
+      ],
+      "window_samples": [
+        9,
+        10
+      ]
+    },
+    {
+      "block": 2,
+      "group": 1,
+      "arm": "direct",
+      "change": {
+        "process_private_B": 2240512,
+        "private_commit_B": 2240512,
+        "process_ws_B": 3227648,
+        "lua_heap_B": 4994.048000000417
+      },
+      "before": {
+        "process_private_B": 2022506496,
+        "private_commit_B": 1924435968,
+        "process_ws_B": 1804873728,
+        "lua_heap_B": 7480436.736
+      },
+      "after": {
+        "process_private_B": 2024747008,
+        "private_commit_B": 1926676480,
+        "process_ws_B": 1808101376,
+        "lua_heap_B": 7485430.784
+      },
+      "native": {
+        "work_ticks": 160,
+        "ttl_ticks": 10,
+        "requested": 80,
+        "attempts": 80,
+        "schedule_updates": 80,
+        "scheduled_peak": 5,
+        "scoped_after": 0,
+        "alive_after": 0,
+        "peak": 5,
+        "created": 80,
+        "updated": 80,
+        "released": 80,
+        "observed_dead": 80,
+        "model_matches": 80,
+        "replacements": 0
+      },
+      "template_keys": [
+        910000001,
+        910000002
+      ],
+      "window_samples": [
+        9,
+        9
+      ]
+    },
+    {
+      "block": 3,
+      "group": 1,
+      "arm": "idle",
+      "change": {
+        "process_private_B": -305152.0,
+        "private_commit_B": -634880,
+        "process_ws_B": -210944.0,
+        "lua_heap_B": 340.99200000055134
+      },
+      "before": {
+        "process_private_B": 2023938048.0,
+        "private_commit_B": 1926201344,
+        "process_ws_B": 1807820800.0,
+        "lua_heap_B": 7480419.328
+      },
+      "after": {
+        "process_private_B": 2023632896.0,
+        "private_commit_B": 1925566464,
+        "process_ws_B": 1807609856.0,
+        "lua_heap_B": 7480760.32
+      },
+      "native": {
+        "work_ticks": 160,
+        "ttl_ticks": 10,
+        "requested": 80,
+        "attempts": 80,
+        "schedule_updates": 80,
+        "scheduled_peak": 5,
+        "scoped_after": 0,
+        "alive_after": 0,
+        "peak": 0,
+        "created": 0,
+        "updated": 0,
+        "released": 0,
+        "observed_dead": 0,
+        "model_matches": 0,
+        "replacements": 0
+      },
+      "template_keys": [
+        201339863,
+        201339863
+      ],
+      "window_samples": [
+        10,
+        10
+      ]
+    },
+    {
+      "block": 4,
+      "group": 2,
+      "arm": "direct",
+      "change": {
+        "process_private_B": 2281472.0,
+        "private_commit_B": 2199552,
+        "process_ws_B": 1771520.0,
+        "lua_heap_B": 5049.343999999575
+      },
+      "before": {
+        "process_private_B": 2023596032,
+        "private_commit_B": 1925566464,
+        "process_ws_B": 1807597568,
+        "lua_heap_B": 7480381.44
+      },
+      "after": {
+        "process_private_B": 2025877504.0,
+        "private_commit_B": 1927766016,
+        "process_ws_B": 1809369088.0,
+        "lua_heap_B": 7485430.784
+      },
+      "native": {
+        "work_ticks": 160,
+        "ttl_ticks": 10,
+        "requested": 80,
+        "attempts": 80,
+        "schedule_updates": 80,
+        "scheduled_peak": 5,
+        "scoped_after": 0,
+        "alive_after": 0,
+        "peak": 5,
+        "created": 80,
+        "updated": 80,
+        "released": 80,
+        "observed_dead": 80,
+        "model_matches": 80,
+        "replacements": 0
+      },
+      "template_keys": [
+        910000001,
+        910000002
+      ],
+      "window_samples": [
+        9,
+        10
+      ]
+    },
+    {
+      "block": 5,
+      "group": 2,
+      "arm": "idle",
+      "change": {
+        "process_private_B": -219136.0,
+        "private_commit_B": -569344,
+        "process_ws_B": -247808.0,
+        "lua_heap_B": 340.99200000055134
+      },
+      "before": {
+        "process_private_B": 2024933376.0,
+        "private_commit_B": 1927217152,
+        "process_ws_B": 1809008640.0,
+        "lua_heap_B": 7480419.328
+      },
+      "after": {
+        "process_private_B": 2024714240,
+        "private_commit_B": 1926647808,
+        "process_ws_B": 1808760832,
+        "lua_heap_B": 7480760.32
+      },
+      "native": {
+        "work_ticks": 160,
+        "ttl_ticks": 10,
+        "requested": 80,
+        "attempts": 80,
+        "schedule_updates": 80,
+        "scheduled_peak": 5,
+        "scoped_after": 0,
+        "alive_after": 0,
+        "peak": 0,
+        "created": 0,
+        "updated": 0,
+        "released": 0,
+        "observed_dead": 0,
+        "model_matches": 0,
+        "replacements": 0
+      },
+      "template_keys": [
+        201339863,
+        201339863
+      ],
+      "window_samples": [
+        10,
+        9
+      ]
+    },
+    {
+      "block": 6,
+      "group": 2,
+      "arm": "swap",
+      "change": {
+        "process_private_B": 2752512.0,
+        "private_commit_B": 2752512,
+        "process_ws_B": 2322432.0,
+        "lua_heap_B": 5051.391999999993
+      },
+      "before": {
+        "process_private_B": 2024714240.0,
+        "private_commit_B": 1926647808,
+        "process_ws_B": 1808760832.0,
+        "lua_heap_B": 7480363.008
+      },
+      "after": {
+        "process_private_B": 2027466752.0,
+        "private_commit_B": 1929400320,
+        "process_ws_B": 1811083264.0,
+        "lua_heap_B": 7485414.4
+      },
+      "native": {
+        "work_ticks": 160,
+        "ttl_ticks": 10,
+        "requested": 80,
+        "attempts": 80,
+        "schedule_updates": 80,
+        "scheduled_peak": 5,
+        "scoped_after": 0,
+        "alive_after": 0,
+        "peak": 5,
+        "created": 80,
+        "updated": 80,
+        "released": 80,
+        "observed_dead": 80,
+        "model_matches": 80,
+        "replacements": 80
+      },
+      "template_keys": [
+        201339863,
+        201339863
+      ],
+      "window_samples": [
+        10,
+        10
+      ]
+    },
+    {
+      "block": 7,
+      "group": 3,
+      "arm": "idle",
+      "change": {
+        "process_private_B": -225280.0,
+        "private_commit_B": -389120,
+        "process_ws_B": -174080.0,
+        "lua_heap_B": 340.99200000055134
+      },
+      "before": {
+        "process_private_B": 2026520576.0,
+        "private_commit_B": 1928646656,
+        "process_ws_B": 1810700288.0,
+        "lua_heap_B": 7480419.328
+      },
+      "after": {
+        "process_private_B": 2026295296,
+        "private_commit_B": 1928257536,
+        "process_ws_B": 1810526208,
+        "lua_heap_B": 7480760.32
+      },
+      "native": {
+        "work_ticks": 160,
+        "ttl_ticks": 10,
+        "requested": 80,
+        "attempts": 80,
+        "schedule_updates": 80,
+        "scheduled_peak": 5,
+        "scoped_after": 0,
+        "alive_after": 0,
+        "peak": 0,
+        "created": 0,
+        "updated": 0,
+        "released": 0,
+        "observed_dead": 0,
+        "model_matches": 0,
+        "replacements": 0
+      },
+      "template_keys": [
+        201339863,
+        201339863
+      ],
+      "window_samples": [
+        10,
+        9
+      ]
+    },
+    {
+      "block": 8,
+      "group": 3,
+      "arm": "swap",
+      "change": {
+        "process_private_B": -22859776.0,
+        "private_commit_B": -22364160,
+        "process_ws_B": -23347200.0,
+        "lua_heap_B": 5051.391999999993
+      },
+      "before": {
+        "process_private_B": 2026295296.0,
+        "private_commit_B": 1928228864,
+        "process_ws_B": 1810526208.0,
+        "lua_heap_B": 7480363.008
+      },
+      "after": {
+        "process_private_B": 2003435520.0,
+        "private_commit_B": 1905864704,
+        "process_ws_B": 1787179008.0,
+        "lua_heap_B": 7485414.4
+      },
+      "native": {
+        "work_ticks": 160,
+        "ttl_ticks": 10,
+        "requested": 80,
+        "attempts": 80,
+        "schedule_updates": 80,
+        "scheduled_peak": 5,
+        "scoped_after": 0,
+        "alive_after": 0,
+        "peak": 5,
+        "created": 80,
+        "updated": 80,
+        "released": 80,
+        "observed_dead": 80,
+        "model_matches": 80,
+        "replacements": 80
+      },
+      "template_keys": [
+        201339863,
+        201339863
+      ],
+      "window_samples": [
+        10,
+        10
+      ]
+    },
+    {
+      "block": 9,
+      "group": 3,
+      "arm": "direct",
+      "change": {
+        "process_private_B": 1843200,
+        "private_commit_B": 1220608,
+        "process_ws_B": 1122304,
+        "lua_heap_B": 4994.048000000417
+      },
+      "before": {
+        "process_private_B": 2002485248,
+        "private_commit_B": 1905012736,
+        "process_ws_B": 1786822656,
+        "lua_heap_B": 7480436.736
+      },
+      "after": {
+        "process_private_B": 2004328448,
+        "private_commit_B": 1906233344,
+        "process_ws_B": 1787944960,
+        "lua_heap_B": 7485430.784
+      },
+      "native": {
+        "work_ticks": 160,
+        "ttl_ticks": 10,
+        "requested": 80,
+        "attempts": 80,
+        "schedule_updates": 80,
+        "scheduled_peak": 5,
+        "scoped_after": 0,
+        "alive_after": 0,
+        "peak": 5,
+        "created": 80,
+        "updated": 80,
+        "released": 80,
+        "observed_dead": 80,
+        "model_matches": 80,
+        "replacements": 0
+      },
+      "template_keys": [
+        910000001,
+        910000002
+      ],
+      "window_samples": [
+        9,
+        9
+      ]
+    },
+    {
+      "block": 10,
+      "group": 4,
+      "arm": "idle",
+      "change": {
+        "process_private_B": -147456.0,
+        "private_commit_B": -385024,
+        "process_ws_B": -122880.0,
+        "lua_heap_B": 340.99200000055134
+      },
+      "before": {
+        "process_private_B": 2003369984.0,
+        "private_commit_B": 1905512448,
+        "process_ws_B": 1787756544.0,
+        "lua_heap_B": 7480427.52
+      },
+      "after": {
+        "process_private_B": 2003222528.0,
+        "private_commit_B": 1905127424,
+        "process_ws_B": 1787633664.0,
+        "lua_heap_B": 7480768.512
+      },
+      "native": {
+        "work_ticks": 160,
+        "ttl_ticks": 10,
+        "requested": 80,
+        "attempts": 80,
+        "schedule_updates": 80,
+        "scheduled_peak": 5,
+        "scoped_after": 0,
+        "alive_after": 0,
+        "peak": 0,
+        "created": 0,
+        "updated": 0,
+        "released": 0,
+        "observed_dead": 0,
+        "model_matches": 0,
+        "replacements": 0
+      },
+      "template_keys": [
+        201339863,
+        201339863
+      ],
+      "window_samples": [
+        10,
+        10
+      ]
+    },
+    {
+      "block": 11,
+      "group": 4,
+      "arm": "direct",
+      "change": {
+        "process_private_B": 1736704.0,
+        "private_commit_B": 2260992,
+        "process_ws_B": 1048576.0,
+        "lua_heap_B": 5050.367999999784
+      },
+      "before": {
+        "process_private_B": 2003222528,
+        "private_commit_B": 1905127424,
+        "process_ws_B": 1787637760,
+        "lua_heap_B": 7480389.632
+      },
+      "after": {
+        "process_private_B": 2004959232.0,
+        "private_commit_B": 1907388416,
+        "process_ws_B": 1788686336.0,
+        "lua_heap_B": 7485440.0
+      },
+      "native": {
+        "work_ticks": 160,
+        "ttl_ticks": 10,
+        "requested": 80,
+        "attempts": 80,
+        "schedule_updates": 80,
+        "scheduled_peak": 5,
+        "scoped_after": 0,
+        "alive_after": 0,
+        "peak": 5,
+        "created": 80,
+        "updated": 80,
+        "released": 80,
+        "observed_dead": 80,
+        "model_matches": 80,
+        "replacements": 0
+      },
+      "template_keys": [
+        910000001,
+        910000002
+      ],
+      "window_samples": [
+        9,
+        10
+      ]
+    },
+    {
+      "block": 12,
+      "group": 4,
+      "arm": "swap",
+      "change": {
+        "process_private_B": 1810432.0,
+        "private_commit_B": 1658880,
+        "process_ws_B": 1001472.0,
+        "lua_heap_B": 4995.072000000626
+      },
+      "before": {
+        "process_private_B": 2004115456.0,
+        "private_commit_B": 1906167808,
+        "process_ws_B": 1788532736.0,
+        "lua_heap_B": 7480427.52
+      },
+      "after": {
+        "process_private_B": 2005925888.0,
+        "private_commit_B": 1907826688,
+        "process_ws_B": 1789534208.0,
+        "lua_heap_B": 7485422.592
+      },
+      "native": {
+        "work_ticks": 160,
+        "ttl_ticks": 10,
+        "requested": 80,
+        "attempts": 80,
+        "schedule_updates": 80,
+        "scheduled_peak": 5,
+        "scoped_after": 0,
+        "alive_after": 0,
+        "peak": 5,
+        "created": 80,
+        "updated": 80,
+        "released": 80,
+        "observed_dead": 80,
+        "model_matches": 80,
+        "replacements": 80
+      },
+      "template_keys": [
+        201339863,
+        201339863
+      ],
+      "window_samples": [
+        10,
+        10
+      ]
+    },
+    {
+      "block": 13,
+      "group": 5,
+      "arm": "direct",
+      "change": {
+        "process_private_B": 892928.0,
+        "private_commit_B": 761856,
+        "process_ws_B": 376832.0,
+        "lua_heap_B": 4994.048000000417
+      },
+      "before": {
+        "process_private_B": 2006982656,
+        "private_commit_B": 1908883456,
+        "process_ws_B": 1790058496,
+        "lua_heap_B": 7480445.952
+      },
+      "after": {
+        "process_private_B": 2007875584.0,
+        "private_commit_B": 1909645312,
+        "process_ws_B": 1790435328.0,
+        "lua_heap_B": 7485440.0
+      },
+      "native": {
+        "work_ticks": 160,
+        "ttl_ticks": 10,
+        "requested": 80,
+        "attempts": 80,
+        "schedule_updates": 80,
+        "scheduled_peak": 5,
+        "scoped_after": 0,
+        "alive_after": 0,
+        "peak": 5,
+        "created": 80,
+        "updated": 80,
+        "released": 80,
+        "observed_dead": 80,
+        "model_matches": 80,
+        "replacements": 0
+      },
+      "template_keys": [
+        910000001,
+        910000002
+      ],
+      "window_samples": [
+        9,
+        10
+      ]
+    },
+    {
+      "block": 14,
+      "group": 5,
+      "arm": "swap",
+      "change": {
+        "process_private_B": 1290240.0,
+        "private_commit_B": 811008,
+        "process_ws_B": 442368.0,
+        "lua_heap_B": 4995.072000000626
+      },
+      "before": {
+        "process_private_B": 2006675456.0,
+        "private_commit_B": 1909055488,
+        "process_ws_B": 1789956096.0,
+        "lua_heap_B": 7480427.52
+      },
+      "after": {
+        "process_private_B": 2007965696,
+        "private_commit_B": 1909866496,
+        "process_ws_B": 1790398464,
+        "lua_heap_B": 7485422.592
+      },
+      "native": {
+        "work_ticks": 160,
+        "ttl_ticks": 10,
+        "requested": 80,
+        "attempts": 80,
+        "schedule_updates": 80,
+        "scheduled_peak": 5,
+        "scoped_after": 0,
+        "alive_after": 0,
+        "peak": 5,
+        "created": 80,
+        "updated": 80,
+        "released": 80,
+        "observed_dead": 80,
+        "model_matches": 80,
+        "replacements": 80
+      },
+      "template_keys": [
+        201339863,
+        201339863
+      ],
+      "window_samples": [
+        10,
+        9
+      ]
+    },
+    {
+      "block": 15,
+      "group": 5,
+      "arm": "idle",
+      "change": {
+        "process_private_B": 2355200.0,
+        "private_commit_B": 1957888,
+        "process_ws_B": 25475072.0,
+        "lua_heap_B": 340.99200000055134
+      },
+      "before": {
+        "process_private_B": 2007117824.0,
+        "private_commit_B": 1909227520,
+        "process_ws_B": 1790199808.0,
+        "lua_heap_B": 7480427.52
+      },
+      "after": {
+        "process_private_B": 2009473024,
+        "private_commit_B": 1911185408,
+        "process_ws_B": 1815674880,
+        "lua_heap_B": 7480768.512
+      },
+      "native": {
+        "work_ticks": 160,
+        "ttl_ticks": 10,
+        "requested": 80,
+        "attempts": 80,
+        "schedule_updates": 80,
+        "scheduled_peak": 5,
+        "scoped_after": 0,
+        "alive_after": 0,
+        "peak": 0,
+        "created": 0,
+        "updated": 0,
+        "released": 0,
+        "observed_dead": 0,
+        "model_matches": 0,
+        "replacements": 0
+      },
+      "template_keys": [
+        201339863,
+        201339863
+      ],
+      "window_samples": [
+        10,
+        9
+      ]
+    },
+    {
+      "block": 16,
+      "group": 6,
+      "arm": "swap",
+      "change": {
+        "process_private_B": 3297280.0,
+        "private_commit_B": 3293184,
+        "process_ws_B": 1978368.0,
+        "lua_heap_B": 5050.367999999784
+      },
+      "before": {
+        "process_private_B": 2009473024.0,
+        "private_commit_B": 1911185408,
+        "process_ws_B": 1815674880.0,
+        "lua_heap_B": 7480372.224
+      },
+      "after": {
+        "process_private_B": 2012770304.0,
+        "private_commit_B": 1914478592,
+        "process_ws_B": 1817653248.0,
+        "lua_heap_B": 7485422.592
+      },
+      "native": {
+        "work_ticks": 160,
+        "ttl_ticks": 10,
+        "requested": 80,
+        "attempts": 80,
+        "schedule_updates": 80,
+        "scheduled_peak": 5,
+        "scoped_after": 0,
+        "alive_after": 0,
+        "peak": 5,
+        "created": 80,
+        "updated": 80,
+        "released": 80,
+        "observed_dead": 80,
+        "model_matches": 80,
+        "replacements": 80
+      },
+      "template_keys": [
+        201339863,
+        201339863
+      ],
+      "window_samples": [
+        10,
+        10
+      ]
+    },
+    {
+      "block": 17,
+      "group": 6,
+      "arm": "idle",
+      "change": {
+        "process_private_B": -765952,
+        "private_commit_B": -765952,
+        "process_ws_B": -712704,
+        "lua_heap_B": 340.99200000055134
+      },
+      "before": {
+        "process_private_B": 2012700672,
+        "private_commit_B": 1914408960,
+        "process_ws_B": 1817927680,
+        "lua_heap_B": 7480427.52
+      },
+      "after": {
+        "process_private_B": 2011934720,
+        "private_commit_B": 1913643008,
+        "process_ws_B": 1817214976,
+        "lua_heap_B": 7480768.512
+      },
+      "native": {
+        "work_ticks": 160,
+        "ttl_ticks": 10,
+        "requested": 80,
+        "attempts": 80,
+        "schedule_updates": 80,
+        "scheduled_peak": 5,
+        "scoped_after": 0,
+        "alive_after": 0,
+        "peak": 0,
+        "created": 0,
+        "updated": 0,
+        "released": 0,
+        "observed_dead": 0,
+        "model_matches": 0,
+        "replacements": 0
+      },
+      "template_keys": [
+        201339863,
+        201339863
+      ],
+      "window_samples": [
+        9,
+        9
+      ]
+    },
+    {
+      "block": 18,
+      "group": 6,
+      "arm": "direct",
+      "change": {
+        "process_private_B": 2119680.0,
+        "private_commit_B": 2134016,
+        "process_ws_B": 1751040.0,
+        "lua_heap_B": 5050.367999999784
+      },
+      "before": {
+        "process_private_B": 2011949056.0,
+        "private_commit_B": 1913643008,
+        "process_ws_B": 1817323520.0,
+        "lua_heap_B": 7480389.632
+      },
+      "after": {
+        "process_private_B": 2014068736.0,
+        "private_commit_B": 1915777024,
+        "process_ws_B": 1819074560.0,
+        "lua_heap_B": 7485440.0
+      },
+      "native": {
+        "work_ticks": 160,
+        "ttl_ticks": 10,
+        "requested": 80,
+        "attempts": 80,
+        "schedule_updates": 80,
+        "scheduled_peak": 5,
+        "scoped_after": 0,
+        "alive_after": 0,
+        "peak": 5,
+        "created": 80,
+        "updated": 80,
+        "released": 80,
+        "observed_dead": 80,
+        "model_matches": 80,
+        "replacements": 0
+      },
+      "template_keys": [
+        910000001,
+        910000002
+      ],
+      "window_samples": [
+        10,
+        10
+      ]
+    }
+  ],
+  "comparisons": {
+    "swap_minus_direct": {
+      "process_private_B": {
+        "paired_values": [
+          1245184.0,
+          471040.0,
+          -24702976.0,
+          73728.0,
+          397312.0,
+          1177600.0
+        ],
+        "median": 434176.0,
+        "mean": -3556352.0,
+        "median_excluding_first_group": 397312.0,
+        "mean_excluding_first_group": -4516659.2,
+        "positive": 5,
+        "negative": 1
+      },
+      "private_commit_B": {
+        "paired_values": [
+          -40800256,
+          552960,
+          -23584768,
+          -602112,
+          49152,
+          1159168
+        ],
+        "median": -276480.0,
+        "mean": -10537642.666666666,
+        "median_excluding_first_group": 49152,
+        "mean_excluding_first_group": -4485120,
+        "positive": 3,
+        "negative": 3
+      },
+      "process_ws_B": {
+        "paired_values": [
+          331776.0,
+          550912.0,
+          -24469504.0,
+          -47104.0,
+          65536.0,
+          227328.0
+        ],
+        "median": 146432.0,
+        "mean": -3890176.0,
+        "median_excluding_first_group": 65536.0,
+        "mean_excluding_first_group": -4734566.4,
+        "positive": 4,
+        "negative": 2
+      },
+      "lua_heap_B": {
+        "paired_values": [
+          2299.904000000097,
+          2.0480000004172325,
+          57.34399999957532,
+          -55.295999999158084,
+          1.0240000002086163,
+          0.0
+        ],
+        "median": 1.5360000003129244,
+        "mean": 384.1706666668567,
+        "median_excluding_first_group": 1.0240000002086163,
+        "mean_excluding_first_group": 1.0240000002086163,
+        "positive": 4,
+        "negative": 1
+      }
+    },
+    "direct_minus_idle": {
+      "process_private_B": {
+        "paired_values": [
+          2545664.0,
+          2500608.0,
+          2068480.0,
+          1884160.0,
+          -1462272.0,
+          2885632.0
+        ],
+        "median": 2284544.0,
+        "mean": 1737045.3333333333,
+        "median_excluding_first_group": 2068480.0,
+        "mean_excluding_first_group": 1575321.6,
+        "positive": 5,
+        "negative": 1
+      },
+      "private_commit_B": {
+        "paired_values": [
+          2875392,
+          2768896,
+          1609728,
+          2646016,
+          -1196032,
+          2899968
+        ],
+        "median": 2707456.0,
+        "mean": 1933994.6666666667,
+        "median_excluding_first_group": 2646016,
+        "mean_excluding_first_group": 1745715.2,
+        "positive": 5,
+        "negative": 1
+      },
+      "process_ws_B": {
+        "paired_values": [
+          3438592.0,
+          2019328.0,
+          1296384.0,
+          1171456.0,
+          -25098240.0,
+          2463744.0
+        ],
+        "median": 1657856.0,
+        "mean": -2451456.0,
+        "median_excluding_first_group": 1296384.0,
+        "mean_excluding_first_group": -3629465.6,
+        "positive": 5,
+        "negative": 1
+      },
+      "lua_heap_B": {
+        "paired_values": [
+          4653.055999999866,
+          4708.351999999024,
+          4653.055999999866,
+          4709.375999999233,
+          4653.055999999866,
+          4709.375999999233
+        ],
+        "median": 4680.703999999445,
+        "mean": 4681.045333332848,
+        "median_excluding_first_group": 4708.351999999024,
+        "mean_excluding_first_group": 4686.643199999444,
+        "positive": 6,
+        "negative": 0
+      }
+    },
+    "swap_minus_idle": {
+      "process_private_B": {
+        "paired_values": [
+          3790848.0,
+          2971648.0,
+          -22634496.0,
+          1957888.0,
+          -1064960.0,
+          4063232.0
+        ],
+        "median": 2464768.0,
+        "mean": -1819306.6666666667,
+        "median_excluding_first_group": 1957888.0,
+        "mean_excluding_first_group": -2941337.6,
+        "positive": 4,
+        "negative": 2
+      },
+      "private_commit_B": {
+        "paired_values": [
+          -37924864,
+          3321856,
+          -21975040,
+          2043904,
+          -1146880,
+          4059136
+        ],
+        "median": 448512.0,
+        "mean": -8603648,
+        "median_excluding_first_group": 2043904,
+        "mean_excluding_first_group": -2739404.8,
+        "positive": 3,
+        "negative": 3
+      },
+      "process_ws_B": {
+        "paired_values": [
+          3770368.0,
+          2570240.0,
+          -23173120.0,
+          1124352.0,
+          -25032704.0,
+          2691072.0
+        ],
+        "median": 1847296.0,
+        "mean": -6341632.0,
+        "median_excluding_first_group": 1124352.0,
+        "mean_excluding_first_group": -8364032.0,
+        "positive": 4,
+        "negative": 2
+      },
+      "lua_heap_B": {
+        "paired_values": [
+          6952.959999999963,
+          4710.399999999441,
+          4710.399999999441,
+          4654.0800000000745,
+          4654.0800000000745,
+          4709.375999999233
+        ],
+        "median": 4709.887999999337,
+        "mean": 5065.215999999705,
+        "median_excluding_first_group": 4709.375999999233,
+        "mean_excluding_first_group": 4687.667199999652,
+        "positive": 6,
+        "negative": 0
+      }
+    }
+  },
+  "native_units_created": 960,
+  "native_removals_confirmed": 960
+}

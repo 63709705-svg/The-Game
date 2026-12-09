@@ -1,0 +1,38 @@
+test_scroll_rewards_offline
+PASS all four relics appear in exactly three of the four possible opening samples; no duplicates, two seats, stable queued/displayed offers
+PASS each of three hidden legal bonuses can be drawn, both owners independently credited once, replays consume no RNG, one physical extra per parent, no nested renewal
+PASS held and banned bonuses completely exhaust both seats; zero random grants yet one extra, two skip notices, no frozen queue; old receipt and parent rejected after restart
+PASS a sole eligible bonus, synchronous reentry and opening callback, departed peer excluded, one personal award plus one bonus
+PASS extra chest excludes the scroll even for its non-owner; one seat empty, other seat takes its own eligible relic and play resumes
+test_relic_queue_offline
+PASS same tick level,event,relic,attune; own spell follow-up and newly earned attunement counted once, objective deduplicated
+PASS same tick event,level,attune,relic; own spell follow-up and newly earned attunement counted once, objective deduplicated
+PASS same tick relic,level,attune,event; own spell follow-up and newly earned attunement counted once, objective deduplicated
+PASS four chests in stable order: three cards, own/ban filtering, one empty seat, all empty, replay, stale/foreign claims and reentrant notice
+PASS old session closed, fresh round opens same physical ID with fresh inventory and ban list; disconnected seat forfeits its claim
+PASS previous-tick chest before two levels earned on the following tick; same-tick event and chest follow levels 2 and 3, ten unique awards
+PASS terminal tick records earned level before settlement and cancels the unopened upgrade, event and chest
+test_relic_chest_offline
+EN_005: 1 swept projectile hits, opened on tick 1235; lowest contacting seat 2; awards 1
+EN_012: 2 swept projectile hits, destroyed on tick 1300; lowest contacting seat 0; awards 0
+PASS first collision: rock wins tie with chest
+PASS first collision: nearer moving hero absorbs shot before chest
+PASS no valid spawn, retry, 121cm outside, ghost excluded, boss/round cleanup, round-scoped IDs and stale hits
+PASS actual reward dispatcher: concurrent two-seat contact opened one chest, four eligible owners each claimed once, replay rejected; 3600 skipped occupied slot, second box at 6000
+test_extra_chest_offline
+PASS seats 1/2: one reservation, one retry, natural retained, one extra at (0,500), actual projectile hit only extra; parent propagated, chains and old receipts rejected, pending cleared
+PASS seats 2/1: one reservation, one retry, natural retained, one extra at (0,500), actual projectile hit only extra; parent propagated, chains and old receipts rejected, pending cleared
+PASS boss: pause withheld extra; later natural spawned beside existing extra, cleanup retired both exactly once, no late damage or awards
+PASS round_ended: pause withheld extra; later natural spawned beside existing extra, cleanup retired both exactly once, no late damage or awards
+test_relic_effects_offline
+RL_004 retroactive 10 then 20; RL_005 level 4 then 9; actual 40-point hit at armor 40; RL_014 155/175/195/200, duplicate and ghost guarded; seats and reset isolated
+test_banish_offline
+PASS personal ID list, foreign/empty/stale requests, basic banishment 3->2 without refill, clears pin, event general fallback, relic query contract only
+PASS imprint ban across successive events, last-card refusal keeps remaining use, same event after new round offers ID again
+PASS filtered-empty plus soft cap: only the affected seat advances, empty notice once, no compensation minted, queued event and team simulation resume
+PASS expanded levels 3-25 including slot milestones, late spell pools and personal ownership
+PASS same-batch paid reroll excludes the banished ID; peer can still choose it
+test_new_spell_followup_offline
+PASS normal four-seat learn/hold, peer keeps its offer, duplicate and foreign receipts, disconnect, fresh child timeout and same-tick event
+PASS live expanded rewards at 3/13/20 preserve slot starting levels 1/3/4 through their personal follow-ups; no duplicate awards
+PASS one valid card, empty personal pool retains acquisition, future batch intact, prior-round receipt rejected

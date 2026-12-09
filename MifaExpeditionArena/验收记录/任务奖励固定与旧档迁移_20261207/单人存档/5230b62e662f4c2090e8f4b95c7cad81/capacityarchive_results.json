@@ -1,0 +1,117 @@
+{
+  "passed": true,
+  "slot": 2,
+  "namespace": "Tae444c3829b64f898172fe3074d69640",
+  "processes": {
+    "write": {
+      "run": "5230b62e662f4c2090e8f4b95c7cad81",
+      "pid": 313304,
+      "closed_qpc": 260483.6989839,
+      "remaining": 0,
+      "cases": [
+        "isolated_profile_empty",
+        "filled_real_slot",
+        "new_501st_key_refused",
+        "native_account_write_refused",
+        "active_head_same_bytes",
+        "blocked_assets",
+        "full_unchanged",
+        "old_receipt_unchanged",
+        "original_owned_receipt"
+      ]
+    },
+    "read": {
+      "run": "72b4648ce8e846c696e3e59c9503354e",
+      "pid": 315472,
+      "closed_qpc": 260518.6534943,
+      "remaining": 0,
+      "cases": [
+        "cold_blocked_assets",
+        "full_unchanged",
+        "old_receipt_unchanged",
+        "original_owned_receipt",
+        "freed_only_run_filler",
+        "restored_assets",
+        "one_new_grant",
+        "restored_replay_unchanged",
+        "migrated_assets",
+        "migration_runs_once",
+        "inherited_and_scaled",
+        "old_receipt_unchanged",
+        "original_owned_receipt"
+      ]
+    },
+    "reopen": {
+      "run": "6d3981d0f1b4432e84e3edac8917b007",
+      "pid": 316344,
+      "closed_qpc": 260550.3555891,
+      "remaining": 0,
+      "cases": [
+        "cold_migrated_assets",
+        "cold_migration_preserved",
+        "old_receipt_unchanged",
+        "original_owned_receipt",
+        "cold_grant_replayed_once",
+        "original_legacy_backup"
+      ]
+    }
+  },
+  "states": {
+    "blocked": {
+      "rev": 3,
+      "keep": 2,
+      "keep_v": 1,
+      "scale": 3,
+      "scale_v": 1,
+      "earn": 1,
+      "reward": 0,
+      "keys": 500
+    },
+    "cold_blocked": {
+      "rev": 3,
+      "keep": 2,
+      "keep_v": 1,
+      "scale": 3,
+      "scale_v": 1,
+      "earn": 1,
+      "reward": 0,
+      "keys": 500
+    },
+    "restored": {
+      "rev": 4,
+      "keep": 2,
+      "keep_v": 1,
+      "scale": 3,
+      "scale_v": 1,
+      "earn": 2,
+      "reward": 1,
+      "keys": 382
+    },
+    "migrated": {
+      "rev": 5,
+      "keep": 2,
+      "keep_v": 2,
+      "scale": 4,
+      "scale_v": 2,
+      "earn": 2,
+      "reward": 1,
+      "keys": 385
+    },
+    "cold_migrated": {
+      "rev": 5,
+      "keep": 2,
+      "keep_v": 2,
+      "scale": 4,
+      "scale_v": 2,
+      "earn": 2,
+      "reward": 1,
+      "keys": 385
+    }
+  },
+  "head_chunks": 5,
+  "disk_receipt_ids": [
+    "objective.1",
+    "objective.2",
+    "goal.4"
+  ]
+}

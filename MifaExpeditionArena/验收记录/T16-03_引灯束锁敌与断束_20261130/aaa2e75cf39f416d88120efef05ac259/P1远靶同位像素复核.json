@@ -1,0 +1,47 @@
+{
+  "seat": 1,
+  "run": "aaa2e75cf39f416d88120efef05ac259",
+  "size": [
+    1280,
+    720
+  ],
+  "ticks": {
+    "idle": 204,
+    "lit": 219
+  },
+  "source_and_target_pixels": [
+    [
+      640.0,
+      351.25333333333333
+    ],
+    [
+      446.24666666666667,
+      231.40000000000003
+    ]
+  ],
+  "paired_endpoint_drift_px": 0.0,
+  "bands": [
+    {
+      "offset_pixels": 0,
+      "positions": 61,
+      "warm": 61,
+      "warm_and_changed": 61,
+      "changed": 61
+    },
+    {
+      "offset_pixels": -22,
+      "positions": 61,
+      "warm": 0,
+      "warm_and_changed": 0,
+      "changed": 2
+    },
+    {
+      "offset_pixels": 22,
+      "positions": 61,
+      "warm": 2,
+      "warm_and_changed": 0,
+      "changed": 12
+    }
+  ],
+  "criterion": "61 equally spaced positions over the middle 60% of the segment. At each position search ±3 perpendicular pixels for warm RGB (R≥190, G≥115, R≥G−4, R−B≥35, G−B≥15) and total RGB change ≥55 from the idle screenshot. Two displaced bands at ±22 px use the same method."
+}

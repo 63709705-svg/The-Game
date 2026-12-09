@@ -1,0 +1,112 @@
+{
+  "项目": "AU_002 岔光束",
+  "记录日期": "2026-11-30",
+  "口径": "随包 Python 调用本机 Y3 lua54.dll。使用正式构筑、索敌、时钟及伤害结算代码，单位与网络环境为离线替身。",
+  "前置核对": {
+    "未改动版本的基础光束": "1束打1只，实扣104",
+    "新增第一层用例在旧版终止": "cannot learn AU_002",
+    "原战斗脚本指纹": "21bfb242575ffb404168dee968828527df02bc7948d4f6ca7aec4b67fcb6a1c0"
+  },
+  "专项脚本": "../../playtest_assets/test_fork_beam_edges_offline.lua",
+  "脚本SHA256": "dfe479cb99affbe4766fc9865011f279db7d56acd01f69562902fa2bf4abdf8e",
+  "正式分束脚本SHA256": "28d4a87f55ae059a88a786b6e5bedb5f301efd1b526e40548e9c3111a2441fd8",
+  "Lua运行器": "../T16-02_贯烛矢穿透与构筑_20261130/离线复跑/run_lua54.py",
+  "短检查输出": {
+    "test_fork_beam_edges_offline": [
+      "PASS rank 0: 1 distinct targets, 104.000000 each, 104.000000 combined",
+      "PASS rank 1: 2 distinct targets, 62.400000 each, 124.800000 combined",
+      "PASS rank 2: 3 distinct targets, 48.533333 each, 145.600000 combined",
+      "PASS rank 3: 4 distinct targets, 41.600000 each, 166.400000 combined",
+      "PASS rank 4: 5 distinct targets, 37.440000 each, 187.200000 combined",
+      "PASS rank 5: 6 distinct targets, 34.666667 each, 208.000000 combined",
+      "PASS rank 6: 7 distinct targets, 32.685714 each, 228.800000 combined",
+      "PASS rank six with 1-2 targets: empty slots stay empty, surviving slot and cadence persist, returning to 750 cm creates a new lock",
+      "PASS taking the imprint during a held lock: no free pulse or clock reset, next due tick applies two equal shares",
+      "PASS fork + seeking + four power ranks: highest current HP and stable tie ID, two HP deltas of 109.2",
+      "PASS overlapping owners: shared target takes 62.4 and 104 independently; pause adds no hit and peer departure preserves both owner locks",
+      "PASS individual lethal hit: one death, no same-tick replacement hit, surviving branch fires on time, vacant branch refills on next pulse",
+      "PASS synchronous finish on first lethal hit: one death, one pulse, zero damage to the other enemy, all locks removed"
+    ],
+    "test_beam_edges_offline": [
+      "PASS base game gate and expansion filter: allies, objectives, invulnerable units and 750.01 cm are skipped; the lower ID wins a tie at exactly 750 cm; replayed hit key is rejected.",
+      "PASS duplicate requests every tick: the shared damage gate admits only ticks 0, 11 and 22.",
+      "PASS both endpoints move: one visual updates its midpoint, heading (53.13 to 126.87 degrees) and length (500 to 200 cm); settlement removes it.",
+      "PASS boundary crossed on tick 22: zero damage from the old lock on that tick and for two intervals outside; returning inside creates a distinct lock.",
+      "PASS sustained lock for 200 active ticks: 19 unique 104-point pulses, 10/11 ticks apart, all on the original target despite a closer enemy and 15 paused callbacks.",
+      "PASS two owners on one target: distinct locks; a departing owner stops at one hit while the other reaches three; removing the target clears the remaining beam.",
+      "PASS lethal pulse with synchronous settlement: one death receipt, spare target unharmed and the beam fully released."
+    ],
+    "test_seeking_beam_edges_offline": [
+      "PASS owner and spell isolation, one-rank cap; bare 104 vs 140.4, four power ranks 145.6 vs 182 and spell level two 160.16 vs 200.2.",
+      "PASS current absolute health beats maximum, percentage and distance; an equal-health tie at 750 cm goes to the lower stable ID. Dead, invulnerable, friendly, objective and outside units are excluded.",
+      "PASS an existing lock survives falling below another target in health; moving out forfeits the old lock and the next acquisition ranks again.",
+      "PASS acquiring the imprint during a paused lock preserves the target, upgrades the next pulse, and applies the new priority on the next lock."
+    ],
+    "test_beam_room_offline": [
+      "PASS SP_001 simulated short room: 28 cases, 5 ordered locking events, 11 pulse and 11 damage receipts."
+    ],
+    "test_seeking_room_offline": [
+      "PASS SP_001/AU_003 paired normal reward, held lock, live boundary and per-owner damage: 23 cases, 3 lock and 12 damage receipts. Seal reward callback simulated."
+    ],
+    "test_stepmark_room_offline": [
+      "PASS simulated two-seat Step Mark progression and contact: 25 cases, four marks, three blasts, five enemy HP receipts. Seal reward entry is simulated here."
+    ]
+  },
+  "历史五组复验": {
+    "改动前SHA256": "c7afe539201c2ef88ea25713055adc2765ebbdfa9ed6bd12206b5375f6cbb59a",
+    "改动后SHA256": "c7afe539201c2ef88ea25713055adc2765ebbdfa9ed6bd12206b5375f6cbb59a",
+    "输出相同": true,
+    "原始核对结果": {
+      "lua54_sha256": "4a377a8c21fb1a697ad34e9f98fb87f9d8b5f0349997ee8083d989cfb78bd711",
+      "tests": {
+        "default_integration_regression": {
+          "checks": [
+            "DEFAULT levels=2..9 seats=4 active_ticks=360 waiting_ticks=30 orb=76 mark=44 vortex=16 damage_receipts=260 native_test_double_loads=3 native_test_double_uploads=1"
+          ],
+          "events": 1261,
+          "sha256": "16caf533320ea3180fef9ef4c0c57225fb9af93de60cf04ccfddfdf5223ffb70"
+        },
+        "test_expanded_cardinal_offline": {
+          "checks": [
+            "level_2_damage=142.780 level_2_radius_cm=26.880 level_7_burn_first_hit=207.680 repeat_rays=4 automatic_groups_in_200_ticks=14",
+            "PASS production reward queue and combat with simulated SDK objects: base and expanded pools, seat ownership, rank cap, four slots, attunement, first hit, orb isolation, pause, repeat snapshot, ghost, boss entry, departure, reset, and autocast"
+          ],
+          "events": 372,
+          "sha256": "d27a6edf1f2b6e8c80b50f8b7fdd36c3589156d7f07cd497bbfb656f1467390c"
+        },
+        "test_piercing_missile_offline": {
+          "checks": [
+            "PASS normal expansion level 6/7 ownership and four slots; original base pool and level 3/5 cardinal offers.",
+            "PASS straight swept missile: 6 contacts in path-distance/actor-ID order in 2 ticks, once per actor; enemy 140 and ally 14; no homing; full range 900 cm; terrain wins ties.",
+            "PASS separate shots independently applied 140 and 154 HP; level 7 with power rank 1 applied 246.4 and ignited. Four synchronous source/encounter closures stopped the remainder of the segment.",
+            "PASS pause, ghost/rescue, real death, departure, boss entry, settlement, reset and full effect release. Automatic starts in 200 ticks: 46, 91, 137, 182."
+          ]
+        },
+        "test_piercing_room_offline": {
+          "checks": [
+            "PASS full two-seat scenario control flow on simulated SDK: six level choices per seat, separate HUDs, 13 cases, 2 missiles, 6 ordered damage receipts. Native rendering, buttons, timing and network require Y3."
+          ]
+        },
+        "test_boss_attacks_offline": {
+          "checks": [
+            "Swept hero/terrain contact, stable tie, pending/flight split, direct stage skip, tracking, pause, death and restart passed",
+            "Native renderer binding: capsule edges, moving tracking label/foot ring and full warning teardown passed"
+          ]
+        }
+      },
+      "receipts": {
+        "archived_room": {
+          "run": "effceaaf4c7d4cc39e3022cbf91fd3b3",
+          "seats": 2,
+          "cases_per_client": 13,
+          "equal_events_per_client": 123,
+          "missiles_per_client": 2,
+          "unique_target_hits_per_client": 6,
+          "level_one_damage": 140,
+          "level_two_damage": 154
+        },
+        "rejected_altered_p2_damage": "Wrong target or native HP"
+      }
+    }
+  }
+}

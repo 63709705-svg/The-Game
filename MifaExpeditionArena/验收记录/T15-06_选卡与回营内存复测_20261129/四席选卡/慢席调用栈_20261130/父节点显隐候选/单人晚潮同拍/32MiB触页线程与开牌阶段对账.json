@@ -1,0 +1,3735 @@
+{
+  "run": "140b191024044b52b38c0095e4a265d2",
+  "scope": "Strictly interior WS poll brackets; individual WS fault QPCs and call stacks were not recorded.",
+  "pid": 150248,
+  "clock_hz": 10000000,
+  "ws_read_bounds_QPC": [
+    61364.6426078,
+    61385.1367907
+  ],
+  "ws_batch_ms": [
+    45.17900000064401,
+    136.13270000496414,
+    1045.543300002464
+  ],
+  "old_known_stacks_full_trace_tids": {
+    "146304": 527,
+    "154700": 2
+  },
+  "run_known_heap_stacks": {
+    "152660/exact": 98770,
+    "155500/exact": 155895
+  },
+  "game_fault_direct_public_names": {
+    "return_rva": "0x329e01b",
+    "sampled_top": true,
+    "function_start_rva": "0x329e010",
+    "exact_export": [],
+    "registered_table_names": [],
+    "rtti_vtable_members": []
+  },
+  "choice_boundaries": {
+    "25": [
+      {
+        "line": 18424,
+        "wall_stamp": "11-30 12:47:38.133]",
+        "round": 1,
+        "tick": 8634,
+        "event": "CHOICE_OPEN",
+        "lower_QPC_s": 61368.4130477,
+        "upper_QPC_s": 61369.4124885,
+        "batch": "r1.level25",
+        "action": ""
+      },
+      {
+        "line": 18430,
+        "wall_stamp": "11-30 12:47:38.733]",
+        "round": 1,
+        "tick": 8634,
+        "event": "CHOICE_INPUT_SENT",
+        "lower_QPC_s": 61369.4124885,
+        "upper_QPC_s": 61370.0123111,
+        "batch": "r1.level25",
+        "action": "SP_013"
+      },
+      {
+        "line": 18432,
+        "wall_stamp": "11-30 12:47:38.733]",
+        "round": 1,
+        "tick": 8634,
+        "event": "CHOICE_CLOSE",
+        "lower_QPC_s": 61369.4124885,
+        "upper_QPC_s": 61370.0123111,
+        "batch": "r1.level25",
+        "action": ""
+      }
+    ],
+    "26": [
+      {
+        "line": 19275,
+        "wall_stamp": "11-30 12:47:51.667]",
+        "round": 1,
+        "tick": 8892,
+        "event": "CHOICE_OPEN",
+        "lower_QPC_s": 61382.544616,
+        "upper_QPC_s": 61383.1441177,
+        "batch": "r1.level26",
+        "action": ""
+      },
+      {
+        "line": 19281,
+        "wall_stamp": "11-30 12:47:52.267]",
+        "round": 1,
+        "tick": 8892,
+        "event": "CHOICE_INPUT_SENT",
+        "lower_QPC_s": 61383.1441177,
+        "upper_QPC_s": 61383.7449183,
+        "batch": "r1.level26",
+        "action": "SP_013"
+      },
+      {
+        "line": 19283,
+        "wall_stamp": "11-30 12:47:52.267]",
+        "round": 1,
+        "tick": 8892,
+        "event": "CHOICE_CLOSE",
+        "lower_QPC_s": 61383.1441177,
+        "upper_QPC_s": 61383.7449183,
+        "batch": "r1.level26",
+        "action": ""
+      }
+    ]
+  },
+  "native_state_samples": [
+    [
+      61363.0115694,
+      "field",
+      8506
+    ],
+    [
+      61364.0115963,
+      "field",
+      8526
+    ],
+    [
+      61365.0119621,
+      "field",
+      8546
+    ],
+    [
+      61366.2120828,
+      "field",
+      8570
+    ],
+    [
+      61367.212521,
+      "field",
+      8590
+    ],
+    [
+      61368.4130477,
+      "field",
+      8614
+    ],
+    [
+      61369.4124885,
+      "choice",
+      8634
+    ],
+    [
+      61370.0123111,
+      "field",
+      8634
+    ],
+    [
+      61371.0457076,
+      "field",
+      8653
+    ],
+    [
+      61372.112301,
+      "field",
+      8673
+    ],
+    [
+      61373.3119585,
+      "field",
+      8697
+    ],
+    [
+      61374.5118493,
+      "field",
+      8721
+    ],
+    [
+      61375.7154458,
+      "field",
+      8745
+    ],
+    [
+      61376.9118464,
+      "field",
+      8769
+    ],
+    [
+      61377.9456196,
+      "field",
+      8789
+    ],
+    [
+      61379.1444005,
+      "field",
+      8813
+    ],
+    [
+      61380.1449829,
+      "field",
+      8833
+    ],
+    [
+      61381.3452619,
+      "field",
+      8857
+    ],
+    [
+      61382.544616,
+      "field",
+      8881
+    ],
+    [
+      61383.1441177,
+      "choice",
+      8892
+    ],
+    [
+      61383.7449183,
+      "field",
+      8892
+    ],
+    [
+      61384.9448587,
+      "field",
+      8916
+    ],
+    [
+      61385.9698863,
+      "field",
+      8936
+    ],
+    [
+      61386.9775815,
+      "field",
+      8956
+    ]
+  ],
+  "per_pc_by_menu": [
+    {
+      "tid": 155500,
+      "pc": "nvwgf2umx.dll+0xeac203",
+      "section": "before25",
+      "ws_records": 4,
+      "ws_records_on_gain": 4,
+      "distinct_new_pages": 4,
+      "distinct_new_still_committed_at_camp": 4,
+      "ws_batches": 1,
+      "same_thread_heap_events_in_these_batches": 1863,
+      "same_thread_queuing_or_rendering_traits": {
+        "D3D11Device": 1233,
+        "D3D11UpdateEncoder": 48,
+        "HZBDynamicTexture": 30,
+        "NVIDIA_driver_frame": 48
+      },
+      "top_same_thread_exact_heap_stacks": [
+        {
+          "stack_id": "43",
+          "events": 600,
+          "requested_B": 14400,
+          "names": []
+        },
+        {
+          "stack_id": "37",
+          "events": 315,
+          "requested_B": 25200,
+          "names": [
+            "D3D11Device"
+          ]
+        },
+        {
+          "stack_id": "38",
+          "events": 255,
+          "requested_B": 10200,
+          "names": [
+            "D3D11Device"
+          ]
+        },
+        {
+          "stack_id": "40",
+          "events": 255,
+          "requested_B": 8160,
+          "names": [
+            "D3D11Device"
+          ]
+        },
+        {
+          "stack_id": "41",
+          "events": 45,
+          "requested_B": 1440,
+          "names": [
+            "D3D11Device"
+          ]
+        },
+        {
+          "stack_id": "39",
+          "events": 30,
+          "requested_B": 3120,
+          "names": [
+            "D3D11Device",
+            "D3D11UpdateEncoder",
+            "HZBDynamicTexture",
+            "NVIDIA_driver_frame"
+          ]
+        },
+        {
+          "stack_id": "35",
+          "events": 15,
+          "requested_B": 120,
+          "names": []
+        },
+        {
+          "stack_id": "42",
+          "events": 15,
+          "requested_B": 360,
+          "names": []
+        },
+        {
+          "stack_id": "1",
+          "events": 15,
+          "requested_B": 1080,
+          "names": [
+            "D3D11Device"
+          ]
+        },
+        {
+          "stack_id": "2",
+          "events": 15,
+          "requested_B": 360,
+          "names": [
+            "D3D11Device"
+          ]
+        },
+        {
+          "stack_id": "3",
+          "events": 15,
+          "requested_B": 1080,
+          "names": [
+            "D3D11Device"
+          ]
+        },
+        {
+          "stack_id": "4",
+          "events": 15,
+          "requested_B": 480,
+          "names": [
+            "D3D11Device"
+          ]
+        }
+      ]
+    },
+    {
+      "tid": 155500,
+      "pc": "nvwgf2umx.dll+0xeac203",
+      "section": "all",
+      "ws_records": 4,
+      "ws_records_on_gain": 4,
+      "distinct_new_pages": 4,
+      "distinct_new_still_committed_at_camp": 4,
+      "ws_batches": 1,
+      "same_thread_heap_events_in_these_batches": 1863,
+      "same_thread_queuing_or_rendering_traits": {
+        "D3D11Device": 1233,
+        "D3D11UpdateEncoder": 48,
+        "HZBDynamicTexture": 30,
+        "NVIDIA_driver_frame": 48
+      },
+      "top_same_thread_exact_heap_stacks": [
+        {
+          "stack_id": "43",
+          "events": 600,
+          "requested_B": 14400,
+          "names": []
+        },
+        {
+          "stack_id": "37",
+          "events": 315,
+          "requested_B": 25200,
+          "names": [
+            "D3D11Device"
+          ]
+        },
+        {
+          "stack_id": "38",
+          "events": 255,
+          "requested_B": 10200,
+          "names": [
+            "D3D11Device"
+          ]
+        },
+        {
+          "stack_id": "40",
+          "events": 255,
+          "requested_B": 8160,
+          "names": [
+            "D3D11Device"
+          ]
+        },
+        {
+          "stack_id": "41",
+          "events": 45,
+          "requested_B": 1440,
+          "names": [
+            "D3D11Device"
+          ]
+        },
+        {
+          "stack_id": "39",
+          "events": 30,
+          "requested_B": 3120,
+          "names": [
+            "D3D11Device",
+            "D3D11UpdateEncoder",
+            "HZBDynamicTexture",
+            "NVIDIA_driver_frame"
+          ]
+        },
+        {
+          "stack_id": "35",
+          "events": 15,
+          "requested_B": 120,
+          "names": []
+        },
+        {
+          "stack_id": "42",
+          "events": 15,
+          "requested_B": 360,
+          "names": []
+        },
+        {
+          "stack_id": "1",
+          "events": 15,
+          "requested_B": 1080,
+          "names": [
+            "D3D11Device"
+          ]
+        },
+        {
+          "stack_id": "2",
+          "events": 15,
+          "requested_B": 360,
+          "names": [
+            "D3D11Device"
+          ]
+        },
+        {
+          "stack_id": "3",
+          "events": 15,
+          "requested_B": 1080,
+          "names": [
+            "D3D11Device"
+          ]
+        },
+        {
+          "stack_id": "4",
+          "events": 15,
+          "requested_B": 480,
+          "names": [
+            "D3D11Device"
+          ]
+        }
+      ]
+    },
+    {
+      "tid": 155500,
+      "pc": "Game_x64h.exe+0x329e01b",
+      "section": "before25",
+      "ws_records": 109,
+      "ws_records_on_gain": 0,
+      "distinct_new_pages": 0,
+      "distinct_new_still_committed_at_camp": 0,
+      "ws_batches": 1,
+      "same_thread_heap_events_in_these_batches": 370,
+      "same_thread_queuing_or_rendering_traits": {
+        "D3D11Device": 244,
+        "D3D11UpdateEncoder": 7,
+        "HZBDynamicTexture": 6,
+        "NVIDIA_driver_frame": 7
+      },
+      "top_same_thread_exact_heap_stacks": [
+        {
+          "stack_id": "43",
+          "events": 120,
+          "requested_B": 2880,
+          "names": []
+        },
+        {
+          "stack_id": "37",
+          "events": 63,
+          "requested_B": 5040,
+          "names": [
+            "D3D11Device"
+          ]
+        },
+        {
+          "stack_id": "38",
+          "events": 51,
+          "requested_B": 2040,
+          "names": [
+            "D3D11Device"
+          ]
+        },
+        {
+          "stack_id": "40",
+          "events": 51,
+          "requested_B": 1632,
+          "names": [
+            "D3D11Device"
+          ]
+        },
+        {
+          "stack_id": "41",
+          "events": 9,
+          "requested_B": 288,
+          "names": [
+            "D3D11Device"
+          ]
+        },
+        {
+          "stack_id": "39",
+          "events": 6,
+          "requested_B": 624,
+          "names": [
+            "D3D11Device",
+            "D3D11UpdateEncoder",
+            "HZBDynamicTexture",
+            "NVIDIA_driver_frame"
+          ]
+        },
+        {
+          "stack_id": "35",
+          "events": 3,
+          "requested_B": 24,
+          "names": []
+        },
+        {
+          "stack_id": "42",
+          "events": 3,
+          "requested_B": 72,
+          "names": []
+        },
+        {
+          "stack_id": "1",
+          "events": 3,
+          "requested_B": 216,
+          "names": [
+            "D3D11Device"
+          ]
+        },
+        {
+          "stack_id": "2",
+          "events": 3,
+          "requested_B": 72,
+          "names": [
+            "D3D11Device"
+          ]
+        },
+        {
+          "stack_id": "3",
+          "events": 3,
+          "requested_B": 216,
+          "names": [
+            "D3D11Device"
+          ]
+        },
+        {
+          "stack_id": "4",
+          "events": 3,
+          "requested_B": 96,
+          "names": [
+            "D3D11Device"
+          ]
+        }
+      ]
+    },
+    {
+      "tid": 155500,
+      "pc": "Game_x64h.exe+0x329e01b",
+      "section": "all",
+      "ws_records": 1345,
+      "ws_records_on_gain": 415,
+      "distinct_new_pages": 415,
+      "distinct_new_still_committed_at_camp": 222,
+      "ws_batches": 26,
+      "same_thread_heap_events_in_these_batches": 40679,
+      "same_thread_queuing_or_rendering_traits": {
+        "D3D11Device": 26944,
+        "D3D11UpdateEncoder": 1135,
+        "HZBDynamicTexture": 654,
+        "NVIDIA_driver_frame": 1135
+      },
+      "top_same_thread_exact_heap_stacks": [
+        {
+          "stack_id": "43",
+          "events": 13080,
+          "requested_B": 313920,
+          "names": []
+        },
+        {
+          "stack_id": "37",
+          "events": 6867,
+          "requested_B": 549360,
+          "names": [
+            "D3D11Device"
+          ]
+        },
+        {
+          "stack_id": "38",
+          "events": 5559,
+          "requested_B": 222360,
+          "names": [
+            "D3D11Device"
+          ]
+        },
+        {
+          "stack_id": "40",
+          "events": 5559,
+          "requested_B": 177888,
+          "names": [
+            "D3D11Device"
+          ]
+        },
+        {
+          "stack_id": "41",
+          "events": 981,
+          "requested_B": 31392,
+          "names": [
+            "D3D11Device"
+          ]
+        },
+        {
+          "stack_id": "39",
+          "events": 654,
+          "requested_B": 68016,
+          "names": [
+            "D3D11Device",
+            "D3D11UpdateEncoder",
+            "HZBDynamicTexture",
+            "NVIDIA_driver_frame"
+          ]
+        },
+        {
+          "stack_id": "35",
+          "events": 327,
+          "requested_B": 2616,
+          "names": []
+        },
+        {
+          "stack_id": "42",
+          "events": 327,
+          "requested_B": 7848,
+          "names": []
+        },
+        {
+          "stack_id": "1",
+          "events": 325,
+          "requested_B": 23400,
+          "names": [
+            "D3D11Device"
+          ]
+        },
+        {
+          "stack_id": "2",
+          "events": 325,
+          "requested_B": 7800,
+          "names": [
+            "D3D11Device"
+          ]
+        },
+        {
+          "stack_id": "3",
+          "events": 325,
+          "requested_B": 23400,
+          "names": [
+            "D3D11Device"
+          ]
+        },
+        {
+          "stack_id": "4",
+          "events": 325,
+          "requested_B": 10400,
+          "names": [
+            "D3D11Device"
+          ]
+        }
+      ]
+    },
+    {
+      "tid": 155500,
+      "pc": "Game_x64h.exe+0x329e01b",
+      "section": "possible_menu_25",
+      "ws_records": 230,
+      "ws_records_on_gain": 72,
+      "distinct_new_pages": 72,
+      "distinct_new_still_committed_at_camp": 72,
+      "ws_batches": 5,
+      "same_thread_heap_events_in_these_batches": 5831,
+      "same_thread_queuing_or_rendering_traits": {
+        "D3D11Device": 3857,
+        "D3D11UpdateEncoder": 173,
+        "HZBDynamicTexture": 94,
+        "NVIDIA_driver_frame": 173
+      },
+      "top_same_thread_exact_heap_stacks": [
+        {
+          "stack_id": "43",
+          "events": 1880,
+          "requested_B": 45120,
+          "names": []
+        },
+        {
+          "stack_id": "37",
+          "events": 987,
+          "requested_B": 78960,
+          "names": [
+            "D3D11Device"
+          ]
+        },
+        {
+          "stack_id": "38",
+          "events": 799,
+          "requested_B": 31960,
+          "names": [
+            "D3D11Device"
+          ]
+        },
+        {
+          "stack_id": "40",
+          "events": 799,
+          "requested_B": 25568,
+          "names": [
+            "D3D11Device"
+          ]
+        },
+        {
+          "stack_id": "41",
+          "events": 141,
+          "requested_B": 4512,
+          "names": [
+            "D3D11Device"
+          ]
+        },
+        {
+          "stack_id": "39",
+          "events": 94,
+          "requested_B": 9776,
+          "names": [
+            "D3D11Device",
+            "D3D11UpdateEncoder",
+            "HZBDynamicTexture",
+            "NVIDIA_driver_frame"
+          ]
+        },
+        {
+          "stack_id": "35",
+          "events": 47,
+          "requested_B": 376,
+          "names": []
+        },
+        {
+          "stack_id": "42",
+          "events": 47,
+          "requested_B": 1128,
+          "names": []
+        },
+        {
+          "stack_id": "1",
+          "events": 45,
+          "requested_B": 3240,
+          "names": [
+            "D3D11Device"
+          ]
+        },
+        {
+          "stack_id": "2",
+          "events": 45,
+          "requested_B": 1080,
+          "names": [
+            "D3D11Device"
+          ]
+        },
+        {
+          "stack_id": "3",
+          "events": 45,
+          "requested_B": 3240,
+          "names": [
+            "D3D11Device"
+          ]
+        },
+        {
+          "stack_id": "4",
+          "events": 45,
+          "requested_B": 1440,
+          "names": [
+            "D3D11Device"
+          ]
+        }
+      ]
+    },
+    {
+      "tid": 155500,
+      "pc": "nvwgf2umx.dll+0xeac153",
+      "section": "possible_menu_25",
+      "ws_records": 85,
+      "ws_records_on_gain": 48,
+      "distinct_new_pages": 48,
+      "distinct_new_still_committed_at_camp": 16,
+      "ws_batches": 1,
+      "same_thread_heap_events_in_these_batches": 485,
+      "same_thread_queuing_or_rendering_traits": {
+        "D3D11Device": 344,
+        "D3D11UpdateEncoder": 96,
+        "HZBDynamicTexture": 6,
+        "NVIDIA_driver_frame": 96
+      },
+      "top_same_thread_exact_heap_stacks": [
+        {
+          "stack_id": "43",
+          "events": 120,
+          "requested_B": 2880,
+          "names": []
+        },
+        {
+          "stack_id": "37",
+          "events": 63,
+          "requested_B": 5040,
+          "names": [
+            "D3D11Device"
+          ]
+        },
+        {
+          "stack_id": "38",
+          "events": 51,
+          "requested_B": 2040,
+          "names": [
+            "D3D11Device"
+          ]
+        },
+        {
+          "stack_id": "40",
+          "events": 51,
+          "requested_B": 1632,
+          "names": [
+            "D3D11Device"
+          ]
+        },
+        {
+          "stack_id": "101",
+          "events": 27,
+          "requested_B": 2808,
+          "names": [
+            "D3D11Device",
+            "D3D11UpdateEncoder",
+            "NVIDIA_driver_frame"
+          ]
+        },
+        {
+          "stack_id": "102",
+          "events": 27,
+          "requested_B": 17496,
+          "names": [
+            "D3D11Device",
+            "D3D11UpdateEncoder",
+            "NVIDIA_driver_frame"
+          ]
+        },
+        {
+          "stack_id": "80",
+          "events": 11,
+          "requested_B": 352,
+          "names": [
+            "D3D11Device"
+          ]
+        },
+        {
+          "stack_id": "226",
+          "events": 10,
+          "requested_B": 5760,
+          "names": []
+        },
+        {
+          "stack_id": "41",
+          "events": 9,
+          "requested_B": 288,
+          "names": [
+            "D3D11Device"
+          ]
+        },
+        {
+          "stack_id": "100",
+          "events": 8,
+          "requested_B": 4688,
+          "names": [
+            "D3D11Device",
+            "D3D11UpdateEncoder",
+            "NVIDIA_driver_frame"
+          ]
+        },
+        {
+          "stack_id": "39",
+          "events": 6,
+          "requested_B": 624,
+          "names": [
+            "D3D11Device",
+            "D3D11UpdateEncoder",
+            "HZBDynamicTexture",
+            "NVIDIA_driver_frame"
+          ]
+        },
+        {
+          "stack_id": "227",
+          "events": 5,
+          "requested_B": 300,
+          "names": []
+        }
+      ]
+    },
+    {
+      "tid": 155500,
+      "pc": "nvwgf2umx.dll+0xeac153",
+      "section": "all",
+      "ws_records": 158,
+      "ws_records_on_gain": 99,
+      "distinct_new_pages": 74,
+      "distinct_new_still_committed_at_camp": 36,
+      "ws_batches": 2,
+      "same_thread_heap_events_in_these_batches": 3335,
+      "same_thread_queuing_or_rendering_traits": {
+        "D3D11Device": 2255,
+        "D3D11UpdateEncoder": 259,
+        "HZBDynamicTexture": 50,
+        "NVIDIA_driver_frame": 259
+      },
+      "top_same_thread_exact_heap_stacks": [
+        {
+          "stack_id": "43",
+          "events": 1000,
+          "requested_B": 24000,
+          "names": []
+        },
+        {
+          "stack_id": "37",
+          "events": 525,
+          "requested_B": 42000,
+          "names": [
+            "D3D11Device"
+          ]
+        },
+        {
+          "stack_id": "38",
+          "events": 425,
+          "requested_B": 17000,
+          "names": [
+            "D3D11Device"
+          ]
+        },
+        {
+          "stack_id": "40",
+          "events": 425,
+          "requested_B": 13600,
+          "names": [
+            "D3D11Device"
+          ]
+        },
+        {
+          "stack_id": "41",
+          "events": 75,
+          "requested_B": 2400,
+          "names": [
+            "D3D11Device"
+          ]
+        },
+        {
+          "stack_id": "101",
+          "events": 60,
+          "requested_B": 6240,
+          "names": [
+            "D3D11Device",
+            "D3D11UpdateEncoder",
+            "NVIDIA_driver_frame"
+          ]
+        },
+        {
+          "stack_id": "102",
+          "events": 58,
+          "requested_B": 37584,
+          "names": [
+            "D3D11Device",
+            "D3D11UpdateEncoder",
+            "NVIDIA_driver_frame"
+          ]
+        },
+        {
+          "stack_id": "39",
+          "events": 50,
+          "requested_B": 5200,
+          "names": [
+            "D3D11Device",
+            "D3D11UpdateEncoder",
+            "HZBDynamicTexture",
+            "NVIDIA_driver_frame"
+          ]
+        },
+        {
+          "stack_id": "35",
+          "events": 25,
+          "requested_B": 200,
+          "names": []
+        },
+        {
+          "stack_id": "42",
+          "events": 25,
+          "requested_B": 600,
+          "names": []
+        },
+        {
+          "stack_id": "1",
+          "events": 25,
+          "requested_B": 1800,
+          "names": [
+            "D3D11Device"
+          ]
+        },
+        {
+          "stack_id": "2",
+          "events": 25,
+          "requested_B": 600,
+          "names": [
+            "D3D11Device"
+          ]
+        }
+      ]
+    },
+    {
+      "tid": 155500,
+      "pc": "nvwgf2umx.dll+0xeac217",
+      "section": "possible_menu_25",
+      "ws_records": 3,
+      "ws_records_on_gain": 3,
+      "distinct_new_pages": 3,
+      "distinct_new_still_committed_at_camp": 3,
+      "ws_batches": 1,
+      "same_thread_heap_events_in_these_batches": 485,
+      "same_thread_queuing_or_rendering_traits": {
+        "D3D11Device": 344,
+        "D3D11UpdateEncoder": 96,
+        "HZBDynamicTexture": 6,
+        "NVIDIA_driver_frame": 96
+      },
+      "top_same_thread_exact_heap_stacks": [
+        {
+          "stack_id": "43",
+          "events": 120,
+          "requested_B": 2880,
+          "names": []
+        },
+        {
+          "stack_id": "37",
+          "events": 63,
+          "requested_B": 5040,
+          "names": [
+            "D3D11Device"
+          ]
+        },
+        {
+          "stack_id": "38",
+          "events": 51,
+          "requested_B": 2040,
+          "names": [
+            "D3D11Device"
+          ]
+        },
+        {
+          "stack_id": "40",
+          "events": 51,
+          "requested_B": 1632,
+          "names": [
+            "D3D11Device"
+          ]
+        },
+        {
+          "stack_id": "101",
+          "events": 27,
+          "requested_B": 2808,
+          "names": [
+            "D3D11Device",
+            "D3D11UpdateEncoder",
+            "NVIDIA_driver_frame"
+          ]
+        },
+        {
+          "stack_id": "102",
+          "events": 27,
+          "requested_B": 17496,
+          "names": [
+            "D3D11Device",
+            "D3D11UpdateEncoder",
+            "NVIDIA_driver_frame"
+          ]
+        },
+        {
+          "stack_id": "80",
+          "events": 11,
+          "requested_B": 352,
+          "names": [
+            "D3D11Device"
+          ]
+        },
+        {
+          "stack_id": "226",
+          "events": 10,
+          "requested_B": 5760,
+          "names": []
+        },
+        {
+          "stack_id": "41",
+          "events": 9,
+          "requested_B": 288,
+          "names": [
+            "D3D11Device"
+          ]
+        },
+        {
+          "stack_id": "100",
+          "events": 8,
+          "requested_B": 4688,
+          "names": [
+            "D3D11Device",
+            "D3D11UpdateEncoder",
+            "NVIDIA_driver_frame"
+          ]
+        },
+        {
+          "stack_id": "39",
+          "events": 6,
+          "requested_B": 624,
+          "names": [
+            "D3D11Device",
+            "D3D11UpdateEncoder",
+            "HZBDynamicTexture",
+            "NVIDIA_driver_frame"
+          ]
+        },
+        {
+          "stack_id": "227",
+          "events": 5,
+          "requested_B": 300,
+          "names": []
+        }
+      ]
+    },
+    {
+      "tid": 155500,
+      "pc": "nvwgf2umx.dll+0xeac217",
+      "section": "all",
+      "ws_records": 6,
+      "ws_records_on_gain": 6,
+      "distinct_new_pages": 6,
+      "distinct_new_still_committed_at_camp": 6,
+      "ws_batches": 2,
+      "same_thread_heap_events_in_these_batches": 3335,
+      "same_thread_queuing_or_rendering_traits": {
+        "D3D11Device": 2255,
+        "D3D11UpdateEncoder": 259,
+        "HZBDynamicTexture": 50,
+        "NVIDIA_driver_frame": 259
+      },
+      "top_same_thread_exact_heap_stacks": [
+        {
+          "stack_id": "43",
+          "events": 1000,
+          "requested_B": 24000,
+          "names": []
+        },
+        {
+          "stack_id": "37",
+          "events": 525,
+          "requested_B": 42000,
+          "names": [
+            "D3D11Device"
+          ]
+        },
+        {
+          "stack_id": "38",
+          "events": 425,
+          "requested_B": 17000,
+          "names": [
+            "D3D11Device"
+          ]
+        },
+        {
+          "stack_id": "40",
+          "events": 425,
+          "requested_B": 13600,
+          "names": [
+            "D3D11Device"
+          ]
+        },
+        {
+          "stack_id": "41",
+          "events": 75,
+          "requested_B": 2400,
+          "names": [
+            "D3D11Device"
+          ]
+        },
+        {
+          "stack_id": "101",
+          "events": 60,
+          "requested_B": 6240,
+          "names": [
+            "D3D11Device",
+            "D3D11UpdateEncoder",
+            "NVIDIA_driver_frame"
+          ]
+        },
+        {
+          "stack_id": "102",
+          "events": 58,
+          "requested_B": 37584,
+          "names": [
+            "D3D11Device",
+            "D3D11UpdateEncoder",
+            "NVIDIA_driver_frame"
+          ]
+        },
+        {
+          "stack_id": "39",
+          "events": 50,
+          "requested_B": 5200,
+          "names": [
+            "D3D11Device",
+            "D3D11UpdateEncoder",
+            "HZBDynamicTexture",
+            "NVIDIA_driver_frame"
+          ]
+        },
+        {
+          "stack_id": "35",
+          "events": 25,
+          "requested_B": 200,
+          "names": []
+        },
+        {
+          "stack_id": "42",
+          "events": 25,
+          "requested_B": 600,
+          "names": []
+        },
+        {
+          "stack_id": "1",
+          "events": 25,
+          "requested_B": 1800,
+          "names": [
+            "D3D11Device"
+          ]
+        },
+        {
+          "stack_id": "2",
+          "events": 25,
+          "requested_B": 600,
+          "names": [
+            "D3D11Device"
+          ]
+        }
+      ]
+    },
+    {
+      "tid": 155500,
+      "pc": "Game_x64h.exe+0x329e01b",
+      "section": "between25and26",
+      "ws_records": 781,
+      "ws_records_on_gain": 157,
+      "distinct_new_pages": 157,
+      "distinct_new_still_committed_at_camp": 84,
+      "ws_batches": 16,
+      "same_thread_heap_events_in_these_batches": 28599,
+      "same_thread_queuing_or_rendering_traits": {
+        "D3D11Device": 18938,
+        "D3D11UpdateEncoder": 763,
+        "HZBDynamicTexture": 460,
+        "NVIDIA_driver_frame": 763
+      },
+      "top_same_thread_exact_heap_stacks": [
+        {
+          "stack_id": "43",
+          "events": 9200,
+          "requested_B": 220800,
+          "names": []
+        },
+        {
+          "stack_id": "37",
+          "events": 4830,
+          "requested_B": 386400,
+          "names": [
+            "D3D11Device"
+          ]
+        },
+        {
+          "stack_id": "38",
+          "events": 3910,
+          "requested_B": 156400,
+          "names": [
+            "D3D11Device"
+          ]
+        },
+        {
+          "stack_id": "40",
+          "events": 3910,
+          "requested_B": 125120,
+          "names": [
+            "D3D11Device"
+          ]
+        },
+        {
+          "stack_id": "41",
+          "events": 690,
+          "requested_B": 22080,
+          "names": [
+            "D3D11Device"
+          ]
+        },
+        {
+          "stack_id": "39",
+          "events": 460,
+          "requested_B": 47840,
+          "names": [
+            "D3D11Device",
+            "D3D11UpdateEncoder",
+            "HZBDynamicTexture",
+            "NVIDIA_driver_frame"
+          ]
+        },
+        {
+          "stack_id": "35",
+          "events": 230,
+          "requested_B": 1840,
+          "names": []
+        },
+        {
+          "stack_id": "42",
+          "events": 230,
+          "requested_B": 5520,
+          "names": []
+        },
+        {
+          "stack_id": "1",
+          "events": 230,
+          "requested_B": 16560,
+          "names": [
+            "D3D11Device"
+          ]
+        },
+        {
+          "stack_id": "2",
+          "events": 230,
+          "requested_B": 5520,
+          "names": [
+            "D3D11Device"
+          ]
+        },
+        {
+          "stack_id": "3",
+          "events": 230,
+          "requested_B": 16560,
+          "names": [
+            "D3D11Device"
+          ]
+        },
+        {
+          "stack_id": "4",
+          "events": 230,
+          "requested_B": 7360,
+          "names": [
+            "D3D11Device"
+          ]
+        }
+      ]
+    },
+    {
+      "tid": 152660,
+      "pc": "unmapped",
+      "section": "between25and26",
+      "ws_records": 42,
+      "ws_records_on_gain": 0,
+      "distinct_new_pages": 0,
+      "distinct_new_still_committed_at_camp": 0,
+      "ws_batches": 2,
+      "same_thread_heap_events_in_these_batches": 1991,
+      "same_thread_queuing_or_rendering_traits": {
+        "NVIDIA_driver_frame": 42,
+        "D3D11Device": 48
+      },
+      "top_same_thread_exact_heap_stacks": [
+        {
+          "stack_id": "116",
+          "events": 696,
+          "requested_B": 66816,
+          "names": []
+        },
+        {
+          "stack_id": "71",
+          "events": 77,
+          "requested_B": 4928,
+          "names": []
+        },
+        {
+          "stack_id": "85",
+          "events": 67,
+          "requested_B": 268,
+          "names": []
+        },
+        {
+          "stack_id": "86",
+          "events": 67,
+          "requested_B": 4288,
+          "names": []
+        },
+        {
+          "stack_id": "79",
+          "events": 61,
+          "requested_B": 608,
+          "names": []
+        },
+        {
+          "stack_id": "72",
+          "events": 46,
+          "requested_B": 440,
+          "names": []
+        },
+        {
+          "stack_id": "73",
+          "events": 46,
+          "requested_B": 1104,
+          "names": []
+        },
+        {
+          "stack_id": "74",
+          "events": 46,
+          "requested_B": 440,
+          "names": []
+        },
+        {
+          "stack_id": "75",
+          "events": 46,
+          "requested_B": 2944,
+          "names": []
+        },
+        {
+          "stack_id": "78",
+          "events": 46,
+          "requested_B": 1472,
+          "names": []
+        },
+        {
+          "stack_id": "36",
+          "events": 44,
+          "requested_B": 1760,
+          "names": []
+        },
+        {
+          "stack_id": "27",
+          "events": 34,
+          "requested_B": 136,
+          "names": []
+        }
+      ]
+    },
+    {
+      "tid": 152660,
+      "pc": "unmapped",
+      "section": "all",
+      "ws_records": 42,
+      "ws_records_on_gain": 0,
+      "distinct_new_pages": 0,
+      "distinct_new_still_committed_at_camp": 0,
+      "ws_batches": 2,
+      "same_thread_heap_events_in_these_batches": 1991,
+      "same_thread_queuing_or_rendering_traits": {
+        "NVIDIA_driver_frame": 42,
+        "D3D11Device": 48
+      },
+      "top_same_thread_exact_heap_stacks": [
+        {
+          "stack_id": "116",
+          "events": 696,
+          "requested_B": 66816,
+          "names": []
+        },
+        {
+          "stack_id": "71",
+          "events": 77,
+          "requested_B": 4928,
+          "names": []
+        },
+        {
+          "stack_id": "85",
+          "events": 67,
+          "requested_B": 268,
+          "names": []
+        },
+        {
+          "stack_id": "86",
+          "events": 67,
+          "requested_B": 4288,
+          "names": []
+        },
+        {
+          "stack_id": "79",
+          "events": 61,
+          "requested_B": 608,
+          "names": []
+        },
+        {
+          "stack_id": "72",
+          "events": 46,
+          "requested_B": 440,
+          "names": []
+        },
+        {
+          "stack_id": "73",
+          "events": 46,
+          "requested_B": 1104,
+          "names": []
+        },
+        {
+          "stack_id": "74",
+          "events": 46,
+          "requested_B": 440,
+          "names": []
+        },
+        {
+          "stack_id": "75",
+          "events": 46,
+          "requested_B": 2944,
+          "names": []
+        },
+        {
+          "stack_id": "78",
+          "events": 46,
+          "requested_B": 1472,
+          "names": []
+        },
+        {
+          "stack_id": "36",
+          "events": 44,
+          "requested_B": 1760,
+          "names": []
+        },
+        {
+          "stack_id": "27",
+          "events": 34,
+          "requested_B": 136,
+          "names": []
+        }
+      ]
+    },
+    {
+      "tid": 155500,
+      "pc": "Game_x64h.exe+0x329e01b",
+      "section": "possible_menu_26",
+      "ws_records": 173,
+      "ws_records_on_gain": 162,
+      "distinct_new_pages": 162,
+      "distinct_new_still_committed_at_camp": 42,
+      "ws_batches": 3,
+      "same_thread_heap_events_in_these_batches": 1986,
+      "same_thread_queuing_or_rendering_traits": {
+        "D3D11Device": 1314,
+        "D3D11UpdateEncoder": 50,
+        "NVIDIA_driver_frame": 50,
+        "HZBDynamicTexture": 32
+      },
+      "top_same_thread_exact_heap_stacks": [
+        {
+          "stack_id": "43",
+          "events": 640,
+          "requested_B": 15360,
+          "names": []
+        },
+        {
+          "stack_id": "37",
+          "events": 336,
+          "requested_B": 26880,
+          "names": [
+            "D3D11Device"
+          ]
+        },
+        {
+          "stack_id": "38",
+          "events": 272,
+          "requested_B": 10880,
+          "names": [
+            "D3D11Device"
+          ]
+        },
+        {
+          "stack_id": "40",
+          "events": 272,
+          "requested_B": 8704,
+          "names": [
+            "D3D11Device"
+          ]
+        },
+        {
+          "stack_id": "41",
+          "events": 48,
+          "requested_B": 1536,
+          "names": [
+            "D3D11Device"
+          ]
+        },
+        {
+          "stack_id": "39",
+          "events": 32,
+          "requested_B": 3328,
+          "names": [
+            "D3D11Device",
+            "D3D11UpdateEncoder",
+            "HZBDynamicTexture",
+            "NVIDIA_driver_frame"
+          ]
+        },
+        {
+          "stack_id": "35",
+          "events": 16,
+          "requested_B": 128,
+          "names": []
+        },
+        {
+          "stack_id": "42",
+          "events": 16,
+          "requested_B": 384,
+          "names": []
+        },
+        {
+          "stack_id": "1",
+          "events": 16,
+          "requested_B": 1152,
+          "names": [
+            "D3D11Device"
+          ]
+        },
+        {
+          "stack_id": "2",
+          "events": 16,
+          "requested_B": 384,
+          "names": [
+            "D3D11Device"
+          ]
+        },
+        {
+          "stack_id": "3",
+          "events": 16,
+          "requested_B": 1152,
+          "names": [
+            "D3D11Device"
+          ]
+        },
+        {
+          "stack_id": "4",
+          "events": 16,
+          "requested_B": 512,
+          "names": [
+            "D3D11Device"
+          ]
+        }
+      ]
+    },
+    {
+      "tid": 155500,
+      "pc": "nvwgf2umx.dll+0xeac153",
+      "section": "possible_menu_26",
+      "ws_records": 73,
+      "ws_records_on_gain": 51,
+      "distinct_new_pages": 51,
+      "distinct_new_still_committed_at_camp": 23,
+      "ws_batches": 1,
+      "same_thread_heap_events_in_these_batches": 2850,
+      "same_thread_queuing_or_rendering_traits": {
+        "D3D11Device": 1911,
+        "D3D11UpdateEncoder": 163,
+        "HZBDynamicTexture": 44,
+        "NVIDIA_driver_frame": 163
+      },
+      "top_same_thread_exact_heap_stacks": [
+        {
+          "stack_id": "43",
+          "events": 880,
+          "requested_B": 21120,
+          "names": []
+        },
+        {
+          "stack_id": "37",
+          "events": 462,
+          "requested_B": 36960,
+          "names": [
+            "D3D11Device"
+          ]
+        },
+        {
+          "stack_id": "38",
+          "events": 374,
+          "requested_B": 14960,
+          "names": [
+            "D3D11Device"
+          ]
+        },
+        {
+          "stack_id": "40",
+          "events": 374,
+          "requested_B": 11968,
+          "names": [
+            "D3D11Device"
+          ]
+        },
+        {
+          "stack_id": "41",
+          "events": 66,
+          "requested_B": 2112,
+          "names": [
+            "D3D11Device"
+          ]
+        },
+        {
+          "stack_id": "39",
+          "events": 44,
+          "requested_B": 4576,
+          "names": [
+            "D3D11Device",
+            "D3D11UpdateEncoder",
+            "HZBDynamicTexture",
+            "NVIDIA_driver_frame"
+          ]
+        },
+        {
+          "stack_id": "101",
+          "events": 33,
+          "requested_B": 3432,
+          "names": [
+            "D3D11Device",
+            "D3D11UpdateEncoder",
+            "NVIDIA_driver_frame"
+          ]
+        },
+        {
+          "stack_id": "102",
+          "events": 31,
+          "requested_B": 20088,
+          "names": [
+            "D3D11Device",
+            "D3D11UpdateEncoder",
+            "NVIDIA_driver_frame"
+          ]
+        },
+        {
+          "stack_id": "35",
+          "events": 22,
+          "requested_B": 176,
+          "names": []
+        },
+        {
+          "stack_id": "42",
+          "events": 22,
+          "requested_B": 528,
+          "names": []
+        },
+        {
+          "stack_id": "1",
+          "events": 22,
+          "requested_B": 1584,
+          "names": [
+            "D3D11Device"
+          ]
+        },
+        {
+          "stack_id": "2",
+          "events": 22,
+          "requested_B": 528,
+          "names": [
+            "D3D11Device"
+          ]
+        }
+      ]
+    },
+    {
+      "tid": 155500,
+      "pc": "nvwgf2umx.dll+0xeac19e",
+      "section": "possible_menu_26",
+      "ws_records": 6,
+      "ws_records_on_gain": 6,
+      "distinct_new_pages": 6,
+      "distinct_new_still_committed_at_camp": 0,
+      "ws_batches": 1,
+      "same_thread_heap_events_in_these_batches": 2850,
+      "same_thread_queuing_or_rendering_traits": {
+        "D3D11Device": 1911,
+        "D3D11UpdateEncoder": 163,
+        "HZBDynamicTexture": 44,
+        "NVIDIA_driver_frame": 163
+      },
+      "top_same_thread_exact_heap_stacks": [
+        {
+          "stack_id": "43",
+          "events": 880,
+          "requested_B": 21120,
+          "names": []
+        },
+        {
+          "stack_id": "37",
+          "events": 462,
+          "requested_B": 36960,
+          "names": [
+            "D3D11Device"
+          ]
+        },
+        {
+          "stack_id": "38",
+          "events": 374,
+          "requested_B": 14960,
+          "names": [
+            "D3D11Device"
+          ]
+        },
+        {
+          "stack_id": "40",
+          "events": 374,
+          "requested_B": 11968,
+          "names": [
+            "D3D11Device"
+          ]
+        },
+        {
+          "stack_id": "41",
+          "events": 66,
+          "requested_B": 2112,
+          "names": [
+            "D3D11Device"
+          ]
+        },
+        {
+          "stack_id": "39",
+          "events": 44,
+          "requested_B": 4576,
+          "names": [
+            "D3D11Device",
+            "D3D11UpdateEncoder",
+            "HZBDynamicTexture",
+            "NVIDIA_driver_frame"
+          ]
+        },
+        {
+          "stack_id": "101",
+          "events": 33,
+          "requested_B": 3432,
+          "names": [
+            "D3D11Device",
+            "D3D11UpdateEncoder",
+            "NVIDIA_driver_frame"
+          ]
+        },
+        {
+          "stack_id": "102",
+          "events": 31,
+          "requested_B": 20088,
+          "names": [
+            "D3D11Device",
+            "D3D11UpdateEncoder",
+            "NVIDIA_driver_frame"
+          ]
+        },
+        {
+          "stack_id": "35",
+          "events": 22,
+          "requested_B": 176,
+          "names": []
+        },
+        {
+          "stack_id": "42",
+          "events": 22,
+          "requested_B": 528,
+          "names": []
+        },
+        {
+          "stack_id": "1",
+          "events": 22,
+          "requested_B": 1584,
+          "names": [
+            "D3D11Device"
+          ]
+        },
+        {
+          "stack_id": "2",
+          "events": 22,
+          "requested_B": 528,
+          "names": [
+            "D3D11Device"
+          ]
+        }
+      ]
+    },
+    {
+      "tid": 155500,
+      "pc": "nvwgf2umx.dll+0xeac19e",
+      "section": "all",
+      "ws_records": 6,
+      "ws_records_on_gain": 6,
+      "distinct_new_pages": 6,
+      "distinct_new_still_committed_at_camp": 0,
+      "ws_batches": 1,
+      "same_thread_heap_events_in_these_batches": 2850,
+      "same_thread_queuing_or_rendering_traits": {
+        "D3D11Device": 1911,
+        "D3D11UpdateEncoder": 163,
+        "HZBDynamicTexture": 44,
+        "NVIDIA_driver_frame": 163
+      },
+      "top_same_thread_exact_heap_stacks": [
+        {
+          "stack_id": "43",
+          "events": 880,
+          "requested_B": 21120,
+          "names": []
+        },
+        {
+          "stack_id": "37",
+          "events": 462,
+          "requested_B": 36960,
+          "names": [
+            "D3D11Device"
+          ]
+        },
+        {
+          "stack_id": "38",
+          "events": 374,
+          "requested_B": 14960,
+          "names": [
+            "D3D11Device"
+          ]
+        },
+        {
+          "stack_id": "40",
+          "events": 374,
+          "requested_B": 11968,
+          "names": [
+            "D3D11Device"
+          ]
+        },
+        {
+          "stack_id": "41",
+          "events": 66,
+          "requested_B": 2112,
+          "names": [
+            "D3D11Device"
+          ]
+        },
+        {
+          "stack_id": "39",
+          "events": 44,
+          "requested_B": 4576,
+          "names": [
+            "D3D11Device",
+            "D3D11UpdateEncoder",
+            "HZBDynamicTexture",
+            "NVIDIA_driver_frame"
+          ]
+        },
+        {
+          "stack_id": "101",
+          "events": 33,
+          "requested_B": 3432,
+          "names": [
+            "D3D11Device",
+            "D3D11UpdateEncoder",
+            "NVIDIA_driver_frame"
+          ]
+        },
+        {
+          "stack_id": "102",
+          "events": 31,
+          "requested_B": 20088,
+          "names": [
+            "D3D11Device",
+            "D3D11UpdateEncoder",
+            "NVIDIA_driver_frame"
+          ]
+        },
+        {
+          "stack_id": "35",
+          "events": 22,
+          "requested_B": 176,
+          "names": []
+        },
+        {
+          "stack_id": "42",
+          "events": 22,
+          "requested_B": 528,
+          "names": []
+        },
+        {
+          "stack_id": "1",
+          "events": 22,
+          "requested_B": 1584,
+          "names": [
+            "D3D11Device"
+          ]
+        },
+        {
+          "stack_id": "2",
+          "events": 22,
+          "requested_B": 528,
+          "names": [
+            "D3D11Device"
+          ]
+        }
+      ]
+    },
+    {
+      "tid": 155500,
+      "pc": "nvwgf2umx.dll+0xeac25f",
+      "section": "possible_menu_26",
+      "ws_records": 6,
+      "ws_records_on_gain": 6,
+      "distinct_new_pages": 6,
+      "distinct_new_still_committed_at_camp": 0,
+      "ws_batches": 1,
+      "same_thread_heap_events_in_these_batches": 2850,
+      "same_thread_queuing_or_rendering_traits": {
+        "D3D11Device": 1911,
+        "D3D11UpdateEncoder": 163,
+        "HZBDynamicTexture": 44,
+        "NVIDIA_driver_frame": 163
+      },
+      "top_same_thread_exact_heap_stacks": [
+        {
+          "stack_id": "43",
+          "events": 880,
+          "requested_B": 21120,
+          "names": []
+        },
+        {
+          "stack_id": "37",
+          "events": 462,
+          "requested_B": 36960,
+          "names": [
+            "D3D11Device"
+          ]
+        },
+        {
+          "stack_id": "38",
+          "events": 374,
+          "requested_B": 14960,
+          "names": [
+            "D3D11Device"
+          ]
+        },
+        {
+          "stack_id": "40",
+          "events": 374,
+          "requested_B": 11968,
+          "names": [
+            "D3D11Device"
+          ]
+        },
+        {
+          "stack_id": "41",
+          "events": 66,
+          "requested_B": 2112,
+          "names": [
+            "D3D11Device"
+          ]
+        },
+        {
+          "stack_id": "39",
+          "events": 44,
+          "requested_B": 4576,
+          "names": [
+            "D3D11Device",
+            "D3D11UpdateEncoder",
+            "HZBDynamicTexture",
+            "NVIDIA_driver_frame"
+          ]
+        },
+        {
+          "stack_id": "101",
+          "events": 33,
+          "requested_B": 3432,
+          "names": [
+            "D3D11Device",
+            "D3D11UpdateEncoder",
+            "NVIDIA_driver_frame"
+          ]
+        },
+        {
+          "stack_id": "102",
+          "events": 31,
+          "requested_B": 20088,
+          "names": [
+            "D3D11Device",
+            "D3D11UpdateEncoder",
+            "NVIDIA_driver_frame"
+          ]
+        },
+        {
+          "stack_id": "35",
+          "events": 22,
+          "requested_B": 176,
+          "names": []
+        },
+        {
+          "stack_id": "42",
+          "events": 22,
+          "requested_B": 528,
+          "names": []
+        },
+        {
+          "stack_id": "1",
+          "events": 22,
+          "requested_B": 1584,
+          "names": [
+            "D3D11Device"
+          ]
+        },
+        {
+          "stack_id": "2",
+          "events": 22,
+          "requested_B": 528,
+          "names": [
+            "D3D11Device"
+          ]
+        }
+      ]
+    },
+    {
+      "tid": 155500,
+      "pc": "nvwgf2umx.dll+0xeac25f",
+      "section": "all",
+      "ws_records": 6,
+      "ws_records_on_gain": 6,
+      "distinct_new_pages": 6,
+      "distinct_new_still_committed_at_camp": 0,
+      "ws_batches": 1,
+      "same_thread_heap_events_in_these_batches": 2850,
+      "same_thread_queuing_or_rendering_traits": {
+        "D3D11Device": 1911,
+        "D3D11UpdateEncoder": 163,
+        "HZBDynamicTexture": 44,
+        "NVIDIA_driver_frame": 163
+      },
+      "top_same_thread_exact_heap_stacks": [
+        {
+          "stack_id": "43",
+          "events": 880,
+          "requested_B": 21120,
+          "names": []
+        },
+        {
+          "stack_id": "37",
+          "events": 462,
+          "requested_B": 36960,
+          "names": [
+            "D3D11Device"
+          ]
+        },
+        {
+          "stack_id": "38",
+          "events": 374,
+          "requested_B": 14960,
+          "names": [
+            "D3D11Device"
+          ]
+        },
+        {
+          "stack_id": "40",
+          "events": 374,
+          "requested_B": 11968,
+          "names": [
+            "D3D11Device"
+          ]
+        },
+        {
+          "stack_id": "41",
+          "events": 66,
+          "requested_B": 2112,
+          "names": [
+            "D3D11Device"
+          ]
+        },
+        {
+          "stack_id": "39",
+          "events": 44,
+          "requested_B": 4576,
+          "names": [
+            "D3D11Device",
+            "D3D11UpdateEncoder",
+            "HZBDynamicTexture",
+            "NVIDIA_driver_frame"
+          ]
+        },
+        {
+          "stack_id": "101",
+          "events": 33,
+          "requested_B": 3432,
+          "names": [
+            "D3D11Device",
+            "D3D11UpdateEncoder",
+            "NVIDIA_driver_frame"
+          ]
+        },
+        {
+          "stack_id": "102",
+          "events": 31,
+          "requested_B": 20088,
+          "names": [
+            "D3D11Device",
+            "D3D11UpdateEncoder",
+            "NVIDIA_driver_frame"
+          ]
+        },
+        {
+          "stack_id": "35",
+          "events": 22,
+          "requested_B": 176,
+          "names": []
+        },
+        {
+          "stack_id": "42",
+          "events": 22,
+          "requested_B": 528,
+          "names": []
+        },
+        {
+          "stack_id": "1",
+          "events": 22,
+          "requested_B": 1584,
+          "names": [
+            "D3D11Device"
+          ]
+        },
+        {
+          "stack_id": "2",
+          "events": 22,
+          "requested_B": 528,
+          "names": [
+            "D3D11Device"
+          ]
+        }
+      ]
+    },
+    {
+      "tid": 155500,
+      "pc": "nvwgf2umx.dll+0xeac161",
+      "section": "possible_menu_26",
+      "ws_records": 3,
+      "ws_records_on_gain": 3,
+      "distinct_new_pages": 3,
+      "distinct_new_still_committed_at_camp": 0,
+      "ws_batches": 1,
+      "same_thread_heap_events_in_these_batches": 2850,
+      "same_thread_queuing_or_rendering_traits": {
+        "D3D11Device": 1911,
+        "D3D11UpdateEncoder": 163,
+        "HZBDynamicTexture": 44,
+        "NVIDIA_driver_frame": 163
+      },
+      "top_same_thread_exact_heap_stacks": [
+        {
+          "stack_id": "43",
+          "events": 880,
+          "requested_B": 21120,
+          "names": []
+        },
+        {
+          "stack_id": "37",
+          "events": 462,
+          "requested_B": 36960,
+          "names": [
+            "D3D11Device"
+          ]
+        },
+        {
+          "stack_id": "38",
+          "events": 374,
+          "requested_B": 14960,
+          "names": [
+            "D3D11Device"
+          ]
+        },
+        {
+          "stack_id": "40",
+          "events": 374,
+          "requested_B": 11968,
+          "names": [
+            "D3D11Device"
+          ]
+        },
+        {
+          "stack_id": "41",
+          "events": 66,
+          "requested_B": 2112,
+          "names": [
+            "D3D11Device"
+          ]
+        },
+        {
+          "stack_id": "39",
+          "events": 44,
+          "requested_B": 4576,
+          "names": [
+            "D3D11Device",
+            "D3D11UpdateEncoder",
+            "HZBDynamicTexture",
+            "NVIDIA_driver_frame"
+          ]
+        },
+        {
+          "stack_id": "101",
+          "events": 33,
+          "requested_B": 3432,
+          "names": [
+            "D3D11Device",
+            "D3D11UpdateEncoder",
+            "NVIDIA_driver_frame"
+          ]
+        },
+        {
+          "stack_id": "102",
+          "events": 31,
+          "requested_B": 20088,
+          "names": [
+            "D3D11Device",
+            "D3D11UpdateEncoder",
+            "NVIDIA_driver_frame"
+          ]
+        },
+        {
+          "stack_id": "35",
+          "events": 22,
+          "requested_B": 176,
+          "names": []
+        },
+        {
+          "stack_id": "42",
+          "events": 22,
+          "requested_B": 528,
+          "names": []
+        },
+        {
+          "stack_id": "1",
+          "events": 22,
+          "requested_B": 1584,
+          "names": [
+            "D3D11Device"
+          ]
+        },
+        {
+          "stack_id": "2",
+          "events": 22,
+          "requested_B": 528,
+          "names": [
+            "D3D11Device"
+          ]
+        }
+      ]
+    },
+    {
+      "tid": 155500,
+      "pc": "nvwgf2umx.dll+0xeac161",
+      "section": "all",
+      "ws_records": 3,
+      "ws_records_on_gain": 3,
+      "distinct_new_pages": 3,
+      "distinct_new_still_committed_at_camp": 0,
+      "ws_batches": 1,
+      "same_thread_heap_events_in_these_batches": 2850,
+      "same_thread_queuing_or_rendering_traits": {
+        "D3D11Device": 1911,
+        "D3D11UpdateEncoder": 163,
+        "HZBDynamicTexture": 44,
+        "NVIDIA_driver_frame": 163
+      },
+      "top_same_thread_exact_heap_stacks": [
+        {
+          "stack_id": "43",
+          "events": 880,
+          "requested_B": 21120,
+          "names": []
+        },
+        {
+          "stack_id": "37",
+          "events": 462,
+          "requested_B": 36960,
+          "names": [
+            "D3D11Device"
+          ]
+        },
+        {
+          "stack_id": "38",
+          "events": 374,
+          "requested_B": 14960,
+          "names": [
+            "D3D11Device"
+          ]
+        },
+        {
+          "stack_id": "40",
+          "events": 374,
+          "requested_B": 11968,
+          "names": [
+            "D3D11Device"
+          ]
+        },
+        {
+          "stack_id": "41",
+          "events": 66,
+          "requested_B": 2112,
+          "names": [
+            "D3D11Device"
+          ]
+        },
+        {
+          "stack_id": "39",
+          "events": 44,
+          "requested_B": 4576,
+          "names": [
+            "D3D11Device",
+            "D3D11UpdateEncoder",
+            "HZBDynamicTexture",
+            "NVIDIA_driver_frame"
+          ]
+        },
+        {
+          "stack_id": "101",
+          "events": 33,
+          "requested_B": 3432,
+          "names": [
+            "D3D11Device",
+            "D3D11UpdateEncoder",
+            "NVIDIA_driver_frame"
+          ]
+        },
+        {
+          "stack_id": "102",
+          "events": 31,
+          "requested_B": 20088,
+          "names": [
+            "D3D11Device",
+            "D3D11UpdateEncoder",
+            "NVIDIA_driver_frame"
+          ]
+        },
+        {
+          "stack_id": "35",
+          "events": 22,
+          "requested_B": 176,
+          "names": []
+        },
+        {
+          "stack_id": "42",
+          "events": 22,
+          "requested_B": 528,
+          "names": []
+        },
+        {
+          "stack_id": "1",
+          "events": 22,
+          "requested_B": 1584,
+          "names": [
+            "D3D11Device"
+          ]
+        },
+        {
+          "stack_id": "2",
+          "events": 22,
+          "requested_B": 528,
+          "names": [
+            "D3D11Device"
+          ]
+        }
+      ]
+    },
+    {
+      "tid": 155500,
+      "pc": "nvwgf2umx.dll+0xeac22b",
+      "section": "possible_menu_26",
+      "ws_records": 3,
+      "ws_records_on_gain": 3,
+      "distinct_new_pages": 3,
+      "distinct_new_still_committed_at_camp": 0,
+      "ws_batches": 1,
+      "same_thread_heap_events_in_these_batches": 2850,
+      "same_thread_queuing_or_rendering_traits": {
+        "D3D11Device": 1911,
+        "D3D11UpdateEncoder": 163,
+        "HZBDynamicTexture": 44,
+        "NVIDIA_driver_frame": 163
+      },
+      "top_same_thread_exact_heap_stacks": [
+        {
+          "stack_id": "43",
+          "events": 880,
+          "requested_B": 21120,
+          "names": []
+        },
+        {
+          "stack_id": "37",
+          "events": 462,
+          "requested_B": 36960,
+          "names": [
+            "D3D11Device"
+          ]
+        },
+        {
+          "stack_id": "38",
+          "events": 374,
+          "requested_B": 14960,
+          "names": [
+            "D3D11Device"
+          ]
+        },
+        {
+          "stack_id": "40",
+          "events": 374,
+          "requested_B": 11968,
+          "names": [
+            "D3D11Device"
+          ]
+        },
+        {
+          "stack_id": "41",
+          "events": 66,
+          "requested_B": 2112,
+          "names": [
+            "D3D11Device"
+          ]
+        },
+        {
+          "stack_id": "39",
+          "events": 44,
+          "requested_B": 4576,
+          "names": [
+            "D3D11Device",
+            "D3D11UpdateEncoder",
+            "HZBDynamicTexture",
+            "NVIDIA_driver_frame"
+          ]
+        },
+        {
+          "stack_id": "101",
+          "events": 33,
+          "requested_B": 3432,
+          "names": [
+            "D3D11Device",
+            "D3D11UpdateEncoder",
+            "NVIDIA_driver_frame"
+          ]
+        },
+        {
+          "stack_id": "102",
+          "events": 31,
+          "requested_B": 20088,
+          "names": [
+            "D3D11Device",
+            "D3D11UpdateEncoder",
+            "NVIDIA_driver_frame"
+          ]
+        },
+        {
+          "stack_id": "35",
+          "events": 22,
+          "requested_B": 176,
+          "names": []
+        },
+        {
+          "stack_id": "42",
+          "events": 22,
+          "requested_B": 528,
+          "names": []
+        },
+        {
+          "stack_id": "1",
+          "events": 22,
+          "requested_B": 1584,
+          "names": [
+            "D3D11Device"
+          ]
+        },
+        {
+          "stack_id": "2",
+          "events": 22,
+          "requested_B": 528,
+          "names": [
+            "D3D11Device"
+          ]
+        }
+      ]
+    },
+    {
+      "tid": 155500,
+      "pc": "nvwgf2umx.dll+0xeac22b",
+      "section": "all",
+      "ws_records": 3,
+      "ws_records_on_gain": 3,
+      "distinct_new_pages": 3,
+      "distinct_new_still_committed_at_camp": 0,
+      "ws_batches": 1,
+      "same_thread_heap_events_in_these_batches": 2850,
+      "same_thread_queuing_or_rendering_traits": {
+        "D3D11Device": 1911,
+        "D3D11UpdateEncoder": 163,
+        "HZBDynamicTexture": 44,
+        "NVIDIA_driver_frame": 163
+      },
+      "top_same_thread_exact_heap_stacks": [
+        {
+          "stack_id": "43",
+          "events": 880,
+          "requested_B": 21120,
+          "names": []
+        },
+        {
+          "stack_id": "37",
+          "events": 462,
+          "requested_B": 36960,
+          "names": [
+            "D3D11Device"
+          ]
+        },
+        {
+          "stack_id": "38",
+          "events": 374,
+          "requested_B": 14960,
+          "names": [
+            "D3D11Device"
+          ]
+        },
+        {
+          "stack_id": "40",
+          "events": 374,
+          "requested_B": 11968,
+          "names": [
+            "D3D11Device"
+          ]
+        },
+        {
+          "stack_id": "41",
+          "events": 66,
+          "requested_B": 2112,
+          "names": [
+            "D3D11Device"
+          ]
+        },
+        {
+          "stack_id": "39",
+          "events": 44,
+          "requested_B": 4576,
+          "names": [
+            "D3D11Device",
+            "D3D11UpdateEncoder",
+            "HZBDynamicTexture",
+            "NVIDIA_driver_frame"
+          ]
+        },
+        {
+          "stack_id": "101",
+          "events": 33,
+          "requested_B": 3432,
+          "names": [
+            "D3D11Device",
+            "D3D11UpdateEncoder",
+            "NVIDIA_driver_frame"
+          ]
+        },
+        {
+          "stack_id": "102",
+          "events": 31,
+          "requested_B": 20088,
+          "names": [
+            "D3D11Device",
+            "D3D11UpdateEncoder",
+            "NVIDIA_driver_frame"
+          ]
+        },
+        {
+          "stack_id": "35",
+          "events": 22,
+          "requested_B": 176,
+          "names": []
+        },
+        {
+          "stack_id": "42",
+          "events": 22,
+          "requested_B": 528,
+          "names": []
+        },
+        {
+          "stack_id": "1",
+          "events": 22,
+          "requested_B": 1584,
+          "names": [
+            "D3D11Device"
+          ]
+        },
+        {
+          "stack_id": "2",
+          "events": 22,
+          "requested_B": 528,
+          "names": [
+            "D3D11Device"
+          ]
+        }
+      ]
+    },
+    {
+      "tid": 155500,
+      "pc": "nvwgf2umx.dll+0xeac217",
+      "section": "possible_menu_26",
+      "ws_records": 3,
+      "ws_records_on_gain": 3,
+      "distinct_new_pages": 3,
+      "distinct_new_still_committed_at_camp": 3,
+      "ws_batches": 1,
+      "same_thread_heap_events_in_these_batches": 2850,
+      "same_thread_queuing_or_rendering_traits": {
+        "D3D11Device": 1911,
+        "D3D11UpdateEncoder": 163,
+        "HZBDynamicTexture": 44,
+        "NVIDIA_driver_frame": 163
+      },
+      "top_same_thread_exact_heap_stacks": [
+        {
+          "stack_id": "43",
+          "events": 880,
+          "requested_B": 21120,
+          "names": []
+        },
+        {
+          "stack_id": "37",
+          "events": 462,
+          "requested_B": 36960,
+          "names": [
+            "D3D11Device"
+          ]
+        },
+        {
+          "stack_id": "38",
+          "events": 374,
+          "requested_B": 14960,
+          "names": [
+            "D3D11Device"
+          ]
+        },
+        {
+          "stack_id": "40",
+          "events": 374,
+          "requested_B": 11968,
+          "names": [
+            "D3D11Device"
+          ]
+        },
+        {
+          "stack_id": "41",
+          "events": 66,
+          "requested_B": 2112,
+          "names": [
+            "D3D11Device"
+          ]
+        },
+        {
+          "stack_id": "39",
+          "events": 44,
+          "requested_B": 4576,
+          "names": [
+            "D3D11Device",
+            "D3D11UpdateEncoder",
+            "HZBDynamicTexture",
+            "NVIDIA_driver_frame"
+          ]
+        },
+        {
+          "stack_id": "101",
+          "events": 33,
+          "requested_B": 3432,
+          "names": [
+            "D3D11Device",
+            "D3D11UpdateEncoder",
+            "NVIDIA_driver_frame"
+          ]
+        },
+        {
+          "stack_id": "102",
+          "events": 31,
+          "requested_B": 20088,
+          "names": [
+            "D3D11Device",
+            "D3D11UpdateEncoder",
+            "NVIDIA_driver_frame"
+          ]
+        },
+        {
+          "stack_id": "35",
+          "events": 22,
+          "requested_B": 176,
+          "names": []
+        },
+        {
+          "stack_id": "42",
+          "events": 22,
+          "requested_B": 528,
+          "names": []
+        },
+        {
+          "stack_id": "1",
+          "events": 22,
+          "requested_B": 1584,
+          "names": [
+            "D3D11Device"
+          ]
+        },
+        {
+          "stack_id": "2",
+          "events": 22,
+          "requested_B": 528,
+          "names": [
+            "D3D11Device"
+          ]
+        }
+      ]
+    },
+    {
+      "tid": 155500,
+      "pc": "nvwgf2umx.dll+0xeabf5b",
+      "section": "possible_menu_26",
+      "ws_records": 4,
+      "ws_records_on_gain": 4,
+      "distinct_new_pages": 4,
+      "distinct_new_still_committed_at_camp": 0,
+      "ws_batches": 1,
+      "same_thread_heap_events_in_these_batches": 2850,
+      "same_thread_queuing_or_rendering_traits": {
+        "D3D11Device": 1911,
+        "D3D11UpdateEncoder": 163,
+        "HZBDynamicTexture": 44,
+        "NVIDIA_driver_frame": 163
+      },
+      "top_same_thread_exact_heap_stacks": [
+        {
+          "stack_id": "43",
+          "events": 880,
+          "requested_B": 21120,
+          "names": []
+        },
+        {
+          "stack_id": "37",
+          "events": 462,
+          "requested_B": 36960,
+          "names": [
+            "D3D11Device"
+          ]
+        },
+        {
+          "stack_id": "38",
+          "events": 374,
+          "requested_B": 14960,
+          "names": [
+            "D3D11Device"
+          ]
+        },
+        {
+          "stack_id": "40",
+          "events": 374,
+          "requested_B": 11968,
+          "names": [
+            "D3D11Device"
+          ]
+        },
+        {
+          "stack_id": "41",
+          "events": 66,
+          "requested_B": 2112,
+          "names": [
+            "D3D11Device"
+          ]
+        },
+        {
+          "stack_id": "39",
+          "events": 44,
+          "requested_B": 4576,
+          "names": [
+            "D3D11Device",
+            "D3D11UpdateEncoder",
+            "HZBDynamicTexture",
+            "NVIDIA_driver_frame"
+          ]
+        },
+        {
+          "stack_id": "101",
+          "events": 33,
+          "requested_B": 3432,
+          "names": [
+            "D3D11Device",
+            "D3D11UpdateEncoder",
+            "NVIDIA_driver_frame"
+          ]
+        },
+        {
+          "stack_id": "102",
+          "events": 31,
+          "requested_B": 20088,
+          "names": [
+            "D3D11Device",
+            "D3D11UpdateEncoder",
+            "NVIDIA_driver_frame"
+          ]
+        },
+        {
+          "stack_id": "35",
+          "events": 22,
+          "requested_B": 176,
+          "names": []
+        },
+        {
+          "stack_id": "42",
+          "events": 22,
+          "requested_B": 528,
+          "names": []
+        },
+        {
+          "stack_id": "1",
+          "events": 22,
+          "requested_B": 1584,
+          "names": [
+            "D3D11Device"
+          ]
+        },
+        {
+          "stack_id": "2",
+          "events": 22,
+          "requested_B": 528,
+          "names": [
+            "D3D11Device"
+          ]
+        }
+      ]
+    },
+    {
+      "tid": 155500,
+      "pc": "nvwgf2umx.dll+0xeabf5b",
+      "section": "all",
+      "ws_records": 4,
+      "ws_records_on_gain": 4,
+      "distinct_new_pages": 4,
+      "distinct_new_still_committed_at_camp": 0,
+      "ws_batches": 1,
+      "same_thread_heap_events_in_these_batches": 2850,
+      "same_thread_queuing_or_rendering_traits": {
+        "D3D11Device": 1911,
+        "D3D11UpdateEncoder": 163,
+        "HZBDynamicTexture": 44,
+        "NVIDIA_driver_frame": 163
+      },
+      "top_same_thread_exact_heap_stacks": [
+        {
+          "stack_id": "43",
+          "events": 880,
+          "requested_B": 21120,
+          "names": []
+        },
+        {
+          "stack_id": "37",
+          "events": 462,
+          "requested_B": 36960,
+          "names": [
+            "D3D11Device"
+          ]
+        },
+        {
+          "stack_id": "38",
+          "events": 374,
+          "requested_B": 14960,
+          "names": [
+            "D3D11Device"
+          ]
+        },
+        {
+          "stack_id": "40",
+          "events": 374,
+          "requested_B": 11968,
+          "names": [
+            "D3D11Device"
+          ]
+        },
+        {
+          "stack_id": "41",
+          "events": 66,
+          "requested_B": 2112,
+          "names": [
+            "D3D11Device"
+          ]
+        },
+        {
+          "stack_id": "39",
+          "events": 44,
+          "requested_B": 4576,
+          "names": [
+            "D3D11Device",
+            "D3D11UpdateEncoder",
+            "HZBDynamicTexture",
+            "NVIDIA_driver_frame"
+          ]
+        },
+        {
+          "stack_id": "101",
+          "events": 33,
+          "requested_B": 3432,
+          "names": [
+            "D3D11Device",
+            "D3D11UpdateEncoder",
+            "NVIDIA_driver_frame"
+          ]
+        },
+        {
+          "stack_id": "102",
+          "events": 31,
+          "requested_B": 20088,
+          "names": [
+            "D3D11Device",
+            "D3D11UpdateEncoder",
+            "NVIDIA_driver_frame"
+          ]
+        },
+        {
+          "stack_id": "35",
+          "events": 22,
+          "requested_B": 176,
+          "names": []
+        },
+        {
+          "stack_id": "42",
+          "events": 22,
+          "requested_B": 528,
+          "names": []
+        },
+        {
+          "stack_id": "1",
+          "events": 22,
+          "requested_B": 1584,
+          "names": [
+            "D3D11Device"
+          ]
+        },
+        {
+          "stack_id": "2",
+          "events": 22,
+          "requested_B": 528,
+          "names": [
+            "D3D11Device"
+          ]
+        }
+      ]
+    },
+    {
+      "tid": 155500,
+      "pc": "Game_x64h.exe+0x329e01b",
+      "section": "after26",
+      "ws_records": 52,
+      "ws_records_on_gain": 24,
+      "distinct_new_pages": 24,
+      "distinct_new_still_committed_at_camp": 24,
+      "ws_batches": 1,
+      "same_thread_heap_events_in_these_batches": 3893,
+      "same_thread_queuing_or_rendering_traits": {
+        "D3D11Device": 2591,
+        "D3D11UpdateEncoder": 142,
+        "HZBDynamicTexture": 62,
+        "NVIDIA_driver_frame": 142
+      },
+      "top_same_thread_exact_heap_stacks": [
+        {
+          "stack_id": "43",
+          "events": 1240,
+          "requested_B": 29760,
+          "names": []
+        },
+        {
+          "stack_id": "37",
+          "events": 651,
+          "requested_B": 52080,
+          "names": [
+            "D3D11Device"
+          ]
+        },
+        {
+          "stack_id": "38",
+          "events": 527,
+          "requested_B": 21080,
+          "names": [
+            "D3D11Device"
+          ]
+        },
+        {
+          "stack_id": "40",
+          "events": 527,
+          "requested_B": 16864,
+          "names": [
+            "D3D11Device"
+          ]
+        },
+        {
+          "stack_id": "41",
+          "events": 93,
+          "requested_B": 2976,
+          "names": [
+            "D3D11Device"
+          ]
+        },
+        {
+          "stack_id": "39",
+          "events": 62,
+          "requested_B": 6448,
+          "names": [
+            "D3D11Device",
+            "D3D11UpdateEncoder",
+            "HZBDynamicTexture",
+            "NVIDIA_driver_frame"
+          ]
+        },
+        {
+          "stack_id": "35",
+          "events": 31,
+          "requested_B": 248,
+          "names": []
+        },
+        {
+          "stack_id": "42",
+          "events": 31,
+          "requested_B": 744,
+          "names": []
+        },
+        {
+          "stack_id": "1",
+          "events": 31,
+          "requested_B": 2232,
+          "names": [
+            "D3D11Device"
+          ]
+        },
+        {
+          "stack_id": "2",
+          "events": 31,
+          "requested_B": 744,
+          "names": [
+            "D3D11Device"
+          ]
+        },
+        {
+          "stack_id": "3",
+          "events": 31,
+          "requested_B": 2232,
+          "names": [
+            "D3D11Device"
+          ]
+        },
+        {
+          "stack_id": "4",
+          "events": 31,
+          "requested_B": 992,
+          "names": [
+            "D3D11Device"
+          ]
+        }
+      ]
+    }
+  ],
+  "same_thread_control": {
+    "game": {
+      "thread": 155500,
+      "ws_read_batches": 17,
+      "interval_seconds": 4.731866000001901,
+      "merged_QPC_s": [
+        [
+          61368.6069135,
+          61368.6522121
+        ],
+        [
+          61368.7427606,
+          61369.3780026
+        ],
+        [
+          61369.4233047,
+          61369.4691248
+        ],
+        [
+          61370.0126238,
+          61370.4218386
+        ],
+        [
+          61370.5124579,
+          61370.6485906
+        ],
+        [
+          61370.9220118,
+          61371.2405973
+        ],
+        [
+          61371.4673019,
+          61372.5128452
+        ],
+        [
+          61373.6946148,
+          61373.7403239
+        ],
+        [
+          61374.8756921,
+          61374.9208711
+        ],
+        [
+          61376.0577632,
+          61376.1034259
+        ],
+        [
+          61380.9734934,
+          61382.1574299
+        ],
+        [
+          61382.522162,
+          61382.7507584
+        ],
+        [
+          61383.7960984,
+          61384.3430437
+        ]
+      ],
+      "totals": {
+        "inside": {
+          "events": 33737,
+          "exact_stack_ids": 47,
+          "named": {
+            "D3D11Device": 22354,
+            "D3D11UpdateEncoder": 934,
+            "HZBDynamicTexture": 542,
+            "NVIDIA_driver_frame": 934
+          },
+          "by_stack": {
+            "35": 271,
+            "37": 5691,
+            "38": 4607,
+            "39": 542,
+            "40": 4607,
+            "41": 813,
+            "42": 271,
+            "43": 10840,
+            "1": 271,
+            "2": 271,
+            "3": 271,
+            "4": 271,
+            "5": 271,
+            "6": 271,
+            "7": 271,
+            "8": 271,
+            "9": 271,
+            "10": 271,
+            "11": 271,
+            "12": 271,
+            "13": 271,
+            "14": 271,
+            "15": 271,
+            "16": 271,
+            "17": 271,
+            "18": 271,
+            "19": 271,
+            "20": 271,
+            "21": 271,
+            "70": 128,
+            "80": 11,
+            "100": 29,
+            "101": 70,
+            "102": 68,
+            "114": 6,
+            "132": 5,
+            "115": 6,
+            "103": 16,
+            "136": 11,
+            "104": 16,
+            "155": 2,
+            "156": 2,
+            "133": 13,
+            "134": 6,
+            "135": 13,
+            "131": 1,
+            "337": 1
+          }
+        },
+        "outside": {
+          "events": 112108,
+          "exact_stack_ids": 58,
+          "named": {
+            "D3D11Device": 74301,
+            "D3D11UpdateEncoder": 3258,
+            "HZBDynamicTexture": 1796,
+            "NVIDIA_driver_frame": 3258
+          },
+          "by_stack": {
+            "35": 898,
+            "37": 18858,
+            "38": 15266,
+            "39": 1796,
+            "40": 15266,
+            "41": 2694,
+            "42": 898,
+            "43": 35920,
+            "70": 435,
+            "1": 898,
+            "2": 898,
+            "3": 898,
+            "4": 898,
+            "5": 898,
+            "6": 894,
+            "7": 894,
+            "8": 894,
+            "9": 894,
+            "10": 898,
+            "11": 898,
+            "12": 898,
+            "13": 898,
+            "14": 898,
+            "15": 898,
+            "16": 898,
+            "17": 898,
+            "18": 898,
+            "19": 898,
+            "20": 898,
+            "21": 898,
+            "80": 84,
+            "100": 132,
+            "101": 279,
+            "102": 258,
+            "103": 65,
+            "104": 65,
+            "114": 43,
+            "115": 43,
+            "131": 6,
+            "132": 16,
+            "133": 28,
+            "134": 16,
+            "135": 28,
+            "136": 35,
+            "155": 8,
+            "156": 8,
+            "226": 53,
+            "227": 32,
+            "295": 4,
+            "296": 4,
+            "297": 4,
+            "298": 4,
+            "299": 4,
+            "300": 4,
+            "301": 4,
+            "302": 4,
+            "303": 1,
+            "311": 3
+          }
+        }
+      },
+      "exact_ids_exclusive_to_inside": {
+        "337": {
+          "events": 1,
+          "traits": [
+            "D3D11Device",
+            "D3D11UpdateEncoder",
+            "NVIDIA_driver_frame"
+          ]
+        }
+      }
+    },
+    "driver": {
+      "thread": 155500,
+      "ws_read_batches": 2,
+      "interval_seconds": 0.4087002999949618,
+      "merged_QPC_s": [
+        [
+          61369.3779774,
+          61369.4233347
+        ],
+        [
+          61382.7507349,
+          61383.1140779
+        ]
+      ],
+      "totals": {
+        "inside": {
+          "events": 3335,
+          "exact_stack_ids": 45,
+          "named": {
+            "D3D11Device": 2255,
+            "D3D11UpdateEncoder": 259,
+            "HZBDynamicTexture": 50,
+            "NVIDIA_driver_frame": 259
+          },
+          "by_stack": {
+            "35": 25,
+            "37": 525,
+            "38": 425,
+            "39": 50,
+            "40": 425,
+            "41": 75,
+            "42": 25,
+            "43": 1000,
+            "1": 25,
+            "2": 25,
+            "3": 25,
+            "4": 25,
+            "5": 25,
+            "6": 25,
+            "7": 25,
+            "8": 25,
+            "9": 25,
+            "10": 25,
+            "11": 25,
+            "12": 25,
+            "13": 25,
+            "14": 25,
+            "15": 25,
+            "16": 25,
+            "17": 25,
+            "18": 25,
+            "19": 25,
+            "20": 25,
+            "21": 25,
+            "80": 21,
+            "226": 20,
+            "227": 10,
+            "100": 20,
+            "101": 60,
+            "102": 58,
+            "114": 8,
+            "132": 6,
+            "115": 8,
+            "133": 2,
+            "134": 2,
+            "135": 2,
+            "103": 12,
+            "136": 10,
+            "104": 12,
+            "70": 9
+          }
+        },
+        "outside": {
+          "events": 142510,
+          "exact_stack_ids": 59,
+          "named": {
+            "D3D11Device": 94400,
+            "D3D11UpdateEncoder": 3933,
+            "HZBDynamicTexture": 2288,
+            "NVIDIA_driver_frame": 3933
+          },
+          "by_stack": {
+            "35": 1144,
+            "37": 24024,
+            "38": 19448,
+            "39": 2288,
+            "40": 19448,
+            "41": 3432,
+            "42": 1144,
+            "43": 45760,
+            "70": 554,
+            "1": 1144,
+            "2": 1144,
+            "3": 1144,
+            "4": 1144,
+            "5": 1144,
+            "6": 1140,
+            "7": 1140,
+            "8": 1140,
+            "9": 1140,
+            "10": 1144,
+            "11": 1144,
+            "12": 1144,
+            "13": 1144,
+            "14": 1144,
+            "15": 1144,
+            "16": 1144,
+            "17": 1144,
+            "18": 1144,
+            "19": 1144,
+            "20": 1144,
+            "21": 1144,
+            "80": 74,
+            "100": 141,
+            "101": 289,
+            "102": 268,
+            "103": 69,
+            "104": 69,
+            "114": 41,
+            "115": 41,
+            "131": 7,
+            "132": 15,
+            "133": 39,
+            "134": 20,
+            "135": 39,
+            "136": 36,
+            "155": 10,
+            "156": 10,
+            "226": 33,
+            "227": 22,
+            "295": 4,
+            "296": 4,
+            "297": 4,
+            "298": 4,
+            "299": 4,
+            "300": 4,
+            "301": 4,
+            "302": 4,
+            "303": 1,
+            "311": 3,
+            "337": 1
+          }
+        }
+      },
+      "exact_ids_exclusive_to_inside": {}
+    },
+    "either": {
+      "thread": 155500,
+      "ws_read_batches": 19,
+      "interval_seconds": 5.1404876000015065,
+      "merged_QPC_s": [
+        [
+          61368.6069135,
+          61368.6522121
+        ],
+        [
+          61368.7427606,
+          61369.4691248
+        ],
+        [
+          61370.0126238,
+          61370.4218386
+        ],
+        [
+          61370.5124579,
+          61370.6485906
+        ],
+        [
+          61370.9220118,
+          61371.2405973
+        ],
+        [
+          61371.4673019,
+          61372.5128452
+        ],
+        [
+          61373.6946148,
+          61373.7403239
+        ],
+        [
+          61374.8756921,
+          61374.9208711
+        ],
+        [
+          61376.0577632,
+          61376.1034259
+        ],
+        [
+          61380.9734934,
+          61382.1574299
+        ],
+        [
+          61382.522162,
+          61383.1140779
+        ],
+        [
+          61383.7960984,
+          61384.3430437
+        ]
+      ],
+      "totals": {
+        "inside": {
+          "events": 37072,
+          "exact_stack_ids": 49,
+          "named": {
+            "D3D11Device": 24609,
+            "D3D11UpdateEncoder": 1193,
+            "HZBDynamicTexture": 592,
+            "NVIDIA_driver_frame": 1193
+          },
+          "by_stack": {
+            "35": 296,
+            "37": 6216,
+            "38": 5032,
+            "39": 592,
+            "40": 5032,
+            "41": 888,
+            "42": 296,
+            "43": 11840,
+            "1": 296,
+            "2": 296,
+            "3": 296,
+            "4": 296,
+            "5": 296,
+            "6": 296,
+            "7": 296,
+            "8": 296,
+            "9": 296,
+            "10": 296,
+            "11": 296,
+            "12": 296,
+            "13": 296,
+            "14": 296,
+            "15": 296,
+            "16": 296,
+            "17": 296,
+            "18": 296,
+            "19": 296,
+            "20": 296,
+            "21": 296,
+            "70": 137,
+            "80": 32,
+            "100": 49,
+            "101": 130,
+            "102": 126,
+            "114": 14,
+            "132": 11,
+            "115": 14,
+            "103": 28,
+            "136": 21,
+            "104": 28,
+            "226": 20,
+            "227": 10,
+            "133": 15,
+            "134": 8,
+            "135": 15,
+            "155": 2,
+            "156": 2,
+            "131": 1,
+            "337": 1
+          }
+        },
+        "outside": {
+          "events": 108773,
+          "exact_stack_ids": 58,
+          "named": {
+            "D3D11Device": 72046,
+            "D3D11UpdateEncoder": 2999,
+            "HZBDynamicTexture": 1746,
+            "NVIDIA_driver_frame": 2999
+          },
+          "by_stack": {
+            "35": 873,
+            "37": 18333,
+            "38": 14841,
+            "39": 1746,
+            "40": 14841,
+            "41": 2619,
+            "42": 873,
+            "43": 34920,
+            "70": 426,
+            "1": 873,
+            "2": 873,
+            "3": 873,
+            "4": 873,
+            "5": 873,
+            "6": 869,
+            "7": 869,
+            "8": 869,
+            "9": 869,
+            "10": 873,
+            "11": 873,
+            "12": 873,
+            "13": 873,
+            "14": 873,
+            "15": 873,
+            "16": 873,
+            "17": 873,
+            "18": 873,
+            "19": 873,
+            "20": 873,
+            "21": 873,
+            "80": 63,
+            "100": 112,
+            "101": 219,
+            "102": 200,
+            "103": 53,
+            "104": 53,
+            "114": 35,
+            "115": 35,
+            "131": 6,
+            "132": 10,
+            "133": 26,
+            "134": 14,
+            "135": 26,
+            "136": 25,
+            "155": 8,
+            "156": 8,
+            "226": 33,
+            "227": 22,
+            "295": 4,
+            "296": 4,
+            "297": 4,
+            "298": 4,
+            "299": 4,
+            "300": 4,
+            "301": 4,
+            "302": 4,
+            "303": 1,
+            "311": 3
+          }
+        }
+      },
+      "exact_ids_exclusive_to_inside": {
+        "337": {
+          "events": 1,
+          "traits": [
+            "D3D11Device",
+            "D3D11UpdateEncoder",
+            "NVIDIA_driver_frame"
+          ]
+        }
+      }
+    }
+  },
+  "driver_brackets_vs_31_known_menu_requests": [
+    {
+      "level": 25,
+      "batch": 31,
+      "game_ui_tids": [
+        146304
+      ],
+      "ws_tid": 155500,
+      "cocos_begin_qpc": 613692177792,
+      "cocos_end_qpc": 613694300220,
+      "all_control_requests": 31,
+      "in_ws_bracket": 27,
+      "in_ws_bracket_B": 784241
+    },
+    {
+      "level": 26,
+      "batch": 76,
+      "game_ui_tids": [
+        146304
+      ],
+      "ws_tid": 155500,
+      "cocos_begin_qpc": 613829720957,
+      "cocos_end_qpc": 613831294201,
+      "all_control_requests": 31,
+      "in_ws_bracket": 30,
+      "in_ws_bracket_B": 914522
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "passed": true,
+  "run": "8afa507632ef48919b4a4c0a560703aa",
+  "native_clients": 1,
+  "cases_passed": 16,
+  "checked_cases": [
+    "normal_level_opens_three",
+    "world_frozen",
+    "strong_next_hit",
+    "local_award_confirmation",
+    "size_changes_contact",
+    "size_changes_visual",
+    "speed_real_interval",
+    "reject_wrong_owner_and_option",
+    "duplicate_once_and_waits",
+    "independent_including_ghost",
+    "leave_unblocks_next_level",
+    "deadline_waits",
+    "in_flight_frozen",
+    "defaults_and_resumes",
+    "in_flight_resumes_once",
+    "reset_clears_old_build"
+  ],
+  "natural_level_and_power": {
+    "pickups": 3,
+    "xp": 12,
+    "input_origin": "ui",
+    "input_path": "native_button",
+    "next_hit": {
+      "ticks": 3,
+      "native_hp_loss": 11,
+      "radius_cm": 40,
+      "projectile_scale": 0.22
+    }
+  },
+  "size_at_102_cm": {
+    "before": {
+      "ticks": 2,
+      "native_hp_loss": 10,
+      "radius_cm": 40,
+      "projectile_scale": 0.22
+    },
+    "after": {
+      "ticks": 1,
+      "native_hp_loss": 10,
+      "radius_cm": 44.8,
+      "projectile_scale": 0.2464
+    }
+  },
+  "haste": {
+    "before": {
+      "casts": 12,
+      "mean_interval_ticks": 20.0,
+      "observed_intervals": [
+        20
+      ]
+    },
+    "after": {
+      "casts": 13,
+      "mean_interval_ticks": 18.333333333333332,
+      "observed_intervals": [
+        18,
+        19
+      ]
+    }
+  },
+  "four_seat_fixture": {
+    "native_clients": 1,
+    "additional_local_actors": 3,
+    "choices_by_batch": [
+      {
+        "1": "UG_006",
+        "2": "UG_007",
+        "3": "UG_008"
+      },
+      {
+        "1": "UG_006",
+        "2": "UG_006",
+        "3": "UG_006"
+      }
+    ],
+    "departed_seat": 4,
+    "ghost_seat": 3,
+    "stale_input_replay": "already_submitted",
+    "timeout_control_ticks": 400,
+    "resumed_projectiles": 2,
+    "frozen_battle_tick": 26,
+    "resumed_battle_tick": 26,
+    "ticks_after_resume_to_damage": {
+      "r4.s1": 16,
+      "r4.v11.1": 21
+    }
+  }
+}

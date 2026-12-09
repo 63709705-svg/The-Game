@@ -1,0 +1,22 @@
+{
+  "engine": "Y3 lua54.dll",
+  "engine_sha256": "4a377a8c21fb1a697ad34e9f98fb87f9d8b5f0349997ee8083d989cfb78bd711",
+  "passes": [
+    "PASS three fixed pulse ages and sites, double/triple overlap, closed radius and 0.01 cm outside, single receipt per quake, duplicate tick and completion.",
+    "PASS empty and out-of-range gating, exact acquisition limit, deterministic equal-distance tie, terrain anchor persists after target loss and caster motion.",
+    "PASS coincident target uses native facing, pause freezes pulses and only the live target positions at each impact determine inclusion.",
+    "PASS independent concurrent snapshots, damage and size scaling of all site offsets, three allied 10 percent hits per cast and two objective hits per cast.",
+    "PASS concurrent seats retain separate sources, fixed centers and departure cleanup.",
+    "PASS native death, ghost, boss transition, settlement or restart during the first hit prevents later targets and later quakes.",
+    "PASS baseline 0.50/s auto cadence and complete-edition eligibility."
+  ],
+  "source_sha256": {
+    "maps/EntryMap/script/mifa_tremor.lua": "dc38406a83f96daa479a40d2cd6d63575e64989f9e16df57c9da7d28d60f6061",
+    "maps/EntryMap/script/mifa_tremor_check.lua": "cb19120e0a2e6e87b5b31fcebf588b8c4c7ff56b597ec7f209bcc9a4c8b369dc",
+    "maps/EntryMap/script/mifa_tremor_view.lua": "ab41488cb2dc15d2902002f3e36191ff9d681b673832a70930b52f6fbfa879f0",
+    "maps/EntryMap/script/mifa_falling_view.lua": "bbc429db6f1f8999be579b2fec423c3cc7f5d263ecbb57ba6edc7c27c64a6b48",
+    "playtest_assets/test_tremor_edges_offline.lua": "053f16e55d0a4db640ffbe580532d97f8ee918975406c4c4724b6de9b86127e3",
+    "playtest_assets/verify_tremor.py": "1a45c93a21472c490f6b5735a7bba63500ebaa4938bcb86cab689cc0fb2d4889",
+    "验收记录/T16-03_碎地潮三震落点与重叠_20261202/复核碎地潮画面.py": "1a723d43434902391eb15b2aa973ac6469fcc0dd0c58fceb70a7711ec3a9fd94"
+  }
+}

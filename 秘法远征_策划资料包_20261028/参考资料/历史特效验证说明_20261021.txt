@@ -1,0 +1,30 @@
+BlueFireball — Y3 原生特效重建与实测
+实测日期：2026-10-21
+
+已安装项目：E:\Program Files\y3\games\2.0\game\LocalData\ProjectName001
+地图：EntryMap
+资源入口：资源 → 特效 → 玩家自定义 → BlueFireball
+Lua 播放编号（SfxKey）：134267932
+内部模型编号：134239302（不要代替上面的播放编号）
+
+来源：Epic Toon FX 1.71 的 ExplosionFireballBlue。
+重建了爆炸、光晕、烟雾、火花、弧形火焰 5 个原生发射器，复用了 5 张源贴图。
+单次发射数量分别为 9、1、12、16、9，共 47。
+关键修复：TwParticleElementSource.TimeTriggered=false 对应取消“持续发射”。
+已在 Y3 特效编辑器确认单次爆发；已在地图中目视确认正常速度和慢速播放。
+实测截图：BlueFireball-map-test.png
+原生资源包：BlueFireball-rebuilt.zip
+验证记录：build-validation.json
+
+当前地图测试：启动 2 秒后在 (0,0) 播放，每 3 秒重复一次，规模 1、离地高度 80、速度 1。
+即时参数：E:\Y3\etfx171-y3-check\preview-config.json
+将 enabled 改为 false 可停止下一次循环播放；也可以停止 Y3 地图测试。
+地图脚本：maps\EntryMap\script\bluefireball_test.lua
+即使即时参数文件缺失，脚本仍可按默认参数播放。
+
+这是 Y3 原生近似重建，并非 Unity 特效无损转换。
+阻尼和拉伸粒子采用 Y3 参数近似；未接入源音效、粒子碰撞和软粒子。
+当前材质沿用 Y3 基础混合设置，与 Unity 的加法混合亮度可能不同。
+
+原项目备份：map-backup-BlueFireball-saved（修改前保存的项目）。
+请勿直接覆盖还包含后续修改的整个项目；若需要恢复，应按具体文件比较后恢复。

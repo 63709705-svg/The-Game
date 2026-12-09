@@ -1,0 +1,39 @@
+{
+  "scope": "Owned ordinary child, creating and touching isolated test pages only.",
+  "spacing_B": 65536,
+  "handle_tests": [
+    {
+      "mask": "0x400",
+      "initialized": false,
+      "error": 5
+    },
+    {
+      "mask": "0x600",
+      "initialized": true,
+      "error": 0
+    }
+  ],
+  "observations": [
+    {
+      "requested_pages": 12,
+      "seen_requested": 12,
+      "distinct_instruction_count": 1,
+      "unrelated_test_region_pages": 0,
+      "reported_lost": 0
+    },
+    {
+      "requested_pages": 40,
+      "seen_requested": 40,
+      "distinct_instruction_count": 1,
+      "unrelated_test_region_pages": 0,
+      "reported_lost": 0
+    },
+    {
+      "requested_pages": 96,
+      "seen_requested": 96,
+      "distinct_instruction_count": 1,
+      "unrelated_test_region_pages": 0,
+      "reported_lost": 0
+    }
+  ]
+}

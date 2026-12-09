@@ -1,0 +1,819 @@
+{
+  "project": "秘法远征",
+  "as_of": "2026-10-28",
+  "reference_version": "已核实 1.2.0.20127（2026-10-06）及 2026-10-22 性能补丁",
+  "schema_version": 1,
+  "new_names_status": "D 原创命名草案",
+  "evidence_legend": {
+    "O": "官方公开材料，注意历史版本",
+    "C": "社区资料或搜索索引，待按版本实机核验",
+    "D": "原创设计草案",
+    "U": "未知；精确数值为null"
+  },
+  "completeness": "系统术语与已查到的誓约/试炼目录；不是完整任务、称号、服装或研习数值目录",
+  "entries": [
+    {
+      "kind": "system",
+      "id": "sys_wizards",
+      "source_name": "Wizards",
+      "new_name": "巡灯者",
+      "source_url": "https://steamcommunity.com/app/2904000/discussions/0/4353367983026335159/",
+      "evidence": "O",
+      "version": null,
+      "known_values": {
+        "max_players": 4,
+        "solo_supported": true
+      },
+      "unknowns": [
+        "当前完整角色数由角色目录核对"
+      ]
+    },
+    {
+      "kind": "system",
+      "id": "sys_spells",
+      "source_name": "Spells",
+      "new_name": "术式",
+      "source_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/6250522009524352339",
+      "evidence": "O",
+      "version": "2024-09-15",
+      "known_values": {
+        "historical_normal_slot_cap": 4
+      },
+      "unknowns": [
+        "现版本特殊模式上限"
+      ]
+    },
+    {
+      "kind": "system",
+      "id": "sys_elements",
+      "source_name": "Elements",
+      "new_name": "相性",
+      "source_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/6250522009524352339",
+      "evidence": "O",
+      "version": "2024-09-15",
+      "known_values": {
+        "historical_infusions_per_spell": 2
+      },
+      "unknowns": [
+        "当前全部元素状态公式"
+      ]
+    },
+    {
+      "kind": "system",
+      "id": "sys_infusions",
+      "source_name": "Infusions",
+      "new_name": "调律",
+      "source_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/6250522009524352339",
+      "evidence": "O",
+      "version": "2024-09-15",
+      "known_values": {
+        "trigger": "术式升级达到节点"
+      },
+      "unknowns": [
+        "精确节点与候选权重"
+      ]
+    },
+    {
+      "kind": "system",
+      "id": "sys_augmentations",
+      "source_name": "Augmentations",
+      "new_name": "刻印",
+      "source_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/6250522009524352339",
+      "evidence": "O",
+      "version": "2024-09-15",
+      "known_values": {
+        "source": "目标事件奖励"
+      },
+      "unknowns": [
+        "完整候选池、质量、互斥与重抽规则"
+      ]
+    },
+    {
+      "kind": "system",
+      "id": "sys_scrolls",
+      "source_name": "Scrolls",
+      "new_name": "铭物",
+      "source_url": "https://steamcommunity.com/games/2904000/announcements/detail/499478556610396578",
+      "evidence": "O",
+      "version": null,
+      "known_values": {
+        "public_category": true
+      },
+      "unknowns": [
+        "与不同时期Relics及Artifacts的完整关系"
+      ]
+    },
+    {
+      "kind": "historical_term",
+      "id": "sys_relics",
+      "source_name": "Relics",
+      "new_name": "铭物",
+      "source_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/6250522009524352339",
+      "evidence": "O",
+      "version": "2024-09-15",
+      "known_values": {
+        "historical_source": "地图宝箱"
+      },
+      "unknowns": [
+        "不能仅凭用词认定与当前Scrolls或Artifacts完全同义"
+      ]
+    },
+    {
+      "kind": "unresolved_term",
+      "id": "sys_artifacts",
+      "source_name": "Artifacts",
+      "new_name": "铭物",
+      "source_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1842846814440041",
+      "evidence": "O",
+      "version": "1.1.0.19533",
+      "known_values": {
+        "stats_include_stacks": true
+      },
+      "unknowns": [
+        "与Scrolls及Relics是否为同一完整目录"
+      ]
+    },
+    {
+      "kind": "system",
+      "id": "sys_enchantments",
+      "source_name": "Enchantments",
+      "new_name": "研习",
+      "source_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1835236783560523",
+      "evidence": "O",
+      "version": "1.0.5.17363",
+      "known_values": {
+        "individual_refund": true
+      },
+      "unknowns": [
+        "当前全部条目与价格函数"
+      ]
+    },
+    {
+      "kind": "system",
+      "id": "sys_masteries",
+      "source_name": "Masteries",
+      "new_name": "精研",
+      "source_url": "https://steamcommunity.com/games/2904000/announcements/detail/499478556610396578",
+      "evidence": "O",
+      "version": "1.0.0.16435",
+      "known_values": {
+        "public_category": true
+      },
+      "unknowns": [
+        "激活上限、完整条目与等级公式"
+      ]
+    },
+    {
+      "kind": "system",
+      "id": "sys_ascension",
+      "source_name": "Ascension",
+      "new_name": "承灯",
+      "source_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1835236783560523",
+      "evidence": "O",
+      "version": "1.0.5.17363",
+      "known_values": {
+        "trials_unlock_in_order_on_ascension": true
+      },
+      "unknowns": [
+        "当前花费曲线、各阶位经验阈值及重置范围"
+      ]
+    },
+    {
+      "kind": "system",
+      "id": "sys_wizard_rank",
+      "source_name": "Wizard Rank",
+      "new_name": "巡灯阶位",
+      "source_url": "https://steamcommunity.com/games/2904000/announcements/detail/499478556610396578",
+      "evidence": "O",
+      "version": "1.0.0.16435",
+      "known_values": {
+        "public_category": true
+      },
+      "unknowns": [
+        "阶位经验公式、各级阈值"
+      ]
+    },
+    {
+      "kind": "system",
+      "id": "sys_covenants",
+      "source_name": "Covenants",
+      "new_name": "誓约",
+      "source_url": "https://steamcommunity.com/games/2904000/announcements/detail/499478556610396578",
+      "evidence": "O",
+      "version": null,
+      "known_values": {
+        "trial_subgroup": true
+      },
+      "unknowns": [
+        "逐项全队或个人作用域"
+      ]
+    },
+    {
+      "kind": "system",
+      "id": "sys_trials",
+      "source_name": "Trial Covenants",
+      "new_name": "巡行试炼",
+      "source_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1835236783560523",
+      "evidence": "O",
+      "version": "1.0.5.17363",
+      "known_values": {
+        "trial_count_at_patch": 8,
+        "sequential_unlock": true
+      },
+      "unknowns": [
+        "后续是否增改、每级完整参数"
+      ]
+    },
+    {
+      "kind": "system",
+      "id": "sys_devotion",
+      "source_name": "Devotion",
+      "new_name": "誓度",
+      "source_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1835236783560523",
+      "evidence": "O",
+      "version": "1.0.5.17363",
+      "known_values": {
+        "affects": [
+          "Gold gain",
+          "Wizard Rank XP"
+        ]
+      },
+      "unknowns": [
+        "当前每点加成公式与叠加顺序"
+      ]
+    },
+    {
+      "kind": "currency",
+      "id": "sys_gold",
+      "source_name": "Gold",
+      "new_name": "铸辉币",
+      "source_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/6250522009513484694",
+      "evidence": "O",
+      "version": null,
+      "known_values": {
+        "meta_currency": true
+      },
+      "unknowns": [
+        "各来源当前数额、价格与退款取整"
+      ]
+    },
+    {
+      "kind": "pickup",
+      "id": "sys_mana_orb",
+      "source_name": "Mana Orb",
+      "new_name": "灵屑",
+      "source_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/6250522009524352339",
+      "evidence": "O",
+      "version": null,
+      "known_values": {
+        "grants_shared_run_experience": true
+      },
+      "unknowns": [
+        "各尺寸经验值、合并和吸附规则"
+      ]
+    },
+    {
+      "kind": "system",
+      "id": "sys_quests",
+      "source_name": "Quests",
+      "new_name": "巡灯委托",
+      "source_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1835236783560523",
+      "evidence": "O",
+      "version": "1.0.5.17363",
+      "known_values": {
+        "wizard_unlock_route": "quests"
+      },
+      "unknowns": [
+        "任务全清单、计数范围和生效时点"
+      ]
+    },
+    {
+      "kind": "system",
+      "id": "sys_outfits",
+      "source_name": "Outfits",
+      "new_name": "行装",
+      "source_url": "https://steamcommunity.com/games/2904000/announcements/detail/499478556610396578",
+      "evidence": "O",
+      "version": "1.0.0.16435",
+      "known_values": {
+        "ascension_outfits_can_change_starting_spell": true
+      },
+      "unknowns": [
+        "普通外观与特殊外观完整映射"
+      ]
+    },
+    {
+      "kind": "system",
+      "id": "sys_titles",
+      "source_name": "Titles",
+      "new_name": "行迹称号",
+      "source_url": "https://steamcommunity.com/games/2904000/announcements/detail/499478556610396578",
+      "evidence": "O",
+      "version": null,
+      "known_values": {
+        "unlockable": true,
+        "equippable": true
+      },
+      "unknowns": [
+        "完整名称与解锁条件"
+      ]
+    },
+    {
+      "kind": "system",
+      "id": "sys_pings",
+      "source_name": "Pings",
+      "new_name": "路标",
+      "source_url": "https://steamcommunity.com/games/2904000/announcements/detail/499478556610396578",
+      "evidence": "O",
+      "version": null,
+      "known_values": {
+        "point_of_interest_marking": true
+      },
+      "unknowns": [
+        "各类型时长、冷却、距离限制"
+      ]
+    },
+    {
+      "kind": "system",
+      "id": "sys_emotes",
+      "source_name": "Emotes",
+      "new_name": "传情印记",
+      "source_url": "https://steamcommunity.com/games/2904000/announcements/detail/499478556610396578",
+      "evidence": "O",
+      "version": null,
+      "known_values": {
+        "wizard_specific": true
+      },
+      "unknowns": [
+        "完整表情与播放限制"
+      ]
+    },
+    {
+      "kind": "system",
+      "id": "sys_lobby_codes",
+      "source_name": "Lobby Codes",
+      "new_name": "队伍识别码",
+      "source_url": "https://steamcommunity.com/games/2904000/announcements/detail/499478556610396578",
+      "evidence": "O",
+      "version": null,
+      "known_values": {
+        "join_by_code": true
+      },
+      "unknowns": [
+        "码格式、有效期、Y3对应接入方式"
+      ]
+    },
+    {
+      "kind": "system",
+      "id": "sys_fill_squad",
+      "source_name": "Fill Up Squad",
+      "new_name": "招募同行",
+      "source_url": "https://steamcommunity.com/games/2904000/announcements/detail/4602204545903754612",
+      "evidence": "O",
+      "version": "2024-09-11",
+      "known_values": {
+        "toggle": true,
+        "solo_excludes_coop_only_rewards": true
+      },
+      "unknowns": [
+        "当前匹配队列与中途补位规则"
+      ]
+    },
+    {
+      "kind": "system",
+      "id": "sys_ban",
+      "source_name": "Ban",
+      "new_name": "屏蔽候选",
+      "source_url": "https://steamcommunity.com/games/2904000/announcements/detail/499478556610396578",
+      "evidence": "O",
+      "version": null,
+      "known_values": {
+        "exists": true
+      },
+      "unknowns": [
+        "消耗、屏蔽范围、持续时间及剩余候选处理"
+      ]
+    },
+    {
+      "kind": "system",
+      "id": "sys_pin",
+      "source_name": "Pin",
+      "new_name": "固定候选",
+      "source_url": "https://steamcommunity.com/games/2904000/announcements/detail/499478556610396578",
+      "evidence": "O",
+      "version": null,
+      "known_values": {
+        "exists": true
+      },
+      "unknowns": [
+        "是否跨批次、费用、上限与清除条件"
+      ]
+    },
+    {
+      "kind": "system",
+      "id": "sys_reroll",
+      "source_name": "Reroll",
+      "new_name": "重抽候选",
+      "source_url": "https://steamcommunity.com/games/2904000/announcements/detail/800062851651731591",
+      "evidence": "O",
+      "version": null,
+      "known_values": {
+        "exists": true
+      },
+      "unknowns": [
+        "现版本解锁条件、次数与价格"
+      ]
+    },
+    {
+      "kind": "resource",
+      "id": "sys_revive_token",
+      "source_name": "Revive Token",
+      "new_name": "续灯印",
+      "source_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/6250522009520709988",
+      "evidence": "O",
+      "version": "2024-09-14",
+      "known_values": {
+        "historical_tokens_per_player": 2,
+        "historical_shared_team_pool": true,
+        "current_start_count": null
+      },
+      "unknowns": [
+        "现版本起始资源、回充速度、消耗时点"
+      ]
+    },
+    {
+      "kind": "death_state",
+      "id": "sys_ghost",
+      "source_name": "Ghost Wizard",
+      "new_name": "巡灯幽影",
+      "source_url": "https://steamcommunity.com/games/2904000/announcements/detail/800062851651731591",
+      "evidence": "O",
+      "version": "0.10.0.4012",
+      "known_values": {
+        "can_move": true,
+        "can_collect_experience": true
+      },
+      "unknowns": [
+        "其他交互权限、敌人目标与镜头规则"
+      ]
+    },
+    {
+      "kind": "difficulty",
+      "id": "sys_moderate",
+      "source_name": "Moderate",
+      "new_name": "初巡",
+      "source_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/6250522009513484694",
+      "evidence": "O",
+      "version": "2024-09-12",
+      "known_values": {
+        "tier_order": 1,
+        "enemy_hp_multiplier": null
+      },
+      "unknowns": [
+        "当前怪物与资源倍率"
+      ]
+    },
+    {
+      "kind": "difficulty",
+      "id": "sys_severe",
+      "source_name": "Severe",
+      "new_name": "险巡",
+      "source_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1832700592801059",
+      "evidence": "O",
+      "version": "1.0.4.16986",
+      "known_values": {
+        "gold_bonus_at_patch": 0.15,
+        "enemy_hp_multiplier": null
+      },
+      "unknowns": [
+        "当前完整倍率与奖励叠加顺序"
+      ]
+    },
+    {
+      "kind": "difficulty",
+      "id": "sys_hardcore",
+      "source_name": "Hardcore",
+      "new_name": "绝巡",
+      "source_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1832700592801059",
+      "evidence": "O",
+      "version": "1.0.4.16986",
+      "known_values": {
+        "gold_bonus_at_patch": 0.3,
+        "enemy_hp_multiplier": null
+      },
+      "unknowns": [
+        "当前完整倍率与奖励叠加顺序"
+      ]
+    },
+    {
+      "kind": "mode",
+      "id": "sys_endless",
+      "source_name": "Endless Mode",
+      "new_name": "长夜巡行",
+      "source_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1842846814440041",
+      "evidence": "O",
+      "version": "1.1.0.19533",
+      "known_values": {
+        "cycles": true
+      },
+      "unknowns": [
+        "每轮生成、成长、退出与胜利定义"
+      ]
+    },
+    {
+      "kind": "covenant",
+      "id": "sys_harmony",
+      "source_name": "Harmony",
+      "new_name": "同辉誓约",
+      "source_url": "https://thespellbrigade.wiki.gg/wiki/Covenants",
+      "evidence": "C",
+      "version": "索引快照，全文403，版本待核",
+      "known_values": {
+        "effect_key": "disable_friendly_fire"
+      },
+      "unknowns": [
+        "当前作用域、解锁条件及特殊治疗交互"
+      ]
+    },
+    {
+      "kind": "covenant",
+      "id": "sys_eternity",
+      "source_name": "Eternity",
+      "new_name": "长夜誓约",
+      "source_url": "https://thespellbrigade.wiki.gg/wiki/Covenants",
+      "evidence": "C",
+      "version": "索引快照，全文403，版本待核",
+      "known_values": {
+        "effect_key": "enable_endless_mission"
+      },
+      "unknowns": [
+        "与长夜模式的确切UI关系"
+      ]
+    },
+    {
+      "kind": "covenant",
+      "id": "sys_abstinence",
+      "source_name": "Abstinence",
+      "new_name": "专注誓约",
+      "source_url": "https://thespellbrigade.wiki.gg/wiki/Covenants",
+      "evidence": "C",
+      "version": "索引快照，全文403，版本待核",
+      "known_values": {
+        "max_stacks": 3,
+        "spell_slots_removed_per_stack": 1
+      },
+      "unknowns": [
+        "当前解锁条件及个人或全队作用域"
+      ]
+    },
+    {
+      "kind": "historical_covenant",
+      "id": "sys_solitary_focus",
+      "source_name": "Solitary Focus",
+      "new_name": "孤灯专注",
+      "source_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1811772772212289",
+      "evidence": "O",
+      "version": "0.12.0.5763",
+      "known_values": {
+        "historical_per_player_toggle": true,
+        "active_current_entry": false
+      },
+      "unknowns": [
+        "当前由Abstinence继承的具体迁移规则；勿制作成并存模式"
+      ]
+    },
+    {
+      "kind": "trial",
+      "id": "sys_onslaught",
+      "source_name": "Onslaught",
+      "new_name": "潮涌",
+      "source_url": "https://thespellbrigade.wiki.gg/wiki/Covenants",
+      "evidence": "C",
+      "version": "索引快照，全文403，版本待核",
+      "known_values": {
+        "community_max_stacks": 3,
+        "effect_key": "additional_enemy_waves",
+        "community_devotion_by_level": [
+          1,
+          2,
+          4
+        ],
+        "exact_strength": null
+      },
+      "unknowns": [
+        "社区索引值需按目标版本实机确认；具体效果强度与边界未公开"
+      ]
+    },
+    {
+      "kind": "trial",
+      "id": "sys_denial",
+      "source_name": "Denial",
+      "new_name": "窄途",
+      "source_url": "https://thespellbrigade.wiki.gg/wiki/Covenants",
+      "evidence": "C",
+      "version": "索引快照，全文403，版本待核",
+      "known_values": {
+        "community_max_stacks": 2,
+        "effect_key": "one_less_improvement_per_stack",
+        "community_devotion_by_level": [
+          1,
+          3
+        ],
+        "exact_strength": null
+      },
+      "unknowns": [
+        "社区索引值需按目标版本实机确认；具体效果强度与边界未公开"
+      ]
+    },
+    {
+      "kind": "trial",
+      "id": "sys_discipline",
+      "source_name": "Discipline",
+      "new_name": "烙戒",
+      "source_url": "https://thespellbrigade.wiki.gg/wiki/Covenants",
+      "evidence": "C",
+      "version": "索引快照，全文403，版本待核",
+      "known_values": {
+        "community_max_stacks": 3,
+        "effect_key": "damage_on_level_up",
+        "community_devotion_by_level": [
+          1,
+          2,
+          3
+        ],
+        "exact_strength": null
+      },
+      "unknowns": [
+        "社区索引值需按目标版本实机确认；具体效果强度与边界未公开"
+      ]
+    },
+    {
+      "kind": "trial",
+      "id": "sys_mana_drought",
+      "source_name": "Mana Drought",
+      "new_name": "枯汐",
+      "source_url": "https://thespellbrigade.wiki.gg/wiki/Covenants",
+      "evidence": "C",
+      "version": "索引快照，全文403，版本待核",
+      "known_values": {
+        "community_max_stacks": 3,
+        "effect_key": "less_mana_orbs",
+        "community_devotion_by_level": [
+          1,
+          2,
+          3
+        ],
+        "exact_strength": null
+      },
+      "unknowns": [
+        "社区索引值需按目标版本实机确认；具体效果强度与边界未公开"
+      ]
+    },
+    {
+      "kind": "trial",
+      "id": "sys_torment",
+      "source_name": "Torment",
+      "new_name": "涩愈",
+      "source_url": "https://thespellbrigade.wiki.gg/wiki/Covenants",
+      "evidence": "C",
+      "version": "索引快照，全文403，版本待核",
+      "known_values": {
+        "community_max_stacks": 3,
+        "effect_key": "less_healing",
+        "community_devotion_by_level": [
+          1,
+          2,
+          3
+        ],
+        "exact_strength": null
+      },
+      "unknowns": [
+        "社区索引值需按目标版本实机确认；具体效果强度与边界未公开"
+      ]
+    },
+    {
+      "kind": "trial",
+      "id": "sys_diminution",
+      "source_name": "Diminution",
+      "new_name": "微身",
+      "source_url": "https://thespellbrigade.wiki.gg/wiki/Covenants",
+      "evidence": "C",
+      "version": "索引快照，全文403，版本待核",
+      "known_values": {
+        "community_max_stacks": 1,
+        "effect_key": "smaller_character",
+        "community_devotion_by_level": [
+          2
+        ],
+        "exact_strength": null
+      },
+      "unknowns": [
+        "社区索引值需按目标版本实机确认；具体效果强度与边界未公开"
+      ]
+    },
+    {
+      "kind": "trial",
+      "id": "sys_purity",
+      "source_name": "Purity",
+      "new_name": "素行",
+      "source_url": "https://thespellbrigade.wiki.gg/wiki/Covenants",
+      "evidence": "C",
+      "version": "索引快照，全文403，版本待核",
+      "known_values": {
+        "community_max_stacks": 1,
+        "effect_key": "disable_enchantments",
+        "community_devotion_by_level": [
+          4
+        ],
+        "exact_strength": null
+      },
+      "unknowns": [
+        "社区索引值需按目标版本实机确认；具体效果强度与边界未公开"
+      ]
+    },
+    {
+      "kind": "trial",
+      "id": "sys_mortality",
+      "source_name": "Mortality",
+      "new_name": "薄命",
+      "source_url": "https://thespellbrigade.wiki.gg/wiki/Covenants",
+      "evidence": "C",
+      "version": "索引快照，全文403，版本待核",
+      "known_values": {
+        "community_max_stacks": 1,
+        "effect_key": "monsters_one_hit_kill",
+        "community_devotion_by_level": [
+          5
+        ],
+        "exact_strength": null
+      },
+      "unknowns": [
+        "社区索引值需按目标版本实机确认；具体效果强度与边界未公开"
+      ]
+    },
+    {
+      "kind": "rarity",
+      "id": "sys_common",
+      "source_name": "Common",
+      "new_name": "素品",
+      "source_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/6250522009524352339",
+      "evidence": "O",
+      "version": "2024-09-15",
+      "known_values": {
+        "probability": null,
+        "multiplier": null
+      },
+      "unknowns": [
+        "当前概率与品质收益倍率"
+      ]
+    },
+    {
+      "kind": "rarity",
+      "id": "sys_rare",
+      "source_name": "Rare",
+      "new_name": "精制",
+      "source_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/6250522009524352339",
+      "evidence": "O",
+      "version": "2024-09-15",
+      "known_values": {
+        "probability": null,
+        "multiplier": null
+      },
+      "unknowns": [
+        "当前概率与品质收益倍率"
+      ]
+    },
+    {
+      "kind": "rarity",
+      "id": "sys_epic",
+      "source_name": "Epic",
+      "new_name": "秘藏",
+      "source_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/6250522009524352339",
+      "evidence": "O",
+      "version": "2024-09-15",
+      "known_values": {
+        "probability": null,
+        "multiplier": null
+      },
+      "unknowns": [
+        "当前概率与品质收益倍率"
+      ]
+    },
+    {
+      "kind": "rarity",
+      "id": "sys_legendary",
+      "source_name": "Legendary",
+      "new_name": "圣遗",
+      "source_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/6250522009524352339",
+      "evidence": "O",
+      "version": "2024-09-15",
+      "known_values": {
+        "probability": null,
+        "multiplier": null
+      },
+      "unknowns": [
+        "当前概率与品质收益倍率"
+      ]
+    }
+  ]
+}

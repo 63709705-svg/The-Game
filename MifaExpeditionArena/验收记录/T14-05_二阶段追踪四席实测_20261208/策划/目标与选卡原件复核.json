@@ -1,0 +1,910 @@
+{
+  "objective": [
+    "TEXT EV_002 phase=active tick=1 当前目标 · 破除封像",
+    "LIVE EV_002 余 3 / 3 座  ·  剩余 00:06 -> 余 2 / 3 座  ·  剩余 00:06 same second",
+    "TEXT EV_002 phase=active tick=6 当前目标 · 破除封像",
+    "slot 1: blocked, retried, one EN_001 at (-1350, 660); one orb worth 4",
+    "slot 2: blocked, retried, one EN_001 at (1000, 660); one orb worth 4",
+    "TEXT EV_002 phase=success tick=78 目标完成 · 破除封像",
+    "TEXT EV_002 phase=success tick=138 目标完成 · 破除封像",
+    "TEXT EV_002 phase=success tick=139 已隐藏",
+    "slot 3: blocked, retried, one EN_001 at (1350, 660); one orb worth 4",
+    "PASS seat=1 receipt=offline-seal.r1.EV_002 status=submitted tasks=2/2 granted=RL_015 revision=1",
+    "PASS seat=2 receipt=offline-seal.r1.EV_002 status=submitted tasks=2/2 granted=RL_015 revision=1",
+    "TEXT EV_002 phase=cleared tick=7 已隐藏",
+    "TEXT EV_002 phase=waiting tick=7 已隐藏",
+    "PASS clearing an unfinished seal before the final hit made zero account submissions",
+    "reset clears blocked release; no late enemy or reward",
+    "TEXT EV_002 phase=timeout tick=606 目标未完成 · 封像超时",
+    "TEXT EV_002 phase=timeout tick=666 目标未完成 · 封像超时",
+    "TEXT EV_002 phase=timeout tick=667 已隐藏",
+    "TEXT EV_001 phase=active tick=6000 当前目标 · 拾集夜孢",
+    "LIVE EV_001 0 / 16  ·  剩余 01:30 -> 4 / 16  ·  剩余 01:30 same second",
+    "TEXT EV_001 phase=active tick=6001 当前目标 · 拾集夜孢",
+    "TEXT EV_001 phase=success tick=6004 目标完成 · 拾集夜孢",
+    "TEXT EV_001 phase=success tick=6064 目标完成 · 拾集夜孢",
+    "TEXT EV_001 phase=success tick=6065 已隐藏",
+    "TEXT EV_001 phase=cleared tick=6065 已隐藏",
+    "TEXT EV_001 phase=waiting tick=6065 已隐藏",
+    "PASS ordinary expedition windows, four local progress and compass labels, seal and spore rewards 4+4; each seat earned Familiar ranks 1 then 2, stale and duplicate messages paid zero",
+    "TEXT EV_001 phase=timeout tick=7801 目标未完成 · 夜孢超时",
+    "TEXT EV_001 phase=timeout tick=7861 目标未完成 · 夜孢超时",
+    "TEXT EV_001 phase=timeout tick=7862 已隐藏",
+    "TEXT EV_004 phase=waiting tick=7999 已隐藏",
+    "TEXT EV_004 phase=active tick=8000 当前目标 · 献火镇域",
+    "LIVE EV_004 0 / 8  ·  剩余 01:00 -> 2 / 8  ·  剩余 01:00 same second",
+    "TEXT EV_004 phase=active tick=8001 当前目标 · 献火镇域",
+    "MEASURE deaths by seat at 290/320/300/301 cm: increments 1/0/1/0, 2/8, four normal shards worth 4/6/6/4",
+    "TEXT EV_004 phase=success tick=9200 目标完成 · 献火镇域",
+    "TEXT EV_004 phase=success tick=9260 目标完成 · 献火镇域",
+    "TEXT EV_004 phase=success tick=9261 已隐藏",
+    "PASS four local progress/direction HUDs and 300 cm rim; final kill at tick 9200 awards exactly once to each seat",
+    "TEXT EV_004 phase=cleared tick=9201 已隐藏",
+    "TEXT EV_004 phase=timeout tick=9200 目标未完成 · 献火超时",
+    "TEXT EV_004 phase=timeout tick=9260 目标未完成 · 献火超时",
+    "TEXT EV_004 phase=timeout tick=9261 已隐藏",
+    "TEXT EV_004 phase=unreachable tick=1 献火镇域已结束",
+    "TEXT EV_004 phase=unreachable tick=61 献火镇域已结束",
+    "TEXT EV_004 phase=unreachable tick=62 已隐藏",
+    "PASS timeout and invalid sites award zero; stale/duplicate deaths ignored; player departure preserves quota; fallback, exit and restart remove all marks",
+    "PASS three actual objective systems, 30 snapshot stages tested both initially and on reopen."
+  ],
+  "choices": [
+    "PASS reroll command withheld=0 writes; ack lost/replay=stale_offer; quota 1->0, rev 1->2; before=UG_006:2:11.0,UG_007:2:44.8,UG_008:2:1.09 after=UG_004:1:4,UG_005:1:8,UG_009:1:4 peer=UG_006:2:11.0,UG_007:2:44.8,UG_008:2:1.09",
+    "PASS banish command withheld=0 writes; ack lost/replay=stale_offer; quota 1->0, rev 1->2; before=UG_006:2:11.0,UG_007:2:44.8,UG_008:2:1.09 after=UG_007:2:44.8,UG_008:2:1.09 peer=UG_006:2:11.0,UG_007:2:44.8,UG_008:2:1.09",
+    "PASS pin command withheld=0 writes; ack lost/replay=stale_offer; quota 1->0, rev 1->2; before=UG_006:2:11.0,UG_007:2:44.8,UG_008:2:1.09 after=UG_006:2:11.0,UG_007:2:44.8,UG_008:2:1.09 peer=UG_006:2:11.0,UG_007:2:44.8,UG_008:2:1.09",
+    "PASS chest full pool: seats=1 individual owned=20/20, empty pass on source #21; reset cleared all owners",
+    "PASS chest full pool: seats=2 individual owned=24/24, empty pass on source #25; reset cleared all owners"
+  ],
+  "current_regressions": {
+    "test_field_event_rewards_offline": [
+      "PASS ordinary expedition windows, four local progress and compass labels, seal and spore rewards 4+4; each seat earned Familiar ranks 1 then 2, stale and duplicate messages paid zero"
+    ],
+    "test_fire_rite_offline": [
+      "MEASURE deaths by seat at 290/320/300/301 cm: increments 1/0/1/0, 2/8, four normal shards worth 4/6/6/4",
+      "PASS four local progress/direction HUDs and 300 cm rim; final kill at tick 9200 awards exactly once to each seat",
+      "PASS timeout and invalid sites award zero; stale/duplicate deaths ignored; player departure preserves quota; fallback, exit and restart remove all marks"
+    ],
+    "test_seal_release_offline": [
+      "slot 1: blocked, retried, one EN_001 at (-1350, 660); one orb worth 4",
+      "slot 2: blocked, retried, one EN_001 at (1000, 660); one orb worth 4",
+      "slot 3: blocked, retried, one EN_001 at (1350, 660); one orb worth 4",
+      "PASS seat=1 receipt=offline-seal.r1.EV_002 status=submitted tasks=2/2 granted=RL_015 revision=1",
+      "PASS seat=2 receipt=offline-seal.r1.EV_002 status=submitted tasks=2/2 granted=RL_015 revision=1",
+      "PASS clearing an unfinished seal before the final hit made zero account submissions",
+      "reset clears blocked release; no late enemy or reward"
+    ],
+    "test_banish_offline": [
+      "PASS personal ID list, foreign/empty/stale requests, basic banishment 3->2 without refill, clears pin, event general fallback, relic query contract only",
+      "PASS imprint ban across successive events, last-card refusal keeps remaining use, same event after new round offers ID again",
+      "PASS filtered-empty plus soft cap: only the affected seat advances, empty notice once, no compensation minted, queued event and team simulation resume",
+      "PASS expanded levels 3-25 including slot milestones, late spell pools and personal ownership",
+      "PASS same-batch paid reroll excludes the banished ID; peer can still choose it"
+    ],
+    "test_reroll_offline": [
+      "PASS historical account plus blank account, rank one costs 250, duplicate purchase, higher price closed, per-seat departure 1/0",
+      "PASS one debit and revision, duplicate redraw, stale and unversioned selection, foreign reward, zero-balance cards and tiers, deadline, normal commit",
+      "PASS new expedition reads saved study, old expedition rejected, fresh per-run counts 1/0",
+      "PASS event and new-spell follow-up keep their reward types, normal choice and per-run allowance",
+      "PASS single legal candidate remains selectable with identical preview and no debit"
+    ],
+    "test_reward_pool_reroll_offline": [
+      "PASS task imprints and common fallback: duplicate redraw requests preserved the original hand even after same-tick loss of eligibility; the control tick released the pin and refreshed only its owner.",
+      "PASS natural chest, automatic scroll grant and extra chest: no redraw, one bonus, independent child reward and both copies of the request rejected.",
+      "PASS ordinary level: slot 3 UG_008 (tier 2) survived shrink and redraw; UG_006 filtered, personal count 1->0 exactly once, old and unfunded requests kept both hands.",
+      "PASS pre-tick new-spell acquisition invalidated the old fixed category; the pending banish only refreshed the hand and spent no allowance.",
+      "PASS learned-spell follow-up and attunement: fixed sets remained selectable after repeated redraw attempts, and only the ordinary level logged a paid redraw."
+    ],
+    "test_event_pin_offline": [
+      "PASS EV_001 P1 fixed slot 3 across 3->2->1, one spend, old click and latest replay rejected; P2/P3 revisions and balance unchanged.",
+      "PASS same-tick locked imprint rejected; general fallback can be pinned, soft cap releases it, double-empty removes only P1 with one notice and zero grants.",
+      "PASS capped pin refreshed to other legal imprints before common fallback, singleton cannot spend a spare pin, teammates awarded once.",
+      "PASS EV_002 starts without a parent pin; EV_004 all seats empty, no award, no stuck pause or repeated empty notice.",
+      "PASS fallback maintained original third slot and tier through shrink; restored priority pool released the fallback, and the subsequently chosen pinned imprint was awarded exactly once."
+    ],
+    "test_choice_pin_round_offline": [
+      "PASS ordinary level 2: two paid redraws kept slot 2 UG_007 tier 2, no duplicate, unchanged peer/deadline, fixed card selected",
+      "PASS next round restores personal pin; control tick removes capped spell, fills available cards, keeps 2 redraws; old click rejected"
+    ],
+    "test_relic_chest_pin_offline": [
+      "PASS natural + extra: pin slot 3 remains at physical slot 3 with 2 then 1 card; duplicate and free reroll refused, one scroll bonus, independent child with exactly 1 pin left.",
+      "PASS three independent hands: both personal pins survive 3->2 refresh; 2->1 removes only the ineligible pin, leaves its spent balance, rejects old revision, and completes the batch.",
+      "PASS same-frame ownership change and banish of pinned candidate: both release cleanly; no refunded pin, no duplicate charge, no stale grant."
+    ],
+    "test_relic_queue_offline": [
+      "PASS same tick level,event,relic,attune; own spell follow-up and newly earned attunement counted once, objective deduplicated",
+      "PASS same tick event,level,attune,relic; own spell follow-up and newly earned attunement counted once, objective deduplicated",
+      "PASS same tick relic,level,attune,event; own spell follow-up and newly earned attunement counted once, objective deduplicated",
+      "PASS four chests in stable order: three cards, own/ban filtering, one empty seat, all empty, replay, stale/foreign claims and reentrant notice",
+      "PASS old session closed, fresh round opens same physical ID with fresh inventory and ban list; disconnected seat forfeits its claim",
+      "PASS previous-tick chest before two levels earned on the following tick; same-tick event and chest follow levels 2 and 3, ten unique awards",
+      "PASS terminal tick records earned level before settlement and cancels the unopened upgrade, event and chest"
+    ],
+    "test_relic_chest_offline": [
+      "EN_005: 1 swept projectile hits, opened on tick 1235; lowest contacting seat 2; awards 1",
+      "EN_012: 2 swept projectile hits, destroyed on tick 1300; lowest contacting seat 0; awards 0",
+      "PASS first collision: rock wins tie with chest",
+      "PASS first collision: nearer moving hero absorbs shot before chest",
+      "PASS no valid spawn, retry, 121cm outside, ghost excluded, boss/round cleanup, round-scoped IDs and stale hits",
+      "PASS actual reward dispatcher: concurrent two-seat contact opened one chest, four eligible owners each claimed once, replay rejected; 3600 skipped occupied slot, second box at 6000"
+    ],
+    "test_party_relic_eligibility_offline": [
+      "PASS solo: exact eligible pools natural=004/005/014/016, scroll=004/005/014, extra=005/014 after owning 004; no 017 award",
+      "PASS duo: exact natural five, scroll four, extra four minus owned; 017 really awarded by scroll to P1 and by extra chest to P2; ghost retains party eligibility",
+      "PASS 017 really awarded from the natural chest to its owner; leaving after receipt does not revoke ownership",
+      "PASS native leave refreshes a visible 017 offer, keeps two eligible choices and the deadline, rejects old packets; scroll immediately uses the solo pool",
+      "PASS submit racing the disconnect poll rechecks the actual roster and grants nothing",
+      "PASS departure of an already-empty teammate releases the last 017-only claim with no relic and no stuck pause",
+      "PASS 3->2 leaves multiplayer eligibility intact; 2->1 does not disturb an already-legal visible hand"
+    ]
+  },
+  "original_rooms": [
+    {
+      "room": "屏蔽与固定卡牌_20261206/屏蔽/8c374ce14b544f4692e1bb910a4e9acc",
+      "log_hashes": {
+        "lua_player01_test_account1.log": "9747902a458c21404805aea466e3ff781b353cfb15d16be0260c04eaafcd883c",
+        "lua_player02_test_account2.log": "03d0ad1eb1f64047f139f286a2eb1754410b169cc44af4b6782897ed227c6ad5"
+      },
+      "recomputed": {
+        "passed": true,
+        "room": "8c374ce14b544f4692e1bb910a4e9acc",
+        "action": "banish",
+        "option": "UG_006",
+        "cases_per_seat": 46,
+        "matching_events": 170,
+        "seats": {
+          "1": {
+            "removed": [
+              [
+                "UG_007",
+                "2"
+              ],
+              [
+                "UG_008",
+                "2"
+              ]
+            ],
+            "event": [
+              [
+                "UG_013",
+                "1"
+              ],
+              [
+                "UG_007",
+                "2"
+              ],
+              [
+                "UG_002",
+                "3"
+              ]
+            ],
+            "restarted": [
+              [
+                "UG_006",
+                "2"
+              ],
+              [
+                "UG_007",
+                "2"
+              ],
+              [
+                "UG_008",
+                "2"
+              ]
+            ]
+          },
+          "2": {
+            "removed": [
+              [
+                "UG_006",
+                "2"
+              ],
+              [
+                "UG_007",
+                "2"
+              ],
+              [
+                "UG_008",
+                "2"
+              ]
+            ],
+            "event": [
+              [
+                "UG_013",
+                "1"
+              ],
+              [
+                "UG_006",
+                "1"
+              ],
+              [
+                "UG_002",
+                "1"
+              ]
+            ],
+            "restarted": [
+              [
+                "UG_006",
+                "2"
+              ],
+              [
+                "UG_007",
+                "2"
+              ],
+              [
+                "UG_008",
+                "2"
+              ]
+            ]
+          }
+        }
+      }
+    },
+    {
+      "room": "屏蔽与固定卡牌_20261206/固定/1bdbc3fdb44147de842ee8d590b11be6",
+      "log_hashes": {
+        "lua_player01_test_account1.log": "ee6100f9fd554259001f8b33c6acccc1e047ba451dce4776894566f203f06506",
+        "lua_player02_test_account2.log": "eb7098bf4f502d25e262931c1ff550ab26b5e53356b0e00c4b4391225c68c608"
+      },
+      "recomputed": {
+        "passed": true,
+        "room": "1bdbc3fdb44147de842ee8d590b11be6",
+        "action": "pin",
+        "option": "UG_004",
+        "cases_per_seat": 34,
+        "matching_events": 88,
+        "seats": {
+          "1": {
+            "locked": [
+              [
+                "UG_005",
+                "2"
+              ],
+              [
+                "UG_009",
+                "2"
+              ],
+              [
+                "UG_004",
+                "1"
+              ]
+            ],
+            "twice": [
+              [
+                "UG_006",
+                "1"
+              ],
+              [
+                "UG_013",
+                "1"
+              ],
+              [
+                "UG_004",
+                "1"
+              ]
+            ],
+            "released": [
+              [
+                "UG_006",
+                "1"
+              ],
+              [
+                "UG_013",
+                "1"
+              ],
+              [
+                "UG_001",
+                "1"
+              ]
+            ]
+          },
+          "2": {
+            "locked": [
+              [
+                "UG_004",
+                "1"
+              ],
+              [
+                "UG_005",
+                "1"
+              ],
+              [
+                "UG_009",
+                "1"
+              ]
+            ],
+            "twice": [
+              [
+                "UG_004",
+                "1"
+              ],
+              [
+                "UG_005",
+                "1"
+              ],
+              [
+                "UG_009",
+                "1"
+              ]
+            ],
+            "released": [
+              [
+                "UG_004",
+                "1"
+              ],
+              [
+                "UG_005",
+                "1"
+              ],
+              [
+                "UG_009",
+                "1"
+              ]
+            ]
+          }
+        }
+      }
+    },
+    {
+      "room": "长期回执归档与奖励池重抽_20261207/普通升级双人/6875eda5cd5e4e9bb5b74be45c8d6521",
+      "log_hashes": {
+        "lua_player01_test_account1.log": "e1bb0539f5a90e0e450ce5eb60da9ca7a942616068448f46ec654f474fd467f3",
+        "lua_player02_玩家_2.log": "89ffba624f3e5f1772fa676480609aeee4fb4dcf30da60009e3e6797a651729f"
+      },
+      "recomputed": {
+        "passed": true,
+        "event_room": "476ccf14b35d44c389246dfe40d45fc9",
+        "event_cases_per_seat": 22,
+        "event_checks": {
+          "1": {
+            "fixed": "AU_008",
+            "imprint_revision": 3,
+            "fallback_revision": 4
+          },
+          "2": {
+            "fixed": "AU_008",
+            "imprint_revision": 3,
+            "fallback_revision": 4
+          }
+        },
+        "pin_room": "6875eda5cd5e4e9bb5b74be45c8d6521",
+        "pin_cases_per_seat": 41,
+        "pin_positions": [
+          {
+            "stage": "locked",
+            "count": "3",
+            "slot": "2",
+            "option": "UG_004",
+            "tier": "2",
+            "blocked": "UG_009",
+            "x": "960.000",
+            "y": "525.000",
+            "remaining": "2"
+          },
+          {
+            "stage": "shrunk",
+            "count": "2",
+            "slot": "2",
+            "option": "UG_004",
+            "tier": "2",
+            "blocked": "UG_009",
+            "x": "960.000",
+            "y": "525.000",
+            "remaining": "2"
+          },
+          {
+            "stage": "redraw1",
+            "count": "3",
+            "slot": "2",
+            "option": "UG_004",
+            "tier": "2",
+            "blocked": "UG_009",
+            "x": "960.000",
+            "y": "525.000",
+            "remaining": "1"
+          },
+          {
+            "stage": "redraw2",
+            "count": "3",
+            "slot": "2",
+            "option": "UG_004",
+            "tier": "2",
+            "blocked": "UG_009",
+            "x": "960.000",
+            "y": "525.000",
+            "remaining": "0"
+          }
+        ]
+      }
+    },
+    {
+      "room": "长期回执归档与奖励池重抽_20261207/任务奖励双人/476ccf14b35d44c389246dfe40d45fc9",
+      "log_hashes": {
+        "lua_player01_test_account1.log": "0fbf9fe869b51a27bd11c20609fc9e6ae147c5221ea733d42832df5183e6782d",
+        "lua_player02_玩家_2.log": "7e6ea1df8c7bf27fef3561edd7599877fce5483a93e5810e25adfc5f818a0863"
+      },
+      "recomputed": {
+        "see": "同一次双房复算，结果在普通升级双人回执。"
+      }
+    },
+    {
+      "room": "铭物匣固定与永久资格_20261207/单人/2e339895054a4cb89c7d4923a2246072",
+      "log_hashes": {
+        "lua_player01_test_account1.log": "5ed3ac3f6cd1e1eddc52cc6b65eea069fa619bce1ed4f7a1a724475f7859d318"
+      },
+      "recomputed": {
+        "passed": true,
+        "suite": "chestpinsolo",
+        "room": "2e339895054a4cb89c7d4923a2246072",
+        "players": 1,
+        "cases_per_seat": 30,
+        "shared_events": 55,
+        "clients": {
+          "1": {
+            "pools": {
+              "n1_p1": {
+                "count": 19,
+                "eligible": false
+              },
+              "bonus1_p1": {
+                "count": 17,
+                "eligible": false
+              },
+              "x1_p1": {
+                "count": 16,
+                "eligible": false
+              },
+              "n2_p1": {
+                "count": 20,
+                "eligible": true
+              },
+              "bonus2_p1": {
+                "count": 19,
+                "eligible": true
+              },
+              "x2_p1": {
+                "count": 18,
+                "eligible": true
+              }
+            },
+            "pin": {
+              "natural_before": [
+                "RL_004",
+                "RL_016",
+                "RL_001"
+              ],
+              "natural_refreshed": [
+                "RL_001",
+                "RL_016"
+              ],
+              "pinned": "RL_016",
+              "extra_start_balance": 0
+            }
+          }
+        }
+      }
+    },
+    {
+      "room": "铭物匣固定与永久资格_20261207/双人/1da2603489f2452ea4572469ad9a5bd8",
+      "log_hashes": {
+        "lua_player01_test_account1.log": "872cde4fc09c9927518a11071eba60cd95cc65601f7b4db7cddd2a79f34e2ba6",
+        "lua_player02_test_account2.log": "063ae5e7037d95bdc75282a066ce9156352660123709e78d89cab948c8381a05"
+      },
+      "recomputed": {
+        "passed": true,
+        "suite": "chestpinpair",
+        "room": "1da2603489f2452ea4572469ad9a5bd8",
+        "players": 2,
+        "cases_per_seat": 32,
+        "shared_events": 81,
+        "clients": {
+          "1": {
+            "pools": {
+              "n1_p1": {
+                "count": 23,
+                "eligible": false
+              },
+              "bonus1_p1": {
+                "count": 21,
+                "eligible": false
+              },
+              "n1_p2": {
+                "count": 24,
+                "eligible": true
+              },
+              "bonus1_p2": {
+                "count": 23,
+                "eligible": true
+              },
+              "x1_p1": {
+                "count": 20,
+                "eligible": false
+              },
+              "x1_p2": {
+                "count": 22,
+                "eligible": true
+              },
+              "n2_p1": {
+                "count": 24,
+                "eligible": true
+              },
+              "bonus2_p1": {
+                "count": 23,
+                "eligible": true
+              },
+              "n2_p2": {
+                "count": 24,
+                "eligible": true
+              },
+              "bonus2_p2": {
+                "count": 23,
+                "eligible": true
+              },
+              "x2_p1": {
+                "count": 22,
+                "eligible": true
+              },
+              "x2_p2": {
+                "count": 22,
+                "eligible": true
+              }
+            },
+            "pin": {
+              "natural_before": [
+                "RL_004",
+                "RL_016",
+                "RL_021"
+              ],
+              "natural_refreshed": [
+                "RL_021",
+                "RL_016"
+              ],
+              "pinned": "RL_016",
+              "extra_start_balance": 0
+            }
+          },
+          "2": {
+            "pools": {
+              "n1_p1": {
+                "count": 23,
+                "eligible": false
+              },
+              "bonus1_p1": {
+                "count": 21,
+                "eligible": false
+              },
+              "n1_p2": {
+                "count": 24,
+                "eligible": true
+              },
+              "bonus1_p2": {
+                "count": 23,
+                "eligible": true
+              },
+              "x1_p1": {
+                "count": 20,
+                "eligible": false
+              },
+              "x1_p2": {
+                "count": 22,
+                "eligible": true
+              },
+              "n2_p1": {
+                "count": 24,
+                "eligible": true
+              },
+              "bonus2_p1": {
+                "count": 23,
+                "eligible": true
+              },
+              "n2_p2": {
+                "count": 24,
+                "eligible": true
+              },
+              "bonus2_p2": {
+                "count": 23,
+                "eligible": true
+              },
+              "x2_p1": {
+                "count": 22,
+                "eligible": true
+              },
+              "x2_p2": {
+                "count": 22,
+                "eligible": true
+              }
+            },
+            "pin": {
+              "natural_before": [
+                "RL_016",
+                "RL_021",
+                "RL_006"
+              ],
+              "natural_refreshed": [
+                "RL_016",
+                "RL_021",
+                "RL_006"
+              ],
+              "pinned": "none",
+              "extra_start_balance": 1
+            }
+          }
+        }
+      }
+    },
+    {
+      "room": "铭物匣固定与永久资格_20261207/三人/2aed270245994d3ab1d0b7d5b97e1fef",
+      "log_hashes": {
+        "lua_player01_test_account1.log": "3b27d7f4035283d57746d859ef3d27b3a8714b2c11f873b807a7175859a52fd8",
+        "lua_player02_test_account2.log": "4a48d2e3c578926316e2481b1d76dee6579d46c47799bf041ea50676703eda27",
+        "lua_player03_test_account3.log": "fadd15f8a4fa7733bb7ad7f0c4ae6528d3979d16bf5a1442244b91ae10722b9e"
+      },
+      "recomputed": {
+        "passed": true,
+        "suite": "chestpintrio",
+        "room": "2aed270245994d3ab1d0b7d5b97e1fef",
+        "players": 3,
+        "cases_per_seat": 38,
+        "shared_events": 105,
+        "clients": {
+          "1": {
+            "pools": {
+              "n1_p1": {
+                "count": 23,
+                "eligible": false
+              },
+              "bonus1_p1": {
+                "count": 21,
+                "eligible": false
+              },
+              "n1_p2": {
+                "count": 24,
+                "eligible": true
+              },
+              "bonus1_p2": {
+                "count": 23,
+                "eligible": true
+              },
+              "n1_p3": {
+                "count": 23,
+                "eligible": false
+              },
+              "x1_p1": {
+                "count": 20,
+                "eligible": false
+              },
+              "x1_p2": {
+                "count": 22,
+                "eligible": true
+              },
+              "x1_p3": {
+                "count": 21,
+                "eligible": false
+              },
+              "n2_p1": {
+                "count": 24,
+                "eligible": true
+              },
+              "bonus2_p1": {
+                "count": 23,
+                "eligible": true
+              },
+              "n2_p2": {
+                "count": 24,
+                "eligible": true
+              },
+              "bonus2_p2": {
+                "count": 23,
+                "eligible": true
+              },
+              "n2_p3": {
+                "count": 23,
+                "eligible": false
+              },
+              "x2_p1": {
+                "count": 22,
+                "eligible": true
+              },
+              "x2_p2": {
+                "count": 22,
+                "eligible": true
+              },
+              "x2_p3": {
+                "count": 21,
+                "eligible": false
+              }
+            },
+            "pin": {
+              "natural_before": [
+                "RL_004",
+                "RL_016",
+                "RL_021"
+              ],
+              "natural_refreshed": [
+                "RL_021",
+                "RL_016"
+              ],
+              "pinned": "RL_016",
+              "extra_start_balance": 0
+            }
+          },
+          "2": {
+            "pools": {
+              "n1_p1": {
+                "count": 23,
+                "eligible": false
+              },
+              "bonus1_p1": {
+                "count": 21,
+                "eligible": false
+              },
+              "n1_p2": {
+                "count": 24,
+                "eligible": true
+              },
+              "bonus1_p2": {
+                "count": 23,
+                "eligible": true
+              },
+              "n1_p3": {
+                "count": 23,
+                "eligible": false
+              },
+              "x1_p1": {
+                "count": 20,
+                "eligible": false
+              },
+              "x1_p2": {
+                "count": 22,
+                "eligible": true
+              },
+              "x1_p3": {
+                "count": 21,
+                "eligible": false
+              },
+              "n2_p1": {
+                "count": 24,
+                "eligible": true
+              },
+              "bonus2_p1": {
+                "count": 23,
+                "eligible": true
+              },
+              "n2_p2": {
+                "count": 24,
+                "eligible": true
+              },
+              "bonus2_p2": {
+                "count": 23,
+                "eligible": true
+              },
+              "n2_p3": {
+                "count": 23,
+                "eligible": false
+              },
+              "x2_p1": {
+                "count": 22,
+                "eligible": true
+              },
+              "x2_p2": {
+                "count": 22,
+                "eligible": true
+              },
+              "x2_p3": {
+                "count": 21,
+                "eligible": false
+              }
+            },
+            "pin": {
+              "natural_before": [
+                "RL_016",
+                "RL_021",
+                "RL_006"
+              ],
+              "natural_refreshed": [
+                "RL_016",
+                "RL_021",
+                "RL_006"
+              ],
+              "pinned": "none",
+              "extra_start_balance": 1
+            }
+          },
+          "3": {
+            "pools": {
+              "n1_p1": {
+                "count": 23,
+                "eligible": false
+              },
+              "bonus1_p1": {
+                "count": 21,
+                "eligible": false
+              },
+              "n1_p2": {
+                "count": 24,
+                "eligible": true
+              },
+              "bonus1_p2": {
+                "count": 23,
+                "eligible": true
+              },
+              "n1_p3": {
+                "count": 23,
+                "eligible": false
+              },
+              "x1_p1": {
+                "count": 20,
+                "eligible": false
+              },
+              "x1_p2": {
+                "count": 22,
+                "eligible": true
+              },
+              "x1_p3": {
+                "count": 21,
+                "eligible": false
+              },
+              "n2_p1": {
+                "count": 24,
+                "eligible": true
+              },
+              "bonus2_p1": {
+                "count": 23,
+                "eligible": true
+              },
+              "n2_p2": {
+                "count": 24,
+                "eligible": true
+              },
+              "bonus2_p2": {
+                "count": 23,
+                "eligible": true
+              },
+              "n2_p3": {
+                "count": 23,
+                "eligible": false
+              },
+              "x2_p1": {
+                "count": 22,
+                "eligible": true
+              },
+              "x2_p2": {
+                "count": 22,
+                "eligible": true
+              },
+              "x2_p3": {
+                "count": 21,
+                "eligible": false
+              }
+            },
+            "pin": {
+              "natural_before": [
+                "RL_017",
+                "RL_006",
+                "RL_012"
+              ],
+              "natural_refreshed": [
+                "RL_017",
+                "RL_006",
+                "RL_012"
+              ],
+              "pinned": "none",
+              "extra_start_balance": 1
+            }
+          }
+        }
+      }
+    }
+  ],
+  "sources": {
+    "mifa_flow_text.lua": "544ed749d4ca929619b4f0482697c5c6c1567de19c9d578e63be26f81af1d308",
+    "mifa_seal_view.lua": "075b0e8af5f2053b0fba9989459850438ca85115bbdfc8e42059ef656be13e6b",
+    "mifa_seal.lua": "bce7694e4d28e34e84bf41a81f600d974267ee09103eb287b95dd2a8e72b75f1",
+    "mifa_nightspores.lua": "f58e3873a98969bd70b6e8ecc8ce8285cdbfe2ad3228d52b2734f005921e389e",
+    "mifa_fire_rite.lua": "94a5ec22b4589450afa4699a335d7c81aa721794e564f24ff080986f4a4835a7",
+    "mifa_progression.lua": "f31f8ff97d4ea98f8c3dc641ad3bfd3e33711939c312a5a1ab32d6ad16fdfe3f",
+    "mifa_relics.lua": "c25ab06fe45b12f21cfda7a802a1ccd41500c4b84fcb684b43e8e8eb30a5e6a3",
+    "mifa_account.lua": "545b041fafd9e14cfb2b8efce50dd279cb7b8c6d8236081bd163076976d56d9a"
+  },
+  "lua_dll_sha256": "4a377a8c21fb1a697ad34e9f98fb87f9d8b5f0349997ee8083d989cfb78bd711"
+}

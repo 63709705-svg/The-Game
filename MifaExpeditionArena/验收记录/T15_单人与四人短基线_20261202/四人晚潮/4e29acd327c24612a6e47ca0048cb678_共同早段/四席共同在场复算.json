@@ -1,0 +1,795 @@
+{
+  "run": "4e29acd327c24612a6e47ca0048cb678",
+  "source": "NVIDIA FrameView SDK public per-frame pipe",
+  "interval_file": "present.csv",
+  "clock": "per-seat game QPC and main swap chain",
+  "quantiles": "linear rank (n-1)*q",
+  "tick_interval": [
+    20,
+    1960
+  ],
+  "seats": {
+    "1": {
+      "pid": 77584,
+      "chain": "0x2371736E020",
+      "wall_s": 99.76852,
+      "pause_s": 2.77303,
+      "menus": 4,
+      "menu_ticks": [
+        330,
+        1048,
+        1256,
+        1892
+      ],
+      "active_coverage_pct": 97.701,
+      "living_samples": {
+        "4": 97
+      },
+      "online_samples": {
+        "4": 97
+      },
+      "life_events": [],
+      "mob_tick_mean": 19.117,
+      "mob_tick_peak": 21,
+      "mob_tick_peak_count": 658,
+      "mob_intra_tick_peak": 21,
+      "high_threshold": 19,
+      "object_load": {
+        "active": {
+          "windows": 99,
+          "samples": 1905,
+          "maxima": {
+            "enemies": 21,
+            "projectiles": 15,
+            "particles": 29,
+            "hero_shots": 15,
+            "spit_shots": 0,
+            "boss_shots": 0,
+            "areas": 5
+          }
+        },
+        "choice": {
+          "windows": 7,
+          "samples": 55,
+          "maxima": {
+            "enemies": 21,
+            "projectiles": 5,
+            "particles": 17,
+            "hero_shots": 5,
+            "spit_shots": 0,
+            "boss_shots": 0,
+            "areas": 2
+          }
+        },
+        "four_alive_high": {
+          "windows": 68,
+          "samples": 1298,
+          "maxima": {
+            "enemies": 21,
+            "projectiles": 15,
+            "particles": 29,
+            "hero_shots": 15,
+            "spit_shots": 0,
+            "boss_shots": 0,
+            "areas": 5
+          }
+        }
+      },
+      "process_samples": {
+        "samples": 81,
+        "window_observations": 81,
+        "foreground": 0,
+        "minimized": 0,
+        "client_sizes": [
+          "1920×1080"
+        ],
+        "working_set_peak_MiB": 1145.31,
+        "private_peak_MiB": 1371.21
+      },
+      "field_spell_choices": [
+        {
+          "tick": 1048,
+          "batch": "r1.level3",
+          "spell": "SP_013",
+          "rank": "1"
+        },
+        {
+          "tick": 1892,
+          "batch": "r1.level5",
+          "spell": "SP_013",
+          "rank": "2"
+        }
+      ],
+      "population_sample_peaks": {
+        "mobs": 21,
+        "shots": 15,
+        "hero_shots": 15,
+        "enemy_shots": 0,
+        "areas": 5
+      },
+      "frame_intervals": {
+        "all": {
+          "frames": 5857,
+          "p95_ms": 16.77,
+          "p99_ms": 16.864,
+          "max_ms": 28.692,
+          "over_33_333": 0,
+          "over_50": 0,
+          "over_100": 0,
+          "measured_s": 97.61512
+        },
+        "active": {
+          "frames": 5686,
+          "p95_ms": 16.77,
+          "p99_ms": 16.863,
+          "max_ms": 28.692,
+          "over_33_333": 0,
+          "over_50": 0,
+          "over_100": 0,
+          "measured_s": 94.76522
+        },
+        "inside_choice": {
+          "frames": 163,
+          "p95_ms": 16.772,
+          "p99_ms": 16.945,
+          "max_ms": 17.132,
+          "over_33_333": 0,
+          "over_50": 0,
+          "over_100": 0,
+          "measured_s": 2.7117
+        },
+        "crosses_choice_boundary": {
+          "frames": 8,
+          "p95_ms": 19.814,
+          "p99_ms": 21.112,
+          "max_ms": 21.437,
+          "over_33_333": 0,
+          "over_50": 0,
+          "over_100": 0,
+          "measured_s": 0.1382
+        },
+        "peak_at_both_samples": {
+          "frames": 1248,
+          "p95_ms": 16.768,
+          "p99_ms": 16.833,
+          "max_ms": 17.197,
+          "over_33_333": 0,
+          "over_50": 0,
+          "over_100": 0,
+          "measured_s": 20.79935
+        },
+        "continuous_high": {
+          "frames": 3757,
+          "p95_ms": 16.765,
+          "p99_ms": 16.852,
+          "max_ms": 17.302,
+          "over_33_333": 0,
+          "over_50": 0,
+          "over_100": 0,
+          "measured_s": 62.61476
+        },
+        "continuous_peak": {
+          "frames": 445,
+          "p95_ms": 16.789,
+          "p99_ms": 16.861,
+          "max_ms": 16.959,
+          "over_33_333": 0,
+          "over_50": 0,
+          "over_100": 0,
+          "measured_s": 7.41639
+        }
+      }
+    },
+    "2": {
+      "pid": 77100,
+      "chain": "0x201517B4FF0",
+      "wall_s": 99.76944,
+      "pause_s": 2.77982,
+      "menus": 4,
+      "menu_ticks": [
+        330,
+        1048,
+        1256,
+        1892
+      ],
+      "active_coverage_pct": 98.652,
+      "living_samples": {
+        "4": 97
+      },
+      "online_samples": {
+        "4": 97
+      },
+      "life_events": [],
+      "mob_tick_mean": 19.117,
+      "mob_tick_peak": 21,
+      "mob_tick_peak_count": 658,
+      "mob_intra_tick_peak": 21,
+      "high_threshold": 19,
+      "object_load": {
+        "active": {
+          "windows": 99,
+          "samples": 1905,
+          "maxima": {
+            "enemies": 21,
+            "projectiles": 15,
+            "particles": 29,
+            "hero_shots": 15,
+            "spit_shots": 0,
+            "boss_shots": 0,
+            "areas": 5
+          }
+        },
+        "choice": {
+          "windows": 7,
+          "samples": 55,
+          "maxima": {
+            "enemies": 21,
+            "projectiles": 5,
+            "particles": 17,
+            "hero_shots": 5,
+            "spit_shots": 0,
+            "boss_shots": 0,
+            "areas": 2
+          }
+        },
+        "four_alive_high": {
+          "windows": 68,
+          "samples": 1298,
+          "maxima": {
+            "enemies": 21,
+            "projectiles": 15,
+            "particles": 29,
+            "hero_shots": 15,
+            "spit_shots": 0,
+            "boss_shots": 0,
+            "areas": 5
+          }
+        }
+      },
+      "process_samples": {
+        "samples": 81,
+        "window_observations": 81,
+        "foreground": 0,
+        "minimized": 0,
+        "client_sizes": [
+          "1920×1080"
+        ],
+        "working_set_peak_MiB": 1147.47,
+        "private_peak_MiB": 1373.52
+      },
+      "field_spell_choices": [
+        {
+          "tick": 1048,
+          "batch": "r1.level3",
+          "spell": "SP_006",
+          "rank": "1"
+        },
+        {
+          "tick": 1892,
+          "batch": "r1.level5",
+          "spell": "SP_006",
+          "rank": "2"
+        },
+        {
+          "tick": 2122,
+          "batch": "r1.level6",
+          "spell": "SP_011",
+          "rank": "1"
+        },
+        {
+          "tick": 2268,
+          "batch": "r1.level7",
+          "spell": "SP_006",
+          "rank": "3"
+        },
+        {
+          "tick": 2686,
+          "batch": "r1.level9",
+          "spell": "SP_006",
+          "rank": "4"
+        },
+        {
+          "tick": 3256,
+          "batch": "r1.level10",
+          "spell": "SP_006",
+          "rank": "5"
+        },
+        {
+          "tick": 3382,
+          "batch": "r1.level11",
+          "spell": "SP_006",
+          "rank": "6"
+        }
+      ],
+      "population_sample_peaks": {
+        "mobs": 21,
+        "shots": 15,
+        "hero_shots": 15,
+        "enemy_shots": 0,
+        "areas": 5
+      },
+      "frame_intervals": {
+        "all": {
+          "frames": 5911,
+          "p95_ms": 16.753,
+          "p99_ms": 16.831,
+          "max_ms": 25.701,
+          "over_33_333": 0,
+          "over_50": 0,
+          "over_100": 0,
+          "measured_s": 98.51513
+        },
+        "active": {
+          "frames": 5741,
+          "p95_ms": 16.753,
+          "p99_ms": 16.831,
+          "max_ms": 25.701,
+          "over_33_333": 0,
+          "over_50": 0,
+          "over_100": 0,
+          "measured_s": 95.68189
+        },
+        "inside_choice": {
+          "frames": 162,
+          "p95_ms": 16.767,
+          "p99_ms": 16.874,
+          "max_ms": 17.011,
+          "over_33_333": 0,
+          "over_50": 0,
+          "over_100": 0,
+          "measured_s": 2.69944
+        },
+        "crosses_choice_boundary": {
+          "frames": 8,
+          "p95_ms": 17.002,
+          "p99_ms": 17.088,
+          "max_ms": 17.11,
+          "over_33_333": 0,
+          "over_50": 0,
+          "over_100": 0,
+          "measured_s": 0.13381
+        },
+        "peak_at_both_samples": {
+          "frames": 1276,
+          "p95_ms": 16.761,
+          "p99_ms": 16.816,
+          "max_ms": 17.162,
+          "over_33_333": 0,
+          "over_50": 0,
+          "over_100": 0,
+          "measured_s": 21.26613
+        },
+        "continuous_high": {
+          "frames": 3780,
+          "p95_ms": 16.751,
+          "p99_ms": 16.821,
+          "max_ms": 17.162,
+          "over_33_333": 0,
+          "over_50": 0,
+          "over_100": 0,
+          "measured_s": 62.99842
+        },
+        "continuous_peak": {
+          "frames": 464,
+          "p95_ms": 16.747,
+          "p99_ms": 16.814,
+          "max_ms": 16.882,
+          "over_33_333": 0,
+          "over_50": 0,
+          "over_100": 0,
+          "measured_s": 7.73305
+        }
+      }
+    },
+    "3": {
+      "pid": 78188,
+      "chain": "0x1E29EF3AAB0",
+      "wall_s": 99.76867,
+      "pause_s": 2.79505,
+      "menus": 4,
+      "menu_ticks": [
+        330,
+        1048,
+        1256,
+        1892
+      ],
+      "active_coverage_pct": 80.725,
+      "living_samples": {
+        "4": 97
+      },
+      "online_samples": {
+        "4": 97
+      },
+      "life_events": [],
+      "mob_tick_mean": 19.117,
+      "mob_tick_peak": 21,
+      "mob_tick_peak_count": 658,
+      "mob_intra_tick_peak": 21,
+      "high_threshold": 19,
+      "object_load": {
+        "active": {
+          "windows": 99,
+          "samples": 1905,
+          "maxima": {
+            "enemies": 21,
+            "projectiles": 15,
+            "particles": 29,
+            "hero_shots": 15,
+            "spit_shots": 0,
+            "boss_shots": 0,
+            "areas": 5
+          }
+        },
+        "choice": {
+          "windows": 7,
+          "samples": 55,
+          "maxima": {
+            "enemies": 21,
+            "projectiles": 5,
+            "particles": 17,
+            "hero_shots": 5,
+            "spit_shots": 0,
+            "boss_shots": 0,
+            "areas": 2
+          }
+        },
+        "four_alive_high": {
+          "windows": 68,
+          "samples": 1298,
+          "maxima": {
+            "enemies": 21,
+            "projectiles": 15,
+            "particles": 29,
+            "hero_shots": 15,
+            "spit_shots": 0,
+            "boss_shots": 0,
+            "areas": 5
+          }
+        }
+      },
+      "process_samples": {
+        "samples": 81,
+        "window_observations": 81,
+        "foreground": 0,
+        "minimized": 0,
+        "client_sizes": [
+          "1920×1080"
+        ],
+        "working_set_peak_MiB": 1144.26,
+        "private_peak_MiB": 1368.91
+      },
+      "field_spell_choices": [
+        {
+          "tick": 1048,
+          "batch": "r1.level3",
+          "spell": "SP_007",
+          "rank": "1"
+        },
+        {
+          "tick": 1892,
+          "batch": "r1.level5",
+          "spell": "SP_003",
+          "rank": "2"
+        },
+        {
+          "tick": 2122,
+          "batch": "r1.level6",
+          "spell": "SP_003",
+          "rank": "3"
+        },
+        {
+          "tick": 2268,
+          "batch": "r1.level7",
+          "spell": "SP_007",
+          "rank": "2"
+        },
+        {
+          "tick": 2686,
+          "batch": "r1.level9",
+          "spell": "SP_011",
+          "rank": "1"
+        },
+        {
+          "tick": 3256,
+          "batch": "r1.level10",
+          "spell": "SP_007",
+          "rank": "3"
+        },
+        {
+          "tick": 3382,
+          "batch": "r1.level11",
+          "spell": "SP_007",
+          "rank": "4"
+        }
+      ],
+      "population_sample_peaks": {
+        "mobs": 21,
+        "shots": 15,
+        "hero_shots": 15,
+        "enemy_shots": 0,
+        "areas": 5
+      },
+      "frame_intervals": {
+        "all": {
+          "frames": 4828,
+          "p95_ms": 16.749,
+          "p99_ms": 16.826,
+          "max_ms": 33.747,
+          "over_33_333": 1,
+          "over_50": 0,
+          "over_100": 0,
+          "measured_s": 80.46541
+        },
+        "active": {
+          "frames": 4697,
+          "p95_ms": 16.749,
+          "p99_ms": 16.825,
+          "max_ms": 33.747,
+          "over_33_333": 1,
+          "over_50": 0,
+          "over_100": 0,
+          "measured_s": 78.28226
+        },
+        "inside_choice": {
+          "frames": 125,
+          "p95_ms": 16.776,
+          "p99_ms": 18.225,
+          "max_ms": 23.505,
+          "over_33_333": 0,
+          "over_50": 0,
+          "over_100": 0,
+          "measured_s": 2.08322
+        },
+        "crosses_choice_boundary": {
+          "frames": 6,
+          "p95_ms": 16.71,
+          "p99_ms": 16.713,
+          "max_ms": 16.714,
+          "over_33_333": 0,
+          "over_50": 0,
+          "over_100": 0,
+          "measured_s": 0.09993
+        },
+        "peak_at_both_samples": {
+          "frames": 1229,
+          "p95_ms": 16.756,
+          "p99_ms": 16.819,
+          "max_ms": 19.738,
+          "over_33_333": 0,
+          "over_50": 0,
+          "over_100": 0,
+          "measured_s": 20.48606
+        },
+        "continuous_high": {
+          "frames": 3648,
+          "p95_ms": 16.749,
+          "p99_ms": 16.817,
+          "max_ms": 19.738,
+          "over_33_333": 0,
+          "over_50": 0,
+          "over_100": 0,
+          "measured_s": 60.80013
+        },
+        "continuous_peak": {
+          "frames": 468,
+          "p95_ms": 16.745,
+          "p99_ms": 16.81,
+          "max_ms": 19.738,
+          "over_33_333": 0,
+          "over_50": 0,
+          "over_100": 0,
+          "measured_s": 7.80296
+        }
+      }
+    },
+    "4": {
+      "pid": 77896,
+      "chain": "0x14119A0AF20",
+      "wall_s": 99.78439,
+      "pause_s": 2.77835,
+      "menus": 4,
+      "menu_ticks": [
+        330,
+        1048,
+        1256,
+        1892
+      ],
+      "active_coverage_pct": 99.906,
+      "living_samples": {
+        "4": 97
+      },
+      "online_samples": {
+        "4": 97
+      },
+      "life_events": [],
+      "mob_tick_mean": 19.117,
+      "mob_tick_peak": 21,
+      "mob_tick_peak_count": 658,
+      "mob_intra_tick_peak": 21,
+      "high_threshold": 19,
+      "object_load": {
+        "active": {
+          "windows": 99,
+          "samples": 1905,
+          "maxima": {
+            "enemies": 21,
+            "projectiles": 15,
+            "particles": 29,
+            "hero_shots": 15,
+            "spit_shots": 0,
+            "boss_shots": 0,
+            "areas": 5
+          }
+        },
+        "choice": {
+          "windows": 7,
+          "samples": 55,
+          "maxima": {
+            "enemies": 21,
+            "projectiles": 5,
+            "particles": 17,
+            "hero_shots": 5,
+            "spit_shots": 0,
+            "boss_shots": 0,
+            "areas": 2
+          }
+        },
+        "four_alive_high": {
+          "windows": 68,
+          "samples": 1298,
+          "maxima": {
+            "enemies": 21,
+            "projectiles": 15,
+            "particles": 29,
+            "hero_shots": 15,
+            "spit_shots": 0,
+            "boss_shots": 0,
+            "areas": 5
+          }
+        }
+      },
+      "process_samples": {
+        "samples": 81,
+        "window_observations": 81,
+        "foreground": 81,
+        "minimized": 0,
+        "client_sizes": [
+          "1920×1080"
+        ],
+        "working_set_peak_MiB": 1139.29,
+        "private_peak_MiB": 1369.78
+      },
+      "field_spell_choices": [
+        {
+          "tick": 1048,
+          "batch": "r1.level3",
+          "spell": "SP_007",
+          "rank": "1"
+        },
+        {
+          "tick": 1892,
+          "batch": "r1.level5",
+          "spell": "SP_006",
+          "rank": "1"
+        },
+        {
+          "tick": 2122,
+          "batch": "r1.level6",
+          "spell": "SP_006",
+          "rank": "2"
+        },
+        {
+          "tick": 2268,
+          "batch": "r1.level7",
+          "spell": "SP_007",
+          "rank": "2"
+        },
+        {
+          "tick": 2686,
+          "batch": "r1.level9",
+          "spell": "SP_006",
+          "rank": "3"
+        },
+        {
+          "tick": 3256,
+          "batch": "r1.level10",
+          "spell": "SP_007",
+          "rank": "3"
+        },
+        {
+          "tick": 3382,
+          "batch": "r1.level11",
+          "spell": "SP_007",
+          "rank": "4"
+        }
+      ],
+      "population_sample_peaks": {
+        "mobs": 21,
+        "shots": 15,
+        "hero_shots": 15,
+        "enemy_shots": 0,
+        "areas": 5
+      },
+      "frame_intervals": {
+        "all": {
+          "frames": 5986,
+          "p95_ms": 16.749,
+          "p99_ms": 16.833,
+          "max_ms": 18.121,
+          "over_33_333": 0,
+          "over_50": 0,
+          "over_100": 0,
+          "measured_s": 99.7649
+        },
+        "active": {
+          "frames": 5815,
+          "p95_ms": 16.749,
+          "p99_ms": 16.833,
+          "max_ms": 18.121,
+          "over_33_333": 0,
+          "over_50": 0,
+          "over_100": 0,
+          "measured_s": 96.91495
+        },
+        "inside_choice": {
+          "frames": 163,
+          "p95_ms": 16.758,
+          "p99_ms": 16.825,
+          "max_ms": 17.727,
+          "over_33_333": 0,
+          "over_50": 0,
+          "over_100": 0,
+          "measured_s": 2.71647
+        },
+        "crosses_choice_boundary": {
+          "frames": 8,
+          "p95_ms": 16.763,
+          "p99_ms": 16.781,
+          "max_ms": 16.786,
+          "over_33_333": 0,
+          "over_50": 0,
+          "over_100": 0,
+          "measured_s": 0.13348
+        },
+        "peak_at_both_samples": {
+          "frames": 1294,
+          "p95_ms": 16.751,
+          "p99_ms": 16.811,
+          "max_ms": 17.156,
+          "over_33_333": 0,
+          "over_50": 0,
+          "over_100": 0,
+          "measured_s": 21.56611
+        },
+        "continuous_high": {
+          "frames": 3832,
+          "p95_ms": 16.747,
+          "p99_ms": 16.831,
+          "max_ms": 17.979,
+          "over_33_333": 0,
+          "over_50": 0,
+          "over_100": 0,
+          "measured_s": 63.86415
+        },
+        "continuous_peak": {
+          "frames": 469,
+          "p95_ms": 16.749,
+          "p99_ms": 16.822,
+          "max_ms": 16.913,
+          "over_33_333": 0,
+          "over_50": 0,
+          "over_100": 0,
+          "measured_s": 7.81632
+        }
+      }
+    }
+  },
+  "selection": "shared population bounds of an incomplete room",
+  "included_renderer_seats": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "synchronous_population": true
+}

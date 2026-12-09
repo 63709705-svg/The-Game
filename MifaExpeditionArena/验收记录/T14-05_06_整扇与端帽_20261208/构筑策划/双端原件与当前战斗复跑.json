@@ -1,0 +1,1711 @@
+{
+  "lua_dll_sha256": "4a377a8c21fb1a697ad34e9f98fb87f9d8b5f0349997ee8083d989cfb78bd711",
+  "current_combat_version": {
+    "mifa_barrage.lua": "2cbf36e86543d41767fa6e1a17dc91cb6ced9fcae652258e203d347cb5033109",
+    "mifa_build_card_rules.lua": "450c10259174298b4d402ec6003958692d60505edf5bcfd7d77201d42b55ed3f",
+    "mifa_build_config_data.lua": "d7b7fcbadfee3f86ede6b3fe47122c2282b5bed2e0c725226c3d61c9b6dd2eeb",
+    "mifa_build_config_loader.lua": "932588336b306e441af6999445a7fad0cd7dc44c7f3a9cecd55f08e8312766c7",
+    "mifa_cardinal.lua": "419e0530fe4a8b121e5f4a8d186ae52b99d05a262431318a624699713069e2e2",
+    "mifa_combat.lua": "e7acd7a3dfefba4d5aae347acadb5c9dd263c8a54cfefa254e2c3f863205ecc5",
+    "mifa_dice.lua": "bc5b7f8e2e9775dcbcdd88550485ead3f95d58663b5c615d76c60bfeb566d33f",
+    "mifa_falling.lua": "f25ff1f40002ad7faec937d149464bdb5e578099f4ef13039cb0011a784a8ac2",
+    "mifa_progression.lua": "f31f8ff97d4ea98f8c3dc641ad3bfd3e33711939c312a5a1ab32d6ad16fdfe3f",
+    "mifa_returnblade.lua": "690890d2d7144f3b6a538120cacfa18fad09edf8819a08cf11e2126c4974da23",
+    "mifa_scepter.lua": "e30d978f96ddc46915ef61a569e5a4af3694e0fb8ec55693a951c6a9ce8202f7",
+    "mifa_scythe.lua": "93a8deb7783a9991e92810d566f3c832a27db7d44fb111708d70544e40afc045",
+    "mifa_slam.lua": "4528da2612cc9d0502c802882f35d4b850261f32f666e8a4e346ff3588a938e1",
+    "mifa_spell_build.lua": "7bc23151ad06e776d715f21eba1b97d3f67417c810372a3018f5215d530db29a",
+    "mifa_swipe.lua": "ed635d9e4c92d8a580399c160de5871b7a523e024858b702df7aa9999e576094",
+    "mifa_tremor.lua": "dc38406a83f96daa479a40d2cd6d63575e64989f9e16df57c9da7d28d60f6061",
+    "mifa_wings.lua": "d407c9655ef32aca4c7d93eb90a2c820c7c4c9f660096799ba6efc6b487aefba"
+  },
+  "earned_expanded_choices": [
+    "ACQUIRED SP_004 team_level=20 slot=3 spell_level=3 earned_xp=771 followup=SP_004",
+    "ACQUIRED SP_005 team_level=13 slot=3 spell_level=3 earned_xp=386 followup=SP_005",
+    "ACQUIRED SP_006 team_level=3 slot=2 spell_level=1 earned_xp=48 followup=SP_006",
+    "ACQUIRED SP_008 team_level=22 slot=3 spell_level=3 earned_xp=951 followup=SP_008",
+    "ACQUIRED SP_011 team_level=15 slot=3 spell_level=3 earned_xp=463 followup=SP_011",
+    "ACQUIRED SP_012 team_level=22 slot=3 spell_level=3 earned_xp=951 followup=SP_012",
+    "ACQUIRED SP_016 team_level=41 slot=3 spell_level=3 earned_xp=4260 followup=SP_016",
+    "ACQUIRED SP_017 team_level=41 slot=3 spell_level=3 earned_xp=4260 followup=SP_017",
+    "ACQUIRED SP_019 team_level=42 slot=3 spell_level=3 earned_xp=4513 followup=SP_019",
+    "ACQUIRED SP_020 team_level=43 slot=3 spell_level=3 earned_xp=4773 followup=SP_020",
+    "ACQUIRED SP_021 team_level=45 slot=3 spell_level=3 earned_xp=5320 followup=SP_021",
+    "ACQUIRED SP_023 team_level=46 slot=3 spell_level=3 earned_xp=5608 followup=SP_023",
+    "ACQUIRED SP_024 team_level=47 slot=3 spell_level=3 earned_xp=5902 followup=SP_024"
+  ],
+  "extra": [
+    "SP_006 dir=1 near=120 hp=9764.00 hits=2 far=420 hp=10000.00 hits=0 volleys=0,4",
+    "SP_006 dir=2 near=120 hp=9764.00 hits=2 far=420 hp=10000.00 hits=0 volleys=0,4",
+    "SP_006 dir=3 near=120 hp=9764.00 hits=2 far=420 hp=10000.00 hits=0 volleys=0,4",
+    "SP_006 dir=4 near=120 hp=9764.00 hits=2 far=420 hp=10000.00 hits=0 volleys=0,4",
+    "SP_011 targets=150,400,680,1000 hp=9860,9860,9860,10000 endpoint_cm=900.0 hit_ticks=3,7,11",
+    "SP_023 seed=14 face=1 damage=70.00 radius=112.00 center=9930.00 edge=9930.00 outside=10000.00",
+    "SP_023 seed=1 face=6 damage=210.00 radius=168.00 center=9790.00 edge=9790.00 outside=10000.00"
+  ],
+  "spells": {
+    "SP_004": {
+      "sheet_row": 9,
+      "native_room": "验收记录/T16-03_游翎连续追击与换靶_20261202/1b1369ce51c247a783e241cd4c960dc6",
+      "native_logs_sha256": {
+        "lua_player01_test_account1.log": "84540d60afd44c159e638c6e36d4f1496132670e2778077adf1f5b29c34999ed",
+        "lua_player02_test_account2.log": "186d4c79aa3aaed4fc0d3bb2235a454452dff1da940788e1feda1d09aa6dd7df"
+      },
+      "native_replay": {
+        "run": "1b1369ce51c247a783e241cd4c960dc6",
+        "seats": 2,
+        "matching_events": 883,
+        "cases_per_seat": 30,
+        "native_inputs_per_seat": 20,
+        "flights": [
+          {
+            "cast": 1,
+            "phase": "chain",
+            "rank": 1,
+            "damage": 247.5,
+            "start_tick": 151,
+            "end_tick": 168,
+            "reason": "target_cap",
+            "path_samples": 18,
+            "locks": [
+              {
+                "age": 0,
+                "role": "first",
+                "target": 148,
+                "previous": 0,
+                "reason": "cast"
+              },
+              {
+                "age": 6,
+                "role": "second",
+                "target": 149,
+                "previous": 148,
+                "reason": "hit"
+              },
+              {
+                "age": 12,
+                "role": "third",
+                "target": 150,
+                "previous": 149,
+                "reason": "hit"
+              }
+            ],
+            "external_deaths": [],
+            "hits": [
+              {
+                "age": 6,
+                "tick": 157,
+                "role": "first",
+                "target": 148,
+                "hp_after": 7752.5
+              },
+              {
+                "age": 12,
+                "tick": 163,
+                "role": "second",
+                "target": 149,
+                "hp_after": 7752.5
+              },
+              {
+                "age": 17,
+                "tick": 168,
+                "role": "third",
+                "target": 150,
+                "hp_after": 7752.5
+              }
+            ]
+          },
+          {
+            "cast": 2,
+            "phase": "redirect",
+            "rank": 2,
+            "damage": 272.25,
+            "start_tick": 197,
+            "end_tick": 217,
+            "reason": "target_cap",
+            "path_samples": 21,
+            "locks": [
+              {
+                "age": 0,
+                "role": "first",
+                "target": 185,
+                "previous": 0,
+                "reason": "cast"
+              },
+              {
+                "age": 7,
+                "role": "lost",
+                "target": 186,
+                "previous": 185,
+                "reason": "hit"
+              },
+              {
+                "age": 9,
+                "role": "next",
+                "target": 187,
+                "previous": 186,
+                "reason": "target_lost"
+              },
+              {
+                "age": 15,
+                "role": "last",
+                "target": 188,
+                "previous": 187,
+                "reason": "hit"
+              }
+            ],
+            "external_deaths": [
+              {
+                "role": "lost",
+                "target": 186,
+                "age": 8,
+                "tick": 205
+              }
+            ],
+            "hits": [
+              {
+                "age": 7,
+                "tick": 204,
+                "role": "first",
+                "target": 185,
+                "hp_after": 7727.75
+              },
+              {
+                "age": 15,
+                "tick": 212,
+                "role": "next",
+                "target": 187,
+                "hp_after": 7727.75
+              },
+              {
+                "age": 20,
+                "tick": 217,
+                "role": "last",
+                "target": 188,
+                "hp_after": 7727.75
+              }
+            ]
+          },
+          {
+            "cast": 3,
+            "phase": "empty",
+            "rank": 2,
+            "damage": 272.25,
+            "start_tick": 226,
+            "end_tick": 229,
+            "reason": "no_target",
+            "path_samples": 4,
+            "locks": [
+              {
+                "age": 0,
+                "role": "only",
+                "target": 190,
+                "previous": 0,
+                "reason": "cast"
+              }
+            ],
+            "external_deaths": [
+              {
+                "role": "only",
+                "target": 190,
+                "age": 2,
+                "tick": 228
+              }
+            ],
+            "hits": []
+          }
+        ],
+        "round_end_interrupted_age": 2
+      },
+      "current_test": "test_wings_edges_offline",
+      "test_sha256": "d136c7e743f8d74707f4f5ead0c7cbd4a33a294d3f28c46ca9016b091182fcd6",
+      "native_verifier_sha256": "4ba2e27a6d9d627bb1ac549dbf32fc0d97265b8234915d41247c183e35d02d1d",
+      "current_result": [
+        "PASS nearest living enemies, stable ID tie, exactly 60 cm per tick, three actual 165 HP hits in route order, allies/objectives untouched.",
+        "PASS loss during flight: death/removal/invulnerability/range exit all redirect before moving, with no phantom hit or quota spent; no eligible target ends immediately.",
+        "PASS exact 800 cm boundary for each jump, 896 cm upgraded range snapshot, and last-target removal ends before any more travel or damage.",
+        "PASS live steering and 40 effective ticks of flight; pause freezes age, location and damage, timeout leaves no instance.",
+        "PASS concurrent casts and two holders keep private visited sets, independent elemental snapshots and level-adjusted damage.",
+        "PASS death-hit reentrancy: disconnect, ghost, native caster death, boss entry, settlement and restart cause no later damage.",
+        "PASS natural scheduler at 0.4 casts/second on ticks 50 and 100; no exposure in demo mode."
+      ]
+    },
+    "SP_005": {
+      "sheet_row": 10,
+      "native_room": "验收记录/T16-02_行震印踩印与余震_20261130/8ece3f654ed24a1d9f3801aa4dec2ea6",
+      "native_logs_sha256": {
+        "lua_player01_玩家_1.log": "a8ce7bf18fffcf7e748ea1c55709f05afbb3305a6c0a18211a10e30cee5706c8",
+        "lua_player02_玩家_2.log": "15d86ed2d509a3c7d68a6bcfd3f6ffe352b54664e8d9f2edfb5a5be55b38cfd3"
+      },
+      "native_replay": {
+        "run": "8ece3f654ed24a1d9f3801aa4dec2ea6",
+        "seats": 2,
+        "cases_per_client": 25,
+        "matching_events_per_client": 292,
+        "native_card_inputs_per_client": 13,
+        "marks_per_client": 4,
+        "blasts_per_client": 3,
+        "enemy_damage_receipts": 5,
+        "unaugmented_expiry_damage": 0,
+        "owner_trigger_radius_cm": 75,
+        "contact_blast_radius_cm": 170,
+        "aftershock_radius_cm": 85
+      },
+      "current_test": "test_march_mark_edges_offline",
+      "test_sha256": "449f64115867446c726da4bca0e3522046b098bbfdb0821cce5dfcfa8811d2d9",
+      "native_verifier_sha256": "29db07eff9102aa69ebd4b43078e4b224e56361d6331a33901712220b627ba5e",
+      "current_result": [
+        "PASS two owners on identical ground: distinct marks, one pulse and 20 damage each; first owner returning adds zero hits.",
+        "PASS automatic casts without targets at ticks 34 and 67: both marks coexist; only the first expires at tick 74.",
+        "PASS clipped placement at wall: standing on the new mark does not fire; leaving then entering fires once.",
+        "PASS cast snapshots: plain mark expires silently; aftershock reaches 85 cm before and 95.2 cm after one size upgrade.",
+        "PASS owner arrives on expiry tick: one full-radius hit, zero additional expiry hits.",
+        "PASS synchronous encounter end: second enemy spared, all marks and effects removed.",
+        "PASS original fire trap remains behind caster: owner ignored; enemy contact and untouched timeout each cause one full blast."
+      ]
+    },
+    "SP_006": {
+      "sheet_row": 11,
+      "native_room": "验收记录/T16-02_常规构筑四向契石与契连_20261130/卡面修正后/4d969acd7ced476cae242a0db9bc5e89",
+      "native_logs_sha256": {
+        "lua_player01_test_account1.log": "4289faa55acd49d303582947845c1e23582d62d02b1659eba261e3f0bee3ac19",
+        "lua_player02_test_account2.log": "90c097ca3701859ca78d5078b145067f6291a0c8815d5321f1e3e511e743b982"
+      },
+      "native_replay": {
+        "run": "4d969acd7ced476cae242a0db9bc5e89",
+        "seats": 2,
+        "cases_per_client": 20,
+        "rays_per_client": 220,
+        "contact_receipts_per_client": 15,
+        "cancelled_rays_per_client": 205,
+        "compared_events": 540,
+        "equal_per_peer": true,
+        "ordinary_kill_xp": 4,
+        "automatic_group_starts_per_200_ticks": 14,
+        "explicit_design_values": {
+          "damage": 118,
+          "repeat_gap_ticks": 4,
+          "world_axes": true
+        }
+      },
+      "current_test": "test_cardinal_imprint_offline",
+      "test_sha256": "38a81daddeeae791d617079c9ea2a40c5849e0e7aaa50a04d681a9075da63f2c",
+      "native_verifier_sha256": "28ad3a6686468d873036f524cd3f7f80c59a47216bfbc1ab3e87801af7c8c696",
+      "current_result": [
+        "MEASURE P1 rank=0 directions=4 volleys=1 hit_each=1 loss_each=118",
+        "MEASURE P2 rank=1 directions=5 volleys=2 hit_each=2 loss_each=236",
+        "MEASURE P3 rank=3 directions=7 volleys=1 hit_each=1 loss_each=118",
+        "MEASURE P4 rank=6 directions=10 volleys=1 hit_each=1 loss_each=118",
+        "PASS seal eligibility and owner isolation, three-choice pool, idempotent award, six-rank cap, four original axes, unique extra directions and cast-time repeat snapshot"
+      ]
+    },
+    "SP_008": {
+      "sheet_row": 13,
+      "native_room": "验收记录/T16-02_坠辉预警与固定落点_20261202/c284efb68e7f436690b556a9e83f864b",
+      "native_logs_sha256": {
+        "lua_player01_test_account1.log": "524c41356de3312161be6d38973cc87a693fefc9a3a121e10a57b5764d93c351",
+        "lua_player02_test_account2.log": "f6349b7d1890622a2187f95441e34614d4bc788518bfe3ba733a27d4000d0a23"
+      },
+      "native_replay": {
+        "run": "c284efb68e7f436690b556a9e83f864b",
+        "seats": 2,
+        "matching_events": 646,
+        "cases_per_seat": 30,
+        "native_inputs_per_seat": 22,
+        "casts": [
+          {
+            "level": 1,
+            "damage": 301.5,
+            "cast_tick": 180,
+            "impact_tick": 192,
+            "landing_xy": [
+              280.0,
+              0.0
+            ],
+            "radius_cm": 120.0,
+            "distances_start_end_cm": {
+              "aim": [
+                0.0,
+                0.0
+              ],
+              "inside": [
+                88.6,
+                88.6
+              ],
+              "outside": [
+                175.071,
+                175.071
+              ]
+            },
+            "hit_roles": [
+              "aim",
+              "inside"
+            ]
+          },
+          {
+            "level": 2,
+            "damage": 331.65,
+            "cast_tick": 211,
+            "impact_tick": 223,
+            "landing_xy": [
+              280.0,
+              0.0
+            ],
+            "radius_cm": 120.0,
+            "distances_start_end_cm": {
+              "aim": [
+                0.0,
+                225.0
+              ],
+              "arriving": [
+                205.0,
+                45.0
+              ],
+              "inside": [
+                103.078,
+                103.078
+              ],
+              "outside": [
+                385.876,
+                385.876
+              ]
+            },
+            "hit_roles": [
+              "arriving",
+              "inside"
+            ]
+          }
+        ],
+        "round_end_cancel_age": 3
+      },
+      "current_test": "test_falling_edges_offline",
+      "test_sha256": "c63f2e72e3d88aabd62d367526d39fa85413e81092c7750b58ecd467cba5b628",
+      "native_verifier_sha256": "7dd1240280fd0004a430419b47b02eb9a3b53ca63dacea9865559953de7ebe43",
+      "current_result": [
+        "PASS inclusive 1300 cm search and 120 cm impact, ID tie, 12 active ticks, fixed ground, arriving target, ally/objective and pause.",
+        "PASS original enemy can disappear; overlapping independent ground strikes retain the cast-time damage, range and owner.",
+        "PASS synchronous settlement during the first impact suppresses remaining targets and clears all warning/impact effects.",
+        "PASS ghost/departure, boss transition and restart cancel every outstanding strike without stray effects or damage.",
+        "PASS natural 0.87/sec schedule at 20 Hz and original demo spell pool."
+      ]
+    },
+    "SP_011": {
+      "sheet_row": 16,
+      "native_room": "验收记录/T16-02_贯烛矢穿透与构筑_20261130/effceaaf4c7d4cc39e3022cbf91fd3b3",
+      "native_logs_sha256": {
+        "lua_player01_玩家_1.log": "5480a0e3a9dac38dc70cf346bd14e49f427f6a125a998f0268e334cbd2b122ec",
+        "lua_player02_玩家_2.log": "398ce332f303e1223a2c6daee802a291b221992e8b95ae7288f0784cdea09aa0"
+      },
+      "native_replay": {
+        "run": "effceaaf4c7d4cc39e3022cbf91fd3b3",
+        "seats": 2,
+        "cases_per_client": 13,
+        "equal_events_per_client": 123,
+        "missiles_per_client": 2,
+        "unique_target_hits_per_client": 6,
+        "level_one_damage": 140,
+        "level_two_damage": 154
+      },
+      "current_test": "test_piercing_missile_offline",
+      "test_sha256": "b3fdd196cb3d9221aed71784a8a2ec66b93b69290a255820feebff6edc3305e2",
+      "native_verifier_sha256": "64f8f79c5094a9c1910e3bdf80d398644d9a9856d6a743c54be8c50151bab49b",
+      "current_result": [
+        "PASS historical damage range level 6/7 ownership and four slots; original base pool and level 3/5 cardinal offers.",
+        "PASS straight swept missile: 6 contacts in path-distance/actor-ID order in 2 ticks, once per actor; enemy 140 and ally 14; no homing; full range 900 cm; terrain wins ties.",
+        "PASS separate shots independently applied 140 and 154 HP; level 7 with power rank 1 applied 246.4 and ignited. Four synchronous source/encounter closures stopped the remainder of the segment.",
+        "PASS pause, ghost/rescue, real death, departure, boss entry, settlement, reset and full effect release. Automatic starts in 200 ticks: 46, 91, 137, 182."
+      ]
+    },
+    "SP_012": {
+      "sheet_row": 17,
+      "native_room": "验收记录/T16-03_回弦刃去回程与移动回收_20261202/ad61451efc33491da4d942a05cd38e39",
+      "native_logs_sha256": {
+        "lua_player01_test_account1.log": "6f84bab52980ac72f810240d19c00f5fdb55c7623f010922d557e043e500fb75",
+        "lua_player02_test_account2.log": "aa5e4452f1ca442b234da5c815e2c3b0f35b9a0e8fade7a78d7e798d2453e3ba"
+      },
+      "native_replay": {
+        "run": "ad61451efc33491da4d942a05cd38e39",
+        "seats": 2,
+        "matching_events": 759,
+        "cases_per_seat": 32,
+        "native_inputs_per_seat": 22,
+        "flights": [
+          {
+            "rank": 1,
+            "cast": 1,
+            "start_tick": 175,
+            "turn_tick": 184,
+            "return_tick": 193,
+            "path_samples": 19,
+            "outbound_cm": 485.0,
+            "owner_displacement_cm": 0.0,
+            "damage": 85.5,
+            "targets": {
+              "first": {
+                "id": 200,
+                "hit_legs": [
+                  1,
+                  2
+                ],
+                "hp_after": 7829.0
+              },
+              "aim": {
+                "id": 201,
+                "hit_legs": [
+                  1,
+                  2
+                ],
+                "hp_after": 7829.0
+              },
+              "outside": {
+                "id": 202,
+                "hit_legs": [],
+                "hp_after": 8000
+              }
+            }
+          },
+          {
+            "rank": 2,
+            "cast": 2,
+            "start_tick": 214,
+            "turn_tick": 223,
+            "return_tick": 233,
+            "path_samples": 20,
+            "outbound_cm": 485.0,
+            "owner_displacement_cm": 241.667,
+            "damage": 94.05,
+            "targets": {
+              "both": {
+                "id": 223,
+                "hit_legs": [
+                  1,
+                  2
+                ],
+                "hp_after": 7811.9
+              },
+              "out_only": {
+                "id": 224,
+                "hit_legs": [
+                  1
+                ],
+                "hp_after": 7905.95
+              },
+              "back_only": {
+                "id": 225,
+                "hit_legs": [
+                  2
+                ],
+                "hp_after": 7905.95
+              },
+              "outside": {
+                "id": 226,
+                "hit_legs": [],
+                "hp_after": 8000
+              }
+            }
+          }
+        ],
+        "round_end_age": 2
+      },
+      "current_test": "test_returnblade_edges_offline",
+      "test_sha256": "c3444a9c3c4d6597b4b83479f49d5941bfdc49c01531769fdcc8f93157abf190",
+      "native_verifier_sha256": "9ad41ec0ad21b7625f89309fc1ea9d7c4aa2ceeb1b39c4086029d238056bf6b9",
+      "current_result": [
+        "PASS full 485 cm outward/return legs, closed sweep boundary, per-leg deduplication, 10% allied hit, objective and forged-receipt rejection.",
+        "PASS returning flight follows the moving native owner on every tick, reaching a point away from launch and striking distinct legs.",
+        "PASS a moving target crossing between ticks is hit; pause keeps age and damage frozen and discards movement during the pause.",
+        "PASS target at exact range, loss after launch, coincident launch/facing fallback and independent concurrent cast snapshots.",
+        "PASS native caster death, departure, ghost, boss entry, settlement and restart interrupt even a reentrant damage sweep.",
+        "PASS 0.53/s automatic scheduling over 200 combat ticks, complete-edition ownership and demo exclusion."
+      ]
+    },
+    "SP_016": {
+      "sheet_row": 21,
+      "native_room": "验收记录/T16-02_烛桩连阵桩距与消线_20261202/ed618d6b57d74b08ad3fb43bf10985b1",
+      "native_logs_sha256": {
+        "lua_player01_test_account1.log": "4ffb0a048580df7634579dab1b65c4a2c2c9ff5fa0f99b57e4d88903c0572318",
+        "lua_player02_test_account2.log": "40f2b3cb326a7c740d40c5cfe919df550d4b700db53ac26fa5492cdb48051cda"
+      },
+      "native_replay": {
+        "run": "ed618d6b57d74b08ad3fb43bf10985b1",
+        "seats": 2,
+        "matching_events": 609,
+        "cases_per_seat": 31,
+        "native_inputs_per_seat": 22,
+        "links": [
+          {
+            "phase": "rank1",
+            "rank": 1,
+            "endpoints": [
+              [
+                -170.0,
+                -190.0
+              ],
+              [
+                -50.0,
+                -190.0
+              ]
+            ],
+            "length_cm": 120.0,
+            "angle_degrees": 0.0,
+            "damage_per_pulse": 70.5,
+            "pulses": 3,
+            "native_hits": 6,
+            "reason": "removed"
+          },
+          {
+            "phase": "short",
+            "rank": 2,
+            "endpoints": [
+              [
+                -170.0,
+                -190.0
+              ],
+              [
+                -50.0,
+                -190.0
+              ]
+            ],
+            "length_cm": 120.0,
+            "angle_degrees": 0.0,
+            "damage_per_pulse": 77.55,
+            "pulses": 3,
+            "native_hits": 6,
+            "reason": "removed"
+          },
+          {
+            "phase": "long",
+            "rank": 2,
+            "endpoints": [
+              [
+                -170.0,
+                -190.0
+              ],
+              [
+                190.0,
+                290.0
+              ]
+            ],
+            "length_cm": 600.0,
+            "angle_degrees": 53.13,
+            "damage_per_pulse": 38.775,
+            "pulses": 30,
+            "native_hits": 60,
+            "reason": "expired"
+          }
+        ]
+      },
+      "current_test": "test_scepter_edges_offline",
+      "test_sha256": "f1bb41efbc1a48692ec1c2d5e0c090fd43a9cffffa1ac0b3bbc9cafab6078c44",
+      "native_verifier_sha256": "3ca25e7601e4b167b1a84e8601a03e4025ad9adf25b7fdf9ac1362b0cac4f7ac",
+      "current_result": [
+        "PASS inclusive capsule and end caps, allied and objective native damage, immunity, pause and 30 pulses through 200 ticks.",
+        "PASS diagonal 600-cm half damage, cast-time radius/power/elements, one endpoint removed, no further beam damage and paused restart.",
+        "PASS continuous attenuation to 25% floor, direction reversal at the boundary for an idle holder.",
+        "PASS independent simultaneous holders, prelink removal, surviving peer and owner cleanup.",
+        "PASS synchronous death, leave, ghost, boss, settle, reset and endpoint removal interrupt the current pulse immediately.",
+        "PASS ordinary no-target scheduler emits every 12.5 seconds and automatically puts down both endpoints; demo pool unchanged."
+      ]
+    },
+    "SP_017": {
+      "sheet_row": 22,
+      "native_room": "验收记录/T16-03_夹岩击双壁收拢与命中_20261202/9365e094607b46d3b50cd1efc91e80ac",
+      "native_logs_sha256": {
+        "lua_player01_test_account1.log": "dc195bfacbb651c3a0ec48248121a9b6f226b9658678a525bd9ecc3781a9cdbb",
+        "lua_player02_test_account2.log": "6fd1d9dbb9a291135f3ed8f442dce52961b49e56b84165effa02c7b691b9c189"
+      },
+      "native_replay": {
+        "run": "9365e094607b46d3b50cd1efc91e80ac",
+        "seats": 2,
+        "matching_events": 712,
+        "cases_per_seat": 30,
+        "native_inputs_per_seat": 22,
+        "trials": [
+          {
+            "rank": 1,
+            "cast": 1,
+            "start_tick": 180,
+            "end_tick": 184,
+            "damage": 270.0,
+            "half_separation_cm": [
+              150.0,
+              112.5,
+              75.0,
+              37.5,
+              0.0
+            ],
+            "first_contacts": [
+              {
+                "role": "positive",
+                "target": 201,
+                "age": 1,
+                "tick": 181,
+                "wall": 1,
+                "tick_fraction": 0.0,
+                "hp_after": 7730.0
+              },
+              {
+                "role": "width_in",
+                "target": 207,
+                "age": 1,
+                "tick": 181,
+                "wall": 1,
+                "tick_fraction": 0.0,
+                "hp_after": 7730.0
+              },
+              {
+                "role": "negative",
+                "target": 202,
+                "age": 1,
+                "tick": 181,
+                "wall": -1,
+                "tick_fraction": 0.90667,
+                "hp_after": 7730.0
+              },
+              {
+                "role": "crossing",
+                "target": 209,
+                "age": 2,
+                "tick": 182,
+                "wall": 1,
+                "tick_fraction": 0.2,
+                "hp_after": 7730.0
+              },
+              {
+                "role": "swept",
+                "target": 203,
+                "age": 2,
+                "tick": 182,
+                "wall": 1,
+                "tick_fraction": 0.54667,
+                "hp_after": 7730.0
+              },
+              {
+                "role": "length_in",
+                "target": 205,
+                "age": 2,
+                "tick": 182,
+                "wall": 1,
+                "tick_fraction": 0.68,
+                "hp_after": 7730.0
+              },
+              {
+                "role": "late",
+                "target": 204,
+                "age": 3,
+                "tick": 183,
+                "wall": -1,
+                "tick_fraction": 0.64,
+                "hp_after": 7730.0
+              },
+              {
+                "role": "seam",
+                "target": 200,
+                "age": 4,
+                "tick": 184,
+                "wall": -1,
+                "tick_fraction": 0.68,
+                "hp_after": 7730.0
+              }
+            ],
+            "excluded": {
+              "length_out": 8000.0,
+              "width_out": 8000.0
+            }
+          },
+          {
+            "rank": 2,
+            "cast": 2,
+            "start_tick": 205,
+            "end_tick": 209,
+            "damage": 297.0,
+            "half_separation_cm": [
+              150.0,
+              112.5,
+              75.0,
+              37.5,
+              0.0
+            ],
+            "first_contacts": [
+              {
+                "role": "positive",
+                "target": 231,
+                "age": 1,
+                "tick": 206,
+                "wall": 1,
+                "tick_fraction": 0.0,
+                "hp_after": 7703.0
+              },
+              {
+                "role": "width_in",
+                "target": 237,
+                "age": 1,
+                "tick": 206,
+                "wall": 1,
+                "tick_fraction": 0.0,
+                "hp_after": 7703.0
+              },
+              {
+                "role": "negative",
+                "target": 232,
+                "age": 1,
+                "tick": 206,
+                "wall": -1,
+                "tick_fraction": 0.90667,
+                "hp_after": 7703.0
+              },
+              {
+                "role": "crossing",
+                "target": 239,
+                "age": 2,
+                "tick": 207,
+                "wall": 1,
+                "tick_fraction": 0.2,
+                "hp_after": 7703.0
+              },
+              {
+                "role": "swept",
+                "target": 233,
+                "age": 2,
+                "tick": 207,
+                "wall": 1,
+                "tick_fraction": 0.54667,
+                "hp_after": 7703.0
+              },
+              {
+                "role": "length_in",
+                "target": 235,
+                "age": 2,
+                "tick": 207,
+                "wall": 1,
+                "tick_fraction": 0.68,
+                "hp_after": 7703.0
+              },
+              {
+                "role": "late",
+                "target": 234,
+                "age": 3,
+                "tick": 208,
+                "wall": -1,
+                "tick_fraction": 0.64,
+                "hp_after": 7703.0
+              },
+              {
+                "role": "seam",
+                "target": 230,
+                "age": 4,
+                "tick": 209,
+                "wall": -1,
+                "tick_fraction": 0.68,
+                "hp_after": 7703.0
+              }
+            ],
+            "excluded": {
+              "length_out": 8000.0,
+              "width_out": 8000.0
+            }
+          }
+        ],
+        "interrupted_age": 1
+      },
+      "current_test": "test_slam_edges_offline",
+      "test_sha256": "6dff3bc3f90c776f80aa930b4deddd8ba1f1e0385cfddedf433e177d56f118ac",
+      "native_verifier_sha256": "0896bcaaf6ed708d870c393eeb10e0b8f591e373c9f52209c80a11cf6b6a5c3c",
+      "current_result": [
+        "PASS acquisition at 650 cm, no empty cast, vanishing target leaves the original fixed center and four-tick retirement.",
+        "PASS curved timing excluded: both straight wall sweeps, exact transverse/longitudinal limits, 0.01 cm misses and a single hit at the seam.",
+        "PASS crossing two moving walls between outside observations, length-axis rejection, pause/resume and one receipt per pair.",
+        "PASS rotated ownership axis, concurrent independent level/size snapshots, native allied 10 percent damage and hittable objectives.",
+        "PASS simultaneous seat ownership and departure clean only the departing owner.",
+        "PASS reentrant native death, ghost, boss switch, settlement and restart prevent later contacts from the same sweep.",
+        "PASS 0.35/s automatic scheduling over 200 effective ticks and complete-edition eligibility."
+      ]
+    },
+    "SP_019": {
+      "sheet_row": 24,
+      "native_room": "验收记录/T16-02_落锥阵逐排落击与多靶_20261202/915441d4cf9e4749a9d2e60c0b3de95a",
+      "native_logs_sha256": {
+        "lua_player01_test_account1.log": "06f09ee8056723c0dc3e28eec31bb9da2d2056b18836c98dbcd98afe52749235",
+        "lua_player02_test_account2.log": "61242741f7d285b469e1146ed7a6a5f98f9633704679cdb6d90161be4e0a19b7"
+      },
+      "native_replay": {
+        "run": "915441d4cf9e4749a9d2e60c0b3de95a",
+        "seats": 2,
+        "matching_events": 1115,
+        "cases_per_seat": 35,
+        "native_inputs_per_seat": 22,
+        "phases": {
+          "east": {
+            "level": 1,
+            "damage": 120,
+            "heading": [
+              1,
+              0
+            ],
+            "start_tick": 176,
+            "landing_ticks": [
+              182,
+              186,
+              190
+            ],
+            "rows_xy": [
+              [
+                [
+                  135.0,
+                  -90.0
+                ],
+                [
+                  135.0,
+                  0.0
+                ],
+                [
+                  135.0,
+                  90.0
+                ]
+              ],
+              [
+                [
+                  255.0,
+                  -90.0
+                ],
+                [
+                  255.0,
+                  0.0
+                ],
+                [
+                  255.0,
+                  90.0
+                ]
+              ],
+              [
+                [
+                  375.0,
+                  -90.0
+                ],
+                [
+                  375.0,
+                  0.0
+                ],
+                [
+                  375.0,
+                  90.0
+                ]
+              ]
+            ],
+            "hits": {
+              "aim": [
+                6
+              ],
+              "overlap": [
+                6
+              ],
+              "middle": [
+                10
+              ],
+              "last": [
+                14
+              ],
+              "gap": [],
+              "outside": [],
+              "switch": []
+            },
+            "final_hp": {
+              "aim": 7880.0,
+              "overlap": 7880.0,
+              "middle": 7880.0,
+              "last": 7880.0,
+              "gap": 8000.0,
+              "outside": 8000.0,
+              "switch": 8000.0
+            },
+            "source_moved_cm": 0.0
+          },
+          "north": {
+            "level": 2,
+            "damage": 132,
+            "heading": [
+              0,
+              1
+            ],
+            "start_tick": 222,
+            "landing_ticks": [
+              228,
+              232,
+              236
+            ],
+            "rows_xy": [
+              [
+                [
+                  90.0,
+                  135.0
+                ],
+                [
+                  0.0,
+                  135.0
+                ],
+                [
+                  -90.0,
+                  135.0
+                ]
+              ],
+              [
+                [
+                  90.0,
+                  255.0
+                ],
+                [
+                  0.0,
+                  255.0
+                ],
+                [
+                  -90.0,
+                  255.0
+                ]
+              ],
+              [
+                [
+                  90.0,
+                  375.0
+                ],
+                [
+                  0.0,
+                  375.0
+                ],
+                [
+                  -90.0,
+                  375.0
+                ]
+              ]
+            ],
+            "hits": {
+              "aim": [],
+              "overlap": [
+                6
+              ],
+              "middle": [
+                10
+              ],
+              "last": [
+                14
+              ],
+              "gap": [],
+              "outside": [],
+              "switch": [
+                10,
+                14
+              ]
+            },
+            "final_hp": {
+              "aim": 8000.0,
+              "overlap": 7868.0,
+              "middle": 7868.0,
+              "last": 7868.0,
+              "gap": 8000.0,
+              "outside": 8000.0,
+              "switch": 7736.0
+            },
+            "source_moved_cm": 50.0
+          }
+        },
+        "interrupted_age": 7
+      },
+      "current_test": "test_barrage_edges_offline",
+      "test_sha256": "02583332e667fb44bbff16e80f196267b429f5d2610106b3b1f1176cfc073300",
+      "native_verifier_sha256": "1da709b7a26536152c292ed60416dd3583a22cb1e3a85414c2f1388d938171b5",
+      "current_result": [
+        "PASS closed 1500 cm acquisition, rejected empty/outside and immune/ally/objective; deterministic tie-break.",
+        "PASS all three fixed rows, ticks 6/10/14, pause, closed 50cm disk, same-row overlap dedup, movement between two rows, expiry.",
+        "PASS coincident target uses the facing vector; two owners have independent snapshots and cleanup.",
+        "PASS synchronous lethal impact cannot resume later enemies or rows after departure, ghost, boss, finish or restart.",
+        "PASS natural 0.53/s schedule at effective ticks 38, 76, 114; demo pool excludes SP_019."
+      ]
+    },
+    "SP_020": {
+      "sheet_row": 25,
+      "native_room": "验收记录/T16-02_旋镰卫绕身与命中间隔_20261202/178b4cbd72c94d148b314033c4a53ecd",
+      "native_logs_sha256": {
+        "lua_player01_test_account1.log": "726cc76fa98bfba02ef2cea7cafd940d7f30c6af9187ea49a3c94456ae3d92bd",
+        "lua_player02_test_account2.log": "9abe400e72bf0996540dd97696c6ae3ed38cb41d1702f335d4ef898289d53c60"
+      },
+      "native_replay": {
+        "run": "178b4cbd72c94d148b314033c4a53ecd",
+        "seats": 2,
+        "matching_events": 1128,
+        "cases_per_seat": 30,
+        "native_inputs_per_seat": 22,
+        "orbits": [
+          {
+            "rank": 1,
+            "owner_displacement_cm": 0.0,
+            "radius_cm": 250,
+            "contact_radius_cm": 45,
+            "damage": 210.0,
+            "ticks": 60,
+            "revolutions": 3,
+            "original_native_hits": 13,
+            "ages_by_target": {
+              "rider": [
+                0,
+                10,
+                20,
+                30,
+                40,
+                50,
+                60
+              ],
+              "side": [
+                5,
+                25,
+                45
+              ],
+              "opposite": [
+                10,
+                30,
+                50
+              ],
+              "inner": [],
+              "outer": []
+            }
+          },
+          {
+            "rank": 2,
+            "owner_displacement_cm": 333.333,
+            "radius_cm": 250,
+            "contact_radius_cm": 45,
+            "damage": 231.0,
+            "ticks": 60,
+            "revolutions": 3,
+            "original_native_hits": 6,
+            "ages_by_target": {
+              "left1": [
+                22
+              ],
+              "right1": [
+                11,
+                28,
+                48
+              ],
+              "left2": [],
+              "right2": [
+                32,
+                52
+              ],
+              "far": []
+            }
+          }
+        ]
+      },
+      "current_test": "test_scythe_edges_offline",
+      "test_sha256": "a80dcd708234879567388dc22f9c7d4ab4fd1df01c4361a1fec3bf87f5ea06ef",
+      "native_verifier_sha256": "5094347b47a09f6e3144635eb08cd264a063f5eed132dac6b07291b1c22505e1",
+      "current_result": [
+        "PASS 250-cm orbit, 45-cm contact disk, both radial boundaries, grazing between ticks, ally, objective, immunity and three complete turns in 60 ticks.",
+        "PASS continuous movement and contact, one hit every ten effective ticks against the same target; closed receipts cannot be replayed.",
+        "PASS target and holder can cross the swept arc between sampled positions; displacement during pause never creates a phantom hit.",
+        "PASS overlapping casts retain independent rank/size/element snapshots, owner cleanup and paused restart.",
+        "PASS synchronous death, ghost, seat departure, boss, settlement and restart stop the current sweep and release the blade.",
+        "PASS natural 0.2/s scheduling on an empty field, correct lifetime and unchanged demo spell pool."
+      ]
+    },
+    "SP_021": {
+      "sheet_row": 26,
+      "native_room": "验收记录/T16-03_掠幕斩近身横扫与边界_20261202/734e06a2dcc3477ab3c75c66af997c0f",
+      "native_logs_sha256": {
+        "lua_player01_test_account1.log": "809c3d50e32fd7ba8f84465eff7e13cc3fdec240f137b94914298f7bb2944b0d",
+        "lua_player02_test_account2.log": "f975e2585b22d6af03d72e245c5ab4979c6a5a3aa04b3f62cca9453d84ba7f08"
+      },
+      "native_replay": {
+        "run": "734e06a2dcc3477ab3c75c66af997c0f",
+        "seats": 2,
+        "matching_events": 851,
+        "cases_per_seat": 30,
+        "native_inputs_per_seat": 22,
+        "trials": [
+          {
+            "rank": 1,
+            "cast": 1,
+            "start_tick": 184,
+            "end_tick": 194,
+            "launch_world_degrees": -1e-06,
+            "half_arc_degrees": 48.59038,
+            "radius_cm": 200.0,
+            "damage": 207.0,
+            "repeat_target_crossing_ages": [
+              3,
+              8
+            ],
+            "targets": {
+              "first": {
+                "id": 200,
+                "first_hit_age": 1,
+                "hp_after": 7793.0
+              },
+              "first_out": {
+                "id": 201,
+                "first_hit_age": null,
+                "hp_after": 8000.0
+              },
+              "repeat_target": {
+                "id": 202,
+                "first_hit_age": 3,
+                "hp_after": 7793.0
+              },
+              "near": {
+                "id": 203,
+                "first_hit_age": 5,
+                "hp_after": 7793.0
+              },
+              "radial_in": {
+                "id": 204,
+                "first_hit_age": 5,
+                "hp_after": 7793.0
+              },
+              "radial_edge": {
+                "id": 205,
+                "first_hit_age": 5,
+                "hp_after": 7793.0
+              },
+              "radial_out": {
+                "id": 206,
+                "first_hit_age": null,
+                "hp_after": 8000.0
+              },
+              "right": {
+                "id": 207,
+                "first_hit_age": 8,
+                "hp_after": 7793.0
+              },
+              "last": {
+                "id": 208,
+                "first_hit_age": 10,
+                "hp_after": 7793.0
+              },
+              "last_out": {
+                "id": 209,
+                "first_hit_age": null,
+                "hp_after": 8000.0
+              },
+              "rear": {
+                "id": 210,
+                "first_hit_age": null,
+                "hp_after": 8000.0
+              }
+            }
+          },
+          {
+            "rank": 2,
+            "cast": 2,
+            "start_tick": 215,
+            "end_tick": 225,
+            "launch_world_degrees": -179.999999,
+            "half_arc_degrees": 48.59038,
+            "radius_cm": 200.0,
+            "damage": 227.7,
+            "repeat_target_crossing_ages": [
+              3,
+              8
+            ],
+            "targets": {
+              "first": {
+                "id": 231,
+                "first_hit_age": 1,
+                "hp_after": 7772.3
+              },
+              "first_out": {
+                "id": 232,
+                "first_hit_age": null,
+                "hp_after": 8000.0
+              },
+              "repeat_target": {
+                "id": 233,
+                "first_hit_age": 3,
+                "hp_after": 7772.3
+              },
+              "near": {
+                "id": 234,
+                "first_hit_age": 5,
+                "hp_after": 7772.3
+              },
+              "radial_in": {
+                "id": 235,
+                "first_hit_age": 5,
+                "hp_after": 7772.3
+              },
+              "radial_edge": {
+                "id": 236,
+                "first_hit_age": 5,
+                "hp_after": 7772.3
+              },
+              "radial_out": {
+                "id": 237,
+                "first_hit_age": null,
+                "hp_after": 8000.0
+              },
+              "right": {
+                "id": 238,
+                "first_hit_age": 8,
+                "hp_after": 7772.3
+              },
+              "last": {
+                "id": 239,
+                "first_hit_age": 10,
+                "hp_after": 7772.3
+              },
+              "last_out": {
+                "id": 240,
+                "first_hit_age": null,
+                "hp_after": 8000.0
+              },
+              "rear": {
+                "id": 241,
+                "first_hit_age": null,
+                "hp_after": 8000.0
+              }
+            }
+          }
+        ],
+        "interrupted_age": 2
+      },
+      "current_test": "test_swipe_edges_offline",
+      "test_sha256": "50ea5b102f15b9d63bceafcfab54b4aceac2ce7792401f465b01da71124c0836",
+      "native_verifier_sha256": "80916177ebdf719edc47d7efd7ca82cb84f5a1baa01a262836c47958bc600a48",
+      "current_result": [
+        "PASS closed start/end angular rays, exact 200 cm radius, 0.01 cm outside, coincident origin, tiny nonzero radii, rear exclusion and ten-tick termination.",
+        "PASS grip follows translating owner, initial facing survives a 180-degree turn, moving target crosses the thin rotating edge between ticks and is struck once.",
+        "PASS pause freezes age and pending hits; resumed sweep discards all movement performed during the pause.",
+        "PASS concurrent cast snapshots, 12 percent size growth of width and reach, independent same-target receipts, 10 percent allied damage and objective hits.",
+        "PASS opposite-facing independent owners and departure cleanup.",
+        "PASS reentrant native death, ghost, boss entry, settlement and restart stop further hits and record the completed native contact.",
+        "PASS 0.75/s empty-field automatic cadence and complete-edition eligibility."
+      ]
+    },
+    "SP_023": {
+      "sheet_row": 28,
+      "native_room": "验收记录/T16-02_掷命方滚动点数与爆炸_20261202/e7a1a3d212ec4b2c96a9b3cfbfe56768",
+      "native_logs_sha256": {
+        "lua_player01_test_account1.log": "3b5397e4539eb20876d967653d210ce817de04ceba95f891294b54f6b35c8703",
+        "lua_player02_test_account2.log": "6b1a6b2cf9d3cb91c0c31a45dbc6448a6d8a243fe67a897553231f40f03bcc45"
+      },
+      "native_replay": {
+        "run": "e7a1a3d212ec4b2c96a9b3cfbfe56768",
+        "seats": 2,
+        "matching_events": 851,
+        "cases_per_seat": 31,
+        "native_inputs_per_seat": 22,
+        "rolls": [
+          {
+            "phase": "low",
+            "seed": 20292878,
+            "native_rng_draws_then_cursor": [
+              1,
+              4
+            ],
+            "dice": [
+              {
+                "cast": 1,
+                "source": 1,
+                "rank": 1,
+                "face": 1,
+                "damage": 105.0,
+                "radius_cm": 112.0,
+                "endpoint_cm": [
+                  -220.0,
+                  220.0
+                ],
+                "hit_roles": [
+                  "center"
+                ]
+              }
+            ]
+          },
+          {
+            "phase": "pair",
+            "seed": 20459177,
+            "native_rng_draws_then_cursor": [
+              6,
+              3,
+              4
+            ],
+            "dice": [
+              {
+                "cast": 2,
+                "source": 1,
+                "rank": 2,
+                "face": 6,
+                "damage": 346.5,
+                "radius_cm": 168.0,
+                "endpoint_cm": [
+                  -220.0,
+                  220.0
+                ],
+                "hit_roles": [
+                  "band130",
+                  "band155",
+                  "center"
+                ]
+              },
+              {
+                "cast": 3,
+                "source": 2,
+                "rank": 1,
+                "face": 3,
+                "damage": 189.0,
+                "radius_cm": 134.4,
+                "endpoint_cm": [
+                  260.0,
+                  220.0
+                ],
+                "hit_roles": [
+                  "band130",
+                  "center"
+                ]
+              }
+            ]
+          },
+          {
+            "phase": "repeat",
+            "seed": 20292878,
+            "native_rng_draws_then_cursor": [
+              1,
+              4
+            ],
+            "dice": [
+              {
+                "cast": 4,
+                "source": 1,
+                "rank": 2,
+                "face": 1,
+                "damage": 115.5,
+                "radius_cm": 112.0,
+                "endpoint_cm": [
+                  -220.0,
+                  220.0
+                ],
+                "hit_roles": [
+                  "center"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "current_test": "test_dice_edges_offline",
+      "test_sha256": "e3260703dc43cc6a88e1a40164c41eaf0d720898fd97d9aaeb94ed46f9298324",
+      "native_verifier_sha256": "988be3e82894c05bea956cf0127cc9e855577e2a72c27030e74e67dcdd3ca243",
+      "current_result": [
+        "PASS all six actual engine-draw return values, native ownership, strict single draw, inclusive radius, ally/objective, invulnerability and no rolling-contact damage.",
+        "PASS concurrent owners keep independent power/size/element snapshots and consume the synchronized stream in stable cast order.",
+        "PASS ground movement truncates at walls and rock collisions with a 20-cm body radius.",
+        "PASS cancelling before settlement consumes zero draws; paused reset releases rolling, settled and exploding dice and restores cast numbering.",
+        "PASS synchronous death, departure, ghost, boss, settlement and restart can interrupt an explosion without stray damage.",
+        "PASS ordinary no-target rolls every four seconds and demo candidate pool unchanged."
+      ]
+    },
+    "SP_024": {
+      "sheet_row": 29,
+      "native_room": "验收记录/T16-03_碎地潮三震落点与重叠_20261202/e71a2ce902cf406b8d885e71c6762dd2",
+      "native_logs_sha256": {
+        "lua_player01_test_account1.log": "9e99b7ca3d2a3aa2a320d076303736bd2b095eb5581be9d4d4f69a6c7a5ed293",
+        "lua_player02_test_account2.log": "09cdacefa7b1e39cbfa47ee850ebe90fc25bf0217f37a5e1dd95f90e7a982ca7"
+      },
+      "native_replay": {
+        "run": "e71a2ce902cf406b8d885e71c6762dd2",
+        "seats": 2,
+        "matching_events": 1099,
+        "cases_per_seat": 30,
+        "native_inputs_per_seat": 22,
+        "trials": [
+          {
+            "cast": 1,
+            "rank": 1,
+            "start_tick": 179,
+            "end_tick": 195,
+            "damage_per_quake": 72.0,
+            "quakes": [
+              {
+                "index": 1,
+                "tick": 183,
+                "age": 4,
+                "center_cm": [
+                  240.0,
+                  0.0
+                ],
+                "contacts": 4
+              },
+              {
+                "index": 2,
+                "tick": 188,
+                "age": 9,
+                "center_cm": [
+                  350.0,
+                  -70.0
+                ],
+                "contacts": 5
+              },
+              {
+                "index": 3,
+                "tick": 193,
+                "age": 14,
+                "center_cm": [
+                  350.0,
+                  70.0
+                ],
+                "contacts": 5
+              }
+            ],
+            "targets": {
+              "anchor": {
+                "id": 200,
+                "quakes": [
+                  1
+                ],
+                "hp_after": 7928.0
+              },
+              "a_b": {
+                "id": 201,
+                "quakes": [
+                  1,
+                  2
+                ],
+                "hp_after": 7856.0
+              },
+              "a_c": {
+                "id": 202,
+                "quakes": [
+                  1,
+                  3
+                ],
+                "hp_after": 7856.0
+              },
+              "all": {
+                "id": 203,
+                "quakes": [
+                  1,
+                  2,
+                  3
+                ],
+                "hp_after": 7784.0
+              },
+              "b_c": {
+                "id": 204,
+                "quakes": [
+                  2,
+                  3
+                ],
+                "hp_after": 7856.0
+              },
+              "b_only": {
+                "id": 205,
+                "quakes": [
+                  2
+                ],
+                "hp_after": 7928.0
+              },
+              "c_only": {
+                "id": 206,
+                "quakes": [
+                  3
+                ],
+                "hp_after": 7928.0
+              },
+              "b_edge": {
+                "id": 207,
+                "quakes": [
+                  2
+                ],
+                "hp_after": 7928.0
+              },
+              "b_out": {
+                "id": 208,
+                "quakes": [],
+                "hp_after": 8000.0
+              },
+              "outside": {
+                "id": 209,
+                "quakes": [],
+                "hp_after": 8000.0
+              },
+              "enter": {
+                "id": 210,
+                "quakes": [
+                  3
+                ],
+                "hp_after": 7928.0
+              },
+              "leave": {
+                "id": 211,
+                "quakes": [],
+                "hp_after": 8000.0
+              }
+            },
+            "native_walk": {
+              "enter": {
+                "quake": 3,
+                "initial_distance_cm": 142.636,
+                "impact_distance_cm": 60.415,
+                "walked_cm": 101.514
+              },
+              "leave": {
+                "quake": 2,
+                "initial_distance_cm": 89.14,
+                "impact_distance_cm": 242.539,
+                "walked_cm": 153.951
+              }
+            }
+          },
+          {
+            "cast": 2,
+            "rank": 2,
+            "start_tick": 214,
+            "end_tick": 230,
+            "damage_per_quake": 79.2,
+            "quakes": [
+              {
+                "index": 1,
+                "tick": 218,
+                "age": 4,
+                "center_cm": [
+                  -240.0,
+                  0.0
+                ],
+                "contacts": 4
+              },
+              {
+                "index": 2,
+                "tick": 223,
+                "age": 9,
+                "center_cm": [
+                  -350.0,
+                  70.0
+                ],
+                "contacts": 5
+              },
+              {
+                "index": 3,
+                "tick": 228,
+                "age": 14,
+                "center_cm": [
+                  -350.0,
+                  -70.0
+                ],
+                "contacts": 5
+              }
+            ],
+            "targets": {
+              "anchor": {
+                "id": 232,
+                "quakes": [
+                  1
+                ],
+                "hp_after": 7920.8
+              },
+              "a_b": {
+                "id": 233,
+                "quakes": [
+                  1,
+                  2
+                ],
+                "hp_after": 7841.6
+              },
+              "a_c": {
+                "id": 234,
+                "quakes": [
+                  1,
+                  3
+                ],
+                "hp_after": 7841.6
+              },
+              "all": {
+                "id": 235,
+                "quakes": [
+                  1,
+                  2,
+                  3
+                ],
+                "hp_after": 7762.4
+              },
+              "b_c": {
+                "id": 236,
+                "quakes": [
+                  2,
+                  3
+                ],
+                "hp_after": 7841.6
+              },
+              "b_only": {
+                "id": 237,
+                "quakes": [
+                  2
+                ],
+                "hp_after": 7920.8
+              },
+              "c_only": {
+                "id": 238,
+                "quakes": [
+                  3
+                ],
+                "hp_after": 7920.8
+              },
+              "b_edge": {
+                "id": 239,
+                "quakes": [
+                  2
+                ],
+                "hp_after": 7920.8
+              },
+              "b_out": {
+                "id": 240,
+                "quakes": [],
+                "hp_after": 8000.0
+              },
+              "outside": {
+                "id": 241,
+                "quakes": [],
+                "hp_after": 8000.0
+              },
+              "enter": {
+                "id": 242,
+                "quakes": [
+                  3
+                ],
+                "hp_after": 7920.8
+              },
+              "leave": {
+                "id": 243,
+                "quakes": [],
+                "hp_after": 8000.0
+              }
+            },
+            "native_walk": {
+              "enter": {
+                "quake": 3,
+                "initial_distance_cm": 142.636,
+                "impact_distance_cm": 37.202,
+                "walked_cm": 155.905
+              },
+              "leave": {
+                "quake": 2,
+                "initial_distance_cm": 89.14,
+                "impact_distance_cm": 242.539,
+                "walked_cm": 153.951
+              }
+            }
+          }
+        ],
+        "interrupted_age": 6
+      },
+      "current_test": "test_tremor_edges_offline",
+      "test_sha256": "053f16e55d0a4db640ffbe580532d97f8ee918975406c4c4724b6de9b86127e3",
+      "native_verifier_sha256": "d38197faef1776f6bfceb526d7386c2e9438ec94924e89d7c654988d76569e1c",
+      "current_result": [
+        "PASS three fixed pulse ages and sites, double/triple overlap, closed radius and 0.01 cm outside, single receipt per quake, duplicate tick and completion.",
+        "PASS empty and out-of-range gating, exact acquisition limit, deterministic equal-distance tie, terrain anchor persists after target loss and caster motion.",
+        "PASS coincident target uses native facing, pause freezes pulses and only the live target positions at each impact determine inclusion.",
+        "PASS independent concurrent snapshots, damage and size scaling of all site offsets, three allied 10 percent hits per cast and two objective hits per cast.",
+        "PASS concurrent seats retain separate sources, fixed centers and departure cleanup.",
+        "PASS native death, ghost, boss transition, settlement or restart during the first hit prevents later targets and later quakes.",
+        "PASS baseline 0.50/s auto cadence and complete-edition eligibility."
+      ]
+    }
+  }
+}

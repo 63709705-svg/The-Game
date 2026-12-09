@@ -1,0 +1,369 @@
+{
+  "运行编号": "4a059fa5eb76490b93dcf6c51e486f81",
+  "实机客户端": 2,
+  "共享经验单次增加量": 4,
+  "双端证据": [
+    {
+      "run": "4a059fa5eb76490b93dcf6c51e486f81",
+      "seat": 1,
+      "gain": 4,
+      "states": [
+        {
+          "stage": "ground",
+          "tick": "20",
+          "id": "r1.e10.l1",
+          "collector": "0",
+          "x": "163.262",
+          "y": "88.692",
+          "target_x": "-77.738",
+          "target_y": "88.692",
+          "total": "0"
+        },
+        {
+          "stage": "lock",
+          "tick": "22",
+          "id": "r1.e10.l1",
+          "collector": "1",
+          "x": "163.262",
+          "y": "88.692",
+          "target_x": "-46.738",
+          "target_y": "88.692",
+          "total": "0"
+        },
+        {
+          "stage": "flight1",
+          "tick": "24",
+          "id": "r1.e10.l1",
+          "collector": "1",
+          "x": "93.262",
+          "y": "93.581",
+          "target_x": "-46.738",
+          "target_y": "108.692",
+          "total": "0"
+        },
+        {
+          "stage": "flight2",
+          "tick": "26",
+          "id": "r1.e10.l1",
+          "collector": "1",
+          "x": "23.262",
+          "y": "108.915",
+          "target_x": "-46.738",
+          "target_y": "128.692",
+          "total": "0"
+        },
+        {
+          "stage": "arrival",
+          "tick": "28",
+          "id": "r1.e10.l1",
+          "collector": "1",
+          "x": "-46.738",
+          "y": "148.692",
+          "target_x": "-46.738",
+          "target_y": "148.692",
+          "total": "4"
+        }
+      ],
+      "ledger": [
+        {
+          "id": "r1.e10.l1",
+          "player": "1",
+          "gained": "4",
+          "total": "4"
+        },
+        {
+          "id": "r1.e12.l1",
+          "player": "2",
+          "gained": "6",
+          "total": "10"
+        },
+        {
+          "id": "r1.e11.l1",
+          "player": "1",
+          "gained": "4",
+          "total": "14"
+        },
+        {
+          "id": "r1.e13.l1",
+          "player": "1",
+          "gained": "4",
+          "total": "18"
+        },
+        {
+          "id": "r1.e15.l1",
+          "player": "2",
+          "gained": "4",
+          "total": "22"
+        }
+      ],
+      "cases": [
+        "two_real_owners",
+        "start",
+        "native_seats",
+        "outside_ground",
+        "locked_in_flight",
+        "moving_arrival_once",
+        "choice_holds_flight",
+        "both_choose",
+        "resume_one_credit",
+        "ghost_tracks_avatar",
+        "reassign_at_current_position",
+        "result_clears_flight",
+        "return_to_camp",
+        "new_round_empty"
+      ],
+      "pickup_radius_cm": 240,
+      "ground_cm": 241.0,
+      "lock_cm": 210.0,
+      "ghost_lock_cm": 210.0,
+      "native_screens": [
+        {
+          "stage": "ground",
+          "visible": "1",
+          "screen_x": "960.000",
+          "screen_y": "659.607",
+          "width": "1920.0",
+          "height": "1080.0"
+        },
+        {
+          "stage": "lock",
+          "visible": "1",
+          "screen_x": "960.000",
+          "screen_y": "645.843",
+          "width": "1920.0",
+          "height": "1080.0"
+        },
+        {
+          "stage": "flight1",
+          "visible": "1",
+          "screen_x": "952.768",
+          "screen_y": "615.153",
+          "width": "1920.0",
+          "height": "1080.0"
+        },
+        {
+          "stage": "flight2",
+          "visible": "1",
+          "screen_x": "950.121",
+          "screen_y": "583.872",
+          "width": "1920.0",
+          "height": "1080.0"
+        },
+        {
+          "stage": "arrival",
+          "visible": "0",
+          "screen_x": "0.000",
+          "screen_y": "0.000",
+          "width": "1920.0",
+          "height": "1080.0"
+        }
+      ],
+      "rendered_centers": {
+        "ground": {
+          "x": 640,
+          "y": 280,
+          "gem_pixels": 59
+        },
+        "flight1": {
+          "x": 635,
+          "y": 310,
+          "gem_pixels": 31
+        },
+        "flight2": {
+          "x": 633,
+          "y": 331,
+          "gem_pixels": 33
+        }
+      },
+      "log": "lua_player01_test_account1.log",
+      "log_sha256": "ca9e5ce9ff415bbfe227bababe5f8756a135441bc86f3e3486b7222dbc0f0a2b",
+      "screenshots": {
+        "shardpair_4a059fa5eb76490b93dcf6c51e486f81_p1_ground.png": "ee8c85584863041da6f373a59b6992043b3c7e72457079c347185a39517a58b2",
+        "shardpair_4a059fa5eb76490b93dcf6c51e486f81_p1_flight1.png": "5d8e1bbac5798d5a26af2b60bf2ce64a5071b68abf8d6fb95db94e917b4d9b3a",
+        "shardpair_4a059fa5eb76490b93dcf6c51e486f81_p1_flight2.png": "a9b3db64ca4551d593bff9ae598c320abc3959a583f1a3508dd295158f4ac45c",
+        "shardpair_4a059fa5eb76490b93dcf6c51e486f81_p1_arrival.png": "f34ca3ca83d01103b7c7c6980c108dc7c52ff6478fe37854f93fadfd2243a428"
+      }
+    },
+    {
+      "run": "4a059fa5eb76490b93dcf6c51e486f81",
+      "seat": 2,
+      "gain": 4,
+      "states": [
+        {
+          "stage": "ground",
+          "tick": "20",
+          "id": "r1.e10.l1",
+          "collector": "0",
+          "x": "163.262",
+          "y": "88.692",
+          "target_x": "-77.738",
+          "target_y": "88.692",
+          "total": "0"
+        },
+        {
+          "stage": "lock",
+          "tick": "22",
+          "id": "r1.e10.l1",
+          "collector": "1",
+          "x": "163.262",
+          "y": "88.692",
+          "target_x": "-46.738",
+          "target_y": "88.692",
+          "total": "0"
+        },
+        {
+          "stage": "flight1",
+          "tick": "24",
+          "id": "r1.e10.l1",
+          "collector": "1",
+          "x": "93.262",
+          "y": "93.581",
+          "target_x": "-46.738",
+          "target_y": "108.692",
+          "total": "0"
+        },
+        {
+          "stage": "flight2",
+          "tick": "26",
+          "id": "r1.e10.l1",
+          "collector": "1",
+          "x": "23.262",
+          "y": "108.915",
+          "target_x": "-46.738",
+          "target_y": "128.692",
+          "total": "0"
+        },
+        {
+          "stage": "arrival",
+          "tick": "28",
+          "id": "r1.e10.l1",
+          "collector": "1",
+          "x": "-46.738",
+          "y": "148.692",
+          "target_x": "-46.738",
+          "target_y": "148.692",
+          "total": "4"
+        }
+      ],
+      "ledger": [
+        {
+          "id": "r1.e10.l1",
+          "player": "1",
+          "gained": "4",
+          "total": "4"
+        },
+        {
+          "id": "r1.e12.l1",
+          "player": "2",
+          "gained": "6",
+          "total": "10"
+        },
+        {
+          "id": "r1.e11.l1",
+          "player": "1",
+          "gained": "4",
+          "total": "14"
+        },
+        {
+          "id": "r1.e13.l1",
+          "player": "1",
+          "gained": "4",
+          "total": "18"
+        },
+        {
+          "id": "r1.e15.l1",
+          "player": "2",
+          "gained": "4",
+          "total": "22"
+        }
+      ],
+      "cases": [
+        "two_real_owners",
+        "start",
+        "native_seats",
+        "outside_ground",
+        "locked_in_flight",
+        "moving_arrival_once",
+        "choice_holds_flight",
+        "both_choose",
+        "resume_one_credit",
+        "ghost_tracks_avatar",
+        "reassign_at_current_position",
+        "result_clears_flight",
+        "return_to_camp",
+        "new_round_empty"
+      ],
+      "pickup_radius_cm": 240,
+      "ground_cm": 241.0,
+      "lock_cm": 210.0,
+      "ghost_lock_cm": 210.0,
+      "native_screens": [
+        {
+          "stage": "ground",
+          "visible": "1",
+          "screen_x": "960.000",
+          "screen_y": "438.424",
+          "width": "1920.0",
+          "height": "1080.0"
+        },
+        {
+          "stage": "lock",
+          "visible": "1",
+          "screen_x": "960.000",
+          "screen_y": "453.198",
+          "width": "1920.0",
+          "height": "1080.0"
+        },
+        {
+          "stage": "flight1",
+          "visible": "1",
+          "screen_x": "962.740",
+          "screen_y": "516.375",
+          "width": "1920.0",
+          "height": "1080.0"
+        },
+        {
+          "stage": "flight2",
+          "visible": "1",
+          "screen_x": "971.479",
+          "screen_y": "482.564",
+          "width": "1920.0",
+          "height": "1080.0"
+        },
+        {
+          "stage": "arrival",
+          "visible": "0",
+          "screen_x": "0.000",
+          "screen_y": "0.000",
+          "width": "1920.0",
+          "height": "1080.0"
+        }
+      ],
+      "rendered_centers": {
+        "ground": {
+          "x": 640,
+          "y": 428,
+          "gem_pixels": 32
+        },
+        "flight1": {
+          "x": 642,
+          "y": 376,
+          "gem_pixels": 32
+        },
+        "flight2": {
+          "x": 648,
+          "y": 398,
+          "gem_pixels": 33
+        }
+      },
+      "log": "lua_player02_test_account2.log",
+      "log_sha256": "11692144524c4d4d4e64db7360baad96122bc8c6ac0e3c02ccefea05516aaee2",
+      "screenshots": {
+        "shardpair_4a059fa5eb76490b93dcf6c51e486f81_p2_ground.png": "6ea76c0d0b3bc82a8a096c12cc23e0da6e0903995fec56474fe60adb11dcef2c",
+        "shardpair_4a059fa5eb76490b93dcf6c51e486f81_p2_flight1.png": "d18f34e3d703e543b705796d7d032dbf34f3c8f65656e4e3dc1418ac7ee6c381",
+        "shardpair_4a059fa5eb76490b93dcf6c51e486f81_p2_flight2.png": "cd20565b3f6ab31766936f2d5ea9ad72e5d4eab651993691a573446104ff9cb7",
+        "shardpair_4a059fa5eb76490b93dcf6c51e486f81_p2_arrival.png": "7fffc6e26182716a08c525e6724db10b08382fc6d4a58f219d50273d6c9f1cc7"
+      }
+    }
+  ]
+}

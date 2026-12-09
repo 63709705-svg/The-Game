@@ -1,0 +1,98 @@
+{
+  "3": [
+    {
+      "kind": "rescue_wait",
+      "token": "r1.p4.t322",
+      "t": 14.184,
+      "old_onset_match": false,
+      "by_source": {
+        "rescue_wait": [],
+        "rescue_done": [],
+        "barrage": [],
+        "tracking": []
+      },
+      "off_event": []
+    },
+    {
+      "kind": "rescue_done",
+      "token": "r1.p4.t381",
+      "t": 17.0142,
+      "old_onset_match": false,
+      "by_source": {
+        "rescue_wait": [],
+        "rescue_done": [],
+        "barrage": [],
+        "tracking": []
+      },
+      "off_event": []
+    },
+    {
+      "kind": "barrage",
+      "token": "r1.boss.1",
+      "t": 19.4359,
+      "old_onset_match": false,
+      "by_source": {
+        "rescue_wait": [],
+        "rescue_done": [],
+        "barrage": [],
+        "tracking": []
+      },
+      "off_event": []
+    },
+    {
+      "kind": "barrage",
+      "token": "r1.boss.2",
+      "t": 22.6326,
+      "old_onset_match": false,
+      "by_source": {
+        "rescue_wait": [],
+        "rescue_done": [],
+        "barrage": [],
+        "tracking": []
+      },
+      "off_event": []
+    },
+    {
+      "kind": "barrage",
+      "token": "r1.boss.3",
+      "t": 26.0114,
+      "old_onset_match": true,
+      "by_source": {
+        "rescue_wait": [],
+        "rescue_done": [],
+        "barrage": [
+          {
+            "chain": {
+              "start": 26.211,
+              "end": 26.491,
+              "source": 0.02,
+              "last_source": 0.12,
+              "windows": 2,
+              "r_min": 0.5348,
+              "r_max": 0.6343,
+              "gain_median": 0.0647,
+              "rms_max": 0.01302508
+            },
+            "lag": 0.1796
+          },
+          {
+            "chain": {
+              "start": 26.811,
+              "end": 27.491,
+              "source": 0.54467,
+              "last_source": 1.04467,
+              "windows": 6,
+              "r_min": 0.641,
+              "r_max": 0.8176,
+              "gain_median": 0.13,
+              "rms_max": 0.00402821
+            },
+            "lag": 0.2549
+          }
+        ],
+        "tracking": []
+      },
+      "off_event": []
+    }
+  ]
+}

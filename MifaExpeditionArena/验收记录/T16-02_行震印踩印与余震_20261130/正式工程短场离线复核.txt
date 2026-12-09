@@ -1,0 +1,11 @@
+test_stepmark_room_offline
+PASS simulated two-seat Step Mark progression and contact: 25 cases, four marks, three blasts, five enemy HP receipts. Seal reward entry is simulated here.
+test_lampfield_offline
+PASS 20 Hz scheduler: no target, 18 pulses over 200 active ticks; 12, 23, 34 ... 100 ... 200; 14 paused callbacks produce no pulses.
+PASS two owners at the same tick: separate area and hit IDs, 51 each on a shared target (1000 to 898).
+PASS first target ends the round during a pulse: later target receives no damage and area/effects are cleared.
+PASS simulated SP_018 two-seat room: 21 cases, four pulses, four scored enemy hits.
+test_piercing_room_offline
+PASS full two-seat scenario control flow on simulated SDK: six level choices per seat, separate HUDs, 13 cases, 2 missiles, 6 ordered damage receipts. Native rendering, buttons, timing and network require Y3.
+{"run": "0a1c0fa961ca452bbb63c955e489b721", "seats": 2, "cases_per_client": 21, "matching_events_per_client": 185, "native_card_inputs_per_client": 9, "zones_per_client": 4, "enemy_damage_receipts_per_client": 4, "rank_damage": [51, 56.1], "battle_paused_callbacks": 14}
+{"run": "effceaaf4c7d4cc39e3022cbf91fd3b3", "seats": 2, "cases_per_client": 13, "equal_events_per_client": 123, "missiles_per_client": 2, "unique_target_hits_per_client": 6, "level_one_damage": 140, "level_two_damage": 154}

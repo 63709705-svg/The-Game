@@ -1,0 +1,1512 @@
+{
+  "room": "190f2f17754d430abe3b6119e9c08f36",
+  "scope": "DXGI interval around raw marker or Windows VM event on the same primary swap chain",
+  "vm_capture": {
+    "run": "190f2f17754d430abe3b6119e9c08f36",
+    "pids": {
+      "155532": "1",
+      "160632": "2",
+      "171340": "3",
+      "158408": "4"
+    },
+    "frequency_hz": 10000000,
+    "start_qpc": 41865.989823,
+    "stop_qpc": 41924.3855324,
+    "rows": {
+      "1": 1399,
+      "3": 1825,
+      "2": 1361,
+      "4": 1224
+    },
+    "after_exit_omitted": {},
+    "events_lost": 0,
+    "realtime_buffers_lost": 0,
+    "consumer_events_lost": 0,
+    "read_status": [
+      0
+    ],
+    "errors": [],
+    "guard_exit": 0
+  },
+  "dxgi": {
+    "run": "190f2f17754d430abe3b6119e9c08f36",
+    "pids": [
+      155532,
+      160632,
+      171340,
+      158408
+    ],
+    "event_ids": [
+      42,
+      43,
+      55,
+      56
+    ],
+    "providers": {
+      "ca11c036-0102-4a2d-a6ad-f03cfed5d3c9": [
+        2,
+        [
+          42,
+          43,
+          55,
+          56
+        ]
+      ]
+    },
+    "rundown_status": null,
+    "started_qpc_s": 41865.9521404,
+    "stopped_qpc_s": 41923.1709692,
+    "buffers_written": 48,
+    "events_lost": 0,
+    "log_buffers_lost": 0
+  },
+  "seats": {
+    "1": {
+      "pid": 155532,
+      "chain": "0x29eb853fb50",
+      "primary_presenter_tid": 159524,
+      "total_frames": 3397,
+      "primary_presenter_frames": 3397,
+      "events": [
+        {
+          "stage": "camp_on",
+          "player": "1",
+          "qpc": 41868.5142584,
+          "round": 1,
+          "tick": 0,
+          "active_ghosts_before": [],
+          "active_ghost_outlines_before": [],
+          "ghost_or_control_frame": {
+            "sequence": 153,
+            "start": 41868.4984879,
+            "end": 41868.5151474,
+            "ms": 16.6595
+          },
+          "windows": [
+            {
+              "from_s": -0.5,
+              "to_s": 0,
+              "all_pid_pure_commit_B": 0,
+              "presenter_pure_commit_B": 0,
+              "frames": 29,
+              "complete_max_ms": 16.7209,
+              "large_presenter_events": [],
+              "adjacent_large_commit_pairs": []
+            },
+            {
+              "from_s": 0,
+              "to_s": 0.5,
+              "all_pid_pure_commit_B": 7065600,
+              "presenter_pure_commit_B": 6356992,
+              "frames": 29,
+              "complete_max_ms": 16.7297,
+              "large_presenter_events": [
+                {
+                  "qpc": 41868.5492643,
+                  "tid": 159524,
+                  "op": 98,
+                  "flags": 4096,
+                  "size_B": 2752512,
+                  "delay_ms": 35.005900004762225,
+                  "frame_offset": 3,
+                  "frame_sequence": 156,
+                  "frame_ms": 16.6375,
+                  "matches_both_present_tids": true
+                },
+                {
+                  "qpc": 41868.5498918,
+                  "tid": 159524,
+                  "op": 98,
+                  "flags": 4096,
+                  "size_B": 3604480,
+                  "delay_ms": 35.63340000255266,
+                  "frame_offset": 3,
+                  "frame_sequence": 156,
+                  "frame_ms": 16.6375,
+                  "matches_both_present_tids": true
+                }
+              ],
+              "adjacent_large_commit_pairs": [
+                {
+                  "tid": 159524,
+                  "first_B": 2752512,
+                  "second_B": 3604480,
+                  "gap_ms": 0.6274999977904372,
+                  "frame_sequence": 156
+                }
+              ]
+            },
+            {
+              "from_s": 0.5,
+              "to_s": 1,
+              "all_pid_pure_commit_B": 131072,
+              "presenter_pure_commit_B": 0,
+              "frames": 29,
+              "complete_max_ms": 16.8356,
+              "large_presenter_events": [],
+              "adjacent_large_commit_pairs": []
+            }
+          ],
+          "other_probe_markers_within_half_second": []
+        },
+        {
+          "stage": "camp_off",
+          "player": "1",
+          "qpc": 41870.2308202,
+          "round": 1,
+          "tick": 0,
+          "active_ghosts_before": [],
+          "active_ghost_outlines_before": [],
+          "ghost_or_control_frame": {
+            "sequence": 256,
+            "start": 41870.2150719,
+            "end": 41870.2317817,
+            "ms": 16.7098
+          },
+          "windows": [
+            {
+              "from_s": -0.5,
+              "to_s": 0,
+              "all_pid_pure_commit_B": 0,
+              "presenter_pure_commit_B": 0,
+              "frames": 29,
+              "complete_max_ms": 16.763,
+              "large_presenter_events": [],
+              "adjacent_large_commit_pairs": []
+            },
+            {
+              "from_s": 0,
+              "to_s": 0.5,
+              "all_pid_pure_commit_B": 0,
+              "presenter_pure_commit_B": 0,
+              "frames": 29,
+              "complete_max_ms": 16.8458,
+              "large_presenter_events": [],
+              "adjacent_large_commit_pairs": []
+            },
+            {
+              "from_s": 0.5,
+              "to_s": 1,
+              "all_pid_pure_commit_B": 0,
+              "presenter_pure_commit_B": 0,
+              "frames": 29,
+              "complete_max_ms": 16.8106,
+              "large_presenter_events": [],
+              "adjacent_large_commit_pairs": []
+            }
+          ],
+          "other_probe_markers_within_half_second": []
+        },
+        {
+          "stage": "camp_on",
+          "player": "1",
+          "qpc": 41871.9973466,
+          "round": 1,
+          "tick": 0,
+          "active_ghosts_before": [],
+          "active_ghost_outlines_before": [],
+          "ghost_or_control_frame": {
+            "sequence": 362,
+            "start": 41871.9818024,
+            "end": 41871.9984671,
+            "ms": 16.6647
+          },
+          "windows": [
+            {
+              "from_s": -0.5,
+              "to_s": 0,
+              "all_pid_pure_commit_B": 0,
+              "presenter_pure_commit_B": 0,
+              "frames": 29,
+              "complete_max_ms": 16.7909,
+              "large_presenter_events": [],
+              "adjacent_large_commit_pairs": []
+            },
+            {
+              "from_s": 0,
+              "to_s": 0.5,
+              "all_pid_pure_commit_B": 20480,
+              "presenter_pure_commit_B": 0,
+              "frames": 29,
+              "complete_max_ms": 16.7742,
+              "large_presenter_events": [],
+              "adjacent_large_commit_pairs": []
+            },
+            {
+              "from_s": 0.5,
+              "to_s": 1,
+              "all_pid_pure_commit_B": 663552,
+              "presenter_pure_commit_B": 0,
+              "frames": 29,
+              "complete_max_ms": 16.8296,
+              "large_presenter_events": [],
+              "adjacent_large_commit_pairs": []
+            }
+          ],
+          "other_probe_markers_within_half_second": []
+        },
+        {
+          "stage": "camp_off",
+          "player": "1",
+          "qpc": 41873.7475808,
+          "round": 1,
+          "tick": 0,
+          "active_ghosts_before": [],
+          "active_ghost_outlines_before": [],
+          "ghost_or_control_frame": {
+            "sequence": 467,
+            "start": 41873.7317007,
+            "end": 41873.7485561,
+            "ms": 16.8554
+          },
+          "windows": [
+            {
+              "from_s": -0.5,
+              "to_s": 0,
+              "all_pid_pure_commit_B": 0,
+              "presenter_pure_commit_B": 0,
+              "frames": 29,
+              "complete_max_ms": 16.751,
+              "large_presenter_events": [],
+              "adjacent_large_commit_pairs": []
+            },
+            {
+              "from_s": 0,
+              "to_s": 0.5,
+              "all_pid_pure_commit_B": 0,
+              "presenter_pure_commit_B": 0,
+              "frames": 29,
+              "complete_max_ms": 16.8441,
+              "large_presenter_events": [],
+              "adjacent_large_commit_pairs": []
+            },
+            {
+              "from_s": 0.5,
+              "to_s": 1,
+              "all_pid_pure_commit_B": 0,
+              "presenter_pure_commit_B": 0,
+              "frames": 29,
+              "complete_max_ms": 16.9224,
+              "large_presenter_events": [],
+              "adjacent_large_commit_pairs": []
+            }
+          ],
+          "other_probe_markers_within_half_second": []
+        },
+        {
+          "stage": "ghost_without_outline",
+          "player": "4",
+          "qpc": 41887.0262177,
+          "round": 1,
+          "tick": 7427,
+          "active_ghosts_before": [],
+          "active_ghost_outlines_before": [],
+          "matched_stage": "ghost_outline_on",
+          "matched_qpc": 41888.2302884,
+          "ghost_or_control_frame": {
+            "sequence": 1246,
+            "start": 41887.0151486,
+            "end": 41887.0331354,
+            "ms": 17.9868
+          },
+          "windows": [
+            {
+              "from_s": -0.5,
+              "to_s": 0,
+              "all_pid_pure_commit_B": 1339392,
+              "presenter_pure_commit_B": 131072,
+              "frames": 29,
+              "complete_max_ms": 17.6603,
+              "large_presenter_events": [],
+              "adjacent_large_commit_pairs": []
+            },
+            {
+              "from_s": 0,
+              "to_s": 0.5,
+              "all_pid_pure_commit_B": 4653056,
+              "presenter_pure_commit_B": 524288,
+              "frames": 29,
+              "complete_max_ms": 19.738,
+              "large_presenter_events": [],
+              "adjacent_large_commit_pairs": []
+            },
+            {
+              "from_s": 0.5,
+              "to_s": 1,
+              "all_pid_pure_commit_B": 1085440,
+              "presenter_pure_commit_B": 20480,
+              "frames": 29,
+              "complete_max_ms": 20.1717,
+              "large_presenter_events": [],
+              "adjacent_large_commit_pairs": []
+            }
+          ],
+          "other_probe_markers_within_half_second": []
+        },
+        {
+          "stage": "ghost_outline_on",
+          "player": "4",
+          "qpc": 41888.2302884,
+          "round": 1,
+          "tick": 7451,
+          "active_ghosts_before": [
+            "4"
+          ],
+          "active_ghost_outlines_before": [],
+          "ghost_start_qpc": 41887.0262177,
+          "actual_delay_s": 1.2040707000051043,
+          "ghost_tick": 7427,
+          "ghost_or_control_frame": {
+            "sequence": 1318,
+            "start": 41888.2148214,
+            "end": 41888.2314872,
+            "ms": 16.6658
+          },
+          "windows": [
+            {
+              "from_s": -0.5,
+              "to_s": 0,
+              "all_pid_pure_commit_B": 1089536,
+              "presenter_pure_commit_B": 20480,
+              "frames": 29,
+              "complete_max_ms": 17.4107,
+              "large_presenter_events": [],
+              "adjacent_large_commit_pairs": []
+            },
+            {
+              "from_s": 0,
+              "to_s": 0.5,
+              "all_pid_pure_commit_B": 30150656,
+              "presenter_pure_commit_B": 8552448,
+              "frames": 28,
+              "complete_max_ms": 33.2622,
+              "large_presenter_events": [
+                {
+                  "qpc": 41888.2561316,
+                  "tid": 159524,
+                  "op": 98,
+                  "flags": 4096,
+                  "size_B": 4456448,
+                  "delay_ms": 25.843199997325428,
+                  "frame_offset": 2,
+                  "frame_sequence": 1320,
+                  "frame_ms": 16.6836,
+                  "matches_both_present_tids": true
+                },
+                {
+                  "qpc": 41888.2563037,
+                  "tid": 159524,
+                  "op": 98,
+                  "flags": 4096,
+                  "size_B": 2883584,
+                  "delay_ms": 26.015299998107366,
+                  "frame_offset": 2,
+                  "frame_sequence": 1320,
+                  "frame_ms": 16.6836,
+                  "matches_both_present_tids": true
+                }
+              ],
+              "adjacent_large_commit_pairs": [
+                {
+                  "tid": 159524,
+                  "first_B": 4456448,
+                  "second_B": 2883584,
+                  "gap_ms": 0.17210000078193843,
+                  "frame_sequence": 1320
+                }
+              ]
+            },
+            {
+              "from_s": 0.5,
+              "to_s": 1,
+              "all_pid_pure_commit_B": 2191360,
+              "presenter_pure_commit_B": 0,
+              "frames": 28,
+              "complete_max_ms": 33.2499,
+              "large_presenter_events": [],
+              "adjacent_large_commit_pairs": []
+            }
+          ],
+          "other_probe_markers_within_half_second": []
+        }
+      ]
+    },
+    "2": {
+      "pid": 160632,
+      "chain": "0x1aefa2105f0",
+      "primary_presenter_tid": 172544,
+      "total_frames": 3398,
+      "primary_presenter_frames": 3398,
+      "events": [
+        {
+          "stage": "camp_on",
+          "player": "1",
+          "qpc": 41868.5131996,
+          "round": 1,
+          "tick": 0,
+          "active_ghosts_before": [],
+          "active_ghost_outlines_before": [],
+          "ghost_or_control_frame": {
+            "sequence": 153,
+            "start": 41868.4984817,
+            "end": 41868.5151383,
+            "ms": 16.6566
+          },
+          "windows": [
+            {
+              "from_s": -0.5,
+              "to_s": 0,
+              "all_pid_pure_commit_B": 262144,
+              "presenter_pure_commit_B": 262144,
+              "frames": 29,
+              "complete_max_ms": 16.7222,
+              "large_presenter_events": [],
+              "adjacent_large_commit_pairs": []
+            },
+            {
+              "from_s": 0,
+              "to_s": 0.5,
+              "all_pid_pure_commit_B": 6746112,
+              "presenter_pure_commit_B": 6746112,
+              "frames": 29,
+              "complete_max_ms": 16.7288,
+              "large_presenter_events": [
+                {
+                  "qpc": 41868.5334414,
+                  "tid": 172544,
+                  "op": 98,
+                  "flags": 4096,
+                  "size_B": 3604480,
+                  "delay_ms": 20.241800004441757,
+                  "frame_offset": 2,
+                  "frame_sequence": 155,
+                  "frame_ms": 16.7241,
+                  "matches_both_present_tids": true
+                },
+                {
+                  "qpc": 41868.5335979,
+                  "tid": 172544,
+                  "op": 98,
+                  "flags": 4096,
+                  "size_B": 3141632,
+                  "delay_ms": 20.39830000285292,
+                  "frame_offset": 2,
+                  "frame_sequence": 155,
+                  "frame_ms": 16.7241,
+                  "matches_both_present_tids": true
+                }
+              ],
+              "adjacent_large_commit_pairs": [
+                {
+                  "tid": 172544,
+                  "first_B": 3604480,
+                  "second_B": 3141632,
+                  "gap_ms": 0.1564999984111637,
+                  "frame_sequence": 155
+                }
+              ]
+            },
+            {
+              "from_s": 0.5,
+              "to_s": 1,
+              "all_pid_pure_commit_B": 0,
+              "presenter_pure_commit_B": 0,
+              "frames": 29,
+              "complete_max_ms": 16.8113,
+              "large_presenter_events": [],
+              "adjacent_large_commit_pairs": []
+            }
+          ],
+          "other_probe_markers_within_half_second": []
+        },
+        {
+          "stage": "camp_off",
+          "player": "1",
+          "qpc": 41870.2295892,
+          "round": 1,
+          "tick": 0,
+          "active_ghosts_before": [],
+          "active_ghost_outlines_before": [],
+          "ghost_or_control_frame": {
+            "sequence": 256,
+            "start": 41870.2150666,
+            "end": 41870.231767,
+            "ms": 16.7004
+          },
+          "windows": [
+            {
+              "from_s": -0.5,
+              "to_s": 0,
+              "all_pid_pure_commit_B": 0,
+              "presenter_pure_commit_B": 0,
+              "frames": 29,
+              "complete_max_ms": 16.7367,
+              "large_presenter_events": [],
+              "adjacent_large_commit_pairs": []
+            },
+            {
+              "from_s": 0,
+              "to_s": 0.5,
+              "all_pid_pure_commit_B": 0,
+              "presenter_pure_commit_B": 0,
+              "frames": 29,
+              "complete_max_ms": 16.8344,
+              "large_presenter_events": [],
+              "adjacent_large_commit_pairs": []
+            },
+            {
+              "from_s": 0.5,
+              "to_s": 1,
+              "all_pid_pure_commit_B": 0,
+              "presenter_pure_commit_B": 0,
+              "frames": 29,
+              "complete_max_ms": 16.7919,
+              "large_presenter_events": [],
+              "adjacent_large_commit_pairs": []
+            }
+          ],
+          "other_probe_markers_within_half_second": []
+        },
+        {
+          "stage": "camp_on",
+          "player": "1",
+          "qpc": 41872.0126401,
+          "round": 1,
+          "tick": 0,
+          "active_ghosts_before": [],
+          "active_ghost_outlines_before": [],
+          "ghost_or_control_frame": {
+            "sequence": 363,
+            "start": 41871.9984579,
+            "end": 41872.015086,
+            "ms": 16.6281
+          },
+          "windows": [
+            {
+              "from_s": -0.5,
+              "to_s": 0,
+              "all_pid_pure_commit_B": 0,
+              "presenter_pure_commit_B": 0,
+              "frames": 29,
+              "complete_max_ms": 16.7926,
+              "large_presenter_events": [],
+              "adjacent_large_commit_pairs": []
+            },
+            {
+              "from_s": 0,
+              "to_s": 0.5,
+              "all_pid_pure_commit_B": 0,
+              "presenter_pure_commit_B": 0,
+              "frames": 29,
+              "complete_max_ms": 16.7694,
+              "large_presenter_events": [],
+              "adjacent_large_commit_pairs": []
+            },
+            {
+              "from_s": 0.5,
+              "to_s": 1,
+              "all_pid_pure_commit_B": 0,
+              "presenter_pure_commit_B": 0,
+              "frames": 29,
+              "complete_max_ms": 16.7128,
+              "large_presenter_events": [],
+              "adjacent_large_commit_pairs": []
+            }
+          ],
+          "other_probe_markers_within_half_second": []
+        },
+        {
+          "stage": "camp_off",
+          "player": "1",
+          "qpc": 41873.7466375,
+          "round": 1,
+          "tick": 0,
+          "active_ghosts_before": [],
+          "active_ghost_outlines_before": [],
+          "ghost_or_control_frame": {
+            "sequence": 467,
+            "start": 41873.731691,
+            "end": 41873.7484874,
+            "ms": 16.7964
+          },
+          "windows": [
+            {
+              "from_s": -0.5,
+              "to_s": 0,
+              "all_pid_pure_commit_B": 0,
+              "presenter_pure_commit_B": 0,
+              "frames": 29,
+              "complete_max_ms": 16.7528,
+              "large_presenter_events": [],
+              "adjacent_large_commit_pairs": []
+            },
+            {
+              "from_s": 0,
+              "to_s": 0.5,
+              "all_pid_pure_commit_B": 0,
+              "presenter_pure_commit_B": 0,
+              "frames": 29,
+              "complete_max_ms": 16.716,
+              "large_presenter_events": [],
+              "adjacent_large_commit_pairs": []
+            },
+            {
+              "from_s": 0.5,
+              "to_s": 1,
+              "all_pid_pure_commit_B": 0,
+              "presenter_pure_commit_B": 0,
+              "frames": 29,
+              "complete_max_ms": 16.7354,
+              "large_presenter_events": [],
+              "adjacent_large_commit_pairs": []
+            }
+          ],
+          "other_probe_markers_within_half_second": []
+        },
+        {
+          "stage": "ghost_without_outline",
+          "player": "4",
+          "qpc": 41887.0255185,
+          "round": 1,
+          "tick": 7427,
+          "active_ghosts_before": [],
+          "active_ghost_outlines_before": [],
+          "matched_stage": "ghost_outline_on",
+          "matched_qpc": 41888.2449738,
+          "ghost_or_control_frame": {
+            "sequence": 1247,
+            "start": 41887.0151097,
+            "end": 41887.0323983,
+            "ms": 17.2886
+          },
+          "windows": [
+            {
+              "from_s": -0.5,
+              "to_s": 0,
+              "all_pid_pure_commit_B": 1069056,
+              "presenter_pure_commit_B": 274432,
+              "frames": 29,
+              "complete_max_ms": 16.9999,
+              "large_presenter_events": [],
+              "adjacent_large_commit_pairs": []
+            },
+            {
+              "from_s": 0,
+              "to_s": 0.5,
+              "all_pid_pure_commit_B": 4493312,
+              "presenter_pure_commit_B": 499712,
+              "frames": 27,
+              "complete_max_ms": 51.0025,
+              "large_presenter_events": [],
+              "adjacent_large_commit_pairs": []
+            },
+            {
+              "from_s": 0.5,
+              "to_s": 1,
+              "all_pid_pure_commit_B": 1126400,
+              "presenter_pure_commit_B": 0,
+              "frames": 29,
+              "complete_max_ms": 16.8504,
+              "large_presenter_events": [],
+              "adjacent_large_commit_pairs": []
+            }
+          ],
+          "other_probe_markers_within_half_second": []
+        },
+        {
+          "stage": "ghost_outline_on",
+          "player": "4",
+          "qpc": 41888.2449738,
+          "round": 1,
+          "tick": 7451,
+          "active_ghosts_before": [
+            "4"
+          ],
+          "active_ghost_outlines_before": [],
+          "ghost_start_qpc": 41887.0255185,
+          "actual_delay_s": 1.2194553000008455,
+          "ghost_tick": 7427,
+          "ghost_or_control_frame": {
+            "sequence": 1318,
+            "start": 41888.2314797,
+            "end": 41888.248122,
+            "ms": 16.6423
+          },
+          "windows": [
+            {
+              "from_s": -0.5,
+              "to_s": 0,
+              "all_pid_pure_commit_B": 929792,
+              "presenter_pure_commit_B": 0,
+              "frames": 29,
+              "complete_max_ms": 17.4164,
+              "large_presenter_events": [],
+              "adjacent_large_commit_pairs": []
+            },
+            {
+              "from_s": 0,
+              "to_s": 0.5,
+              "all_pid_pure_commit_B": 27955200,
+              "presenter_pure_commit_B": 6963200,
+              "frames": 29,
+              "complete_max_ms": 21.4229,
+              "large_presenter_events": [
+                {
+                  "qpc": 41888.2822584,
+                  "tid": 172544,
+                  "op": 98,
+                  "flags": 4096,
+                  "size_B": 3801088,
+                  "delay_ms": 37.28460000274936,
+                  "frame_offset": 3,
+                  "frame_sequence": 1321,
+                  "frame_ms": 16.6899,
+                  "matches_both_present_tids": true
+                },
+                {
+                  "qpc": 41888.2840177,
+                  "tid": 172544,
+                  "op": 98,
+                  "flags": 4096,
+                  "size_B": 2490368,
+                  "delay_ms": 39.043900003889576,
+                  "frame_offset": 3,
+                  "frame_sequence": 1321,
+                  "frame_ms": 16.6899,
+                  "matches_both_present_tids": true
+                }
+              ],
+              "adjacent_large_commit_pairs": [
+                {
+                  "tid": 172544,
+                  "first_B": 3801088,
+                  "second_B": 2490368,
+                  "gap_ms": 1.7593000011402182,
+                  "frame_sequence": 1321
+                }
+              ]
+            },
+            {
+              "from_s": 0.5,
+              "to_s": 1,
+              "all_pid_pure_commit_B": 4943872,
+              "presenter_pure_commit_B": 1441792,
+              "frames": 29,
+              "complete_max_ms": 27.4717,
+              "large_presenter_events": [],
+              "adjacent_large_commit_pairs": []
+            }
+          ],
+          "other_probe_markers_within_half_second": []
+        }
+      ]
+    },
+    "3": {
+      "pid": 171340,
+      "chain": "0x1994c788de0",
+      "primary_presenter_tid": 160040,
+      "total_frames": 3401,
+      "primary_presenter_frames": 3401,
+      "events": [
+        {
+          "stage": "camp_on",
+          "player": "1",
+          "qpc": 41868.513118,
+          "round": 1,
+          "tick": 0,
+          "active_ghosts_before": [],
+          "active_ghost_outlines_before": [],
+          "ghost_or_control_frame": {
+            "sequence": 153,
+            "start": 41868.498477,
+            "end": 41868.5151347,
+            "ms": 16.6577
+          },
+          "windows": [
+            {
+              "from_s": -0.5,
+              "to_s": 0,
+              "all_pid_pure_commit_B": 0,
+              "presenter_pure_commit_B": 0,
+              "frames": 29,
+              "complete_max_ms": 16.7494,
+              "large_presenter_events": [],
+              "adjacent_large_commit_pairs": []
+            },
+            {
+              "from_s": 0,
+              "to_s": 0.5,
+              "all_pid_pure_commit_B": 6959104,
+              "presenter_pure_commit_B": 6684672,
+              "frames": 29,
+              "complete_max_ms": 16.7276,
+              "large_presenter_events": [
+                {
+                  "qpc": 41868.5378498,
+                  "tid": 160040,
+                  "op": 98,
+                  "flags": 4096,
+                  "size_B": 2490368,
+                  "delay_ms": 24.7317999965162,
+                  "frame_offset": 2,
+                  "frame_sequence": 155,
+                  "frame_ms": 16.7058,
+                  "matches_both_present_tids": true
+                },
+                {
+                  "qpc": 41868.5379537,
+                  "tid": 160040,
+                  "op": 98,
+                  "flags": 4096,
+                  "size_B": 4194304,
+                  "delay_ms": 24.835699994582683,
+                  "frame_offset": 2,
+                  "frame_sequence": 155,
+                  "frame_ms": 16.7058,
+                  "matches_both_present_tids": true
+                }
+              ],
+              "adjacent_large_commit_pairs": [
+                {
+                  "tid": 160040,
+                  "first_B": 2490368,
+                  "second_B": 4194304,
+                  "gap_ms": 0.1038999980664812,
+                  "frame_sequence": 155
+                }
+              ]
+            },
+            {
+              "from_s": 0.5,
+              "to_s": 1,
+              "all_pid_pure_commit_B": 0,
+              "presenter_pure_commit_B": 0,
+              "frames": 29,
+              "complete_max_ms": 16.7979,
+              "large_presenter_events": [],
+              "adjacent_large_commit_pairs": []
+            }
+          ],
+          "other_probe_markers_within_half_second": []
+        },
+        {
+          "stage": "camp_off",
+          "player": "1",
+          "qpc": 41870.2300515,
+          "round": 1,
+          "tick": 0,
+          "active_ghosts_before": [],
+          "active_ghost_outlines_before": [],
+          "ghost_or_control_frame": {
+            "sequence": 256,
+            "start": 41870.2150578,
+            "end": 41870.2317602,
+            "ms": 16.7024
+          },
+          "windows": [
+            {
+              "from_s": -0.5,
+              "to_s": 0,
+              "all_pid_pure_commit_B": 11034624,
+              "presenter_pure_commit_B": 0,
+              "frames": 29,
+              "complete_max_ms": 16.7386,
+              "large_presenter_events": [],
+              "adjacent_large_commit_pairs": []
+            },
+            {
+              "from_s": 0,
+              "to_s": 0.5,
+              "all_pid_pure_commit_B": 0,
+              "presenter_pure_commit_B": 0,
+              "frames": 29,
+              "complete_max_ms": 16.9205,
+              "large_presenter_events": [],
+              "adjacent_large_commit_pairs": []
+            },
+            {
+              "from_s": 0.5,
+              "to_s": 1,
+              "all_pid_pure_commit_B": 5218304,
+              "presenter_pure_commit_B": 0,
+              "frames": 29,
+              "complete_max_ms": 16.792,
+              "large_presenter_events": [],
+              "adjacent_large_commit_pairs": []
+            }
+          ],
+          "other_probe_markers_within_half_second": []
+        },
+        {
+          "stage": "camp_on",
+          "player": "1",
+          "qpc": 41871.996874,
+          "round": 1,
+          "tick": 0,
+          "active_ghosts_before": [],
+          "active_ghost_outlines_before": [],
+          "ghost_or_control_frame": {
+            "sequence": 362,
+            "start": 41871.981744,
+            "end": 41871.998448,
+            "ms": 16.704
+          },
+          "windows": [
+            {
+              "from_s": -0.5,
+              "to_s": 0,
+              "all_pid_pure_commit_B": 0,
+              "presenter_pure_commit_B": 0,
+              "frames": 29,
+              "complete_max_ms": 16.7903,
+              "large_presenter_events": [],
+              "adjacent_large_commit_pairs": []
+            },
+            {
+              "from_s": 0,
+              "to_s": 0.5,
+              "all_pid_pure_commit_B": 2121728,
+              "presenter_pure_commit_B": 0,
+              "frames": 29,
+              "complete_max_ms": 16.7798,
+              "large_presenter_events": [],
+              "adjacent_large_commit_pairs": []
+            },
+            {
+              "from_s": 0.5,
+              "to_s": 1,
+              "all_pid_pure_commit_B": 0,
+              "presenter_pure_commit_B": 0,
+              "frames": 29,
+              "complete_max_ms": 16.7118,
+              "large_presenter_events": [],
+              "adjacent_large_commit_pairs": []
+            }
+          ],
+          "other_probe_markers_within_half_second": []
+        },
+        {
+          "stage": "camp_off",
+          "player": "1",
+          "qpc": 41873.7470944,
+          "round": 1,
+          "tick": 0,
+          "active_ghosts_before": [],
+          "active_ghost_outlines_before": [],
+          "ghost_or_control_frame": {
+            "sequence": 467,
+            "start": 41873.7316795,
+            "end": 41873.7484729,
+            "ms": 16.7934
+          },
+          "windows": [
+            {
+              "from_s": -0.5,
+              "to_s": 0,
+              "all_pid_pure_commit_B": 0,
+              "presenter_pure_commit_B": 0,
+              "frames": 29,
+              "complete_max_ms": 16.9297,
+              "large_presenter_events": [],
+              "adjacent_large_commit_pairs": []
+            },
+            {
+              "from_s": 0,
+              "to_s": 0.5,
+              "all_pid_pure_commit_B": 5455872,
+              "presenter_pure_commit_B": 0,
+              "frames": 29,
+              "complete_max_ms": 16.7127,
+              "large_presenter_events": [],
+              "adjacent_large_commit_pairs": []
+            },
+            {
+              "from_s": 0.5,
+              "to_s": 1,
+              "all_pid_pure_commit_B": 0,
+              "presenter_pure_commit_B": 0,
+              "frames": 29,
+              "complete_max_ms": 16.7347,
+              "large_presenter_events": [],
+              "adjacent_large_commit_pairs": []
+            }
+          ],
+          "other_probe_markers_within_half_second": []
+        },
+        {
+          "stage": "ghost_without_outline",
+          "player": "4",
+          "qpc": 41887.021169,
+          "round": 1,
+          "tick": 7427,
+          "active_ghosts_before": [],
+          "active_ghost_outlines_before": [],
+          "matched_stage": "ghost_outline_on",
+          "matched_qpc": 41888.2461171,
+          "ghost_or_control_frame": {
+            "sequence": 1254,
+            "start": 41887.014816,
+            "end": 41887.0314654,
+            "ms": 16.6494
+          },
+          "windows": [
+            {
+              "from_s": -0.5,
+              "to_s": 0,
+              "all_pid_pure_commit_B": 1269760,
+              "presenter_pure_commit_B": 0,
+              "frames": 29,
+              "complete_max_ms": 16.7214,
+              "large_presenter_events": [],
+              "adjacent_large_commit_pairs": []
+            },
+            {
+              "from_s": 0,
+              "to_s": 0.5,
+              "all_pid_pure_commit_B": 3936256,
+              "presenter_pure_commit_B": 303104,
+              "frames": 29,
+              "complete_max_ms": 22.4893,
+              "large_presenter_events": [],
+              "adjacent_large_commit_pairs": []
+            },
+            {
+              "from_s": 0.5,
+              "to_s": 1,
+              "all_pid_pure_commit_B": 3186688,
+              "presenter_pure_commit_B": 1343488,
+              "frames": 29,
+              "complete_max_ms": 16.8137,
+              "large_presenter_events": [],
+              "adjacent_large_commit_pairs": []
+            }
+          ],
+          "other_probe_markers_within_half_second": []
+        },
+        {
+          "stage": "ghost_outline_on",
+          "player": "4",
+          "qpc": 41888.2461171,
+          "round": 1,
+          "tick": 7451,
+          "active_ghosts_before": [
+            "4"
+          ],
+          "active_ghost_outlines_before": [],
+          "ghost_start_qpc": 41887.021169,
+          "actual_delay_s": 1.2249481000035303,
+          "ghost_tick": 7427,
+          "ghost_or_control_frame": {
+            "sequence": 1327,
+            "start": 41888.2314722,
+            "end": 41888.2481118,
+            "ms": 16.6396
+          },
+          "windows": [
+            {
+              "from_s": -0.5,
+              "to_s": 0,
+              "all_pid_pure_commit_B": 2248704,
+              "presenter_pure_commit_B": 1343488,
+              "frames": 29,
+              "complete_max_ms": 17.4191,
+              "large_presenter_events": [],
+              "adjacent_large_commit_pairs": []
+            },
+            {
+              "from_s": 0,
+              "to_s": 0.5,
+              "all_pid_pure_commit_B": 25366528,
+              "presenter_pure_commit_B": 6225920,
+              "frames": 29,
+              "complete_max_ms": 16.8461,
+              "large_presenter_events": [
+                {
+                  "qpc": 41888.2823751,
+                  "tid": 160040,
+                  "op": 98,
+                  "flags": 4096,
+                  "size_B": 3735552,
+                  "delay_ms": 36.25800000008894,
+                  "frame_offset": 3,
+                  "frame_sequence": 1330,
+                  "frame_ms": 16.6751,
+                  "matches_both_present_tids": true
+                },
+                {
+                  "qpc": 41888.2842759,
+                  "tid": 160040,
+                  "op": 98,
+                  "flags": 4096,
+                  "size_B": 2490368,
+                  "delay_ms": 38.15879999456229,
+                  "frame_offset": 3,
+                  "frame_sequence": 1330,
+                  "frame_ms": 16.6751,
+                  "matches_both_present_tids": true
+                }
+              ],
+              "adjacent_large_commit_pairs": [
+                {
+                  "tid": 160040,
+                  "first_B": 3735552,
+                  "second_B": 2490368,
+                  "gap_ms": 1.9007999944733456,
+                  "frame_sequence": 1330
+                }
+              ]
+            },
+            {
+              "from_s": 0.5,
+              "to_s": 1,
+              "all_pid_pure_commit_B": 1585152,
+              "presenter_pure_commit_B": 442368,
+              "frames": 28,
+              "complete_max_ms": 33.3088,
+              "large_presenter_events": [],
+              "adjacent_large_commit_pairs": []
+            }
+          ],
+          "other_probe_markers_within_half_second": []
+        }
+      ]
+    },
+    "4": {
+      "pid": 158408,
+      "chain": "0x1b873c56050",
+      "primary_presenter_tid": 160052,
+      "total_frames": 3406,
+      "primary_presenter_frames": 3406,
+      "events": [
+        {
+          "stage": "camp_on",
+          "player": "1",
+          "qpc": 41868.5160261,
+          "round": 1,
+          "tick": 0,
+          "active_ghosts_before": [],
+          "active_ghost_outlines_before": [],
+          "ghost_or_control_frame": {
+            "sequence": 153,
+            "start": 41868.5003138,
+            "end": 41868.5175898,
+            "ms": 17.276
+          },
+          "windows": [
+            {
+              "from_s": -0.5,
+              "to_s": 0,
+              "all_pid_pure_commit_B": 0,
+              "presenter_pure_commit_B": 0,
+              "frames": 29,
+              "complete_max_ms": 17.4701,
+              "large_presenter_events": [],
+              "adjacent_large_commit_pairs": []
+            },
+            {
+              "from_s": 0,
+              "to_s": 0.5,
+              "all_pid_pure_commit_B": 0,
+              "presenter_pure_commit_B": 0,
+              "frames": 29,
+              "complete_max_ms": 20.9869,
+              "large_presenter_events": [],
+              "adjacent_large_commit_pairs": []
+            },
+            {
+              "from_s": 0.5,
+              "to_s": 1,
+              "all_pid_pure_commit_B": 0,
+              "presenter_pure_commit_B": 0,
+              "frames": 29,
+              "complete_max_ms": 17.8522,
+              "large_presenter_events": [],
+              "adjacent_large_commit_pairs": []
+            }
+          ],
+          "other_probe_markers_within_half_second": []
+        },
+        {
+          "stage": "camp_off",
+          "player": "1",
+          "qpc": 41870.2326205,
+          "round": 1,
+          "tick": 0,
+          "active_ghosts_before": [],
+          "active_ghost_outlines_before": [],
+          "ghost_or_control_frame": {
+            "sequence": 256,
+            "start": 41870.2179415,
+            "end": 41870.2338277,
+            "ms": 15.8862
+          },
+          "windows": [
+            {
+              "from_s": -0.5,
+              "to_s": 0,
+              "all_pid_pure_commit_B": 0,
+              "presenter_pure_commit_B": 0,
+              "frames": 29,
+              "complete_max_ms": 17.4877,
+              "large_presenter_events": [],
+              "adjacent_large_commit_pairs": []
+            },
+            {
+              "from_s": 0,
+              "to_s": 0.5,
+              "all_pid_pure_commit_B": 0,
+              "presenter_pure_commit_B": 0,
+              "frames": 29,
+              "complete_max_ms": 17.6042,
+              "large_presenter_events": [],
+              "adjacent_large_commit_pairs": []
+            },
+            {
+              "from_s": 0.5,
+              "to_s": 1,
+              "all_pid_pure_commit_B": 0,
+              "presenter_pure_commit_B": 0,
+              "frames": 29,
+              "complete_max_ms": 17.8205,
+              "large_presenter_events": [],
+              "adjacent_large_commit_pairs": []
+            }
+          ],
+          "other_probe_markers_within_half_second": []
+        },
+        {
+          "stage": "camp_on",
+          "player": "1",
+          "qpc": 41871.9990317,
+          "round": 1,
+          "tick": 0,
+          "active_ghosts_before": [],
+          "active_ghost_outlines_before": [],
+          "ghost_or_control_frame": {
+            "sequence": 362,
+            "start": 41871.9842899,
+            "end": 41872.0005808,
+            "ms": 16.2909
+          },
+          "windows": [
+            {
+              "from_s": -0.5,
+              "to_s": 0,
+              "all_pid_pure_commit_B": 0,
+              "presenter_pure_commit_B": 0,
+              "frames": 29,
+              "complete_max_ms": 17.6928,
+              "large_presenter_events": [],
+              "adjacent_large_commit_pairs": []
+            },
+            {
+              "from_s": 0,
+              "to_s": 0.5,
+              "all_pid_pure_commit_B": 0,
+              "presenter_pure_commit_B": 0,
+              "frames": 29,
+              "complete_max_ms": 17.533,
+              "large_presenter_events": [],
+              "adjacent_large_commit_pairs": []
+            },
+            {
+              "from_s": 0.5,
+              "to_s": 1,
+              "all_pid_pure_commit_B": 0,
+              "presenter_pure_commit_B": 0,
+              "frames": 29,
+              "complete_max_ms": 17.2084,
+              "large_presenter_events": [],
+              "adjacent_large_commit_pairs": []
+            }
+          ],
+          "other_probe_markers_within_half_second": []
+        },
+        {
+          "stage": "camp_off",
+          "player": "1",
+          "qpc": 41873.7492789,
+          "round": 1,
+          "tick": 0,
+          "active_ghosts_before": [],
+          "active_ghost_outlines_before": [],
+          "ghost_or_control_frame": {
+            "sequence": 467,
+            "start": 41873.7338073,
+            "end": 41873.7509841,
+            "ms": 17.1768
+          },
+          "windows": [
+            {
+              "from_s": -0.5,
+              "to_s": 0,
+              "all_pid_pure_commit_B": 0,
+              "presenter_pure_commit_B": 0,
+              "frames": 29,
+              "complete_max_ms": 17.7738,
+              "large_presenter_events": [],
+              "adjacent_large_commit_pairs": []
+            },
+            {
+              "from_s": 0,
+              "to_s": 0.5,
+              "all_pid_pure_commit_B": 0,
+              "presenter_pure_commit_B": 0,
+              "frames": 29,
+              "complete_max_ms": 17.9643,
+              "large_presenter_events": [],
+              "adjacent_large_commit_pairs": []
+            },
+            {
+              "from_s": 0.5,
+              "to_s": 1,
+              "all_pid_pure_commit_B": 0,
+              "presenter_pure_commit_B": 0,
+              "frames": 29,
+              "complete_max_ms": 17.4563,
+              "large_presenter_events": [],
+              "adjacent_large_commit_pairs": []
+            }
+          ],
+          "other_probe_markers_within_half_second": []
+        },
+        {
+          "stage": "ghost_without_outline",
+          "player": "4",
+          "qpc": 41887.0058203,
+          "round": 1,
+          "tick": 7427,
+          "active_ghosts_before": [],
+          "active_ghost_outlines_before": [],
+          "matched_stage": "ghost_outline_on",
+          "matched_qpc": 41888.2317373,
+          "ghost_or_control_frame": {
+            "sequence": 1258,
+            "start": 41886.9980107,
+            "end": 41887.0147175,
+            "ms": 16.7068
+          },
+          "windows": [
+            {
+              "from_s": -0.5,
+              "to_s": 0,
+              "all_pid_pure_commit_B": 282624,
+              "presenter_pure_commit_B": 0,
+              "frames": 29,
+              "complete_max_ms": 16.6995,
+              "large_presenter_events": [],
+              "adjacent_large_commit_pairs": []
+            },
+            {
+              "from_s": 0,
+              "to_s": 0.5,
+              "all_pid_pure_commit_B": 4530176,
+              "presenter_pure_commit_B": 524288,
+              "frames": 27,
+              "complete_max_ms": 57.1109,
+              "large_presenter_events": [],
+              "adjacent_large_commit_pairs": []
+            },
+            {
+              "from_s": 0.5,
+              "to_s": 1,
+              "all_pid_pure_commit_B": 1277952,
+              "presenter_pure_commit_B": 0,
+              "frames": 29,
+              "complete_max_ms": 23.8669,
+              "large_presenter_events": [],
+              "adjacent_large_commit_pairs": []
+            }
+          ],
+          "other_probe_markers_within_half_second": []
+        },
+        {
+          "stage": "ghost_outline_on",
+          "player": "4",
+          "qpc": 41888.2317373,
+          "round": 1,
+          "tick": 7451,
+          "active_ghosts_before": [
+            "4"
+          ],
+          "active_ghost_outlines_before": [],
+          "ghost_start_qpc": 41887.0058203,
+          "actual_delay_s": 1.225916999996116,
+          "ghost_tick": 7427,
+          "ghost_or_control_frame": {
+            "sequence": 1329,
+            "start": 41888.2190684,
+            "end": 41888.2350975,
+            "ms": 16.0291
+          },
+          "windows": [
+            {
+              "from_s": -0.5,
+              "to_s": 0,
+              "all_pid_pure_commit_B": 991232,
+              "presenter_pure_commit_B": 0,
+              "frames": 29,
+              "complete_max_ms": 23.8669,
+              "large_presenter_events": [],
+              "adjacent_large_commit_pairs": []
+            },
+            {
+              "from_s": 0,
+              "to_s": 0.5,
+              "all_pid_pure_commit_B": 7598080,
+              "presenter_pure_commit_B": 5832704,
+              "frames": 29,
+              "complete_max_ms": 22.0403,
+              "large_presenter_events": [
+                {
+                  "qpc": 41888.2560355,
+                  "tid": 160052,
+                  "op": 98,
+                  "flags": 4096,
+                  "size_B": 2490368,
+                  "delay_ms": 24.29820000543259,
+                  "frame_offset": 1,
+                  "frame_sequence": 1330,
+                  "frame_ms": 22.0403,
+                  "matches_both_present_tids": true
+                },
+                {
+                  "qpc": 41888.2561909,
+                  "tid": 160052,
+                  "op": 98,
+                  "flags": 4096,
+                  "size_B": 3342336,
+                  "delay_ms": 24.45360000274377,
+                  "frame_offset": 1,
+                  "frame_sequence": 1330,
+                  "frame_ms": 22.0403,
+                  "matches_both_present_tids": true
+                }
+              ],
+              "adjacent_large_commit_pairs": [
+                {
+                  "tid": 160052,
+                  "first_B": 2490368,
+                  "second_B": 3342336,
+                  "gap_ms": 0.1553999973111786,
+                  "frame_sequence": 1330
+                }
+              ]
+            },
+            {
+              "from_s": 0.5,
+              "to_s": 1,
+              "all_pid_pure_commit_B": 4079616,
+              "presenter_pure_commit_B": 737280,
+              "frames": 29,
+              "complete_max_ms": 22.0059,
+              "large_presenter_events": [],
+              "adjacent_large_commit_pairs": []
+            }
+          ],
+          "other_probe_markers_within_half_second": []
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,777 @@
+{
+  "room": "945eeafd288c4ea194c3a1e6347ccff3",
+  "engine_sha256": "e0ea7374ebf15da0c45bf7572b66b8b60f9c988035ed1a065a2e22b0f920d6ed",
+  "PID": 319672,
+  "heap_header": {
+    "qpc_frequency_hz": 10000000,
+    "clock_type": 1,
+    "header_events_lost": 0,
+    "header_buffers_lost": 0,
+    "consumer_events_lost": 0
+  },
+  "trace_qpc": [
+    1015547390054,
+    1015593159663
+  ],
+  "strict_rows": [
+    {
+      "commit_qpc": 1015564443424,
+      "tid": 319876,
+      "flags": 4096,
+      "extent_B": 110592,
+      "after_prepare_ms": 41.3457,
+      "strict_next_camp_B": 110592,
+      "pages": [
+        {
+          "reservation_tag": "9af9f552370812f33ed3d7c098dbf22f",
+          "capacity_B": 16580608,
+          "pages": [
+            [
+              2565,
+              27
+            ]
+          ],
+          "bytes": 110592,
+          "following_checkpoint": "same_position_without_observed_reversal"
+        }
+      ],
+      "exact_heap_expand_matches": 1,
+      "expand_qpc": 1015564443646,
+      "expand_after_prepare_ms": 41.3679,
+      "stack_coverage": "exact",
+      "stack": [
+        "ntdll.dll+0xa48a4",
+        "ntdll.dll+0x1171b5",
+        "ntdll.dll+0xbaae0",
+        "ntdll.dll+0x20893",
+        "ntdll.dll+0x2ba21",
+        "ntdll.dll+0x2929c",
+        "Game_x64h.exe+0xf16b84",
+        "Game_x64h.exe+0xefd779",
+        "Game_x64h.exe+0xa182a4",
+        "Game_x64h.exe+0xa17e85",
+        "Game_x64h.exe+0x6ae7b8",
+        "Game_x64h.exe+0x4b70d8",
+        "Game_x64h.exe+0x4e1ac6",
+        "Game_x64h.exe+0x3966a3",
+        "Game_x64h.exe+0x88a017",
+        "Game_x64h.exe+0x340289",
+        "Game_x64h.exe+0x33b1ce",
+        "Game_x64h.exe+0x20d821",
+        "Game_x64h.exe+0x33b8bd",
+        "Game_x64h.exe+0x20d69c",
+        "Game_x64h.exe+0x20d0cb",
+        "Game_x64h.exe+0x8bc311",
+        "Game_x64h.exe+0x85d10e",
+        "KERNEL32.DLL+0x153e0",
+        "ntdll.dll+0x485b"
+      ],
+      "source_from_prior": "CocosUIHandler render tick",
+      "first_same_heap_request_B": 108439,
+      "first_request_qpc": 1015564446204,
+      "first_request_after_expand_us": 255.8,
+      "same_request_in_new_extent_B": 9703,
+      "ended_by": "HeapFree",
+      "first_request_lifetime_ms": 7.9389,
+      "first_request_end_qpc": 1015564525593,
+      "first_request_end_tid": 319872
+    },
+    {
+      "commit_qpc": 1015564447275,
+      "tid": 319876,
+      "flags": 4096,
+      "extent_B": 110592,
+      "after_prepare_ms": 41.7308,
+      "strict_next_camp_B": 110592,
+      "pages": [
+        {
+          "reservation_tag": "9af9f552370812f33ed3d7c098dbf22f",
+          "capacity_B": 16580608,
+          "pages": [
+            [
+              2592,
+              27
+            ]
+          ],
+          "bytes": 110592,
+          "following_checkpoint": "same_position_without_observed_reversal"
+        }
+      ],
+      "exact_heap_expand_matches": 1,
+      "expand_qpc": 1015564447414,
+      "expand_after_prepare_ms": 41.7447,
+      "stack_coverage": "exact",
+      "stack": [
+        "ntdll.dll+0xa48a4",
+        "ntdll.dll+0x1171b5",
+        "ntdll.dll+0xbaae0",
+        "ntdll.dll+0x20893",
+        "ntdll.dll+0x2ba21",
+        "ntdll.dll+0x2929c",
+        "Game_x64h.exe+0xf16b84",
+        "Game_x64h.exe+0xefd779",
+        "Game_x64h.exe+0xa182a4",
+        "Game_x64h.exe+0xa17e85",
+        "Game_x64h.exe+0x6ae7b8",
+        "Game_x64h.exe+0x4b70d8",
+        "Game_x64h.exe+0x4e1ac6",
+        "Game_x64h.exe+0x3966a3",
+        "Game_x64h.exe+0x88a017",
+        "Game_x64h.exe+0x340289",
+        "Game_x64h.exe+0x33b1ce",
+        "Game_x64h.exe+0x20d821",
+        "Game_x64h.exe+0x33b8bd",
+        "Game_x64h.exe+0x20d69c",
+        "Game_x64h.exe+0x20d0cb",
+        "Game_x64h.exe+0x8bc311",
+        "Game_x64h.exe+0x85d10e",
+        "KERNEL32.DLL+0x153e0",
+        "ntdll.dll+0x485b"
+      ],
+      "source_from_prior": "CocosUIHandler render tick",
+      "first_same_heap_request_B": 110023,
+      "first_request_qpc": 1015564447605,
+      "first_request_after_expand_us": 19.1,
+      "same_request_in_new_extent_B": 9143,
+      "ended_by": "HeapFree",
+      "first_request_lifetime_ms": 7.8025,
+      "first_request_end_qpc": 1015564525630,
+      "first_request_end_tid": 319872
+    },
+    {
+      "commit_qpc": 1015564499447,
+      "tid": 320100,
+      "flags": 4096,
+      "extent_B": 69632,
+      "after_prepare_ms": 46.948,
+      "strict_next_camp_B": 69632,
+      "pages": [
+        {
+          "reservation_tag": "9af9f552370812f33ed3d7c098dbf22f",
+          "capacity_B": 16580608,
+          "pages": [
+            [
+              2619,
+              17
+            ]
+          ],
+          "bytes": 69632,
+          "following_checkpoint": "same_position_without_observed_reversal"
+        }
+      ],
+      "exact_heap_expand_matches": 1,
+      "expand_qpc": 1015564499613,
+      "expand_after_prepare_ms": 46.9646,
+      "stack_coverage": "exact",
+      "stack": [
+        "ntdll.dll+0xa48a4",
+        "ntdll.dll+0x1171b5",
+        "ntdll.dll+0xbaae0",
+        "ntdll.dll+0x20893",
+        "ntdll.dll+0x2ba21",
+        "ntdll.dll+0x2929c",
+        "Game_x64h.exe+0xf16b84",
+        "Game_x64h.exe+0x1d26bb1",
+        "Game_x64h.exe+0x1fe3279",
+        "Game_x64h.exe+0x1fe09c2",
+        "Game_x64h.exe+0x7d30b8",
+        "Game_x64h.exe+0x7c9a4d",
+        "Game_x64h.exe+0x7c9b75",
+        "Game_x64h.exe+0x7caa18",
+        "Game_x64h.exe+0x5f3969",
+        "Game_x64h.exe+0x5f3a76",
+        "Game_x64h.exe+0x5f3b83",
+        "Game_x64h.exe+0x606163",
+        "Game_x64h.exe+0x610bc5",
+        "Game_x64h.exe+0x606049",
+        "Game_x64h.exe+0x605bff",
+        "Game_x64h.exe+0x606d45",
+        "Game_x64h.exe+0x605a95",
+        "Game_x64h.exe+0x278043d",
+        "Game_x64h.exe+0x278038f",
+        "Game_x64h.exe+0x606163",
+        "Game_x64h.exe+0x610bc5",
+        "Game_x64h.exe+0x605d03",
+        "Game_x64h.exe+0x605c4b",
+        "Game_x64h.exe+0x606d45",
+        "Game_x64h.exe+0x605a95",
+        "Game_x64h.exe+0x278043d",
+        "Game_x64h.exe+0x278038f",
+        "Game_x64h.exe+0x606163",
+        "Game_x64h.exe+0x610bc5",
+        "Game_x64h.exe+0x606049",
+        "Game_x64h.exe+0x606d45",
+        "Game_x64h.exe+0x60711a",
+        "Game_x64h.exe+0x5d258f",
+        "Game_x64h.exe+0x8985eb",
+        "Game_x64h.exe+0x606163",
+        "Game_x64h.exe+0x610bc5",
+        "Game_x64h.exe+0x606049",
+        "Game_x64h.exe+0x606d45",
+        "Game_x64h.exe+0x60711a",
+        "Game_x64h.exe+0x5d258f",
+        "Game_x64h.exe+0x6000c4",
+        "Game_x64h.exe+0x658043",
+        "Game_x64h.exe+0x6569e0",
+        "Game_x64h.exe+0x5cccca",
+        "Game_x64h.exe+0x2e0c13",
+        "Game_x64h.exe+0x59a591",
+        "Game_x64h.exe+0x598f3a",
+        "Game_x64h.exe+0x7cc342",
+        "Game_x64h.exe+0x5992f9",
+        "Game_x64h.exe+0x7cb7fd",
+        "Game_x64h.exe+0x7ca613",
+        "Game_x64h.exe+0x7ca9bd",
+        "Game_x64h.exe+0x7d51b8",
+        "Game_x64h.exe+0x7c9a4d",
+        "Game_x64h.exe+0x848183",
+        "Game_x64h.exe+0x847d04",
+        "Game_x64h.exe+0x7c9b75",
+        "Game_x64h.exe+0x7caa18",
+        "Game_x64h.exe+0x864c60",
+        "Game_x64h.exe+0x2e2062",
+        "Game_x64h.exe+0x59a591",
+        "Game_x64h.exe+0x598f3a",
+        "Game_x64h.exe+0x7cc342",
+        "Game_x64h.exe+0x5992f9",
+        "Game_x64h.exe+0x7cb7fd",
+        "Game_x64h.exe+0x7ca613",
+        "Game_x64h.exe+0x7ca9bd",
+        "Game_x64h.exe+0x7d4ada",
+        "Game_x64h.exe+0x7c9a4d",
+        "Game_x64h.exe+0x848183",
+        "Game_x64h.exe+0x847d04",
+        "Game_x64h.exe+0x7c9b75",
+        "Game_x64h.exe+0x7caa18",
+        "Game_x64h.exe+0x85bd3f",
+        "Game_x64h.exe+0x85fae8",
+        "Game_x64h.exe+0x34024d",
+        "Game_x64h.exe+0x2071ed",
+        "Game_x64h.exe+0x33b5aa",
+        "Game_x64h.exe+0x20d69c",
+        "Game_x64h.exe+0x337dbec",
+        "Game_x64h.exe+0x175ff97",
+        "Game_x64h.exe+0x8bc4bd",
+        "Game_x64h.exe+0x85d10e",
+        "KERNEL32.DLL+0x153e0",
+        "ntdll.dll+0x485b"
+      ],
+      "source_from_prior": "unclassified",
+      "first_same_heap_request_B": 65536,
+      "first_request_qpc": 1015564524143,
+      "first_request_after_expand_us": 2453.0,
+      "same_request_in_new_extent_B": 29648,
+      "ended_by": "HeapFree",
+      "first_request_lifetime_ms": 0.1442,
+      "first_request_end_qpc": 1015564525585,
+      "first_request_end_tid": 320100
+    },
+    {
+      "commit_qpc": 1015564524236,
+      "tid": 320100,
+      "flags": 4096,
+      "extent_B": 69632,
+      "after_prepare_ms": 49.4269,
+      "strict_next_camp_B": 69632,
+      "pages": [
+        {
+          "reservation_tag": "9af9f552370812f33ed3d7c098dbf22f",
+          "capacity_B": 16580608,
+          "pages": [
+            [
+              2636,
+              17
+            ]
+          ],
+          "bytes": 69632,
+          "following_checkpoint": "same_position_without_observed_reversal"
+        }
+      ],
+      "exact_heap_expand_matches": 1,
+      "expand_qpc": 1015564524438,
+      "expand_after_prepare_ms": 49.4471,
+      "stack_coverage": "exact",
+      "stack": [
+        "ntdll.dll+0xa48a4",
+        "ntdll.dll+0x1171b5",
+        "ntdll.dll+0xbaae0",
+        "ntdll.dll+0x20893",
+        "ntdll.dll+0x2ba21",
+        "ntdll.dll+0x2929c",
+        "Game_x64h.exe+0xf16b84",
+        "Game_x64h.exe+0x1d26bc3",
+        "Game_x64h.exe+0x1fe3279",
+        "Game_x64h.exe+0x1fe09c2",
+        "Game_x64h.exe+0x7d30b8",
+        "Game_x64h.exe+0x7c9a4d",
+        "Game_x64h.exe+0x7c9b75",
+        "Game_x64h.exe+0x7caa18",
+        "Game_x64h.exe+0x5f3969",
+        "Game_x64h.exe+0x5f3a76",
+        "Game_x64h.exe+0x5f3b83",
+        "Game_x64h.exe+0x606163",
+        "Game_x64h.exe+0x610bc5",
+        "Game_x64h.exe+0x606049",
+        "Game_x64h.exe+0x605bff",
+        "Game_x64h.exe+0x606d45",
+        "Game_x64h.exe+0x605a95",
+        "Game_x64h.exe+0x278043d",
+        "Game_x64h.exe+0x278038f",
+        "Game_x64h.exe+0x606163",
+        "Game_x64h.exe+0x610bc5",
+        "Game_x64h.exe+0x605d03",
+        "Game_x64h.exe+0x605c4b",
+        "Game_x64h.exe+0x606d45",
+        "Game_x64h.exe+0x605a95",
+        "Game_x64h.exe+0x278043d",
+        "Game_x64h.exe+0x278038f",
+        "Game_x64h.exe+0x606163",
+        "Game_x64h.exe+0x610bc5",
+        "Game_x64h.exe+0x606049",
+        "Game_x64h.exe+0x606d45",
+        "Game_x64h.exe+0x60711a",
+        "Game_x64h.exe+0x5d258f",
+        "Game_x64h.exe+0x8985eb",
+        "Game_x64h.exe+0x606163",
+        "Game_x64h.exe+0x610bc5",
+        "Game_x64h.exe+0x606049",
+        "Game_x64h.exe+0x606d45",
+        "Game_x64h.exe+0x60711a",
+        "Game_x64h.exe+0x5d258f",
+        "Game_x64h.exe+0x6000c4",
+        "Game_x64h.exe+0x658043",
+        "Game_x64h.exe+0x6569e0",
+        "Game_x64h.exe+0x5cccca",
+        "Game_x64h.exe+0x2e0c13",
+        "Game_x64h.exe+0x59a591",
+        "Game_x64h.exe+0x598f3a",
+        "Game_x64h.exe+0x7cc342",
+        "Game_x64h.exe+0x5992f9",
+        "Game_x64h.exe+0x7cb7fd",
+        "Game_x64h.exe+0x7ca613",
+        "Game_x64h.exe+0x7ca9bd",
+        "Game_x64h.exe+0x7d51b8",
+        "Game_x64h.exe+0x7c9a4d",
+        "Game_x64h.exe+0x848183",
+        "Game_x64h.exe+0x847d04",
+        "Game_x64h.exe+0x7c9b75",
+        "Game_x64h.exe+0x7caa18",
+        "Game_x64h.exe+0x864c60",
+        "Game_x64h.exe+0x2e2062",
+        "Game_x64h.exe+0x59a591",
+        "Game_x64h.exe+0x598f3a",
+        "Game_x64h.exe+0x7cc342",
+        "Game_x64h.exe+0x5992f9",
+        "Game_x64h.exe+0x7cb7fd",
+        "Game_x64h.exe+0x7ca613",
+        "Game_x64h.exe+0x7ca9bd",
+        "Game_x64h.exe+0x7d4ada",
+        "Game_x64h.exe+0x7c9a4d",
+        "Game_x64h.exe+0x848183",
+        "Game_x64h.exe+0x847d04",
+        "Game_x64h.exe+0x7c9b75",
+        "Game_x64h.exe+0x7caa18",
+        "Game_x64h.exe+0x85bd3f",
+        "Game_x64h.exe+0x85fae8",
+        "Game_x64h.exe+0x34024d",
+        "Game_x64h.exe+0x2071ed",
+        "Game_x64h.exe+0x33b5aa",
+        "Game_x64h.exe+0x20d69c",
+        "Game_x64h.exe+0x337dbec",
+        "Game_x64h.exe+0x175ff97",
+        "Game_x64h.exe+0x8bc4bd",
+        "Game_x64h.exe+0x85d10e",
+        "KERNEL32.DLL+0x153e0",
+        "ntdll.dll+0x485b"
+      ],
+      "source_from_prior": "unclassified",
+      "first_same_heap_request_B": 65536,
+      "first_request_qpc": 1015564524830,
+      "first_request_after_expand_us": 39.2,
+      "same_request_in_new_extent_B": 25568,
+      "ended_by": "HeapFree",
+      "first_request_lifetime_ms": 0.0742,
+      "first_request_end_qpc": 1015564525572,
+      "first_request_end_tid": 320100
+    },
+    {
+      "commit_qpc": 1015564524858,
+      "tid": 320100,
+      "flags": 4096,
+      "extent_B": 69632,
+      "after_prepare_ms": 49.4891,
+      "strict_next_camp_B": 69632,
+      "pages": [
+        {
+          "reservation_tag": "9af9f552370812f33ed3d7c098dbf22f",
+          "capacity_B": 16580608,
+          "pages": [
+            [
+              2653,
+              17
+            ]
+          ],
+          "bytes": 69632,
+          "following_checkpoint": "same_position_without_observed_reversal"
+        }
+      ],
+      "exact_heap_expand_matches": 1,
+      "expand_qpc": 1015564524899,
+      "expand_after_prepare_ms": 49.4932,
+      "stack_coverage": "exact",
+      "stack": [
+        "ntdll.dll+0xa48a4",
+        "ntdll.dll+0x1171b5",
+        "ntdll.dll+0xbaae0",
+        "ntdll.dll+0x20893",
+        "ntdll.dll+0x2ba21",
+        "ntdll.dll+0x2929c",
+        "Game_x64h.exe+0xf16b84",
+        "Game_x64h.exe+0x1d26be9",
+        "Game_x64h.exe+0x1fe3279",
+        "Game_x64h.exe+0x1fe09c2",
+        "Game_x64h.exe+0x7d30b8",
+        "Game_x64h.exe+0x7c9a4d",
+        "Game_x64h.exe+0x7c9b75",
+        "Game_x64h.exe+0x7caa18",
+        "Game_x64h.exe+0x5f3969",
+        "Game_x64h.exe+0x5f3a76",
+        "Game_x64h.exe+0x5f3b83",
+        "Game_x64h.exe+0x606163",
+        "Game_x64h.exe+0x610bc5",
+        "Game_x64h.exe+0x606049",
+        "Game_x64h.exe+0x605bff",
+        "Game_x64h.exe+0x606d45",
+        "Game_x64h.exe+0x605a95",
+        "Game_x64h.exe+0x278043d",
+        "Game_x64h.exe+0x278038f",
+        "Game_x64h.exe+0x606163",
+        "Game_x64h.exe+0x610bc5",
+        "Game_x64h.exe+0x605d03",
+        "Game_x64h.exe+0x605c4b",
+        "Game_x64h.exe+0x606d45",
+        "Game_x64h.exe+0x605a95",
+        "Game_x64h.exe+0x278043d",
+        "Game_x64h.exe+0x278038f",
+        "Game_x64h.exe+0x606163",
+        "Game_x64h.exe+0x610bc5",
+        "Game_x64h.exe+0x606049",
+        "Game_x64h.exe+0x606d45",
+        "Game_x64h.exe+0x60711a",
+        "Game_x64h.exe+0x5d258f",
+        "Game_x64h.exe+0x8985eb",
+        "Game_x64h.exe+0x606163",
+        "Game_x64h.exe+0x610bc5",
+        "Game_x64h.exe+0x606049",
+        "Game_x64h.exe+0x606d45",
+        "Game_x64h.exe+0x60711a",
+        "Game_x64h.exe+0x5d258f",
+        "Game_x64h.exe+0x6000c4",
+        "Game_x64h.exe+0x658043",
+        "Game_x64h.exe+0x6569e0",
+        "Game_x64h.exe+0x5cccca",
+        "Game_x64h.exe+0x2e0c13",
+        "Game_x64h.exe+0x59a591",
+        "Game_x64h.exe+0x598f3a",
+        "Game_x64h.exe+0x7cc342",
+        "Game_x64h.exe+0x5992f9",
+        "Game_x64h.exe+0x7cb7fd",
+        "Game_x64h.exe+0x7ca613",
+        "Game_x64h.exe+0x7ca9bd",
+        "Game_x64h.exe+0x7d51b8",
+        "Game_x64h.exe+0x7c9a4d",
+        "Game_x64h.exe+0x848183",
+        "Game_x64h.exe+0x847d04",
+        "Game_x64h.exe+0x7c9b75",
+        "Game_x64h.exe+0x7caa18",
+        "Game_x64h.exe+0x864c60",
+        "Game_x64h.exe+0x2e2062",
+        "Game_x64h.exe+0x59a591",
+        "Game_x64h.exe+0x598f3a",
+        "Game_x64h.exe+0x7cc342",
+        "Game_x64h.exe+0x5992f9",
+        "Game_x64h.exe+0x7cb7fd",
+        "Game_x64h.exe+0x7ca613",
+        "Game_x64h.exe+0x7ca9bd",
+        "Game_x64h.exe+0x7d4ada",
+        "Game_x64h.exe+0x7c9a4d",
+        "Game_x64h.exe+0x848183",
+        "Game_x64h.exe+0x847d04",
+        "Game_x64h.exe+0x7c9b75",
+        "Game_x64h.exe+0x7caa18",
+        "Game_x64h.exe+0x85bd3f",
+        "Game_x64h.exe+0x85fae8",
+        "Game_x64h.exe+0x34024d",
+        "Game_x64h.exe+0x2071ed",
+        "Game_x64h.exe+0x33b5aa",
+        "Game_x64h.exe+0x20d69c",
+        "Game_x64h.exe+0x337dbec",
+        "Game_x64h.exe+0x175ff97",
+        "Game_x64h.exe+0x8bc4bd",
+        "Game_x64h.exe+0x85d10e",
+        "KERNEL32.DLL+0x153e0",
+        "ntdll.dll+0x485b"
+      ],
+      "source_from_prior": "unclassified",
+      "first_same_heap_request_B": 65536,
+      "first_request_qpc": 1015564525074,
+      "first_request_after_expand_us": 17.5,
+      "same_request_in_new_extent_B": 21488,
+      "ended_by": "HeapFree",
+      "first_request_lifetime_ms": 0.0475,
+      "first_request_end_qpc": 1015564525549,
+      "first_request_end_tid": 320100
+    },
+    {
+      "commit_qpc": 1015564543699,
+      "tid": 319872,
+      "flags": 4096,
+      "extent_B": 57344,
+      "after_prepare_ms": 51.3732,
+      "strict_next_camp_B": 28672,
+      "pages": [
+        {
+          "reservation_tag": "f5f6e0dc0999d467a6d70ff124004238",
+          "capacity_B": 33554432,
+          "pages": [
+            [
+              3360,
+              7
+            ]
+          ],
+          "bytes": 28672,
+          "following_checkpoint": "same_position_without_observed_reversal"
+        }
+      ],
+      "exact_heap_expand_matches": 0
+    },
+    {
+      "commit_qpc": 1015564911919,
+      "tid": 319872,
+      "flags": 4096,
+      "extent_B": 131072,
+      "after_prepare_ms": 88.1952,
+      "strict_next_camp_B": 16384,
+      "pages": [
+        {
+          "reservation_tag": "9d017568d4c158315c7bedaaaa69e325",
+          "capacity_B": 33554432,
+          "pages": [
+            [
+              7004,
+              4
+            ]
+          ],
+          "bytes": 16384,
+          "following_checkpoint": "same_position_without_observed_reversal"
+        }
+      ],
+      "exact_heap_expand_matches": 0
+    },
+    {
+      "commit_qpc": 1015565257304,
+      "tid": 319844,
+      "flags": 4096,
+      "extent_B": 131072,
+      "after_prepare_ms": 122.7337,
+      "strict_next_camp_B": 8192,
+      "pages": [
+        {
+          "reservation_tag": "9d017568d4c158315c7bedaaaa69e325",
+          "capacity_B": 33554432,
+          "pages": [
+            [
+              7008,
+              2
+            ]
+          ],
+          "bytes": 8192,
+          "following_checkpoint": "same_position_without_observed_reversal"
+        }
+      ],
+      "exact_heap_expand_matches": 0
+    },
+    {
+      "commit_qpc": 1015566581581,
+      "tid": 319844,
+      "flags": 4096,
+      "extent_B": 393216,
+      "after_prepare_ms": 255.1614,
+      "strict_next_camp_B": 196608,
+      "pages": [
+        {
+          "reservation_tag": "f5f6e0dc0999d467a6d70ff124004238",
+          "capacity_B": 33554432,
+          "pages": [
+            [
+              2624,
+              48
+            ]
+          ],
+          "bytes": 196608,
+          "following_checkpoint": "same_position_without_observed_reversal"
+        }
+      ],
+      "exact_heap_expand_matches": 0
+    }
+  ],
+  "total_strict_B": 679936,
+  "repeatable_allocation_groups": [
+    {
+      "tid": 320100,
+      "first_request_qpc": 1015560409616,
+      "first_request_after_prepare_ms": -362.0351,
+      "first_request_B": 32801,
+      "ending_qpc": 1015560409908,
+      "end_after_prepare_ms": -362.0059,
+      "contained_requests_5000B_or_larger": [
+        {
+          "qpc": 1015560409638,
+          "after_prepare_ms": -362.0329,
+          "request_B": 5920
+        },
+        {
+          "qpc": 1015560409656,
+          "after_prepare_ms": -362.0311,
+          "request_B": 65536
+        },
+        {
+          "qpc": 1015560409668,
+          "after_prepare_ms": -362.0299,
+          "request_B": 65536
+        },
+        {
+          "qpc": 1015560409685,
+          "after_prepare_ms": -362.0282,
+          "request_B": 65536
+        },
+        {
+          "qpc": 1015560409693,
+          "after_prepare_ms": -362.0274,
+          "request_B": 65536
+        }
+      ]
+    },
+    {
+      "tid": 320100,
+      "first_request_qpc": 1015563081326,
+      "first_request_after_prepare_ms": -94.8641,
+      "first_request_B": 32801,
+      "ending_qpc": 1015563081620,
+      "end_after_prepare_ms": -94.8347,
+      "contained_requests_5000B_or_larger": [
+        {
+          "qpc": 1015563081345,
+          "after_prepare_ms": -94.8622,
+          "request_B": 5920
+        },
+        {
+          "qpc": 1015563081364,
+          "after_prepare_ms": -94.8603,
+          "request_B": 65536
+        },
+        {
+          "qpc": 1015563081379,
+          "after_prepare_ms": -94.8588,
+          "request_B": 65536
+        },
+        {
+          "qpc": 1015563081390,
+          "after_prepare_ms": -94.8577,
+          "request_B": 65536
+        },
+        {
+          "qpc": 1015563081397,
+          "after_prepare_ms": -94.857,
+          "request_B": 65536
+        }
+      ]
+    },
+    {
+      "tid": 320100,
+      "first_request_qpc": 1015563082848,
+      "first_request_after_prepare_ms": -94.7119,
+      "first_request_B": 32801,
+      "ending_qpc": 1015563082991,
+      "end_after_prepare_ms": -94.6976,
+      "contained_requests_5000B_or_larger": [
+        {
+          "qpc": 1015563082853,
+          "after_prepare_ms": -94.7114,
+          "request_B": 5920
+        },
+        {
+          "qpc": 1015563082858,
+          "after_prepare_ms": -94.7109,
+          "request_B": 65536
+        },
+        {
+          "qpc": 1015563082862,
+          "after_prepare_ms": -94.7105,
+          "request_B": 65536
+        },
+        {
+          "qpc": 1015563082867,
+          "after_prepare_ms": -94.71,
+          "request_B": 65536
+        },
+        {
+          "qpc": 1015563082871,
+          "after_prepare_ms": -94.7096,
+          "request_B": 65536
+        }
+      ]
+    },
+    {
+      "tid": 320100,
+      "first_request_qpc": 1015564499270,
+      "first_request_after_prepare_ms": 46.9303,
+      "first_request_B": 32801,
+      "ending_qpc": 1015564525652,
+      "end_after_prepare_ms": 49.5685,
+      "contained_requests_5000B_or_larger": [
+        {
+          "qpc": 1015564499293,
+          "after_prepare_ms": 46.9326,
+          "request_B": 5920
+        },
+        {
+          "qpc": 1015564499354,
+          "after_prepare_ms": 46.9387,
+          "request_B": 65536
+        },
+        {
+          "qpc": 1015564524143,
+          "after_prepare_ms": 49.4176,
+          "request_B": 65536
+        },
+        {
+          "qpc": 1015564524830,
+          "after_prepare_ms": 49.4863,
+          "request_B": 65536
+        },
+        {
+          "qpc": 1015564525074,
+          "after_prepare_ms": 49.5107,
+          "request_B": 65536
+        }
+      ]
+    }
+  ],
+  "native_probe_timestamps": [
+    {
+      "event": "NATURAL_RESULT",
+      "qpc": 1015560408236,
+      "after_prepare_ms": -362.1731,
+      "time_until_next_matching_allocation_group_ms": 0.138,
+      "next_matching_group_qpc": 1015560409616
+    },
+    {
+      "event": "NATURAL_ACCOUNT",
+      "qpc": 1015564497000,
+      "after_prepare_ms": 46.7033,
+      "time_until_next_matching_allocation_group_ms": 0.227,
+      "next_matching_group_qpc": 1015564499270
+    }
+  ]
+}

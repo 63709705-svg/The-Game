@@ -1,0 +1,74 @@
+{
+  "run": "8977d8b8c77544248a4edef53b02863b",
+  "native_clients": 1,
+  "max_fixture_seats": 4,
+  "cases_passed": 25,
+  "recovery": {
+    "single_helper_interrupted_ticks": 12,
+    "shared_channel_ticks": 60,
+    "radius_cm": 240,
+    "return_hp": 50.0,
+    "return_cm": [
+      0.0,
+      360.0
+    ],
+    "shield_ticks": 20,
+    "first_unprotected_hp": 43,
+    "restored_spell_damage": 11.0,
+    "restored_body_walk_cm": 206.67,
+    "pause_control_ticks_by_level": {
+      "2": 25,
+      "3": 45
+    },
+    "visible_ring_segments": 20,
+    "revive_fx": {
+      "native_exists_at_birth": true,
+      "birth_tick": 81,
+      "native_absent_in_open_choice": true,
+      "pause_tick": 90,
+      "open_control_tick": 116,
+      "close_control_tick": 161,
+      "pause_control_ticks": 45,
+      "ledger_empty_at_retirement": true,
+      "retirement_tick": 101
+    }
+  },
+  "last_charge": {
+    "shared_charges": 2,
+    "contenders": [
+      2,
+      3
+    ],
+    "winner": 2,
+    "remaining": 0,
+    "competition_tick": 120
+  },
+  "last_helper_defeat_tick": 65,
+  "cases": [
+    "round_defaults",
+    "circle_tracks_ghost",
+    "leaving_ring_clears_progress",
+    "two_helpers_share_one_clock",
+    "native_ring_and_progress_match",
+    "choice_freezes_channel",
+    "revives_once_at_ghost",
+    "native_return_feedback",
+    "shield_blocks_immediately",
+    "choice_freezes_shield",
+    "shield_covers_final_tick",
+    "shield_expires_then_damage_returns",
+    "revive_fx_expires_during_choice_then_retires",
+    "restored_build_deals_upgraded_damage",
+    "wasd_drives_restored_body",
+    "first_rescue_uses_one_charge",
+    "both_ready_for_last_charge",
+    "same_tick_deterministic_single_spend",
+    "no_revival_with_empty_budget",
+    "native_exhausted_feedback",
+    "last_helper_at_commit_boundary",
+    "last_helper_death_wins_over_commit",
+    "rescuer_departure_interrupts",
+    "target_departure_cancels",
+    "new_round_clears_pending_rescues"
+  ]
+}

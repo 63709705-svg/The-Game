@@ -1,0 +1,206 @@
+{
+  "checked_lua": 259,
+  "ui_extractor_coverage": {
+    "native_map": 37,
+    "lua_candidate": 4107,
+    "lua_internal": 5387,
+    "lua_catalog": 193,
+    "lua_debug": 6660,
+    "lua_dynamic": 52,
+    "lua_ui": 27,
+    "native_ui": 164,
+    "object_text": 1223,
+    "resource_metadata": 703,
+    "eca_literal": 2167,
+    "eca_ui": 91,
+    "localization": 1918
+  },
+  "previous_aliases_in_active_scripts": [],
+  "visible_names": [
+    {
+      "path": "maps/EntryMap/script/mifa_build_config_data.lua",
+      "line_number": 69,
+      "term": "灵屑",
+      "text": "{id='UG_011',name='广引',stat='pickup_range_pct',unit='%',values={8,12,18,24},note='提高灵屑吸取距离'},"
+    },
+    {
+      "path": "maps/EntryMap/script/mifa_build_config_data.lua",
+      "line_number": 70,
+      "term": "灵屑",
+      "text": "{id='UG_012',name='精进',stat='xp_pct',unit='%',values={7,12,17,21},soft_cap=200,note='提高所收灵屑的共享经验'},"
+    },
+    {
+      "path": "maps/EntryMap/script/mifa_ghost.lua",
+      "line_number": 41,
+      "term": "灵屑",
+      "text": "label('幽影 · 仍可移动和拾取灵屑',23,0,{180,249,248})"
+    },
+    {
+      "path": "maps/EntryMap/script/mifa_meta_view.lua",
+      "line_number": 17,
+      "term": "铸辉币",
+      "text": "local errors={insufficient='铸辉币不足',max_rank='研习已满级',stale_rank='研习等级已更新',wrong_phase='请在准备页购买'}"
+    },
+    {
+      "path": "maps/EntryMap/script/mifa_meta_view.lua",
+      "line_number": 241,
+      "term": "铸辉币",
+      "text": "local balance=known and ('◆  铸辉币  %d'):format(p.balance) or '◆  铸辉币  —'"
+    },
+    {
+      "path": "maps/EntryMap/script/mifa_meta_view.lua",
+      "line_number": 289,
+      "term": "灵屑",
+      "text": "content('figure','灵屑研习')"
+    },
+    {
+      "path": "maps/EntryMap/script/mifa_meta_view.lua",
+      "line_number": 290,
+      "term": "灵屑",
+      "text": "content('second',('灵屑吸取距离  +%d%%'):format(def.percent))"
+    },
+    {
+      "path": "maps/EntryMap/script/mifa_meta_view.lua",
+      "line_number": 294,
+      "term": "铸辉币",
+      "text": "if known and not owned and p.balance<price then feedback=('铸辉币不足，还差 %d 枚。'):format(price-p.balance) end"
+    },
+    {
+      "path": "maps/EntryMap/script/mifa_meta_view.lua",
+      "line_number": 318,
+      "term": "铸辉币",
+      "text": "elseif known and p.balance<p.next_cost then feedback=('铸辉币不足，还差 %d 枚。'):format(p.next_cost-p.balance) end"
+    },
+    {
+      "path": "maps/EntryMap/script/mifa_relics.lua",
+      "line_number": 23,
+      "term": "灵屑",
+      "text": "RL_018={name='拾屑回生',icon='生',note='亲自拾取灵屑时触发',chance_pct=15,heal=1},"
+    },
+    {
+      "path": "maps/EntryMap/script/mifa_training_view.lua",
+      "line_number": 217,
+      "term": "铸辉币",
+      "text": "message=('%s　+%d 铸辉币　余额 %d'):format(RESULT_TEXT[copy_key],receipt.total,profile.balance)"
+    },
+    {
+      "path": "maps/EntryMap/script/mifa_training_view.lua",
+      "line_number": 221,
+      "term": "铸辉币",
+      "text": "if profile then message=message..('　当前余额 %d 铸辉币'):format(profile.balance) end"
+    },
+    {
+      "path": "maps/EntryMap/script/mifa_training_view.lua",
+      "line_number": 226,
+      "term": "铸辉币",
+      "text": "message=('%s　%d 铸辉币待入账'):format(RESULT_TEXT[copy_key],r.account_total)"
+    },
+    {
+      "path": "maps/EntryMap/script/mifa_training_view.lua",
+      "line_number": 230,
+      "term": "铸辉币",
+      "text": "message=('%s　%d 铸辉币待入账'):format(RESULT_TEXT[copy_key],r.account_total)"
+    }
+  ],
+  "extracted_names": [
+    {
+      "source": "maps/EntryMap/script/mifa_build_config_data.lua",
+      "location": "69:90",
+      "text": "提高灵屑吸取距离"
+    },
+    {
+      "source": "maps/EntryMap/script/mifa_build_config_data.lua",
+      "location": "70:93",
+      "text": "提高所收灵屑的共享经验"
+    },
+    {
+      "source": "maps/EntryMap/script/mifa_ghost.lua",
+      "location": "41:23",
+      "text": "幽影 · 仍可移动和拾取灵屑"
+    },
+    {
+      "source": "maps/EntryMap/script/mifa_meta_view.lua",
+      "location": "17:28",
+      "text": "铸辉币不足"
+    },
+    {
+      "source": "maps/EntryMap/script/mifa_meta_view.lua",
+      "location": "241:34",
+      "text": "◆  铸辉币  %d"
+    },
+    {
+      "source": "maps/EntryMap/script/mifa_meta_view.lua",
+      "location": "241:69",
+      "text": "◆  铸辉币  —"
+    },
+    {
+      "source": "maps/EntryMap/script/mifa_meta_view.lua",
+      "location": "289:34",
+      "text": "灵屑研习"
+    },
+    {
+      "source": "maps/EntryMap/script/mifa_meta_view.lua",
+      "location": "290:35",
+      "text": "灵屑吸取距离  +%d%%"
+    },
+    {
+      "source": "maps/EntryMap/script/mifa_meta_view.lua",
+      "location": "294:71",
+      "text": "铸辉币不足，还差 %d 枚。"
+    },
+    {
+      "source": "maps/EntryMap/script/mifa_meta_view.lua",
+      "location": "318:67",
+      "text": "铸辉币不足，还差 %d 枚。"
+    },
+    {
+      "source": "maps/EntryMap/script/mifa_relics.lua",
+      "location": "23:39",
+      "text": "亲自拾取灵屑时触发"
+    },
+    {
+      "source": "maps/EntryMap/script/mifa_training_view.lua",
+      "location": "217:34",
+      "text": "%s　+%d 铸辉币　余额 %d"
+    },
+    {
+      "source": "maps/EntryMap/script/mifa_training_view.lua",
+      "location": "221:59",
+      "text": "　当前余额 %d 铸辉币"
+    },
+    {
+      "source": "maps/EntryMap/script/mifa_training_view.lua",
+      "location": "226:30",
+      "text": "%s　%d 铸辉币待入账"
+    },
+    {
+      "source": "maps/EntryMap/script/mifa_training_view.lua",
+      "location": "230:30",
+      "text": "%s　%d 铸辉币待入账"
+    },
+    {
+      "source": "campinfo.json",
+      "location": "/role_res_types/0/items/1/name",
+      "text": "铸辉币"
+    }
+  ],
+  "currency_resource": [
+    "official_res_1",
+    {
+      "default": 0,
+      "icon_id": 100000,
+      "is_coin": true,
+      "key": "official_res_1",
+      "lower_bound": 0,
+      "name": "铸辉币",
+      "upper_bound": 1073774591
+    }
+  ],
+  "scenes": {
+    "营地": "mifa_meta_view.lua",
+    "卡面配置": "mifa_build_config_data.lua",
+    "战斗幽影提示": "mifa_ghost.lua",
+    "结算": "mifa_training_view.lua"
+  },
+  "positive_control_count": 5
+}

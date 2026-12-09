@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>秘法远征 · 四席提示音盲听</title>
+<style>
+:root{color-scheme:dark;font:16px/1.6 "Microsoft YaHei","Noto Sans CJK SC",sans-serif;color:#f4f1e9;background:#111917;--line:#3c4f49;--muted:#b5c4bb;--teal:#9ae5c6}*{box-sizing:border-box}body{margin:0}header{border-bottom:1px solid var(--line);padding:18px max(18px,calc((100vw - 760px)/2));color:var(--teal);font-size:14px;letter-spacing:.1em}main{max-width:800px;padding:26px 20px 65px;margin:auto}h1{font-size:clamp(30px,6vw,48px);line-height:1.14;letter-spacing:-.05em;margin:8px 0 14px}h2{font-size:23px;margin:0 0 6px}p{margin:7px 0 14px}.soft,small{color:var(--muted)}.panel{padding:20px 22px;margin:19px 0;background:#1a2521;border:1px solid var(--line);border-radius:12px}.row{display:flex;gap:12px;justify-content:space-between;align-items:center;flex-wrap:wrap}#counter{font-size:22px;font-weight:700}progress{accent-color:var(--teal);width:150px;height:9px}audio{width:100%;margin:16px 0 8px}fieldset{border:0;padding:0;margin:13px 0}legend{font-weight:700}label.option{display:inline-flex;gap:9px;align-items:center;border:1px solid var(--line);border-radius:7px;padding:9px 14px;margin:5px 3px 3px 0;cursor:pointer}label.option:has(input:checked){color:#c7fce7;border-color:#95dec2;background:#294538}input{accent-color:var(--teal);width:16px;height:16px}button,textarea{font:inherit}button{cursor:pointer;border:1px solid #668376;background:#263831;color:#eaf4ed;padding:8px 15px;border-radius:7px}button.primary{background:#ace9cc;color:#152c22;font-weight:700;border:1px solid #ace9cc}button:disabled{cursor:default;opacity:.4}button:focus-visible,audio:focus-visible,textarea:focus-visible{outline:3px solid #f9c66b;outline-offset:3px}textarea{width:100%;resize:vertical;background:#111a16;color:#e3f0e5;border:1px solid #536d60;border-radius:6px;padding:9px}#msg{min-height:1.6em;color:#eacc99}table{border-collapse:collapse;width:100%;margin:12px 0}th,td{text-align:left;border-bottom:1px solid var(--line);padding:7px 5px}caption{text-align:left;font-weight:700}#compare{overflow-x:auto}[hidden]{display:none!important}footer{margin-top:24px;color:var(--muted);font-size:13px}.stack{display:flex;gap:10px;flex-wrap:wrap}.nav{margin-top:16px}@media(max-width:480px){main{padding:16px 12px}.panel{padding:15px}table{font-size:13px}}
+</style>
+<header>秘法远征 ／ 音效验收</header>
+<main><h1>四席提示音盲听</h1><p class="soft">戴上平时使用的耳机或打开扬声器，保持平常的游戏音量。每段都来自实际房间。只凭听感选出你辨认出的提示，可重复播放。共 12 段，约 3 分钟。</p>
+<section class="panel"><div class="row"><div id="counter"></div><div><span id="progress"></span> <progress max="12"></progress></div></div>
+<audio id="player" controls preload="metadata" aria-label="当前匿名样本"></audio><div id="heard" class="soft"></div>
+<fieldset><legend>你听到了哪些提示？</legend><div id="options"></div></fieldset>
+<label for="note">听感备注 <small>可选</small></label><textarea id="note" rows="2" placeholder="例如，哪两种声音难以区分"></textarea>
+<div class="row nav"><button id="prev">上一段</button><button id="next">下一段</button></div></section>
+<section class="panel"><div class="stack"><button class="primary" id="lock">锁定并下载答卷</button><button id="save" hidden>再下载答卷</button><button id="reveal" hidden>查看参考答案</button><button id="again" hidden>新建匿名答卷</button></div>
+<p id="msg" role="status" aria-live="polite"></p><small>锁定前可以改选。答卷只保存匿名编号、选择、听完次数、备注和时间。请把下载的 JSON 答卷交回这次对话；页面不会联网发送。</small></section>
+<section id="compare" class="panel" hidden></section><footer id="footer"></footer></main>
+<script>
+'use strict';
+const rows=/*__SAMPLES__*/null;
+const version='@VERSION@', storageKey=version+'.response';
+const byId=new Map(rows.map(r=>[r.id,r]));
+const opts=[[1,'开始救援'],[2,'五路齐射预警'],[4,'追踪预警'],[0,'没有辨认出上述三种提示'],[-1,'听不确定']];
+const $=id=>document.getElementById(id);
+function integer(){return crypto.getRandomValues(new Uint32Array(1))[0]}
+function shuffle(list){const a=list.slice();for(let i=a.length-1;i;i--){const j=Math.floor(integer()/4294967296*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+function fresh(){const t=new Date().toISOString();return {schema:1,version,session:[integer(),integer()].map(n=>n.toString(16).padStart(8,'0')).join(''),created:t,locked:null,order:shuffle([...byId.keys()]),entries:{},index:0}}
+function valid(s){return s&&s.version===version&&s.order?.length===rows.length&&new Set(s.order).size===rows.length&&s.order.every(id=>byId.has(id))&&s.entries&&Number.isInteger(s.index)&&s.index>=0&&s.index<rows.length}
+let session;try{session=JSON.parse(localStorage.getItem(storageKey))}catch(e){}if(!valid(session))session=fresh();
+let storageOK=true;function persist(){try{localStorage.setItem(storageKey,JSON.stringify(session))}catch(e){storageOK=false}}
+function current(){return session.order[session.index]}
+function entry(id){return session.entries[id]??={mask:null,note:'',plays:0}}
+function ready(e){return e&&e.plays>0&&Number.isInteger(e.mask)&&e.mask>=-1&&e.mask<=7}
+function count(){return session.order.filter(id=>ready(session.entries[id])).length}
+function label(mask){return mask===-1?'听不确定':mask===0?'无上述提示':opts.filter(([b])=>b>0&&(b&mask)).map(([,name])=>name).join('、')}
+function update(){
+ const e=entry(current()),n=count();$('counter').textContent='第 '+(session.index+1)+' / '+rows.length+' 段';
+ $('progress').textContent='已答 '+n+'/'+rows.length;document.querySelector('progress').value=n;
+ $('heard').textContent=e.plays?'已听完 '+e.plays+' 次':'请先完整播放本段。';
+ for(const inp of $('options').querySelectorAll('input')){const val=Number(inp.value);inp.checked=val>0?e.mask>0&&!!(e.mask&val):e.mask===val;inp.disabled=!!session.locked}
+ $('note').value=e.note;$('note').disabled=!!session.locked;$('prev').disabled=session.index===0;$('next').disabled=session.index===rows.length-1;
+ $('lock').hidden=!!session.locked;$('lock').disabled=n!==rows.length;
+ for(const name of ['save','reveal','again'])$(name).hidden=!session.locked;
+ $('msg').textContent=session.locked?'答卷已锁定。可下载原始答卷，再核对听感。':n===rows.length?'12 段均已听完并作答，可以锁定。':'听完并作答后可继续。'+(storageOK?'进度保存在此浏览器。':'此浏览器未保存进度，请在当前页完成。');
+ $('footer').textContent='匿名答卷 '+session.session;
+}
+function move(index){session.index=index;const p=$('player');p.pause();p.src='data:audio/wav;base64,'+byId.get(current()).audio;p.load();persist();update()}
+function change(val){if(session.locked)return;const e=entry(current());if(val<=0){e.mask=e.mask===val?null:val}else{const m=(e.mask>0?e.mask:0)^val;e.mask=m||null}persist();update()}
+for(const [val,name] of opts){const l=document.createElement('label');l.className='option';const i=document.createElement('input');i.type='checkbox';i.value=val;i.addEventListener('change',()=>change(val));l.append(i,document.createTextNode(name));$('options').append(l)}
+$('player').addEventListener('ended',()=>{if(!session.locked){entry(current()).plays++;persist();update()}});
+$('note').oninput=e=>{if(!session.locked){entry(current()).note=e.target.value;persist()}};
+$('prev').onclick=()=>move(Math.max(0,session.index-1));$('next').onclick=()=>move(Math.min(rows.length-1,session.index+1));
+function response(){return {schema:1,version,anonymous_id:session.session,started_utc:session.created,locked_utc:session.locked,responses:session.order.map((id,j)=>({sample:j+1,id,...session.entries[id]}))}}
+function save(){const blob=new Blob([JSON.stringify(response(),null,2)+'\n'],{type:'application/json'}),url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download='秘法远征_盲听答卷_'+session.session+'.json';document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1000)}
+$('lock').onclick=()=>{if(session.locked||count()!==rows.length)return;session.locked=new Date().toISOString();persist();save();update()};$('save').onclick=save;
+$('again').onclick=()=>{if(!confirm('已下载这份答卷？新答卷将使用新的匿名编号和题序。'))return;session=fresh();$('compare').hidden=true;$('compare').replaceChildren();move(0)};
+async function key(id){const rec=byId.get(id);for(let mask=0;mask<=7;mask++){const buf=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(version+'|'+id+'|'+mask));const hex=Array.from(new Uint8Array(buf),v=>v.toString(16).padStart(2,'0')).join('');if(hex===rec.answer)return mask}throw Error('答案指纹不一致')}
+function cell(tr,tag,text){const c=document.createElement(tag);c.textContent=text;tr.append(c)}
+function tbl(title,headers,lines){const t=document.createElement('table'),cap=document.createElement('caption');cap.textContent=title;t.append(cap);const h=t.insertRow();headers.forEach(v=>cell(h,'th',v));for(const line of lines){const r=t.insertRow();line.forEach(v=>cell(r,'td',v))}return t}
+$('reveal').onclick=async()=>{if(!session.locked)return;const out=$('compare');out.replaceChildren();try{
+ const all=[];const summary=[{hit:0,pos:0,false:0},{hit:0,pos:0,false:0},{hit:0,pos:0,false:0}];let good=0,unsure=0;
+ for(const [j,id] of session.order.entries()){const truth=await key(id),answer=entry(id).mask;good+=truth===answer;unsure+=answer===-1;
+ [1,2,4].forEach((b,k)=>{if(truth&b){summary[k].pos++;if(answer>0&&(answer&b))summary[k].hit++}else if(answer>0&&(answer&b))summary[k].false++});
+ all.push([String(j+1),label(answer),label(truth),answer===truth?'一致':'有差异'])}
+ const h=document.createElement('h2');h.textContent='听感核对';const p=document.createElement('p');p.textContent='整段完全一致 '+good+' / '+rows.length+'，听不确定 '+unsure+' 段。';
+ out.append(h,p,tbl('按提示音',['提示','辨出／实际出现','多选次数'],summary.map((v,i)=>[opts[i][1],v.hit+' / '+v.pos,String(v.false)])),tbl('按题序',['段','你的选择','原房提示','结果'],all));out.hidden=false;out.scrollIntoView({behavior:'smooth'});
+ }catch(err){$('msg').textContent='本浏览器未能读取答案指纹。请保留下载的原始答卷，在本机 Edge 或 Chrome 中打开。'}};
+move(session.index);
+</script></html>

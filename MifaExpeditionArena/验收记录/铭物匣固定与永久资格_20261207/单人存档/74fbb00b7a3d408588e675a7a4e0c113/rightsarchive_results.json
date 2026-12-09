@@ -1,0 +1,81 @@
+{
+  "passed": true,
+  "namespace": "T879e928e0b134abf9c57e4c9ef57b412",
+  "slot": 1,
+  "processes": {
+    "write": {
+      "run": "74fbb00b7a3d408588e675a7a4e0c113",
+      "pid": 301580,
+      "remaining": 0,
+      "closed_qpc": 240154.5609544,
+      "cases": [
+        "empty_isolated_key",
+        "legacy_assets",
+        "migrated_without_auto_unlock",
+        "granted_assets",
+        "atomic_grant"
+      ]
+    },
+    "read": {
+      "run": "0cbba8b7e1ef4fe69861306bfb8c68b6",
+      "pid": 302452,
+      "remaining": 0,
+      "closed_qpc": 240184.2353885,
+      "cases": [
+        "reopened_assets",
+        "read_committed_profile",
+        "read_both_completed",
+        "duplicate_assets",
+        "duplicate_read_original",
+        "other_receipt_assets",
+        "second_receipt_no_grant",
+        "native_v1_backup_preserved"
+      ]
+    }
+  },
+  "balance": 186,
+  "rank": 2,
+  "hunt": true,
+  "states": {
+    "legacy": [
+      "migrated",
+      "0",
+      "0",
+      "0",
+      "0",
+      "-"
+    ],
+    "granted": [
+      "submitted",
+      "1",
+      "1",
+      "1",
+      "1",
+      "RL_015"
+    ],
+    "reopened": [
+      "loaded",
+      "1",
+      "1",
+      "1",
+      "1",
+      "-"
+    ],
+    "duplicate": [
+      "already_present",
+      "1",
+      "1",
+      "1",
+      "1",
+      "RL_015"
+    ],
+    "other_receipt": [
+      "unchanged",
+      "1",
+      "1",
+      "1",
+      "1",
+      "-"
+    ]
+  }
+}

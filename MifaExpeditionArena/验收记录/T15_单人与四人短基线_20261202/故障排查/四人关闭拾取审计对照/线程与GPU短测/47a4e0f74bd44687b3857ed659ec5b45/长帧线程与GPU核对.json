@@ -1,0 +1,1521 @@
+{
+  "room": "47a4e0f74bd44687b3857ed659ec5b45",
+  "gpu_receipt": {
+    "run": "47a4e0f74bd44687b3857ed659ec5b45",
+    "pids": {
+      "1": 93916,
+      "2": 112148,
+      "3": 116840,
+      "4": 115904
+    },
+    "polls": 5199,
+    "polls_with_counters": {
+      "1": 5199,
+      "2": 5199,
+      "3": 5199,
+      "4": 5199
+    },
+    "nonzero_counter_types": {
+      "1": [
+        "3D",
+        "Copy"
+      ],
+      "2": [
+        "3D",
+        "Copy"
+      ],
+      "3": [
+        "3D",
+        "Copy"
+      ],
+      "4": [
+        "3D",
+        "Copy"
+      ]
+    },
+    "period_s": 0.1,
+    "qpc_start": 31924.6832654,
+    "qpc_end": 32450.4549776,
+    "source": "Windows GPU Engine Running Time; per-PID per-engine cumulative 100ns; not queue depth"
+  },
+  "thread_receipt": {
+    "run": "47a4e0f74bd44687b3857ed659ec5b45",
+    "pids": [
+      93916,
+      112148,
+      115904,
+      116840
+    ],
+    "start_qpc_s": 31924.7745641,
+    "end_qpc_s": 32450.5735654,
+    "period_s": 0.25,
+    "polls": 2095,
+    "stop_reason": "run_finished",
+    "row_schema": "<dIIQQIHH"
+  },
+  "wait_receipt": {
+    "run": "47a4e0f74bd44687b3857ed659ec5b45",
+    "started_qpc": 31924.8509143,
+    "ended_qpc": 32450.4226516,
+    "reason": "run_finished",
+    "own_cpu_s": 3.609375,
+    "log_polls": 12915,
+    "requested_chains": 2,
+    "nominated_presenters": {
+      "1": {
+        "tid": 112200,
+        "created": 134406947375744634,
+        "at_qpc": 31925.7073852
+      },
+      "2": {
+        "tid": 104952,
+        "created": 134406947411865735,
+        "at_qpc": 31928.2996568
+      },
+      "3": {
+        "tid": 111952,
+        "created": 134406947446843105,
+        "at_qpc": 31931.459733
+      },
+      "4": {
+        "tid": 118080,
+        "created": 134406947479861625,
+        "at_qpc": 31934.1020049
+      }
+    },
+    "markers": {
+      "1": {
+        "open": 27,
+        "pulse": 459,
+        "close": 27
+      },
+      "2": {
+        "open": 27,
+        "pulse": 459,
+        "close": 27
+      },
+      "3": {
+        "open": 27,
+        "pulse": 459,
+        "close": 27
+      },
+      "4": {
+        "open": 27,
+        "pulse": 459,
+        "close": 27
+      }
+    },
+    "max_open_close_detection_ms": 43.019400000048336,
+    "minimum_silence_ms": 150,
+    "minimum_peer_lead_ms": 100,
+    "repeat_ms": 300,
+    "max_queries_per_seat_window": 3,
+    "methodology": "Same-process WCT only after the target seat misses native menu pulses and another seat in that same menu is active; offline DXGI-TID match required."
+  },
+  "peaks": [
+    {
+      "qpc_start": 32108.390866,
+      "qpc_end": 32108.4420565,
+      "ms": 51.1905,
+      "previous_present_call_ms": 0.2602,
+      "outside_previous_present_ms": 50.9303,
+      "previous_thread": 112200,
+      "end_thread": 112200,
+      "peers": {
+        "2": {
+          "presents": 0,
+          "max_overlap_ms": 65.4621
+        },
+        "3": {
+          "presents": 3,
+          "max_overlap_ms": 25.7138
+        },
+        "4": {
+          "presents": 3,
+          "max_overlap_ms": 19.9954
+        }
+      },
+      "seat": "1",
+      "batch": "r1.level11",
+      "tick": 3436,
+      "region": "over_50",
+      "gpu": {
+        "1": {
+          "samples": 1,
+          "span_ms": 0,
+          "busiest_engine": null,
+          "busiest_3d": null
+        },
+        "2": {
+          "samples": 1,
+          "span_ms": 0,
+          "busiest_engine": null,
+          "busiest_3d": null
+        },
+        "3": {
+          "samples": 1,
+          "span_ms": 0,
+          "busiest_engine": null,
+          "busiest_3d": null
+        },
+        "4": {
+          "samples": 1,
+          "span_ms": 0,
+          "busiest_engine": null,
+          "busiest_3d": null
+        }
+      },
+      "cpu": {
+        "inner_samples": 0,
+        "presenter_samples": [],
+        "outer": {
+          "qpc_start": 32108.3040359,
+          "qpc_end": 32108.5548318,
+          "span_ms": 250.796,
+          "process_cpu_ms": 296.875,
+          "hard_faults": 0,
+          "presenter_cpu_ms": 0.0,
+          "top_threads": [
+            {
+              "tid": 111888,
+              "name": "",
+              "cpu_ms": 46.875
+            },
+            {
+              "tid": 108344,
+              "name": "",
+              "cpu_ms": 46.875
+            },
+            {
+              "tid": 119168,
+              "name": "",
+              "cpu_ms": 31.25
+            },
+            {
+              "tid": 112180,
+              "name": "",
+              "cpu_ms": 31.25
+            }
+          ]
+        }
+      },
+      "wct_inside": []
+    },
+    {
+      "qpc_start": 32108.3908605,
+      "qpc_end": 32108.4563226,
+      "ms": 65.4621,
+      "previous_present_call_ms": 0.228,
+      "outside_previous_present_ms": 65.2341,
+      "previous_thread": 104952,
+      "end_thread": 104952,
+      "peers": {
+        "1": {
+          "presents": 3,
+          "max_overlap_ms": 51.1905
+        },
+        "3": {
+          "presents": 3,
+          "max_overlap_ms": 25.7138
+        },
+        "4": {
+          "presents": 3,
+          "max_overlap_ms": 19.9954
+        }
+      },
+      "seat": "2",
+      "batch": "r1.level11",
+      "tick": 3436,
+      "region": "over_50",
+      "gpu": {
+        "1": {
+          "samples": 1,
+          "span_ms": 0,
+          "busiest_engine": null,
+          "busiest_3d": null
+        },
+        "2": {
+          "samples": 1,
+          "span_ms": 0,
+          "busiest_engine": null,
+          "busiest_3d": null
+        },
+        "3": {
+          "samples": 1,
+          "span_ms": 0,
+          "busiest_engine": null,
+          "busiest_3d": null
+        },
+        "4": {
+          "samples": 1,
+          "span_ms": 0,
+          "busiest_engine": null,
+          "busiest_3d": null
+        }
+      },
+      "cpu": {
+        "inner_samples": 0,
+        "presenter_samples": [],
+        "outer": {
+          "qpc_start": 32108.3040359,
+          "qpc_end": 32108.5548318,
+          "span_ms": 250.796,
+          "process_cpu_ms": 328.125,
+          "hard_faults": 0,
+          "presenter_cpu_ms": 0.0,
+          "top_threads": [
+            {
+              "tid": 112272,
+              "name": "",
+              "cpu_ms": 78.125
+            },
+            {
+              "tid": 116560,
+              "name": "",
+              "cpu_ms": 62.5
+            },
+            {
+              "tid": 119176,
+              "name": "",
+              "cpu_ms": 31.25
+            },
+            {
+              "tid": 113308,
+              "name": "",
+              "cpu_ms": 31.25
+            }
+          ]
+        }
+      },
+      "wct_inside": []
+    },
+    {
+      "qpc_start": 32196.6783579,
+      "qpc_end": 32197.2455769,
+      "ms": 567.219,
+      "previous_present_call_ms": 0.2763,
+      "outside_previous_present_ms": 566.9427,
+      "previous_thread": 118080,
+      "end_thread": 118080,
+      "peers": {
+        "1": {
+          "presents": 32,
+          "max_overlap_ms": 37.4235
+        },
+        "2": {
+          "presents": 34,
+          "max_overlap_ms": 21.9655
+        },
+        "3": {
+          "presents": 33,
+          "max_overlap_ms": 46.5015
+        }
+      },
+      "seat": "4",
+      "batch": "r1.level17",
+      "tick": 5106,
+      "region": "over_50",
+      "gpu": {
+        "1": {
+          "samples": 6,
+          "span_ms": 503.782,
+          "busiest_engine": {
+            "adapter": "0x00000000_0x0001717E",
+            "physical": "0",
+            "engine": "0",
+            "type": "3D",
+            "observed_ms": 503.782,
+            "running_ms": 83.017,
+            "fraction_pct": 16.48
+          },
+          "busiest_3d": {
+            "adapter": "0x00000000_0x0001717E",
+            "physical": "0",
+            "engine": "0",
+            "type": "3D",
+            "observed_ms": 503.782,
+            "running_ms": 83.017,
+            "fraction_pct": 16.48
+          }
+        },
+        "2": {
+          "samples": 6,
+          "span_ms": 503.782,
+          "busiest_engine": {
+            "adapter": "0x00000000_0x0001717E",
+            "physical": "0",
+            "engine": "0",
+            "type": "3D",
+            "observed_ms": 503.782,
+            "running_ms": 87.568,
+            "fraction_pct": 17.38
+          },
+          "busiest_3d": {
+            "adapter": "0x00000000_0x0001717E",
+            "physical": "0",
+            "engine": "0",
+            "type": "3D",
+            "observed_ms": 503.782,
+            "running_ms": 87.568,
+            "fraction_pct": 17.38
+          }
+        },
+        "3": {
+          "samples": 6,
+          "span_ms": 503.782,
+          "busiest_engine": {
+            "adapter": "0x00000000_0x0001717E",
+            "physical": "0",
+            "engine": "0",
+            "type": "3D",
+            "observed_ms": 503.782,
+            "running_ms": 92.95,
+            "fraction_pct": 18.45
+          },
+          "busiest_3d": {
+            "adapter": "0x00000000_0x0001717E",
+            "physical": "0",
+            "engine": "0",
+            "type": "3D",
+            "observed_ms": 503.782,
+            "running_ms": 92.95,
+            "fraction_pct": 18.45
+          }
+        },
+        "4": {
+          "samples": 6,
+          "span_ms": 503.782,
+          "busiest_engine": {
+            "adapter": "0x00000000_0x0001717E",
+            "physical": "0",
+            "engine": "4",
+            "type": "Copy",
+            "observed_ms": 503.782,
+            "running_ms": 0.087,
+            "fraction_pct": 0.02
+          },
+          "busiest_3d": {
+            "adapter": "0x00000000_0x00016AB8",
+            "physical": "0",
+            "engine": "0",
+            "type": "3D",
+            "observed_ms": 503.782,
+            "running_ms": 0.0,
+            "fraction_pct": 0.0
+          }
+        }
+      },
+      "cpu": {
+        "inner_samples": 2,
+        "presenter_samples": [
+          {
+            "qpc": 32196.860886,
+            "state": 5,
+            "wait_reason_if_waiting": 15
+          },
+          {
+            "qpc": 32197.1117179,
+            "state": 5,
+            "wait_reason_if_waiting": 15
+          }
+        ],
+        "outer": {
+          "qpc_start": 32196.6094214,
+          "qpc_end": 32197.3623226,
+          "span_ms": 752.901,
+          "process_cpu_ms": 1109.375,
+          "hard_faults": 0,
+          "presenter_cpu_ms": 140.625,
+          "top_threads": [
+            {
+              "tid": 112124,
+              "name": "",
+              "cpu_ms": 468.75
+            },
+            {
+              "tid": 118044,
+              "name": "",
+              "cpu_ms": 421.875
+            },
+            {
+              "tid": 118080,
+              "name": "0xdd100001",
+              "cpu_ms": 140.625
+            },
+            {
+              "tid": 118268,
+              "name": "",
+              "cpu_ms": 46.875
+            }
+          ]
+        },
+        "inner": {
+          "qpc_start": 32196.860886,
+          "qpc_end": 32197.1117179,
+          "span_ms": 250.832,
+          "process_cpu_ms": 421.875,
+          "hard_faults": 0,
+          "presenter_cpu_ms": 0.0,
+          "top_threads": [
+            {
+              "tid": 118044,
+              "name": "",
+              "cpu_ms": 250.0
+            },
+            {
+              "tid": 112124,
+              "name": "",
+              "cpu_ms": 203.125
+            },
+            {
+              "tid": 119716,
+              "name": "",
+              "cpu_ms": 0.0
+            },
+            {
+              "tid": 119712,
+              "name": "",
+              "cpu_ms": 0.0
+            }
+          ]
+        }
+      },
+      "wct_inside": [
+        {
+          "qpc_start": 32196.8302451,
+          "qpc_end": 32196.8676808,
+          "pid": 115904,
+          "tid": 118080,
+          "status": "ok",
+          "nodes": [
+            {
+              "type": "thread",
+              "status": "running",
+              "tid": 118080
+            }
+          ],
+          "cycle": false,
+          "thread_creation_filetime": 134406947479861625,
+          "external_boundary": false,
+          "seat": "4",
+          "tick": 5106,
+          "menu_open_qpc": 32196.6643267,
+          "latest_local_marker_qpc": 32196.6769588,
+          "scheduled_qpc": 32196.8292747,
+          "window_query": 1,
+          "nominated_tid": 118080,
+          "quiet_for_ms": 152.316,
+          "peer_latest_qpc": {
+            "1": 32196.7901246,
+            "2": 32196.7751997,
+            "3": 32196.7815708
+          }
+        },
+        {
+          "qpc_start": 32197.1683843,
+          "qpc_end": 32197.205116,
+          "pid": 115904,
+          "tid": 118080,
+          "status": "ok",
+          "nodes": [
+            {
+              "type": "thread",
+              "status": "running",
+              "tid": 118080
+            }
+          ],
+          "cycle": false,
+          "thread_creation_filetime": 134406947479861625,
+          "external_boundary": false,
+          "seat": "4",
+          "tick": 5106,
+          "menu_open_qpc": 32196.6643267,
+          "latest_local_marker_qpc": 32196.6769588,
+          "scheduled_qpc": 32197.1682703,
+          "window_query": 2,
+          "nominated_tid": 118080,
+          "quiet_for_ms": 491.312,
+          "peer_latest_qpc": {
+            "1": 32197.1440342,
+            "2": 32197.1411466,
+            "3": 32197.1462446
+          }
+        }
+      ]
+    },
+    {
+      "qpc_start": 32249.1583497,
+      "qpc_end": 32249.246094,
+      "ms": 87.7443,
+      "previous_present_call_ms": 0.1655,
+      "outside_previous_present_ms": 87.5788,
+      "previous_thread": 112200,
+      "end_thread": 112200,
+      "peers": {
+        "2": {
+          "presents": 6,
+          "max_overlap_ms": 26.5994
+        },
+        "3": {
+          "presents": 5,
+          "max_overlap_ms": 34.4437
+        },
+        "4": {
+          "presents": 6,
+          "max_overlap_ms": 37.2652
+        }
+      },
+      "seat": "1",
+      "batch": "r1.level20",
+      "tick": 6072,
+      "region": "edge_only_over_50",
+      "gpu": {
+        "1": {
+          "samples": 1,
+          "span_ms": 0,
+          "busiest_engine": null,
+          "busiest_3d": null
+        },
+        "2": {
+          "samples": 1,
+          "span_ms": 0,
+          "busiest_engine": null,
+          "busiest_3d": null
+        },
+        "3": {
+          "samples": 1,
+          "span_ms": 0,
+          "busiest_engine": null,
+          "busiest_3d": null
+        },
+        "4": {
+          "samples": 1,
+          "span_ms": 0,
+          "busiest_engine": null,
+          "busiest_3d": null
+        }
+      },
+      "cpu": {
+        "inner_samples": 0,
+        "presenter_samples": [],
+        "outer": {
+          "qpc_start": 32249.0808007,
+          "qpc_end": 32249.3313134,
+          "span_ms": 250.513,
+          "process_cpu_ms": 171.875,
+          "hard_faults": 0,
+          "presenter_cpu_ms": 31.25,
+          "top_threads": [
+            {
+              "tid": 112180,
+              "name": "",
+              "cpu_ms": 46.875
+            },
+            {
+              "tid": 102448,
+              "name": "",
+              "cpu_ms": 46.875
+            },
+            {
+              "tid": 112200,
+              "name": "0xdd100001",
+              "cpu_ms": 31.25
+            },
+            {
+              "tid": 108344,
+              "name": "",
+              "cpu_ms": 31.25
+            }
+          ]
+        }
+      },
+      "wct_inside": []
+    },
+    {
+      "qpc_start": 32260.0578413,
+      "qpc_end": 32260.1088816,
+      "ms": 51.0403,
+      "previous_present_call_ms": 0.2458,
+      "outside_previous_present_ms": 50.7945,
+      "previous_thread": 104952,
+      "end_thread": 104952,
+      "peers": {
+        "1": {
+          "presents": 1,
+          "max_overlap_ms": 46.6698
+        },
+        "3": {
+          "presents": 2,
+          "max_overlap_ms": 36.2471
+        },
+        "4": {
+          "presents": 3,
+          "max_overlap_ms": 24.491
+        }
+      },
+      "seat": "2",
+      "batch": "r1.level21",
+      "tick": 6276,
+      "region": "edge_only_over_50",
+      "gpu": {
+        "1": {
+          "samples": 0,
+          "span_ms": 0,
+          "busiest_engine": null,
+          "busiest_3d": null
+        },
+        "2": {
+          "samples": 0,
+          "span_ms": 0,
+          "busiest_engine": null,
+          "busiest_3d": null
+        },
+        "3": {
+          "samples": 0,
+          "span_ms": 0,
+          "busiest_engine": null,
+          "busiest_3d": null
+        },
+        "4": {
+          "samples": 0,
+          "span_ms": 0,
+          "busiest_engine": null,
+          "busiest_3d": null
+        }
+      },
+      "cpu": {
+        "inner_samples": 0,
+        "presenter_samples": [],
+        "outer": {
+          "qpc_start": 32259.8614777,
+          "qpc_end": 32260.1121687,
+          "span_ms": 250.691,
+          "process_cpu_ms": 281.25,
+          "hard_faults": 0,
+          "presenter_cpu_ms": 31.25,
+          "top_threads": [
+            {
+              "tid": 113308,
+              "name": "",
+              "cpu_ms": 93.75
+            },
+            {
+              "tid": 115184,
+              "name": "",
+              "cpu_ms": 62.5
+            },
+            {
+              "tid": 112272,
+              "name": "",
+              "cpu_ms": 62.5
+            },
+            {
+              "tid": 104952,
+              "name": "0xdd100001",
+              "cpu_ms": 31.25
+            }
+          ]
+        }
+      },
+      "wct_inside": []
+    },
+    {
+      "qpc_start": 32282.9559922,
+      "qpc_end": 32283.0226947,
+      "ms": 66.7025,
+      "previous_present_call_ms": 0.1993,
+      "outside_previous_present_ms": 66.5032,
+      "previous_thread": 112200,
+      "end_thread": 112200,
+      "peers": {
+        "2": {
+          "presents": 3,
+          "max_overlap_ms": 39.7311
+        },
+        "3": {
+          "presents": 4,
+          "max_overlap_ms": 36.6723
+        },
+        "4": {
+          "presents": 4,
+          "max_overlap_ms": 46.3226
+        }
+      },
+      "seat": "1",
+      "batch": "r1.level22",
+      "tick": 6720,
+      "region": "edge_only_over_50",
+      "gpu": {
+        "1": {
+          "samples": 1,
+          "span_ms": 0,
+          "busiest_engine": null,
+          "busiest_3d": null
+        },
+        "2": {
+          "samples": 1,
+          "span_ms": 0,
+          "busiest_engine": null,
+          "busiest_3d": null
+        },
+        "3": {
+          "samples": 1,
+          "span_ms": 0,
+          "busiest_engine": null,
+          "busiest_3d": null
+        },
+        "4": {
+          "samples": 1,
+          "span_ms": 0,
+          "busiest_engine": null,
+          "busiest_3d": null
+        }
+      },
+      "cpu": {
+        "inner_samples": 0,
+        "presenter_samples": [],
+        "outer": {
+          "qpc_start": 32282.9245602,
+          "qpc_end": 32283.1756905,
+          "span_ms": 251.13,
+          "process_cpu_ms": 78.125,
+          "hard_faults": 0,
+          "presenter_cpu_ms": 0.0,
+          "top_threads": [
+            {
+              "tid": 102448,
+              "name": "",
+              "cpu_ms": 46.875
+            },
+            {
+              "tid": 119168,
+              "name": "",
+              "cpu_ms": 15.625
+            },
+            {
+              "tid": 112180,
+              "name": "",
+              "cpu_ms": 15.625
+            },
+            {
+              "tid": 118408,
+              "name": "",
+              "cpu_ms": 0.0
+            }
+          ]
+        }
+      },
+      "wct_inside": []
+    },
+    {
+      "qpc_start": 32345.357227,
+      "qpc_end": 32345.409165,
+      "ms": 51.938,
+      "previous_present_call_ms": 0.2456,
+      "outside_previous_present_ms": 51.6924,
+      "previous_thread": 104952,
+      "end_thread": 104952,
+      "peers": {
+        "1": {
+          "presents": 2,
+          "max_overlap_ms": 40.9469
+        },
+        "3": {
+          "presents": 3,
+          "max_overlap_ms": 45.6404
+        },
+        "4": {
+          "presents": 2,
+          "max_overlap_ms": 40.1145
+        }
+      },
+      "seat": "2",
+      "batch": "r1.level23",
+      "tick": 7954,
+      "region": "edge_only_over_50",
+      "gpu": {
+        "1": {
+          "samples": 0,
+          "span_ms": 0,
+          "busiest_engine": null,
+          "busiest_3d": null
+        },
+        "2": {
+          "samples": 0,
+          "span_ms": 0,
+          "busiest_engine": null,
+          "busiest_3d": null
+        },
+        "3": {
+          "samples": 0,
+          "span_ms": 0,
+          "busiest_engine": null,
+          "busiest_3d": null
+        },
+        "4": {
+          "samples": 0,
+          "span_ms": 0,
+          "busiest_engine": null,
+          "busiest_3d": null
+        }
+      },
+      "cpu": {
+        "inner_samples": 0,
+        "presenter_samples": [],
+        "outer": {
+          "qpc_start": 32345.1883483,
+          "qpc_end": 32345.4394095,
+          "span_ms": 251.061,
+          "process_cpu_ms": 375.0,
+          "hard_faults": 0,
+          "presenter_cpu_ms": 0.0,
+          "top_threads": [
+            {
+              "tid": 113308,
+              "name": "",
+              "cpu_ms": 93.75
+            },
+            {
+              "tid": 116908,
+              "name": "",
+              "cpu_ms": 46.875
+            },
+            {
+              "tid": 117276,
+              "name": "",
+              "cpu_ms": 31.25
+            },
+            {
+              "tid": 116560,
+              "name": "",
+              "cpu_ms": 31.25
+            }
+          ]
+        }
+      },
+      "wct_inside": []
+    },
+    {
+      "qpc_start": 32360.8705116,
+      "qpc_end": 32360.950222,
+      "ms": 79.7104,
+      "previous_present_call_ms": 0.3035,
+      "outside_previous_present_ms": 79.4069,
+      "previous_thread": 112200,
+      "end_thread": 112200,
+      "peers": {
+        "2": {
+          "presents": 2,
+          "max_overlap_ms": 93.2217
+        },
+        "3": {
+          "presents": 3,
+          "max_overlap_ms": 59.2787
+        },
+        "4": {
+          "presents": 4,
+          "max_overlap_ms": 42.4911
+        }
+      },
+      "seat": "1",
+      "batch": "r1.level24",
+      "tick": 8250,
+      "region": "edge_only_over_50",
+      "gpu": {
+        "1": {
+          "samples": 0,
+          "span_ms": 0,
+          "busiest_engine": null,
+          "busiest_3d": null
+        },
+        "2": {
+          "samples": 0,
+          "span_ms": 0,
+          "busiest_engine": null,
+          "busiest_3d": null
+        },
+        "3": {
+          "samples": 0,
+          "span_ms": 0,
+          "busiest_engine": null,
+          "busiest_3d": null
+        },
+        "4": {
+          "samples": 0,
+          "span_ms": 0,
+          "busiest_engine": null,
+          "busiest_3d": null
+        }
+      },
+      "cpu": {
+        "inner_samples": 0,
+        "presenter_samples": [],
+        "outer": {
+          "qpc_start": 32360.7349753,
+          "qpc_end": 32360.9859852,
+          "span_ms": 251.01,
+          "process_cpu_ms": 265.625,
+          "hard_faults": 0,
+          "presenter_cpu_ms": 15.625,
+          "top_threads": [
+            {
+              "tid": 108344,
+              "name": "",
+              "cpu_ms": 62.5
+            },
+            {
+              "tid": 102448,
+              "name": "",
+              "cpu_ms": 62.5
+            },
+            {
+              "tid": 112180,
+              "name": "",
+              "cpu_ms": 31.25
+            },
+            {
+              "tid": 112176,
+              "name": "",
+              "cpu_ms": 31.25
+            }
+          ]
+        }
+      },
+      "wct_inside": []
+    },
+    {
+      "qpc_start": 32360.854971,
+      "qpc_end": 32360.9481927,
+      "ms": 93.2217,
+      "previous_present_call_ms": 0.2238,
+      "outside_previous_present_ms": 92.9979,
+      "previous_thread": 104952,
+      "end_thread": 104952,
+      "peers": {
+        "1": {
+          "presents": 1,
+          "max_overlap_ms": 79.7104
+        },
+        "3": {
+          "presents": 4,
+          "max_overlap_ms": 59.2787
+        },
+        "4": {
+          "presents": 5,
+          "max_overlap_ms": 42.4911
+        }
+      },
+      "seat": "2",
+      "batch": "r1.level24",
+      "tick": 8250,
+      "region": "edge_only_over_50",
+      "gpu": {
+        "1": {
+          "samples": 1,
+          "span_ms": 0,
+          "busiest_engine": null,
+          "busiest_3d": null
+        },
+        "2": {
+          "samples": 1,
+          "span_ms": 0,
+          "busiest_engine": null,
+          "busiest_3d": null
+        },
+        "3": {
+          "samples": 1,
+          "span_ms": 0,
+          "busiest_engine": null,
+          "busiest_3d": null
+        },
+        "4": {
+          "samples": 1,
+          "span_ms": 0,
+          "busiest_engine": null,
+          "busiest_3d": null
+        }
+      },
+      "cpu": {
+        "inner_samples": 0,
+        "presenter_samples": [],
+        "outer": {
+          "qpc_start": 32360.7349753,
+          "qpc_end": 32360.9859852,
+          "span_ms": 251.01,
+          "process_cpu_ms": 218.75,
+          "hard_faults": 0,
+          "presenter_cpu_ms": 46.875,
+          "top_threads": [
+            {
+              "tid": 113308,
+              "name": "",
+              "cpu_ms": 109.375
+            },
+            {
+              "tid": 104952,
+              "name": "0xdd100001",
+              "cpu_ms": 46.875
+            },
+            {
+              "tid": 115184,
+              "name": "",
+              "cpu_ms": 31.25
+            },
+            {
+              "tid": 112272,
+              "name": "",
+              "cpu_ms": 31.25
+            }
+          ]
+        }
+      },
+      "wct_inside": []
+    },
+    {
+      "qpc_start": 32360.860017900002,
+      "qpc_end": 32360.9192966,
+      "ms": 59.2787,
+      "previous_present_call_ms": 0.1811,
+      "outside_previous_present_ms": 59.0976,
+      "previous_thread": 111952,
+      "end_thread": 111952,
+      "peers": {
+        "1": {
+          "presents": 1,
+          "max_overlap_ms": 79.7104
+        },
+        "2": {
+          "presents": 0,
+          "max_overlap_ms": 93.2217
+        },
+        "4": {
+          "presents": 2,
+          "max_overlap_ms": 42.4911
+        }
+      },
+      "seat": "3",
+      "batch": "r1.level24",
+      "tick": 8250,
+      "region": "edge_only_over_50",
+      "gpu": {
+        "1": {
+          "samples": 1,
+          "span_ms": 0,
+          "busiest_engine": null,
+          "busiest_3d": null
+        },
+        "2": {
+          "samples": 1,
+          "span_ms": 0,
+          "busiest_engine": null,
+          "busiest_3d": null
+        },
+        "3": {
+          "samples": 1,
+          "span_ms": 0,
+          "busiest_engine": null,
+          "busiest_3d": null
+        },
+        "4": {
+          "samples": 1,
+          "span_ms": 0,
+          "busiest_engine": null,
+          "busiest_3d": null
+        }
+      },
+      "cpu": {
+        "inner_samples": 0,
+        "presenter_samples": [],
+        "outer": {
+          "qpc_start": 32360.7349753,
+          "qpc_end": 32360.9859852,
+          "span_ms": 251.01,
+          "process_cpu_ms": 312.5,
+          "hard_faults": 0,
+          "presenter_cpu_ms": 0.0,
+          "top_threads": [
+            {
+              "tid": 112748,
+              "name": "",
+              "cpu_ms": 93.75
+            },
+            {
+              "tid": 107552,
+              "name": "",
+              "cpu_ms": 62.5
+            },
+            {
+              "tid": 117744,
+              "name": "",
+              "cpu_ms": 46.875
+            },
+            {
+              "tid": 110676,
+              "name": "",
+              "cpu_ms": 31.25
+            }
+          ]
+        }
+      },
+      "wct_inside": []
+    },
+    {
+      "qpc_start": 32366.2585828,
+      "qpc_end": 32366.3135893,
+      "ms": 55.0065,
+      "previous_present_call_ms": 0.2415,
+      "outside_previous_present_ms": 54.765,
+      "previous_thread": 111952,
+      "end_thread": 111952,
+      "peers": {
+        "1": {
+          "presents": 2,
+          "max_overlap_ms": 46.5303
+        },
+        "2": {
+          "presents": 3,
+          "max_overlap_ms": 18.2222
+        },
+        "4": {
+          "presents": 4,
+          "max_overlap_ms": 26.6812
+        }
+      },
+      "seat": "3",
+      "batch": "r1.level25",
+      "tick": 8344,
+      "region": "edge_only_over_50",
+      "gpu": {
+        "1": {
+          "samples": 0,
+          "span_ms": 0,
+          "busiest_engine": null,
+          "busiest_3d": null
+        },
+        "2": {
+          "samples": 0,
+          "span_ms": 0,
+          "busiest_engine": null,
+          "busiest_3d": null
+        },
+        "3": {
+          "samples": 0,
+          "span_ms": 0,
+          "busiest_engine": null,
+          "busiest_3d": null
+        },
+        "4": {
+          "samples": 0,
+          "span_ms": 0,
+          "busiest_engine": null,
+          "busiest_3d": null
+        }
+      },
+      "cpu": {
+        "inner_samples": 1,
+        "presenter_samples": [
+          {
+            "qpc": 32366.2809518,
+            "state": 5,
+            "wait_reason_if_waiting": 15
+          }
+        ],
+        "outer": {
+          "qpc_start": 32366.0300318,
+          "qpc_end": 32366.5318498,
+          "span_ms": 501.818,
+          "process_cpu_ms": 359.375,
+          "hard_faults": 0,
+          "presenter_cpu_ms": 15.625,
+          "top_threads": [
+            {
+              "tid": 112748,
+              "name": "",
+              "cpu_ms": 109.375
+            },
+            {
+              "tid": 117744,
+              "name": "",
+              "cpu_ms": 78.125
+            },
+            {
+              "tid": 107552,
+              "name": "",
+              "cpu_ms": 78.125
+            },
+            {
+              "tid": 112628,
+              "name": "",
+              "cpu_ms": 31.25
+            }
+          ]
+        }
+      },
+      "wct_inside": []
+    },
+    {
+      "qpc_start": 32400.1507695,
+      "qpc_end": 32400.2124877,
+      "ms": 61.7182,
+      "previous_present_call_ms": 0.3474,
+      "outside_previous_present_ms": 61.3708,
+      "previous_thread": 112200,
+      "end_thread": 112200,
+      "peers": {
+        "2": {
+          "presents": 4,
+          "max_overlap_ms": 33.585
+        },
+        "3": {
+          "presents": 1,
+          "max_overlap_ms": 83.1408
+        },
+        "4": {
+          "presents": 3,
+          "max_overlap_ms": 50.8268
+        }
+      },
+      "seat": "1",
+      "batch": "r1.level27",
+      "tick": 8966,
+      "region": "edge_only_over_50",
+      "gpu": {
+        "1": {
+          "samples": 1,
+          "span_ms": 0,
+          "busiest_engine": null,
+          "busiest_3d": null
+        },
+        "2": {
+          "samples": 1,
+          "span_ms": 0,
+          "busiest_engine": null,
+          "busiest_3d": null
+        },
+        "3": {
+          "samples": 1,
+          "span_ms": 0,
+          "busiest_engine": null,
+          "busiest_3d": null
+        },
+        "4": {
+          "samples": 1,
+          "span_ms": 0,
+          "busiest_engine": null,
+          "busiest_3d": null
+        }
+      },
+      "cpu": {
+        "inner_samples": 0,
+        "presenter_samples": [],
+        "outer": {
+          "qpc_start": 32400.1507207,
+          "qpc_end": 32400.4015772,
+          "span_ms": 250.856,
+          "process_cpu_ms": 171.875,
+          "hard_faults": 0,
+          "presenter_cpu_ms": 15.625,
+          "top_threads": [
+            {
+              "tid": 112180,
+              "name": "",
+              "cpu_ms": 78.125
+            },
+            {
+              "tid": 111888,
+              "name": "",
+              "cpu_ms": 31.25
+            },
+            {
+              "tid": 119168,
+              "name": "",
+              "cpu_ms": 15.625
+            },
+            {
+              "tid": 112200,
+              "name": "0xdd100001",
+              "cpu_ms": 15.625
+            }
+          ]
+        }
+      },
+      "wct_inside": []
+    },
+    {
+      "qpc_start": 32400.1574724,
+      "qpc_end": 32400.2406132,
+      "ms": 83.1408,
+      "previous_present_call_ms": 0.3526,
+      "outside_previous_present_ms": 82.7882,
+      "previous_thread": 111952,
+      "end_thread": 111952,
+      "peers": {
+        "1": {
+          "presents": 3,
+          "max_overlap_ms": 61.7182
+        },
+        "2": {
+          "presents": 5,
+          "max_overlap_ms": 33.585
+        },
+        "4": {
+          "presents": 5,
+          "max_overlap_ms": 50.8268
+        }
+      },
+      "seat": "3",
+      "batch": "r1.level27",
+      "tick": 8966,
+      "region": "edge_only_over_50",
+      "gpu": {
+        "1": {
+          "samples": 1,
+          "span_ms": 0,
+          "busiest_engine": null,
+          "busiest_3d": null
+        },
+        "2": {
+          "samples": 1,
+          "span_ms": 0,
+          "busiest_engine": null,
+          "busiest_3d": null
+        },
+        "3": {
+          "samples": 1,
+          "span_ms": 0,
+          "busiest_engine": null,
+          "busiest_3d": null
+        },
+        "4": {
+          "samples": 1,
+          "span_ms": 0,
+          "busiest_engine": null,
+          "busiest_3d": null
+        }
+      },
+      "cpu": {
+        "inner_samples": 0,
+        "presenter_samples": [],
+        "outer": {
+          "qpc_start": 32400.1507207,
+          "qpc_end": 32400.4015772,
+          "span_ms": 250.856,
+          "process_cpu_ms": 171.875,
+          "hard_faults": 0,
+          "presenter_cpu_ms": 15.625,
+          "top_threads": [
+            {
+              "tid": 107552,
+              "name": "",
+              "cpu_ms": 46.875
+            },
+            {
+              "tid": 119172,
+              "name": "",
+              "cpu_ms": 31.25
+            },
+            {
+              "tid": 112748,
+              "name": "",
+              "cpu_ms": 31.25
+            },
+            {
+              "tid": 117744,
+              "name": "",
+              "cpu_ms": 15.625
+            }
+          ]
+        }
+      },
+      "wct_inside": []
+    },
+    {
+      "qpc_start": 32400.1587442,
+      "qpc_end": 32400.209571,
+      "ms": 50.8268,
+      "previous_present_call_ms": 0.163,
+      "outside_previous_present_ms": 50.6638,
+      "previous_thread": 118080,
+      "end_thread": 118080,
+      "peers": {
+        "1": {
+          "presents": 0,
+          "max_overlap_ms": 61.7182
+        },
+        "2": {
+          "presents": 3,
+          "max_overlap_ms": 33.585
+        },
+        "3": {
+          "presents": 0,
+          "max_overlap_ms": 83.1408
+        }
+      },
+      "seat": "4",
+      "batch": "r1.level27",
+      "tick": 8966,
+      "region": "edge_only_over_50",
+      "gpu": {
+        "1": {
+          "samples": 1,
+          "span_ms": 0,
+          "busiest_engine": null,
+          "busiest_3d": null
+        },
+        "2": {
+          "samples": 1,
+          "span_ms": 0,
+          "busiest_engine": null,
+          "busiest_3d": null
+        },
+        "3": {
+          "samples": 1,
+          "span_ms": 0,
+          "busiest_engine": null,
+          "busiest_3d": null
+        },
+        "4": {
+          "samples": 1,
+          "span_ms": 0,
+          "busiest_engine": null,
+          "busiest_3d": null
+        }
+      },
+      "cpu": {
+        "inner_samples": 0,
+        "presenter_samples": [],
+        "outer": {
+          "qpc_start": 32400.1507207,
+          "qpc_end": 32400.4015772,
+          "span_ms": 250.856,
+          "process_cpu_ms": 234.375,
+          "hard_faults": 0,
+          "presenter_cpu_ms": 31.25,
+          "top_threads": [
+            {
+              "tid": 118084,
+              "name": "",
+              "cpu_ms": 46.875
+            },
+            {
+              "tid": 118268,
+              "name": "",
+              "cpu_ms": 31.25
+            },
+            {
+              "tid": 118080,
+              "name": "0xdd100001",
+              "cpu_ms": 31.25
+            },
+            {
+              "tid": 112124,
+              "name": "",
+              "cpu_ms": 31.25
+            }
+          ]
+        }
+      },
+      "wct_inside": []
+    }
+  ]
+}

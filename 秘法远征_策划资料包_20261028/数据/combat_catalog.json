@@ -1,0 +1,4230 @@
+{
+  "project": "秘法远征",
+  "as_of": "2026-10-28",
+  "status": "公开资料考据与原创命名映射，非可直接运行配置",
+  "evidence_codes": {
+    "O": "官方公开资料",
+    "C": "社区资料，未实机复核",
+    "D": "本项目设计草案"
+  },
+  "rules": [
+    "null表示未知而非零",
+    "source_name只用于考据映射，不进入玩家可见文案",
+    "当前版本应以1.2正式公告覆盖旧社区说明",
+    "部分wiki直开403，使用搜索返回的索引正文，需实机复核"
+  ],
+  "coverage": {
+    "character": 16,
+    "spell": 25,
+    "augmentation": 77,
+    "element": 5,
+    "infusion_combination": 15,
+    "relic": 24,
+    "enchantment": 20,
+    "mastery": 20,
+    "upgrade": 13
+  },
+  "items": [
+    {
+      "kind": "character",
+      "id": "CH_001",
+      "source_name": "Reginald",
+      "new_name": "闻烛",
+      "source_url": "https://thespellbrigade.wiki.gg/wiki/Reginald",
+      "evidence": "C",
+      "known_values": {
+        "starter_spell_source": "Astral Orbs",
+        "trait": {
+          "luck": 2,
+          "potion_magnet_drop_bonus_pct": 10
+        },
+        "signature_bonus": {
+          "spell_size_pct": 25,
+          "cooldown_label_pct": -12
+        },
+        "unlock": "默认",
+        "base_health": null,
+        "base_move_speed": null,
+        "starter_spell_id": "SP_003"
+      },
+      "unknowns": [
+        "基础属性、被动实际结算顺序需实机核验；有些页面沿用冷却旧术语"
+      ]
+    },
+    {
+      "kind": "character",
+      "id": "CH_002",
+      "source_name": "Sun Mage",
+      "new_name": "赫照",
+      "source_url": "https://thespellbrigade.wiki.gg/wiki/Sun_Mage",
+      "evidence": "C",
+      "known_values": {
+        "starter_spell_source": "Solar Pulse",
+        "trait": {
+          "dodge_pct": 7,
+          "road_hazard_move_pct": 7,
+          "hitbox_pct": -25
+        },
+        "signature_bonus": {
+          "spell_size_pct": 33
+        },
+        "unlock": "累计闪避5次",
+        "base_health": null,
+        "base_move_speed": null,
+        "starter_spell_id": "SP_018"
+      },
+      "unknowns": [
+        "基础属性、被动实际结算顺序需实机核验；有些页面沿用冷却旧术语"
+      ]
+    },
+    {
+      "kind": "character",
+      "id": "CH_003",
+      "source_name": "Moon Mage",
+      "new_name": "弦舟",
+      "source_url": "https://thespellbrigade.wiki.gg/wiki/Moon_Mage",
+      "evidence": "C",
+      "known_values": {
+        "starter_spell_source": "Moonerang",
+        "trait": {
+          "spell_infusion_level_advance": 1,
+          "xp_gain_pct": 3
+        },
+        "signature_bonus": {
+          "spell_size_pct": 25,
+          "range_pct": 12
+        },
+        "unlock": "累计升级90次",
+        "base_health": null,
+        "base_move_speed": null,
+        "starter_spell_id": "SP_012"
+      },
+      "unknowns": [
+        "基础属性、被动实际结算顺序需实机核验；有些页面沿用冷却旧术语"
+      ]
+    },
+    {
+      "kind": "character",
+      "id": "CH_004",
+      "source_name": "Ludwig",
+      "new_name": "铎砧",
+      "source_url": "https://thespellbrigade.wiki.gg/wiki/Ludwig",
+      "evidence": "C",
+      "known_values": {
+        "starter_spell_source": "Arcane Broadsword",
+        "trait": {
+          "element_effect_immune": true,
+          "hitbox_pct": 25,
+          "armor": 12,
+          "move_pct": -10
+        },
+        "signature_bonus": {
+          "spell_size_pct": 25,
+          "cooldown_label_pct": -8
+        },
+        "unlock": "累计承受18000伤害",
+        "base_health": null,
+        "base_move_speed": null,
+        "starter_spell_id": "SP_002"
+      },
+      "unknowns": [
+        "基础属性、被动实际结算顺序需实机核验；有些页面沿用冷却旧术语"
+      ]
+    },
+    {
+      "kind": "character",
+      "id": "CH_005",
+      "source_name": "Aldric",
+      "new_name": "岑愈",
+      "source_url": "https://thespellbrigade.wiki.gg/wiki/Aldric",
+      "evidence": "C",
+      "known_values": {
+        "starter_spell_source": "Aether Beam",
+        "trait": {
+          "revive_speed_pct": 60,
+          "regen": 1,
+          "heal_efficiency_pct": 25
+        },
+        "signature_bonus": {
+          "damage_pct": 8,
+          "cooldown_label_pct": -4
+        },
+        "unlock": "累计治疗10000",
+        "base_health": null,
+        "base_move_speed": null,
+        "starter_spell_id": "SP_001"
+      },
+      "unknowns": [
+        "基础属性、被动实际结算顺序需实机核验；有些页面沿用冷却旧术语"
+      ]
+    },
+    {
+      "kind": "character",
+      "id": "CH_006",
+      "source_name": "Wizard King",
+      "new_name": "缇衡",
+      "source_url": "https://thespellbrigade.wiki.gg/wiki/Wizard_King",
+      "evidence": "C",
+      "known_values": {
+        "starter_spell_source": "Magic Missile",
+        "trait": {
+          "crit_chance_pct": 10
+        },
+        "signature_bonus": {
+          "duration_pct": 20,
+          "cooldown_label_pct": -8,
+          "spell_size_pct": 8
+        },
+        "unlock": "累计6000次暴击",
+        "base_health": null,
+        "base_move_speed": null,
+        "starter_spell_id": "SP_011"
+      },
+      "unknowns": [
+        "基础属性、被动实际结算顺序需实机核验；有些页面沿用冷却旧术语"
+      ]
+    },
+    {
+      "kind": "character",
+      "id": "CH_007",
+      "source_name": "Kavin",
+      "new_name": "砾默",
+      "source_url": "https://thespellbrigade.wiki.gg/wiki/Kavin",
+      "evidence": "C",
+      "known_values": {
+        "starter_spell_source": "Rocky Road",
+        "trait": {
+          "damage_to_xp_label_pct": 0.025
+        },
+        "signature_bonus": {
+          "spell_size_pct": 33,
+          "damage_pct": 8
+        },
+        "unlock": "累计自伤7000",
+        "base_health": null,
+        "base_move_speed": null,
+        "starter_spell_id": "SP_015"
+      },
+      "unknowns": [
+        "基础属性、被动实际结算顺序需实机核验；有些页面沿用冷却旧术语"
+      ]
+    },
+    {
+      "kind": "character",
+      "id": "CH_008",
+      "source_name": "Maggie",
+      "new_name": "翎探",
+      "source_url": "https://thespellbrigade.wiki.gg/wiki/Maggie",
+      "evidence": "C",
+      "known_values": {
+        "starter_spell_source": "Aurora Wings",
+        "trait": {
+          "early_objective_reveal": true,
+          "pickup_reveal": true
+        },
+        "signature_bonus": {
+          "cooldown_label_pct": -12
+        },
+        "unlock": "20次任务剩余至少50秒完成",
+        "base_health": null,
+        "base_move_speed": null,
+        "starter_spell_id": "SP_004"
+      },
+      "unknowns": [
+        "基础属性、被动实际结算顺序需实机核验；有些页面沿用冷却旧术语"
+      ]
+    },
+    {
+      "kind": "character",
+      "id": "CH_009",
+      "source_name": "Hatti",
+      "new_name": "巉冠",
+      "source_url": "https://thespellbrigade.wiki.gg/wiki/Hatti",
+      "evidence": "C",
+      "known_values": {
+        "starter_spell_source": "Cardinal Runes",
+        "trait": {
+          "damage_pct": 6,
+          "max_health": -300,
+          "element_vulnerability_pct": 15
+        },
+        "signature_bonus": {
+          "spell_size_pct": 20,
+          "duration_pct": 12,
+          "cooldown_label_pct": -8
+        },
+        "unlock": "半血及以下击杀累计40000",
+        "base_health": null,
+        "base_move_speed": null,
+        "starter_spell_id": "SP_006"
+      },
+      "unknowns": [
+        "基础属性、被动实际结算顺序需实机核验；有些页面沿用冷却旧术语"
+      ]
+    },
+    {
+      "kind": "character",
+      "id": "CH_010",
+      "source_name": "Balthazar",
+      "new_name": "宿夜",
+      "source_url": "https://thespellbrigade.wiki.gg/wiki/Balthazar",
+      "evidence": "C",
+      "known_values": {
+        "starter_spell_source": "Talon Slash",
+        "trait": {
+          "signature_lifesteal": true,
+          "revive_while_downed": true
+        },
+        "signature_bonus": {
+          "spell_size_pct": 35,
+          "damage_pct": 12
+        },
+        "unlock": "累计死亡99次",
+        "base_health": null,
+        "base_move_speed": null,
+        "starter_spell_id": "SP_021"
+      },
+      "unknowns": [
+        "基础属性、被动实际结算顺序需实机核验；有些页面沿用冷却旧术语"
+      ]
+    },
+    {
+      "kind": "character",
+      "id": "CH_011",
+      "source_name": "Star Mage",
+      "new_name": "曜砂",
+      "source_url": "https://thespellbrigade.wiki.gg/wiki/Star_Mage",
+      "evidence": "C",
+      "known_values": {
+        "starter_spell_source": "Falling Stars",
+        "trait": {
+          "element_damage_pct": 15
+        },
+        "signature_bonus": {
+          "cooldown_label_pct": -12
+        },
+        "unlock": "累计升级日/月类初始术式300次",
+        "base_health": null,
+        "base_move_speed": null,
+        "starter_spell_id": "SP_008"
+      },
+      "unknowns": [
+        "基础属性、被动实际结算顺序需实机核验；有些页面沿用冷却旧术语"
+      ]
+    },
+    {
+      "kind": "character",
+      "id": "CH_012",
+      "source_name": "Bryony",
+      "new_name": "苔露",
+      "source_url": "https://thespellbrigade.wiki.gg/wiki/Bryony",
+      "evidence": "C",
+      "known_values": {
+        "starter_spell_source": "Vengeful Sprout",
+        "trait": {
+          "potion_heal_pct": 20,
+          "magnet_all_orbs": true,
+          "pickup_range_pct": 12
+        },
+        "signature_bonus": {
+          "spell_size_pct": 25,
+          "damage_rate_pct": 12
+        },
+        "unlock": "累计收集80000灵屑",
+        "base_health": null,
+        "base_move_speed": null,
+        "starter_spell_id": "SP_022"
+      },
+      "unknowns": [
+        "基础属性、被动实际结算顺序需实机核验；有些页面沿用冷却旧术语"
+      ]
+    },
+    {
+      "kind": "character",
+      "id": "CH_013",
+      "source_name": "Campanelli",
+      "new_name": "巡笙",
+      "source_url": "https://thespellbrigade.wiki.gg/wiki/Campanelli",
+      "evidence": "C",
+      "known_values": {
+        "starter_spell_source": "Phantom Blades",
+        "trait": {
+          "move_pct": 10,
+          "revive_beam_enhanced": true
+        },
+        "signature_bonus": {
+          "spell_size_pct": 25,
+          "cooldown_label_pct": -12
+        },
+        "unlock": "累计施法100000次",
+        "base_health": null,
+        "base_move_speed": null,
+        "starter_spell_id": "SP_014"
+      },
+      "unknowns": [
+        "基础属性、被动实际结算顺序需实机核验；有些页面沿用冷却旧术语"
+      ]
+    },
+    {
+      "kind": "character",
+      "id": "CH_014",
+      "source_name": "Pipwick",
+      "new_name": "笛偶",
+      "source_url": "https://thespellbrigade.wiki.gg/wiki/Pipwick",
+      "evidence": "C",
+      "known_values": {
+        "starter_spell_source": "Impish Havoc",
+        "trait": {
+          "random_infusion_chance": null,
+          "crit_damage_pct": 5,
+          "crit_chance_pct": -3
+        },
+        "signature_bonus": {
+          "duration_pct": 12
+        },
+        "unlock": "累计暴击伤害1235813",
+        "base_health": null,
+        "base_move_speed": null,
+        "starter_spell_id": "SP_010"
+      },
+      "unknowns": [
+        "基础属性、被动实际结算顺序需实机核验；有些页面沿用冷却旧术语"
+      ]
+    },
+    {
+      "kind": "character",
+      "id": "CH_015",
+      "source_name": "Knelly",
+      "new_name": "震瓷",
+      "source_url": "https://thespellbrigade.wiki.gg/wiki/Knelly",
+      "evidence": "C",
+      "known_values": {
+        "starter_spell_source": "Bell March",
+        "trait": {
+          "retaliation": true,
+          "death_explosion": true
+        },
+        "signature_bonus": {
+          "cast_speed_pct": 12
+        },
+        "unlock": "累计使35个术式获得爆炸改造",
+        "base_health": null,
+        "base_move_speed": null,
+        "starter_spell_id": "SP_005"
+      },
+      "unknowns": [
+        "基础属性、被动实际结算顺序需实机核验；有些页面沿用冷却旧术语"
+      ]
+    },
+    {
+      "kind": "character",
+      "id": "CH_016",
+      "source_name": "Eugenie",
+      "new_name": "灯蜃",
+      "source_url": "https://thespellbrigade.wiki.gg/wiki/Eugenie",
+      "evidence": "C",
+      "known_values": {
+        "starter_spell_source": "Seismic Slam",
+        "trait": {
+          "spell_size_pct": 25,
+          "damage_pct": 10
+        },
+        "signature_bonus": {
+          "spell_size_pct": 25,
+          "damage_pct": 10
+        },
+        "unlock": "无伤完成8次任务",
+        "base_health": null,
+        "base_move_speed": null,
+        "starter_spell_id": "SP_017"
+      },
+      "unknowns": [
+        "基础属性、被动实际结算顺序需实机核验；有些页面沿用冷却旧术语"
+      ]
+    },
+    {
+      "kind": "spell",
+      "id": "SP_001",
+      "source_name": "Aether Beam",
+      "new_name": "引灯束",
+      "source_url": "https://thespellbrigade.wiki.gg/wiki/Aether_Beam",
+      "evidence": "C",
+      "known_values": {
+        "base_damage": 104,
+        "casts_per_second": 1.9,
+        "size_source_unit": null,
+        "range_source_unit": 7.5,
+        "lifetime_seconds": null,
+        "mechanic": "锁定近敌的持续光束",
+        "current_version_verified": false
+      },
+      "unknowns": [
+        "基础数值所对应版本未锁定",
+        "Y3长度换算、命中间隔、友伤倍率、治疗倍率需实机核验"
+      ]
+    },
+    {
+      "kind": "augmentation",
+      "id": "AU_001",
+      "source_name": "Healing Beam",
+      "new_name": "回生束",
+      "source_url": "https://thespellbrigade.wiki.gg/wiki/Aether_Beam",
+      "evidence": "C",
+      "known_values": {
+        "spell_id": "SP_001",
+        "behavior": "治疗队友",
+        "max_stacks": null,
+        "coefficient": null
+      },
+      "unknowns": [
+        "叠加上限及系数未逐项确认"
+      ]
+    },
+    {
+      "kind": "augmentation",
+      "id": "AU_002",
+      "source_name": "Multi Beam",
+      "new_name": "岔光束",
+      "source_url": "https://thespellbrigade.wiki.gg/wiki/Aether_Beam",
+      "evidence": "C",
+      "known_values": {
+        "spell_id": "SP_001",
+        "behavior": "增加光束数",
+        "max_stacks": 6,
+        "coefficient": null,
+        "max_projectiles": 7,
+        "added_total_damage_per_stack_pct": 20
+      },
+      "unknowns": [
+        "叠加上限及系数未逐项确认"
+      ]
+    },
+    {
+      "kind": "augmentation",
+      "id": "AU_003",
+      "source_name": "Seeking Beam",
+      "new_name": "索魁束",
+      "source_url": "https://thespellbrigade.wiki.gg/wiki/Aether_Beam",
+      "evidence": "C",
+      "known_values": {
+        "spell_id": "SP_001",
+        "behavior": "优先最高血量目标",
+        "max_stacks": null,
+        "coefficient": null,
+        "damage_pct": 35
+      },
+      "unknowns": [
+        "叠加上限及系数未逐项确认"
+      ]
+    },
+    {
+      "kind": "spell",
+      "id": "SP_002",
+      "source_name": "Arcane Broadsword",
+      "new_name": "巡刃环",
+      "source_url": "https://thespellbrigade.wiki.gg/wiki/Arcane_Broadsword",
+      "evidence": "C",
+      "known_values": {
+        "base_damage": 128,
+        "casts_per_second": 0.2,
+        "size_source_unit": 1.84,
+        "range_source_unit": null,
+        "lifetime_seconds": null,
+        "mechanic": "绕身旋转两圈的近身刀刃",
+        "current_version_verified": false
+      },
+      "unknowns": [
+        "基础数值所对应版本未锁定",
+        "Y3长度换算、命中间隔、友伤倍率、治疗倍率需实机核验"
+      ]
+    },
+    {
+      "kind": "augmentation",
+      "id": "AU_004",
+      "source_name": "Sword Heft",
+      "new_name": "沉锋",
+      "source_url": "https://thespellbrigade.wiki.gg/wiki/Arcane_Broadsword",
+      "evidence": "C",
+      "known_values": {
+        "spell_id": "SP_002",
+        "behavior": "降低转速扩大刀刃",
+        "max_stacks": 3,
+        "coefficient": null,
+        "rotation_speed_per_stack_pct": -25
+      },
+      "unknowns": [
+        "叠加上限及系数未逐项确认"
+      ]
+    },
+    {
+      "kind": "augmentation",
+      "id": "AU_005",
+      "source_name": "Sword Brace",
+      "new_name": "驻锋",
+      "source_url": "https://thespellbrigade.wiki.gg/wiki/Arcane_Broadsword",
+      "evidence": "C",
+      "known_values": {
+        "spell_id": "SP_002",
+        "behavior": "站定增伤",
+        "max_stacks": 4,
+        "coefficient": null,
+        "stationary_damage_per_stack_pct": 25
+      },
+      "unknowns": [
+        "叠加上限及系数未逐项确认"
+      ]
+    },
+    {
+      "kind": "augmentation",
+      "id": "AU_006",
+      "source_name": "Sword Forge",
+      "new_name": "展锋",
+      "source_url": "https://thespellbrigade.wiki.gg/wiki/Arcane_Broadsword",
+      "evidence": "C",
+      "known_values": {
+        "spell_id": "SP_002",
+        "behavior": "存续期间长大",
+        "max_stacks": null,
+        "coefficient": null
+      },
+      "unknowns": [
+        "叠加上限及系数未逐项确认"
+      ]
+    },
+    {
+      "kind": "spell",
+      "id": "SP_003",
+      "source_name": "Astral Orbs",
+      "new_name": "逐影珠",
+      "source_url": "https://thespellbrigade.wiki.gg/wiki/Astral_Orbs",
+      "evidence": "C",
+      "known_values": {
+        "base_damage": 170,
+        "casts_per_second": 1.15,
+        "size_source_unit": null,
+        "range_source_unit": 7.5,
+        "lifetime_seconds": null,
+        "mechanic": "寻找敌人的球形弹体",
+        "current_version_verified": false
+      },
+      "unknowns": [
+        "基础数值所对应版本未锁定",
+        "Y3长度换算、命中间隔、友伤倍率、治疗倍率需实机核验"
+      ]
+    },
+    {
+      "kind": "augmentation",
+      "id": "AU_007",
+      "source_name": "Orb Burst",
+      "new_name": "珠串",
+      "source_url": "https://thespellbrigade.wiki.gg/wiki/Astral_Orbs",
+      "evidence": "C",
+      "known_values": {
+        "spell_id": "SP_003",
+        "behavior": "连发",
+        "max_stacks": null,
+        "coefficient": null
+      },
+      "unknowns": [
+        "叠加上限及系数未逐项确认"
+      ]
+    },
+    {
+      "kind": "augmentation",
+      "id": "AU_008",
+      "source_name": "Orb Split",
+      "new_name": "珠裂",
+      "source_url": "https://thespellbrigade.wiki.gg/wiki/Astral_Orbs",
+      "evidence": "C",
+      "known_values": {
+        "spell_id": "SP_003",
+        "behavior": "命中或寿终分裂",
+        "max_stacks": 6,
+        "coefficient": null
+      },
+      "unknowns": [
+        "叠加上限及系数未逐项确认"
+      ]
+    },
+    {
+      "kind": "augmentation",
+      "id": "AU_009",
+      "source_name": "Seeking Orbs",
+      "new_name": "珠猎",
+      "source_url": "https://steamcommunity.com/games/2904000/announcements/detail/499478556610396578",
+      "evidence": "O",
+      "known_values": {
+        "spell_id": "SP_003",
+        "behavior": "优先最高血量",
+        "max_stacks": null,
+        "coefficient": null,
+        "damage_pct": 35
+      },
+      "unknowns": [
+        "叠加上限及系数未逐项确认"
+      ]
+    },
+    {
+      "kind": "spell",
+      "id": "SP_004",
+      "source_name": "Aurora Wings",
+      "new_name": "游翎",
+      "source_url": "https://thespellbrigade.wiki.gg/wiki/Aurora_Wings",
+      "evidence": "C",
+      "known_values": {
+        "base_damage": 165,
+        "casts_per_second": 0.4,
+        "size_source_unit": null,
+        "range_source_unit": 8,
+        "lifetime_seconds": null,
+        "mechanic": "连续追击多个目标的飞行造物",
+        "current_version_verified": false
+      },
+      "unknowns": [
+        "基础数值所对应版本未锁定",
+        "Y3长度换算、命中间隔、友伤倍率、治疗倍率需实机核验"
+      ]
+    },
+    {
+      "kind": "augmentation",
+      "id": "AU_010",
+      "source_name": "Healing Wings",
+      "new_name": "护翎",
+      "source_url": "https://thespellbrigade.wiki.gg/wiki/Aurora_Wings",
+      "evidence": "C",
+      "known_values": {
+        "spell_id": "SP_004",
+        "behavior": "治疗队友",
+        "max_stacks": null,
+        "coefficient": null
+      },
+      "unknowns": [
+        "叠加上限及系数未逐项确认"
+      ]
+    },
+    {
+      "kind": "augmentation",
+      "id": "AU_011",
+      "source_name": "Relentless Wings",
+      "new_name": "续翎",
+      "source_url": "https://thespellbrigade.wiki.gg/wiki/Aurora_Wings",
+      "evidence": "C",
+      "known_values": {
+        "spell_id": "SP_004",
+        "behavior": "增加追击目标",
+        "max_stacks": 3,
+        "coefficient": null,
+        "max_targets": 6
+      },
+      "unknowns": [
+        "叠加上限及系数未逐项确认"
+      ]
+    },
+    {
+      "kind": "augmentation",
+      "id": "AU_012",
+      "source_name": "Explosive Wings",
+      "new_name": "裂翎",
+      "source_url": "https://thespellbrigade.wiki.gg/wiki/Aurora_Wings",
+      "evidence": "C",
+      "known_values": {
+        "spell_id": "SP_004",
+        "behavior": "寿终爆炸",
+        "max_stacks": null,
+        "coefficient": null,
+        "explosion_damage_multiplier": 1
+      },
+      "unknowns": [
+        "叠加上限及系数未逐项确认"
+      ]
+    },
+    {
+      "kind": "spell",
+      "id": "SP_005",
+      "source_name": "Bell March",
+      "new_name": "行震印",
+      "source_url": "https://steamcommunity.com/app/2904000/discussions/0/838375696283925463/",
+      "evidence": "C",
+      "known_values": {
+        "base_damage": null,
+        "casts_per_second": null,
+        "size_source_unit": null,
+        "range_source_unit": null,
+        "lifetime_seconds": null,
+        "mechanic": "落地后由巡灯者接触激活的爆炸印记",
+        "current_version_verified": false
+      },
+      "unknowns": [
+        "基础数值所对应版本未锁定",
+        "Y3长度换算、命中间隔、友伤倍率、治疗倍率需实机核验",
+        "普通玩家讨论说明接触触发，需实机复核"
+      ]
+    },
+    {
+      "kind": "spell",
+      "id": "SP_006",
+      "source_name": "Cardinal Runes",
+      "new_name": "四向契石",
+      "source_url": "https://thespellbrigade.wiki.gg/wiki/Cardinal_Runes",
+      "evidence": "C",
+      "known_values": {
+        "base_damage": 118,
+        "casts_per_second": 1.46,
+        "size_source_unit": 0.95,
+        "range_source_unit": null,
+        "lifetime_seconds": null,
+        "mechanic": "每次向四个方向发射",
+        "current_version_verified": false
+      },
+      "unknowns": [
+        "基础数值所对应版本未锁定",
+        "Y3长度换算、命中间隔、友伤倍率、治疗倍率需实机核验"
+      ]
+    },
+    {
+      "kind": "augmentation",
+      "id": "AU_013",
+      "source_name": "Multi-Rune",
+      "new_name": "增契",
+      "source_url": "https://thespellbrigade.wiki.gg/wiki/Cardinal_Runes",
+      "evidence": "C",
+      "known_values": {
+        "spell_id": "SP_006",
+        "behavior": "增加投射物",
+        "max_stacks": 6,
+        "coefficient": null,
+        "max_projectiles": 10
+      },
+      "unknowns": [
+        "叠加上限及系数未逐项确认"
+      ]
+    },
+    {
+      "kind": "augmentation",
+      "id": "AU_014",
+      "source_name": "Rune Burst",
+      "new_name": "契连",
+      "source_url": "https://thespellbrigade.wiki.gg/wiki/Cardinal_Runes",
+      "evidence": "C",
+      "known_values": {
+        "spell_id": "SP_006",
+        "behavior": "连发",
+        "max_stacks": null,
+        "coefficient": null
+      },
+      "unknowns": [
+        "叠加上限及系数未逐项确认"
+      ]
+    },
+    {
+      "kind": "augmentation",
+      "id": "AU_015",
+      "source_name": "Rune Spiral",
+      "new_name": "回契",
+      "source_url": "https://thespellbrigade.wiki.gg/wiki/Cardinal_Runes",
+      "evidence": "C",
+      "known_values": {
+        "spell_id": "SP_006",
+        "behavior": "旋转出射",
+        "max_stacks": null,
+        "coefficient": null,
+        "cast_speed_pct": 15
+      },
+      "unknowns": [
+        "叠加上限及系数未逐项确认"
+      ]
+    },
+    {
+      "kind": "spell",
+      "id": "SP_007",
+      "source_name": "Chthonic Charge",
+      "new_name": "伏燃印",
+      "source_url": "https://thespellbrigade.wiki.gg/wiki/Chthonic_Charge",
+      "evidence": "C",
+      "known_values": {
+        "base_damage": 134,
+        "casts_per_second": 0.6,
+        "size_source_unit": 1.7,
+        "range_source_unit": null,
+        "lifetime_seconds": null,
+        "mechanic": "接触或计时触发的地面爆破",
+        "current_version_verified": false
+      },
+      "unknowns": [
+        "基础数值所对应版本未锁定",
+        "Y3长度换算、命中间隔、友伤倍率、治疗倍率需实机核验"
+      ]
+    },
+    {
+      "kind": "augmentation",
+      "id": "AU_016",
+      "source_name": "Chthonic Healing",
+      "new_name": "返生印",
+      "source_url": "https://thespellbrigade.wiki.gg/wiki/Chthonic_Charge",
+      "evidence": "C",
+      "known_values": {
+        "spell_id": "SP_007",
+        "behavior": "治疗",
+        "max_stacks": null,
+        "coefficient": null
+      },
+      "unknowns": [
+        "叠加上限及系数未逐项确认"
+      ]
+    },
+    {
+      "kind": "augmentation",
+      "id": "AU_017",
+      "source_name": "Chthonic Burst",
+      "new_name": "连伏印",
+      "source_url": "https://thespellbrigade.wiki.gg/wiki/Chthonic_Charge",
+      "evidence": "C",
+      "known_values": {
+        "spell_id": "SP_007",
+        "behavior": "连续布置",
+        "max_stacks": null,
+        "coefficient": null
+      },
+      "unknowns": [
+        "叠加上限及系数未逐项确认"
+      ]
+    },
+    {
+      "kind": "augmentation",
+      "id": "AU_018",
+      "source_name": "Chthonic Stalking",
+      "new_name": "逐迹印",
+      "source_url": "https://thespellbrigade.wiki.gg/wiki/Chthonic_Charge",
+      "evidence": "C",
+      "known_values": {
+        "spell_id": "SP_007",
+        "behavior": "缓慢追踪",
+        "max_stacks": null,
+        "coefficient": null
+      },
+      "unknowns": [
+        "叠加上限及系数未逐项确认"
+      ]
+    },
+    {
+      "kind": "spell",
+      "id": "SP_008",
+      "source_name": "Falling Stars",
+      "new_name": "坠辉",
+      "source_url": "https://thespellbrigade.wiki.gg/wiki/Falling_Stars",
+      "evidence": "C",
+      "known_values": {
+        "base_damage": 201,
+        "casts_per_second": 0.87,
+        "size_source_unit": null,
+        "range_source_unit": 13,
+        "lifetime_seconds": null,
+        "mechanic": "从空中落向敌人的打击",
+        "current_version_verified": false
+      },
+      "unknowns": [
+        "基础数值所对应版本未锁定",
+        "Y3长度换算、命中间隔、友伤倍率、治疗倍率需实机核验"
+      ]
+    },
+    {
+      "kind": "augmentation",
+      "id": "AU_019",
+      "source_name": "Explosive Star",
+      "new_name": "落辉裂",
+      "source_url": "https://thespellbrigade.wiki.gg/wiki/Falling_Stars",
+      "evidence": "C",
+      "known_values": {
+        "spell_id": "SP_008",
+        "behavior": "落地爆炸",
+        "max_stacks": null,
+        "coefficient": null,
+        "explosion_damage_multiplier": 0.5
+      },
+      "unknowns": [
+        "叠加上限及系数未逐项确认"
+      ]
+    },
+    {
+      "kind": "augmentation",
+      "id": "AU_020",
+      "source_name": "Multi-Star",
+      "new_name": "群辉",
+      "source_url": "https://thespellbrigade.wiki.gg/wiki/Falling_Stars",
+      "evidence": "C",
+      "known_values": {
+        "spell_id": "SP_008",
+        "behavior": "增加落点",
+        "max_stacks": 6,
+        "coefficient": null,
+        "max_projectiles": 7,
+        "added_total_damage_per_stack_pct": 10
+      },
+      "unknowns": [
+        "叠加上限及系数未逐项确认"
+      ]
+    },
+    {
+      "kind": "augmentation",
+      "id": "AU_021",
+      "source_name": "Seeking Star",
+      "new_name": "猎辉",
+      "source_url": "https://thespellbrigade.wiki.gg/wiki/Falling_Stars",
+      "evidence": "C",
+      "known_values": {
+        "spell_id": "SP_008",
+        "behavior": "优先最高血量",
+        "max_stacks": null,
+        "coefficient": null,
+        "damage_pct": 35
+      },
+      "unknowns": [
+        "叠加上限及系数未逐项确认"
+      ]
+    },
+    {
+      "kind": "spell",
+      "id": "SP_009",
+      "source_name": "Hex Bomb",
+      "new_name": "抛烬弹",
+      "source_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1836506165565534",
+      "evidence": "O",
+      "known_values": {
+        "base_damage": null,
+        "casts_per_second": null,
+        "size_source_unit": null,
+        "range_source_unit": null,
+        "lifetime_seconds": null,
+        "mechanic": "具有弹跳与分裂刻印；基础弹道及参数未取得",
+        "current_version_verified": false
+      },
+      "unknowns": [
+        "基础数值所对应版本未锁定",
+        "Y3长度换算、命中间隔、友伤倍率、治疗倍率需实机核验"
+      ]
+    },
+    {
+      "kind": "spell",
+      "id": "SP_010",
+      "source_name": "Impish Havoc",
+      "new_name": "巡火偶",
+      "source_url": "https://thespellbrigade.wiki.gg/wiki/Impish_Havoc",
+      "evidence": "C",
+      "known_values": {
+        "base_damage": 128,
+        "casts_per_second": 0.21,
+        "size_source_unit": null,
+        "range_source_unit": null,
+        "lifetime_seconds": 4.4,
+        "mechanic": "召唤主动攻击敌人的小型随从",
+        "current_version_verified": false
+      },
+      "unknowns": [
+        "基础数值所对应版本未锁定",
+        "Y3长度换算、命中间隔、友伤倍率、治疗倍率需实机核验"
+      ]
+    },
+    {
+      "kind": "augmentation",
+      "id": "AU_022",
+      "source_name": "Mult-Imp-Ly",
+      "new_name": "添偶",
+      "source_url": "https://thespellbrigade.wiki.gg/wiki/Impish_Havoc",
+      "evidence": "C",
+      "known_values": {
+        "spell_id": "SP_010",
+        "behavior": "增加随从",
+        "max_stacks": 6,
+        "coefficient": null,
+        "max_minions": 7
+      },
+      "unknowns": [
+        "叠加上限及系数未逐项确认"
+      ]
+    },
+    {
+      "kind": "augmentation",
+      "id": "AU_023",
+      "source_name": "Explosive Imps",
+      "new_name": "偶爆",
+      "source_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1842846814440041",
+      "evidence": "O",
+      "known_values": {
+        "spell_id": "SP_010",
+        "behavior": "寿终爆炸",
+        "max_stacks": null,
+        "coefficient": null,
+        "explosion_damage_multiplier": 1.5
+      },
+      "unknowns": [
+        "叠加上限及系数未逐项确认"
+      ]
+    },
+    {
+      "kind": "augmentation",
+      "id": "AU_024",
+      "source_name": "Impish Ambush",
+      "new_name": "伏偶",
+      "source_url": "https://thespellbrigade.wiki.gg/wiki/Impish_Havoc",
+      "evidence": "C",
+      "known_values": {
+        "spell_id": "SP_010",
+        "behavior": "首次攻击必暴",
+        "max_stacks": null,
+        "coefficient": null,
+        "first_hit_guaranteed_crit": true,
+        "crit_damage_pct": 100
+      },
+      "unknowns": [
+        "叠加上限及系数未逐项确认"
+      ]
+    },
+    {
+      "kind": "spell",
+      "id": "SP_011",
+      "source_name": "Magic Missile",
+      "new_name": "贯烛矢",
+      "source_url": "https://thespellbrigade.wiki.gg/wiki/Magic_Missile",
+      "evidence": "C",
+      "known_values": {
+        "base_damage": 140,
+        "casts_per_second": 0.44,
+        "size_source_unit": 0.98,
+        "range_source_unit": 9,
+        "lifetime_seconds": null,
+        "mechanic": "直线穿透投射物",
+        "current_version_verified": false
+      },
+      "unknowns": [
+        "基础数值所对应版本未锁定",
+        "Y3长度换算、命中间隔、友伤倍率、治疗倍率需实机核验"
+      ]
+    },
+    {
+      "kind": "augmentation",
+      "id": "AU_025",
+      "source_name": "Explosive Missile",
+      "new_name": "矢爆",
+      "source_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1842846814440041",
+      "evidence": "O",
+      "known_values": {
+        "spell_id": "SP_011",
+        "behavior": "寿终爆炸",
+        "max_stacks": null,
+        "coefficient": null,
+        "explosion_damage_multiplier": 0.7
+      },
+      "unknowns": [
+        "叠加上限及系数未逐项确认"
+      ]
+    },
+    {
+      "kind": "augmentation",
+      "id": "AU_026",
+      "source_name": "Missile Split",
+      "new_name": "矢岔",
+      "source_url": "https://thespellbrigade.wiki.gg/wiki/Magic_Missile",
+      "evidence": "C",
+      "known_values": {
+        "spell_id": "SP_011",
+        "behavior": "寿终分裂",
+        "max_stacks": 6,
+        "coefficient": null
+      },
+      "unknowns": [
+        "叠加上限及系数未逐项确认"
+      ]
+    },
+    {
+      "kind": "augmentation",
+      "id": "AU_027",
+      "source_name": "Seeking Missile",
+      "new_name": "矢猎",
+      "source_url": "https://thespellbrigade.wiki.gg/wiki/Magic_Missile",
+      "evidence": "C",
+      "known_values": {
+        "spell_id": "SP_011",
+        "behavior": "优先最高血量",
+        "max_stacks": null,
+        "coefficient": null,
+        "lifetime_pct": 20
+      },
+      "unknowns": [
+        "叠加上限及系数未逐项确认"
+      ]
+    },
+    {
+      "kind": "spell",
+      "id": "SP_012",
+      "source_name": "Moonerang",
+      "new_name": "回弦刃",
+      "source_url": "https://thespellbrigade.wiki.gg/wiki/Moonerang",
+      "evidence": "C",
+      "known_values": {
+        "base_damage": 57,
+        "casts_per_second": 0.53,
+        "size_source_unit": 0.95,
+        "range_source_unit": 4.85,
+        "lifetime_seconds": null,
+        "mechanic": "飞出后返回的刃体",
+        "current_version_verified": false
+      },
+      "unknowns": [
+        "基础数值所对应版本未锁定",
+        "Y3长度换算、命中间隔、友伤倍率、治疗倍率需实机核验"
+      ]
+    },
+    {
+      "kind": "augmentation",
+      "id": "AU_028",
+      "source_name": "Linger Moon",
+      "new_name": "远驻",
+      "source_url": "https://thespellbrigade.wiki.gg/wiki/Moonerang",
+      "evidence": "C",
+      "known_values": {
+        "spell_id": "SP_012",
+        "behavior": "远端减速",
+        "max_stacks": null,
+        "coefficient": null
+      },
+      "unknowns": [
+        "叠加上限及系数未逐项确认"
+      ]
+    },
+    {
+      "kind": "augmentation",
+      "id": "AU_029",
+      "source_name": "Apex Moon",
+      "new_name": "极锋",
+      "source_url": "https://thespellbrigade.wiki.gg/wiki/Moonerang",
+      "evidence": "C",
+      "known_values": {
+        "spell_id": "SP_012",
+        "behavior": "远端必暴",
+        "max_stacks": null,
+        "coefficient": null,
+        "far_end_guaranteed_crit": true,
+        "crit_damage_pct": 100
+      },
+      "unknowns": [
+        "叠加上限及系数未逐项确认"
+      ]
+    },
+    {
+      "kind": "augmentation",
+      "id": "AU_030",
+      "source_name": "Seeking Moonerang",
+      "new_name": "索锋",
+      "source_url": "https://thespellbrigade.wiki.gg/wiki/Moonerang",
+      "evidence": "C",
+      "known_values": {
+        "spell_id": "SP_012",
+        "behavior": "追最高血量",
+        "max_stacks": null,
+        "coefficient": null,
+        "damage_pct": 35
+      },
+      "unknowns": [
+        "叠加上限及系数未逐项确认"
+      ]
+    },
+    {
+      "kind": "augmentation",
+      "id": "AU_031",
+      "source_name": "Yoyo Moon",
+      "new_name": "背返",
+      "source_url": "https://thespellbrigade.wiki.gg/wiki/Moonerang",
+      "evidence": "C",
+      "known_values": {
+        "spell_id": "SP_012",
+        "behavior": "返回后反向再飞",
+        "max_stacks": null,
+        "coefficient": null
+      },
+      "unknowns": [
+        "叠加上限及系数未逐项确认"
+      ]
+    },
+    {
+      "kind": "spell",
+      "id": "SP_013",
+      "source_name": "Necro Whirl",
+      "new_name": "蚀光涡",
+      "source_url": "https://thespellbrigade.wiki.gg/wiki/Necro_Whirl",
+      "evidence": "C",
+      "known_values": {
+        "base_damage": 40,
+        "casts_per_second": 0.25,
+        "size_source_unit": 2,
+        "range_source_unit": 13,
+        "lifetime_seconds": 1.5,
+        "mechanic": "范围持续伤害场",
+        "current_version_verified": false
+      },
+      "unknowns": [
+        "基础数值所对应版本未锁定",
+        "Y3长度换算、命中间隔、友伤倍率、治疗倍率需实机核验"
+      ]
+    },
+    {
+      "kind": "augmentation",
+      "id": "AU_032",
+      "source_name": "Healing Whirl",
+      "new_name": "回生涡",
+      "source_url": "https://thespellbrigade.wiki.gg/wiki/Necro_Whirl",
+      "evidence": "C",
+      "known_values": {
+        "spell_id": "SP_013",
+        "behavior": "治疗",
+        "max_stacks": null,
+        "coefficient": null
+      },
+      "unknowns": [
+        "叠加上限及系数未逐项确认"
+      ]
+    },
+    {
+      "kind": "augmentation",
+      "id": "AU_033",
+      "source_name": "Multi-Whirl",
+      "new_name": "分涡",
+      "source_url": "https://thespellbrigade.wiki.gg/wiki/Necro_Whirl",
+      "evidence": "C",
+      "known_values": {
+        "spell_id": "SP_013",
+        "behavior": "多涡分摊规模",
+        "max_stacks": 6,
+        "coefficient": null,
+        "max_instances": 7,
+        "split_total_size": true
+      },
+      "unknowns": [
+        "叠加上限及系数未逐项确认"
+      ]
+    },
+    {
+      "kind": "augmentation",
+      "id": "AU_034",
+      "source_name": "Stalking Whirl",
+      "new_name": "行涡",
+      "source_url": "https://thespellbrigade.wiki.gg/wiki/Necro_Whirl",
+      "evidence": "C",
+      "known_values": {
+        "spell_id": "SP_013",
+        "behavior": "缓慢追踪",
+        "max_stacks": null,
+        "coefficient": null
+      },
+      "unknowns": [
+        "叠加上限及系数未逐项确认"
+      ]
+    },
+    {
+      "kind": "spell",
+      "id": "SP_014",
+      "source_name": "Phantom Blades",
+      "new_name": "前驱刃",
+      "source_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1845383656396189",
+      "evidence": "O",
+      "known_values": {
+        "base_damage": null,
+        "casts_per_second": null,
+        "size_source_unit": null,
+        "range_source_unit": null,
+        "lifetime_seconds": null,
+        "mechanic": "刀刃类术式，有增加穿透的刻印；基础运动待核验",
+        "current_version_verified": false
+      },
+      "unknowns": [
+        "基础数值所对应版本未锁定",
+        "Y3长度换算、命中间隔、友伤倍率、治疗倍率需实机核验"
+      ]
+    },
+    {
+      "kind": "spell",
+      "id": "SP_015",
+      "source_name": "Rocky Road",
+      "new_name": "脊岩径",
+      "source_url": "https://thespellbrigade.wiki.gg/wiki/Kavin",
+      "evidence": "C",
+      "known_values": {
+        "base_damage": null,
+        "casts_per_second": null,
+        "size_source_unit": null,
+        "range_source_unit": null,
+        "lifetime_seconds": null,
+        "mechanic": "岩石路径类术式；基础运动待核验",
+        "current_version_verified": false
+      },
+      "unknowns": [
+        "基础数值所对应版本未锁定",
+        "Y3长度换算、命中间隔、友伤倍率、治疗倍率需实机核验"
+      ]
+    },
+    {
+      "kind": "spell",
+      "id": "SP_016",
+      "source_name": "Scepter Mesh",
+      "new_name": "烛桩连阵",
+      "source_url": "https://thespellbrigade.wiki.gg/wiki/Scepter_Mesh",
+      "evidence": "C",
+      "known_values": {
+        "base_damage": 47,
+        "casts_per_second": null,
+        "size_source_unit": null,
+        "range_source_unit": null,
+        "lifetime_seconds": 10,
+        "mechanic": "相邻桩体连接伤害线，越长单次伤害越低",
+        "current_version_verified": false
+      },
+      "unknowns": [
+        "基础数值所对应版本未锁定",
+        "Y3长度换算、命中间隔、友伤倍率、治疗倍率需实机核验"
+      ]
+    },
+    {
+      "kind": "augmentation",
+      "id": "AU_035",
+      "source_name": "Connecting Scepters",
+      "new_name": "密接",
+      "source_url": "https://thespellbrigade.wiki.gg/wiki/Scepter_Mesh",
+      "evidence": "C",
+      "known_values": {
+        "spell_id": "SP_016",
+        "behavior": "同链全连接",
+        "max_stacks": null,
+        "coefficient": null
+      },
+      "unknowns": [
+        "叠加上限及系数未逐项确认"
+      ]
+    },
+    {
+      "kind": "augmentation",
+      "id": "AU_036",
+      "source_name": "Scepter Extension",
+      "new_name": "添桩",
+      "source_url": "https://thespellbrigade.wiki.gg/wiki/Scepter_Mesh",
+      "evidence": "C",
+      "known_values": {
+        "spell_id": "SP_016",
+        "behavior": "增加桩体",
+        "max_stacks": 3,
+        "coefficient": null,
+        "max_posts": 6
+      },
+      "unknowns": [
+        "叠加上限及系数未逐项确认"
+      ]
+    },
+    {
+      "kind": "augmentation",
+      "id": "AU_037",
+      "source_name": "Explosive Scepters",
+      "new_name": "桩裂",
+      "source_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1842846814440041",
+      "evidence": "O",
+      "known_values": {
+        "spell_id": "SP_016",
+        "behavior": "寿终爆炸",
+        "max_stacks": null,
+        "coefficient": null,
+        "explosion_damage_multiplier": 2
+      },
+      "unknowns": [
+        "叠加上限及系数未逐项确认"
+      ]
+    },
+    {
+      "kind": "spell",
+      "id": "SP_017",
+      "source_name": "Seismic Slam",
+      "new_name": "夹岩击",
+      "source_url": "https://thespellbrigade.wiki.gg/wiki/Seismic_Slam",
+      "evidence": "C",
+      "known_values": {
+        "base_damage": 180,
+        "casts_per_second": 0.35,
+        "size_source_unit": 3,
+        "range_source_unit": null,
+        "lifetime_seconds": 0.2,
+        "mechanic": "两壁相向挤压",
+        "current_version_verified": false
+      },
+      "unknowns": [
+        "基础数值所对应版本未锁定",
+        "Y3长度换算、命中间隔、友伤倍率、治疗倍率需实机核验"
+      ]
+    },
+    {
+      "kind": "augmentation",
+      "id": "AU_038",
+      "source_name": "Healing Slam",
+      "new_name": "回生夹击",
+      "source_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1845383656396189",
+      "evidence": "O",
+      "known_values": {
+        "spell_id": "SP_017",
+        "behavior": "治疗",
+        "max_stacks": null,
+        "coefficient": null,
+        "coop_only": true
+      },
+      "unknowns": [
+        "叠加上限及系数未逐项确认"
+      ]
+    },
+    {
+      "kind": "augmentation",
+      "id": "AU_039",
+      "source_name": "Long Slam",
+      "new_name": "延壁",
+      "source_url": "https://thespellbrigade.wiki.gg/wiki/Seismic_Slam",
+      "evidence": "C",
+      "known_values": {
+        "spell_id": "SP_017",
+        "behavior": "增加壁长",
+        "max_stacks": 3,
+        "coefficient": null
+      },
+      "unknowns": [
+        "叠加上限及系数未逐项确认"
+      ]
+    },
+    {
+      "kind": "augmentation",
+      "id": "AU_040",
+      "source_name": "Spikey Slam",
+      "new_name": "棘壁",
+      "source_url": "https://thespellbrigade.wiki.gg/wiki/Seismic_Slam",
+      "evidence": "C",
+      "known_values": {
+        "spell_id": "SP_017",
+        "behavior": "概率必暴形态",
+        "max_stacks": null,
+        "coefficient": null
+      },
+      "unknowns": [
+        "叠加上限及系数未逐项确认"
+      ]
+    },
+    {
+      "kind": "augmentation",
+      "id": "AU_041",
+      "source_name": "Wide Slam",
+      "new_name": "阔夹",
+      "source_url": "https://thespellbrigade.wiki.gg/wiki/Seismic_Slam",
+      "evidence": "C",
+      "known_values": {
+        "spell_id": "SP_017",
+        "behavior": "增加两壁间距",
+        "max_stacks": 4,
+        "coefficient": null
+      },
+      "unknowns": [
+        "叠加上限及系数未逐项确认"
+      ]
+    },
+    {
+      "kind": "spell",
+      "id": "SP_018",
+      "source_name": "Solar Pulse",
+      "new_name": "炽灯域",
+      "source_url": "https://thespellbrigade.wiki.gg/wiki/Solar_Pulse",
+      "evidence": "C",
+      "known_values": {
+        "base_damage": 51,
+        "casts_per_second": 1.8,
+        "size_source_unit": 2.23,
+        "range_source_unit": null,
+        "lifetime_seconds": null,
+        "mechanic": "以自身为中心的周期范围伤害",
+        "current_version_verified": false
+      },
+      "unknowns": [
+        "基础数值所对应版本未锁定",
+        "Y3长度换算、命中间隔、友伤倍率、治疗倍率需实机核验"
+      ]
+    },
+    {
+      "kind": "augmentation",
+      "id": "AU_042",
+      "source_name": "Solar Healing",
+      "new_name": "照护",
+      "source_url": "https://thespellbrigade.wiki.gg/wiki/Solar_Pulse",
+      "evidence": "C",
+      "known_values": {
+        "spell_id": "SP_018",
+        "behavior": "治疗队友",
+        "max_stacks": null,
+        "coefficient": null
+      },
+      "unknowns": [
+        "叠加上限及系数未逐项确认"
+      ]
+    },
+    {
+      "kind": "augmentation",
+      "id": "AU_043",
+      "source_name": "Solar Surge",
+      "new_name": "危照",
+      "source_url": "https://thespellbrigade.wiki.gg/wiki/Solar_Pulse",
+      "evidence": "C",
+      "known_values": {
+        "spell_id": "SP_018",
+        "behavior": "低血扩大",
+        "max_stacks": null,
+        "coefficient": null
+      },
+      "unknowns": [
+        "叠加上限及系数未逐项确认"
+      ]
+    },
+    {
+      "kind": "augmentation",
+      "id": "AU_044",
+      "source_name": "Solar Cover",
+      "new_name": "灯障",
+      "source_url": "https://thespellbrigade.wiki.gg/wiki/Solar_Pulse",
+      "evidence": "C",
+      "known_values": {
+        "spell_id": "SP_018",
+        "behavior": "域内有敌时加护甲",
+        "max_stacks": null,
+        "coefficient": null,
+        "armor": 20
+      },
+      "unknowns": [
+        "叠加上限及系数未逐项确认"
+      ]
+    },
+    {
+      "kind": "augmentation",
+      "id": "AU_045",
+      "source_name": "Solar Core",
+      "new_name": "心焰",
+      "source_url": "https://thespellbrigade.wiki.gg/wiki/Solar_Pulse",
+      "evidence": "C",
+      "known_values": {
+        "spell_id": "SP_018",
+        "behavior": "中心增伤",
+        "max_stacks": null,
+        "coefficient": null
+      },
+      "unknowns": [
+        "叠加上限及系数未逐项确认"
+      ]
+    },
+    {
+      "kind": "spell",
+      "id": "SP_019",
+      "source_name": "Spear Barrage",
+      "new_name": "落锥阵",
+      "source_url": "https://thespellbrigade.wiki.gg/wiki/Spear_Barrage",
+      "evidence": "C",
+      "known_values": {
+        "base_damage": 80,
+        "casts_per_second": 0.53,
+        "size_source_unit": null,
+        "range_source_unit": 15,
+        "lifetime_seconds": null,
+        "mechanic": "成排落地穿刺",
+        "current_version_verified": false
+      },
+      "unknowns": [
+        "基础数值所对应版本未锁定",
+        "Y3长度换算、命中间隔、友伤倍率、治疗倍率需实机核验"
+      ]
+    },
+    {
+      "kind": "augmentation",
+      "id": "AU_046",
+      "source_name": "Healing Spears",
+      "new_name": "回生锥",
+      "source_url": "https://thespellbrigade.wiki.gg/wiki/Spear_Barrage",
+      "evidence": "C",
+      "known_values": {
+        "spell_id": "SP_019",
+        "behavior": "治疗",
+        "max_stacks": null,
+        "coefficient": null
+      },
+      "unknowns": [
+        "叠加上限及系数未逐项确认"
+      ]
+    },
+    {
+      "kind": "augmentation",
+      "id": "AU_047",
+      "source_name": "Multi Barrage",
+      "new_name": "双阵",
+      "source_url": "https://thespellbrigade.wiki.gg/wiki/Spear_Barrage",
+      "evidence": "C",
+      "known_values": {
+        "spell_id": "SP_019",
+        "behavior": "增加一排",
+        "max_stacks": 1,
+        "coefficient": null,
+        "max_lines": 2
+      },
+      "unknowns": [
+        "叠加上限及系数未逐项确认"
+      ]
+    },
+    {
+      "kind": "augmentation",
+      "id": "AU_048",
+      "source_name": "Multi-Spear",
+      "new_name": "密锥",
+      "source_url": "https://thespellbrigade.wiki.gg/wiki/Spear_Barrage",
+      "evidence": "C",
+      "known_values": {
+        "spell_id": "SP_019",
+        "behavior": "每排更多",
+        "max_stacks": 6,
+        "coefficient": null,
+        "max_per_line": 10,
+        "added_total_damage_per_stack_pct": 20
+      },
+      "unknowns": [
+        "叠加上限及系数未逐项确认"
+      ]
+    },
+    {
+      "kind": "augmentation",
+      "id": "AU_049",
+      "source_name": "Lasting Spears",
+      "new_name": "留锥",
+      "source_url": "https://thespellbrigade.wiki.gg/wiki/Spear_Barrage",
+      "evidence": "C",
+      "known_values": {
+        "spell_id": "SP_019",
+        "behavior": "落地残留伤害域",
+        "max_stacks": null,
+        "coefficient": null
+      },
+      "unknowns": [
+        "叠加上限及系数未逐项确认"
+      ]
+    },
+    {
+      "kind": "spell",
+      "id": "SP_020",
+      "source_name": "Swirl Sickle",
+      "new_name": "旋镰卫",
+      "source_url": "https://thespellbrigade.wiki.gg/wiki/Swirl_Sickle",
+      "evidence": "C",
+      "known_values": {
+        "base_damage": 140,
+        "casts_per_second": 0.2,
+        "size_source_unit": 0.9,
+        "range_source_unit": 2.5,
+        "lifetime_seconds": 3,
+        "mechanic": "绕身回旋的刃体",
+        "current_version_verified": false
+      },
+      "unknowns": [
+        "基础数值所对应版本未锁定",
+        "Y3长度换算、命中间隔、友伤倍率、治疗倍率需实机核验"
+      ]
+    },
+    {
+      "kind": "augmentation",
+      "id": "AU_050",
+      "source_name": "Explosive Sickle",
+      "new_name": "镰裂",
+      "source_url": "https://thespellbrigade.wiki.gg/wiki/Swirl_Sickle",
+      "evidence": "C",
+      "known_values": {
+        "spell_id": "SP_020",
+        "behavior": "寿终爆炸",
+        "max_stacks": null,
+        "coefficient": null
+      },
+      "unknowns": [
+        "叠加上限及系数未逐项确认"
+      ]
+    },
+    {
+      "kind": "augmentation",
+      "id": "AU_051",
+      "source_name": "Sickle Burst",
+      "new_name": "镰连",
+      "source_url": "https://thespellbrigade.wiki.gg/wiki/Swirl_Sickle",
+      "evidence": "C",
+      "known_values": {
+        "spell_id": "SP_020",
+        "behavior": "连发",
+        "max_stacks": null,
+        "coefficient": null
+      },
+      "unknowns": [
+        "叠加上限及系数未逐项确认"
+      ]
+    },
+    {
+      "kind": "augmentation",
+      "id": "AU_052",
+      "source_name": "Multi-Sickle",
+      "new_name": "添镰",
+      "source_url": "https://thespellbrigade.wiki.gg/wiki/Swirl_Sickle",
+      "evidence": "C",
+      "known_values": {
+        "spell_id": "SP_020",
+        "behavior": "增加刃体",
+        "max_stacks": 6,
+        "coefficient": null,
+        "max_instances": 7,
+        "added_total_damage_per_stack_pct": 20
+      },
+      "unknowns": [
+        "叠加上限及系数未逐项确认"
+      ]
+    },
+    {
+      "kind": "augmentation",
+      "id": "AU_053",
+      "source_name": "Yeet-Sickle",
+      "new_name": "飞镰",
+      "source_url": "https://thespellbrigade.wiki.gg/wiki/Swirl_Sickle",
+      "evidence": "C",
+      "known_values": {
+        "spell_id": "SP_020",
+        "behavior": "回旋结束甩出",
+        "max_stacks": null,
+        "coefficient": null
+      },
+      "unknowns": [
+        "叠加上限及系数未逐项确认"
+      ]
+    },
+    {
+      "kind": "spell",
+      "id": "SP_021",
+      "source_name": "Talon Slash",
+      "new_name": "掠幕斩",
+      "source_url": "https://thespellbrigade.wiki.gg/wiki/Talon_Slash",
+      "evidence": "C",
+      "known_values": {
+        "base_damage": 138,
+        "casts_per_second": 0.75,
+        "size_source_unit": 3,
+        "range_source_unit": 2,
+        "lifetime_seconds": 0.5,
+        "mechanic": "近距离快速横扫",
+        "current_version_verified": false
+      },
+      "unknowns": [
+        "基础数值所对应版本未锁定",
+        "Y3长度换算、命中间隔、友伤倍率、治疗倍率需实机核验"
+      ]
+    },
+    {
+      "kind": "augmentation",
+      "id": "AU_054",
+      "source_name": "Healing Talon",
+      "new_name": "回生斩",
+      "source_url": "https://thespellbrigade.wiki.gg/wiki/Talon_Slash",
+      "evidence": "C",
+      "known_values": {
+        "spell_id": "SP_021",
+        "behavior": "治疗队友",
+        "max_stacks": null,
+        "coefficient": null
+      },
+      "unknowns": [
+        "叠加上限及系数未逐项确认"
+      ]
+    },
+    {
+      "kind": "augmentation",
+      "id": "AU_055",
+      "source_name": "Talon Prowl",
+      "new_name": "伏斩",
+      "source_url": "https://thespellbrigade.wiki.gg/wiki/Talon_Slash",
+      "evidence": "C",
+      "known_values": {
+        "spell_id": "SP_021",
+        "behavior": "站定扩大与增伤",
+        "max_stacks": null,
+        "coefficient": null,
+        "size_per_stack_pct": 100,
+        "damage_per_stack_pct": 25
+      },
+      "unknowns": [
+        "叠加上限及系数未逐项确认"
+      ]
+    },
+    {
+      "kind": "augmentation",
+      "id": "AU_056",
+      "source_name": "Talon Burst",
+      "new_name": "连斩",
+      "source_url": "https://thespellbrigade.wiki.gg/wiki/Talon_Slash",
+      "evidence": "C",
+      "known_values": {
+        "spell_id": "SP_021",
+        "behavior": "连发",
+        "max_stacks": null,
+        "coefficient": null
+      },
+      "unknowns": [
+        "叠加上限及系数未逐项确认"
+      ]
+    },
+    {
+      "kind": "augmentation",
+      "id": "AU_057",
+      "source_name": "Shadow Talon",
+      "new_name": "背斩",
+      "source_url": "https://thespellbrigade.wiki.gg/wiki/Talon_Slash",
+      "evidence": "C",
+      "known_values": {
+        "spell_id": "SP_021",
+        "behavior": "反向附加斩击",
+        "max_stacks": null,
+        "coefficient": null
+      },
+      "unknowns": [
+        "叠加上限及系数未逐项确认"
+      ]
+    },
+    {
+      "kind": "spell",
+      "id": "SP_022",
+      "source_name": "Vengeful Sprout",
+      "new_name": "哨藤",
+      "source_url": "https://thespellbrigade.wiki.gg/wiki/Vengeful_Sprout",
+      "evidence": "C",
+      "known_values": {
+        "base_damage": 119,
+        "casts_per_second": 0.27,
+        "size_source_unit": 3,
+        "range_source_unit": null,
+        "lifetime_seconds": 5,
+        "mechanic": "生成攻击附近敌人的植物炮台",
+        "current_version_verified": false
+      },
+      "unknowns": [
+        "基础数值所对应版本未锁定",
+        "Y3长度换算、命中间隔、友伤倍率、治疗倍率需实机核验"
+      ]
+    },
+    {
+      "kind": "augmentation",
+      "id": "AU_058",
+      "source_name": "Healing Sprout",
+      "new_name": "护藤",
+      "source_url": "https://thespellbrigade.wiki.gg/wiki/Vengeful_Sprout",
+      "evidence": "C",
+      "known_values": {
+        "spell_id": "SP_022",
+        "behavior": "治疗",
+        "max_stacks": null,
+        "coefficient": null
+      },
+      "unknowns": [
+        "叠加上限及系数未逐项确认"
+      ]
+    },
+    {
+      "kind": "augmentation",
+      "id": "AU_059",
+      "source_name": "Stalking Sprout",
+      "new_name": "行藤",
+      "source_url": "https://thespellbrigade.wiki.gg/wiki/Vengeful_Sprout",
+      "evidence": "C",
+      "known_values": {
+        "spell_id": "SP_022",
+        "behavior": "追踪",
+        "max_stacks": null,
+        "coefficient": null
+      },
+      "unknowns": [
+        "叠加上限及系数未逐项确认"
+      ]
+    },
+    {
+      "kind": "augmentation",
+      "id": "AU_060",
+      "source_name": "Explosive Sprout",
+      "new_name": "藤裂",
+      "source_url": "https://thespellbrigade.wiki.gg/wiki/Vengeful_Sprout",
+      "evidence": "C",
+      "known_values": {
+        "spell_id": "SP_022",
+        "behavior": "寿终爆炸",
+        "max_stacks": null,
+        "coefficient": null
+      },
+      "unknowns": [
+        "叠加上限及系数未逐项确认"
+      ]
+    },
+    {
+      "kind": "augmentation",
+      "id": "AU_061",
+      "source_name": "Growing Sprout",
+      "new_name": "长藤",
+      "source_url": "https://thespellbrigade.wiki.gg/wiki/Vengeful_Sprout",
+      "evidence": "C",
+      "known_values": {
+        "spell_id": "SP_022",
+        "behavior": "每击成长",
+        "max_stacks": null,
+        "coefficient": null,
+        "damage_per_attack_pct": 8,
+        "size_per_attack_pct": 8
+      },
+      "unknowns": [
+        "叠加上限及系数未逐项确认"
+      ]
+    },
+    {
+      "kind": "spell",
+      "id": "SP_023",
+      "source_name": "Loaded Dice",
+      "new_name": "掷命方",
+      "source_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1845383656396189",
+      "evidence": "O",
+      "known_values": {
+        "base_damage": null,
+        "casts_per_second": null,
+        "size_source_unit": null,
+        "range_source_unit": null,
+        "lifetime_seconds": null,
+        "mechanic": "滚动方体按落定点数产生不同强度爆炸",
+        "current_version_verified": true
+      },
+      "unknowns": [
+        "基础数值所对应版本未锁定",
+        "Y3长度换算、命中间隔、友伤倍率、治疗倍率需实机核验",
+        "公告只说明每个新术式4个刻印，名称和参数未披露"
+      ]
+    },
+    {
+      "kind": "spell",
+      "id": "SP_024",
+      "source_name": "Tiny Tremors",
+      "new_name": "碎地潮",
+      "source_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1845383656396189",
+      "evidence": "O",
+      "known_values": {
+        "base_damage": null,
+        "casts_per_second": null,
+        "size_source_unit": null,
+        "range_source_unit": null,
+        "lifetime_seconds": null,
+        "mechanic": "多个小型地震打击",
+        "current_version_verified": true
+      },
+      "unknowns": [
+        "基础数值所对应版本未锁定",
+        "Y3长度换算、命中间隔、友伤倍率、治疗倍率需实机核验",
+        "公告只说明每个新术式4个刻印，名称和参数未披露"
+      ]
+    },
+    {
+      "kind": "spell",
+      "id": "SP_025",
+      "source_name": "Wicked Buzzsaw",
+      "new_name": "追猎轮",
+      "source_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1845383656396189",
+      "evidence": "O",
+      "known_values": {
+        "base_damage": null,
+        "casts_per_second": null,
+        "size_source_unit": null,
+        "range_source_unit": null,
+        "lifetime_seconds": null,
+        "mechanic": "旋转刃向目标突进",
+        "current_version_verified": true
+      },
+      "unknowns": [
+        "基础数值所对应版本未锁定",
+        "Y3长度换算、命中间隔、友伤倍率、治疗倍率需实机核验",
+        "公告只说明每个新术式4个刻印，名称和参数未披露"
+      ]
+    },
+    {
+      "kind": "augmentation",
+      "id": "AU_062",
+      "source_name": "Aura Beam",
+      "new_name": "束域",
+      "source_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1845383656396189",
+      "evidence": "O",
+      "known_values": {
+        "spell_id": "SP_001",
+        "behavior": "命中周边生成渐大伤害场",
+        "max_stacks": null,
+        "coefficient": null
+      },
+      "unknowns": [
+        "详细数值未披露"
+      ]
+    },
+    {
+      "kind": "augmentation",
+      "id": "AU_063",
+      "source_name": "Baby Sprout",
+      "new_name": "藤嗣",
+      "source_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1845383656396189",
+      "evidence": "O",
+      "known_values": {
+        "spell_id": "SP_022",
+        "behavior": "击杀概率生成小型炮台",
+        "max_stacks": null,
+        "coefficient": null
+      },
+      "unknowns": [
+        "详细数值未披露"
+      ]
+    },
+    {
+      "kind": "augmentation",
+      "id": "AU_064",
+      "source_name": "Chthonic Pull",
+      "new_name": "伏引",
+      "source_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1845383656396189",
+      "evidence": "O",
+      "known_values": {
+        "spell_id": "SP_007",
+        "behavior": "向爆破中心牵引",
+        "max_stacks": null,
+        "coefficient": null
+      },
+      "unknowns": [
+        "详细数值未披露"
+      ]
+    },
+    {
+      "kind": "augmentation",
+      "id": "AU_065",
+      "source_name": "Counter Talon",
+      "new_name": "反袭",
+      "source_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1845383656396189",
+      "evidence": "O",
+      "known_values": {
+        "spell_id": "SP_021",
+        "behavior": "受伤后下次多两次斩击",
+        "max_stacks": null,
+        "coefficient": null,
+        "additional_slashes": 2
+      },
+      "unknowns": [
+        "详细数值未披露"
+      ]
+    },
+    {
+      "kind": "augmentation",
+      "id": "AU_066",
+      "source_name": "Massive Missile",
+      "new_name": "重贯",
+      "source_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1845383656396189",
+      "evidence": "O",
+      "known_values": {
+        "spell_id": "SP_011",
+        "behavior": "更大更强但发射与飞行更慢",
+        "max_stacks": null,
+        "coefficient": null
+      },
+      "unknowns": [
+        "详细数值未披露"
+      ]
+    },
+    {
+      "kind": "augmentation",
+      "id": "AU_067",
+      "source_name": "Piercing Blades",
+      "new_name": "穿刃",
+      "source_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1845383656396189",
+      "evidence": "O",
+      "known_values": {
+        "spell_id": "SP_014",
+        "behavior": "每层增加穿透目标",
+        "max_stacks": null,
+        "coefficient": null
+      },
+      "unknowns": [
+        "详细数值未披露"
+      ]
+    },
+    {
+      "kind": "augmentation",
+      "id": "AU_068",
+      "source_name": "Pulling Whirl",
+      "new_name": "涡引",
+      "source_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1845383656396189",
+      "evidence": "O",
+      "known_values": {
+        "spell_id": "SP_013",
+        "behavior": "向涡心牵引",
+        "max_stacks": null,
+        "coefficient": null
+      },
+      "unknowns": [
+        "详细数值未披露"
+      ]
+    },
+    {
+      "kind": "augmentation",
+      "id": "AU_069",
+      "source_name": "Scepter Link",
+      "new_name": "系灯",
+      "source_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1845383656396189",
+      "evidence": "O",
+      "known_values": {
+        "spell_id": "SP_016",
+        "behavior": "桩体连向施法者",
+        "max_stacks": null,
+        "coefficient": null
+      },
+      "unknowns": [
+        "详细数值未披露"
+      ]
+    },
+    {
+      "kind": "augmentation",
+      "id": "AU_070",
+      "source_name": "Solar Zenith",
+      "new_name": "驻照",
+      "source_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1845383656396189",
+      "evidence": "O",
+      "known_values": {
+        "spell_id": "SP_018",
+        "behavior": "站定扩大与增伤",
+        "max_stacks": null,
+        "coefficient": null
+      },
+      "unknowns": [
+        "详细数值未披露"
+      ]
+    },
+    {
+      "kind": "augmentation",
+      "id": "AU_071",
+      "source_name": "Super Star",
+      "new_name": "巨辉",
+      "source_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1845383656396189",
+      "evidence": "O",
+      "known_values": {
+        "spell_id": "SP_008",
+        "behavior": "概率巨大落击",
+        "max_stacks": null,
+        "coefficient": null
+      },
+      "unknowns": [
+        "详细数值未披露"
+      ]
+    },
+    {
+      "kind": "augmentation",
+      "id": "AU_072",
+      "source_name": "Unrung Bells",
+      "new_name": "余震",
+      "source_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1845383656396189",
+      "evidence": "O",
+      "known_values": {
+        "spell_id": "SP_005",
+        "behavior": "未激活印记寿终小范围爆破",
+        "max_stacks": null,
+        "coefficient": null
+      },
+      "unknowns": [
+        "详细数值未披露"
+      ]
+    },
+    {
+      "kind": "augmentation",
+      "id": "AU_073",
+      "source_name": "Waxing Moon",
+      "new_name": "盈刃",
+      "source_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1845383656396189",
+      "evidence": "O",
+      "known_values": {
+        "spell_id": "SP_012",
+        "behavior": "刃体随存续长大",
+        "max_stacks": null,
+        "coefficient": null
+      },
+      "unknowns": [
+        "详细数值未披露"
+      ]
+    },
+    {
+      "kind": "augmentation",
+      "id": "AU_074",
+      "source_name": "Wing Split",
+      "new_name": "翎分",
+      "source_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1845383656396189",
+      "evidence": "O",
+      "known_values": {
+        "spell_id": "SP_004",
+        "behavior": "每次命中概率分出小造物",
+        "max_stacks": null,
+        "coefficient": null
+      },
+      "unknowns": [
+        "详细数值未披露"
+      ]
+    },
+    {
+      "kind": "element",
+      "id": "EL_1",
+      "source_name": "Fire",
+      "new_name": "灼相",
+      "source_url": "https://thespellbrigade.wiki.gg/wiki/Elements",
+      "evidence": "C",
+      "known_values": {
+        "effect": "灼烧",
+        "first_infusion_spell_level": 7,
+        "second_infusion_spell_level": 14
+      },
+      "unknowns": [
+        "元素系数需对当前版本实测"
+      ]
+    },
+    {
+      "kind": "element",
+      "id": "EL_2",
+      "source_name": "Lightning",
+      "new_name": "鸣相",
+      "source_url": "https://thespellbrigade.wiki.gg/wiki/Elements",
+      "evidence": "C",
+      "known_values": {
+        "effect": "跳连",
+        "first_infusion_spell_level": 7,
+        "second_infusion_spell_level": 14
+      },
+      "unknowns": [
+        "元素系数需对当前版本实测"
+      ]
+    },
+    {
+      "kind": "element",
+      "id": "EL_3",
+      "source_name": "Acid",
+      "new_name": "蚀相",
+      "source_url": "https://thespellbrigade.wiki.gg/wiki/Elements",
+      "evidence": "C",
+      "known_values": {
+        "effect": "易伤",
+        "first_infusion_spell_level": 7,
+        "second_infusion_spell_level": 14
+      },
+      "unknowns": [
+        "元素系数需对当前版本实测"
+      ]
+    },
+    {
+      "kind": "element",
+      "id": "EL_4",
+      "source_name": "Ice",
+      "new_name": "凝相",
+      "source_url": "https://thespellbrigade.wiki.gg/wiki/Elements",
+      "evidence": "C",
+      "known_values": {
+        "effect": "减速",
+        "first_infusion_spell_level": 7,
+        "second_infusion_spell_level": 14
+      },
+      "unknowns": [
+        "元素系数需对当前版本实测"
+      ]
+    },
+    {
+      "kind": "element",
+      "id": "EL_5",
+      "source_name": "Dark",
+      "new_name": "惑相",
+      "source_url": "https://thespellbrigade.wiki.gg/wiki/Elements",
+      "evidence": "C",
+      "known_values": {
+        "effect": "敌方转向",
+        "first_infusion_spell_level": 7,
+        "second_infusion_spell_level": 14
+      },
+      "unknowns": [
+        "元素系数需对当前版本实测"
+      ]
+    },
+    {
+      "kind": "infusion_combination",
+      "id": "RX_01",
+      "source_name": "Wildfire",
+      "new_name": "燎原",
+      "source_url": "https://thespellbrigade.wiki.gg/wiki/Elements",
+      "evidence": "C",
+      "known_values": {
+        "elements": [
+          "EL_1",
+          "EL_1"
+        ],
+        "order_independent": true,
+        "mechanic": "灼烧可暴击",
+        "coefficient": null
+      },
+      "unknowns": [
+        "强度、持续时间、Boss抗性未知"
+      ]
+    },
+    {
+      "kind": "infusion_combination",
+      "id": "RX_02",
+      "source_name": "Plasma",
+      "new_name": "焰链",
+      "source_url": "https://thespellbrigade.wiki.gg/wiki/Elements",
+      "evidence": "C",
+      "known_values": {
+        "elements": [
+          "EL_1",
+          "EL_2"
+        ],
+        "order_independent": true,
+        "mechanic": "跳连附灼烧",
+        "coefficient": null
+      },
+      "unknowns": [
+        "强度、持续时间、Boss抗性未知"
+      ]
+    },
+    {
+      "kind": "infusion_combination",
+      "id": "RX_03",
+      "source_name": "Brimstone",
+      "new_name": "溶灼",
+      "source_url": "https://thespellbrigade.wiki.gg/wiki/Elements",
+      "evidence": "C",
+      "known_values": {
+        "elements": [
+          "EL_1",
+          "EL_3"
+        ],
+        "order_independent": true,
+        "mechanic": "灼烧易伤与溅射",
+        "coefficient": null
+      },
+      "unknowns": [
+        "强度、持续时间、Boss抗性未知"
+      ]
+    },
+    {
+      "kind": "infusion_combination",
+      "id": "RX_04",
+      "source_name": "Frostbite",
+      "new_name": "霜烬",
+      "source_url": "https://steamcommunity.com/games/2904000/announcements/detail/499478556610396578",
+      "evidence": "O",
+      "evidence_detail": {
+        "knockback": "O 1.0 正式版确认新增击退，强度未知",
+        "recipe_and_base_status": "C 社区配方与基础状态方向，仍需当前版复核"
+      },
+      "community_source_url": "https://thespellbrigade.wiki.gg/wiki/Elements",
+      "known_values": {
+        "elements": [
+          "EL_1",
+          "EL_4"
+        ],
+        "order_independent": true,
+        "mechanic": "灼烧减速；命中击退",
+        "knockback": true,
+        "knockback_strength": null,
+        "coefficient": null
+      },
+      "unknowns": [
+        "强度、持续时间、Boss抗性未知"
+      ]
+    },
+    {
+      "kind": "infusion_combination",
+      "id": "RX_05",
+      "source_name": "Hellfire",
+      "new_name": "惑焰",
+      "source_url": "https://thespellbrigade.wiki.gg/wiki/Elements",
+      "evidence": "C",
+      "known_values": {
+        "elements": [
+          "EL_1",
+          "EL_5"
+        ],
+        "order_independent": true,
+        "mechanic": "转向单位传播灼烧",
+        "coefficient": null
+      },
+      "unknowns": [
+        "强度、持续时间、Boss抗性未知"
+      ]
+    },
+    {
+      "kind": "infusion_combination",
+      "id": "RX_06",
+      "source_name": "Thunder",
+      "new_name": "重鸣",
+      "source_url": "https://thespellbrigade.wiki.gg/wiki/Elements",
+      "evidence": "C",
+      "known_values": {
+        "elements": [
+          "EL_2",
+          "EL_2"
+        ],
+        "order_independent": true,
+        "mechanic": "跳连及额外雷击",
+        "coefficient": null
+      },
+      "unknowns": [
+        "强度、持续时间、Boss抗性未知"
+      ]
+    },
+    {
+      "kind": "infusion_combination",
+      "id": "RX_07",
+      "source_name": "Flux",
+      "new_name": "蚀链",
+      "source_url": "https://thespellbrigade.wiki.gg/wiki/Elements",
+      "evidence": "C",
+      "known_values": {
+        "elements": [
+          "EL_2",
+          "EL_3"
+        ],
+        "order_independent": true,
+        "mechanic": "跳连附易伤",
+        "coefficient": null
+      },
+      "unknowns": [
+        "强度、持续时间、Boss抗性未知"
+      ]
+    },
+    {
+      "kind": "infusion_combination",
+      "id": "RX_08",
+      "source_name": "Glint",
+      "new_name": "凝链",
+      "source_url": "https://thespellbrigade.wiki.gg/wiki/Elements",
+      "evidence": "C",
+      "known_values": {
+        "elements": [
+          "EL_2",
+          "EL_4"
+        ],
+        "order_independent": true,
+        "mechanic": "跳连附减速",
+        "coefficient": null
+      },
+      "unknowns": [
+        "强度、持续时间、Boss抗性未知"
+      ]
+    },
+    {
+      "kind": "infusion_combination",
+      "id": "RX_09",
+      "source_name": "Shadowbolt",
+      "new_name": "惑链",
+      "source_url": "https://thespellbrigade.wiki.gg/wiki/Elements",
+      "evidence": "C",
+      "known_values": {
+        "elements": [
+          "EL_2",
+          "EL_5"
+        ],
+        "order_independent": true,
+        "mechanic": "跳连附惑相",
+        "coefficient": null
+      },
+      "unknowns": [
+        "强度、持续时间、Boss抗性未知"
+      ]
+    },
+    {
+      "kind": "infusion_combination",
+      "id": "RX_10",
+      "source_name": "Corrosion",
+      "new_name": "深蚀",
+      "source_url": "https://thespellbrigade.wiki.gg/wiki/Elements",
+      "evidence": "C",
+      "known_values": {
+        "elements": [
+          "EL_3",
+          "EL_3"
+        ],
+        "order_independent": true,
+        "mechanic": "易伤及削弱",
+        "coefficient": null
+      },
+      "unknowns": [
+        "强度、持续时间、Boss抗性未知"
+      ]
+    },
+    {
+      "kind": "infusion_combination",
+      "id": "RX_11",
+      "source_name": "Miasma",
+      "new_name": "凝蚀",
+      "source_url": "https://steamcommunity.com/games/2904000/announcements/detail/499478556610396578",
+      "evidence": "O",
+      "evidence_detail": {
+        "knockback": "O 1.0 正式版确认从受击目标向周围施加击退，范围和强度未知",
+        "recipe_and_base_status": "C 社区配方与基础状态方向，仍需当前版复核"
+      },
+      "community_source_url": "https://thespellbrigade.wiki.gg/wiki/Elements",
+      "known_values": {
+        "elements": [
+          "EL_3",
+          "EL_4"
+        ],
+        "order_independent": true,
+        "mechanic": "易伤减速；从受击目标向周围施加击退",
+        "knockback": true,
+        "knockback_origin": "hit_target",
+        "knockback_radius": null,
+        "knockback_strength": null,
+        "coefficient": null
+      },
+      "unknowns": [
+        "强度、持续时间、Boss抗性未知"
+      ]
+    },
+    {
+      "kind": "infusion_combination",
+      "id": "RX_12",
+      "source_name": "Blight",
+      "new_name": "惑蚀",
+      "source_url": "https://thespellbrigade.wiki.gg/wiki/Elements",
+      "evidence": "C",
+      "known_values": {
+        "elements": [
+          "EL_3",
+          "EL_5"
+        ],
+        "order_independent": true,
+        "mechanic": "转向单位传播易伤",
+        "coefficient": null
+      },
+      "unknowns": [
+        "强度、持续时间、Boss抗性未知"
+      ]
+    },
+    {
+      "kind": "infusion_combination",
+      "id": "RX_13",
+      "source_name": "Frost",
+      "new_name": "极凝",
+      "source_url": "https://thespellbrigade.wiki.gg/wiki/Elements",
+      "evidence": "C",
+      "known_values": {
+        "elements": [
+          "EL_4",
+          "EL_4"
+        ],
+        "order_independent": true,
+        "mechanic": "减速及概率冻结",
+        "coefficient": null
+      },
+      "unknowns": [
+        "强度、持续时间、Boss抗性未知"
+      ]
+    },
+    {
+      "kind": "infusion_combination",
+      "id": "RX_14",
+      "source_name": "Wither",
+      "new_name": "惑凝",
+      "source_url": "https://thespellbrigade.wiki.gg/wiki/Elements",
+      "evidence": "C",
+      "known_values": {
+        "elements": [
+          "EL_4",
+          "EL_5"
+        ],
+        "order_independent": true,
+        "mechanic": "转向单位传播减速",
+        "coefficient": null
+      },
+      "unknowns": [
+        "强度、持续时间、Boss抗性未知"
+      ]
+    },
+    {
+      "kind": "infusion_combination",
+      "id": "RX_15",
+      "source_name": "Void",
+      "new_name": "沉惑",
+      "source_url": "https://thespellbrigade.wiki.gg/wiki/Elements",
+      "evidence": "C",
+      "known_values": {
+        "elements": [
+          "EL_5",
+          "EL_5"
+        ],
+        "order_independent": true,
+        "mechanic": "转向单位传播惑相",
+        "coefficient": null
+      },
+      "unknowns": [
+        "强度、持续时间、Boss抗性未知"
+      ]
+    },
+    {
+      "kind": "relic",
+      "id": "RL_001",
+      "source_name": "Alchemic Overload",
+      "new_name": "调律余势",
+      "source_url": "https://thespellbrigade.wiki.gg/wiki/Scrolls",
+      "evidence": "C",
+      "known_values": {
+        "element_damage_per_infusion_pct": 10,
+        "behavior": "每次调律元素增伤10%"
+      },
+      "unknowns": [
+        "候选权重、重复获得规则、部分触发顺序未公开"
+      ]
+    },
+    {
+      "kind": "relic",
+      "id": "RL_002",
+      "source_name": "Attunement",
+      "new_name": "定息",
+      "source_url": "https://thespellbrigade.wiki.gg/wiki/Scrolls",
+      "evidence": "C",
+      "known_values": {
+        "stationary_cast_speed_pct": 20,
+        "behavior": "站定施法速度+20%"
+      },
+      "unknowns": [
+        "候选权重、重复获得规则、部分触发顺序未公开"
+      ]
+    },
+    {
+      "kind": "relic",
+      "id": "RL_003",
+      "source_name": "Blood Speed",
+      "new_name": "危步",
+      "source_url": "https://thespellbrigade.wiki.gg/wiki/Scrolls",
+      "evidence": "C",
+      "known_values": {
+        "max_move_bonus_pct": 21,
+        "behavior": "低血移速最多+21%"
+      },
+      "unknowns": [
+        "候选权重、重复获得规则、部分触发顺序未公开"
+      ]
+    },
+    {
+      "kind": "relic",
+      "id": "RL_004",
+      "source_name": "Bountiful Quests",
+      "new_name": "履约甲",
+      "source_url": "https://thespellbrigade.wiki.gg/wiki/Scrolls",
+      "evidence": "C",
+      "known_values": {
+        "armor_per_objective": 10,
+        "retroactive": true,
+        "behavior": "每完成任务护甲+10"
+      },
+      "unknowns": [
+        "候选权重、重复获得规则、部分触发顺序未公开"
+      ]
+    },
+    {
+      "kind": "relic",
+      "id": "RL_005",
+      "source_name": "Bulwark",
+      "new_name": "历练壁",
+      "source_url": "https://thespellbrigade.wiki.gg/wiki/Scrolls",
+      "evidence": "C",
+      "known_values": {
+        "armor_per_level": 1,
+        "behavior": "护甲随当前等级增加"
+      },
+      "unknowns": [
+        "候选权重、重复获得规则、部分触发顺序未公开"
+      ]
+    },
+    {
+      "kind": "relic",
+      "id": "RL_006",
+      "source_name": "Delayed Fate",
+      "new_name": "蓄运",
+      "source_url": "https://thespellbrigade.wiki.gg/wiki/Scrolls",
+      "evidence": "C",
+      "known_values": {
+        "luck_per_skip": 1,
+        "max_luck": 10,
+        "behavior": "不重抽积幸运，最多10"
+      },
+      "unknowns": [
+        "候选权重、重复获得规则、部分触发顺序未公开"
+      ]
+    },
+    {
+      "kind": "relic",
+      "id": "RL_007",
+      "source_name": "Drinking Buddies",
+      "new_name": "共饮",
+      "source_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1836506165565534",
+      "evidence": "O",
+      "known_values": {
+        "shared_potion_heal_pct": 50,
+        "behavior": "药水向队友分享一半治疗"
+      },
+      "unknowns": [
+        "候选权重、重复获得规则、部分触发顺序未公开"
+      ]
+    },
+    {
+      "kind": "relic",
+      "id": "RL_008",
+      "source_name": "Elixir Permanence",
+      "new_name": "余露",
+      "source_url": "https://thespellbrigade.wiki.gg/wiki/Scrolls",
+      "evidence": "C",
+      "known_values": {
+        "max_health_per_potion": 40,
+        "behavior": "每拾药水生命上限+40"
+      },
+      "unknowns": [
+        "候选权重、重复获得规则、部分触发顺序未公开"
+      ]
+    },
+    {
+      "kind": "relic",
+      "id": "RL_009",
+      "source_name": "Evasion Mend",
+      "new_name": "避伤回息",
+      "source_url": "https://thespellbrigade.wiki.gg/wiki/Scrolls",
+      "evidence": "C",
+      "known_values": {
+        "heal_of_dodged_damage_pct": 20,
+        "behavior": "闪避回复被躲伤害20%"
+      },
+      "unknowns": [
+        "候选权重、重复获得规则、部分触发顺序未公开"
+      ]
+    },
+    {
+      "kind": "relic",
+      "id": "RL_010",
+      "source_name": "Fight or Flight",
+      "new_name": "惊步",
+      "source_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1836506165565534",
+      "evidence": "O",
+      "known_values": {
+        "move_pct": 30,
+        "duration_s": 2,
+        "cooldown_s": 7,
+        "behavior": "受伤短时加速"
+      },
+      "unknowns": [
+        "候选权重、重复获得规则、部分触发顺序未公开"
+      ]
+    },
+    {
+      "kind": "relic",
+      "id": "RL_011",
+      "source_name": "Fist of Support",
+      "new_name": "援手之力",
+      "source_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1836506165565534",
+      "evidence": "O",
+      "known_values": {
+        "damage_per_revive_pct": 10,
+        "crit_damage_per_revive_pct": 30,
+        "behavior": "救援增伤与暴伤"
+      },
+      "unknowns": [
+        "候选权重、重复获得规则、部分触发顺序未公开"
+      ]
+    },
+    {
+      "kind": "relic",
+      "id": "RL_012",
+      "source_name": "Go-Getter's Grace",
+      "new_name": "履约回响",
+      "source_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1836506165565534",
+      "evidence": "O",
+      "known_values": {
+        "healing_per_objective_pct": 30,
+        "retroactive": true,
+        "behavior": "任务提高治疗"
+      },
+      "unknowns": [
+        "候选权重、重复获得规则、部分触发顺序未公开"
+      ]
+    },
+    {
+      "kind": "relic",
+      "id": "RL_013",
+      "source_name": "Hard Lessons",
+      "new_name": "险中求知",
+      "source_url": "https://thespellbrigade.wiki.gg/wiki/Scrolls",
+      "evidence": "C",
+      "known_values": {
+        "max_xp_bonus_pct": 40,
+        "behavior": "低血提高经验最多40%"
+      },
+      "unknowns": [
+        "候选权重、重复获得规则、部分触发顺序未公开"
+      ]
+    },
+    {
+      "kind": "relic",
+      "id": "RL_014",
+      "source_name": "Healthy Growth",
+      "new_name": "进境回息",
+      "source_url": "https://thespellbrigade.wiki.gg/wiki/Scrolls",
+      "evidence": "C",
+      "known_values": {
+        "heal_max_health_pct": 10,
+        "behavior": "升级回复10%最大生命"
+      },
+      "unknowns": [
+        "候选权重、重复获得规则、部分触发顺序未公开"
+      ]
+    },
+    {
+      "kind": "relic",
+      "id": "RL_015",
+      "source_name": "Humble Refinement",
+      "new_name": "素炼",
+      "source_url": "https://thespellbrigade.wiki.gg/wiki/Scrolls",
+      "evidence": "C",
+      "known_values": {
+        "crit_damage_per_common_pct": 1,
+        "behavior": "遇普通升级提高暴伤"
+      },
+      "unknowns": [
+        "候选权重、重复获得规则、部分触发顺序未公开"
+      ]
+    },
+    {
+      "kind": "relic",
+      "id": "RL_016",
+      "source_name": "Lucky Scroll",
+      "new_name": "续铭",
+      "source_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1836506165565534",
+      "evidence": "O",
+      "known_values": {
+        "extra_chests": 1,
+        "behavior": "随机铭物并再生一箱"
+      },
+      "unknowns": [
+        "候选权重、重复获得规则、部分触发顺序未公开"
+      ]
+    },
+    {
+      "kind": "relic",
+      "id": "RL_017",
+      "source_name": "Magician Collision",
+      "new_name": "并肩疾行",
+      "source_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1836506165565534",
+      "evidence": "O",
+      "known_values": {
+        "move_pct": 25,
+        "duration_s": 5,
+        "cooldown_s": 10,
+        "behavior": "碰队友双方短时加速"
+      },
+      "unknowns": [
+        "候选权重、重复获得规则、部分触发顺序未公开"
+      ]
+    },
+    {
+      "kind": "relic",
+      "id": "RL_018",
+      "source_name": "Mana Siphon",
+      "new_name": "拾屑回生",
+      "source_url": "https://thespellbrigade.wiki.gg/wiki/Scrolls",
+      "evidence": "C",
+      "known_values": {
+        "chance_pct": 15,
+        "heal": 1,
+        "behavior": "灵屑概率治疗"
+      },
+      "unknowns": [
+        "候选权重、重复获得规则、部分触发顺序未公开"
+      ]
+    },
+    {
+      "kind": "relic",
+      "id": "RL_019",
+      "source_name": "Offensive Defense",
+      "new_name": "负甲锋",
+      "source_url": "https://thespellbrigade.wiki.gg/wiki/Scrolls",
+      "evidence": "C",
+      "known_values": {
+        "damage_per_armor_pct": 1,
+        "move_per_armor_pct": -0.25,
+        "behavior": "护甲转伤害并减速"
+      },
+      "unknowns": [
+        "候选权重、重复获得规则、部分触发顺序未公开"
+      ]
+    },
+    {
+      "kind": "relic",
+      "id": "RL_020",
+      "source_name": "Passive Income",
+      "new_name": "定期奇遇",
+      "source_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1836506165565534",
+      "evidence": "O",
+      "known_values": {
+        "luck_max": 0,
+        "guaranteed_legendary_every_levels": 5,
+        "behavior": "幸运封顶0，每5次升级保底"
+      },
+      "unknowns": [
+        "候选权重、重复获得规则、部分触发顺序未公开"
+      ]
+    },
+    {
+      "kind": "relic",
+      "id": "RL_021",
+      "source_name": "Power of Friendship",
+      "new_name": "同路甲",
+      "source_url": "https://thespellbrigade.wiki.gg/wiki/Scrolls",
+      "evidence": "C",
+      "known_values": {
+        "max_armor_per_ally": 20,
+        "behavior": "近队友获得护甲"
+      },
+      "unknowns": [
+        "候选权重、重复获得规则、部分触发顺序未公开"
+      ]
+    },
+    {
+      "kind": "relic",
+      "id": "RL_022",
+      "source_name": "Second Breath",
+      "new_name": "静候疾行",
+      "source_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1836506165565534",
+      "evidence": "O",
+      "known_values": {
+        "stack_interval_s": 1,
+        "max_stacks": 5,
+        "move_per_stack_pct": 6,
+        "behavior": "静止积层移动消层"
+      },
+      "unknowns": [
+        "候选权重、重复获得规则、部分触发顺序未公开"
+      ]
+    },
+    {
+      "kind": "relic",
+      "id": "RL_023",
+      "source_name": "Thick Skin",
+      "new_name": "背水甲",
+      "source_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1836506165565534",
+      "evidence": "O",
+      "known_values": {
+        "max_armor_bonus": 90,
+        "behavior": "低血护甲最多90"
+      },
+      "unknowns": [
+        "候选权重、重复获得规则、部分触发顺序未公开"
+      ]
+    },
+    {
+      "kind": "relic",
+      "id": "RL_024",
+      "source_name": "Vital Strike",
+      "new_name": "暴击回流",
+      "source_url": "https://thespellbrigade.wiki.gg/wiki/Scrolls",
+      "evidence": "C",
+      "known_values": {
+        "crit_damage_to_heal_pct": 0.3,
+        "behavior": "暴伤的0.3%转为治疗"
+      },
+      "unknowns": [
+        "候选权重、重复获得规则、部分触发顺序未公开"
+      ]
+    },
+    {
+      "kind": "enchantment",
+      "id": "RS_001",
+      "source_name": "Damage",
+      "new_name": "锋研",
+      "source_url": "https://thespellbrigade.wiki.gg/wiki/Enchantments",
+      "evidence": "C",
+      "known_values": {
+        "level_values": [
+          7,
+          12,
+          15,
+          20,
+          25
+        ],
+        "unit": "pct",
+        "base_price": 100,
+        "price_curve": null
+      },
+      "unknowns": [
+        "价格成长公式与当前版本数值待实测"
+      ]
+    },
+    {
+      "kind": "mastery",
+      "id": "MA_001",
+      "source_name": "Damage Mastery",
+      "new_name": "锋研精研",
+      "source_url": "https://thespellbrigade.wiki.gg/wiki/Enchantments",
+      "evidence": "C",
+      "known_values": {
+        "parent_id": "RS_001",
+        "behavior": "满血段增伤",
+        "target_hp_above_pct": 70,
+        "damage_pct": 10
+      },
+      "unknowns": [
+        "精研价格、激活限制及未列系数未知"
+      ]
+    },
+    {
+      "kind": "enchantment",
+      "id": "RS_002",
+      "source_name": "Mana Pull",
+      "new_name": "引屑研",
+      "source_url": "https://thespellbrigade.wiki.gg/wiki/Enchantments",
+      "evidence": "C",
+      "known_values": {
+        "level_values": [
+          20,
+          40,
+          60,
+          80,
+          100
+        ],
+        "unit": "pct",
+        "base_price": 100,
+        "price_curve": null
+      },
+      "unknowns": [
+        "价格成长公式与当前版本数值待实测"
+      ]
+    },
+    {
+      "kind": "mastery",
+      "id": "MA_002",
+      "source_name": "Mana Pull Mastery",
+      "new_name": "引屑研精研",
+      "source_url": "https://thespellbrigade.wiki.gg/wiki/Enchantments",
+      "evidence": "C",
+      "known_values": {
+        "parent_id": "RS_002",
+        "behavior": "引屑器期间减伤"
+      },
+      "unknowns": [
+        "精研价格、激活限制及未列系数未知"
+      ]
+    },
+    {
+      "kind": "enchantment",
+      "id": "RS_003",
+      "source_name": "Revive Speed",
+      "new_name": "援救研",
+      "source_url": "https://thespellbrigade.wiki.gg/wiki/Enchantments",
+      "evidence": "C",
+      "known_values": {
+        "level_values": [
+          10,
+          16,
+          25,
+          35,
+          45
+        ],
+        "unit": "pct",
+        "base_price": 100,
+        "price_curve": null
+      },
+      "unknowns": [
+        "价格成长公式与当前版本数值待实测"
+      ]
+    },
+    {
+      "kind": "mastery",
+      "id": "MA_003",
+      "source_name": "Revive Speed Mastery",
+      "new_name": "援救研精研",
+      "source_url": "https://thespellbrigade.wiki.gg/wiki/Enchantments",
+      "evidence": "C",
+      "known_values": {
+        "parent_id": "RS_003",
+        "behavior": "受伤加快救援核心恢复"
+      },
+      "unknowns": [
+        "精研价格、激活限制及未列系数未知"
+      ]
+    },
+    {
+      "kind": "enchantment",
+      "id": "RS_004",
+      "source_name": "Max Health",
+      "new_name": "生息研",
+      "source_url": "https://thespellbrigade.wiki.gg/wiki/Enchantments",
+      "evidence": "C",
+      "known_values": {
+        "level_values": [
+          150,
+          300,
+          450,
+          600,
+          750
+        ],
+        "unit": "flat",
+        "base_price": 100,
+        "price_curve": null
+      },
+      "unknowns": [
+        "价格成长公式与当前版本数值待实测"
+      ]
+    },
+    {
+      "kind": "mastery",
+      "id": "MA_004",
+      "source_name": "Max Health Mastery",
+      "new_name": "生息研精研",
+      "source_url": "https://thespellbrigade.wiki.gg/wiki/Enchantments",
+      "evidence": "C",
+      "known_values": {
+        "parent_id": "RS_004",
+        "behavior": "救援增加空生命上限",
+        "max_health_per_revive": 25
+      },
+      "unknowns": [
+        "精研价格、激活限制及未列系数未知"
+      ]
+    },
+    {
+      "kind": "enchantment",
+      "id": "RS_005",
+      "source_name": "Critical Damage",
+      "new_name": "锐击研",
+      "source_url": "https://thespellbrigade.wiki.gg/wiki/Enchantments",
+      "evidence": "C",
+      "known_values": {
+        "level_values": [
+          7,
+          12,
+          18,
+          25,
+          32
+        ],
+        "unit": "pct",
+        "base_price": 150,
+        "price_curve": null
+      },
+      "unknowns": [
+        "价格成长公式与当前版本数值待实测"
+      ]
+    },
+    {
+      "kind": "mastery",
+      "id": "MA_005",
+      "source_name": "Critical Damage Mastery",
+      "new_name": "锐击研精研",
+      "source_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1835236783560523",
+      "evidence": "O",
+      "known_values": {
+        "parent_id": "RS_005",
+        "behavior": "非暴击命中积蓄暴伤"
+      },
+      "unknowns": [
+        "精研价格、激活限制及未列系数未知"
+      ]
+    },
+    {
+      "kind": "enchantment",
+      "id": "RS_006",
+      "source_name": "Mana Gain",
+      "new_name": "识研",
+      "source_url": "https://thespellbrigade.wiki.gg/wiki/Enchantments",
+      "evidence": "C",
+      "known_values": {
+        "level_values": [
+          3,
+          6,
+          9,
+          12,
+          15
+        ],
+        "unit": "pct",
+        "base_price": 150,
+        "price_curve": null
+      },
+      "unknowns": [
+        "价格成长公式与当前版本数值待实测"
+      ]
+    },
+    {
+      "kind": "mastery",
+      "id": "MA_006",
+      "source_name": "Mana Gain Mastery",
+      "new_name": "识研精研",
+      "source_url": "https://thespellbrigade.wiki.gg/wiki/Enchantments",
+      "evidence": "C",
+      "known_values": {
+        "parent_id": "RS_006",
+        "behavior": "救援获得经验"
+      },
+      "unknowns": [
+        "精研价格、激活限制及未列系数未知"
+      ]
+    },
+    {
+      "kind": "enchantment",
+      "id": "RS_007",
+      "source_name": "Revive Circle",
+      "new_name": "援域研",
+      "source_url": "https://thespellbrigade.wiki.gg/wiki/Enchantments",
+      "evidence": "C",
+      "known_values": {
+        "level_values": [
+          10,
+          20,
+          30,
+          40,
+          50
+        ],
+        "unit": "pct",
+        "base_price": 150,
+        "price_curve": null
+      },
+      "unknowns": [
+        "价格成长公式与当前版本数值待实测"
+      ]
+    },
+    {
+      "kind": "mastery",
+      "id": "MA_007",
+      "source_name": "Revive Circle Mastery",
+      "new_name": "援域研精研",
+      "source_url": "https://thespellbrigade.wiki.gg/wiki/Enchantments",
+      "evidence": "C",
+      "known_values": {
+        "parent_id": "RS_007",
+        "behavior": "救援圈内缓慢回血"
+      },
+      "unknowns": [
+        "精研价格、激活限制及未列系数未知"
+      ]
+    },
+    {
+      "kind": "enchantment",
+      "id": "RS_008",
+      "source_name": "Armor",
+      "new_name": "壁研",
+      "source_url": "https://thespellbrigade.wiki.gg/wiki/Enchantments",
+      "evidence": "C",
+      "known_values": {
+        "level_values": [
+          20,
+          40,
+          60,
+          80,
+          100
+        ],
+        "unit": "flat",
+        "base_price": 150,
+        "price_curve": null
+      },
+      "unknowns": [
+        "价格成长公式与当前版本数值待实测"
+      ]
+    },
+    {
+      "kind": "mastery",
+      "id": "MA_008",
+      "source_name": "Armor Mastery",
+      "new_name": "壁研精研",
+      "source_url": "https://thespellbrigade.wiki.gg/wiki/Enchantments",
+      "evidence": "C",
+      "known_values": {
+        "parent_id": "RS_008",
+        "behavior": "受伤触发免伤",
+        "invulnerable_s": 4,
+        "cooldown_s": 30
+      },
+      "unknowns": [
+        "精研价格、激活限制及未列系数未知"
+      ]
+    },
+    {
+      "kind": "enchantment",
+      "id": "RS_009",
+      "source_name": "Cast Speed",
+      "new_name": "速研",
+      "source_url": "https://thespellbrigade.wiki.gg/wiki/Enchantments",
+      "evidence": "C",
+      "known_values": {
+        "level_values": [
+          3,
+          6,
+          9,
+          12,
+          15
+        ],
+        "unit": "pct",
+        "base_price": 200,
+        "price_curve": null
+      },
+      "unknowns": [
+        "价格成长公式与当前版本数值待实测"
+      ]
+    },
+    {
+      "kind": "mastery",
+      "id": "MA_009",
+      "source_name": "Cast Speed Mastery",
+      "new_name": "速研精研",
+      "source_url": "https://thespellbrigade.wiki.gg/wiki/Enchantments",
+      "evidence": "C",
+      "known_values": {
+        "parent_id": "RS_009",
+        "behavior": "低血施法加速",
+        "hp_below_pct": 20,
+        "cast_speed_pct": 20
+      },
+      "unknowns": [
+        "精研价格、激活限制及未列系数未知"
+      ]
+    },
+    {
+      "kind": "enchantment",
+      "id": "RS_010",
+      "source_name": "Bounty",
+      "new_name": "酬研",
+      "source_url": "https://thespellbrigade.wiki.gg/wiki/Enchantments",
+      "evidence": "C",
+      "known_values": {
+        "level_values": [
+          5,
+          10,
+          15,
+          20,
+          25
+        ],
+        "unit": "pct",
+        "base_price": 200,
+        "price_curve": null
+      },
+      "unknowns": [
+        "价格成长公式与当前版本数值待实测"
+      ]
+    },
+    {
+      "kind": "mastery",
+      "id": "MA_010",
+      "source_name": "Bounty Mastery",
+      "new_name": "酬研精研",
+      "source_url": "https://thespellbrigade.wiki.gg/wiki/Enchantments",
+      "evidence": "C",
+      "known_values": {
+        "parent_id": "RS_010",
+        "behavior": "任务金币翻倍",
+        "objective_gold_multiplier": 2
+      },
+      "unknowns": [
+        "精研价格、激活限制及未列系数未知"
+      ]
+    },
+    {
+      "kind": "enchantment",
+      "id": "RS_011",
+      "source_name": "Revive",
+      "new_name": "续灯研",
+      "source_url": "https://thespellbrigade.wiki.gg/wiki/Enchantments",
+      "evidence": "C",
+      "known_values": {
+        "level_values": {
+          "cores": [
+            0,
+            1,
+            1,
+            1,
+            2
+          ],
+          "heal_pct": [
+            10,
+            10,
+            20,
+            30,
+            30
+          ]
+        },
+        "unit": "mixed",
+        "base_price": 200,
+        "price_curve": null
+      },
+      "unknowns": [
+        "价格成长公式与当前版本数值待实测"
+      ]
+    },
+    {
+      "kind": "mastery",
+      "id": "MA_011",
+      "source_name": "Revive Mastery",
+      "new_name": "续灯研精研",
+      "source_url": "https://thespellbrigade.wiki.gg/wiki/Enchantments",
+      "evidence": "C",
+      "known_values": {
+        "parent_id": "RS_011",
+        "behavior": "快速救援回复更多生命"
+      },
+      "unknowns": [
+        "精研价格、激活限制及未列系数未知"
+      ]
+    },
+    {
+      "kind": "enchantment",
+      "id": "RS_012",
+      "source_name": "Regeneration",
+      "new_name": "回息研",
+      "source_url": "https://thespellbrigade.wiki.gg/wiki/Enchantments",
+      "evidence": "C",
+      "known_values": {
+        "level_values": [
+          3,
+          6,
+          9,
+          12,
+          15
+        ],
+        "unit": "flat",
+        "base_price": 200,
+        "price_curve": null
+      },
+      "unknowns": [
+        "价格成长公式与当前版本数值待实测"
+      ]
+    },
+    {
+      "kind": "mastery",
+      "id": "MA_012",
+      "source_name": "Regeneration Mastery",
+      "new_name": "回息研精研",
+      "source_url": "https://thespellbrigade.wiki.gg/wiki/Enchantments",
+      "evidence": "C",
+      "known_values": {
+        "parent_id": "RS_012",
+        "behavior": "升级回血"
+      },
+      "unknowns": [
+        "精研价格、激活限制及未列系数未知"
+      ]
+    },
+    {
+      "kind": "enchantment",
+      "id": "RS_013",
+      "source_name": "Spell Size",
+      "new_name": "扩域研",
+      "source_url": "https://thespellbrigade.wiki.gg/wiki/Enchantments",
+      "evidence": "C",
+      "known_values": {
+        "level_values": [
+          4,
+          8,
+          12,
+          16,
+          20
+        ],
+        "unit": "pct",
+        "base_price": 250,
+        "price_curve": null
+      },
+      "unknowns": [
+        "价格成长公式与当前版本数值待实测"
+      ]
+    },
+    {
+      "kind": "mastery",
+      "id": "MA_013",
+      "source_name": "Spell Size Mastery",
+      "new_name": "扩域研精研",
+      "source_url": "https://thespellbrigade.wiki.gg/wiki/Enchantments",
+      "evidence": "C",
+      "known_values": {
+        "parent_id": "RS_013",
+        "behavior": "概率放大术式"
+      },
+      "unknowns": [
+        "精研价格、激活限制及未列系数未知",
+        "1.1官方改过触发率和放大倍率，Wiki的10%与160%不作为当前值"
+      ]
+    },
+    {
+      "kind": "enchantment",
+      "id": "RS_014",
+      "source_name": "Reroll",
+      "new_name": "重择研",
+      "source_url": "https://thespellbrigade.wiki.gg/wiki/Enchantments",
+      "evidence": "C",
+      "known_values": {
+        "level_values": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "unit": "count",
+        "base_price": 250,
+        "price_curve": null
+      },
+      "unknowns": [
+        "价格成长公式与当前版本数值待实测"
+      ]
+    },
+    {
+      "kind": "mastery",
+      "id": "MA_014",
+      "source_name": "Reroll Mastery",
+      "new_name": "重择研精研",
+      "source_url": "https://thespellbrigade.wiki.gg/wiki/Enchantments",
+      "evidence": "C",
+      "known_values": {
+        "parent_id": "RS_014",
+        "behavior": "次数耗尽后可耗血重抽"
+      },
+      "unknowns": [
+        "精研价格、激活限制及未列系数未知"
+      ]
+    },
+    {
+      "kind": "enchantment",
+      "id": "RS_015",
+      "source_name": "Luck",
+      "new_name": "运研",
+      "source_url": "https://thespellbrigade.wiki.gg/wiki/Enchantments",
+      "evidence": "C",
+      "known_values": {
+        "level_values": [
+          4,
+          6,
+          8,
+          10,
+          12
+        ],
+        "unit": "flat",
+        "base_price": 250,
+        "price_curve": null
+      },
+      "unknowns": [
+        "价格成长公式与当前版本数值待实测"
+      ]
+    },
+    {
+      "kind": "mastery",
+      "id": "MA_015",
+      "source_name": "Luck Mastery",
+      "new_name": "运研精研",
+      "source_url": "https://thespellbrigade.wiki.gg/wiki/Enchantments",
+      "evidence": "C",
+      "known_values": {
+        "parent_id": "RS_015",
+        "behavior": "首次升级提高稀有度"
+      },
+      "unknowns": [
+        "精研价格、激活限制及未列系数未知"
+      ]
+    },
+    {
+      "kind": "enchantment",
+      "id": "RS_016",
+      "source_name": "Move Speed",
+      "new_name": "步研",
+      "source_url": "https://thespellbrigade.wiki.gg/wiki/Enchantments",
+      "evidence": "C",
+      "known_values": {
+        "level_values": [
+          5,
+          10,
+          16,
+          22,
+          28
+        ],
+        "unit": "source_unit",
+        "base_price": 250,
+        "price_curve": null
+      },
+      "unknowns": [
+        "价格成长公式与当前版本数值待实测"
+      ]
+    },
+    {
+      "kind": "mastery",
+      "id": "MA_016",
+      "source_name": "Move Speed Mastery",
+      "new_name": "步研精研",
+      "source_url": "https://thespellbrigade.wiki.gg/wiki/Enchantments",
+      "evidence": "C",
+      "known_values": {
+        "parent_id": "RS_016",
+        "behavior": "救援光束加速"
+      },
+      "unknowns": [
+        "精研价格、激活限制及未列系数未知"
+      ]
+    },
+    {
+      "kind": "enchantment",
+      "id": "RS_017",
+      "source_name": "Critical Chance",
+      "new_name": "准击研",
+      "source_url": "https://thespellbrigade.wiki.gg/wiki/Enchantments",
+      "evidence": "C",
+      "known_values": {
+        "level_values": [
+          4,
+          6,
+          8,
+          12,
+          16
+        ],
+        "unit": "pct",
+        "base_price": 300,
+        "price_curve": null
+      },
+      "unknowns": [
+        "价格成长公式与当前版本数值待实测"
+      ]
+    },
+    {
+      "kind": "mastery",
+      "id": "MA_017",
+      "source_name": "Critical Chance Mastery",
+      "new_name": "准击研精研",
+      "source_url": "https://thespellbrigade.wiki.gg/wiki/Enchantments",
+      "evidence": "C",
+      "known_values": {
+        "parent_id": "RS_017",
+        "behavior": "斩杀低血非首领",
+        "execute_below_pct": 10
+      },
+      "unknowns": [
+        "精研价格、激活限制及未列系数未知"
+      ]
+    },
+    {
+      "kind": "enchantment",
+      "id": "RS_018",
+      "source_name": "Banish",
+      "new_name": "弃择研",
+      "source_url": "https://thespellbrigade.wiki.gg/wiki/Enchantments",
+      "evidence": "C",
+      "known_values": {
+        "level_values": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "unit": "count",
+        "base_price": 300,
+        "price_curve": null
+      },
+      "unknowns": [
+        "价格成长公式与当前版本数值待实测"
+      ]
+    },
+    {
+      "kind": "mastery",
+      "id": "MA_018",
+      "source_name": "Banish Mastery",
+      "new_name": "弃择研精研",
+      "source_url": "https://thespellbrigade.wiki.gg/wiki/Enchantments",
+      "evidence": "C",
+      "known_values": {
+        "parent_id": "RS_018",
+        "behavior": "屏蔽后立即补位"
+      },
+      "unknowns": [
+        "精研价格、激活限制及未列系数未知"
+      ]
+    },
+    {
+      "kind": "enchantment",
+      "id": "RS_019",
+      "source_name": "Lock",
+      "new_name": "留择研",
+      "source_url": "https://thespellbrigade.wiki.gg/wiki/Enchantments",
+      "evidence": "C",
+      "known_values": {
+        "level_values": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "unit": "count",
+        "base_price": 300,
+        "price_curve": null
+      },
+      "unknowns": [
+        "价格成长公式与当前版本数值待实测"
+      ]
+    },
+    {
+      "kind": "mastery",
+      "id": "MA_019",
+      "source_name": "Lock Mastery",
+      "new_name": "留择研精研",
+      "source_url": "https://thespellbrigade.wiki.gg/wiki/Enchantments",
+      "evidence": "C",
+      "known_values": {
+        "parent_id": "RS_019",
+        "behavior": "固定项下次提高稀有度"
+      },
+      "unknowns": [
+        "精研价格、激活限制及未列系数未知"
+      ]
+    },
+    {
+      "kind": "enchantment",
+      "id": "RS_020",
+      "source_name": "Dodge",
+      "new_name": "避研",
+      "source_url": "https://thespellbrigade.wiki.gg/wiki/Enchantments",
+      "evidence": "C",
+      "known_values": {
+        "level_values": [
+          4,
+          8,
+          12,
+          16,
+          20
+        ],
+        "unit": "pct",
+        "base_price": 300,
+        "price_curve": null
+      },
+      "unknowns": [
+        "价格成长公式与当前版本数值待实测"
+      ]
+    },
+    {
+      "kind": "mastery",
+      "id": "MA_020",
+      "source_name": "Dodge Mastery",
+      "new_name": "避研精研",
+      "source_url": "https://thespellbrigade.wiki.gg/wiki/Enchantments",
+      "evidence": "C",
+      "known_values": {
+        "parent_id": "RS_020",
+        "behavior": "闪避反还伤害"
+      },
+      "unknowns": [
+        "精研价格、激活限制及未列系数未知"
+      ]
+    },
+    {
+      "kind": "upgrade",
+      "id": "UG_001",
+      "source_name": "Vitality Forge",
+      "new_name": "壮息",
+      "source_url": "https://thespellbrigade.wiki.gg/wiki/Upgrades",
+      "evidence": "C",
+      "known_values": {
+        "stat": "max_health",
+        "rarity_values": [
+          100,
+          200,
+          300,
+          400
+        ],
+        "rarity_order": [
+          "common",
+          "rare",
+          "epic",
+          "legendary"
+        ]
+      },
+      "unknowns": [
+        "null为未提供/不出现，非零；当前版本资格条件待核验"
+      ]
+    },
+    {
+      "kind": "upgrade",
+      "id": "UG_002",
+      "source_name": "Rejuvenating Echo",
+      "new_name": "复息",
+      "source_url": "https://thespellbrigade.wiki.gg/wiki/Upgrades",
+      "evidence": "C",
+      "known_values": {
+        "stat": "regen",
+        "rarity_values": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "rarity_order": [
+          "common",
+          "rare",
+          "epic",
+          "legendary"
+        ]
+      },
+      "unknowns": [
+        "null为未提供/不出现，非零；当前版本资格条件待核验"
+      ]
+    },
+    {
+      "kind": "upgrade",
+      "id": "UG_003",
+      "source_name": "Mystic Barrier",
+      "new_name": "筑壁",
+      "source_url": "https://thespellbrigade.wiki.gg/wiki/Upgrades",
+      "evidence": "C",
+      "known_values": {
+        "stat": "armor",
+        "rarity_values": [
+          16,
+          26,
+          36,
+          50
+        ],
+        "rarity_order": [
+          "common",
+          "rare",
+          "epic",
+          "legendary"
+        ]
+      },
+      "unknowns": [
+        "null为未提供/不出现，非零；当前版本资格条件待核验"
+      ]
+    },
+    {
+      "kind": "upgrade",
+      "id": "UG_004",
+      "source_name": "Swift Overlay",
+      "new_name": "轻避",
+      "source_url": "https://thespellbrigade.wiki.gg/wiki/Upgrades",
+      "evidence": "C",
+      "known_values": {
+        "stat": "dodge_pct",
+        "rarity_values": [
+          4,
+          6,
+          9,
+          12
+        ],
+        "rarity_order": [
+          "common",
+          "rare",
+          "epic",
+          "legendary"
+        ]
+      },
+      "unknowns": [
+        "null为未提供/不出现，非零；当前版本资格条件待核验"
+      ]
+    },
+    {
+      "kind": "upgrade",
+      "id": "UG_005",
+      "source_name": "Quickstep Surge",
+      "new_name": "疾步",
+      "source_url": "https://thespellbrigade.wiki.gg/wiki/Upgrades",
+      "evidence": "C",
+      "known_values": {
+        "stat": "move_pct",
+        "rarity_values": [
+          8,
+          12,
+          18,
+          null
+        ],
+        "rarity_order": [
+          "common",
+          "rare",
+          "epic",
+          "legendary"
+        ]
+      },
+      "unknowns": [
+        "null为未提供/不出现，非零；当前版本资格条件待核验"
+      ]
+    },
+    {
+      "kind": "upgrade",
+      "id": "UG_006",
+      "source_name": "Titan's Fury",
+      "new_name": "强术",
+      "source_url": "https://thespellbrigade.wiki.gg/wiki/Upgrades",
+      "evidence": "C",
+      "known_values": {
+        "stat": "damage_pct",
+        "rarity_values": [
+          5,
+          10,
+          15,
+          20
+        ],
+        "rarity_order": [
+          "common",
+          "rare",
+          "epic",
+          "legendary"
+        ]
+      },
+      "unknowns": [
+        "null为未提供/不出现，非零；当前版本资格条件待核验"
+      ]
+    },
+    {
+      "kind": "upgrade",
+      "id": "UG_007",
+      "source_name": "Colossal Grace",
+      "new_name": "扩术",
+      "source_url": "https://thespellbrigade.wiki.gg/wiki/Upgrades",
+      "evidence": "C",
+      "known_values": {
+        "stat": "size_pct",
+        "rarity_values": [
+          null,
+          12,
+          15,
+          18
+        ],
+        "rarity_order": [
+          "common",
+          "rare",
+          "epic",
+          "legendary"
+        ]
+      },
+      "unknowns": [
+        "null为未提供/不出现，非零；当前版本资格条件待核验"
+      ]
+    },
+    {
+      "kind": "upgrade",
+      "id": "UG_008",
+      "source_name": "Veil of Haste",
+      "new_name": "疾术",
+      "source_url": "https://thespellbrigade.wiki.gg/wiki/Upgrades",
+      "evidence": "C",
+      "known_values": {
+        "stat": "cast_speed_pct",
+        "rarity_values": [
+          6,
+          9,
+          12,
+          18
+        ],
+        "rarity_order": [
+          "common",
+          "rare",
+          "epic",
+          "legendary"
+        ]
+      },
+      "unknowns": [
+        "null为未提供/不出现，非零；当前版本资格条件待核验"
+      ]
+    },
+    {
+      "kind": "upgrade",
+      "id": "UG_009",
+      "source_name": "Caster Precision",
+      "new_name": "准术",
+      "source_url": "https://thespellbrigade.wiki.gg/wiki/Upgrades",
+      "evidence": "C",
+      "known_values": {
+        "stat": "crit_chance_pct",
+        "rarity_values": [
+          4,
+          6,
+          9,
+          12
+        ],
+        "rarity_order": [
+          "common",
+          "rare",
+          "epic",
+          "legendary"
+        ]
+      },
+      "unknowns": [
+        "null为未提供/不出现，非零；当前版本资格条件待核验"
+      ]
+    },
+    {
+      "kind": "upgrade",
+      "id": "UG_010",
+      "source_name": "Wizard's Edge",
+      "new_name": "锐术",
+      "source_url": "https://thespellbrigade.wiki.gg/wiki/Upgrades",
+      "evidence": "C",
+      "known_values": {
+        "stat": "crit_damage_pct",
+        "rarity_values": [
+          10,
+          20,
+          35,
+          50
+        ],
+        "rarity_order": [
+          "common",
+          "rare",
+          "epic",
+          "legendary"
+        ]
+      },
+      "unknowns": [
+        "null为未提供/不出现，非零；当前版本资格条件待核验"
+      ]
+    },
+    {
+      "kind": "upgrade",
+      "id": "UG_011",
+      "source_name": "Mind's Reach",
+      "new_name": "广引",
+      "source_url": "https://thespellbrigade.wiki.gg/wiki/Upgrades",
+      "evidence": "C",
+      "known_values": {
+        "stat": "pickup_range_pct",
+        "rarity_values": [
+          8,
+          12,
+          18,
+          24
+        ],
+        "rarity_order": [
+          "common",
+          "rare",
+          "epic",
+          "legendary"
+        ]
+      },
+      "unknowns": [
+        "null为未提供/不出现，非零；当前版本资格条件待核验"
+      ]
+    },
+    {
+      "kind": "upgrade",
+      "id": "UG_012",
+      "source_name": "Wisdom's Embrace",
+      "new_name": "精进",
+      "source_url": "https://thespellbrigade.wiki.gg/wiki/Upgrades",
+      "evidence": "C",
+      "known_values": {
+        "stat": "xp_pct",
+        "rarity_values": [
+          7,
+          12,
+          17,
+          21
+        ],
+        "rarity_order": [
+          "common",
+          "rare",
+          "epic",
+          "legendary"
+        ]
+      },
+      "unknowns": [
+        "null为未提供/不出现，非零；当前版本资格条件待核验"
+      ]
+    },
+    {
+      "kind": "upgrade",
+      "id": "UG_013",
+      "source_name": "Fortune's Favor",
+      "new_name": "好运",
+      "source_url": "https://thespellbrigade.wiki.gg/wiki/Upgrades",
+      "evidence": "C",
+      "known_values": {
+        "stat": "luck",
+        "rarity_values": [
+          2,
+          4,
+          6,
+          8
+        ],
+        "rarity_order": [
+          "common",
+          "rare",
+          "epic",
+          "legendary"
+        ]
+      },
+      "unknowns": [
+        "null为未提供/不出现，非零；当前版本资格条件待核验"
+      ]
+    },
+    {
+      "kind": "augmentation",
+      "id": "AU_075",
+      "source_name": "Healing Bomb",
+      "new_name": "回生烬弹",
+      "source_url": "https://thespellbrigade.wiki.gg/wiki/Hex_Bomb",
+      "evidence": "C",
+      "known_values": {
+        "spell_id": "SP_009",
+        "behavior": null,
+        "max_stacks": null,
+        "coefficient": null
+      },
+      "unknowns": [
+        "社区参考支持名称及所属术式，效果规则与当前版本需实机核验",
+        "独立特效需求、数量、触发时刻与参数未确认"
+      ],
+      "art_source": {
+        "workbook": "参考资料/原始美术资源表.xlsx",
+        "sheet": "法术特效与UI",
+        "row": 67,
+        "source_id": "FX-060"
+      }
+    },
+    {
+      "kind": "augmentation",
+      "id": "AU_076",
+      "source_name": "Bomb Split",
+      "new_name": "烬弹分裂",
+      "source_url": "https://thespellbrigade.wiki.gg/wiki/Hex_Bomb",
+      "evidence": "C",
+      "known_values": {
+        "spell_id": "SP_009",
+        "behavior": null,
+        "max_stacks": null,
+        "coefficient": null
+      },
+      "unknowns": [
+        "社区参考支持名称及所属术式，效果规则与当前版本需实机核验",
+        "独立特效需求、数量、触发时刻与参数未确认"
+      ],
+      "art_source": {
+        "workbook": "参考资料/原始美术资源表.xlsx",
+        "sheet": "法术特效与UI",
+        "row": 68,
+        "source_id": "FX-061"
+      }
+    },
+    {
+      "kind": "augmentation",
+      "id": "AU_077",
+      "source_name": "Bouncing Bomb",
+      "new_name": "跃烬弹",
+      "source_url": "https://thespellbrigade.wiki.gg/wiki/Hex_Bomb",
+      "evidence": "C",
+      "known_values": {
+        "spell_id": "SP_009",
+        "behavior": null,
+        "max_stacks": null,
+        "coefficient": null
+      },
+      "unknowns": [
+        "社区参考支持名称及所属术式，效果规则与当前版本需实机核验",
+        "独立特效需求、数量、触发时刻与参数未确认"
+      ],
+      "art_source": {
+        "workbook": "参考资料/原始美术资源表.xlsx",
+        "sheet": "法术特效与UI",
+        "row": 69,
+        "source_id": "FX-062"
+      }
+    }
+  ]
+}

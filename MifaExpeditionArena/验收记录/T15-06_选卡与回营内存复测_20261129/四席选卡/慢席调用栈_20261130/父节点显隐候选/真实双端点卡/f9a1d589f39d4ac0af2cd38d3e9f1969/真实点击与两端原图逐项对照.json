@@ -1,0 +1,1421 @@
+{
+  "purpose": "同一双端输入用例的实际点击、同一第2级通用卡与原屏坐标对照。旧房来自11月27日，不是只替换一个脚本的构建。原988b六张扩展图与四人选卡时延另验。",
+  "old_os_click_file": {
+    "path": "../../../../../../T02-06_双端输入_20261127/04_前台点卡复测/同权限窗口点击回执.json",
+    "sha256": "5ba7dd84a62f44d2a3882816b0572c7d0d85d85efe630302c08c6af8505fcdaf"
+  },
+  "new_os_click_file": {
+    "path": "window_input.json",
+    "sha256": "1f487355a37f32ecfd751e9188de1ae72c03b314b56f5bc0f0aca0e86cf4f7c1"
+  },
+  "old_os_clicks": [
+    {
+      "seat": 1,
+      "slot": 1,
+      "button": "left",
+      "success": true,
+      "xy": [
+        682,
+        555
+      ],
+      "client_size": [
+        1920,
+        1080
+      ],
+      "foreground_hit": true,
+      "mouse_down_count": 1,
+      "mouse_up_count": 1,
+      "batch": "r1.level2",
+      "option": "UG_006",
+      "before": 0,
+      "after": 1
+    },
+    {
+      "seat": 2,
+      "slot": 1,
+      "button": "left",
+      "success": true,
+      "xy": [
+        682,
+        555
+      ],
+      "client_size": [
+        1920,
+        1080
+      ],
+      "foreground_hit": true,
+      "mouse_down_count": 1,
+      "mouse_up_count": 1,
+      "batch": "r1.level2",
+      "option": "UG_006",
+      "before": 0,
+      "after": 1
+    }
+  ],
+  "new_os_clicks": [
+    {
+      "seat": 1,
+      "slot": 1,
+      "button": "left",
+      "success": true,
+      "xy": [
+        682,
+        555
+      ],
+      "client_size": [
+        1920,
+        1080
+      ],
+      "foreground_hit": true,
+      "mouse_down_count": 1,
+      "mouse_up_count": 1,
+      "batch": "r1.level2",
+      "option": "UG_006",
+      "before": 0,
+      "after": 1
+    },
+    {
+      "seat": 2,
+      "slot": 1,
+      "button": "left",
+      "success": true,
+      "xy": [
+        682,
+        555
+      ],
+      "client_size": [
+        1920,
+        1080
+      ],
+      "foreground_hit": true,
+      "mouse_down_count": 1,
+      "mouse_up_count": 1,
+      "batch": "r1.level2",
+      "option": "UG_006",
+      "before": 0,
+      "after": 1
+    }
+  ],
+  "rows": [
+    {
+      "seat": 1,
+      "images": [
+        {
+          "version": "before",
+          "state": "open",
+          "path": "../../../../../../T02-06_双端输入_20261127/04_前台点卡复测/截图/inpair_416f8fb71ef2429e9a345965d747d2a6_p1_card_open.png",
+          "sha256": "59fc89bb7bd4a0a8a0c2a0d8ecd32b37ab605ebb9b2a8cd88c2ef99ac9a52b42"
+        },
+        {
+          "version": "before",
+          "state": "after",
+          "path": "../../../../../../T02-06_双端输入_20261127/04_前台点卡复测/截图/inpair_416f8fb71ef2429e9a345965d747d2a6_p1_card_after.png",
+          "sha256": "ff9ca8d6b30649ab4a63c7208565fc806ca86fc69be65bed436092aa97a14c99"
+        },
+        {
+          "version": "after",
+          "state": "open",
+          "path": "双端原生截图/inpair_f9a1d589f39d4ac0af2cd38d3e9f1969_p1_card_open.png",
+          "sha256": "b74480bb205649f44ae31f2b76e6114562da77defb7e35fe8b4388760010fae9"
+        },
+        {
+          "version": "after",
+          "state": "after",
+          "path": "双端原生截图/inpair_f9a1d589f39d4ac0af2cd38d3e9f1969_p1_card_after.png",
+          "sha256": "687c6b1fdf2f21661de8baf981ca6ca746f8bf85b0af7714e2b02a49503f8940"
+        }
+      ],
+      "original_pixel_coordinates_half_open": {
+        "main_plate": {
+          "old_to_candidate_open": {
+            "roi": [
+              385,
+              281,
+              515,
+              292
+            ],
+            "pixels": 1430,
+            "old_mode": [
+              13,
+              29,
+              36
+            ],
+            "new_mode": [
+              13,
+              29,
+              36
+            ],
+            "exact_fraction": 1.0,
+            "within_3_fraction": 1.0
+          },
+          "candidate_open_to_closed": {
+            "roi": [
+              385,
+              281,
+              515,
+              292
+            ],
+            "pixels": 1430,
+            "old_mode": [
+              13,
+              29,
+              36
+            ],
+            "new_mode": [
+              158,
+              159,
+              144
+            ],
+            "exact_fraction": 0.0,
+            "within_3_fraction": 0.0
+          }
+        },
+        "subtitle": {
+          "old_to_candidate_open": {
+            "roi": [
+              545,
+              290,
+              735,
+              310
+            ],
+            "pixels": 3800,
+            "old_mode": [
+              13,
+              29,
+              36
+            ],
+            "new_mode": [
+              13,
+              29,
+              36
+            ],
+            "exact_fraction": 0.948947,
+            "within_3_fraction": 1.0
+          },
+          "candidate_open_to_closed": {
+            "roi": [
+              545,
+              290,
+              735,
+              310
+            ],
+            "pixels": 3800,
+            "old_mode": [
+              13,
+              29,
+              36
+            ],
+            "new_mode": [
+              41,
+              44,
+              38
+            ],
+            "exact_fraction": 0.0,
+            "within_3_fraction": 0.000263
+          }
+        },
+        "member_line": {
+          "old_to_candidate_open": {
+            "roi": [
+              505,
+              442,
+              775,
+              465
+            ],
+            "pixels": 6210,
+            "old_mode": [
+              13,
+              29,
+              36
+            ],
+            "new_mode": [
+              13,
+              29,
+              36
+            ],
+            "exact_fraction": 0.999678,
+            "within_3_fraction": 1.0
+          },
+          "candidate_open_to_closed": {
+            "roi": [
+              505,
+              442,
+              775,
+              465
+            ],
+            "pixels": 6210,
+            "old_mode": [
+              13,
+              29,
+              36
+            ],
+            "new_mode": [
+              128,
+              131,
+              119
+            ],
+            "exact_fraction": 0.0,
+            "within_3_fraction": 0.0
+          }
+        },
+        "button_1": {
+          "old_to_candidate_open": {
+            "roi": [
+              367,
+              312,
+              542,
+              430
+            ],
+            "pixels": 20650,
+            "old_mode": [
+              32,
+              57,
+              64
+            ],
+            "new_mode": [
+              32,
+              57,
+              64
+            ],
+            "exact_fraction": 0.999613,
+            "within_3_fraction": 1.0
+          },
+          "candidate_open_to_closed": {
+            "roi": [
+              367,
+              312,
+              542,
+              430
+            ],
+            "pixels": 20650,
+            "old_mode": [
+              32,
+              57,
+              64
+            ],
+            "new_mode": [
+              146,
+              145,
+              131
+            ],
+            "exact_fraction": 0.0,
+            "within_3_fraction": 4.8e-05
+          },
+          "bright_bounds_old_open": [
+            385,
+            314,
+            538,
+            427
+          ],
+          "bright_bounds_candidate_open": [
+            385,
+            314,
+            538,
+            427
+          ]
+        },
+        "glyph_1": {
+          "old_to_candidate_open": {
+            "roi": [
+              403,
+              326,
+              424,
+              347
+            ],
+            "pixels": 441,
+            "old_mode": [
+              32,
+              57,
+              64
+            ],
+            "new_mode": [
+              32,
+              57,
+              64
+            ],
+            "exact_fraction": 1.0,
+            "within_3_fraction": 1.0
+          },
+          "candidate_open_to_closed": {
+            "roi": [
+              403,
+              326,
+              424,
+              347
+            ],
+            "pixels": 441,
+            "old_mode": [
+              32,
+              57,
+              64
+            ],
+            "new_mode": [
+              158,
+              159,
+              143
+            ],
+            "exact_fraction": 0.0,
+            "within_3_fraction": 0.0
+          }
+        },
+        "action_1": {
+          "old_to_candidate_open": {
+            "roi": [
+              437,
+              406,
+              473,
+              425
+            ],
+            "pixels": 684,
+            "old_mode": [
+              32,
+              57,
+              64
+            ],
+            "new_mode": [
+              32,
+              57,
+              64
+            ],
+            "exact_fraction": 1.0,
+            "within_3_fraction": 1.0
+          },
+          "candidate_open_to_closed": {
+            "roi": [
+              437,
+              406,
+              473,
+              425
+            ],
+            "pixels": 684,
+            "old_mode": [
+              32,
+              57,
+              64
+            ],
+            "new_mode": [
+              130,
+              130,
+              117
+            ],
+            "exact_fraction": 0.0,
+            "within_3_fraction": 0.001462
+          }
+        },
+        "button_2": {
+          "old_to_candidate_open": {
+            "roi": [
+              552,
+              312,
+              727,
+              430
+            ],
+            "pixels": 20650,
+            "old_mode": [
+              32,
+              57,
+              64
+            ],
+            "new_mode": [
+              32,
+              57,
+              64
+            ],
+            "exact_fraction": 0.999855,
+            "within_3_fraction": 1.0
+          },
+          "candidate_open_to_closed": {
+            "roi": [
+              552,
+              312,
+              727,
+              430
+            ],
+            "pixels": 20650,
+            "old_mode": [
+              32,
+              57,
+              64
+            ],
+            "new_mode": [
+              28,
+              70,
+              153
+            ],
+            "exact_fraction": 0.0,
+            "within_3_fraction": 0.0
+          },
+          "bright_bounds_old_open": [
+            556,
+            314,
+            726,
+            427
+          ],
+          "bright_bounds_candidate_open": [
+            556,
+            314,
+            726,
+            427
+          ]
+        },
+        "glyph_2": {
+          "old_to_candidate_open": {
+            "roi": [
+              588,
+              326,
+              609,
+              347
+            ],
+            "pixels": 441,
+            "old_mode": [
+              32,
+              57,
+              64
+            ],
+            "new_mode": [
+              32,
+              57,
+              64
+            ],
+            "exact_fraction": 1.0,
+            "within_3_fraction": 1.0
+          },
+          "candidate_open_to_closed": {
+            "roi": [
+              588,
+              326,
+              609,
+              347
+            ],
+            "pixels": 441,
+            "old_mode": [
+              32,
+              57,
+              64
+            ],
+            "new_mode": [
+              117,
+              123,
+              110
+            ],
+            "exact_fraction": 0.0,
+            "within_3_fraction": 0.0
+          }
+        },
+        "action_2": {
+          "old_to_candidate_open": {
+            "roi": [
+              622,
+              406,
+              658,
+              425
+            ],
+            "pixels": 684,
+            "old_mode": [
+              32,
+              57,
+              64
+            ],
+            "new_mode": [
+              32,
+              57,
+              64
+            ],
+            "exact_fraction": 1.0,
+            "within_3_fraction": 1.0
+          },
+          "candidate_open_to_closed": {
+            "roi": [
+              622,
+              406,
+              658,
+              425
+            ],
+            "pixels": 684,
+            "old_mode": [
+              32,
+              57,
+              64
+            ],
+            "new_mode": [
+              94,
+              100,
+              96
+            ],
+            "exact_fraction": 0.0,
+            "within_3_fraction": 0.0
+          }
+        },
+        "button_3": {
+          "old_to_candidate_open": {
+            "roi": [
+              737,
+              312,
+              912,
+              430
+            ],
+            "pixels": 20650,
+            "old_mode": [
+              32,
+              57,
+              64
+            ],
+            "new_mode": [
+              32,
+              57,
+              64
+            ],
+            "exact_fraction": 0.994334,
+            "within_3_fraction": 1.0
+          },
+          "candidate_open_to_closed": {
+            "roi": [
+              737,
+              312,
+              912,
+              430
+            ],
+            "pixels": 20650,
+            "old_mode": [
+              32,
+              57,
+              64
+            ],
+            "new_mode": [
+              0,
+              0,
+              0
+            ],
+            "exact_fraction": 0.0,
+            "within_3_fraction": 9.7e-05
+          },
+          "bright_bounds_old_open": [
+            742,
+            314,
+            910,
+            427
+          ],
+          "bright_bounds_candidate_open": [
+            742,
+            314,
+            910,
+            427
+          ]
+        },
+        "glyph_3": {
+          "old_to_candidate_open": {
+            "roi": [
+              773,
+              326,
+              794,
+              347
+            ],
+            "pixels": 441,
+            "old_mode": [
+              32,
+              57,
+              64
+            ],
+            "new_mode": [
+              32,
+              57,
+              64
+            ],
+            "exact_fraction": 1.0,
+            "within_3_fraction": 1.0
+          },
+          "candidate_open_to_closed": {
+            "roi": [
+              773,
+              326,
+              794,
+              347
+            ],
+            "pixels": 441,
+            "old_mode": [
+              32,
+              57,
+              64
+            ],
+            "new_mode": [
+              90,
+              92,
+              80
+            ],
+            "exact_fraction": 0.0,
+            "within_3_fraction": 0.0
+          }
+        },
+        "action_3": {
+          "old_to_candidate_open": {
+            "roi": [
+              807,
+              406,
+              843,
+              425
+            ],
+            "pixels": 684,
+            "old_mode": [
+              32,
+              57,
+              64
+            ],
+            "new_mode": [
+              32,
+              57,
+              64
+            ],
+            "exact_fraction": 1.0,
+            "within_3_fraction": 1.0
+          },
+          "candidate_open_to_closed": {
+            "roi": [
+              807,
+              406,
+              843,
+              425
+            ],
+            "pixels": 684,
+            "old_mode": [
+              32,
+              57,
+              64
+            ],
+            "new_mode": [
+              152,
+              151,
+              136
+            ],
+            "exact_fraction": 0.0,
+            "within_3_fraction": 0.0
+          }
+        }
+      },
+      "native_checks": {
+        "local_ready": [
+          {
+            "line": 1008,
+            "log_time": "11-30 12:50:30.733",
+            "tick": "466",
+            "seat": "1",
+            "index": "1",
+            "batch": "r1.level2",
+            "option": "UG_006",
+            "x": "682.00",
+            "y": "555.00",
+            "width": "1920",
+            "height": "1080"
+          }
+        ],
+        "local_send": [
+          {
+            "line": 1054,
+            "log_time": "11-30 12:50:31.767",
+            "tick": "466",
+            "source": "1",
+            "batch": "r1.level2",
+            "reward": "r1.p1.q1",
+            "option": "UG_006",
+            "origin": "ui"
+          }
+        ],
+        "sync_accepted": [
+          {
+            "source": "1",
+            "option": "UG_006",
+            "accepted": "1",
+            "reason": "applied"
+          },
+          {
+            "source": "2",
+            "option": "UG_006",
+            "accepted": "1",
+            "reason": "applied"
+          }
+        ],
+        "local_motion": {
+          "status": "通过",
+          "option": "UG_006",
+          "batch": "r1.level2",
+          "input_tick": 466,
+          "positive_control_move_commands": 53,
+          "card_command_types": {
+            "5": 1
+          },
+          "move_commands": 0,
+          "before_samples": 23,
+          "open_samples": 47,
+          "after_samples": 45,
+          "post_click_ticks": 44,
+          "position_diameter_cm": 0
+        },
+        "suite_end": {
+          "status": "通过"
+        }
+      }
+    },
+    {
+      "seat": 2,
+      "images": [
+        {
+          "version": "before",
+          "state": "open",
+          "path": "../../../../../../T02-06_双端输入_20261127/04_前台点卡复测/截图/inpair_416f8fb71ef2429e9a345965d747d2a6_p2_card_open.png",
+          "sha256": "05e5316ca3c85aa00aa1fb81b42e8484c40392681b9dc7c78097f4a153782b16"
+        },
+        {
+          "version": "before",
+          "state": "after",
+          "path": "../../../../../../T02-06_双端输入_20261127/04_前台点卡复测/截图/inpair_416f8fb71ef2429e9a345965d747d2a6_p2_card_after.png",
+          "sha256": "8b8c2f8830df57912c0b663c6048301c55128103131c1a4e6e67800c77d05b6f"
+        },
+        {
+          "version": "after",
+          "state": "open",
+          "path": "双端原生截图/inpair_f9a1d589f39d4ac0af2cd38d3e9f1969_p2_card_open.png",
+          "sha256": "401d95832e41df7ca3f5d9e8599093277d75aa6c96b30a4a570f38e7a5ce0066"
+        },
+        {
+          "version": "after",
+          "state": "after",
+          "path": "双端原生截图/inpair_f9a1d589f39d4ac0af2cd38d3e9f1969_p2_card_after.png",
+          "sha256": "8b77a4a2d8f7561a9073e5334e2ca9515eba6f8e3070ff1f044c12db4aed1c96"
+        }
+      ],
+      "original_pixel_coordinates_half_open": {
+        "main_plate": {
+          "old_to_candidate_open": {
+            "roi": [
+              385,
+              281,
+              515,
+              292
+            ],
+            "pixels": 1430,
+            "old_mode": [
+              13,
+              29,
+              36
+            ],
+            "new_mode": [
+              13,
+              29,
+              36
+            ],
+            "exact_fraction": 0.824476,
+            "within_3_fraction": 1.0
+          },
+          "candidate_open_to_closed": {
+            "roi": [
+              385,
+              281,
+              515,
+              292
+            ],
+            "pixels": 1430,
+            "old_mode": [
+              13,
+              29,
+              36
+            ],
+            "new_mode": [
+              14,
+              25,
+              33
+            ],
+            "exact_fraction": 0.0,
+            "within_3_fraction": 0.0
+          }
+        },
+        "subtitle": {
+          "old_to_candidate_open": {
+            "roi": [
+              545,
+              290,
+              735,
+              310
+            ],
+            "pixels": 3800,
+            "old_mode": [
+              13,
+              29,
+              36
+            ],
+            "new_mode": [
+              13,
+              29,
+              36
+            ],
+            "exact_fraction": 0.998158,
+            "within_3_fraction": 1.0
+          },
+          "candidate_open_to_closed": {
+            "roi": [
+              545,
+              290,
+              735,
+              310
+            ],
+            "pixels": 3800,
+            "old_mode": [
+              13,
+              29,
+              36
+            ],
+            "new_mode": [
+              41,
+              44,
+              38
+            ],
+            "exact_fraction": 0.0,
+            "within_3_fraction": 0.000526
+          }
+        },
+        "member_line": {
+          "old_to_candidate_open": {
+            "roi": [
+              505,
+              442,
+              775,
+              465
+            ],
+            "pixels": 6210,
+            "old_mode": [
+              13,
+              29,
+              36
+            ],
+            "new_mode": [
+              13,
+              29,
+              36
+            ],
+            "exact_fraction": 0.999517,
+            "within_3_fraction": 1.0
+          },
+          "candidate_open_to_closed": {
+            "roi": [
+              505,
+              442,
+              775,
+              465
+            ],
+            "pixels": 6210,
+            "old_mode": [
+              13,
+              29,
+              36
+            ],
+            "new_mode": [
+              154,
+              152,
+              137
+            ],
+            "exact_fraction": 0.0,
+            "within_3_fraction": 0.0
+          }
+        },
+        "button_1": {
+          "old_to_candidate_open": {
+            "roi": [
+              367,
+              312,
+              542,
+              430
+            ],
+            "pixels": 20650,
+            "old_mode": [
+              32,
+              57,
+              64
+            ],
+            "new_mode": [
+              32,
+              57,
+              64
+            ],
+            "exact_fraction": 0.999419,
+            "within_3_fraction": 1.0
+          },
+          "candidate_open_to_closed": {
+            "roi": [
+              367,
+              312,
+              542,
+              430
+            ],
+            "pixels": 20650,
+            "old_mode": [
+              32,
+              57,
+              64
+            ],
+            "new_mode": [
+              0,
+              0,
+              0
+            ],
+            "exact_fraction": 0.0,
+            "within_3_fraction": 4.8e-05
+          },
+          "bright_bounds_old_open": [
+            385,
+            314,
+            538,
+            427
+          ],
+          "bright_bounds_candidate_open": [
+            385,
+            314,
+            538,
+            427
+          ]
+        },
+        "glyph_1": {
+          "old_to_candidate_open": {
+            "roi": [
+              403,
+              326,
+              424,
+              347
+            ],
+            "pixels": 441,
+            "old_mode": [
+              32,
+              57,
+              64
+            ],
+            "new_mode": [
+              32,
+              57,
+              64
+            ],
+            "exact_fraction": 1.0,
+            "within_3_fraction": 1.0
+          },
+          "candidate_open_to_closed": {
+            "roi": [
+              403,
+              326,
+              424,
+              347
+            ],
+            "pixels": 441,
+            "old_mode": [
+              32,
+              57,
+              64
+            ],
+            "new_mode": [
+              0,
+              0,
+              0
+            ],
+            "exact_fraction": 0.0,
+            "within_3_fraction": 0.002268
+          }
+        },
+        "action_1": {
+          "old_to_candidate_open": {
+            "roi": [
+              437,
+              406,
+              473,
+              425
+            ],
+            "pixels": 684,
+            "old_mode": [
+              32,
+              57,
+              64
+            ],
+            "new_mode": [
+              32,
+              57,
+              64
+            ],
+            "exact_fraction": 1.0,
+            "within_3_fraction": 1.0
+          },
+          "candidate_open_to_closed": {
+            "roi": [
+              437,
+              406,
+              473,
+              425
+            ],
+            "pixels": 684,
+            "old_mode": [
+              32,
+              57,
+              64
+            ],
+            "new_mode": [
+              128,
+              125,
+              107
+            ],
+            "exact_fraction": 0.0,
+            "within_3_fraction": 0.0
+          }
+        },
+        "button_2": {
+          "old_to_candidate_open": {
+            "roi": [
+              552,
+              312,
+              727,
+              430
+            ],
+            "pixels": 20650,
+            "old_mode": [
+              32,
+              57,
+              64
+            ],
+            "new_mode": [
+              32,
+              57,
+              64
+            ],
+            "exact_fraction": 1.0,
+            "within_3_fraction": 1.0
+          },
+          "candidate_open_to_closed": {
+            "roi": [
+              552,
+              312,
+              727,
+              430
+            ],
+            "pixels": 20650,
+            "old_mode": [
+              32,
+              57,
+              64
+            ],
+            "new_mode": [
+              28,
+              70,
+              153
+            ],
+            "exact_fraction": 0.0,
+            "within_3_fraction": 0.0
+          },
+          "bright_bounds_old_open": [
+            556,
+            314,
+            726,
+            427
+          ],
+          "bright_bounds_candidate_open": [
+            556,
+            314,
+            726,
+            427
+          ]
+        },
+        "glyph_2": {
+          "old_to_candidate_open": {
+            "roi": [
+              588,
+              326,
+              609,
+              347
+            ],
+            "pixels": 441,
+            "old_mode": [
+              32,
+              57,
+              64
+            ],
+            "new_mode": [
+              32,
+              57,
+              64
+            ],
+            "exact_fraction": 1.0,
+            "within_3_fraction": 1.0
+          },
+          "candidate_open_to_closed": {
+            "roi": [
+              588,
+              326,
+              609,
+              347
+            ],
+            "pixels": 441,
+            "old_mode": [
+              32,
+              57,
+              64
+            ],
+            "new_mode": [
+              86,
+              89,
+              78
+            ],
+            "exact_fraction": 0.0,
+            "within_3_fraction": 0.0
+          }
+        },
+        "action_2": {
+          "old_to_candidate_open": {
+            "roi": [
+              622,
+              406,
+              658,
+              425
+            ],
+            "pixels": 684,
+            "old_mode": [
+              32,
+              57,
+              64
+            ],
+            "new_mode": [
+              32,
+              57,
+              64
+            ],
+            "exact_fraction": 1.0,
+            "within_3_fraction": 1.0
+          },
+          "candidate_open_to_closed": {
+            "roi": [
+              622,
+              406,
+              658,
+              425
+            ],
+            "pixels": 684,
+            "old_mode": [
+              32,
+              57,
+              64
+            ],
+            "new_mode": [
+              153,
+              151,
+              136
+            ],
+            "exact_fraction": 0.0,
+            "within_3_fraction": 0.0
+          }
+        },
+        "button_3": {
+          "old_to_candidate_open": {
+            "roi": [
+              737,
+              312,
+              912,
+              430
+            ],
+            "pixels": 20650,
+            "old_mode": [
+              32,
+              57,
+              64
+            ],
+            "new_mode": [
+              32,
+              57,
+              64
+            ],
+            "exact_fraction": 0.99477,
+            "within_3_fraction": 1.0
+          },
+          "candidate_open_to_closed": {
+            "roi": [
+              737,
+              312,
+              912,
+              430
+            ],
+            "pixels": 20650,
+            "old_mode": [
+              32,
+              57,
+              64
+            ],
+            "new_mode": [
+              75,
+              82,
+              79
+            ],
+            "exact_fraction": 0.0,
+            "within_3_fraction": 4.8e-05
+          },
+          "bright_bounds_old_open": [
+            742,
+            314,
+            910,
+            427
+          ],
+          "bright_bounds_candidate_open": [
+            742,
+            314,
+            910,
+            427
+          ]
+        },
+        "glyph_3": {
+          "old_to_candidate_open": {
+            "roi": [
+              773,
+              326,
+              794,
+              347
+            ],
+            "pixels": 441,
+            "old_mode": [
+              32,
+              57,
+              64
+            ],
+            "new_mode": [
+              32,
+              57,
+              64
+            ],
+            "exact_fraction": 1.0,
+            "within_3_fraction": 1.0
+          },
+          "candidate_open_to_closed": {
+            "roi": [
+              773,
+              326,
+              794,
+              347
+            ],
+            "pixels": 441,
+            "old_mode": [
+              32,
+              57,
+              64
+            ],
+            "new_mode": [
+              73,
+              81,
+              79
+            ],
+            "exact_fraction": 0.0,
+            "within_3_fraction": 0.0
+          }
+        },
+        "action_3": {
+          "old_to_candidate_open": {
+            "roi": [
+              807,
+              406,
+              843,
+              425
+            ],
+            "pixels": 684,
+            "old_mode": [
+              32,
+              57,
+              64
+            ],
+            "new_mode": [
+              32,
+              57,
+              64
+            ],
+            "exact_fraction": 1.0,
+            "within_3_fraction": 1.0
+          },
+          "candidate_open_to_closed": {
+            "roi": [
+              807,
+              406,
+              843,
+              425
+            ],
+            "pixels": 684,
+            "old_mode": [
+              32,
+              57,
+              64
+            ],
+            "new_mode": [
+              95,
+              96,
+              83
+            ],
+            "exact_fraction": 0.0,
+            "within_3_fraction": 0.0
+          }
+        }
+      },
+      "native_checks": {
+        "local_ready": [
+          {
+            "line": 1004,
+            "log_time": "11-30 12:50:30.733",
+            "tick": "466",
+            "seat": "2",
+            "index": "1",
+            "batch": "r1.level2",
+            "option": "UG_006",
+            "x": "682.00",
+            "y": "555.00",
+            "width": "1920",
+            "height": "1080"
+          }
+        ],
+        "local_send": [
+          {
+            "line": 1089,
+            "log_time": "11-30 12:50:32.733",
+            "tick": "466",
+            "source": "2",
+            "batch": "r1.level2",
+            "reward": "r1.p2.q1",
+            "option": "UG_006",
+            "origin": "ui"
+          }
+        ],
+        "sync_accepted": [
+          {
+            "source": "1",
+            "option": "UG_006",
+            "accepted": "1",
+            "reason": "applied"
+          },
+          {
+            "source": "2",
+            "option": "UG_006",
+            "accepted": "1",
+            "reason": "applied"
+          }
+        ],
+        "local_motion": {
+          "status": "通过",
+          "option": "UG_006",
+          "batch": "r1.level2",
+          "input_tick": 466,
+          "positive_control_move_commands": 53,
+          "card_command_types": {
+            "5": 1
+          },
+          "move_commands": 0,
+          "before_samples": 23,
+          "open_samples": 47,
+          "after_samples": 45,
+          "post_click_ticks": 44,
+          "position_diameter_cm": 0
+        },
+        "suite_end": {
+          "status": "通过"
+        }
+      }
+    }
+  ],
+  "peer_agreement_card": {
+    "status": "通过",
+    "shared_actor_samples": 230,
+    "different_ticks": 0,
+    "max_peer_error_cm": 0.0
+  }
+}

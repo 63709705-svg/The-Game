@@ -1,0 +1,16 @@
+{
+  "runtime": "lua54.dll",
+  "results": [
+    "PASS independently rooted clock, six due attacks, empty slot, deterministic equal-distance tie, 300 cm inclusive edge, owner walks away, no allied/objective hits or duplicate damage.",
+    "PASS multiple plants from one owner snapshot independent ranks, both seats attack; departing holder removes only their own plants.",
+    "PASS lethal native damage can interrupt plants synchronously on departure, ghost, boss, finish or restart; one final hit and no retained vine.",
+    "PASS natural 0.27/s planting at ticks 75, 149 and 223, including an empty arena; full-version candidate only."
+  ],
+  "source_sha256": {
+    "maps/EntryMap/script/mifa_vine.lua": "2a04d6c94ec7cd5ca6901db2abd82924be6298a45c52cbc3c42375c2762208b9",
+    "maps/EntryMap/script/mifa_vine_check.lua": "ca3d027f843e000d0f3656bc0dbd1215e71dd77172bcfad3eb62965d31c28061",
+    "maps/EntryMap/script/mifa_vine_view.lua": "85362d3da5ec0073271663bb0b2f6923701671bd2d8d6847a13138457053654c",
+    "playtest_assets/verify_vine.py": "1a3fdb8eb7b944f6d1c3b9e13dd6b8f5cf3170f110bae60b371393dfe10f1005",
+    "playtest_assets/test_vine_edges_offline.lua": "d89d70f76fe26d853c596ac21dc23c91aec0d7cb5216dcedb919bb957768f35a"
+  }
+}

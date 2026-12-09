@@ -1,0 +1,2488 @@
+{
+  "scope": "QA_018 原生对象文本与 ECA 参数的逐项复核，路径相对于 MifaExpeditionArena，归档日志相对于本证据目录。",
+  "counts": {
+    "prior_localization_rows": 13,
+    "empty_in_map_locale": 1,
+    "absent_from_map_locales_native_label_read_back": 12,
+    "eca_dynamic_rows": 82,
+    "eca_classes": {
+      "本动作或上层触发器明确禁用": 30,
+      "通用UI函数可调用，工程内原生事件根禁用": 51,
+      "导入修饰器启用，参数为中文前缀与本地浮点数": 1
+    },
+    "eca_json_files_checked_for_uuid_calls": 538,
+    "function_call_graph_edges": 24
+  },
+  "language_files": [
+    "maps/EntryMap/eslanguage.json",
+    "maps/EntryMap/frlanguage.json",
+    "maps/EntryMap/jplanguage.json",
+    "maps/EntryMap/krlanguage.json",
+    "maps/EntryMap/twlanguage.json",
+    "maps/EntryMap/userlanguage.json",
+    "maps/EntryMap/uslanguage.json",
+    "maps/EntryMap/zhlanguage.json"
+  ],
+  "normal_spawn_entries": [
+    {
+      "file": "maps/EntryMap/unit.json",
+      "pointer": "/unit/1/entity_id",
+      "value": 134218426
+    },
+    {
+      "file": "maps/EntryMap/script/main.lua",
+      "search": "require 'mifa_arena'.start",
+      "detail": "默认入口使用角色槽位和竞技场初始化参数。"
+    },
+    {
+      "file": "maps/EntryMap/script/mifa_arena.lua",
+      "search": "local hero_key = options.hero_key or 134218426",
+      "detail": "正式主角模板 134218426；木桩默认201339863。"
+    },
+    {
+      "file": "maps/EntryMap/script/mifa_enemy_templates.lua",
+      "search": "local Templates={base=201339863}",
+      "detail": "常规怪物从同一基础模板派生，模型203042与101479。"
+    },
+    {
+      "file": "maps/EntryMap/script/mifa_seal.lua",
+      "search": "local MODEL,HP,TEMPLATE=100065,30,201339863"
+    },
+    {
+      "file": "maps/EntryMap/script/mifa_boss.lua",
+      "search": "template=201339863"
+    },
+    {
+      "file": "maps/EntryMap/script/mifa_arena.lua",
+      "search": "unit:set_name(('P%d · %s'):format(id,Roles.catalog[role].name))",
+      "detail": "头顶名由角色表提供；敌人与首领分别用 mifa_enemy.lua 的 style.name 和 mifa_boss.lua 的渊脊长君。"
+    }
+  ],
+  "resource_fields": [
+    {
+      "object_id": 134246158,
+      "field": {
+        "source": "maps/EntryMap/editor_table/projectileall/134246158.json",
+        "pointer": "/description"
+      },
+      "locale_key": 524389021,
+      "project_locale_bindings": {
+        "maps/EntryMap/zhlanguage.json": ""
+      },
+      "use": "导入模板的技能实际引用；正式原野未观察到该技能",
+      "object_name": "贾诩-乱心",
+      "owner_chain": [
+        {
+          "source": "maps/EntryMap/editor_table/editorunit/134279795.json",
+          "pointer": "/hero_ability_list/items/1/0"
+        },
+        {
+          "source": "maps/EntryMap/ability/134218528.json",
+          "pointer": "/trigger_dict/1820372995/action/0/args_list/1/args_list/0/args_list/0"
+        }
+      ],
+      "interpretation": "贾诩（134279795）的英雄技能乱心（134218528）使用该投射物。正式角色/敌人/首领入口见 normal_spawn_entries。中文描述键存在且值为显式空串，其他语言无该键，投射物名字另一个键。"
+    },
+    {
+      "object_id": 134299892,
+      "field": {
+        "source": "maps/EntryMap/editor_table/soundall/134299892.json",
+        "pointer": "/name"
+      },
+      "locale_key": 594147819,
+      "project_locale_bindings": {},
+      "native_key_readback": {
+        "kind": "sound",
+        "label": "SoundType:134299892(风_开始)",
+        "file": "原生设置.log",
+        "line": 48,
+        "event": "QA018_ASSET_NAME",
+        "run": "7bed71385f41404d9d03836780357441"
+      },
+      "use": "正式反馈音频已绑定",
+      "cue": [
+        "orb_cast"
+      ],
+      "feedback_definition": [
+        "maps/EntryMap/script/mifa_feedback.lua:5"
+      ],
+      "manifest": {
+        "source": "playtest_assets/feedback_audio/manifest.json",
+        "pointer": "/objects/134299892"
+      },
+      "sound_id": 100037,
+      "media_file": "Sounds/LooseFiles/Sound_Effect/Magic/Wind/comfx_wind_start.ogg",
+      "route": "mifa_feedback.lua:95 → Feedback.play_native；:30/33 传数字 key 至 GameAPI.play_3d_sound_for_player 或 play_sound_for_player。正式反馈不读取剪辑名或将其送入文本控件。"
+    },
+    {
+      "object_id": 134299893,
+      "field": {
+        "source": "maps/EntryMap/editor_table/soundall/134299893.json",
+        "pointer": "/name"
+      },
+      "locale_key": -623899599,
+      "project_locale_bindings": {},
+      "native_key_readback": {
+        "kind": "sound",
+        "label": "SoundType:134299893(水_下落)",
+        "file": "原生设置.log",
+        "line": 49,
+        "event": "QA018_ASSET_NAME",
+        "run": "7bed71385f41404d9d03836780357441"
+      },
+      "use": "正式反馈音频已绑定",
+      "cue": [
+        "hit"
+      ],
+      "feedback_definition": [
+        "maps/EntryMap/script/mifa_feedback.lua:5"
+      ],
+      "manifest": {
+        "source": "playtest_assets/feedback_audio/manifest.json",
+        "pointer": "/objects/134299893"
+      },
+      "sound_id": 100030,
+      "media_file": "Sounds/LooseFiles/Sound_Effect/Magic/Water/comfx_water_drop.ogg",
+      "route": "mifa_feedback.lua:95 → Feedback.play_native；:30/33 传数字 key 至 GameAPI.play_3d_sound_for_player 或 play_sound_for_player。正式反馈不读取剪辑名或将其送入文本控件。"
+    },
+    {
+      "object_id": 134299894,
+      "field": {
+        "source": "maps/EntryMap/editor_table/soundall/134299894.json",
+        "pointer": "/name"
+      },
+      "locale_key": 1306358588,
+      "project_locale_bindings": {},
+      "native_key_readback": {
+        "kind": "sound",
+        "label": "SoundType:134299894(岩浆_小的)",
+        "file": "原生设置.log",
+        "line": 50,
+        "event": "QA018_ASSET_NAME",
+        "run": "7bed71385f41404d9d03836780357441"
+      },
+      "use": "正式反馈音频已绑定",
+      "cue": [
+        "mark_cast"
+      ],
+      "feedback_definition": [
+        "maps/EntryMap/script/mifa_feedback.lua:7"
+      ],
+      "manifest": {
+        "source": "playtest_assets/feedback_audio/manifest.json",
+        "pointer": "/objects/134299894"
+      },
+      "sound_id": 100016,
+      "media_file": "Sounds/LooseFiles/Sound_Effect/Magic/Fire/comfx_lava_small.ogg",
+      "route": "mifa_feedback.lua:95 → Feedback.play_native；:30/33 传数字 key 至 GameAPI.play_3d_sound_for_player 或 play_sound_for_player。正式反馈不读取剪辑名或将其送入文本控件。"
+    },
+    {
+      "object_id": 134299895,
+      "field": {
+        "source": "maps/EntryMap/editor_table/soundall/134299895.json",
+        "pointer": "/name"
+      },
+      "locale_key": -466698630,
+      "project_locale_bindings": {},
+      "native_key_readback": {
+        "kind": "sound",
+        "label": "SoundType:134299895(岩浆_大的)",
+        "file": "原生设置.log",
+        "line": 51,
+        "event": "QA018_ASSET_NAME",
+        "run": "7bed71385f41404d9d03836780357441"
+      },
+      "use": "正式反馈音频已绑定",
+      "cue": [
+        "hurt",
+        "mark_fire"
+      ],
+      "feedback_definition": [
+        "maps/EntryMap/script/mifa_feedback.lua:6",
+        "maps/EntryMap/script/mifa_feedback.lua:7"
+      ],
+      "manifest": {
+        "source": "playtest_assets/feedback_audio/manifest.json",
+        "pointer": "/objects/134299895"
+      },
+      "sound_id": 100014,
+      "media_file": "Sounds/LooseFiles/Sound_Effect/Magic/Fire/comfx_lava_big.ogg",
+      "route": "mifa_feedback.lua:95 → Feedback.play_native；:30/33 传数字 key 至 GameAPI.play_3d_sound_for_player 或 play_sound_for_player。正式反馈不读取剪辑名或将其送入文本控件。"
+    },
+    {
+      "object_id": 134299896,
+      "field": {
+        "source": "maps/EntryMap/editor_table/soundall/134299896.json",
+        "pointer": "/name"
+      },
+      "locale_key": -1759467697,
+      "project_locale_bindings": {},
+      "native_key_readback": {
+        "kind": "sound",
+        "label": "SoundType:134299896(风_循环)",
+        "file": "原生设置.log",
+        "line": 52,
+        "event": "QA018_ASSET_NAME",
+        "run": "7bed71385f41404d9d03836780357441"
+      },
+      "use": "正式反馈音频已绑定",
+      "cue": [
+        "vortex"
+      ],
+      "feedback_definition": [
+        "maps/EntryMap/script/mifa_feedback.lua:8"
+      ],
+      "manifest": {
+        "source": "playtest_assets/feedback_audio/manifest.json",
+        "pointer": "/objects/134299896"
+      },
+      "sound_id": 100036,
+      "media_file": "Sounds/LooseFiles/Sound_Effect/Magic/Wind/comfx_wind_loop.ogg",
+      "route": "mifa_feedback.lua:95 → Feedback.play_native；:30/33 传数字 key 至 GameAPI.play_3d_sound_for_player 或 play_sound_for_player。正式反馈不读取剪辑名或将其送入文本控件。"
+    },
+    {
+      "object_id": 134299897,
+      "field": {
+        "source": "maps/EntryMap/editor_table/soundall/134299897.json",
+        "pointer": "/name"
+      },
+      "locale_key": -1348172677,
+      "project_locale_bindings": {},
+      "native_key_readback": {
+        "kind": "sound",
+        "label": "SoundType:134299897(警报)",
+        "file": "原生设置.log",
+        "line": 53,
+        "event": "QA018_ASSET_NAME",
+        "run": "7bed71385f41404d9d03836780357441"
+      },
+      "use": "正式反馈音频已绑定",
+      "cue": [
+        "rescue_wait"
+      ],
+      "feedback_definition": [
+        "maps/EntryMap/script/mifa_feedback.lua:9"
+      ],
+      "manifest": {
+        "source": "playtest_assets/feedback_audio/manifest.json",
+        "pointer": "/objects/134299897"
+      },
+      "sound_id": 100003,
+      "media_file": "Sounds/LooseFiles/Sound_Effect/UI/Notification/comfx_char_alert.ogg",
+      "route": "mifa_feedback.lua:95 → Feedback.play_native；:30/33 传数字 key 至 GameAPI.play_3d_sound_for_player 或 play_sound_for_player。正式反馈不读取剪辑名或将其送入文本控件。"
+    },
+    {
+      "object_id": 134299898,
+      "field": {
+        "source": "maps/EntryMap/editor_table/soundall/134299898.json",
+        "pointer": "/name"
+      },
+      "locale_key": 1243021783,
+      "project_locale_bindings": {},
+      "native_key_readback": {
+        "kind": "sound",
+        "label": "SoundType:134299898(增益_治愈_01)",
+        "file": "原生设置.log",
+        "line": 54,
+        "event": "QA018_ASSET_NAME",
+        "run": "7bed71385f41404d9d03836780357441"
+      },
+      "use": "正式反馈音频已绑定",
+      "cue": [
+        "rescue_done"
+      ],
+      "feedback_definition": [
+        "maps/EntryMap/script/mifa_feedback.lua:9"
+      ],
+      "manifest": {
+        "source": "playtest_assets/feedback_audio/manifest.json",
+        "pointer": "/objects/134299898"
+      },
+      "sound_id": 100002,
+      "media_file": "Sounds/LooseFiles/Sound_Effect/Magic/Holy/comfx_buff_heal_01.ogg",
+      "route": "mifa_feedback.lua:95 → Feedback.play_native；:30/33 传数字 key 至 GameAPI.play_3d_sound_for_player 或 play_sound_for_player。正式反馈不读取剪辑名或将其送入文本控件。"
+    },
+    {
+      "object_id": 134299899,
+      "field": {
+        "source": "maps/EntryMap/editor_table/soundall/134299899.json",
+        "pointer": "/name"
+      },
+      "locale_key": 1294059729,
+      "project_locale_bindings": {},
+      "native_key_readback": {
+        "kind": "sound",
+        "label": "SoundType:134299899(成功_奖励_叮当声)",
+        "file": "原生设置.log",
+        "line": 55,
+        "event": "QA018_ASSET_NAME",
+        "run": "7bed71385f41404d9d03836780357441"
+      },
+      "use": "正式反馈音频已绑定",
+      "cue": [
+        "choice_open"
+      ],
+      "feedback_definition": [
+        "maps/EntryMap/script/mifa_feedback.lua:11"
+      ],
+      "manifest": {
+        "source": "playtest_assets/feedback_audio/manifest.json",
+        "pointer": "/objects/134299899"
+      },
+      "sound_id": 102986,
+      "media_file": "Sounds/LooseFiles/Sound_Effect/UI/Achievement/ui_levelup.ogg",
+      "route": "mifa_feedback.lua:95 → Feedback.play_native；:30/33 传数字 key 至 GameAPI.play_3d_sound_for_player 或 play_sound_for_player。正式反馈不读取剪辑名或将其送入文本控件。"
+    },
+    {
+      "object_id": 134299900,
+      "field": {
+        "source": "maps/EntryMap/editor_table/soundall/134299900.json",
+        "pointer": "/name"
+      },
+      "locale_key": -2045886129,
+      "project_locale_bindings": {},
+      "native_key_readback": {
+        "kind": "sound",
+        "label": "SoundType:134299900(通用_确认_用户界面)",
+        "file": "原生设置.log",
+        "line": 56,
+        "event": "QA018_ASSET_NAME",
+        "run": "7bed71385f41404d9d03836780357441"
+      },
+      "use": "正式反馈音频已绑定",
+      "cue": [
+        "pickup",
+        "choice_confirm"
+      ],
+      "feedback_definition": [
+        "maps/EntryMap/script/mifa_feedback.lua:6",
+        "maps/EntryMap/script/mifa_feedback.lua:11"
+      ],
+      "manifest": {
+        "source": "playtest_assets/feedback_audio/manifest.json",
+        "pointer": "/objects/134299900"
+      },
+      "sound_id": 102857,
+      "media_file": "Sounds/LooseFiles/Sound_Effect/UI/Confirm/ui_common_confirm.ogg",
+      "route": "mifa_feedback.lua:95 → Feedback.play_native；:30/33 传数字 key 至 GameAPI.play_3d_sound_for_player 或 play_sound_for_player。正式反馈不读取剪辑名或将其送入文本控件。"
+    },
+    {
+      "object_id": 134299901,
+      "field": {
+        "source": "maps/EntryMap/editor_table/soundall/134299901.json",
+        "pointer": "/name"
+      },
+      "locale_key": 1715512162,
+      "project_locale_bindings": {},
+      "native_key_readback": {
+        "kind": "sound",
+        "label": "SoundType:134299901(活动_奖励_用户界面)",
+        "file": "原生设置.log",
+        "line": 57,
+        "event": "QA018_ASSET_NAME",
+        "run": "7bed71385f41404d9d03836780357441"
+      },
+      "use": "正式反馈音频已绑定",
+      "cue": [
+        "result_win",
+        "event_success"
+      ],
+      "feedback_definition": [
+        "maps/EntryMap/script/mifa_feedback.lua:12",
+        "maps/EntryMap/script/mifa_feedback.lua:13"
+      ],
+      "manifest": {
+        "source": "playtest_assets/feedback_audio/manifest.json",
+        "pointer": "/objects/134299901"
+      },
+      "sound_id": 102933,
+      "media_file": "Sounds/LooseFiles/Sound_Effect/UI/Achievement/ui_huodong_reward.ogg",
+      "route": "mifa_feedback.lua:95 → Feedback.play_native；:30/33 传数字 key 至 GameAPI.play_3d_sound_for_player 或 play_sound_for_player。正式反馈不读取剪辑名或将其送入文本控件。"
+    },
+    {
+      "object_id": 134299902,
+      "field": {
+        "source": "maps/EntryMap/editor_table/soundall/134299902.json",
+        "pointer": "/name"
+      },
+      "locale_key": -1842748530,
+      "project_locale_bindings": {},
+      "native_key_readback": {
+        "kind": "sound",
+        "label": "SoundType:134299902(系统_失败_用户界面_01)",
+        "file": "原生设置.log",
+        "line": 58,
+        "event": "QA018_ASSET_NAME",
+        "run": "7bed71385f41404d9d03836780357441"
+      },
+      "use": "正式反馈音频已绑定",
+      "cue": [
+        "result_loss",
+        "event_failed"
+      ],
+      "feedback_definition": [
+        "maps/EntryMap/script/mifa_feedback.lua:12",
+        "maps/EntryMap/script/mifa_feedback.lua:13"
+      ],
+      "manifest": {
+        "source": "playtest_assets/feedback_audio/manifest.json",
+        "pointer": "/objects/134299902"
+      },
+      "sound_id": 103157,
+      "media_file": "Sounds/LooseFiles/Sound_Effect/UI/Fail/ui_account_fail_01.ogg",
+      "route": "mifa_feedback.lua:95 → Feedback.play_native；:30/33 传数字 key 至 GameAPI.play_3d_sound_for_player 或 play_sound_for_player。正式反馈不读取剪辑名或将其送入文本控件。"
+    },
+    {
+      "object_id": 200766,
+      "field": {
+        "source": "editor_table/editormodel/200766.json",
+        "pointer": "/name"
+      },
+      "locale_key": -1316229984,
+      "project_locale_bindings": {},
+      "native_key_readback": {
+        "kind": "model",
+        "label": "ModelName:200766(关羽)",
+        "file": "原生设置.log",
+        "line": 59,
+        "event": "QA018_ASSET_NAME",
+        "run": "7bed71385f41404d9d03836780357441"
+      },
+      "use": "物编预置模型与依赖已引用；正式原野的玩家名另取角色表",
+      "model_data": {
+        "model_id": 504028,
+        "group": "x1hero"
+      },
+      "owner_chain": [
+        {
+          "source": "maps/EntryMap/editor_table/editorunit/134274912.json",
+          "pointer": "/model"
+        },
+        {
+          "source": "maps/EntryMap/editor_table/editorunit/134251627.json",
+          "pointer": "/model"
+        },
+        {
+          "source": "maps/EntryMap/cloudresdependence.json",
+          "pointer": "/editor_model/items/18"
+        }
+      ],
+      "interpretation": "关羽（134274912）和青龙流影（134251627）均绑定此模型。模型文件及 SDK 名称可读；正式原野的建角/刷怪与头顶命名见 normal_spawn_entries。"
+    }
+  ],
+  "native_key_check": {
+    "run": "7bed71385f41404d9d03836780357441",
+    "source_sha256": "a13ae4bc71a665c172082d00603638b81d2dc3a76a22d59f08fa1603079c01a7",
+    "checked_rows": 12,
+    "old_names_in_readbacks": 0
+  },
+  "eca_reasoning": {
+    "method": "按源 JSON 中启用位、动作的 args_list 参数树逐层定位，按 func_id 在原生 ECA 的 sub_type 与 action_type 位置建立有向调用图，追到带事件的根并记录开关。",
+    "scope": "当前工程原生触发器、导入对象与正式 arena 默认模板。新的外部调用、其他模式启用原生 UI 或编辑器手工施加修饰器可能激活这些节点。",
+    "modifier": "modifier/134239943 的 LOSS_MODIFIER 事件与打印动作均启用。实际文本由“消失伤害：”、连字符和本地 FLOAT 变量“伤害”组成。引用可追至关羽的技能 134266361 或修饰器 134228356。模板未列入正式角色、敌人或首领的默认单位入口。",
+    "modifier_ref": [
+      {
+        "source": "maps/EntryMap/ability/134266361.json",
+        "pointer": "/trigger_dict/132780034/action/2/args_list/1/args_list/1/args_list/0"
+      },
+      {
+        "source": "maps/EntryMap/modifier/134228356.json",
+        "pointer": "/trigger_dict/1233457155/action/9/args_list/1/args_list/0/args_list/1/args_list/0"
+      },
+      {
+        "source": "maps/EntryMap/editor_table/editorunit/134274912.json",
+        "pointer": "/hero_ability_list/items/0/0"
+      }
+    ],
+    "functional_root_flags": [
+      {
+        "source": "maps/EntryMap/global_trigger/trigger/New trigger.json",
+        "enabled": false,
+        "event": [
+          "INIT_FINISHED"
+        ]
+      },
+      {
+        "source": "maps/EntryMap/global_trigger/trigger/UI/Init Data.json",
+        "enabled": false,
+        "event": [
+          "INIT_FINISHED"
+        ]
+      },
+      {
+        "source": "maps/EntryMap/global_trigger/trigger/UI/Init Main UI Event Handler.json",
+        "enabled": false,
+        "event": [
+          "INIT_FINISHED"
+        ]
+      },
+      {
+        "source": "maps/EntryMap/global_trigger/trigger/UI/Init UIEvent.json",
+        "enabled": false,
+        "event": [
+          "INIT_FINISHED"
+        ]
+      },
+      {
+        "source": "maps/EntryMap/global_trigger/trigger/UI/Init Update.json",
+        "enabled": false,
+        "event": [
+          "INIT_FINISHED"
+        ]
+      }
+    ],
+    "native_function_call_edges": [
+      {
+        "caller": "maps/EntryMap/global_trigger/function/ui/Set Primary Unit.json",
+        "callee": "maps/EntryMap/global_trigger/function/ui/Bind Unit's Ability Button.json",
+        "call_count": 1,
+        "first_call_pointer": "/action/1/args_list/0/sub_type"
+      },
+      {
+        "caller": "maps/EntryMap/global_trigger/trigger/UI/Init UIEvent.json",
+        "callee": "maps/EntryMap/global_trigger/function/ui/Bind Unit's Ability Button.json",
+        "call_count": 1,
+        "first_call_pointer": "/sub_trigger/1302442017/action/0/args_list/0/sub_type"
+      },
+      {
+        "caller": "maps/EntryMap/global_trigger/function/ui/Set Primary Unit.json",
+        "callee": "maps/EntryMap/global_trigger/function/ui/Bind Unit's Inventory.json",
+        "call_count": 1,
+        "first_call_pointer": "/action/2/args_list/0/sub_type"
+      },
+      {
+        "caller": "maps/EntryMap/global_trigger/trigger/UI/Init UIEvent.json",
+        "callee": "maps/EntryMap/global_trigger/function/ui/Display Notice.json",
+        "call_count": 8,
+        "first_call_pointer": "/sub_trigger/863993900/action/2/args_list/1/args_list/0/args_list/1/args_list/0/args_list/0/sub_type"
+      },
+      {
+        "caller": "maps/EntryMap/global_trigger/trigger/UI/Init Update.json",
+        "callee": "maps/EntryMap/global_trigger/function/ui/Mover Tooltip to Mouse Coordinates.json",
+        "call_count": 1,
+        "first_call_pointer": "/sub_trigger/384389137/action/0/args_list/0/sub_type"
+      },
+      {
+        "caller": "maps/EntryMap/global_trigger/trigger/UI/Init Main UI Event Handler.json",
+        "callee": "maps/EntryMap/global_trigger/function/ui/Open Shop.json",
+        "call_count": 1,
+        "first_call_pointer": "/sub_trigger/1257107466/action/0/args_list/1/args_list/0/args_list/1/args_list/1/args_list/0/sub_type"
+      },
+      {
+        "caller": "maps/EntryMap/global_trigger/trigger/UI/Init UIEvent.json",
+        "callee": "maps/EntryMap/global_trigger/function/ui/Open Shop.json",
+        "call_count": 1,
+        "first_call_pointer": "/sub_trigger/990195764/action/1/args_list/0/sub_type"
+      },
+      {
+        "caller": "maps/EntryMap/global_trigger/function/ui/Open Shop.json",
+        "callee": "maps/EntryMap/global_trigger/function/ui/Refresh Shop Tab.json",
+        "call_count": 2,
+        "first_call_pointer": "/action/8/args_list/1/args_list/1/args_list/3/args_list/0/args_list/0/sub_type"
+      },
+      {
+        "caller": "maps/EntryMap/global_trigger/function/ui/Refresh Titles of Shop Tabs.json",
+        "callee": "maps/EntryMap/global_trigger/function/ui/Refresh Shop Tab.json",
+        "call_count": 1,
+        "first_call_pointer": "/action/4/args_list/0/sub_type"
+      },
+      {
+        "caller": "maps/EntryMap/global_trigger/trigger/UI/Init UIEvent.json",
+        "callee": "maps/EntryMap/global_trigger/function/ui/Refresh Shop Tab.json",
+        "call_count": 1,
+        "first_call_pointer": "/sub_trigger/2010271789/action/6/args_list/0/sub_type"
+      },
+      {
+        "caller": "maps/EntryMap/global_trigger/trigger/UI/Init UIEvent.json",
+        "callee": "maps/EntryMap/global_trigger/function/ui/Refresh Titles of Shop Tabs.json",
+        "call_count": 3,
+        "first_call_pointer": "/sub_trigger/366354479/action/1/args_list/0/sub_type"
+      },
+      {
+        "caller": "maps/EntryMap/global_trigger/trigger/UI/Init UIEvent.json",
+        "callee": "maps/EntryMap/global_trigger/function/ui/Refresh Tooltip.json",
+        "call_count": 6,
+        "first_call_pointer": "/sub_trigger/416448551/action/0/args_list/0/sub_type"
+      },
+      {
+        "caller": "maps/EntryMap/global_trigger/function/ui/Set Primary Unit.json",
+        "callee": "maps/EntryMap/global_trigger/function/ui/Refresh Unit Attribute.json",
+        "call_count": 1,
+        "first_call_pointer": "/action/0/args_list/0/sub_type"
+      },
+      {
+        "caller": "maps/EntryMap/global_trigger/trigger/UI/Init Main UI Event Handler.json",
+        "callee": "maps/EntryMap/global_trigger/function/ui/Select Destructible.json",
+        "call_count": 1,
+        "first_call_pointer": "/sub_trigger/602828813/action/0/args_list/0/sub_type"
+      },
+      {
+        "caller": "maps/EntryMap/global_trigger/trigger/UI/Init Main UI Event Handler.json",
+        "callee": "maps/EntryMap/global_trigger/function/ui/Select Item.json",
+        "call_count": 1,
+        "first_call_pointer": "/sub_trigger/1743675404/action/0/args_list/0/sub_type"
+      },
+      {
+        "caller": "maps/EntryMap/global_trigger/trigger/UI/Init Main UI Event Handler.json",
+        "callee": "maps/EntryMap/global_trigger/function/ui/Select Unit Group.json",
+        "call_count": 1,
+        "first_call_pointer": "/sub_trigger/435048459/action/2/args_list/2/args_list/0/args_list/0/sub_type"
+      },
+      {
+        "caller": "maps/EntryMap/global_trigger/trigger/UI/Init Update.json",
+        "callee": "maps/EntryMap/global_trigger/function/ui/Select Unit Group.json",
+        "call_count": 4,
+        "first_call_pointer": "/sub_trigger/210653238/action/5/args_list/1/args_list/1/args_list/1/args_list/0/args_list/1/args_list/0/args_list/0/sub_type"
+      },
+      {
+        "caller": "maps/EntryMap/global_trigger/function/ui/Select Unit Group.json",
+        "callee": "maps/EntryMap/global_trigger/function/ui/Select Unit.json",
+        "call_count": 1,
+        "first_call_pointer": "/action/0/args_list/1/args_list/0/args_list/0/sub_type"
+      },
+      {
+        "caller": "maps/EntryMap/global_trigger/trigger/UI/Init Main UI Event Handler.json",
+        "callee": "maps/EntryMap/global_trigger/function/ui/Select Unit.json",
+        "call_count": 3,
+        "first_call_pointer": "/sub_trigger/435048459/action/2/args_list/1/args_list/0/args_list/0/sub_type"
+      },
+      {
+        "caller": "maps/EntryMap/global_trigger/trigger/UI/Init Update.json",
+        "callee": "maps/EntryMap/global_trigger/function/ui/Select Unit.json",
+        "call_count": 2,
+        "first_call_pointer": "/sub_trigger/210653238/action/5/args_list/1/args_list/1/args_list/1/args_list/0/args_list/2/args_list/0/args_list/0/sub_type"
+      },
+      {
+        "caller": "maps/EntryMap/global_trigger/function/ui/Select Unit Group.json",
+        "callee": "maps/EntryMap/global_trigger/function/ui/Set Primary Unit.json",
+        "call_count": 1,
+        "first_call_pointer": "/action/4/args_list/0/sub_type"
+      },
+      {
+        "caller": "maps/EntryMap/global_trigger/function/ui/Select Unit.json",
+        "callee": "maps/EntryMap/global_trigger/function/ui/Set Primary Unit.json",
+        "call_count": 1,
+        "first_call_pointer": "/action/2/args_list/0/sub_type"
+      },
+      {
+        "caller": "maps/EntryMap/global_trigger/trigger/UI/Init UIEvent.json",
+        "callee": "maps/EntryMap/global_trigger/function/ui/Set Primary Unit.json",
+        "call_count": 3,
+        "first_call_pointer": "/sub_trigger/36646942/action/0/args_list/1/args_list/0/args_list/1/args_list/0/args_list/1/args_list/0/args_list/0/sub_type"
+      },
+      {
+        "caller": "maps/EntryMap/global_trigger/trigger/UI/Init Update.json",
+        "callee": "maps/EntryMap/global_trigger/function/ui/Set Primary Unit.json",
+        "call_count": 2,
+        "first_call_pointer": "/sub_trigger/210653238/action/5/args_list/1/args_list/1/args_list/2/args_list/1/args_list/0/sub_type"
+      }
+    ],
+    "dynamic_actions": [
+      {
+        "source": "maps/EntryMap/ability/134219122.json",
+        "count": 2,
+        "rows": [
+          {
+            "text_pointer": "/trigger_dict/1714135043/action/4/args_list/1/args_list/0/args_list/1/args_list/0/args_list/1/args_list/3/args_list/1",
+            "action": "PRINT_MESSAGE_ACTION_TO_DIALOG",
+            "class": "本动作或上层触发器明确禁用",
+            "operators": [
+              "ANY_VAR_TO_STR",
+              "STR_JOIN"
+            ],
+            "disabled_at": [
+              "/trigger_dict/1714135043/action/4/args_list/1/args_list/0/args_list/1/args_list/0/args_list/1/args_list/3/enable"
+            ],
+            "literal_parts": [
+              "英雄"
+            ],
+            "trigger": {
+              "name": "新建触发器_3",
+              "events": [
+                "ABILITY_SP_END"
+              ]
+            }
+          },
+          {
+            "text_pointer": "/trigger_dict/1714135043/action/5/args_list/1/args_list/0/args_list/1/args_list/0/args_list/1/args_list/2/args_list/1",
+            "action": "PRINT_MESSAGE_ACTION_TO_DIALOG",
+            "class": "本动作或上层触发器明确禁用",
+            "operators": [
+              "ANY_VAR_TO_STR",
+              "STR_JOIN"
+            ],
+            "disabled_at": [
+              "/trigger_dict/1714135043/action/5/args_list/1/args_list/0/args_list/1/args_list/0/args_list/1/args_list/2/enable"
+            ],
+            "literal_parts": [
+              "单位"
+            ],
+            "trigger": {
+              "name": "新建触发器_3",
+              "events": [
+                "ABILITY_SP_END"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "source": "maps/EntryMap/ability/134219742.json",
+        "count": 1,
+        "rows": [
+          {
+            "text_pointer": "/trigger_dict/1904164866/action/9/args_list/1",
+            "action": "PRINT_MESSAGE_ACTION_TO_DIALOG",
+            "class": "本动作或上层触发器明确禁用",
+            "operators": [
+              "ANY_VAR_TO_STR"
+            ],
+            "disabled_at": [
+              "/trigger_dict/1904164866/action/9/enable"
+            ],
+            "trigger": {
+              "name": "新建触发器_2",
+              "events": [
+                "ABILITY_PS_END"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "source": "maps/EntryMap/ability/134235321.json",
+        "count": 1,
+        "rows": [
+          {
+            "text_pointer": "/trigger_dict/1300660230/action/2/args_list/1",
+            "action": "PRINT_MESSAGE_ACTION_TO_DIALOG",
+            "class": "本动作或上层触发器明确禁用",
+            "operators": [
+              "ANY_VAR_TO_STR",
+              "CUR_ABILITY"
+            ],
+            "disabled_at": [
+              "/trigger_dict/1300660230/enabled",
+              "/trigger_dict/1300660230/action/2/enable"
+            ],
+            "trigger": {
+              "name": "子触发器_2",
+              "events": [
+                "SPECIAL_UNIT_EVENT"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "source": "maps/EntryMap/ability/134275430.json",
+        "count": 2,
+        "rows": [
+          {
+            "text_pointer": "/trigger_dict/1266298888/action/0/args_list/2/args_list/4/args_list/1",
+            "action": "PRINT_MESSAGE_ACTION_TO_DIALOG",
+            "class": "本动作或上层触发器明确禁用",
+            "operators": [
+              "ANY_VAR_TO_STR",
+              "STR_JOIN"
+            ],
+            "disabled_at": [
+              "/trigger_dict/1266298888/enabled",
+              "/trigger_dict/1266298888/action/0/args_list/2/args_list/4/enable"
+            ],
+            "variables": [
+              [
+                "FLOAT",
+                "转化的攻击",
+                "actor"
+              ]
+            ],
+            "literal_parts": [
+              "转化物理攻击："
+            ],
+            "trigger": {
+              "name": "子触发器_2",
+              "events": [
+                "UNIT_ATTR_EVENT"
+              ]
+            }
+          },
+          {
+            "text_pointer": "/trigger_dict/1618608135/action/0/args_list/2/args_list/4/args_list/1",
+            "action": "PRINT_MESSAGE_ACTION_TO_DIALOG",
+            "class": "本动作或上层触发器明确禁用",
+            "operators": [
+              "ANY_VAR_TO_STR",
+              "STR_JOIN"
+            ],
+            "disabled_at": [
+              "/trigger_dict/1618608135/enabled",
+              "/trigger_dict/1618608135/action/0/args_list/2/args_list/4/enable"
+            ],
+            "variables": [
+              [
+                "FLOAT",
+                "转化的法强",
+                "actor"
+              ]
+            ],
+            "literal_parts": [
+              "转化法术攻击："
+            ],
+            "trigger": {
+              "name": "子触发器",
+              "events": [
+                "UNIT_ATTR_EVENT"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "source": "maps/EntryMap/ability/134281671.json",
+        "count": 6,
+        "rows": [
+          {
+            "text_pointer": "/trigger_dict/369274884/action/1/args_list/4/args_list/0/args_list/1/args_list/0/args_list/1/args_list/2/args_list/5/args_list/0/args_list/1/args_list/1/args_list/1/args_list/1/args_list/1",
+            "action": "PRINT_MESSAGE_ACTION_TO_DIALOG",
+            "class": "本动作或上层触发器明确禁用",
+            "operators": [
+              "ANY_VAR_TO_STR",
+              "ARITHMETIC_OPERATION",
+              "CUR_ABILITY",
+              "GET_FLOAT_KV",
+              "STR_JOIN"
+            ],
+            "disabled_at": [
+              "/trigger_dict/369274884/action/1/args_list/4/args_list/0/args_list/1/args_list/0/args_list/1/args_list/2/args_list/5/args_list/0/args_list/1/args_list/1/args_list/1/args_list/1/enable"
+            ],
+            "variables": [
+              [
+                "FLOAT",
+                "d",
+                "local"
+              ],
+              [
+                "FLOAT",
+                "d",
+                "local"
+              ]
+            ],
+            "literal_parts": [
+              "距离：",
+              "伤害：",
+              "最大伤害",
+              "最小伤害"
+            ],
+            "trigger": {
+              "name": "新建触发器_3",
+              "events": [
+                "ABILITY_SP_END"
+              ]
+            }
+          },
+          {
+            "text_pointer": "/trigger_dict/369274884/action/1/args_list/4/args_list/0/args_list/1/args_list/0/args_list/1/args_list/2/args_list/5/args_list/0/args_list/1/args_list/1/args_list/2/args_list/0/args_list/1/args_list/1/args_list/1",
+            "action": "PRINT_MESSAGE_ACTION_TO_DIALOG",
+            "class": "本动作或上层触发器明确禁用",
+            "operators": [
+              "ANY_VAR_TO_STR",
+              "ARITHMETIC_OPERATION",
+              "CUR_ABILITY",
+              "GET_FLOAT_KV",
+              "STR_JOIN"
+            ],
+            "disabled_at": [
+              "/trigger_dict/369274884/action/1/args_list/4/args_list/0/args_list/1/args_list/0/args_list/1/args_list/2/args_list/5/args_list/0/args_list/1/args_list/1/args_list/2/args_list/0/args_list/1/args_list/1/enable"
+            ],
+            "variables": [
+              [
+                "FLOAT",
+                "d",
+                "local"
+              ]
+            ],
+            "literal_parts": [
+              "距离：",
+              "伤害：",
+              "最小伤害"
+            ],
+            "trigger": {
+              "name": "新建触发器_3",
+              "events": [
+                "ABILITY_SP_END"
+              ]
+            }
+          },
+          {
+            "text_pointer": "/trigger_dict/369274884/action/1/args_list/4/args_list/0/args_list/1/args_list/0/args_list/1/args_list/2/args_list/5/args_list/0/args_list/1/args_list/1/args_list/2/args_list/0/args_list/2/args_list/0/args_list/1/args_list/1/args_list/1",
+            "action": "PRINT_MESSAGE_ACTION_TO_DIALOG",
+            "class": "本动作或上层触发器明确禁用",
+            "operators": [
+              "ANY_VAR_TO_STR",
+              "ARITHMETIC_OPERATION",
+              "CUR_ABILITY",
+              "GET_FLOAT_KV",
+              "STR_JOIN"
+            ],
+            "disabled_at": [
+              "/trigger_dict/369274884/action/1/args_list/4/args_list/0/args_list/1/args_list/0/args_list/1/args_list/2/args_list/5/args_list/0/args_list/1/args_list/1/args_list/2/args_list/0/args_list/2/args_list/0/args_list/1/args_list/1/enable"
+            ],
+            "variables": [
+              [
+                "FLOAT",
+                "d",
+                "local"
+              ]
+            ],
+            "literal_parts": [
+              "距离：",
+              "伤害：",
+              "最大伤害"
+            ],
+            "trigger": {
+              "name": "新建触发器_3",
+              "events": [
+                "ABILITY_SP_END"
+              ]
+            }
+          },
+          {
+            "text_pointer": "/trigger_dict/369274884/action/1/args_list/4/args_list/0/args_list/1/args_list/0/args_list/1/args_list/2/args_list/5/args_list/0/args_list/2/args_list/1/args_list/1/args_list/2/args_list/1",
+            "action": "PRINT_MESSAGE_ACTION_TO_DIALOG",
+            "class": "本动作或上层触发器明确禁用",
+            "operators": [
+              "ANY_VAR_TO_STR",
+              "ARITHMETIC_OPERATION",
+              "CUR_ABILITY",
+              "GET_FLOAT_KV",
+              "STR_JOIN"
+            ],
+            "disabled_at": [
+              "/trigger_dict/369274884/action/1/args_list/4/args_list/0/args_list/1/args_list/0/args_list/1/args_list/2/args_list/5/args_list/0/args_list/2/args_list/1/args_list/1/args_list/2/enable"
+            ],
+            "variables": [
+              [
+                "FLOAT",
+                "d",
+                "local"
+              ],
+              [
+                "FLOAT",
+                "d",
+                "local"
+              ]
+            ],
+            "literal_parts": [
+              "距离：",
+              "伤害：",
+              "最大伤害",
+              "最小伤害",
+              "最小伤害"
+            ],
+            "trigger": {
+              "name": "新建触发器_3",
+              "events": [
+                "ABILITY_SP_END"
+              ]
+            }
+          },
+          {
+            "text_pointer": "/trigger_dict/369274884/action/1/args_list/4/args_list/0/args_list/1/args_list/0/args_list/1/args_list/2/args_list/5/args_list/0/args_list/2/args_list/1/args_list/2/args_list/0/args_list/1/args_list/1/args_list/1",
+            "action": "PRINT_MESSAGE_ACTION_TO_DIALOG",
+            "class": "本动作或上层触发器明确禁用",
+            "operators": [
+              "ANY_VAR_TO_STR",
+              "CUR_ABILITY",
+              "GET_FLOAT_KV",
+              "STR_JOIN"
+            ],
+            "disabled_at": [
+              "/trigger_dict/369274884/action/1/args_list/4/args_list/0/args_list/1/args_list/0/args_list/1/args_list/2/args_list/5/args_list/0/args_list/2/args_list/1/args_list/2/args_list/0/args_list/1/args_list/1/enable"
+            ],
+            "variables": [
+              [
+                "FLOAT",
+                "d",
+                "local"
+              ]
+            ],
+            "literal_parts": [
+              "距离：",
+              "伤害：",
+              "最小伤害"
+            ],
+            "trigger": {
+              "name": "新建触发器_3",
+              "events": [
+                "ABILITY_SP_END"
+              ]
+            }
+          },
+          {
+            "text_pointer": "/trigger_dict/369274884/action/1/args_list/4/args_list/0/args_list/1/args_list/0/args_list/1/args_list/2/args_list/5/args_list/0/args_list/2/args_list/1/args_list/2/args_list/0/args_list/2/args_list/0/args_list/1/args_list/1/args_list/1",
+            "action": "PRINT_MESSAGE_ACTION_TO_DIALOG",
+            "class": "本动作或上层触发器明确禁用",
+            "operators": [
+              "ANY_VAR_TO_STR",
+              "CUR_ABILITY",
+              "GET_FLOAT_KV",
+              "STR_JOIN"
+            ],
+            "disabled_at": [
+              "/trigger_dict/369274884/action/1/args_list/4/args_list/0/args_list/1/args_list/0/args_list/1/args_list/2/args_list/5/args_list/0/args_list/2/args_list/1/args_list/2/args_list/0/args_list/2/args_list/0/args_list/1/args_list/1/enable"
+            ],
+            "variables": [
+              [
+                "FLOAT",
+                "d",
+                "local"
+              ]
+            ],
+            "literal_parts": [
+              "距离：",
+              "伤害：",
+              "最大伤害"
+            ],
+            "trigger": {
+              "name": "新建触发器_3",
+              "events": [
+                "ABILITY_SP_END"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "source": "maps/EntryMap/global_trigger/function/ui/Display Notice.json",
+        "count": 1,
+        "rows": [
+          {
+            "text_pointer": "/action/1/args_list/2",
+            "action": "SET_UI_COMP_TEXT",
+            "class": "通用UI函数可调用，工程内原生事件根禁用",
+            "operators": [],
+            "trigger": {
+              "name": "Display Notice",
+              "events": []
+            }
+          }
+        ],
+        "function_id": "d39d46cfb72b11ed979d00fff84eb1b1",
+        "enabled": true,
+        "event_root_files": [
+          "maps/EntryMap/global_trigger/trigger/UI/Init UIEvent.json"
+        ]
+      },
+      {
+        "source": "maps/EntryMap/global_trigger/function/ui/Open Shop.json",
+        "count": 4,
+        "rows": [
+          {
+            "text_pointer": "/action/7/args_list/2/args_list/1/args_list/1/args_list/3/args_list/2",
+            "action": "SET_UI_COMP_TEXT",
+            "class": "通用UI函数可调用，工程内原生事件根禁用",
+            "operators": [
+              "ANY_VAR_TO_STR",
+              "GET_INTEGER_KV",
+              "GET_SHOP_TAB_ITEM",
+              "GET_UNIT_SHOP_ITEM_STOCK",
+              "VARIABLE"
+            ],
+            "literal_parts": [
+              "ui_store_tab_index",
+              "ui_store_tab_index"
+            ],
+            "trigger": {
+              "name": "Open Shop",
+              "events": []
+            }
+          },
+          {
+            "text_pointer": "/action/9/args_list/3/args_list/0/args_list/2/args_list/2/args_list/2",
+            "action": "SET_UI_COMP_TEXT",
+            "class": "通用UI函数可调用，工程内原生事件根禁用",
+            "operators": [
+              "GET_UNIT_SHOP_TAB_NAME",
+              "STR_JOIN"
+            ],
+            "literal_parts": [
+              "#92a1b6 "
+            ],
+            "trigger": {
+              "name": "Open Shop",
+              "events": []
+            }
+          },
+          {
+            "text_pointer": "/action/11/args_list/2",
+            "action": "SET_UI_COMP_TEXT",
+            "class": "通用UI函数可调用，工程内原生事件根禁用",
+            "operators": [
+              "GET_INTEGER_KV",
+              "GET_UNIT_SHOP_TAB_NAME",
+              "STR_JOIN",
+              "VARIABLE"
+            ],
+            "literal_parts": [
+              "#fff3bd",
+              "ui_store_tab_index"
+            ],
+            "trigger": {
+              "name": "Open Shop",
+              "events": []
+            }
+          },
+          {
+            "text_pointer": "/action/13/args_list/2/args_list/1/args_list/3/args_list/0/args_list/1/args_list/3/args_list/2",
+            "action": "SET_UI_COMP_TEXT",
+            "class": "通用UI函数可调用，工程内原生事件根禁用",
+            "operators": [
+              "ANY_VAR_TO_STR",
+              "GET_ITEM_STACK_CNT",
+              "UNIT_SLOT_ITEM"
+            ],
+            "trigger": {
+              "name": "Open Shop",
+              "events": []
+            }
+          }
+        ],
+        "function_id": "08bb489eb69411eda30d00fff84eb1b1",
+        "enabled": true,
+        "event_root_files": [
+          "maps/EntryMap/global_trigger/trigger/UI/Init Main UI Event Handler.json",
+          "maps/EntryMap/global_trigger/trigger/UI/Init UIEvent.json"
+        ]
+      },
+      {
+        "source": "maps/EntryMap/global_trigger/function/ui/Refresh Shop Tab.json",
+        "count": 1,
+        "rows": [
+          {
+            "text_pointer": "/action/3/args_list/2/args_list/5/args_list/2",
+            "action": "SET_UI_COMP_TEXT",
+            "class": "通用UI函数可调用，工程内原生事件根禁用",
+            "operators": [
+              "ANY_VAR_TO_STR",
+              "FOR_EACH_SELECTED_SHOP_ITEM",
+              "GET_UNIT_ENTITY_KV",
+              "GET_UNIT_SHOP_ITEM_STOCK",
+              "VARIABLE"
+            ],
+            "literal_parts": [
+              "ui_store_unit"
+            ],
+            "trigger": {
+              "name": "Refresh Shop Tab",
+              "events": []
+            }
+          }
+        ],
+        "function_id": "2d2a2d4fb75711edbb8e00fff84eb1b1",
+        "enabled": true,
+        "event_root_files": [
+          "maps/EntryMap/global_trigger/trigger/UI/Init Main UI Event Handler.json",
+          "maps/EntryMap/global_trigger/trigger/UI/Init UIEvent.json"
+        ]
+      },
+      {
+        "source": "maps/EntryMap/global_trigger/function/ui/Refresh Titles of Shop Tabs.json",
+        "count": 1,
+        "rows": [
+          {
+            "text_pointer": "/action/2/args_list/3/args_list/0/args_list/2/args_list/2/args_list/2",
+            "action": "SET_UI_COMP_TEXT",
+            "class": "通用UI函数可调用，工程内原生事件根禁用",
+            "operators": [
+              "GET_INTEGER_KV",
+              "GET_UNIT_SHOP_TAB_NAME",
+              "MATH_OPERATION",
+              "STR_JOIN",
+              "VARIABLE"
+            ],
+            "literal_parts": [
+              "#92a1b6 ",
+              "ui_store_tab_add"
+            ],
+            "trigger": {
+              "name": "Refresh Titles of Shop Tabs",
+              "events": []
+            }
+          }
+        ],
+        "function_id": "ef9b8d21b75711eda2d200fff84eb1b1",
+        "enabled": true,
+        "event_root_files": [
+          "maps/EntryMap/global_trigger/trigger/UI/Init UIEvent.json"
+        ]
+      },
+      {
+        "source": "maps/EntryMap/global_trigger/function/ui/Refresh Tooltip.json",
+        "count": 18,
+        "rows": [
+          {
+            "text_pointer": "/action/1/args_list/1/args_list/1/args_list/2",
+            "action": "SET_UI_COMP_TEXT",
+            "class": "通用UI函数可调用，工程内原生事件根禁用",
+            "operators": [
+              "GET_ABILITY_STR_ATTR"
+            ],
+            "trigger": {
+              "name": "Refresh Tooltip",
+              "events": []
+            }
+          },
+          {
+            "text_pointer": "/action/1/args_list/1/args_list/2/args_list/2",
+            "action": "SET_UI_COMP_TEXT",
+            "class": "通用UI函数可调用，工程内原生事件根禁用",
+            "operators": [
+              "GET_ABILITY_STR_ATTR"
+            ],
+            "variables": [
+              [
+                "ABILITY",
+                "skill",
+                "local"
+              ]
+            ],
+            "trigger": {
+              "name": "Refresh Tooltip",
+              "events": []
+            }
+          },
+          {
+            "text_pointer": "/action/1/args_list/1/args_list/3/args_list/2",
+            "action": "SET_UI_COMP_TEXT",
+            "class": "通用UI函数可调用，工程内原生事件根禁用",
+            "operators": [
+              "ANY_VAR_TO_STR",
+              "GET_ABILITY_INT_ATTR",
+              "STR_JOIN"
+            ],
+            "literal_parts": [
+              "Lv"
+            ],
+            "trigger": {
+              "name": "Refresh Tooltip",
+              "events": []
+            }
+          },
+          {
+            "text_pointer": "/action/1/args_list/1/args_list/4/args_list/2",
+            "action": "SET_UI_COMP_TEXT",
+            "class": "通用UI函数可调用，工程内原生事件根禁用",
+            "operators": [
+              "ANY_VAR_TO_STR",
+              "GET_ABILITY_FLOAT_ATTR",
+              "ROUND_DEC",
+              "STR_JOIN"
+            ],
+            "literal_parts": [
+              "s"
+            ],
+            "trigger": {
+              "name": "Refresh Tooltip",
+              "events": []
+            }
+          },
+          {
+            "text_pointer": "/action/1/args_list/1/args_list/7/args_list/2",
+            "action": "SET_UI_COMP_TEXT",
+            "class": "通用UI函数可调用，工程内原生事件根禁用",
+            "operators": [
+              "ANY_VAR_TO_STR",
+              "GET_ABILITY_FLOAT_ATTR",
+              "ROUND_DEC",
+              "STR_JOIN"
+            ],
+            "variables": [
+              [
+                "ABILITY",
+                "skill",
+                "local"
+              ]
+            ],
+            "literal_parts": [
+              "MP"
+            ],
+            "trigger": {
+              "name": "Refresh Tooltip",
+              "events": []
+            }
+          },
+          {
+            "text_pointer": "/action/2/args_list/1/args_list/1/args_list/2",
+            "action": "SET_UI_COMP_TEXT",
+            "class": "通用UI函数可调用，工程内原生事件根禁用",
+            "operators": [
+              "GET_MODIFIER_ENTITY_NAME"
+            ],
+            "trigger": {
+              "name": "Refresh Tooltip",
+              "events": []
+            }
+          },
+          {
+            "text_pointer": "/action/2/args_list/1/args_list/2/args_list/2",
+            "action": "SET_UI_COMP_TEXT",
+            "class": "通用UI函数可调用，工程内原生事件根禁用",
+            "operators": [
+              "GET_MODIFIER_ENTITY_DESC"
+            ],
+            "trigger": {
+              "name": "Refresh Tooltip",
+              "events": []
+            }
+          },
+          {
+            "text_pointer": "/action/2/args_list/1/args_list/3/args_list/1/args_list/0/args_list/2",
+            "action": "SET_UI_COMP_TEXT",
+            "class": "通用UI函数可调用，工程内原生事件根禁用",
+            "operators": [
+              "ANY_VAR_TO_STR",
+              "GET_BUFF_REMAINING",
+              "ROUND_DEC",
+              "STR_JOIN"
+            ],
+            "literal_parts": [
+              "s"
+            ],
+            "trigger": {
+              "name": "Refresh Tooltip",
+              "events": []
+            }
+          },
+          {
+            "text_pointer": "/action/2/args_list/1/args_list/6/args_list/1/args_list/1/args_list/2",
+            "action": "SET_UI_COMP_TEXT",
+            "class": "通用UI函数可调用，工程内原生事件根禁用",
+            "operators": [
+              "ANY_VAR_TO_STR",
+              "GET_ABILITY_INT_ATTR",
+              "RELATED_ABILITY",
+              "STR_JOIN"
+            ],
+            "literal_parts": [
+              "Lv"
+            ],
+            "trigger": {
+              "name": "Refresh Tooltip",
+              "events": []
+            }
+          },
+          {
+            "text_pointer": "/action/3/args_list/1/args_list/1/args_list/2",
+            "action": "SET_UI_COMP_TEXT",
+            "class": "通用UI函数可调用，工程内原生事件根禁用",
+            "operators": [
+              "GET_ITEM_NAME"
+            ],
+            "trigger": {
+              "name": "Refresh Tooltip",
+              "events": []
+            }
+          },
+          {
+            "text_pointer": "/action/3/args_list/1/args_list/2/args_list/2",
+            "action": "SET_UI_COMP_TEXT",
+            "class": "通用UI函数可调用，工程内原生事件根禁用",
+            "operators": [
+              "GET_ITEM_DESC"
+            ],
+            "trigger": {
+              "name": "Refresh Tooltip",
+              "events": []
+            }
+          },
+          {
+            "text_pointer": "/action/3/args_list/1/args_list/3/args_list/2",
+            "action": "SET_UI_COMP_TEXT",
+            "class": "通用UI函数可调用，工程内原生事件根禁用",
+            "operators": [
+              "ANY_VAR_TO_STR",
+              "GET_ITEM_LEVEL",
+              "STR_JOIN"
+            ],
+            "literal_parts": [
+              "Lv"
+            ],
+            "trigger": {
+              "name": "Refresh Tooltip",
+              "events": []
+            }
+          },
+          {
+            "text_pointer": "/action/3/args_list/1/args_list/5/args_list/1/args_list/0/args_list/2",
+            "action": "SET_UI_COMP_TEXT",
+            "class": "通用UI函数可调用，工程内原生事件根禁用",
+            "operators": [
+              "ANY_VAR_TO_STR",
+              "F2I",
+              "GET_ITEM_BUY_PRICE",
+              "GET_ROLE_RES_NAME",
+              "KEY_OF_ITEM",
+              "STR_JOIN"
+            ],
+            "literal_parts": [
+              ":"
+            ],
+            "trigger": {
+              "name": "Refresh Tooltip",
+              "events": []
+            }
+          },
+          {
+            "text_pointer": "/action/3/args_list/1/args_list/5/args_list/2/args_list/0/args_list/2",
+            "action": "SET_UI_COMP_TEXT",
+            "class": "通用UI函数可调用，工程内原生事件根禁用",
+            "operators": [
+              "ANY_VAR_TO_STR",
+              "F2I",
+              "GET_ITEM_SELL_PRICE",
+              "GET_ROLE_RES_NAME",
+              "KEY_OF_ITEM",
+              "STR_JOIN"
+            ],
+            "literal_parts": [
+              ":"
+            ],
+            "trigger": {
+              "name": "Refresh Tooltip",
+              "events": []
+            }
+          },
+          {
+            "text_pointer": "/action/4/args_list/1/args_list/1/args_list/2",
+            "action": "SET_UI_COMP_TEXT",
+            "class": "通用UI函数可调用，工程内原生事件根禁用",
+            "operators": [
+              "GET_ITEM_CONF_NAME"
+            ],
+            "variables": [
+              [
+                "ITEM_NAME",
+                "item_type",
+                "local"
+              ]
+            ],
+            "trigger": {
+              "name": "Refresh Tooltip",
+              "events": []
+            }
+          },
+          {
+            "text_pointer": "/action/4/args_list/1/args_list/2/args_list/2",
+            "action": "SET_UI_COMP_TEXT",
+            "class": "通用UI函数可调用，工程内原生事件根禁用",
+            "operators": [
+              "GET_DES_ID_BY_ITEM_TYPE"
+            ],
+            "variables": [
+              [
+                "ITEM_NAME",
+                "item_type",
+                "local"
+              ]
+            ],
+            "trigger": {
+              "name": "Refresh Tooltip",
+              "events": []
+            }
+          },
+          {
+            "text_pointer": "/action/4/args_list/1/args_list/4/args_list/1/args_list/0/args_list/2",
+            "action": "SET_UI_COMP_TEXT",
+            "class": "通用UI函数可调用，工程内原生事件根禁用",
+            "operators": [
+              "ANY_VAR_TO_STR",
+              "F2I",
+              "GET_ITEM_BUY_PRICE",
+              "GET_ROLE_RES_NAME",
+              "STR_JOIN"
+            ],
+            "variables": [
+              [
+                "ITEM_NAME",
+                "item_type",
+                "local"
+              ]
+            ],
+            "literal_parts": [
+              ":"
+            ],
+            "trigger": {
+              "name": "Refresh Tooltip",
+              "events": []
+            }
+          },
+          {
+            "text_pointer": "/action/4/args_list/1/args_list/4/args_list/2/args_list/0/args_list/2",
+            "action": "SET_UI_COMP_TEXT",
+            "class": "通用UI函数可调用，工程内原生事件根禁用",
+            "operators": [
+              "ANY_VAR_TO_STR",
+              "F2I",
+              "GET_ITEM_SELL_PRICE",
+              "GET_ROLE_RES_NAME",
+              "STR_JOIN"
+            ],
+            "variables": [
+              [
+                "ITEM_NAME",
+                "item_type",
+                "local"
+              ]
+            ],
+            "literal_parts": [
+              ":"
+            ],
+            "trigger": {
+              "name": "Refresh Tooltip",
+              "events": []
+            }
+          }
+        ],
+        "function_id": "49cfc821b67b11edb8aa00fff84eb1b1",
+        "enabled": true,
+        "event_root_files": [
+          "maps/EntryMap/global_trigger/trigger/UI/Init UIEvent.json"
+        ]
+      },
+      {
+        "source": "maps/EntryMap/global_trigger/function/ui/Refresh Unit Attribute.json",
+        "count": 28,
+        "rows": [
+          {
+            "text_pointer": "/action/0/args_list/1/args_list/0/args_list/1/args_list/1/args_list/3/args_list/0/args_list/1/args_list/0/args_list/1/args_list/0/args_list/2",
+            "action": "SET_UI_COMP_TEXT",
+            "class": "通用UI函数可调用，工程内原生事件根禁用",
+            "operators": [
+              "ANY_VAR_TO_STR",
+              "F2I",
+              "GET_UNIT_ATTR",
+              "STR_JOIN"
+            ],
+            "literal_parts": [
+              "#ffffff ",
+              "#3cf26b +"
+            ],
+            "trigger": {
+              "name": "Refresh Unit Attribute",
+              "events": []
+            }
+          },
+          {
+            "text_pointer": "/action/0/args_list/1/args_list/0/args_list/1/args_list/1/args_list/3/args_list/0/args_list/1/args_list/0/args_list/2/args_list/0/args_list/2",
+            "action": "SET_UI_COMP_TEXT",
+            "class": "通用UI函数可调用，工程内原生事件根禁用",
+            "operators": [
+              "ANY_VAR_TO_STR",
+              "F2I",
+              "GET_UNIT_ATTR",
+              "STR_JOIN"
+            ],
+            "literal_parts": [
+              "#ffffff "
+            ],
+            "trigger": {
+              "name": "Refresh Unit Attribute",
+              "events": []
+            }
+          },
+          {
+            "text_pointer": "/action/0/args_list/1/args_list/0/args_list/1/args_list/1/args_list/3/args_list/0/args_list/1/args_list/1/args_list/1/args_list/0/args_list/2",
+            "action": "SET_UI_COMP_TEXT",
+            "class": "通用UI函数可调用，工程内原生事件根禁用",
+            "operators": [
+              "ANY_VAR_TO_STR",
+              "F2I",
+              "GET_UNIT_ATTR",
+              "STR_JOIN"
+            ],
+            "literal_parts": [
+              "#ffffff ",
+              "#3cf26b +"
+            ],
+            "trigger": {
+              "name": "Refresh Unit Attribute",
+              "events": []
+            }
+          },
+          {
+            "text_pointer": "/action/0/args_list/1/args_list/0/args_list/1/args_list/1/args_list/3/args_list/0/args_list/1/args_list/1/args_list/2/args_list/0/args_list/2",
+            "action": "SET_UI_COMP_TEXT",
+            "class": "通用UI函数可调用，工程内原生事件根禁用",
+            "operators": [
+              "ANY_VAR_TO_STR",
+              "F2I",
+              "GET_UNIT_ATTR",
+              "STR_JOIN"
+            ],
+            "literal_parts": [
+              "#ffffff "
+            ],
+            "trigger": {
+              "name": "Refresh Unit Attribute",
+              "events": []
+            }
+          },
+          {
+            "text_pointer": "/action/0/args_list/1/args_list/0/args_list/1/args_list/1/args_list/3/args_list/0/args_list/1/args_list/2/args_list/1/args_list/0/args_list/2",
+            "action": "SET_UI_COMP_TEXT",
+            "class": "通用UI函数可调用，工程内原生事件根禁用",
+            "operators": [
+              "ANY_VAR_TO_STR",
+              "GET_UNIT_ATTR",
+              "STR_JOIN"
+            ],
+            "literal_parts": [
+              "#ffffff ",
+              "#3cf26b +"
+            ],
+            "trigger": {
+              "name": "Refresh Unit Attribute",
+              "events": []
+            }
+          },
+          {
+            "text_pointer": "/action/0/args_list/1/args_list/0/args_list/1/args_list/1/args_list/3/args_list/0/args_list/1/args_list/2/args_list/2/args_list/0/args_list/2",
+            "action": "SET_UI_COMP_TEXT",
+            "class": "通用UI函数可调用，工程内原生事件根禁用",
+            "operators": [
+              "ANY_VAR_TO_STR",
+              "F2I",
+              "GET_UNIT_ATTR",
+              "STR_JOIN"
+            ],
+            "literal_parts": [
+              "#ffffff "
+            ],
+            "trigger": {
+              "name": "Refresh Unit Attribute",
+              "events": []
+            }
+          },
+          {
+            "text_pointer": "/action/0/args_list/1/args_list/0/args_list/1/args_list/1/args_list/3/args_list/0/args_list/1/args_list/3/args_list/1/args_list/0/args_list/2",
+            "action": "SET_UI_COMP_TEXT",
+            "class": "通用UI函数可调用，工程内原生事件根禁用",
+            "operators": [
+              "ANY_VAR_TO_STR",
+              "GET_UNIT_ATTR",
+              "STR_JOIN"
+            ],
+            "literal_parts": [
+              "#ffffff ",
+              "#3cf26b +"
+            ],
+            "trigger": {
+              "name": "Refresh Unit Attribute",
+              "events": []
+            }
+          },
+          {
+            "text_pointer": "/action/0/args_list/1/args_list/0/args_list/1/args_list/1/args_list/3/args_list/0/args_list/1/args_list/3/args_list/2/args_list/0/args_list/2",
+            "action": "SET_UI_COMP_TEXT",
+            "class": "通用UI函数可调用，工程内原生事件根禁用",
+            "operators": [
+              "ANY_VAR_TO_STR",
+              "F2I",
+              "GET_UNIT_ATTR",
+              "STR_JOIN"
+            ],
+            "literal_parts": [
+              "#ffffff "
+            ],
+            "trigger": {
+              "name": "Refresh Unit Attribute",
+              "events": []
+            }
+          },
+          {
+            "text_pointer": "/action/0/args_list/1/args_list/0/args_list/1/args_list/1/args_list/3/args_list/0/args_list/1/args_list/7/args_list/1/args_list/0/args_list/1/args_list/3/args_list/1/args_list/0/args_list/2",
+            "action": "SET_UI_COMP_TEXT",
+            "class": "本动作或上层触发器明确禁用",
+            "operators": [
+              "ANY_VAR_TO_STR",
+              "GET_UNIT_ATTR",
+              "STR_JOIN"
+            ],
+            "disabled_at": [
+              "/action/0/args_list/1/args_list/0/args_list/1/args_list/1/args_list/3/args_list/0/args_list/1/args_list/7/enable"
+            ],
+            "literal_parts": [
+              "#ffffff ",
+              "#3cf26b +"
+            ],
+            "trigger": {
+              "name": "Refresh Unit Attribute",
+              "events": []
+            }
+          },
+          {
+            "text_pointer": "/action/0/args_list/1/args_list/0/args_list/1/args_list/1/args_list/3/args_list/0/args_list/1/args_list/7/args_list/1/args_list/0/args_list/1/args_list/3/args_list/2/args_list/0/args_list/2",
+            "action": "SET_UI_COMP_TEXT",
+            "class": "本动作或上层触发器明确禁用",
+            "operators": [
+              "ANY_VAR_TO_STR",
+              "F2I",
+              "GET_UNIT_ATTR",
+              "STR_JOIN"
+            ],
+            "disabled_at": [
+              "/action/0/args_list/1/args_list/0/args_list/1/args_list/1/args_list/3/args_list/0/args_list/1/args_list/7/enable"
+            ],
+            "literal_parts": [
+              "#ffffff "
+            ],
+            "trigger": {
+              "name": "Refresh Unit Attribute",
+              "events": []
+            }
+          },
+          {
+            "text_pointer": "/action/0/args_list/1/args_list/0/args_list/1/args_list/1/args_list/3/args_list/0/args_list/1/args_list/7/args_list/1/args_list/0/args_list/1/args_list/4/args_list/1/args_list/0/args_list/2",
+            "action": "SET_UI_COMP_TEXT",
+            "class": "本动作或上层触发器明确禁用",
+            "operators": [
+              "ANY_VAR_TO_STR",
+              "GET_UNIT_ATTR",
+              "STR_JOIN"
+            ],
+            "disabled_at": [
+              "/action/0/args_list/1/args_list/0/args_list/1/args_list/1/args_list/3/args_list/0/args_list/1/args_list/7/enable"
+            ],
+            "literal_parts": [
+              "#ffffff ",
+              "#3cf26b +"
+            ],
+            "trigger": {
+              "name": "Refresh Unit Attribute",
+              "events": []
+            }
+          },
+          {
+            "text_pointer": "/action/0/args_list/1/args_list/0/args_list/1/args_list/1/args_list/3/args_list/0/args_list/1/args_list/7/args_list/1/args_list/0/args_list/1/args_list/4/args_list/2/args_list/0/args_list/2",
+            "action": "SET_UI_COMP_TEXT",
+            "class": "本动作或上层触发器明确禁用",
+            "operators": [
+              "ANY_VAR_TO_STR",
+              "GET_UNIT_ATTR",
+              "STR_JOIN"
+            ],
+            "disabled_at": [
+              "/action/0/args_list/1/args_list/0/args_list/1/args_list/1/args_list/3/args_list/0/args_list/1/args_list/7/enable"
+            ],
+            "literal_parts": [
+              "#ffffff "
+            ],
+            "trigger": {
+              "name": "Refresh Unit Attribute",
+              "events": []
+            }
+          },
+          {
+            "text_pointer": "/action/0/args_list/1/args_list/0/args_list/1/args_list/1/args_list/3/args_list/0/args_list/1/args_list/7/args_list/1/args_list/0/args_list/1/args_list/5/args_list/1/args_list/0/args_list/2",
+            "action": "SET_UI_COMP_TEXT",
+            "class": "本动作或上层触发器明确禁用",
+            "operators": [
+              "ANY_VAR_TO_STR",
+              "GET_UNIT_ATTR",
+              "STR_JOIN"
+            ],
+            "disabled_at": [
+              "/action/0/args_list/1/args_list/0/args_list/1/args_list/1/args_list/3/args_list/0/args_list/1/args_list/7/enable"
+            ],
+            "literal_parts": [
+              "#ffffff ",
+              "#3cf26b +"
+            ],
+            "trigger": {
+              "name": "Refresh Unit Attribute",
+              "events": []
+            }
+          },
+          {
+            "text_pointer": "/action/0/args_list/1/args_list/0/args_list/1/args_list/1/args_list/3/args_list/0/args_list/1/args_list/7/args_list/1/args_list/0/args_list/1/args_list/5/args_list/2/args_list/0/args_list/2",
+            "action": "SET_UI_COMP_TEXT",
+            "class": "本动作或上层触发器明确禁用",
+            "operators": [
+              "ANY_VAR_TO_STR",
+              "GET_UNIT_ATTR",
+              "STR_JOIN"
+            ],
+            "disabled_at": [
+              "/action/0/args_list/1/args_list/0/args_list/1/args_list/1/args_list/3/args_list/0/args_list/1/args_list/7/enable"
+            ],
+            "literal_parts": [
+              "#ffffff "
+            ],
+            "trigger": {
+              "name": "Refresh Unit Attribute",
+              "events": []
+            }
+          },
+          {
+            "text_pointer": "/action/0/args_list/1/args_list/0/args_list/2/args_list/0/args_list/3/args_list/0/args_list/1/args_list/0/args_list/2",
+            "action": "SET_UI_COMP_TEXT",
+            "class": "通用UI函数可调用，工程内原生事件根禁用",
+            "operators": [
+              "ANY_VAR_TO_STR",
+              "GET_UNIT_ATTR",
+              "STR_JOIN"
+            ],
+            "literal_parts": [
+              "#ffffff ",
+              "#3cf26b +"
+            ],
+            "trigger": {
+              "name": "Refresh Unit Attribute",
+              "events": []
+            }
+          },
+          {
+            "text_pointer": "/action/0/args_list/1/args_list/0/args_list/2/args_list/0/args_list/3/args_list/0/args_list/1/args_list/1/args_list/2",
+            "action": "SET_UI_COMP_TEXT",
+            "class": "通用UI函数可调用，工程内原生事件根禁用",
+            "operators": [
+              "ANY_VAR_TO_STR",
+              "GET_UNIT_ATTR",
+              "STR_JOIN"
+            ],
+            "literal_parts": [
+              "#ffffff ",
+              "#3cf26b +"
+            ],
+            "trigger": {
+              "name": "Refresh Unit Attribute",
+              "events": []
+            }
+          },
+          {
+            "text_pointer": "/action/0/args_list/1/args_list/0/args_list/2/args_list/0/args_list/3/args_list/0/args_list/1/args_list/2/args_list/2",
+            "action": "SET_UI_COMP_TEXT",
+            "class": "通用UI函数可调用，工程内原生事件根禁用",
+            "operators": [
+              "ANY_VAR_TO_STR",
+              "GET_UNIT_ATTR",
+              "STR_JOIN"
+            ],
+            "literal_parts": [
+              "#ffffff ",
+              "#3cf26b +"
+            ],
+            "trigger": {
+              "name": "Refresh Unit Attribute",
+              "events": []
+            }
+          },
+          {
+            "text_pointer": "/action/0/args_list/1/args_list/0/args_list/2/args_list/0/args_list/3/args_list/0/args_list/1/args_list/3/args_list/2",
+            "action": "SET_UI_COMP_TEXT",
+            "class": "通用UI函数可调用，工程内原生事件根禁用",
+            "operators": [
+              "ANY_VAR_TO_STR",
+              "GET_UNIT_ATTR",
+              "STR_JOIN"
+            ],
+            "literal_parts": [
+              "#ffffff ",
+              "#3cf26b +"
+            ],
+            "trigger": {
+              "name": "Refresh Unit Attribute",
+              "events": []
+            }
+          },
+          {
+            "text_pointer": "/action/0/args_list/1/args_list/0/args_list/2/args_list/0/args_list/3/args_list/0/args_list/1/args_list/7/args_list/1/args_list/0/args_list/1/args_list/3/args_list/2",
+            "action": "SET_UI_COMP_TEXT",
+            "class": "本动作或上层触发器明确禁用",
+            "operators": [
+              "ANY_VAR_TO_STR",
+              "GET_UNIT_ATTR",
+              "STR_JOIN"
+            ],
+            "disabled_at": [
+              "/action/0/args_list/1/args_list/0/args_list/2/args_list/0/args_list/3/args_list/0/args_list/1/args_list/7/enable"
+            ],
+            "literal_parts": [
+              "#ffffff ",
+              "#3cf26b +"
+            ],
+            "trigger": {
+              "name": "Refresh Unit Attribute",
+              "events": []
+            }
+          },
+          {
+            "text_pointer": "/action/0/args_list/1/args_list/0/args_list/2/args_list/0/args_list/3/args_list/0/args_list/1/args_list/7/args_list/1/args_list/0/args_list/1/args_list/4/args_list/2",
+            "action": "SET_UI_COMP_TEXT",
+            "class": "本动作或上层触发器明确禁用",
+            "operators": [
+              "ANY_VAR_TO_STR",
+              "GET_UNIT_ATTR",
+              "STR_JOIN"
+            ],
+            "disabled_at": [
+              "/action/0/args_list/1/args_list/0/args_list/2/args_list/0/args_list/3/args_list/0/args_list/1/args_list/7/enable"
+            ],
+            "literal_parts": [
+              "#ffffff ",
+              "#3cf26b +"
+            ],
+            "trigger": {
+              "name": "Refresh Unit Attribute",
+              "events": []
+            }
+          },
+          {
+            "text_pointer": "/action/0/args_list/1/args_list/0/args_list/2/args_list/0/args_list/3/args_list/0/args_list/1/args_list/7/args_list/1/args_list/0/args_list/1/args_list/5/args_list/2",
+            "action": "SET_UI_COMP_TEXT",
+            "class": "本动作或上层触发器明确禁用",
+            "operators": [
+              "ANY_VAR_TO_STR",
+              "GET_UNIT_ATTR",
+              "STR_JOIN"
+            ],
+            "disabled_at": [
+              "/action/0/args_list/1/args_list/0/args_list/2/args_list/0/args_list/3/args_list/0/args_list/1/args_list/7/enable"
+            ],
+            "literal_parts": [
+              "#ffffff ",
+              "#3cf26b +"
+            ],
+            "trigger": {
+              "name": "Refresh Unit Attribute",
+              "events": []
+            }
+          },
+          {
+            "text_pointer": "/action/0/args_list/2/args_list/0/args_list/3/args_list/0/args_list/1/args_list/0/args_list/2",
+            "action": "SET_UI_COMP_TEXT",
+            "class": "通用UI函数可调用，工程内原生事件根禁用",
+            "operators": [
+              "ANY_VAR_TO_STR",
+              "GET_UNIT_ATTR",
+              "STR_JOIN"
+            ],
+            "literal_parts": [
+              "#ffffff ",
+              "#3cf26b +"
+            ],
+            "trigger": {
+              "name": "Refresh Unit Attribute",
+              "events": []
+            }
+          },
+          {
+            "text_pointer": "/action/0/args_list/2/args_list/0/args_list/3/args_list/0/args_list/1/args_list/1/args_list/2",
+            "action": "SET_UI_COMP_TEXT",
+            "class": "通用UI函数可调用，工程内原生事件根禁用",
+            "operators": [
+              "ANY_VAR_TO_STR",
+              "GET_UNIT_ATTR",
+              "STR_JOIN"
+            ],
+            "literal_parts": [
+              "#ffffff ",
+              "#3cf26b +"
+            ],
+            "trigger": {
+              "name": "Refresh Unit Attribute",
+              "events": []
+            }
+          },
+          {
+            "text_pointer": "/action/0/args_list/2/args_list/0/args_list/3/args_list/0/args_list/1/args_list/2/args_list/2",
+            "action": "SET_UI_COMP_TEXT",
+            "class": "通用UI函数可调用，工程内原生事件根禁用",
+            "operators": [
+              "ANY_VAR_TO_STR",
+              "GET_UNIT_ATTR",
+              "STR_JOIN"
+            ],
+            "literal_parts": [
+              "#ffffff ",
+              "#3cf26b +"
+            ],
+            "trigger": {
+              "name": "Refresh Unit Attribute",
+              "events": []
+            }
+          },
+          {
+            "text_pointer": "/action/0/args_list/2/args_list/0/args_list/3/args_list/0/args_list/1/args_list/3/args_list/2",
+            "action": "SET_UI_COMP_TEXT",
+            "class": "通用UI函数可调用，工程内原生事件根禁用",
+            "operators": [
+              "ANY_VAR_TO_STR",
+              "GET_UNIT_ATTR",
+              "STR_JOIN"
+            ],
+            "literal_parts": [
+              "#ffffff ",
+              "#3cf26b +"
+            ],
+            "trigger": {
+              "name": "Refresh Unit Attribute",
+              "events": []
+            }
+          },
+          {
+            "text_pointer": "/action/0/args_list/2/args_list/0/args_list/3/args_list/0/args_list/1/args_list/7/args_list/1/args_list/0/args_list/1/args_list/3/args_list/2",
+            "action": "SET_UI_COMP_TEXT",
+            "class": "本动作或上层触发器明确禁用",
+            "operators": [
+              "ANY_VAR_TO_STR",
+              "GET_UNIT_ATTR",
+              "STR_JOIN"
+            ],
+            "disabled_at": [
+              "/action/0/args_list/2/args_list/0/args_list/3/args_list/0/args_list/1/args_list/7/enable"
+            ],
+            "literal_parts": [
+              "#ffffff ",
+              "#3cf26b +"
+            ],
+            "trigger": {
+              "name": "Refresh Unit Attribute",
+              "events": []
+            }
+          },
+          {
+            "text_pointer": "/action/0/args_list/2/args_list/0/args_list/3/args_list/0/args_list/1/args_list/7/args_list/1/args_list/0/args_list/1/args_list/4/args_list/2",
+            "action": "SET_UI_COMP_TEXT",
+            "class": "本动作或上层触发器明确禁用",
+            "operators": [
+              "ANY_VAR_TO_STR",
+              "GET_UNIT_ATTR",
+              "STR_JOIN"
+            ],
+            "disabled_at": [
+              "/action/0/args_list/2/args_list/0/args_list/3/args_list/0/args_list/1/args_list/7/enable"
+            ],
+            "literal_parts": [
+              "#ffffff ",
+              "#3cf26b +"
+            ],
+            "trigger": {
+              "name": "Refresh Unit Attribute",
+              "events": []
+            }
+          },
+          {
+            "text_pointer": "/action/0/args_list/2/args_list/0/args_list/3/args_list/0/args_list/1/args_list/7/args_list/1/args_list/0/args_list/1/args_list/5/args_list/2",
+            "action": "SET_UI_COMP_TEXT",
+            "class": "本动作或上层触发器明确禁用",
+            "operators": [
+              "ANY_VAR_TO_STR",
+              "GET_UNIT_ATTR",
+              "STR_JOIN"
+            ],
+            "disabled_at": [
+              "/action/0/args_list/2/args_list/0/args_list/3/args_list/0/args_list/1/args_list/7/enable"
+            ],
+            "literal_parts": [
+              "#ffffff ",
+              "#3cf26b +"
+            ],
+            "trigger": {
+              "name": "Refresh Unit Attribute",
+              "events": []
+            }
+          }
+        ],
+        "function_id": "56883c30b29a11eda31b00fff84eb1b1",
+        "enabled": true,
+        "event_root_files": [
+          "maps/EntryMap/global_trigger/trigger/UI/Init Main UI Event Handler.json",
+          "maps/EntryMap/global_trigger/trigger/UI/Init UIEvent.json",
+          "maps/EntryMap/global_trigger/trigger/UI/Init Update.json"
+        ]
+      },
+      {
+        "source": "maps/EntryMap/global_trigger/function/ui/Select Destructible.json",
+        "count": 3,
+        "rows": [
+          {
+            "text_pointer": "/action/3/args_list/2",
+            "action": "SET_UI_COMP_TEXT",
+            "class": "通用UI函数可调用，工程内原生事件根禁用",
+            "operators": [
+              "GET_DEST_DESC"
+            ],
+            "variables": [
+              [
+                "DESTRUCTIBLE_ENTITY",
+                "destructible",
+                "local"
+              ]
+            ],
+            "trigger": {
+              "name": "Select Destructible",
+              "events": []
+            }
+          },
+          {
+            "text_pointer": "/action/4/args_list/2",
+            "action": "SET_UI_COMP_TEXT",
+            "class": "通用UI函数可调用，工程内原生事件根禁用",
+            "operators": [
+              "GET_DEST_NAME"
+            ],
+            "variables": [
+              [
+                "DESTRUCTIBLE_ENTITY",
+                "destructible",
+                "local"
+              ]
+            ],
+            "trigger": {
+              "name": "Select Destructible",
+              "events": []
+            }
+          },
+          {
+            "text_pointer": "/action/5/args_list/2",
+            "action": "SET_UI_COMP_TEXT",
+            "class": "通用UI函数可调用，工程内原生事件根禁用",
+            "operators": [
+              "GET_DEST_NAME"
+            ],
+            "variables": [
+              [
+                "DESTRUCTIBLE_ENTITY",
+                "destructible",
+                "local"
+              ]
+            ],
+            "trigger": {
+              "name": "Select Destructible",
+              "events": []
+            }
+          }
+        ],
+        "function_id": "adab886eb29311eda1bc00fff84eb1b1",
+        "enabled": true,
+        "event_root_files": [
+          "maps/EntryMap/global_trigger/trigger/UI/Init Main UI Event Handler.json"
+        ]
+      },
+      {
+        "source": "maps/EntryMap/global_trigger/function/ui/Select Item.json",
+        "count": 3,
+        "rows": [
+          {
+            "text_pointer": "/action/3/args_list/2",
+            "action": "SET_UI_COMP_TEXT",
+            "class": "通用UI函数可调用，工程内原生事件根禁用",
+            "operators": [
+              "GET_ITEM_DESC"
+            ],
+            "trigger": {
+              "name": "Select Item",
+              "events": []
+            }
+          },
+          {
+            "text_pointer": "/action/4/args_list/2",
+            "action": "SET_UI_COMP_TEXT",
+            "class": "通用UI函数可调用，工程内原生事件根禁用",
+            "operators": [
+              "GET_ITEM_NAME"
+            ],
+            "trigger": {
+              "name": "Select Item",
+              "events": []
+            }
+          },
+          {
+            "text_pointer": "/action/5/args_list/2",
+            "action": "SET_UI_COMP_TEXT",
+            "class": "通用UI函数可调用，工程内原生事件根禁用",
+            "operators": [
+              "GET_ITEM_NAME"
+            ],
+            "trigger": {
+              "name": "Select Item",
+              "events": []
+            }
+          }
+        ],
+        "function_id": "76a11c00b29311edbede00fff84eb1b1",
+        "enabled": true,
+        "event_root_files": [
+          "maps/EntryMap/global_trigger/trigger/UI/Init Main UI Event Handler.json"
+        ]
+      },
+      {
+        "source": "maps/EntryMap/global_trigger/function/ui/Set Primary Unit.json",
+        "count": 4,
+        "rows": [
+          {
+            "text_pointer": "/action/3/args_list/2",
+            "action": "SET_UI_COMP_TEXT",
+            "class": "通用UI函数可调用，工程内原生事件根禁用",
+            "operators": [
+              "GET_UNIT_NAME"
+            ],
+            "trigger": {
+              "name": "Set Primary Unit",
+              "events": []
+            }
+          },
+          {
+            "text_pointer": "/action/4/args_list/2",
+            "action": "SET_UI_COMP_TEXT",
+            "class": "通用UI函数可调用，工程内原生事件根禁用",
+            "operators": [
+              "GET_UNIT_NAME"
+            ],
+            "trigger": {
+              "name": "Set Primary Unit",
+              "events": []
+            }
+          },
+          {
+            "text_pointer": "/action/15/args_list/3/args_list/0/args_list/1/args_list/0/args_list/2",
+            "action": "SET_UI_COMP_TEXT",
+            "class": "通用UI函数可调用，工程内原生事件根禁用",
+            "operators": [
+              "ANY_VAR_TO_STR",
+              "F2I",
+              "GET_HP_CUR",
+              "GET_UNIT_ATTR",
+              "STR_JOIN"
+            ],
+            "literal_parts": [
+              "/"
+            ],
+            "trigger": {
+              "name": "Set Primary Unit",
+              "events": []
+            }
+          },
+          {
+            "text_pointer": "/action/15/args_list/3/args_list/0/args_list/1/args_list/1/args_list/2",
+            "action": "SET_UI_COMP_TEXT",
+            "class": "通用UI函数可调用，工程内原生事件根禁用",
+            "operators": [
+              "ANY_VAR_TO_STR",
+              "F2I",
+              "GET_MP_CUR",
+              "GET_UNIT_ATTR",
+              "STR_JOIN"
+            ],
+            "literal_parts": [
+              "/"
+            ],
+            "trigger": {
+              "name": "Set Primary Unit",
+              "events": []
+            }
+          }
+        ],
+        "function_id": "160825c0b2b911ed91d200fff84eb1b1",
+        "enabled": true,
+        "event_root_files": [
+          "maps/EntryMap/global_trigger/trigger/UI/Init Main UI Event Handler.json",
+          "maps/EntryMap/global_trigger/trigger/UI/Init UIEvent.json",
+          "maps/EntryMap/global_trigger/trigger/UI/Init Update.json"
+        ]
+      },
+      {
+        "source": "maps/EntryMap/global_trigger/trigger/UI/Init UIEvent.json",
+        "count": 2,
+        "rows": [
+          {
+            "text_pointer": "/sub_trigger/2010271789/action/2/args_list/2",
+            "action": "SET_UI_COMP_TEXT",
+            "class": "本动作或上层触发器明确禁用",
+            "operators": [
+              "GET_INTEGER_KV",
+              "GET_UNIT_ENTITY_KV",
+              "GET_UNIT_SHOP_TAB_NAME",
+              "STR_JOIN",
+              "TRIGGER_PLAYER"
+            ],
+            "disabled_at": [
+              "/enabled",
+              "/sub_trigger/2010271789/enabled"
+            ],
+            "literal_parts": [
+              "#92a1b6 ",
+              "ui_store_unit",
+              "ui_store_tab_index"
+            ],
+            "trigger": {
+              "name": "store_tab_click",
+              "events": [
+                "TRIGGER_COMPONENT_EVENT"
+              ]
+            }
+          },
+          {
+            "text_pointer": "/sub_trigger/2010271789/action/5/args_list/2",
+            "action": "SET_UI_COMP_TEXT",
+            "class": "本动作或上层触发器明确禁用",
+            "operators": [
+              "GET_UNIT_ENTITY_KV",
+              "GET_UNIT_SHOP_TAB_NAME",
+              "STR_JOIN",
+              "TRIGGER_PLAYER"
+            ],
+            "disabled_at": [
+              "/enabled",
+              "/sub_trigger/2010271789/enabled"
+            ],
+            "literal_parts": [
+              "#fff3bd",
+              "ui_store_unit"
+            ],
+            "trigger": {
+              "name": "store_tab_click",
+              "events": [
+                "TRIGGER_COMPONENT_EVENT"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "source": "maps/EntryMap/global_trigger/trigger/UI/Init Update.json",
+        "count": 4,
+        "rows": [
+          {
+            "text_pointer": "/action/2/args_list/3/args_list/4/args_list/2",
+            "action": "SET_UI_COMP_TEXT",
+            "class": "本动作或上层触发器明确禁用",
+            "operators": [
+              "ANY_VAR_TO_STR",
+              "STR_JOIN"
+            ],
+            "disabled_at": [
+              "/enabled"
+            ],
+            "literal_parts": [
+              "F"
+            ],
+            "trigger": {
+              "name": "Init Update",
+              "events": [
+                "INIT_FINISHED"
+              ]
+            }
+          },
+          {
+            "text_pointer": "/action/16/args_list/2/args_list/1/args_list/1/args_list/1/args_list/2",
+            "action": "SET_UI_COMP_TEXT",
+            "class": "本动作或上层触发器明确禁用",
+            "operators": [
+              "ANY_VAR_TO_STR",
+              "F2I",
+              "GET_ROLE_RES",
+              "ITER_ROLE_RES_KEY",
+              "VARIABLE"
+            ],
+            "disabled_at": [
+              "/enabled"
+            ],
+            "trigger": {
+              "name": "Init Update",
+              "events": [
+                "INIT_FINISHED"
+              ]
+            }
+          },
+          {
+            "text_pointer": "/action/18/args_list/2/args_list/2/args_list/1/args_list/1/args_list/2",
+            "action": "SET_UI_COMP_TEXT",
+            "class": "本动作或上层触发器明确禁用",
+            "operators": [
+              "STR_JOIN"
+            ],
+            "disabled_at": [
+              "/enabled"
+            ],
+            "literal_parts": [
+              "："
+            ],
+            "trigger": {
+              "name": "Init Update",
+              "events": [
+                "INIT_FINISHED"
+              ]
+            }
+          },
+          {
+            "text_pointer": "/action/18/args_list/2/args_list/2/args_list/2/args_list/0/args_list/2",
+            "action": "SET_UI_COMP_TEXT",
+            "class": "本动作或上层触发器明确禁用",
+            "operators": [
+              "STR_JOIN"
+            ],
+            "disabled_at": [
+              "/enabled"
+            ],
+            "variables": [
+              [
+                "STRING",
+                "hour",
+                "local"
+              ],
+              [
+                "STRING",
+                "min",
+                "local"
+              ]
+            ],
+            "literal_parts": [
+              "："
+            ],
+            "trigger": {
+              "name": "Init Update",
+              "events": [
+                "INIT_FINISHED"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "source": "maps/EntryMap/modifier/134239943.json",
+        "count": 1,
+        "rows": [
+          {
+            "text_pointer": "/trigger_dict/1233457155/action/3/args_list/1/args_list/0/args_list/1/args_list/2/args_list/1",
+            "action": "PRINT_MESSAGE_ACTION_TO_DIALOG",
+            "class": "导入修饰器启用，参数为中文前缀与本地浮点数",
+            "operators": [
+              "ANY_VAR_TO_STR",
+              "STR_JOIN"
+            ],
+            "variables": [
+              [
+                "FLOAT",
+                "伤害",
+                "local"
+              ]
+            ],
+            "literal_parts": [
+              "消失伤害：",
+              "------------------------------"
+            ],
+            "trigger": {
+              "name": "LoseBuff",
+              "events": [
+                "LOSS_MODIFIER"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

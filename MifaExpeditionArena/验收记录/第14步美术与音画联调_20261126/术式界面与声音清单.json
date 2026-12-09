@@ -1,0 +1,606 @@
+{
+  "正式资源依据": "项目 AGENTS.md 以及策划包 art_requirements.json actual_files。正式三术式/刻印/相性/UI/音频文件仍待交接。",
+  "需求总表": "E:/Y3/秘法远征_策划资料包_20261028/美术资源/秘法远征_策划与美术制作总表.xlsx",
+  "原生工程包": "maps\\EntryMap\\18788034817599141076651042656137991337.gmp",
+  "GMP_SHA256": "dc3d34f0be921266ded3860f5f60e4bfb86c48278c234f52c937d7faf70ef078",
+  "逐族": [
+    {
+      "需求ID": "REQ_SP_003",
+      "内容ID": "SP_003",
+      "原编号": [
+        "FX-003"
+      ],
+      "资源族": "AF_SP_003",
+      "名称": "逐影珠",
+      "正式文件": [],
+      "正式状态": "待制作/提供",
+      "交付使用": "玩法验证占位",
+      "工程内引用": [
+        "editor_table/editoreffect/134267932.json",
+        "custom/OriginalRes/effect/BlueFireball.package/editor_effect134267932.zip",
+        "maps/EntryMap/script/mifa_combat.lua"
+      ],
+      "播放或图标ID": {
+        "flight": 134267932,
+        "model": 134239302,
+        "source_effect": 102455,
+        "icon": 905073
+      },
+      "使用位置": "逐影珠与子珠共用工程内BlueFireball；命中依冻结相性选效果。"
+    },
+    {
+      "需求ID": "REQ_SP_007",
+      "内容ID": "SP_007",
+      "原编号": [
+        "FX-007"
+      ],
+      "资源族": "AF_SP_007",
+      "名称": "伏燃印",
+      "正式文件": [],
+      "正式状态": "待制作/提供",
+      "交付使用": "玩法验证占位",
+      "工程内引用": [
+        "maps/EntryMap/script/mifa_area_spells.lua",
+        "playtest_assets/area_spells/manifest.json"
+      ],
+      "播放或图标ID": {
+        "boundary": 101492,
+        "trigger_rune": 102547,
+        "impact": 102702,
+        "icon": 905138
+      },
+      "使用位置": "危险边界区分实际引爆范围与内圈触发距离，命中来自AREA_PULSE。"
+    },
+    {
+      "需求ID": "REQ_SP_013",
+      "内容ID": "SP_013",
+      "原编号": [
+        "FX-013"
+      ],
+      "资源族": "AF_SP_013",
+      "名称": "蚀光涡",
+      "正式文件": [],
+      "正式状态": "待制作/提供",
+      "交付使用": "玩法验证占位",
+      "工程内引用": [
+        "maps/EntryMap/script/mifa_area_spells.lua",
+        "playtest_assets/area_spells/manifest.json"
+      ],
+      "播放或图标ID": {
+        "boundary": 101492,
+        "body": 102533,
+        "pulse": 102532,
+        "fade": 102724,
+        "icon": 905036
+      },
+      "使用位置": "保留定点边界与主体。精简模式收起额外脉冲装饰，状态与伤害保持同一实例。"
+    },
+    {
+      "需求ID": "REQ_AU_007",
+      "内容ID": "AU_007",
+      "原编号": [
+        "FX-045"
+      ],
+      "资源族": "AF_SP_003",
+      "名称": "珠串",
+      "正式文件": [],
+      "正式状态": "待制作/提供",
+      "交付使用": "玩法验证占位",
+      "工程内引用": [
+        "maps/EntryMap/script/mifa_combat.lua",
+        "maps/EntryMap/script/mifa_spell_icons.lua"
+      ],
+      "播放或图标ID": {
+        "flight": 134267932,
+        "icon": 905088
+      },
+      "使用位置": "沿同一发射器隔3拍连发"
+    },
+    {
+      "需求ID": "REQ_AU_008",
+      "内容ID": "AU_008",
+      "原编号": [
+        "FX-046"
+      ],
+      "资源族": "AF_SP_003",
+      "名称": "珠裂",
+      "正式文件": [],
+      "正式状态": "待制作/提供",
+      "交付使用": "玩法验证占位",
+      "工程内引用": [
+        "maps/EntryMap/script/mifa_combat.lua",
+        "maps/EntryMap/script/mifa_spell_icons.lua"
+      ],
+      "播放或图标ID": {
+        "flight": 134267932,
+        "icon": 905023
+      },
+      "使用位置": "单代分裂子珠复用主体，精简显示保留本席子珠"
+    },
+    {
+      "需求ID": "REQ_AU_009",
+      "内容ID": "AU_009",
+      "原编号": [
+        "FX-047"
+      ],
+      "资源族": "AF_SP_003",
+      "名称": "珠猎",
+      "正式文件": [],
+      "正式状态": "待制作/提供",
+      "交付使用": "玩法验证占位",
+      "工程内引用": [
+        "maps/EntryMap/script/mifa_combat.lua",
+        "maps/EntryMap/script/mifa_spell_icons.lua"
+      ],
+      "播放或图标ID": {
+        "flight": 134267932,
+        "icon": 905040
+      },
+      "使用位置": "以最高当前生命优先索敌，使用原生飞行轨迹及珠猎刻印图标"
+    },
+    {
+      "需求ID": "REQ_EL_1",
+      "内容ID": "EL_1",
+      "原编号": [
+        "FX-103"
+      ],
+      "资源族": "AF_EL_1",
+      "名称": "灼相",
+      "正式文件": [],
+      "正式状态": "待制作/提供",
+      "交付使用": "玩法验证占位",
+      "工程内引用": [
+        "maps/EntryMap/script/mifa_element_view.lua",
+        "playtest_assets/element_art/manifest.json"
+      ],
+      "播放或图标ID": {
+        "body": 100237,
+        "shot": 100500,
+        "icon": 905024,
+        "paired_icons": []
+      },
+      "使用位置": "持续灼烧、火焰附着与标记"
+    },
+    {
+      "需求ID": "REQ_EL_4",
+      "内容ID": "EL_4",
+      "原编号": [
+        "FX-106"
+      ],
+      "资源族": "AF_EL_4",
+      "名称": "凝相",
+      "正式文件": [],
+      "正式状态": "待制作/提供",
+      "交付使用": "玩法验证占位",
+      "工程内引用": [
+        "maps/EntryMap/script/mifa_element_view.lua",
+        "playtest_assets/element_art/manifest.json"
+      ],
+      "播放或图标ID": {
+        "body": 100511,
+        "shot": 100855,
+        "icon": 905074,
+        "paired_icons": []
+      },
+      "使用位置": "减速、冷雾与标记"
+    },
+    {
+      "需求ID": "REQ_RX_04",
+      "内容ID": "RX_04",
+      "原编号": [
+        "FX-111"
+      ],
+      "资源族": "AF_ELEMENT_COMBO",
+      "名称": "霜烬",
+      "正式文件": [],
+      "正式状态": "待制作/提供",
+      "交付使用": "玩法验证占位",
+      "工程内引用": [
+        "maps/EntryMap/script/mifa_element_view.lua",
+        "playtest_assets/element_art/manifest.json"
+      ],
+      "播放或图标ID": {
+        "body": 100412,
+        "shot": 100412,
+        "icon": null,
+        "paired_icons": [
+          905024,
+          905074
+        ]
+      },
+      "使用位置": "霜烬命中及击退、免疫或受阻文字，重复使用双相性图标"
+    },
+    {
+      "需求ID": "REQ_UI_LOBBY",
+      "内容ID": "UI_LOBBY",
+      "原编号": [
+        "ART-167"
+      ],
+      "资源族": "AF_UI_COMMON",
+      "名称": "远征队伍",
+      "正式文件": [],
+      "正式状态": "待制作/提供",
+      "交付使用": "玩法验证占位",
+      "工程内引用": [
+        "maps/EntryMap/script/mifa_meta_view.lua",
+        "maps/EntryMap/script/mifa_training_view.lua"
+      ],
+      "播放或图标ID": null,
+      "使用位置": "准备页原生房间界面"
+    },
+    {
+      "需求ID": "REQ_UI_RESEARCH",
+      "内容ID": "UI_RESEARCH",
+      "原编号": [],
+      "资源族": "AF_UI_COMMON",
+      "名称": "研习与精研",
+      "正式文件": [],
+      "正式状态": "待制作/提供",
+      "交付使用": "玩法验证占位",
+      "工程内引用": [
+        "maps/EntryMap/script/mifa_meta_view.lua"
+      ],
+      "播放或图标ID": null,
+      "使用位置": "营地锋研面板"
+    },
+    {
+      "需求ID": "REQ_UI_QUEST",
+      "内容ID": "UI_QUEST",
+      "原编号": [],
+      "资源族": "AF_UI_COMMON",
+      "名称": "巡灯委托",
+      "正式文件": [],
+      "正式状态": "待制作/提供",
+      "交付使用": "玩法验证占位",
+      "工程内引用": [
+        "maps/EntryMap/script/mifa_meta_view.lua"
+      ],
+      "播放或图标ID": null,
+      "使用位置": "封像与珠猎任务进度"
+    },
+    {
+      "需求ID": "REQ_UI_HUD",
+      "内容ID": "UI_HUD",
+      "原编号": [
+        "FX-178",
+        "FX-182",
+        "FX-183"
+      ],
+      "资源族": "AF_UI_COMMON",
+      "名称": "战斗界面",
+      "正式文件": [],
+      "正式状态": "待制作/提供",
+      "交付使用": "玩法验证占位",
+      "工程内引用": [
+        "maps/EntryMap/script/mifa_growth_view.lua",
+        "maps/EntryMap/script/mifa_seal_view.lua",
+        "maps/EntryMap/script/mifa_rescue_view.lua",
+        "maps/EntryMap/script/mifa_feedback.lua"
+      ],
+      "播放或图标ID": null,
+      "使用位置": "战斗属性、目标、救援与多人席位编号"
+    },
+    {
+      "需求ID": "REQ_UI_CHOICE",
+      "内容ID": "UI_CHOICE",
+      "原编号": [
+        "FX-184"
+      ],
+      "资源族": "AF_UI_COMMON",
+      "名称": "构筑选择",
+      "正式文件": [],
+      "正式状态": "待制作/提供",
+      "交付使用": "玩法验证占位",
+      "工程内引用": [
+        "maps/EntryMap/script/mifa_choice_view.lua"
+      ],
+      "播放或图标ID": null,
+      "使用位置": "可点击原生卡片、伤害/范围预览、确认或等待"
+    },
+    {
+      "需求ID": "REQ_UI_RESULT",
+      "内容ID": "UI_RESULT",
+      "原编号": [
+        "FX-179"
+      ],
+      "资源族": "AF_UI_COMMON",
+      "名称": "远征结果",
+      "正式文件": [],
+      "正式状态": "待制作/提供",
+      "交付使用": "玩法验证占位",
+      "工程内引用": [
+        "maps/EntryMap/script/mifa_training_view.lua"
+      ],
+      "播放或图标ID": null,
+      "使用位置": "任务结算、到账回执和重试"
+    },
+    {
+      "需求ID": "REQ_UI_SETTINGS",
+      "内容ID": "UI_SETTINGS",
+      "原编号": [],
+      "资源族": "AF_UI_COMMON",
+      "名称": "设置",
+      "正式文件": [],
+      "正式状态": "待制作/提供",
+      "交付使用": "玩法验证占位",
+      "工程内引用": [
+        "maps/EntryMap/script/mifa_meta_view.lua",
+        "maps/EntryMap/script/mifa_feedback.lua"
+      ],
+      "播放或图标ID": null,
+      "使用位置": "本条仅交付术式完整/精简开关，完整设置页待制作"
+    },
+    {
+      "需求ID": "REQ_D_ART_AUDIO",
+      "内容ID": "D_ART_AUDIO",
+      "原编号": [],
+      "资源族": "AF_AUDIO",
+      "名称": "公共音效组",
+      "正式文件": [],
+      "正式状态": "待制作/提供",
+      "交付使用": "玩法验证占位",
+      "工程内引用": [
+        "maps/EntryMap/script/mifa_feedback.lua",
+        "playtest_assets/boss_attack_audio/manifest.json",
+        "playtest_assets/feedback_audio/manifest.json"
+      ],
+      "播放或图标ID": [
+        134299890,
+        134299891,
+        134299892,
+        134299893,
+        134299894,
+        134299895,
+        134299896,
+        134299897,
+        134299898,
+        134299899,
+        134299900,
+        134299901,
+        134299902
+      ],
+      "使用位置": "原生声音对象，位置衰减与本地分组。四席普通最多2，涡循环最多1，首领与救援优先。"
+    },
+    {
+      "需求ID": "REQ_D_ART_MUSIC",
+      "内容ID": "D_ART_MUSIC",
+      "原编号": [],
+      "资源族": "AF_MUSIC",
+      "名称": "音乐与氛围",
+      "正式文件": [],
+      "正式状态": "待制作/提供",
+      "交付使用": "待提供",
+      "工程内引用": [],
+      "播放或图标ID": null,
+      "使用位置": "无已交付的本项目BGM，当前没有新配乐"
+    }
+  ],
+  "声音源与实际项目播放键": {
+    "orb_cast": {
+      "播放编号": 134299892,
+      "源声音编号": 100037,
+      "已打包文件": "playtest_assets/feedback_audio/Sounds/LooseFiles/Sound_Effect/Magic/Wind/comfx_wind_start.ogg",
+      "编辑器对象": "maps/EntryMap/editor_table/soundall/134299892.json",
+      "秒": 1.392472,
+      "sha256": "4c7f00656e5092bd63b1de052602e59c5db2b2c03892fe78540a93496c09c3c4",
+      "同播组": "ordinary",
+      "音量": 18,
+      "最多保留拍": 12,
+      "同类最短间隔拍": 4,
+      "循环": false
+    },
+    "hit": {
+      "播放编号": 134299893,
+      "源声音编号": 100030,
+      "已打包文件": "playtest_assets/feedback_audio/Sounds/LooseFiles/Sound_Effect/Magic/Water/comfx_water_drop.ogg",
+      "编辑器对象": "maps/EntryMap/editor_table/soundall/134299893.json",
+      "秒": 1.010068,
+      "sha256": "b2d7ef3669e7692161f09cee07933e1d8a6025eb881edddb96d16685969d301a",
+      "同播组": "ordinary",
+      "音量": 24,
+      "最多保留拍": 8,
+      "同类最短间隔拍": 3,
+      "循环": false
+    },
+    "mark_cast": {
+      "播放编号": 134299894,
+      "源声音编号": 100016,
+      "已打包文件": "playtest_assets/feedback_audio/Sounds/LooseFiles/Sound_Effect/Magic/Fire/comfx_lava_small.ogg",
+      "编辑器对象": "maps/EntryMap/editor_table/soundall/134299894.json",
+      "秒": 1.683447,
+      "sha256": "dcae356271e3a3bd7aeaa330c1406209ce68106a7b43d5746aa1b3f893fd89fd",
+      "同播组": "ordinary",
+      "音量": 18,
+      "最多保留拍": 14,
+      "同类最短间隔拍": 5,
+      "循环": false
+    },
+    "mark_fire": {
+      "播放编号": 134299895,
+      "源声音编号": 100014,
+      "已打包文件": "playtest_assets/feedback_audio/Sounds/LooseFiles/Sound_Effect/Magic/Fire/comfx_lava_big.ogg",
+      "编辑器对象": "maps/EntryMap/editor_table/soundall/134299895.json",
+      "秒": 2.043356,
+      "sha256": "ecbb6e2a649cbf0d4ad18c9d1891938dbfc944925da988e03b32dc15608c3429",
+      "同播组": "ordinary",
+      "音量": 28,
+      "最多保留拍": 16,
+      "同类最短间隔拍": 4,
+      "循环": false
+    },
+    "vortex": {
+      "播放编号": 134299896,
+      "源声音编号": 100036,
+      "已打包文件": "playtest_assets/feedback_audio/Sounds/LooseFiles/Sound_Effect/Magic/Wind/comfx_wind_loop.ogg",
+      "编辑器对象": "maps/EntryMap/editor_table/soundall/134299896.json",
+      "秒": 2.937596,
+      "sha256": "8852b4b6fdc06664b5649bb8120af15e7c902753fee03189de1199dad425cf27",
+      "同播组": "loop",
+      "音量": 15,
+      "最多保留拍": 0,
+      "同类最短间隔拍": 0,
+      "循环": true
+    },
+    "rescue_wait": {
+      "播放编号": 134299897,
+      "源声音编号": 100003,
+      "已打包文件": "playtest_assets/feedback_audio/Sounds/LooseFiles/Sound_Effect/UI/Notification/comfx_char_alert.ogg",
+      "编辑器对象": "maps/EntryMap/editor_table/soundall/134299897.json",
+      "秒": 0.766667,
+      "sha256": "d3ce9c72d9410cf9f58750cdf1351be36d9764412f3a9184a21d7cdf4e5e8eda",
+      "同播组": "rescue",
+      "音量": 85,
+      "最多保留拍": 16,
+      "同类最短间隔拍": 0,
+      "循环": false
+    },
+    "rescue_done": {
+      "播放编号": 134299898,
+      "源声音编号": 100002,
+      "已打包文件": "playtest_assets/feedback_audio/Sounds/LooseFiles/Sound_Effect/Magic/Holy/comfx_buff_heal_01.ogg",
+      "编辑器对象": "maps/EntryMap/editor_table/soundall/134299898.json",
+      "秒": 2.577415,
+      "sha256": "edc02f81b85c97e0c2bfa282e10a2181c3da54ae9a9284a906fa10a7480ddc95",
+      "同播组": "rescue",
+      "音量": 88,
+      "最多保留拍": 40,
+      "同类最短间隔拍": 0,
+      "循环": false
+    },
+    "choice_open": {
+      "播放编号": 134299899,
+      "源声音编号": 102986,
+      "已打包文件": "playtest_assets/feedback_audio/Sounds/LooseFiles/Sound_Effect/UI/Achievement/ui_levelup.ogg",
+      "编辑器对象": "maps/EntryMap/editor_table/soundall/134299899.json",
+      "秒": 3.006984,
+      "sha256": "6b36918730701429ad2d97e0a1e88b15dc468685f3e4b640e17c174edbdb07ae",
+      "同播组": "ui",
+      "音量": 48,
+      "最多保留拍": 30,
+      "同类最短间隔拍": 0,
+      "循环": false
+    },
+    "choice_confirm": {
+      "播放编号": 134299900,
+      "源声音编号": 102857,
+      "已打包文件": "playtest_assets/feedback_audio/Sounds/LooseFiles/Sound_Effect/UI/Confirm/ui_common_confirm.ogg",
+      "编辑器对象": "maps/EntryMap/editor_table/soundall/134299900.json",
+      "秒": 0.958186,
+      "sha256": "46e20f03e95c15221712aad7ef7c3b39f0df2f67481219511ae78af46c078eb5",
+      "同播组": "ui",
+      "音量": 54,
+      "最多保留拍": 18,
+      "同类最短间隔拍": 0,
+      "循环": false
+    },
+    "result_win": {
+      "播放编号": 134299901,
+      "源声音编号": 102933,
+      "已打包文件": "playtest_assets/feedback_audio/Sounds/LooseFiles/Sound_Effect/UI/Achievement/ui_huodong_reward.ogg",
+      "编辑器对象": "maps/EntryMap/editor_table/soundall/134299901.json",
+      "秒": 3.360023,
+      "sha256": "1985c8cb94ff6a7abcfffed17f41bb5005367217e96984574d666f22e1ed0c4a",
+      "同播组": "ui",
+      "音量": 68,
+      "最多保留拍": 68,
+      "同类最短间隔拍": 0,
+      "循环": false
+    },
+    "result_loss": {
+      "播放编号": 134299902,
+      "源声音编号": 103157,
+      "已打包文件": "playtest_assets/feedback_audio/Sounds/LooseFiles/Sound_Effect/UI/Fail/ui_account_fail_01.ogg",
+      "编辑器对象": "maps/EntryMap/editor_table/soundall/134299902.json",
+      "秒": 1.980952,
+      "sha256": "474f01211ce3c3cd6608b2975d2ed767140849faf434396ca20f5e19697f7711",
+      "同播组": "ui",
+      "音量": 64,
+      "最多保留拍": 40,
+      "同类最短间隔拍": 0,
+      "循环": false
+    },
+    "barrage": {
+      "播放编号": 134299890,
+      "源声音编号": 100026,
+      "已打包文件": "playtest_assets/boss_attack_audio/Sounds/LooseFiles/Sound_Effect/Magic/Stone/comfx_stone_land.ogg",
+      "编辑器对象": "maps/EntryMap/editor_table/soundall/134299890.json",
+      "秒": 1.16449,
+      "sha256": "e3e898fae7eee89b58a47f9d4f3259e41529b0b86c9bbe28fe5de07cafd22f5b",
+      "同播组": "boss",
+      "音量": 80,
+      "最多保留拍": 24,
+      "同类最短间隔拍": 0,
+      "循环": false
+    },
+    "tracking": {
+      "播放编号": 134299891,
+      "源声音编号": 100007,
+      "已打包文件": "playtest_assets/boss_attack_audio/Sounds/LooseFiles/Sound_Effect/Magic/Dark/comfx_devil_start.ogg",
+      "编辑器对象": "maps/EntryMap/editor_table/soundall/134299891.json",
+      "秒": 1.300317,
+      "sha256": "b6d05c1e2fb881f26b68593bc58ecfff6ca4a930d88ae9152f2df636009d4615",
+      "同播组": "boss",
+      "音量": 82,
+      "最多保留拍": 34,
+      "同类最短间隔拍": 0,
+      "循环": false
+    },
+    "hurt": {
+      "播放编号": 134299895,
+      "源声音编号": 100014,
+      "已打包文件": "playtest_assets/feedback_audio/Sounds/LooseFiles/Sound_Effect/Magic/Fire/comfx_lava_big.ogg",
+      "编辑器对象": "maps/EntryMap/editor_table/soundall/134299895.json",
+      "秒": 2.043356,
+      "sha256": "ecbb6e2a649cbf0d4ad18c9d1891938dbfc944925da988e03b32dc15608c3429",
+      "复用": "mark_fire",
+      "同播组": "ordinary",
+      "音量": 32,
+      "最多保留拍": 10,
+      "同类最短间隔拍": 6,
+      "循环": false
+    },
+    "pickup": {
+      "播放编号": 134299900,
+      "源声音编号": 102857,
+      "已打包文件": "playtest_assets/feedback_audio/Sounds/LooseFiles/Sound_Effect/UI/Confirm/ui_common_confirm.ogg",
+      "编辑器对象": "maps/EntryMap/editor_table/soundall/134299900.json",
+      "秒": 0.958186,
+      "sha256": "46e20f03e95c15221712aad7ef7c3b39f0df2f67481219511ae78af46c078eb5",
+      "复用": "choice_confirm",
+      "同播组": "ordinary",
+      "音量": 17,
+      "最多保留拍": 6,
+      "同类最短间隔拍": 6,
+      "循环": false
+    },
+    "event_success": {
+      "播放编号": 134299901,
+      "源声音编号": 102933,
+      "已打包文件": "playtest_assets/feedback_audio/Sounds/LooseFiles/Sound_Effect/UI/Achievement/ui_huodong_reward.ogg",
+      "编辑器对象": "maps/EntryMap/editor_table/soundall/134299901.json",
+      "秒": 3.360023,
+      "sha256": "1985c8cb94ff6a7abcfffed17f41bb5005367217e96984574d666f22e1ed0c4a",
+      "复用": "result_win",
+      "同播组": "ui",
+      "音量": 59,
+      "最多保留拍": 28,
+      "同类最短间隔拍": 0,
+      "循环": false
+    },
+    "event_failed": {
+      "播放编号": 134299902,
+      "源声音编号": 103157,
+      "已打包文件": "playtest_assets/feedback_audio/Sounds/LooseFiles/Sound_Effect/UI/Fail/ui_account_fail_01.ogg",
+      "编辑器对象": "maps/EntryMap/editor_table/soundall/134299902.json",
+      "秒": 1.980952,
+      "sha256": "474f01211ce3c3cd6608b2975d2ed767140849faf434396ca20f5e19697f7711",
+      "复用": "result_loss",
+      "同播组": "ui",
+      "音量": 54,
+      "最多保留拍": 24,
+      "同类最短间隔拍": 0,
+      "循环": false
+    }
+  },
+  "生命周期": "涡音按实例登记，同一客户端最多一条。施法结束、持有者离席、暂停、预警/救援抢占、场景切换和重开停止。首领和救援使用不同通道。"
+}

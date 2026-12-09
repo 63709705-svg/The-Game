@@ -1,0 +1,87 @@
+{
+  "room": "3b52209b5ba14908a16045a3e3a48679",
+  "matched_start": [
+    {
+      "path": "Playtest.ps1",
+      "sha256": "21ff1e76a000c23783c2756b8d4f5bc81f335b4e9d643702247d3be6f76d8b57",
+      "bytes": 49060,
+      "source": "工作区字节与启动指纹相同"
+    },
+    {
+      "path": "playtest_assets/run_check.py",
+      "sha256": "f37757352b4c690c4a22293e59adccea2562ea7c3d77454d9e85361667c13780",
+      "bytes": 64282,
+      "source": "工作区字节与启动指纹相同"
+    },
+    {
+      "path": "playtest_assets/overlap_performance.py",
+      "sha256": "a3b86b0bd39fca4673e78904e06f73d761e3888638af5edc45e584e842274980",
+      "bytes": 21313,
+      "source": "移除仅在B房启用的区域观察器注册行后，重建字节与A房启动指纹相同"
+    },
+    {
+      "path": "playtest_assets/choice_cpu.py",
+      "sha256": "58ac9b1a73dfc70e816eae0ff4374a6bb3dcc382467f7755ec54ebc4d45d9dd2",
+      "bytes": 6062,
+      "source": "工作区字节与启动指纹相同"
+    },
+    {
+      "path": "playtest_assets/frame_dxgi.py",
+      "sha256": "56e33512dd0bc9f7cf46ec7650e6f9cfaa884f563cf37c0bb362101821081600",
+      "bytes": 6969,
+      "source": "工作区字节与启动指纹相同"
+    },
+    {
+      "path": "playtest_assets/party_soak_stacks.py",
+      "sha256": "4c445e824383c7d0a4b1287db4106327a827472487dbfaf68ad996ababcb688a",
+      "bytes": 10034,
+      "source": "工作区字节与启动指纹相同"
+    },
+    {
+      "path": "playtest_assets/party_soak_vm.py",
+      "sha256": "3fe6d260dbefb50135a5d001a719f222e32aaec87249dfdeee60a8663fccd6fd",
+      "bytes": 10241,
+      "source": "工作区字节与启动指纹相同"
+    },
+    {
+      "path": "maps/EntryMap/script/mifa_natural_party_check.lua",
+      "sha256": "baa9f72d822e630390fe8420742a36e8a11f52c84954b5ee2f8006380dafcbc8",
+      "bytes": 12044,
+      "source": "工作区字节与启动指纹相同"
+    },
+    {
+      "path": "maps/EntryMap/script/mifa_choice_view.lua",
+      "sha256": "b71b3746229531c0ad503a160945ac0874a20f3f74b7fa3f793eda3d4dd90782",
+      "bytes": 30031,
+      "source": "三选一卡面底色/before.lua 与A房启动指纹相同"
+    },
+    {
+      "path": "maps/EntryMap/script/mifa_growth_view.lua",
+      "sha256": "9694105c233f19e670e05ff382000fb84c8d5167212798ce25cdd442800bab72",
+      "bytes": 16656,
+      "source": "工作区字节与启动指纹相同"
+    },
+    {
+      "path": "maps/EntryMap/script/mifa_arena.lua",
+      "sha256": "96912b45d9b66d69145a04beda7b71faebe05696dff094b5160f970abee05f1a",
+      "bytes": 53156,
+      "source": "工作区字节与启动指纹相同"
+    },
+    {
+      "path": "maps/EntryMap/script/mifa_expedition_check.lua",
+      "sha256": "92c1ecce005e240f5c1da68619e795ec13b0950378b2266df5dda0ce1cad7cb6",
+      "bytes": 13053,
+      "source": "工作区字节与启动指纹相同"
+    }
+  ],
+  "additional_at_archive": {
+    "playtest_assets/party_soak_performance.py": "77cbe711d8d921e29f1739399b1fcf4c4c25e03b718066fd4c3492cd8aa2ba85",
+    "playtest_assets/collect_present.py": "0436a529e62b94cffb3ff7e7fc5e77593e6968ab31db84b50a2d6951d9ca4620",
+    "playtest_assets/party_present_source.py": "ef898e5b817282cb883463cc937530e82bfc1d67033fa572ff3b0bc2f241ff24",
+    "playtest_assets/analyze_choice_frames.py": "a8f2d898e6a7adf88658207486b0252cd2210b7091f06d43cf67a1ffe84c08b3",
+    "playtest_assets/dxgi_events.py": "b57cb03f3a52fd1344ffefa916a41d2446e2af13a5c21467bf1decaff104a3a1",
+    "playtest_assets/performance_memory.py": "59acd7ec7acbd305501a8737dccb23e39130cd5277f6076fff8d2392a416f733",
+    "后接观察器/回营虚拟区域.py": "ebf989a2ce7e7adb7d10b1f7fe02b97acbcbb58af6a3e816dca8a02e420be0d1"
+  },
+  "note": "matched_start逐一与运行版本.json核对。additional_at_archive为归档时单独计算的指纹。"
+}

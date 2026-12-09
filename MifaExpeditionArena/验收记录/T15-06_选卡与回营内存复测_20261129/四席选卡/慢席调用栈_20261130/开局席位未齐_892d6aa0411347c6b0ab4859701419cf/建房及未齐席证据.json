@@ -1,0 +1,66 @@
+{
+  "run": "892d6aa0411347c6b0ab4859701419cf",
+  "diagnostic": "no seat mapping or slow-stack arm before abort",
+  "renderers_observed": [
+    120748,
+    120936,
+    123928,
+    124144
+  ],
+  "present_lua_owners": {
+    "lua_player01_test_account1.log": {
+      "sha256": "c672d16bf6cdeee671e6f9d5530da202e5651006678e27b93fa7cb9af4c4ab54",
+      "ticks": [
+        0
+      ],
+      "owner_timeout_prepare": true,
+      "end": [
+        "event=NATURAL_END cases=0 failures=1 owners=4"
+      ]
+    },
+    "lua_player04_test_account4.log": {
+      "sha256": "b592bccd0c2f32928c5bec19e0af1cac97798dda6804eb033cc41cfb590b1ec9",
+      "ticks": [
+        0
+      ],
+      "owner_timeout_prepare": true,
+      "end": [
+        "event=NATURAL_END cases=0 failures=1 owners=4"
+      ]
+    }
+  },
+  "comparison": {
+    "before": {
+      "engine_log_sizes": {
+        "Log_2026_11_30_10_06_17_159575.log": 58,
+        "Log_2026_11_30_10_06_28_094487.log": 58,
+        "Log_2026_11_30_10_06_31_773144.log": 57,
+        "Log_2026_11_30_10_06_34_529773.log": 58,
+        "Log_2026_11_30_10_06_37_672871.log": 57
+      },
+      "registered_owners": [
+        "lua_player01_test_account1.log",
+        "lua_player02_test_account2.log",
+        "lua_player03_test_account3.log",
+        "lua_player04_test_account4.log"
+      ],
+      "seat_processes_found": true,
+      "armed_found": true
+    },
+    "after_attempt3": {
+      "engine_log_sizes": {
+        "Log_2026_11_30_10_40_26_822631.log": 58,
+        "Log_2026_11_30_10_40_38_429885.log": 58,
+        "Log_2026_11_30_10_40_41_907920.log": 58,
+        "Log_2026_11_30_10_40_44_651436.log": 58,
+        "Log_2026_11_30_10_40_48_110641.log": 58
+      },
+      "registered_owners": [
+        "lua_player01_test_account1.log",
+        "lua_player04_test_account4.log"
+      ],
+      "seat_processes_found": false,
+      "armed_found": false
+    }
+  }
+}

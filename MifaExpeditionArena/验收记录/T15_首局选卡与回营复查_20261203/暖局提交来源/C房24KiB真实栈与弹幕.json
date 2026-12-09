@@ -1,0 +1,905 @@
+{
+  "room": "5707854b1277437ea52c8f065cac29ec",
+  "pid": 159560,
+  "engine_sha256": "e0ea7374ebf15da0c45bf7572b66b8b60f9c988035ed1a065a2e22b0f920d6ed",
+  "frequency_hz": 10000000,
+  "groups": [
+    {
+      "group": 1,
+      "tick": 9616,
+      "kind": "barrage",
+      "lanes": 3,
+      "first_ns": 43257678814700,
+      "last_ns": 43257682632700
+    },
+    {
+      "group": 2,
+      "tick": 9690,
+      "kind": "barrage",
+      "lanes": 3,
+      "first_ns": 43261374813500,
+      "last_ns": 43261378625800
+    },
+    {
+      "group": 3,
+      "tick": 9732,
+      "kind": "barrage",
+      "lanes": 5,
+      "first_ns": 43263474308800,
+      "last_ns": 43263481123600
+    },
+    {
+      "group": 4,
+      "tick": 9797,
+      "kind": "tracking",
+      "lanes": 1,
+      "first_ns": 43266708599900,
+      "last_ns": 43266708599900
+    },
+    {
+      "group": 5,
+      "tick": 9862,
+      "kind": "barrage",
+      "lanes": 5,
+      "first_ns": 43269973956400,
+      "last_ns": 43269980392200
+    }
+  ],
+  "matched": 17,
+  "sizes_B": {
+    "24576": 17
+  },
+  "unmatched_native": [],
+  "matches": [
+    {
+      "group": 1,
+      "tick": 9616,
+      "kind": "barrage",
+      "warned_lanes": 3,
+      "vm_qpc": 432576940984,
+      "tid": 159412,
+      "bytes": 24576,
+      "ms_after_last_warning": 11.4657,
+      "expand_qpc": 432576941155,
+      "heap_minus_va_ms": 0.0171,
+      "exact_va_and_heap_overlap_B": 24576,
+      "next_observed_camp_B": 24576,
+      "callsite": "CocosUIHandler render tick",
+      "stack": [
+        "ntdll.dll+0xa48a4",
+        "ntdll.dll+0x1171b5",
+        "ntdll.dll+0xbaae0",
+        "ntdll.dll+0x20893",
+        "ntdll.dll+0x2ba21",
+        "ntdll.dll+0x2929c",
+        "Game_x64h.exe+0xf16b84",
+        "Game_x64h.exe+0xefd779",
+        "Game_x64h.exe+0xa182a4",
+        "Game_x64h.exe+0xa17e85",
+        "Game_x64h.exe+0x6ae7b8",
+        "Game_x64h.exe+0x4b70d8",
+        "Game_x64h.exe+0x4e1ac6",
+        "Game_x64h.exe+0x3966a3",
+        "Game_x64h.exe+0x88a017",
+        "Game_x64h.exe+0x340289",
+        "Game_x64h.exe+0x33b1ce",
+        "Game_x64h.exe+0x20d821",
+        "Game_x64h.exe+0x33b8bd",
+        "Game_x64h.exe+0x20d69c",
+        "Game_x64h.exe+0x20d0cb",
+        "Game_x64h.exe+0x8bc311",
+        "Game_x64h.exe+0x85d10e",
+        "KERNEL32.DLL+0x153e0",
+        "ntdll.dll+0x485b"
+      ],
+      "anonymous_page_offsets_B": {
+        "ef7f3554ea99281954adeb75": [
+          [
+            16551936,
+            24576
+          ]
+        ]
+      }
+    },
+    {
+      "group": 1,
+      "tick": 9616,
+      "kind": "barrage",
+      "warned_lanes": 3,
+      "vm_qpc": 432576945188,
+      "tid": 159412,
+      "bytes": 24576,
+      "ms_after_last_warning": 11.8861,
+      "expand_qpc": 432576945278,
+      "heap_minus_va_ms": 0.009,
+      "exact_va_and_heap_overlap_B": 24576,
+      "next_observed_camp_B": 24576,
+      "callsite": "CocosUIHandler render tick",
+      "stack": [
+        "ntdll.dll+0xa48a4",
+        "ntdll.dll+0x1171b5",
+        "ntdll.dll+0xbaae0",
+        "ntdll.dll+0x20893",
+        "ntdll.dll+0x2ba21",
+        "ntdll.dll+0x2929c",
+        "Game_x64h.exe+0xf16b84",
+        "Game_x64h.exe+0xefd779",
+        "Game_x64h.exe+0xa182a4",
+        "Game_x64h.exe+0xa17e85",
+        "Game_x64h.exe+0x6ae7b8",
+        "Game_x64h.exe+0x4b70d8",
+        "Game_x64h.exe+0x4e1ac6",
+        "Game_x64h.exe+0x3966a3",
+        "Game_x64h.exe+0x88a017",
+        "Game_x64h.exe+0x340289",
+        "Game_x64h.exe+0x33b1ce",
+        "Game_x64h.exe+0x20d821",
+        "Game_x64h.exe+0x33b8bd",
+        "Game_x64h.exe+0x20d69c",
+        "Game_x64h.exe+0x20d0cb",
+        "Game_x64h.exe+0x8bc311",
+        "Game_x64h.exe+0x85d10e",
+        "KERNEL32.DLL+0x153e0",
+        "ntdll.dll+0x485b"
+      ],
+      "anonymous_page_offsets_B": {
+        "3cbb6ce1593057ff52ca9a44": [
+          [
+            1069056,
+            24576
+          ]
+        ]
+      }
+    },
+    {
+      "group": 1,
+      "tick": 9616,
+      "kind": "barrage",
+      "warned_lanes": 3,
+      "vm_qpc": 432576945788,
+      "tid": 159412,
+      "bytes": 24576,
+      "ms_after_last_warning": 11.9461,
+      "expand_qpc": 432576945825,
+      "heap_minus_va_ms": 0.0037,
+      "exact_va_and_heap_overlap_B": 24576,
+      "next_observed_camp_B": 24576,
+      "callsite": "CocosUIHandler render tick",
+      "stack": [
+        "ntdll.dll+0xa48a4",
+        "ntdll.dll+0x1171b5",
+        "ntdll.dll+0xbaae0",
+        "ntdll.dll+0x20893",
+        "ntdll.dll+0x2ba21",
+        "ntdll.dll+0x2929c",
+        "Game_x64h.exe+0xf16b84",
+        "Game_x64h.exe+0xefd779",
+        "Game_x64h.exe+0xa182a4",
+        "Game_x64h.exe+0xa17e85",
+        "Game_x64h.exe+0x6ae7b8",
+        "Game_x64h.exe+0x4b70d8",
+        "Game_x64h.exe+0x4e1ac6",
+        "Game_x64h.exe+0x3966a3",
+        "Game_x64h.exe+0x88a017",
+        "Game_x64h.exe+0x340289",
+        "Game_x64h.exe+0x33b1ce",
+        "Game_x64h.exe+0x20d821",
+        "Game_x64h.exe+0x33b8bd",
+        "Game_x64h.exe+0x20d69c",
+        "Game_x64h.exe+0x20d0cb",
+        "Game_x64h.exe+0x8bc311",
+        "Game_x64h.exe+0x85d10e",
+        "KERNEL32.DLL+0x153e0",
+        "ntdll.dll+0x485b"
+      ],
+      "anonymous_page_offsets_B": {
+        "3cbb6ce1593057ff52ca9a44": [
+          [
+            1093632,
+            24576
+          ]
+        ]
+      }
+    },
+    {
+      "group": 1,
+      "tick": 9616,
+      "kind": "barrage",
+      "warned_lanes": 3,
+      "vm_qpc": 432576946241,
+      "tid": 159412,
+      "bytes": 24576,
+      "ms_after_last_warning": 11.9914,
+      "expand_qpc": 432576946268,
+      "heap_minus_va_ms": 0.0027,
+      "exact_va_and_heap_overlap_B": 24576,
+      "next_observed_camp_B": 24576,
+      "callsite": "CocosUIHandler render tick",
+      "stack": [
+        "ntdll.dll+0xa48a4",
+        "ntdll.dll+0x1171b5",
+        "ntdll.dll+0xbaae0",
+        "ntdll.dll+0x20893",
+        "ntdll.dll+0x2ba21",
+        "ntdll.dll+0x2929c",
+        "Game_x64h.exe+0xf16b84",
+        "Game_x64h.exe+0xefd779",
+        "Game_x64h.exe+0xa182a4",
+        "Game_x64h.exe+0xa17e85",
+        "Game_x64h.exe+0x6ae7b8",
+        "Game_x64h.exe+0x4b70d8",
+        "Game_x64h.exe+0x4e1ac6",
+        "Game_x64h.exe+0x3966a3",
+        "Game_x64h.exe+0x88a017",
+        "Game_x64h.exe+0x340289",
+        "Game_x64h.exe+0x33b1ce",
+        "Game_x64h.exe+0x20d821",
+        "Game_x64h.exe+0x33b8bd",
+        "Game_x64h.exe+0x20d69c",
+        "Game_x64h.exe+0x20d0cb",
+        "Game_x64h.exe+0x8bc311",
+        "Game_x64h.exe+0x85d10e",
+        "KERNEL32.DLL+0x153e0",
+        "ntdll.dll+0x485b"
+      ],
+      "anonymous_page_offsets_B": {
+        "3cbb6ce1593057ff52ca9a44": [
+          [
+            1118208,
+            24576
+          ]
+        ]
+      }
+    },
+    {
+      "group": 1,
+      "tick": 9616,
+      "kind": "barrage",
+      "warned_lanes": 3,
+      "vm_qpc": 432576946870,
+      "tid": 159412,
+      "bytes": 24576,
+      "ms_after_last_warning": 12.0543,
+      "expand_qpc": 432576946914,
+      "heap_minus_va_ms": 0.0044,
+      "exact_va_and_heap_overlap_B": 24576,
+      "next_observed_camp_B": 24576,
+      "callsite": "CocosUIHandler render tick",
+      "stack": [
+        "ntdll.dll+0xa48a4",
+        "ntdll.dll+0x1171b5",
+        "ntdll.dll+0xbaae0",
+        "ntdll.dll+0x20893",
+        "ntdll.dll+0x2ba21",
+        "ntdll.dll+0x2929c",
+        "Game_x64h.exe+0xf16b84",
+        "Game_x64h.exe+0xefd779",
+        "Game_x64h.exe+0xa182a4",
+        "Game_x64h.exe+0xa17e85",
+        "Game_x64h.exe+0x6ae7b8",
+        "Game_x64h.exe+0x4b70d8",
+        "Game_x64h.exe+0x4e1ac6",
+        "Game_x64h.exe+0x3966a3",
+        "Game_x64h.exe+0x88a017",
+        "Game_x64h.exe+0x340289",
+        "Game_x64h.exe+0x33b1ce",
+        "Game_x64h.exe+0x20d821",
+        "Game_x64h.exe+0x33b8bd",
+        "Game_x64h.exe+0x20d69c",
+        "Game_x64h.exe+0x20d0cb",
+        "Game_x64h.exe+0x8bc311",
+        "Game_x64h.exe+0x85d10e",
+        "KERNEL32.DLL+0x153e0",
+        "ntdll.dll+0x485b"
+      ],
+      "anonymous_page_offsets_B": {
+        "3cbb6ce1593057ff52ca9a44": [
+          [
+            1142784,
+            24576
+          ]
+        ]
+      }
+    },
+    {
+      "group": 1,
+      "tick": 9616,
+      "kind": "barrage",
+      "warned_lanes": 3,
+      "vm_qpc": 432576947184,
+      "tid": 159412,
+      "bytes": 24576,
+      "ms_after_last_warning": 12.0857,
+      "expand_qpc": 432576947209,
+      "heap_minus_va_ms": 0.0025,
+      "exact_va_and_heap_overlap_B": 24576,
+      "next_observed_camp_B": 24576,
+      "callsite": "CocosUIHandler render tick",
+      "stack": [
+        "ntdll.dll+0xa48a4",
+        "ntdll.dll+0x1171b5",
+        "ntdll.dll+0xbaae0",
+        "ntdll.dll+0x20893",
+        "ntdll.dll+0x2ba21",
+        "ntdll.dll+0x2929c",
+        "Game_x64h.exe+0xf16b84",
+        "Game_x64h.exe+0xefd779",
+        "Game_x64h.exe+0xa182a4",
+        "Game_x64h.exe+0xa17e85",
+        "Game_x64h.exe+0x6ae7b8",
+        "Game_x64h.exe+0x4b70d8",
+        "Game_x64h.exe+0x4e1ac6",
+        "Game_x64h.exe+0x3966a3",
+        "Game_x64h.exe+0x88a017",
+        "Game_x64h.exe+0x340289",
+        "Game_x64h.exe+0x33b1ce",
+        "Game_x64h.exe+0x20d821",
+        "Game_x64h.exe+0x33b8bd",
+        "Game_x64h.exe+0x20d69c",
+        "Game_x64h.exe+0x20d0cb",
+        "Game_x64h.exe+0x8bc311",
+        "Game_x64h.exe+0x85d10e",
+        "KERNEL32.DLL+0x153e0",
+        "ntdll.dll+0x485b"
+      ],
+      "anonymous_page_offsets_B": {
+        "3cbb6ce1593057ff52ca9a44": [
+          [
+            1167360,
+            24576
+          ]
+        ]
+      }
+    },
+    {
+      "group": 3,
+      "tick": 9732,
+      "kind": "barrage",
+      "warned_lanes": 5,
+      "vm_qpc": 432634977143,
+      "tid": 159412,
+      "bytes": 24576,
+      "ms_after_last_warning": 16.5907,
+      "expand_qpc": 432634977409,
+      "heap_minus_va_ms": 0.0266,
+      "exact_va_and_heap_overlap_B": 24576,
+      "next_observed_camp_B": 24576,
+      "callsite": "CocosUIHandler render tick",
+      "stack": [
+        "ntdll.dll+0xa48a4",
+        "ntdll.dll+0x1171b5",
+        "ntdll.dll+0xbaae0",
+        "ntdll.dll+0x20893",
+        "ntdll.dll+0x2ba21",
+        "ntdll.dll+0x2929c",
+        "Game_x64h.exe+0xf16b84",
+        "Game_x64h.exe+0xefd779",
+        "Game_x64h.exe+0xa182a4",
+        "Game_x64h.exe+0xa17e85",
+        "Game_x64h.exe+0x6ae7b8",
+        "Game_x64h.exe+0x4b70d8",
+        "Game_x64h.exe+0x4e1ac6",
+        "Game_x64h.exe+0x3966a3",
+        "Game_x64h.exe+0x88a017",
+        "Game_x64h.exe+0x340289",
+        "Game_x64h.exe+0x33b1ce",
+        "Game_x64h.exe+0x20d821",
+        "Game_x64h.exe+0x33b8bd",
+        "Game_x64h.exe+0x20d69c",
+        "Game_x64h.exe+0x20d0cb",
+        "Game_x64h.exe+0x8bc311",
+        "Game_x64h.exe+0x85d10e",
+        "KERNEL32.DLL+0x153e0",
+        "ntdll.dll+0x485b"
+      ],
+      "anonymous_page_offsets_B": {
+        "3cbb6ce1593057ff52ca9a44": [
+          [
+            2338816,
+            24576
+          ]
+        ]
+      }
+    },
+    {
+      "group": 3,
+      "tick": 9732,
+      "kind": "barrage",
+      "warned_lanes": 5,
+      "vm_qpc": 432634978114,
+      "tid": 159412,
+      "bytes": 24576,
+      "ms_after_last_warning": 16.6878,
+      "expand_qpc": 432634978153,
+      "heap_minus_va_ms": 0.0039,
+      "exact_va_and_heap_overlap_B": 24576,
+      "next_observed_camp_B": 24576,
+      "callsite": "CocosUIHandler render tick",
+      "stack": [
+        "ntdll.dll+0xa48a4",
+        "ntdll.dll+0x1171b5",
+        "ntdll.dll+0xbaae0",
+        "ntdll.dll+0x20893",
+        "ntdll.dll+0x2ba21",
+        "ntdll.dll+0x2929c",
+        "Game_x64h.exe+0xf16b84",
+        "Game_x64h.exe+0xefd779",
+        "Game_x64h.exe+0xa182a4",
+        "Game_x64h.exe+0xa17e85",
+        "Game_x64h.exe+0x6ae7b8",
+        "Game_x64h.exe+0x4b70d8",
+        "Game_x64h.exe+0x4e1ac6",
+        "Game_x64h.exe+0x3966a3",
+        "Game_x64h.exe+0x88a017",
+        "Game_x64h.exe+0x340289",
+        "Game_x64h.exe+0x33b1ce",
+        "Game_x64h.exe+0x20d821",
+        "Game_x64h.exe+0x33b8bd",
+        "Game_x64h.exe+0x20d69c",
+        "Game_x64h.exe+0x20d0cb",
+        "Game_x64h.exe+0x8bc311",
+        "Game_x64h.exe+0x85d10e",
+        "KERNEL32.DLL+0x153e0",
+        "ntdll.dll+0x485b"
+      ],
+      "anonymous_page_offsets_B": {
+        "3cbb6ce1593057ff52ca9a44": [
+          [
+            2363392,
+            24576
+          ]
+        ]
+      }
+    },
+    {
+      "group": 3,
+      "tick": 9732,
+      "kind": "barrage",
+      "warned_lanes": 5,
+      "vm_qpc": 432634978862,
+      "tid": 159412,
+      "bytes": 24576,
+      "ms_after_last_warning": 16.7626,
+      "expand_qpc": 432634978900,
+      "heap_minus_va_ms": 0.0038,
+      "exact_va_and_heap_overlap_B": 24576,
+      "next_observed_camp_B": 24576,
+      "callsite": "CocosUIHandler render tick",
+      "stack": [
+        "ntdll.dll+0xa48a4",
+        "ntdll.dll+0x1171b5",
+        "ntdll.dll+0xbaae0",
+        "ntdll.dll+0x20893",
+        "ntdll.dll+0x2ba21",
+        "ntdll.dll+0x2929c",
+        "Game_x64h.exe+0xf16b84",
+        "Game_x64h.exe+0xefd779",
+        "Game_x64h.exe+0xa182a4",
+        "Game_x64h.exe+0xa17e85",
+        "Game_x64h.exe+0x6ae7b8",
+        "Game_x64h.exe+0x4b70d8",
+        "Game_x64h.exe+0x4e1ac6",
+        "Game_x64h.exe+0x3966a3",
+        "Game_x64h.exe+0x88a017",
+        "Game_x64h.exe+0x340289",
+        "Game_x64h.exe+0x33b1ce",
+        "Game_x64h.exe+0x20d821",
+        "Game_x64h.exe+0x33b8bd",
+        "Game_x64h.exe+0x20d69c",
+        "Game_x64h.exe+0x20d0cb",
+        "Game_x64h.exe+0x8bc311",
+        "Game_x64h.exe+0x85d10e",
+        "KERNEL32.DLL+0x153e0",
+        "ntdll.dll+0x485b"
+      ],
+      "anonymous_page_offsets_B": {
+        "3cbb6ce1593057ff52ca9a44": [
+          [
+            2387968,
+            24576
+          ]
+        ]
+      }
+    },
+    {
+      "group": 3,
+      "tick": 9732,
+      "kind": "barrage",
+      "warned_lanes": 5,
+      "vm_qpc": 432634979390,
+      "tid": 159412,
+      "bytes": 24576,
+      "ms_after_last_warning": 16.8154,
+      "expand_qpc": 432634979413,
+      "heap_minus_va_ms": 0.0023,
+      "exact_va_and_heap_overlap_B": 24576,
+      "next_observed_camp_B": 24576,
+      "callsite": "CocosUIHandler render tick",
+      "stack": [
+        "ntdll.dll+0xa48a4",
+        "ntdll.dll+0x1171b5",
+        "ntdll.dll+0xbaae0",
+        "ntdll.dll+0x20893",
+        "ntdll.dll+0x2ba21",
+        "ntdll.dll+0x2929c",
+        "Game_x64h.exe+0xf16b84",
+        "Game_x64h.exe+0xefd779",
+        "Game_x64h.exe+0xa182a4",
+        "Game_x64h.exe+0xa17e85",
+        "Game_x64h.exe+0x6ae7b8",
+        "Game_x64h.exe+0x4b70d8",
+        "Game_x64h.exe+0x4e1ac6",
+        "Game_x64h.exe+0x3966a3",
+        "Game_x64h.exe+0x88a017",
+        "Game_x64h.exe+0x340289",
+        "Game_x64h.exe+0x33b1ce",
+        "Game_x64h.exe+0x20d821",
+        "Game_x64h.exe+0x33b8bd",
+        "Game_x64h.exe+0x20d69c",
+        "Game_x64h.exe+0x20d0cb",
+        "Game_x64h.exe+0x8bc311",
+        "Game_x64h.exe+0x85d10e",
+        "KERNEL32.DLL+0x153e0",
+        "ntdll.dll+0x485b"
+      ],
+      "anonymous_page_offsets_B": {
+        "3cbb6ce1593057ff52ca9a44": [
+          [
+            2412544,
+            24576
+          ]
+        ]
+      }
+    },
+    {
+      "group": 3,
+      "tick": 9732,
+      "kind": "barrage",
+      "warned_lanes": 5,
+      "vm_qpc": 432634979790,
+      "tid": 159412,
+      "bytes": 24576,
+      "ms_after_last_warning": 16.8554,
+      "expand_qpc": 432634979823,
+      "heap_minus_va_ms": 0.0033,
+      "exact_va_and_heap_overlap_B": 24576,
+      "next_observed_camp_B": 24576,
+      "callsite": "CocosUIHandler render tick",
+      "stack": [
+        "ntdll.dll+0xa48a4",
+        "ntdll.dll+0x1171b5",
+        "ntdll.dll+0xbaae0",
+        "ntdll.dll+0x20893",
+        "ntdll.dll+0x2ba21",
+        "ntdll.dll+0x2929c",
+        "Game_x64h.exe+0xf16b84",
+        "Game_x64h.exe+0xefd779",
+        "Game_x64h.exe+0xa182a4",
+        "Game_x64h.exe+0xa17e85",
+        "Game_x64h.exe+0x6ae7b8",
+        "Game_x64h.exe+0x4b70d8",
+        "Game_x64h.exe+0x4e1ac6",
+        "Game_x64h.exe+0x3966a3",
+        "Game_x64h.exe+0x88a017",
+        "Game_x64h.exe+0x340289",
+        "Game_x64h.exe+0x33b1ce",
+        "Game_x64h.exe+0x20d821",
+        "Game_x64h.exe+0x33b8bd",
+        "Game_x64h.exe+0x20d69c",
+        "Game_x64h.exe+0x20d0cb",
+        "Game_x64h.exe+0x8bc311",
+        "Game_x64h.exe+0x85d10e",
+        "KERNEL32.DLL+0x153e0",
+        "ntdll.dll+0x485b"
+      ],
+      "anonymous_page_offsets_B": {
+        "3cbb6ce1593057ff52ca9a44": [
+          [
+            2437120,
+            24576
+          ]
+        ]
+      }
+    },
+    {
+      "group": 3,
+      "tick": 9732,
+      "kind": "barrage",
+      "warned_lanes": 5,
+      "vm_qpc": 432634980247,
+      "tid": 159412,
+      "bytes": 24576,
+      "ms_after_last_warning": 16.9011,
+      "expand_qpc": 432634980276,
+      "heap_minus_va_ms": 0.0029,
+      "exact_va_and_heap_overlap_B": 24576,
+      "next_observed_camp_B": 24576,
+      "callsite": "CocosUIHandler render tick",
+      "stack": [
+        "ntdll.dll+0xa48a4",
+        "ntdll.dll+0x1171b5",
+        "ntdll.dll+0xbaae0",
+        "ntdll.dll+0x20893",
+        "ntdll.dll+0x2ba21",
+        "ntdll.dll+0x2929c",
+        "Game_x64h.exe+0xf16b84",
+        "Game_x64h.exe+0xefd779",
+        "Game_x64h.exe+0xa182a4",
+        "Game_x64h.exe+0xa17e85",
+        "Game_x64h.exe+0x6ae7b8",
+        "Game_x64h.exe+0x4b70d8",
+        "Game_x64h.exe+0x4e1ac6",
+        "Game_x64h.exe+0x3966a3",
+        "Game_x64h.exe+0x88a017",
+        "Game_x64h.exe+0x340289",
+        "Game_x64h.exe+0x33b1ce",
+        "Game_x64h.exe+0x20d821",
+        "Game_x64h.exe+0x33b8bd",
+        "Game_x64h.exe+0x20d69c",
+        "Game_x64h.exe+0x20d0cb",
+        "Game_x64h.exe+0x8bc311",
+        "Game_x64h.exe+0x85d10e",
+        "KERNEL32.DLL+0x153e0",
+        "ntdll.dll+0x485b"
+      ],
+      "anonymous_page_offsets_B": {
+        "3cbb6ce1593057ff52ca9a44": [
+          [
+            2461696,
+            24576
+          ]
+        ]
+      }
+    },
+    {
+      "group": 3,
+      "tick": 9732,
+      "kind": "barrage",
+      "warned_lanes": 5,
+      "vm_qpc": 432634980596,
+      "tid": 159412,
+      "bytes": 24576,
+      "ms_after_last_warning": 16.936,
+      "expand_qpc": 432634980635,
+      "heap_minus_va_ms": 0.0039,
+      "exact_va_and_heap_overlap_B": 24576,
+      "next_observed_camp_B": 24576,
+      "callsite": "CocosUIHandler render tick",
+      "stack": [
+        "ntdll.dll+0xa48a4",
+        "ntdll.dll+0x1171b5",
+        "ntdll.dll+0xbaae0",
+        "ntdll.dll+0x20893",
+        "ntdll.dll+0x2ba21",
+        "ntdll.dll+0x2929c",
+        "Game_x64h.exe+0xf16b84",
+        "Game_x64h.exe+0xefd779",
+        "Game_x64h.exe+0xa182a4",
+        "Game_x64h.exe+0xa17e85",
+        "Game_x64h.exe+0x6ae7b8",
+        "Game_x64h.exe+0x4b70d8",
+        "Game_x64h.exe+0x4e1ac6",
+        "Game_x64h.exe+0x3966a3",
+        "Game_x64h.exe+0x88a017",
+        "Game_x64h.exe+0x340289",
+        "Game_x64h.exe+0x33b1ce",
+        "Game_x64h.exe+0x20d821",
+        "Game_x64h.exe+0x33b8bd",
+        "Game_x64h.exe+0x20d69c",
+        "Game_x64h.exe+0x20d0cb",
+        "Game_x64h.exe+0x8bc311",
+        "Game_x64h.exe+0x85d10e",
+        "KERNEL32.DLL+0x153e0",
+        "ntdll.dll+0x485b"
+      ],
+      "anonymous_page_offsets_B": {
+        "3cbb6ce1593057ff52ca9a44": [
+          [
+            2486272,
+            24576
+          ]
+        ]
+      }
+    },
+    {
+      "group": 3,
+      "tick": 9732,
+      "kind": "barrage",
+      "warned_lanes": 5,
+      "vm_qpc": 432634980940,
+      "tid": 159412,
+      "bytes": 24576,
+      "ms_after_last_warning": 16.9704,
+      "expand_qpc": 432634980963,
+      "heap_minus_va_ms": 0.0023,
+      "exact_va_and_heap_overlap_B": 24576,
+      "next_observed_camp_B": 24576,
+      "callsite": "CocosUIHandler render tick",
+      "stack": [
+        "ntdll.dll+0xa48a4",
+        "ntdll.dll+0x1171b5",
+        "ntdll.dll+0xbaae0",
+        "ntdll.dll+0x20893",
+        "ntdll.dll+0x2ba21",
+        "ntdll.dll+0x2929c",
+        "Game_x64h.exe+0xf16b84",
+        "Game_x64h.exe+0xefd779",
+        "Game_x64h.exe+0xa182a4",
+        "Game_x64h.exe+0xa17e85",
+        "Game_x64h.exe+0x6ae7b8",
+        "Game_x64h.exe+0x4b70d8",
+        "Game_x64h.exe+0x4e1ac6",
+        "Game_x64h.exe+0x3966a3",
+        "Game_x64h.exe+0x88a017",
+        "Game_x64h.exe+0x340289",
+        "Game_x64h.exe+0x33b1ce",
+        "Game_x64h.exe+0x20d821",
+        "Game_x64h.exe+0x33b8bd",
+        "Game_x64h.exe+0x20d69c",
+        "Game_x64h.exe+0x20d0cb",
+        "Game_x64h.exe+0x8bc311",
+        "Game_x64h.exe+0x85d10e",
+        "KERNEL32.DLL+0x153e0",
+        "ntdll.dll+0x485b"
+      ],
+      "anonymous_page_offsets_B": {
+        "3cbb6ce1593057ff52ca9a44": [
+          [
+            2510848,
+            24576
+          ]
+        ]
+      }
+    },
+    {
+      "group": 3,
+      "tick": 9732,
+      "kind": "barrage",
+      "warned_lanes": 5,
+      "vm_qpc": 432634981329,
+      "tid": 159412,
+      "bytes": 24576,
+      "ms_after_last_warning": 17.0093,
+      "expand_qpc": 432634981361,
+      "heap_minus_va_ms": 0.0032,
+      "exact_va_and_heap_overlap_B": 24576,
+      "next_observed_camp_B": 24576,
+      "callsite": "CocosUIHandler render tick",
+      "stack": [
+        "ntdll.dll+0xa48a4",
+        "ntdll.dll+0x1171b5",
+        "ntdll.dll+0xbaae0",
+        "ntdll.dll+0x20893",
+        "ntdll.dll+0x2ba21",
+        "ntdll.dll+0x2929c",
+        "Game_x64h.exe+0xf16b84",
+        "Game_x64h.exe+0xefd779",
+        "Game_x64h.exe+0xa182a4",
+        "Game_x64h.exe+0xa17e85",
+        "Game_x64h.exe+0x6ae7b8",
+        "Game_x64h.exe+0x4b70d8",
+        "Game_x64h.exe+0x4e1ac6",
+        "Game_x64h.exe+0x3966a3",
+        "Game_x64h.exe+0x88a017",
+        "Game_x64h.exe+0x340289",
+        "Game_x64h.exe+0x33b1ce",
+        "Game_x64h.exe+0x20d821",
+        "Game_x64h.exe+0x33b8bd",
+        "Game_x64h.exe+0x20d69c",
+        "Game_x64h.exe+0x20d0cb",
+        "Game_x64h.exe+0x8bc311",
+        "Game_x64h.exe+0x85d10e",
+        "KERNEL32.DLL+0x153e0",
+        "ntdll.dll+0x485b"
+      ],
+      "anonymous_page_offsets_B": {
+        "3cbb6ce1593057ff52ca9a44": [
+          [
+            2535424,
+            24576
+          ]
+        ]
+      }
+    },
+    {
+      "group": 3,
+      "tick": 9732,
+      "kind": "barrage",
+      "warned_lanes": 5,
+      "vm_qpc": 432635090436,
+      "tid": 159412,
+      "bytes": 24576,
+      "ms_after_last_warning": 27.92,
+      "expand_qpc": 432635090697,
+      "heap_minus_va_ms": 0.0261,
+      "exact_va_and_heap_overlap_B": 24576,
+      "next_observed_camp_B": 24576,
+      "callsite": "CocosUIHandler render tick",
+      "stack": [
+        "ntdll.dll+0xa48a4",
+        "ntdll.dll+0x1171b5",
+        "ntdll.dll+0xbaae0",
+        "ntdll.dll+0x20893",
+        "ntdll.dll+0x2ba21",
+        "ntdll.dll+0x2929c",
+        "Game_x64h.exe+0xf16b84",
+        "Game_x64h.exe+0xefd779",
+        "Game_x64h.exe+0xa182a4",
+        "Game_x64h.exe+0xa17e85",
+        "Game_x64h.exe+0x6ae7b8",
+        "Game_x64h.exe+0x4b70d8",
+        "Game_x64h.exe+0x4e1ac6",
+        "Game_x64h.exe+0x3966a3",
+        "Game_x64h.exe+0x88a017",
+        "Game_x64h.exe+0x340289",
+        "Game_x64h.exe+0x33b1ce",
+        "Game_x64h.exe+0x20d821",
+        "Game_x64h.exe+0x33b8bd",
+        "Game_x64h.exe+0x20d69c",
+        "Game_x64h.exe+0x20d0cb",
+        "Game_x64h.exe+0x8bc311",
+        "Game_x64h.exe+0x85d10e",
+        "KERNEL32.DLL+0x153e0",
+        "ntdll.dll+0x485b"
+      ],
+      "anonymous_page_offsets_B": {
+        "3cbb6ce1593057ff52ca9a44": [
+          [
+            2560000,
+            24576
+          ]
+        ]
+      }
+    },
+    {
+      "group": 3,
+      "tick": 9732,
+      "kind": "barrage",
+      "warned_lanes": 5,
+      "vm_qpc": 432635091694,
+      "tid": 159412,
+      "bytes": 24576,
+      "ms_after_last_warning": 28.0458,
+      "expand_qpc": 432635091715,
+      "heap_minus_va_ms": 0.0021,
+      "exact_va_and_heap_overlap_B": 24576,
+      "next_observed_camp_B": 24576,
+      "callsite": "CocosUIHandler render tick",
+      "stack": [
+        "ntdll.dll+0xa48a4",
+        "ntdll.dll+0x1171b5",
+        "ntdll.dll+0xbaae0",
+        "ntdll.dll+0x20893",
+        "ntdll.dll+0x2ba21",
+        "ntdll.dll+0x2929c",
+        "Game_x64h.exe+0xf16b84",
+        "Game_x64h.exe+0xefd779",
+        "Game_x64h.exe+0xa182a4",
+        "Game_x64h.exe+0xa17e85",
+        "Game_x64h.exe+0x6ae7b8",
+        "Game_x64h.exe+0x4b70d8",
+        "Game_x64h.exe+0x4e1ac6",
+        "Game_x64h.exe+0x3966a3",
+        "Game_x64h.exe+0x88a017",
+        "Game_x64h.exe+0x340289",
+        "Game_x64h.exe+0x33b1ce",
+        "Game_x64h.exe+0x20d821",
+        "Game_x64h.exe+0x33b8bd",
+        "Game_x64h.exe+0x20d69c",
+        "Game_x64h.exe+0x20d0cb",
+        "Game_x64h.exe+0x8bc311",
+        "Game_x64h.exe+0x85d10e",
+        "KERNEL32.DLL+0x153e0",
+        "ntdll.dll+0x485b"
+      ],
+      "anonymous_page_offsets_B": {
+        "3cbb6ce1593057ff52ca9a44": [
+          [
+            2584576,
+            24576
+          ]
+        ]
+      }
+    }
+  ]
+}

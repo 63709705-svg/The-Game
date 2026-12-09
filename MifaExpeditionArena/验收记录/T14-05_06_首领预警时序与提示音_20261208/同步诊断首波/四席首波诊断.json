@@ -1,0 +1,691 @@
+{
+  "pixels": "Stone pixels like 255,158,44 within 20 per channel. Normal tolerance 3 px. A long line needs at least 80% of tested stone samples. Cap and tail RGB tolerance 24.",
+  "seats": {
+    "1": {
+      "cases": 43,
+      "failures": 1,
+      "log": "lua_player01_test_account1.log",
+      "log_sha256": "1d40fe255ba56b020fea500ef3aef2b563647fdc8be8c91bd42aa34263462311",
+      "frames": {
+        "danger_mix": {
+          "capture_tick": 9616,
+          "warn_tick": 9616,
+          "offset": 0,
+          "density": "low",
+          "file": "art_3bb89197f27041dfbe6b2f200bda2a3a_p1_danger_mix.png",
+          "png": true,
+          "lines": [
+            {
+              "lane": 1,
+              "role": "axis",
+              "orange": 110,
+              "samples": 110,
+              "detected": true
+            },
+            {
+              "lane": 1,
+              "role": "+edge",
+              "orange": 109,
+              "samples": 109,
+              "detected": true
+            },
+            {
+              "lane": 1,
+              "role": "-edge",
+              "orange": 111,
+              "samples": 111,
+              "detected": true
+            },
+            {
+              "lane": 2,
+              "role": "axis",
+              "orange": 101,
+              "samples": 101,
+              "detected": true
+            },
+            {
+              "lane": 2,
+              "role": "+edge",
+              "orange": 101,
+              "samples": 101,
+              "detected": true
+            },
+            {
+              "lane": 2,
+              "role": "-edge",
+              "orange": 101,
+              "samples": 101,
+              "detected": true
+            },
+            {
+              "lane": 3,
+              "role": "axis",
+              "orange": 125,
+              "samples": 125,
+              "detected": true
+            },
+            {
+              "lane": 3,
+              "role": "+edge",
+              "orange": 125,
+              "samples": 125,
+              "detected": true
+            },
+            {
+              "lane": 3,
+              "role": "-edge",
+              "orange": 124,
+              "samples": 124,
+              "detected": true
+            }
+          ],
+          "axes": 3,
+          "edges": 6,
+          "sha256": "f34aac721845f652e7a81a23c232834fc7a30dbcf7abd53d44a9466b25bd6ae1",
+          "reference": {
+            "center": [
+              1229,
+              533
+            ],
+            "samples": 49,
+            "blue": 0,
+            "green": 49,
+            "median_rgb": [
+              22,
+              245,
+              160
+            ],
+            "nearby": {
+              "blue": {
+                "pixels": 0,
+                "bbox": null
+              },
+              "green": {
+                "pixels": 432,
+                "bbox": [
+                  1220,
+                  521,
+                  1237,
+                  544
+                ]
+              }
+            },
+            "color": "green"
+          }
+        },
+        "fan1_t2": {
+          "capture_tick": 9618,
+          "warn_tick": 9616,
+          "offset": 2,
+          "density": "low",
+          "file": "art_3bb89197f27041dfbe6b2f200bda2a3a_p1_fan1_t2.png",
+          "png": false
+        },
+        "fan1_t5": {
+          "capture_tick": 9621,
+          "warn_tick": 9616,
+          "offset": 5,
+          "density": "low",
+          "file": "art_3bb89197f27041dfbe6b2f200bda2a3a_p1_fan1_t5.png",
+          "png": false
+        },
+        "fan1_t12": {
+          "capture_tick": 9628,
+          "warn_tick": 9616,
+          "offset": 12,
+          "density": "low",
+          "file": "art_3bb89197f27041dfbe6b2f200bda2a3a_p1_fan1_t12.png",
+          "png": false
+        }
+      }
+    },
+    "2": {
+      "cases": 43,
+      "failures": 1,
+      "log": "lua_player02_test_account2.log",
+      "log_sha256": "be5c0cf33ed3e36c39def4f385697c18ae64f71b0e9c74688392216e457860d4",
+      "frames": {
+        "danger_mix": {
+          "capture_tick": 9616,
+          "warn_tick": 9616,
+          "offset": 0,
+          "density": "low",
+          "file": "art_3bb89197f27041dfbe6b2f200bda2a3a_p2_danger_mix.png",
+          "png": true,
+          "lines": [
+            {
+              "lane": 1,
+              "role": "axis",
+              "orange": 109,
+              "samples": 109,
+              "detected": true
+            },
+            {
+              "lane": 1,
+              "role": "+edge",
+              "orange": 109,
+              "samples": 109,
+              "detected": true
+            },
+            {
+              "lane": 1,
+              "role": "-edge",
+              "orange": 109,
+              "samples": 109,
+              "detected": true
+            },
+            {
+              "lane": 2,
+              "role": "axis",
+              "orange": 101,
+              "samples": 101,
+              "detected": true
+            },
+            {
+              "lane": 2,
+              "role": "+edge",
+              "orange": 101,
+              "samples": 101,
+              "detected": true
+            },
+            {
+              "lane": 2,
+              "role": "-edge",
+              "orange": 101,
+              "samples": 101,
+              "detected": true
+            },
+            {
+              "lane": 3,
+              "role": "axis",
+              "orange": 126,
+              "samples": 126,
+              "detected": true
+            },
+            {
+              "lane": 3,
+              "role": "+edge",
+              "orange": 127,
+              "samples": 127,
+              "detected": true
+            },
+            {
+              "lane": 3,
+              "role": "-edge",
+              "orange": 125,
+              "samples": 125,
+              "detected": true
+            }
+          ],
+          "axes": 3,
+          "edges": 6,
+          "sha256": "b09531f61601c832a6f12d3cf87289f99fd781ddc52737ab6974de985fd2c776",
+          "reference": {
+            "center": [
+              1229,
+              533
+            ],
+            "samples": 49,
+            "blue": 0,
+            "green": 49,
+            "median_rgb": [
+              22,
+              245,
+              160
+            ],
+            "nearby": {
+              "blue": {
+                "pixels": 0,
+                "bbox": null
+              },
+              "green": {
+                "pixels": 432,
+                "bbox": [
+                  1220,
+                  521,
+                  1237,
+                  544
+                ]
+              }
+            },
+            "color": "green"
+          }
+        },
+        "fan1_t2": {
+          "capture_tick": 9618,
+          "warn_tick": 9616,
+          "offset": 2,
+          "density": "low",
+          "file": "art_3bb89197f27041dfbe6b2f200bda2a3a_p2_fan1_t2.png",
+          "png": false
+        },
+        "fan1_t5": {
+          "capture_tick": 9621,
+          "warn_tick": 9616,
+          "offset": 5,
+          "density": "low",
+          "file": "art_3bb89197f27041dfbe6b2f200bda2a3a_p2_fan1_t5.png",
+          "png": false
+        },
+        "fan1_t12": {
+          "capture_tick": 9628,
+          "warn_tick": 9616,
+          "offset": 12,
+          "density": "low",
+          "file": "art_3bb89197f27041dfbe6b2f200bda2a3a_p2_fan1_t12.png",
+          "png": false
+        }
+      }
+    },
+    "3": {
+      "cases": 43,
+      "failures": 1,
+      "log": "lua_player03_test_account3.log",
+      "log_sha256": "8da0b54f3ab06bad97c93e6c1dd026492d432180a36c2741f616918644a681b1",
+      "frames": {
+        "danger_mix": {
+          "capture_tick": 9616,
+          "warn_tick": 9616,
+          "offset": 0,
+          "density": "low",
+          "file": "art_3bb89197f27041dfbe6b2f200bda2a3a_p3_danger_mix.png",
+          "png": true,
+          "lines": [
+            {
+              "lane": 1,
+              "role": "axis",
+              "orange": 108,
+              "samples": 108,
+              "detected": true
+            },
+            {
+              "lane": 1,
+              "role": "+edge",
+              "orange": 108,
+              "samples": 108,
+              "detected": true
+            },
+            {
+              "lane": 1,
+              "role": "-edge",
+              "orange": 109,
+              "samples": 109,
+              "detected": true
+            },
+            {
+              "lane": 2,
+              "role": "axis",
+              "orange": 102,
+              "samples": 102,
+              "detected": true
+            },
+            {
+              "lane": 2,
+              "role": "+edge",
+              "orange": 102,
+              "samples": 102,
+              "detected": true
+            },
+            {
+              "lane": 2,
+              "role": "-edge",
+              "orange": 102,
+              "samples": 102,
+              "detected": true
+            },
+            {
+              "lane": 3,
+              "role": "axis",
+              "orange": 127,
+              "samples": 127,
+              "detected": true
+            },
+            {
+              "lane": 3,
+              "role": "+edge",
+              "orange": 128,
+              "samples": 128,
+              "detected": true
+            },
+            {
+              "lane": 3,
+              "role": "-edge",
+              "orange": 127,
+              "samples": 127,
+              "detected": true
+            }
+          ],
+          "axes": 3,
+          "edges": 6,
+          "sha256": "be2f0327d8072f783a1c9e19160b06cfeeb53e35b3da3621fa6f84b6d79e8a0e",
+          "reference": {
+            "center": [
+              1229,
+              533
+            ],
+            "samples": 49,
+            "blue": 0,
+            "green": 49,
+            "median_rgb": [
+              22,
+              245,
+              160
+            ],
+            "nearby": {
+              "blue": {
+                "pixels": 0,
+                "bbox": null
+              },
+              "green": {
+                "pixels": 432,
+                "bbox": [
+                  1220,
+                  521,
+                  1237,
+                  544
+                ]
+              }
+            },
+            "color": "green"
+          }
+        },
+        "fan1_t2": {
+          "capture_tick": 9618,
+          "warn_tick": 9616,
+          "offset": 2,
+          "density": "low",
+          "file": "art_3bb89197f27041dfbe6b2f200bda2a3a_p3_fan1_t2.png",
+          "png": false
+        },
+        "fan1_t5": {
+          "capture_tick": 9621,
+          "warn_tick": 9616,
+          "offset": 5,
+          "density": "low",
+          "file": "art_3bb89197f27041dfbe6b2f200bda2a3a_p3_fan1_t5.png",
+          "png": false
+        },
+        "fan1_t12": {
+          "capture_tick": 9628,
+          "warn_tick": 9616,
+          "offset": 12,
+          "density": "low",
+          "file": "art_3bb89197f27041dfbe6b2f200bda2a3a_p3_fan1_t12.png",
+          "png": false
+        }
+      }
+    },
+    "4": {
+      "cases": 43,
+      "failures": 1,
+      "log": "lua_player04_test_account4.log",
+      "log_sha256": "b664ad7628a25381bd2291b3a75b5f20508533ecb26c3c5e9bdb3cb115d77159",
+      "frames": {
+        "danger_mix": {
+          "capture_tick": 9616,
+          "warn_tick": 9616,
+          "offset": 0,
+          "density": "low",
+          "file": "art_3bb89197f27041dfbe6b2f200bda2a3a_p4_danger_mix.png",
+          "png": true,
+          "lines": [
+            {
+              "lane": 1,
+              "role": "axis",
+              "orange": 107,
+              "samples": 107,
+              "detected": true
+            },
+            {
+              "lane": 1,
+              "role": "+edge",
+              "orange": 107,
+              "samples": 107,
+              "detected": true
+            },
+            {
+              "lane": 1,
+              "role": "-edge",
+              "orange": 108,
+              "samples": 108,
+              "detected": true
+            },
+            {
+              "lane": 2,
+              "role": "axis",
+              "orange": 102,
+              "samples": 102,
+              "detected": true
+            },
+            {
+              "lane": 2,
+              "role": "+edge",
+              "orange": 103,
+              "samples": 103,
+              "detected": true
+            },
+            {
+              "lane": 2,
+              "role": "-edge",
+              "orange": 102,
+              "samples": 102,
+              "detected": true
+            },
+            {
+              "lane": 3,
+              "role": "axis",
+              "orange": 129,
+              "samples": 129,
+              "detected": true
+            },
+            {
+              "lane": 3,
+              "role": "+edge",
+              "orange": 129,
+              "samples": 129,
+              "detected": true
+            },
+            {
+              "lane": 3,
+              "role": "-edge",
+              "orange": 128,
+              "samples": 128,
+              "detected": true
+            }
+          ],
+          "axes": 3,
+          "edges": 6,
+          "sha256": "0231f50f52319d9139d8ca23258d75eb127f48fb37a5eb4ab8920211a5f6d4a9",
+          "reference": {
+            "center": [
+              1229,
+              533
+            ],
+            "samples": 49,
+            "blue": 0,
+            "green": 49,
+            "median_rgb": [
+              22,
+              245,
+              160
+            ],
+            "nearby": {
+              "blue": {
+                "pixels": 0,
+                "bbox": null
+              },
+              "green": {
+                "pixels": 432,
+                "bbox": [
+                  1220,
+                  521,
+                  1237,
+                  544
+                ]
+              }
+            },
+            "color": "green"
+          }
+        },
+        "fan1_t2": {
+          "capture_tick": 9618,
+          "warn_tick": 9616,
+          "offset": 2,
+          "density": "low",
+          "file": "art_3bb89197f27041dfbe6b2f200bda2a3a_p4_fan1_t2.png",
+          "png": false
+        },
+        "fan1_t5": {
+          "capture_tick": 9621,
+          "warn_tick": 9616,
+          "offset": 5,
+          "density": "low",
+          "file": "art_3bb89197f27041dfbe6b2f200bda2a3a_p4_fan1_t5.png",
+          "png": false
+        },
+        "fan1_t12": {
+          "capture_tick": 9628,
+          "warn_tick": 9616,
+          "offset": 12,
+          "density": "low",
+          "file": "art_3bb89197f27041dfbe6b2f200bda2a3a_p4_fan1_t12.png",
+          "png": true,
+          "lines": [
+            {
+              "lane": 1,
+              "role": "axis",
+              "orange": 107,
+              "samples": 107,
+              "detected": true
+            },
+            {
+              "lane": 1,
+              "role": "+edge",
+              "orange": 107,
+              "samples": 107,
+              "detected": true
+            },
+            {
+              "lane": 1,
+              "role": "-edge",
+              "orange": 108,
+              "samples": 108,
+              "detected": true
+            },
+            {
+              "lane": 2,
+              "role": "axis",
+              "orange": 102,
+              "samples": 102,
+              "detected": true
+            },
+            {
+              "lane": 2,
+              "role": "+edge",
+              "orange": 103,
+              "samples": 103,
+              "detected": true
+            },
+            {
+              "lane": 2,
+              "role": "-edge",
+              "orange": 102,
+              "samples": 102,
+              "detected": true
+            },
+            {
+              "lane": 3,
+              "role": "axis",
+              "orange": 129,
+              "samples": 129,
+              "detected": true
+            },
+            {
+              "lane": 3,
+              "role": "+edge",
+              "orange": 129,
+              "samples": 129,
+              "detected": true
+            },
+            {
+              "lane": 3,
+              "role": "-edge",
+              "orange": 128,
+              "samples": 128,
+              "detected": true
+            }
+          ],
+          "axes": 3,
+          "edges": 6,
+          "sha256": "2ca858150b811ac24773721eea49685a038f47dfe604491ad23f969aecfd7d38",
+          "reference": {
+            "center": [
+              1229,
+              533
+            ],
+            "samples": 49,
+            "blue": 0,
+            "green": 49,
+            "median_rgb": [
+              22,
+              245,
+              160
+            ],
+            "nearby": {
+              "blue": {
+                "pixels": 0,
+                "bbox": null
+              },
+              "green": {
+                "pixels": 432,
+                "bbox": [
+                  1220,
+                  521,
+                  1237,
+                  544
+                ]
+              }
+            },
+            "color": "green"
+          }
+        }
+      }
+    }
+  },
+  "missing": [
+    "art_3bb89197f27041dfbe6b2f200bda2a3a_p1_fan1_t2.png",
+    "art_3bb89197f27041dfbe6b2f200bda2a3a_p1_fan1_t5.png",
+    "art_3bb89197f27041dfbe6b2f200bda2a3a_p1_fan1_t12.png",
+    "art_3bb89197f27041dfbe6b2f200bda2a3a_p2_fan1_t2.png",
+    "art_3bb89197f27041dfbe6b2f200bda2a3a_p2_fan1_t5.png",
+    "art_3bb89197f27041dfbe6b2f200bda2a3a_p2_fan1_t12.png",
+    "art_3bb89197f27041dfbe6b2f200bda2a3a_p3_fan1_t2.png",
+    "art_3bb89197f27041dfbe6b2f200bda2a3a_p3_fan1_t5.png",
+    "art_3bb89197f27041dfbe6b2f200bda2a3a_p3_fan1_t12.png",
+    "art_3bb89197f27041dfbe6b2f200bda2a3a_p4_fan1_t2.png",
+    "art_3bb89197f27041dfbe6b2f200bda2a3a_p4_fan1_t5.png"
+  ],
+  "contacts": null,
+  "scope": "first-wave diagnostic",
+  "run": "3bb89197f27041dfbe6b2f200bda2a3a",
+  "fire": [
+    {
+      "group": 1,
+      "key": "r1.v18.1",
+      "warn": 9616,
+      "fired": 9644
+    },
+    {
+      "group": 1,
+      "key": "r1.v18.2",
+      "warn": 9616,
+      "fired": 9644
+    },
+    {
+      "group": 1,
+      "key": "r1.v18.3",
+      "warn": 9616,
+      "fired": 9644
+    }
+  ]
+}

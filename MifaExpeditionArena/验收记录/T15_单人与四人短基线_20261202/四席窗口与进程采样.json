@@ -1,0 +1,457 @@
+{
+  "说明": "四个 Y3 渲染客户端进程，单位 MiB（1 MiB=1048576字节），时钟为同机 Windows QPC 秒。",
+  "方法": {
+    "source": "原生 NATURAL_MARK 及四席 Windows process.csv。工作集含各进程中的共享页视图，合计可重复计入共享页。专用提交同样属于 Y3 整进程。",
+    "binding": "PartyTrace.sample 按 P1→P4 顺序采四个进程。50 毫秒内成组，要求 QPC 顺序一致、每席行唯一且不复用。单席最短采样间隔见下；缺少任一席即丢弃整组，不插值。",
+    "boundary": "起点取四席 TRAINING_PHASE battle 中最晚 QPC；结束取最早 BOSS_DEATH（无首领死亡则取 TRAINING_PHASE result；发生客户端中断并缺少结算时，取该席最后仍处战斗的 PERF_OBJECTS 原生 QPC）。所有四行都在交集内。active 同时排除任意一席 CHOICE_WORLD 暂停的时间并集。",
+    "scope_note": "各席自身峰值只作单列；聚合峰值为同一批次四行之和的最大值，两个资源指标分别取峰。所有窗口计数按 matched_batches 的同批样本统计。",
+    "sample_tolerance_ms": 50
+  },
+  "正式补房": {
+    "room": "70ee6c7740a6492b9aaedf6b1500a98a",
+    "pid_by_seat": [
+      78216,
+      70908,
+      81264,
+      81132
+    ],
+    "minimum_within_seat_interval_ms": 900.012,
+    "native_start_by_seat_qpc_s": [
+      22160.8639399,
+      22160.8567888,
+      22160.8596631,
+      22160.8532933
+    ],
+    "native_end_by_seat_qpc_s": [
+      22689.5755203,
+      22689.5694519,
+      22689.5720285,
+      22689.5820432
+    ],
+    "native_end_event_by_seat": [
+      "TRAINING_PHASE result",
+      "TRAINING_PHASE result",
+      "TRAINING_PHASE result",
+      "TRAINING_PHASE result"
+    ],
+    "native_end_ticks_by_seat": [
+      10112,
+      10112,
+      10112,
+      10112
+    ],
+    "common_duration_seconds_including_choices": 528.706,
+    "common_active_battle_seconds": 505.68,
+    "choice_overlay_cycles_by_seat": [
+      27,
+      27,
+      27,
+      27
+    ],
+    "process_csv_sha256": {
+      "P1": "70ca9fe934301250d1a7da41f92ec73a347dd6858ce5492adf04dea59a1a7ad3",
+      "P2": "f59f4216fdb5285acbd27f3e1c99a6ab71ab3d464b289757d7327328b6ca7f31",
+      "P3": "23ec3b5fe1243034684854037e18b897457ace595107ee96c96c4d88567a4331",
+      "P4": "9387fafca8e37801e2aa38e5e782aa76204eba3be7ec7e29362925f72bda750f"
+    },
+    "active_battle": {
+      "from_qpc_s": 22160.8639399,
+      "to_qpc_s": 22689.5694519,
+      "matched_batches": 353,
+      "batch_span_median_ms": 1.926,
+      "batch_span_max_ms": 6.571,
+      "peak_sum_working_set": {
+        "sum_MiB": 4833.945,
+        "seat_MiB": [
+          1212.621,
+          1219.094,
+          1200.867,
+          1201.363
+        ],
+        "seat_qpc_s": [
+          22689.4953568,
+          22689.4959357,
+          22689.4964795,
+          22689.4970692
+        ],
+        "batch_span_ms": 1.712
+      },
+      "peak_sum_private_commit": {
+        "sum_MiB": 5798.898,
+        "seat_MiB": [
+          1456.141,
+          1461.703,
+          1445.387,
+          1435.668
+        ],
+        "seat_qpc_s": [
+          22689.4953568,
+          22689.4959357,
+          22689.4964795,
+          22689.4970692
+        ],
+        "batch_span_ms": 1.712
+      },
+      "P1": {
+        "samples": 353,
+        "windows_px": {
+          "1920x1080": 353
+        },
+        "foreground": 0,
+        "minimized": 0,
+        "unobserved_window": 0,
+        "working_set_peak_MiB": 1212.754,
+        "private_commit_peak_MiB": 1456.277,
+        "eligible_rows_before_match": 406,
+        "all_eligible_working_set_peak_MiB": 1213.145,
+        "all_eligible_private_commit_peak_MiB": 1456.527,
+        "unmatched_eligible_rows": 53
+      },
+      "P2": {
+        "samples": 353,
+        "windows_px": {
+          "1920x1080": 353
+        },
+        "foreground": 0,
+        "minimized": 0,
+        "unobserved_window": 0,
+        "working_set_peak_MiB": 1219.094,
+        "private_commit_peak_MiB": 1461.703,
+        "eligible_rows_before_match": 406,
+        "all_eligible_working_set_peak_MiB": 1221.219,
+        "all_eligible_private_commit_peak_MiB": 1463.977,
+        "unmatched_eligible_rows": 53
+      },
+      "P3": {
+        "samples": 353,
+        "windows_px": {
+          "1920x1080": 353
+        },
+        "foreground": 0,
+        "minimized": 0,
+        "unobserved_window": 0,
+        "working_set_peak_MiB": 1200.867,
+        "private_commit_peak_MiB": 1445.387,
+        "eligible_rows_before_match": 406,
+        "all_eligible_working_set_peak_MiB": 1201.707,
+        "all_eligible_private_commit_peak_MiB": 1446.18,
+        "unmatched_eligible_rows": 53
+      },
+      "P4": {
+        "samples": 353,
+        "windows_px": {
+          "1920x1080": 353
+        },
+        "foreground": 353,
+        "minimized": 0,
+        "unobserved_window": 0,
+        "working_set_peak_MiB": 1201.453,
+        "private_commit_peak_MiB": 1435.762,
+        "eligible_rows_before_match": 406,
+        "all_eligible_working_set_peak_MiB": 1201.453,
+        "all_eligible_private_commit_peak_MiB": 1435.762,
+        "unmatched_eligible_rows": 53
+      }
+    },
+    "battle_including_choice": {
+      "from_qpc_s": 22160.8639399,
+      "to_qpc_s": 22689.5694519,
+      "matched_batches": 370,
+      "batch_span_max_ms": 6.571,
+      "peak_sum_working_set": {
+        "sum_MiB": 4833.945,
+        "seat_MiB": [
+          1212.621,
+          1219.094,
+          1200.867,
+          1201.363
+        ],
+        "seat_qpc_s": [
+          22689.4953568,
+          22689.4959357,
+          22689.4964795,
+          22689.4970692
+        ],
+        "batch_span_ms": 1.712
+      },
+      "peak_sum_private_commit": {
+        "sum_MiB": 5798.898,
+        "seat_MiB": [
+          1456.141,
+          1461.703,
+          1445.387,
+          1435.668
+        ],
+        "seat_qpc_s": [
+          22689.4953568,
+          22689.4959357,
+          22689.4964795,
+          22689.4970692
+        ],
+        "batch_span_ms": 1.712
+      }
+    },
+    "late_field_active": {
+      "from_qpc_s": 22538.1893608,
+      "to_qpc_s": 22663.8112263,
+      "matched_batches": 98,
+      "batch_span_max_ms": 5.608,
+      "peak_sum_working_set": {
+        "sum_MiB": 4799.133,
+        "seat_MiB": [
+          1202.113,
+          1214.547,
+          1190.445,
+          1192.027
+        ],
+        "seat_qpc_s": [
+          22663.1997031,
+          22663.2005987,
+          22663.2013798,
+          22663.2022788
+        ],
+        "batch_span_ms": 2.576
+      },
+      "peak_sum_private_commit": {
+        "sum_MiB": 5737.551,
+        "seat_MiB": [
+          1443.785,
+          1449.5,
+          1426.891,
+          1417.375
+        ],
+        "seat_qpc_s": [
+          22638.0649678,
+          22638.0656021,
+          22638.0660194,
+          22638.0664205
+        ],
+        "batch_span_ms": 1.453
+      }
+    },
+    "boss_active": {
+      "from_qpc_s": 22663.8297807,
+      "to_qpc_s": 22689.5694519,
+      "matched_batches": 6,
+      "batch_span_max_ms": 3.053,
+      "peak_sum_working_set": {
+        "sum_MiB": 4833.945,
+        "seat_MiB": [
+          1212.621,
+          1219.094,
+          1200.867,
+          1201.363
+        ],
+        "seat_qpc_s": [
+          22689.4953568,
+          22689.4959357,
+          22689.4964795,
+          22689.4970692
+        ],
+        "batch_span_ms": 1.712
+      },
+      "peak_sum_private_commit": {
+        "sum_MiB": 5798.898,
+        "seat_MiB": [
+          1456.141,
+          1461.703,
+          1445.387,
+          1435.668
+        ],
+        "seat_qpc_s": [
+          22689.4953568,
+          22689.4959357,
+          22689.4964795,
+          22689.4970692
+        ],
+        "batch_span_ms": 1.712
+      }
+    }
+  },
+  "首房前段": {
+    "room": "4e29acd327c24612a6e47ca0048cb678",
+    "pid_by_seat": [
+      77584,
+      77100,
+      78188,
+      77896
+    ],
+    "minimum_within_seat_interval_ms": 900.124,
+    "native_start_by_seat_qpc_s": [
+      21696.9764372,
+      21696.9782592,
+      21696.9834119,
+      21696.9783456
+    ],
+    "native_end_by_seat_qpc_s": [
+      21797.7152548,
+      21989.7056713,
+      21989.7111647,
+      21988.7043342
+    ],
+    "native_end_event_by_seat": [
+      "last native sample in active campaign (phase/result absent)",
+      "last native sample in active campaign (phase/result absent)",
+      "last native sample in active campaign (phase/result absent)",
+      "last native sample in active campaign (phase/result absent)"
+    ],
+    "native_end_ticks_by_seat": [
+      1960,
+      4158,
+      4158,
+      4138
+    ],
+    "common_duration_seconds_including_choices": 100.732,
+    "common_active_battle_seconds": 97.91,
+    "choice_overlay_cycles_by_seat": [
+      4,
+      11,
+      11,
+      11
+    ],
+    "process_csv_sha256": {
+      "P1": "b2948dfbeb173a7ac9acb037e01fcb3a7896edb842b23c5b141c7b33840ebd15",
+      "P2": "eb016e49340830b54ff4080f1bf57cf7b8dc351e3fc5202caa186cdb1ee25ade",
+      "P3": "87d8b0433ebe1a199f44cc64b7ab692075e14ea55429e859f1fb9315a9d69f79",
+      "P4": "b12ec1262beb1ff47a25b1fe919403003b9ba6e80e404bc40d6d0ebbda1d6884"
+    },
+    "active_battle": {
+      "from_qpc_s": 21696.9834119,
+      "to_qpc_s": 21797.7152548,
+      "matched_batches": 60,
+      "batch_span_median_ms": 2.032,
+      "batch_span_max_ms": 7.505,
+      "peak_sum_working_set": {
+        "sum_MiB": 4575.68,
+        "seat_MiB": [
+          1144.73,
+          1147.402,
+          1144.258,
+          1139.289
+        ],
+        "seat_qpc_s": [
+          21796.4729279,
+          21796.475521,
+          21796.4766385,
+          21796.477567
+        ],
+        "batch_span_ms": 4.639
+      },
+      "peak_sum_private_commit": {
+        "sum_MiB": 5483.32,
+        "seat_MiB": [
+          1371.207,
+          1373.43,
+          1368.906,
+          1369.777
+        ],
+        "seat_qpc_s": [
+          21796.4729279,
+          21796.475521,
+          21796.4766385,
+          21796.477567
+        ],
+        "batch_span_ms": 4.639
+      },
+      "P1": {
+        "samples": 60,
+        "windows_px": {
+          "1920x1080": 60
+        },
+        "foreground": 0,
+        "minimized": 0,
+        "unobserved_window": 0,
+        "working_set_peak_MiB": 1145.309,
+        "private_commit_peak_MiB": 1371.207,
+        "eligible_rows_before_match": 79,
+        "all_eligible_working_set_peak_MiB": 1145.309,
+        "all_eligible_private_commit_peak_MiB": 1371.207,
+        "unmatched_eligible_rows": 19
+      },
+      "P2": {
+        "samples": 60,
+        "windows_px": {
+          "1920x1080": 60
+        },
+        "foreground": 0,
+        "minimized": 0,
+        "unobserved_window": 0,
+        "working_set_peak_MiB": 1147.457,
+        "private_commit_peak_MiB": 1373.484,
+        "eligible_rows_before_match": 78,
+        "all_eligible_working_set_peak_MiB": 1147.457,
+        "all_eligible_private_commit_peak_MiB": 1373.484,
+        "unmatched_eligible_rows": 18
+      },
+      "P3": {
+        "samples": 60,
+        "windows_px": {
+          "1920x1080": 60
+        },
+        "foreground": 0,
+        "minimized": 0,
+        "unobserved_window": 0,
+        "working_set_peak_MiB": 1144.258,
+        "private_commit_peak_MiB": 1368.906,
+        "eligible_rows_before_match": 78,
+        "all_eligible_working_set_peak_MiB": 1144.258,
+        "all_eligible_private_commit_peak_MiB": 1368.906,
+        "unmatched_eligible_rows": 18
+      },
+      "P4": {
+        "samples": 60,
+        "windows_px": {
+          "1920x1080": 60
+        },
+        "foreground": 60,
+        "minimized": 0,
+        "unobserved_window": 0,
+        "working_set_peak_MiB": 1139.289,
+        "private_commit_peak_MiB": 1369.777,
+        "eligible_rows_before_match": 78,
+        "all_eligible_working_set_peak_MiB": 1139.289,
+        "all_eligible_private_commit_peak_MiB": 1369.777,
+        "unmatched_eligible_rows": 18
+      }
+    },
+    "battle_including_choice": {
+      "from_qpc_s": 21696.9834119,
+      "to_qpc_s": 21797.7152548,
+      "matched_batches": 63,
+      "batch_span_max_ms": 7.505,
+      "peak_sum_working_set": {
+        "sum_MiB": 4575.68,
+        "seat_MiB": [
+          1144.73,
+          1147.402,
+          1144.258,
+          1139.289
+        ],
+        "seat_qpc_s": [
+          21796.4729279,
+          21796.475521,
+          21796.4766385,
+          21796.477567
+        ],
+        "batch_span_ms": 4.639
+      },
+      "peak_sum_private_commit": {
+        "sum_MiB": 5483.32,
+        "seat_MiB": [
+          1371.207,
+          1373.43,
+          1368.906,
+          1369.777
+        ],
+        "seat_qpc_s": [
+          21796.4729279,
+          21796.475521,
+          21796.4766385,
+          21796.477567
+        ],
+        "batch_span_ms": 4.639
+      }
+    },
+    "coverage_note": "首房 P1 于1960拍后没有原生战斗数据。仅用于前段交叉对照，无法代表晚潮。"
+  }
+}

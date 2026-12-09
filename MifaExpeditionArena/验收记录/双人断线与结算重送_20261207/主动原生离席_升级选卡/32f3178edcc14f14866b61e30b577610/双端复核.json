@@ -1,0 +1,109 @@
+{
+  "passed": false,
+  "voluntary_departure_verified": true,
+  "room": "32f3178edcc14f14866b61e30b577610",
+  "suite": "dropchoice",
+  "session": "1796613649",
+  "batch": "r1.level2",
+  "intervention": {
+    "method": "native_exit_requested_by_p2",
+    "p2_pid": 344276,
+    "p1_pid": 340160,
+    "job_pid": 344896,
+    "transport_cut": false,
+    "both_processes_cleaned": true,
+    "cleanup_qpc_s": 272544.1689497,
+    "p2_alive_before_cleanup": false,
+    "action_start_qpc_s": 272540.8057923,
+    "outcome": "voluntary_exit",
+    "p1_zero_exit_before_cleanup": true,
+    "p1_exit_phase": "prepare"
+  },
+  "waiting": {
+    "deadline_clock": 408,
+    "p1_card": "UG_006",
+    "p2_card_awards": 0,
+    "p2_native_events": [
+      {
+        "client": "1",
+        "round": "1",
+        "mode": "manual",
+        "tick": "8",
+        "event": "FAULT_ENGINE_SEAT",
+        "seat": "2",
+        "callback": "native_leave",
+        "state": "4",
+        "stage": "waiting_peer",
+        "counter_ns": "272540894831400",
+        "run": "32f3178edcc14f14866b61e30b577610",
+        "_index": 135
+      }
+    ],
+    "p2_game_departures": [
+      "native_leave"
+    ],
+    "p2_states": [],
+    "resumed_tick": 9,
+    "closed_clock": 72,
+    "outcome": "engine_departure_before_deadline",
+    "reason": "native_leave",
+    "counter_ns": 272540894327800,
+    "card_rank": 1,
+    "p2_state_after": 4,
+    "p2_present_after": 0
+  },
+  "settlement": {
+    "outcome": "exactly_once",
+    "recipients": [
+      "1"
+    ],
+    "seats": {
+      "1": {
+        "owner_present": true,
+        "slot_present": true,
+        "revision": 1,
+        "balance": 40,
+        "settlements": 1,
+        "match": "32f3178edcc14f14866b61e30b577610.r1",
+        "checksum": "da16ccbb"
+      },
+      "2": {
+        "owner_present": true,
+        "slot_present": true,
+        "settlements": 0,
+        "reported_commits": 0,
+        "balance": 0,
+        "revision": 0
+      }
+    },
+    "return_ready": 1,
+    "p2_save_status": "none",
+    "host_retry_and_replay": true,
+    "returned_and_reloaded": true,
+    "missing_camp_evidence": []
+  },
+  "scenario_errors": [],
+  "input_sha256": {
+    "lua_player01_test_account1.log": "0b43391315db834b1a7e1dd69b363e864813a3e25603ddd35cb268387e99bbb2",
+    "lua_player02_test_account2.log": "ad784f01a1ba6ebe314c9e1af89aabe0ce2ea02e237325c85fe9693272cdfd39",
+    "peer-transport.json": "6abd82e705244adbbdd581c557aad524416de7c8b1ecd1392c252cb025964e80",
+    "cleanup.json": "d5be4f703a09cac84694b14081ae7e54618d2dacec6a3c78810dc5befdb7995b",
+    "peer-accounts-before.json": "2e525b79685234ea16c36dcc53d5b6d2531ae82262e2edc379013b65e56a4935",
+    "peer-accounts-after.json": "d0599b110be6c4a08025bf5b919d256931a208bdc07e255674de2dc9bcf41919",
+    "session-exit.json": "e73d846b175425b2514e5897af10544e7e646cce875ef2339dfdf3a34d6a2897"
+  },
+  "screenshots_sha256": {
+    "dropchoice_32f3178edcc14f14866b61e30b577610_p1_retry.png": "16b21a2740501cf37990caf84e535680e7e8bb1f78f26c215c1eb3082ea60b73",
+    "dropchoice_32f3178edcc14f14866b61e30b577610_p1_saved.png": "de73da892e3d4675c50bba03ca4093fa85096931d5860465192eebc6d6602fb2",
+    "dropchoice_32f3178edcc14f14866b61e30b577610_p1_wait.png": "7a54e76f345629febba10825687e7114d5b33cd47c4aeb870fd2840ce7d42424",
+    "dropchoice_32f3178edcc14f14866b61e30b577610_p2_wait.png": "a7890162503f16df72bec604dc63bfebc0d59d858f9407ac31b84502703275ee"
+  },
+  "cold_replay": {
+    "engine": "offline_fresh_lua54_vm",
+    "physical_fields_read_only": true,
+    "observations": [
+      "PASS P1 room=32f3178edcc14f14866b61e30b577610 balance=40 revision=1 receipt=32f3178edcc14f14866b61e30b577610.r1 status=already_present setters=0",
+      "P2 room=32f3178edcc14f14866b61e30b577610 no account fields in snapshot; replay skipped"
+    ]
+  }
+}

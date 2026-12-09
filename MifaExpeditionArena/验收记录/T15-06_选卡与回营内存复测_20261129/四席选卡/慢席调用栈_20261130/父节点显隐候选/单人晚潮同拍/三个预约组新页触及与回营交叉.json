@@ -1,0 +1,182 @@
+{
+  "run": "140b191024044b52b38c0095e4a265d2",
+  "pid": 150248,
+  "game_hash": "e0ea7374ebf15da0c45bf7572b66b8b60f9c988035ed1a065a2e22b0f920d6ed",
+  "page_size_B": 4096,
+  "strict_scan_window_qpc": [
+    61364.6426078,
+    61385.1367907
+  ],
+  "watcher_qpc": [
+    61364.5528118,
+    61388.5719805
+  ],
+  "extra_observer_max_query_ms": 0.05909999890718609,
+  "records_observed": {
+    "no_more_entries": 430,
+    "observed": 2323,
+    "lost_reported": 0
+  },
+  "groups": [
+    {
+      "capacity_B": 1048576,
+      "net_new_addresses_pages": 0,
+      "new_still_committed_at_camp_pages": 0,
+      "warm_records": 20,
+      "warm_records_on_new_pages": 0,
+      "distinct_new_pages_with_touch": 0,
+      "distinct_new_pages_at_camp_with_touch": 0,
+      "modules_on_new_pages": {},
+      "sites_on_new_pages": [],
+      "sites_on_all_pages": [
+        [
+          "Game_x64h.exe+0x82e000",
+          15
+        ],
+        [
+          "Game_x64h.exe+0x82e12f",
+          5
+        ]
+      ]
+    },
+    {
+      "capacity_B": 16580608,
+      "net_new_addresses_pages": 0,
+      "new_still_committed_at_camp_pages": 0,
+      "warm_records": 3,
+      "warm_records_on_new_pages": 0,
+      "distinct_new_pages_with_touch": 0,
+      "distinct_new_pages_at_camp_with_touch": 0,
+      "modules_on_new_pages": {},
+      "sites_on_new_pages": [],
+      "sites_on_all_pages": [
+        [
+          "ntdll.dll+0xaa8d3",
+          2
+        ],
+        [
+          "Game_x64h.exe+0x60f5c4",
+          1
+        ]
+      ]
+    },
+    {
+      "capacity_B": 33554432,
+      "net_new_addresses_pages": 562,
+      "new_still_committed_at_camp_pages": 296,
+      "warm_records": 1577,
+      "warm_records_on_new_pages": 546,
+      "distinct_new_pages_with_touch": 517,
+      "distinct_new_pages_at_camp_with_touch": 264,
+      "modules_on_new_pages": {
+        "nvwgf2umx.dll": {
+          "distinct_pages": 102,
+          "still_at_camp": 42
+        },
+        "Game_x64h.exe": {
+          "distinct_pages": 415,
+          "still_at_camp": 222
+        }
+      },
+      "sites_on_new_pages": [
+        {
+          "pc": "Game_x64h.exe+0x329e01b",
+          "records": 415,
+          "distinct_new_pages": 415,
+          "distinct_new_pages_still_at_camp": 222
+        },
+        {
+          "pc": "nvwgf2umx.dll+0xeac153",
+          "records": 99,
+          "distinct_new_pages": 74,
+          "distinct_new_pages_still_at_camp": 36
+        },
+        {
+          "pc": "nvwgf2umx.dll+0xeac217",
+          "records": 6,
+          "distinct_new_pages": 6,
+          "distinct_new_pages_still_at_camp": 6
+        },
+        {
+          "pc": "nvwgf2umx.dll+0xeac19e",
+          "records": 6,
+          "distinct_new_pages": 6,
+          "distinct_new_pages_still_at_camp": 0
+        },
+        {
+          "pc": "nvwgf2umx.dll+0xeac25f",
+          "records": 6,
+          "distinct_new_pages": 6,
+          "distinct_new_pages_still_at_camp": 0
+        },
+        {
+          "pc": "nvwgf2umx.dll+0xeac203",
+          "records": 4,
+          "distinct_new_pages": 4,
+          "distinct_new_pages_still_at_camp": 4
+        },
+        {
+          "pc": "nvwgf2umx.dll+0xeabf5b",
+          "records": 4,
+          "distinct_new_pages": 4,
+          "distinct_new_pages_still_at_camp": 0
+        },
+        {
+          "pc": "nvwgf2umx.dll+0xeac161",
+          "records": 3,
+          "distinct_new_pages": 3,
+          "distinct_new_pages_still_at_camp": 0
+        },
+        {
+          "pc": "nvwgf2umx.dll+0xeac22b",
+          "records": 3,
+          "distinct_new_pages": 3,
+          "distinct_new_pages_still_at_camp": 0
+        }
+      ],
+      "sites_on_all_pages": [
+        [
+          "Game_x64h.exe+0x329e01b",
+          1345
+        ],
+        [
+          "nvwgf2umx.dll+0xeac153",
+          158
+        ],
+        [
+          "unmapped",
+          42
+        ],
+        [
+          "nvwgf2umx.dll+0xeac217",
+          6
+        ],
+        [
+          "nvwgf2umx.dll+0xeac19e",
+          6
+        ],
+        [
+          "nvwgf2umx.dll+0xeac25f",
+          6
+        ],
+        [
+          "nvwgf2umx.dll+0xeac203",
+          4
+        ],
+        [
+          "nvwgf2umx.dll+0xeabf5b",
+          4
+        ],
+        [
+          "nvwgf2umx.dll+0xeac161",
+          3
+        ],
+        [
+          "nvwgf2umx.dll+0xeac22b",
+          3
+        ]
+      ]
+    }
+  ],
+  "interpretation": "An instruction added a page to the working set during the bracketed read interval. This does not identify the allocator that reserved or committed it. Per-site page sets may overlap."
+}

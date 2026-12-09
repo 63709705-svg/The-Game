@@ -1,0 +1,131 @@
+2026-12-07T12:19:45+08:00
+
+COMMAND tools/python/python.exe -B -X utf8 MifaExpeditionArena/playtest_assets/test_resource_preflight.py --shell powershell
+
+[verify] initialize_resources.ps1 -VerifyOnly -> exit 0
+Verified 12 bundles, 386 resource dependencies and 334 files.
+
+[missing-file] Playtest.ps1 -GameDir $env:MIFA_TEST_GAME -PrepareOnly -> exit 1
+Resource preflight failed:
+en_005.effect_id[101743].dependencies[4e/4ee94006-99c8-5783-b025-1837e96378ec.6] - no verified bundle file
+en_005.files[4e/4ee94006-99c8-5783-b025-1837e96378ec.6] - missing file or bytes differ from manifest
+target_cache=absent
+
+[missing-dependency-and-manifest-row] Playtest.ps1 -GameDir $env:MIFA_TEST_GAME -Solo -GameCamera -> exit 1
+Resource preflight failed:
+en_005.effect_id[101743].dependencies[4e/4ee94006-99c8-5783-b025-1837e96378ec.6] - no verified bundle file
+target_cache=absent
+
+[missing-resource-id] Playtest.ps1 -GameDir $env:MIFA_TEST_GAME -PrepareOnly -> exit 1
+Resource preflight failed:
+en_005.effect_id[101743] - missing required resource ID
+mifa_resource_catalog.lua.effect_id[101743] - no matching bundle ID of this kind
+target_cache=absent
+
+[bad-signature] Playtest.ps1 -GameDir $env:MIFA_TEST_GAME -PrepareOnly -> exit 1
+Resource preflight failed:
+en_005.effect_id[101743].dependencies[4e/4ee94006-99c8-5783-b025-1837e96378ec.6] - no verified bundle file
+en_005.files[4e/4ee94006-99c8-5783-b025-1837e96378ec.6] - signature differs from official dependency
+target_cache=absent
+
+[two-sound-dependency-errors] Playtest.ps1 -GameDir $env:MIFA_TEST_GAME -PrepareOnly -> exit 1
+Resource preflight failed:
+feedback_audio.aliases[hurt] - invalid cue target missing_cue
+feedback_audio.objects[134299892].file - not a dependency of sound_id 999999 (Sounds/LooseFiles/Sound_Effect/Magic/Wind/comfx_wind_start.ogg)
+feedback_audio.objects[134299892].source - undeclared sound_id 999999
+target_cache=absent
+
+[sound-file-from-different-source] Playtest.ps1 -GameDir $env:MIFA_TEST_GAME -PrepareOnly -> exit 1
+Resource preflight failed:
+feedback_audio.objects[134299892].file - not a dependency of sound_id 100037 (Sounds/LooseFiles/Sound_Effect/Magic/Water/comfx_water_drop.ogg)
+target_cache=absent
+
+[map-id-in-wrong-kind] Playtest.ps1 -GameDir $env:MIFA_TEST_GAME -PrepareOnly -> exit 1
+Resource preflight failed:
+mifa_resource_catalog.lua.effect_id[101743] - bundle ID missing from map
+mifa_resource_catalog.lua.icon_id[101743] - no matching bundle ID of this kind
+target_cache=absent
+
+[map-kind-case-sensitive] Playtest.ps1 -GameDir $env:MIFA_TEST_GAME -PrepareOnly -> exit 1
+Resource preflight failed:
+mifa_resource_catalog.lua.EFFECT_ID - duplicate or unknown resource kind
+target_cache=absent
+
+[clean-install] Playtest.ps1 -GameDir $env:MIFA_TEST_GAME -PrepareOnly -> exit 0
+Verified 334 bundled resources; installed 334 new files.
+disk_verified files=334 resource_ids=55 dependency_edges=386
+
+[idempotent-install] Playtest.ps1 -GameDir $env:MIFA_TEST_GAME -PrepareOnly -> exit 0
+Verified 334 bundled resources; installed 0 new files.
+reinstall_files_and_indexes_unchanged=336
+PASS 11 cases
+EXIT 0
+
+COMMAND tools/python/python.exe -B -X utf8 MifaExpeditionArena/playtest_assets/test_resource_preflight.py --shell pwsh
+
+[verify] initialize_resources.ps1 -VerifyOnly -> exit 0
+Verified 12 bundles, 386 resource dependencies and 334 files.
+
+[missing-file] Playtest.ps1 -GameDir $env:MIFA_TEST_GAME -PrepareOnly -> exit 1
+Resource preflight failed:
+en_005.effect_id[101743].dependencies[4e/4ee94006-99c8-5783-b025-1837e96378ec.6] - no verified bundle file
+en_005.files[4e/4ee94006-99c8-5783-b025-1837e96378ec.6] - missing file or bytes differ from manifest
+target_cache=absent
+
+[missing-dependency-and-manifest-row] Playtest.ps1 -GameDir $env:MIFA_TEST_GAME -Solo -GameCamera -> exit 1
+Resource preflight failed:
+en_005.effect_id[101743].dependencies[4e/4ee94006-99c8-5783-b025-1837e96378ec.6] - no verified bundle file
+target_cache=absent
+
+[missing-resource-id] Playtest.ps1 -GameDir $env:MIFA_TEST_GAME -PrepareOnly -> exit 1
+Resource preflight failed:
+en_005.effect_id[101743] - missing required resource ID
+mifa_resource_catalog.lua.effect_id[101743] - no matching bundle ID of this kind
+target_cache=absent
+
+[bad-signature] Playtest.ps1 -GameDir $env:MIFA_TEST_GAME -PrepareOnly -> exit 1
+Resource preflight failed:
+en_005.effect_id[101743].dependencies[4e/4ee94006-99c8-5783-b025-1837e96378ec.6] - no verified bundle file
+en_005.files[4e/4ee94006-99c8-5783-b025-1837e96378ec.6] - signature differs from official dependency
+target_cache=absent
+
+[two-sound-dependency-errors] Playtest.ps1 -GameDir $env:MIFA_TEST_GAME -PrepareOnly -> exit 1
+Resource preflight failed:
+feedback_audio.aliases[hurt] - invalid cue target missing_cue
+feedback_audio.objects[134299892].file - not a dependency of sound_id 999999 (Sounds/LooseFiles/Sound_Effect/Magic/Wind/comfx_wind_start.ogg)
+feedback_audio.objects[134299892].source - undeclared sound_id 999999
+target_cache=absent
+
+[sound-file-from-different-source] Playtest.ps1 -GameDir $env:MIFA_TEST_GAME -PrepareOnly -> exit 1
+Resource preflight failed:
+feedback_audio.objects[134299892].file - not a dependency of sound_id 100037 (Sounds/LooseFiles/Sound_Effect/Magic/Water/comfx_water_drop.ogg)
+target_cache=absent
+
+[map-id-in-wrong-kind] Playtest.ps1 -GameDir $env:MIFA_TEST_GAME -PrepareOnly -> exit 1
+Resource preflight failed:
+mifa_resource_catalog.lua.effect_id[101743] - bundle ID missing from map
+mifa_resource_catalog.lua.icon_id[101743] - no matching bundle ID of this kind
+target_cache=absent
+
+[map-kind-case-sensitive] Playtest.ps1 -GameDir $env:MIFA_TEST_GAME -PrepareOnly -> exit 1
+Resource preflight failed:
+mifa_resource_catalog.lua.EFFECT_ID - duplicate or unknown resource kind
+target_cache=absent
+
+[clean-install] Playtest.ps1 -GameDir $env:MIFA_TEST_GAME -PrepareOnly -> exit 0
+Verified 334 bundled resources; installed 334 new files.
+disk_verified files=334 resource_ids=55 dependency_edges=386
+
+[idempotent-install] Playtest.ps1 -GameDir $env:MIFA_TEST_GAME -PrepareOnly -> exit 0
+Verified 334 bundled resources; installed 0 new files.
+reinstall_files_and_indexes_unchanged=336
+PASS 11 cases
+EXIT 0
+
+COMMAND tools/python/python.exe -B -X utf8 MifaExpeditionArena/playtest_assets/build_resource_dependencies.py "D:/Program Files/y3/games/2.0/game" --output "<new temporary directory>/resource_dependencies.json" --map-output "<new temporary directory>/mifa_resource_catalog.lua"
+EXIT 0
+resource_dependencies.json bytes=61351 sha256=fc9b7746eb0ee1a13588d79073592b816f74aa67d8bce3b97780e29d18dd755a byte_identical=true
+mifa_resource_catalog.lua bytes=1551 sha256=53f0b60e850e876950cf3579511f794836da8bd3c150ecc602ab243b5dc24032 byte_identical=true
+official_shop_index_sha256=c22484199695d93f8798a2f2f1743e7a1cc60b6d29b38fd26112455bca572136
+bundle_id_counts effect_id=13 icon_id=8 model_id=13 sound_id=13 terrain_id=8
+PASS 2/2 generated files byte-identical

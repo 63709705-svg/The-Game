@@ -1,0 +1,29 @@
+test_relic_chest_pin_offline
+PASS natural + extra: pin slot 3 remains at physical slot 3 with 2 then 1 card; duplicate and free reroll refused, one scroll bonus, independent child with exactly 1 pin left.
+PASS three independent hands: both personal pins survive 3->2 refresh; 2->1 removes only the ineligible pin, leaves its spent balance, rejects old revision, and completes the batch.
+PASS same-frame ownership change and banish of pinned candidate: both release cleanly; no refunded pin, no duplicate charge, no stale grant.
+test_choice_pin_round_offline
+PASS ordinary level 2: two paid redraws kept slot 2 UG_007 tier 2, no duplicate, unchanged peer/deadline, fixed card selected
+PASS next round restores personal pin; control tick removes capped spell, fills available cards, keeps 2 redraws; old click rejected
+test_party_relic_eligibility_offline
+PASS solo: exact eligible pools natural=004/005/014/016, scroll=004/005/014, extra=005/014 after owning 004; no 017 award
+PASS duo: exact natural five, scroll four, extra four minus owned; 017 really awarded by scroll to P1 and by extra chest to P2; ghost retains party eligibility
+PASS 017 really awarded from the natural chest to its owner; leaving after receipt does not revoke ownership
+PASS native leave refreshes a visible 017 offer, keeps two eligible choices and the deadline, rejects old packets; scroll immediately uses the solo pool
+PASS submit racing the disconnect poll rechecks the actual roster and grants nothing
+PASS departure of an already-empty teammate releases the last 017-only claim with no relic and no stuck pause
+PASS 3->2 leaves multiplayer eligibility intact; 2->1 does not disturb an already-legal visible hand
+test_scroll_rewards_offline
+PASS all four relics appear in exactly three of the four possible opening samples; no duplicates, two seats, stable queued/displayed offers
+PASS each of three hidden legal bonuses can be drawn, both owners independently credited once, replays consume no RNG, one physical extra per parent, no nested renewal
+PASS held and banned bonuses completely exhaust both seats; zero random grants yet one extra, two skip notices, no frozen queue; old receipt and parent rejected after restart
+PASS a sole eligible bonus, synchronous reentry and opening callback, departed peer excluded, one personal award plus one bonus
+PASS extra chest excludes the scroll even for its non-owner; one seat empty, other seat takes its own eligible relic and play resumes
+test_relic_queue_offline
+PASS same tick level,event,relic,attune; own spell follow-up and newly earned attunement counted once, objective deduplicated
+PASS same tick event,level,attune,relic; own spell follow-up and newly earned attunement counted once, objective deduplicated
+PASS same tick relic,level,attune,event; own spell follow-up and newly earned attunement counted once, objective deduplicated
+PASS four chests in stable order: three cards, own/ban filtering, one empty seat, all empty, replay, stale/foreign claims and reentrant notice
+PASS old session closed, fresh round opens same physical ID with fresh inventory and ban list; disconnected seat forfeits its claim
+PASS previous-tick chest before two levels earned on the following tick; same-tick event and chest follow levels 2 and 3, ten unique awards
+PASS terminal tick records earned level before settlement and cancels the unopened upgrade, event and chest

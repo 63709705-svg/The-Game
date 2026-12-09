@@ -1,0 +1,98 @@
+--- a/MifaExpeditionArena/maps/EntryMap/script/mifa_feedback.lua
++++ b/MifaExpeditionArena/maps/EntryMap/script/mifa_feedback.lua
+@@ -15,6 +15,14 @@
+ local function diagnostic(ok,value)
+     if ok then return value==nil and 'nil' or tostring(value):gsub('%s+','_') end
+     return 'error_'..tostring(value):gsub('%s+','_'):sub(1,100)
++end
++-- Explicit immediate retirement for project-owned voices. Keep the SDK object untouched.
++function Feedback.stop_native(owner,sound)
++    return GameAPI.stop_sound(owner.handle,sound.handle,true)
++end
++function Feedback.stop_voice(owner,sound)
++    if sound.handle then return Feedback.stop_native(owner,sound) end
++    return sound:stop(owner,true) -- diagnostic proxy can cancel a pending playback
+ end
+ function Feedback.play_native(owner,key,point,volume,loop)
+     local a,h
+@@ -51,7 +59,7 @@
+         if stop_study and reason=='pause' and v.bus=='ordinary' then
+             ok=stop_study.retire(owner,v,clock)
+         else
+-            ok,err=pcall(v.sound.stop,v.sound,owner,true)
++            ok,err=pcall(Feedback.stop_voice,owner,v.sound)
+         end
+         if not ok then world.record('FEEDBACK_STOP_ERROR',('viewer=%d kind=%s reason=%s detail=%s'):format(
+             owner:get_id(),v.kind,reason,diagnostic(ok,err))) end
+--- a/MifaExpeditionArena/maps/EntryMap/script/mifa_warm_sdk_spans.lua
++++ b/MifaExpeditionArena/maps/EntryMap/script/mifa_warm_sdk_spans.lua
+@@ -31,7 +31,7 @@
+     watch(y3.ui,'remove','ui_remove')
+     watch(y3.ui,'set_text','ui_text')
+     watch(require 'mifa_feedback','play_native','audio_play')
+-    watch(y3.sound,'stop','audio_stop')
++    watch(require 'mifa_feedback','stop_native','audio_stop')
+     watch(y3.unit,'create_unit','unit_create')
+     watch(y3.unit,'reborn','unit_reborn')
+     watch(y3.unit,'remove','unit_remove')
+--- a/MifaExpeditionArena/maps/EntryMap/script/mifa_boss_attacks_view.lua
++++ b/MifaExpeditionArena/maps/EntryMap/script/mifa_boss_attacks_view.lua
+@@ -19,7 +19,7 @@
+             local name=diagnostic(pcall(GameAPI.audio_key_to_str,key))
+             world.record('BOSS_AUDIO_PROBE',('viewer=%d sound=%d path=%s native=%d key_text=%s r3=%s r2=%s')
+                 :format(owner:get_id(),key,route,sound and 1 or 0,name,r3,r2))
+-            if sound then pcall(sound.stop,sound,owner,true) end
++            if sound then pcall(require('mifa_feedback').stop_native,owner,sound) end
+         end
+     end)
+ end
+@@ -259,7 +259,7 @@
+     function api.cue(kind,group,point)
+         y3.player.with_local(function(owner)
+             local key=kind=='tracking' and 134299891 or 134299890
+-            if playing[kind] then pcall(playing[kind].stop,playing[kind],owner,true) end
++            if playing[kind] then pcall(require('mifa_feedback').stop_native,owner,playing[kind]) end
+             local sound,route,r3,r2
+             if world.feedback then
+                 sound,route,r3,r2=world.feedback.cue(kind,point,0,'r'..world.round()..'.boss.'..group)
+@@ -272,7 +272,7 @@
+     end
+     function api.stop_audio()
+         y3.player.with_local(function(owner)
+-            for _,sound in pairs(playing) do pcall(sound.stop,sound,owner,true) end
++            for _,sound in pairs(playing) do pcall(require('mifa_feedback').stop_native,owner,sound) end
+             playing={}
+         end)
+     end
+--- a/MifaExpeditionArena/maps/EntryMap/script/mifa_choice_audio_study.lua
++++ b/MifaExpeditionArena/maps/EntryMap/script/mifa_choice_audio_study.lua
+@@ -59,6 +59,7 @@
+                 queued = nil
+                 mark(request, 'canceled_before_native')
+             elseif request.sound then
++                if immediate then return require('mifa_feedback').stop_native(player,request.sound) end
+                 return request.sound:stop(player, immediate)
+             end
+         end
+--- a/MifaExpeditionArena/maps/EntryMap/script/mifa_choice_stop_study.lua
++++ b/MifaExpeditionArena/maps/EntryMap/script/mifa_choice_stop_study.lua
+@@ -11,7 +11,7 @@
+     end
+     local function native_stop(owner,e,reason)
+         local a=now()
+-        local ok=pcall(e.voice.sound.stop,e.voice.sound,owner,true)
++        local ok=pcall(require('mifa_feedback').stop_native,owner,e.voice.sound)
+         local b=now()
+         emit('native_stop',e,a,b,ok,reason)
+         return ok
+--- a/MifaExpeditionArena/maps/EntryMap/script/mifa_resource_memory_check.lua
++++ b/MifaExpeditionArena/maps/EntryMap/script/mifa_resource_memory_check.lua
+@@ -208,7 +208,7 @@
+                         hidden=hidden+1
+                     end
+                     node.gem=nil
+-                elseif family=='audio' then node.object:stop(owner,true)
++                elseif family=='audio' then Feedback.stop_native(owner,node.object)
+                 else
+                     local handle=family=='units' and node.object.handle or node.object:get_handle()
+                     local removing=node.vision_ordinal and clock()

@@ -1,0 +1,5226 @@
+{
+  "room": "b7a3874119564a9b9ca9fb59c50a5860",
+  "dxgi": {
+    "run": "b7a3874119564a9b9ca9fb59c50a5860",
+    "pids": [
+      198480,
+      219912,
+      219496,
+      199084
+    ],
+    "event_ids": [
+      42,
+      43,
+      55,
+      56
+    ],
+    "providers": {
+      "ca11c036-0102-4a2d-a6ad-f03cfed5d3c9": [
+        2,
+        [
+          42,
+          43,
+          55,
+          56
+        ]
+      ]
+    },
+    "rundown_status": null,
+    "started_qpc_s": 67565.5685089,
+    "stopped_qpc_s": 68295.6541181,
+    "buffers_written": 517,
+    "events_lost": 0,
+    "log_buffers_lost": 0
+  },
+  "cycles": [
+    {
+      "cycle": 1,
+      "round_seats": {
+        "1": {
+          "primary": "0x23db26b50d0",
+          "including_menus": {
+            "frames": 31043,
+            "p95_ms": 17.962,
+            "p99_ms": 29.587,
+            "max_ms": 472.0159,
+            "over_50": 22,
+            "over_150": 2
+          },
+          "outside_open_menus": {
+            "frames": 29891,
+            "p95_ms": 17.968,
+            "p99_ms": 29.256,
+            "max_ms": 90.0892,
+            "over_50": 18,
+            "over_150": 0
+          },
+          "probe_combat": {
+            "frames": 0,
+            "p95_ms": null,
+            "p99_ms": null,
+            "max_ms": null,
+            "over_50": 0,
+            "over_150": 0
+          },
+          "battle_over_150": [],
+          "excluded_menu_intervals": 29,
+          "object_peaks": {
+            "enemies": 41,
+            "projectiles": 24,
+            "particles": 75,
+            "hero_shots": 22,
+            "spit_shots": 4,
+            "boss_shots": 6,
+            "areas": 7
+          },
+          "observed_object_batches": 575
+        },
+        "2": {
+          "primary": "0x2192f9ce030",
+          "including_menus": {
+            "frames": 31090,
+            "p95_ms": 18.273,
+            "p99_ms": 28.485,
+            "max_ms": 443.5335,
+            "over_50": 23,
+            "over_150": 1
+          },
+          "outside_open_menus": {
+            "frames": 29918,
+            "p95_ms": 18.257,
+            "p99_ms": 28.191,
+            "max_ms": 88.6635,
+            "over_50": 15,
+            "over_150": 0
+          },
+          "probe_combat": {
+            "frames": 0,
+            "p95_ms": null,
+            "p99_ms": null,
+            "max_ms": null,
+            "over_50": 0,
+            "over_150": 0
+          },
+          "battle_over_150": [],
+          "excluded_menu_intervals": 29,
+          "object_peaks": {
+            "enemies": 41,
+            "projectiles": 24,
+            "particles": 75,
+            "hero_shots": 22,
+            "spit_shots": 4,
+            "boss_shots": 6,
+            "areas": 7
+          },
+          "observed_object_batches": 575
+        },
+        "3": {
+          "primary": "0x219d9512cb0",
+          "including_menus": {
+            "frames": 31077,
+            "p95_ms": 17.356,
+            "p99_ms": 25.839,
+            "max_ms": 708.4742,
+            "over_50": 36,
+            "over_150": 2
+          },
+          "outside_open_menus": {
+            "frames": 29950,
+            "p95_ms": 17.351,
+            "p99_ms": 25.399,
+            "max_ms": 132.6486,
+            "over_50": 27,
+            "over_150": 0
+          },
+          "probe_combat": {
+            "frames": 0,
+            "p95_ms": null,
+            "p99_ms": null,
+            "max_ms": null,
+            "over_50": 0,
+            "over_150": 0
+          },
+          "battle_over_150": [],
+          "excluded_menu_intervals": 29,
+          "object_peaks": {
+            "enemies": 41,
+            "projectiles": 24,
+            "particles": 75,
+            "hero_shots": 22,
+            "spit_shots": 4,
+            "boss_shots": 6,
+            "areas": 7
+          },
+          "observed_object_batches": 575
+        },
+        "4": {
+          "primary": "0x1a54c2786a0",
+          "including_menus": {
+            "frames": 31042,
+            "p95_ms": 17.739,
+            "p99_ms": 29.675,
+            "max_ms": 493.0306,
+            "over_50": 44,
+            "over_150": 3
+          },
+          "outside_open_menus": {
+            "frames": 29865,
+            "p95_ms": 17.725,
+            "p99_ms": 29.635,
+            "max_ms": 282.2923,
+            "over_50": 39,
+            "over_150": 1
+          },
+          "probe_combat": {
+            "frames": 0,
+            "p95_ms": null,
+            "p99_ms": null,
+            "max_ms": null,
+            "over_50": 0,
+            "over_150": 0
+          },
+          "battle_over_150": [
+            {
+              "start_qpc": 67574.6794311,
+              "end_qpc": 67574.9617234,
+              "ms": 282.2923,
+              "peer_frames": {
+                "1": {
+                  "complete_frames": 17,
+                  "overlapping_max_ms": 28.1902
+                },
+                "2": {
+                  "complete_frames": 17,
+                  "overlapping_max_ms": 28.2453
+                },
+                "3": {
+                  "complete_frames": 16,
+                  "overlapping_max_ms": 38.9032
+                }
+              },
+              "nearest_object_phase": "field",
+              "object_clock_offset_s": -0.4194147000089288
+            }
+          ],
+          "excluded_menu_intervals": 29,
+          "object_peaks": {
+            "enemies": 41,
+            "projectiles": 24,
+            "particles": 75,
+            "hero_shots": 22,
+            "spit_shots": 4,
+            "boss_shots": 6,
+            "areas": 7
+          },
+          "observed_object_batches": 575
+        }
+      },
+      "verified_local_menus": {
+        "1": 26,
+        "2": 26,
+        "3": 26,
+        "4": 26
+      },
+      "union_menu_count": 29,
+      "windows": [
+        {
+          "batch": "r1.level2",
+          "tick": 330,
+          "begin": 67587.4993595,
+          "end": 67588.0577659,
+          "seats": {
+            "1": {
+              "frames": 31,
+              "p95_ms": 26.22,
+              "p99_ms": 28.849,
+              "max_ms": 29.4946,
+              "over_50": 0,
+              "over_150": 0,
+              "mode": "level/level/3",
+              "cards": [
+                "UG_006:0",
+                "UG_007:0",
+                "UG_008:0"
+              ],
+              "visible_qpc": 67587.4725218,
+              "touch_qpc": 67588.0647857,
+              "edge_max_ms": 16.7194,
+              "inside_over_150": [],
+              "edge_over_150": []
+            },
+            "2": {
+              "frames": 31,
+              "p95_ms": 26.037,
+              "p99_ms": 28.583,
+              "max_ms": 29.2129,
+              "over_50": 0,
+              "over_150": 0,
+              "mode": "level/level/3",
+              "cards": [
+                "UG_006:0",
+                "UG_007:0",
+                "UG_008:0"
+              ],
+              "visible_qpc": 67587.4993595,
+              "touch_qpc": 67588.0698255,
+              "edge_max_ms": 16.7126,
+              "inside_over_150": [],
+              "edge_over_150": []
+            },
+            "3": {
+              "frames": 30,
+              "p95_ms": 28.824,
+              "p99_ms": 38.08,
+              "max_ms": 41.6668,
+              "over_50": 0,
+              "over_150": 0,
+              "mode": "level/level/3",
+              "cards": [
+                "UG_006:0",
+                "UG_007:0",
+                "UG_008:0"
+              ],
+              "visible_qpc": 67587.4923543,
+              "touch_qpc": 67588.0631025,
+              "edge_max_ms": 16.7186,
+              "inside_over_150": [],
+              "edge_over_150": []
+            },
+            "4": {
+              "frames": 23,
+              "p95_ms": 24.022,
+              "p99_ms": 137.63,
+              "max_ms": 169.6057,
+              "over_50": 1,
+              "over_150": 1,
+              "mode": "level/level/3",
+              "cards": [
+                "UG_006:0",
+                "UG_007:0",
+                "UG_008:0"
+              ],
+              "visible_qpc": 67587.4872924,
+              "touch_qpc": 67588.0577659,
+              "edge_max_ms": 16.6943,
+              "inside_over_150": [
+                [
+                  67587.54828130001,
+                  67587.717887,
+                  169.6057
+                ]
+              ],
+              "edge_over_150": []
+            }
+          },
+          "diagnostic_overlap": false
+        },
+        {
+          "batch": "r1.level3",
+          "tick": 1048,
+          "begin": 67624.0370622,
+          "end": 67624.6731958,
+          "seats": {
+            "1": {
+              "frames": 36,
+              "p95_ms": 22.074,
+              "p99_ms": 35.233,
+              "max_ms": 40.7718,
+              "over_50": 0,
+              "over_150": 0,
+              "mode": "level/level/3",
+              "cards": [
+                "SP_006:905023",
+                "SP_007:905138",
+                "SP_013:905036"
+              ],
+              "visible_qpc": 67624.0326057,
+              "touch_qpc": 67624.6796016,
+              "edge_max_ms": 16.7967,
+              "inside_over_150": [],
+              "edge_over_150": []
+            },
+            "2": {
+              "frames": 36,
+              "p95_ms": 22.079,
+              "p99_ms": 36.042,
+              "max_ms": 42.0217,
+              "over_50": 0,
+              "over_150": 0,
+              "mode": "level/level/3",
+              "cards": [
+                "SP_006:905023",
+                "SP_007:905138",
+                "SP_013:905036"
+              ],
+              "visible_qpc": 67624.0370622,
+              "touch_qpc": 67624.685156,
+              "edge_max_ms": 16.8009,
+              "inside_over_150": [],
+              "edge_over_150": []
+            },
+            "3": {
+              "frames": 9,
+              "p95_ms": 304.477,
+              "p99_ms": 447.643,
+              "max_ms": 483.4348,
+              "over_50": 1,
+              "over_150": 1,
+              "mode": "level/level/3",
+              "cards": [
+                "SP_006:905023",
+                "SP_007:905138",
+                "SP_013:905036"
+              ],
+              "visible_qpc": 67624.0333806,
+              "touch_qpc": 67624.6781823,
+              "edge_max_ms": 16.7976,
+              "inside_over_150": [
+                [
+                  67624.0970494,
+                  67624.5804842,
+                  483.4348
+                ]
+              ],
+              "edge_over_150": []
+            },
+            "4": {
+              "frames": 37,
+              "p95_ms": 21.711,
+              "p99_ms": 25.258,
+              "max_ms": 25.4375,
+              "over_50": 0,
+              "over_150": 0,
+              "mode": "level/level/3",
+              "cards": [
+                "SP_006:905023",
+                "SP_007:905138",
+                "SP_013:905036"
+              ],
+              "visible_qpc": 67624.0257222,
+              "touch_qpc": 67624.6731958,
+              "edge_max_ms": 16.6825,
+              "inside_over_150": [],
+              "edge_over_150": []
+            }
+          },
+          "diagnostic_overlap": false
+        },
+        {
+          "batch": "r1.level4",
+          "tick": 1240,
+          "begin": 67634.4070617,
+          "end": 67634.9729777,
+          "seats": {
+            "1": {
+              "frames": 32,
+              "p95_ms": 21.681,
+              "p99_ms": 33.57,
+              "max_ms": 36.3022,
+              "over_50": 0,
+              "over_150": 0,
+              "mode": "level/level/3",
+              "cards": [
+                "UG_006:0",
+                "UG_007:0",
+                "UG_008:0"
+              ],
+              "visible_qpc": 67634.3765886,
+              "touch_qpc": 67634.980376,
+              "edge_max_ms": 33.173,
+              "inside_over_150": [],
+              "edge_over_150": []
+            },
+            "2": {
+              "frames": 32,
+              "p95_ms": 20.501,
+              "p99_ms": 26.929,
+              "max_ms": 29.3628,
+              "over_50": 0,
+              "over_150": 0,
+              "mode": "level/level/3",
+              "cards": [
+                "UG_006:0",
+                "UG_007:0",
+                "UG_008:0"
+              ],
+              "visible_qpc": 67634.3917795,
+              "touch_qpc": 67634.9841721,
+              "edge_max_ms": 33.3168,
+              "inside_over_150": [],
+              "edge_over_150": []
+            },
+            "3": {
+              "frames": 32,
+              "p95_ms": 19.369,
+              "p99_ms": 27.328,
+              "max_ms": 29.529,
+              "over_50": 0,
+              "over_150": 0,
+              "mode": "level/level/3",
+              "cards": [
+                "UG_006:0",
+                "UG_007:0",
+                "UG_008:0"
+              ],
+              "visible_qpc": 67634.3758715,
+              "touch_qpc": 67634.9791464,
+              "edge_max_ms": 33.3219,
+              "inside_over_150": [],
+              "edge_over_150": []
+            },
+            "4": {
+              "frames": 33,
+              "p95_ms": 19.618,
+              "p99_ms": 27.035,
+              "max_ms": 28.4936,
+              "over_50": 0,
+              "over_150": 0,
+              "mode": "level/level/3",
+              "cards": [
+                "UG_006:0",
+                "UG_007:0",
+                "UG_008:0"
+              ],
+              "visible_qpc": 67634.4070617,
+              "touch_qpc": 67634.9729777,
+              "edge_max_ms": 16.6813,
+              "inside_over_150": [],
+              "edge_over_150": []
+            }
+          },
+          "diagnostic_overlap": false
+        },
+        {
+          "batch": "r1.level5",
+          "tick": 2024,
+          "begin": 67674.2496697,
+          "end": 67674.8215803,
+          "seats": {
+            "1": {
+              "frames": 33,
+              "p95_ms": 16.728,
+              "p99_ms": 22.466,
+              "max_ms": 25.1477,
+              "over_50": 0,
+              "over_150": 0,
+              "mode": "level/level/3",
+              "cards": [
+                "SP_013:905036",
+                "SP_003:905073",
+                "SP_006:905023"
+              ],
+              "visible_qpc": 67674.2322942,
+              "touch_qpc": 67674.8278151,
+              "edge_max_ms": 16.9591,
+              "inside_over_150": [],
+              "edge_over_150": []
+            },
+            "2": {
+              "frames": 32,
+              "p95_ms": 22.111,
+              "p99_ms": 25.792,
+              "max_ms": 25.973,
+              "over_50": 0,
+              "over_150": 0,
+              "mode": "level/level/3",
+              "cards": [
+                "SP_013:905036",
+                "SP_003:905073",
+                "SP_006:905023"
+              ],
+              "visible_qpc": 67674.2365523,
+              "touch_qpc": 67674.8323512,
+              "edge_max_ms": 16.7011,
+              "inside_over_150": [],
+              "edge_over_150": []
+            },
+            "3": {
+              "frames": 31,
+              "p95_ms": 21.998,
+              "p99_ms": 45.11,
+              "max_ms": 53.5654,
+              "over_50": 1,
+              "over_150": 0,
+              "mode": "level/level/3",
+              "cards": [
+                "SP_013:905036",
+                "SP_003:905073",
+                "SP_006:905023"
+              ],
+              "visible_qpc": 67674.2496697,
+              "touch_qpc": 67674.8270935,
+              "edge_max_ms": 16.7033,
+              "inside_over_150": [],
+              "edge_over_150": []
+            },
+            "4": {
+              "frames": 32,
+              "p95_ms": 21.393,
+              "p99_ms": 34.478,
+              "max_ms": 38.5632,
+              "over_50": 0,
+              "over_150": 0,
+              "mode": "level/level/3",
+              "cards": [
+                "SP_013:905036",
+                "SP_003:905073",
+                "SP_006:905023"
+              ],
+              "visible_qpc": 67674.2452243,
+              "touch_qpc": 67674.8215803,
+              "edge_max_ms": 16.7079,
+              "inside_over_150": [],
+              "edge_over_150": []
+            }
+          },
+          "diagnostic_overlap": false
+        },
+        {
+          "batch": "r1.level6",
+          "tick": 2164,
+          "begin": 67681.9490891,
+          "end": 67682.520485,
+          "seats": {
+            "1": {
+              "frames": 33,
+              "p95_ms": 16.892,
+              "p99_ms": 17.1,
+              "max_ms": 17.1609,
+              "over_50": 0,
+              "over_150": 0,
+              "mode": "level/level/3",
+              "cards": [
+                "SP_003:905073",
+                "SP_011:905040",
+                "SP_006:905023"
+              ],
+              "visible_qpc": 67681.9490891,
+              "touch_qpc": 67682.5277569,
+              "edge_max_ms": 16.6905,
+              "inside_over_150": [],
+              "edge_over_150": []
+            },
+            "2": {
+              "frames": 33,
+              "p95_ms": 16.759,
+              "p99_ms": 16.775,
+              "max_ms": 16.7805,
+              "over_50": 0,
+              "over_150": 0,
+              "mode": "level/level/3",
+              "cards": [
+                "SP_003:905073",
+                "SP_011:905040",
+                "SP_006:905023"
+              ],
+              "visible_qpc": 67681.9363825,
+              "touch_qpc": 67682.5321377,
+              "edge_max_ms": 16.6913,
+              "inside_over_150": [],
+              "edge_over_150": []
+            },
+            "3": {
+              "frames": 32,
+              "p95_ms": 17.166,
+              "p99_ms": 38.423,
+              "max_ms": 47.7478,
+              "over_50": 0,
+              "over_150": 0,
+              "mode": "level/level/3",
+              "cards": [
+                "SP_003:905073",
+                "SP_011:905040",
+                "SP_006:905023"
+              ],
+              "visible_qpc": 67681.9487684,
+              "touch_qpc": 67682.5260786,
+              "edge_max_ms": 16.696,
+              "inside_over_150": [],
+              "edge_over_150": []
+            },
+            "4": {
+              "frames": 33,
+              "p95_ms": 17.9,
+              "p99_ms": 23.594,
+              "max_ms": 25.4646,
+              "over_50": 0,
+              "over_150": 0,
+              "mode": "level/level/3",
+              "cards": [
+                "SP_003:905073",
+                "SP_011:905040",
+                "SP_006:905023"
+              ],
+              "visible_qpc": 67681.9447385,
+              "touch_qpc": 67682.520485,
+              "edge_max_ms": 16.7058,
+              "inside_over_150": [],
+              "edge_over_150": []
+            }
+          },
+          "diagnostic_overlap": false
+        },
+        {
+          "batch": "r1.level7",
+          "tick": 2434,
+          "begin": 67696.1367352,
+          "end": 67696.7259238,
+          "seats": {
+            "1": {
+              "frames": 6,
+              "p95_ms": 359.079,
+              "p99_ms": 439.407,
+              "max_ms": 459.4891,
+              "over_50": 2,
+              "over_150": 1,
+              "mode": "level/level/3",
+              "cards": [
+                "SP_011:905040",
+                "SP_006:905023",
+                "SP_007:905138"
+              ],
+              "visible_qpc": 67696.1321554,
+              "touch_qpc": 67696.7781796,
+              "edge_max_ms": 16.9153,
+              "inside_over_150": [
+                [
+                  67696.2062095,
+                  67696.6656986,
+                  459.4891
+                ]
+              ],
+              "edge_over_150": []
+            },
+            "2": {
+              "frames": 7,
+              "p95_ms": 332.807,
+              "p99_ms": 421.388,
+              "max_ms": 443.5335,
+              "over_50": 2,
+              "over_150": 1,
+              "mode": "level/level/3",
+              "cards": [
+                "SP_011:905040",
+                "SP_006:905023",
+                "SP_007:905138"
+              ],
+              "visible_qpc": 67696.1367352,
+              "touch_qpc": 67696.7817683,
+              "edge_max_ms": 16.7206,
+              "inside_over_150": [
+                [
+                  67696.2496993,
+                  67696.6932328,
+                  443.5335
+                ]
+              ],
+              "edge_over_150": []
+            },
+            "3": {
+              "frames": 33,
+              "p95_ms": 29.927,
+              "p99_ms": 43.992,
+              "max_ms": 48.9032,
+              "over_50": 0,
+              "over_150": 0,
+              "mode": "level/level/3",
+              "cards": [
+                "SP_011:905040",
+                "SP_006:905023",
+                "SP_007:905138"
+              ],
+              "visible_qpc": 67696.1310599,
+              "touch_qpc": 67696.7259238,
+              "edge_max_ms": 16.7065,
+              "inside_over_150": [],
+              "edge_over_150": []
+            },
+            "4": {
+              "frames": 35,
+              "p95_ms": 25.341,
+              "p99_ms": 27.445,
+              "max_ms": 28.1197,
+              "over_50": 0,
+              "over_150": 0,
+              "mode": "level/level/3",
+              "cards": [
+                "SP_011:905040",
+                "SP_006:905023",
+                "SP_007:905138"
+              ],
+              "visible_qpc": 67696.1270632,
+              "touch_qpc": 67696.7372184,
+              "edge_max_ms": 16.7079,
+              "inside_over_150": [],
+              "edge_over_150": []
+            }
+          },
+          "diagnostic_overlap": false
+        },
+        {
+          "batch": "r1.level8",
+          "tick": 2832,
+          "begin": 67716.7767349,
+          "end": 67717.3775866,
+          "seats": {
+            "1": {
+              "frames": 33,
+              "p95_ms": 24.57,
+              "p99_ms": 42.52,
+              "max_ms": 45.5217,
+              "over_50": 0,
+              "over_150": 0,
+              "mode": "level/level/3",
+              "cards": [
+                "UG_006:0",
+                "UG_007:0",
+                "UG_008:0"
+              ],
+              "visible_qpc": 67716.7669619,
+              "touch_qpc": 67717.3775866,
+              "edge_max_ms": 16.7667,
+              "inside_over_150": [],
+              "edge_over_150": []
+            },
+            "2": {
+              "frames": 35,
+              "p95_ms": 16.736,
+              "p99_ms": 16.788,
+              "max_ms": 16.8098,
+              "over_50": 0,
+              "over_150": 0,
+              "mode": "level/level/3",
+              "cards": [
+                "UG_006:0",
+                "UG_007:0",
+                "UG_008:0"
+              ],
+              "visible_qpc": 67716.7719094,
+              "touch_qpc": 67717.3807414,
+              "edge_max_ms": 16.7547,
+              "inside_over_150": [],
+              "edge_over_150": []
+            },
+            "3": {
+              "frames": 35,
+              "p95_ms": 16.759,
+              "p99_ms": 19.07,
+              "max_ms": 20.2377,
+              "over_50": 0,
+              "over_150": 0,
+              "mode": "level/level/3",
+              "cards": [
+                "UG_006:0",
+                "UG_007:0",
+                "UG_008:0"
+              ],
+              "visible_qpc": 67716.7652207,
+              "touch_qpc": 67717.3910047,
+              "edge_max_ms": 16.7437,
+              "inside_over_150": [],
+              "edge_over_150": []
+            },
+            "4": {
+              "frames": 33,
+              "p95_ms": 22.221,
+              "p99_ms": 44.717,
+              "max_ms": 51.4888,
+              "over_50": 1,
+              "over_150": 0,
+              "mode": "level/level/3",
+              "cards": [
+                "UG_006:0",
+                "UG_007:0",
+                "UG_008:0"
+              ],
+              "visible_qpc": 67716.7767349,
+              "touch_qpc": 67717.3856726,
+              "edge_max_ms": 16.6881,
+              "inside_over_150": [],
+              "edge_over_150": []
+            }
+          },
+          "diagnostic_overlap": false
+        },
+        {
+          "batch": "r1.level9",
+          "tick": 2954,
+          "begin": 67723.6410275,
+          "end": 67724.2364161,
+          "seats": {
+            "1": {
+              "frames": 34,
+              "p95_ms": 16.734,
+              "p99_ms": 16.747,
+              "max_ms": 16.7518,
+              "over_50": 0,
+              "over_150": 0,
+              "mode": "level/level/3",
+              "cards": [
+                "SP_011:905040",
+                "SP_018:905024",
+                "SP_006:905023"
+              ],
+              "visible_qpc": 67723.6347266,
+              "touch_qpc": 67724.2439835,
+              "edge_max_ms": 17.2924,
+              "inside_over_150": [],
+              "edge_over_150": []
+            },
+            "2": {
+              "frames": 34,
+              "p95_ms": 16.736,
+              "p99_ms": 16.748,
+              "max_ms": 16.7518,
+              "over_50": 0,
+              "over_150": 0,
+              "mode": "level/level/3",
+              "cards": [
+                "SP_011:905040",
+                "SP_018:905024",
+                "SP_006:905023"
+              ],
+              "visible_qpc": 67723.6410275,
+              "touch_qpc": 67724.2475619,
+              "edge_max_ms": 17.2566,
+              "inside_over_150": [],
+              "edge_over_150": []
+            },
+            "3": {
+              "frames": 35,
+              "p95_ms": 17.892,
+              "p99_ms": 18.443,
+              "max_ms": 18.6842,
+              "over_50": 0,
+              "over_150": 0,
+              "mode": "level/level/3",
+              "cards": [
+                "SP_011:905040",
+                "SP_018:905024",
+                "SP_006:905023"
+              ],
+              "visible_qpc": 67723.6339093,
+              "touch_qpc": 67724.2416756,
+              "edge_max_ms": 21.5906,
+              "inside_over_150": [],
+              "edge_over_150": []
+            },
+            "4": {
+              "frames": 34,
+              "p95_ms": 16.736,
+              "p99_ms": 16.755,
+              "max_ms": 16.7575,
+              "over_50": 0,
+              "over_150": 0,
+              "mode": "level/level/3",
+              "cards": [
+                "SP_011:905040",
+                "SP_018:905024",
+                "SP_006:905023"
+              ],
+              "visible_qpc": 67723.6265015,
+              "touch_qpc": 67724.2364161,
+              "edge_max_ms": 16.7064,
+              "inside_over_150": [],
+              "edge_over_150": []
+            }
+          },
+          "diagnostic_overlap": false
+        },
+        {
+          "batch": "r1.level10",
+          "tick": 3298,
+          "begin": 67741.5466655,
+          "end": 67742.1189613,
+          "seats": {
+            "1": {
+              "frames": 33,
+              "p95_ms": 16.828,
+              "p99_ms": 19.59,
+              "max_ms": 20.8867,
+              "over_50": 0,
+              "over_150": 0,
+              "mode": "level/level/3",
+              "cards": [
+                "SP_018:905024",
+                "SP_007:905138",
+                "SP_013:905036"
+              ],
+              "visible_qpc": 67741.5379415,
+              "touch_qpc": 67742.1266577,
+              "edge_max_ms": 16.622,
+              "inside_over_150": [],
+              "edge_over_150": []
+            },
+            "2": {
+              "frames": 33,
+              "p95_ms": 16.726,
+              "p99_ms": 20.905,
+              "max_ms": 22.8665,
+              "over_50": 0,
+              "over_150": 0,
+              "mode": "level/level/3",
+              "cards": [
+                "SP_018:905024",
+                "SP_006:905023",
+                "SP_007:905138"
+              ],
+              "visible_qpc": 67741.5462516,
+              "touch_qpc": 67742.1300145,
+              "edge_max_ms": 16.6581,
+              "inside_over_150": [],
+              "edge_over_150": []
+            },
+            "3": {
+              "frames": 32,
+              "p95_ms": 16.71,
+              "p99_ms": 16.717,
+              "max_ms": 16.7181,
+              "over_50": 0,
+              "over_150": 0,
+              "mode": "level/level/3",
+              "cards": [
+                "SP_018:905024",
+                "SP_006:905023",
+                "SP_007:905138"
+              ],
+              "visible_qpc": 67741.534294,
+              "touch_qpc": 67742.1233148,
+              "edge_max_ms": 70.3525,
+              "inside_over_150": [],
+              "edge_over_150": []
+            },
+            "4": {
+              "frames": 33,
+              "p95_ms": 16.715,
+              "p99_ms": 19.397,
+              "max_ms": 20.6585,
+              "over_50": 0,
+              "over_150": 0,
+              "mode": "level/level/3",
+              "cards": [
+                "SP_018:905024",
+                "SP_006:905023",
+                "SP_007:905138"
+              ],
+              "visible_qpc": 67741.5466655,
+              "touch_qpc": 67742.1189613,
+              "edge_max_ms": 16.7092,
+              "inside_over_150": [],
+              "edge_over_150": []
+            }
+          },
+          "diagnostic_overlap": false
+        },
+        {
+          "batch": "r1.level11",
+          "tick": 3488,
+          "begin": 67751.7492966,
+          "end": 67752.3303704,
+          "seats": {
+            "1": {
+              "frames": 34,
+              "p95_ms": 25.303,
+              "p99_ms": 28.277,
+              "max_ms": 29.411,
+              "over_50": 0,
+              "over_150": 0,
+              "mode": "level/level/3",
+              "cards": [
+                "SP_007:905138",
+                "SP_013:905036",
+                "SP_003:905073"
+              ],
+              "visible_qpc": 67751.7404122,
+              "touch_qpc": 67752.3436973,
+              "edge_max_ms": 17.2647,
+              "inside_over_150": [],
+              "edge_over_150": []
+            },
+            "2": {
+              "frames": 33,
+              "p95_ms": 25.162,
+              "p99_ms": 28.318,
+              "max_ms": 29.4155,
+              "over_50": 0,
+              "over_150": 0,
+              "mode": "level/level/3",
+              "cards": [
+                "SP_006:905023",
+                "SP_007:905138",
+                "SP_005:905088"
+              ],
+              "visible_qpc": 67751.7467295,
+              "touch_qpc": 67752.3303704,
+              "edge_max_ms": 17.0514,
+              "inside_over_150": [],
+              "edge_over_150": []
+            },
+            "3": {
+              "frames": 34,
+              "p95_ms": 27.315,
+              "p99_ms": 30.093,
+              "max_ms": 30.2438,
+              "over_50": 0,
+              "over_150": 0,
+              "mode": "level/level/3",
+              "cards": [
+                "SP_006:905023",
+                "SP_007:905138",
+                "SP_005:905088"
+              ],
+              "visible_qpc": 67751.7377406,
+              "touch_qpc": 67752.3399112,
+              "edge_max_ms": 16.7306,
+              "inside_over_150": [],
+              "edge_over_150": []
+            },
+            "4": {
+              "frames": 6,
+              "p95_ms": 374.188,
+              "p99_ms": 469.262,
+              "max_ms": 493.0306,
+              "over_50": 1,
+              "over_150": 1,
+              "mode": "level/level/3",
+              "cards": [
+                "SP_006:905023",
+                "SP_007:905138",
+                "SP_005:905088"
+              ],
+              "visible_qpc": 67751.7492966,
+              "touch_qpc": 67752.3855827,
+              "edge_max_ms": 34.071,
+              "inside_over_150": [
+                [
+                  67751.7780465,
+                  67752.2710771,
+                  493.0306
+                ]
+              ],
+              "edge_over_150": []
+            }
+          },
+          "diagnostic_overlap": false
+        },
+        {
+          "batch": "r1.level12",
+          "tick": 3790,
+          "begin": 67767.5837701,
+          "end": 67768.1681224,
+          "seats": {
+            "1": {
+              "frames": 34,
+              "p95_ms": 16.813,
+              "p99_ms": 16.945,
+              "max_ms": 16.9915,
+              "over_50": 0,
+              "over_150": 0,
+              "mode": "level/level/3",
+              "cards": [
+                "UG_006:0",
+                "UG_007:0",
+                "UG_008:0"
+              ],
+              "visible_qpc": 67767.5751188,
+              "touch_qpc": 67768.1748714,
+              "edge_max_ms": 16.7031,
+              "inside_over_150": [],
+              "edge_over_150": []
+            },
+            "2": {
+              "frames": 33,
+              "p95_ms": 17.538,
+              "p99_ms": 37.4,
+              "max_ms": 46.1838,
+              "over_50": 0,
+              "over_150": 0,
+              "mode": "level/level/3",
+              "cards": [
+                "UG_006:0",
+                "UG_007:0",
+                "UG_008:0"
+              ],
+              "visible_qpc": 67767.5789551,
+              "touch_qpc": 67768.1793875,
+              "edge_max_ms": 16.7056,
+              "inside_over_150": [],
+              "edge_over_150": []
+            },
+            "3": {
+              "frames": 34,
+              "p95_ms": 16.734,
+              "p99_ms": 16.738,
+              "max_ms": 16.7384,
+              "over_50": 0,
+              "over_150": 0,
+              "mode": "level/level/3",
+              "cards": [
+                "UG_006:0",
+                "UG_007:0",
+                "UG_008:0"
+              ],
+              "visible_qpc": 67767.5790227,
+              "touch_qpc": 67768.1730267,
+              "edge_max_ms": 26.5983,
+              "inside_over_150": [],
+              "edge_over_150": []
+            },
+            "4": {
+              "frames": 34,
+              "p95_ms": 16.724,
+              "p99_ms": 16.732,
+              "max_ms": 16.7362,
+              "over_50": 0,
+              "over_150": 0,
+              "mode": "level/level/3",
+              "cards": [
+                "UG_006:0",
+                "UG_007:0",
+                "UG_008:0"
+              ],
+              "visible_qpc": 67767.5837701,
+              "touch_qpc": 67768.1681224,
+              "edge_max_ms": 33.5099,
+              "inside_over_150": [],
+              "edge_over_150": []
+            }
+          },
+          "diagnostic_overlap": false
+        },
+        {
+          "batch": "r1.EV_002",
+          "tick": 3866,
+          "begin": 67772.0397225,
+          "end": 67772.6341105,
+          "seats": {
+            "1": {
+              "frames": 35,
+              "p95_ms": 16.834,
+              "p99_ms": 17.019,
+              "max_ms": 17.0394,
+              "over_50": 0,
+              "over_150": 0,
+              "mode": "event/imprint/2",
+              "cards": [
+                "AU_007:905088",
+                "AU_008:905023"
+              ],
+              "visible_qpc": 67772.0336568,
+              "touch_qpc": 67772.6419818,
+              "edge_max_ms": 16.6941,
+              "inside_over_150": [],
+              "edge_over_150": []
+            },
+            "2": {
+              "frames": 34,
+              "p95_ms": 16.855,
+              "p99_ms": 42.868,
+              "max_ms": 55.6191,
+              "over_50": 1,
+              "over_150": 0,
+              "mode": "event/imprint/3",
+              "cards": [
+                "AU_014:905073",
+                "AU_007:905088",
+                "AU_008:905023"
+              ],
+              "visible_qpc": 67772.0397225,
+              "touch_qpc": 67772.6457887,
+              "edge_max_ms": 16.6636,
+              "inside_over_150": [],
+              "edge_over_150": []
+            },
+            "3": {
+              "frames": 35,
+              "p95_ms": 16.841,
+              "p99_ms": 16.987,
+              "max_ms": 16.994,
+              "over_50": 0,
+              "over_150": 0,
+              "mode": "event/imprint/2",
+              "cards": [
+                "AU_007:905088",
+                "AU_008:905023"
+              ],
+              "visible_qpc": 67772.0343794,
+              "touch_qpc": 67772.6387039,
+              "edge_max_ms": 16.6727,
+              "inside_over_150": [],
+              "edge_over_150": []
+            },
+            "4": {
+              "frames": 35,
+              "p95_ms": 16.764,
+              "p99_ms": 16.928,
+              "max_ms": 16.9559,
+              "over_50": 0,
+              "over_150": 0,
+              "mode": "event/imprint/3",
+              "cards": [
+                "AU_014:905073",
+                "AU_007:905088",
+                "AU_008:905023"
+              ],
+              "visible_qpc": 67772.0298386,
+              "touch_qpc": 67772.6341105,
+              "edge_max_ms": 26.6773,
+              "inside_over_150": [],
+              "edge_over_150": []
+            }
+          },
+          "diagnostic_overlap": false
+        },
+        {
+          "batch": "r1.level13",
+          "tick": 3926,
+          "begin": 67775.7353562,
+          "end": 67776.3290527,
+          "seats": {
+            "1": {
+              "frames": 34,
+              "p95_ms": 19.105,
+              "p99_ms": 35.903,
+              "max_ms": 42.1498,
+              "over_50": 0,
+              "over_150": 0,
+              "mode": "level/level/3",
+              "cards": [
+                "SP_013:905036",
+                "SP_003:905073",
+                "SP_018:905024"
+              ],
+              "visible_qpc": 67775.732286,
+              "touch_qpc": 67776.3414942,
+              "edge_max_ms": 16.5278,
+              "inside_over_150": [],
+              "edge_over_150": []
+            },
+            "2": {
+              "frames": 35,
+              "p95_ms": 16.82,
+              "p99_ms": 33.401,
+              "max_ms": 41.9093,
+              "over_50": 0,
+              "over_150": 0,
+              "mode": "level/level/3",
+              "cards": [
+                "SP_005:905088",
+                "SP_013:905036",
+                "SP_003:905073"
+              ],
+              "visible_qpc": 67775.7353562,
+              "touch_qpc": 67776.3290527,
+              "edge_max_ms": 16.6365,
+              "inside_over_150": [],
+              "edge_over_150": []
+            },
+            "3": {
+              "frames": 35,
+              "p95_ms": 16.799,
+              "p99_ms": 16.87,
+              "max_ms": 16.8909,
+              "over_50": 0,
+              "over_150": 0,
+              "mode": "level/level/3",
+              "cards": [
+                "SP_005:905088",
+                "SP_013:905036",
+                "SP_003:905073"
+              ],
+              "visible_qpc": 67775.7315236,
+              "touch_qpc": 67776.3388798,
+              "edge_max_ms": 16.6365,
+              "inside_over_150": [],
+              "edge_over_150": []
+            },
+            "4": {
+              "frames": 35,
+              "p95_ms": 16.856,
+              "p99_ms": 22.537,
+              "max_ms": 25.44,
+              "over_50": 0,
+              "over_150": 0,
+              "mode": "level/level/3",
+              "cards": [
+                "SP_005:905088",
+                "SP_013:905036",
+                "SP_003:905073"
+              ],
+              "visible_qpc": 67775.7266106,
+              "touch_qpc": 67776.3343352,
+              "edge_max_ms": 16.6355,
+              "inside_over_150": [],
+              "edge_over_150": []
+            }
+          },
+          "diagnostic_overlap": false
+        },
+        {
+          "batch": "r1.level14",
+          "tick": 4676,
+          "begin": 67813.9812098,
+          "end": 67814.5653026,
+          "seats": {
+            "1": {
+              "frames": 34,
+              "p95_ms": 16.78,
+              "p99_ms": 16.867,
+              "max_ms": 16.8816,
+              "over_50": 0,
+              "over_150": 0,
+              "mode": "level/level/3",
+              "cards": [
+                "SP_013:905036",
+                "SP_003:905073",
+                "SP_018:905024"
+              ],
+              "visible_qpc": 67813.9812098,
+              "touch_qpc": 67814.5716826,
+              "edge_max_ms": 16.5579,
+              "inside_over_150": [],
+              "edge_over_150": []
+            },
+            "2": {
+              "frames": 34,
+              "p95_ms": 16.712,
+              "p99_ms": 16.739,
+              "max_ms": 16.7464,
+              "over_50": 0,
+              "over_150": 0,
+              "mode": "level/level/3",
+              "cards": [
+                "SP_013:905036",
+                "SP_001:905074",
+                "SP_003:905073"
+              ],
+              "visible_qpc": 67813.9674582,
+              "touch_qpc": 67814.5772257,
+              "edge_max_ms": 16.6056,
+              "inside_over_150": [],
+              "edge_over_150": []
+            },
+            "3": {
+              "frames": 33,
+              "p95_ms": 17.55,
+              "p99_ms": 27.858,
+              "max_ms": 32.1661,
+              "over_50": 0,
+              "over_150": 0,
+              "mode": "level/level/3",
+              "cards": [
+                "SP_013:905036",
+                "SP_001:905074",
+                "SP_003:905073"
+              ],
+              "visible_qpc": 67813.9794003,
+              "touch_qpc": 67814.5704116,
+              "edge_max_ms": 16.6422,
+              "inside_over_150": [],
+              "edge_over_150": []
+            },
+            "4": {
+              "frames": 34,
+              "p95_ms": 16.726,
+              "p99_ms": 16.737,
+              "max_ms": 16.738,
+              "over_50": 0,
+              "over_150": 0,
+              "mode": "level/level/3",
+              "cards": [
+                "SP_013:905036",
+                "SP_001:905074",
+                "SP_003:905073"
+              ],
+              "visible_qpc": 67813.9764274,
+              "touch_qpc": 67814.5653026,
+              "edge_max_ms": 27.9901,
+              "inside_over_150": [],
+              "edge_over_150": []
+            }
+          },
+          "diagnostic_overlap": false
+        },
+        {
+          "batch": "r1.level15",
+          "tick": 5010,
+          "begin": 67831.3455716,
+          "end": 67831.9269875,
+          "seats": {
+            "1": {
+              "frames": 34,
+              "p95_ms": 16.784,
+              "p99_ms": 16.9,
+              "max_ms": 16.9319,
+              "over_50": 0,
+              "over_150": 0,
+              "mode": "level/level/3",
+              "cards": [
+                "SP_003:905073",
+                "SP_018:905024",
+                "SP_007:905138"
+              ],
+              "visible_qpc": 67831.3377808,
+              "touch_qpc": 67831.9379917,
+              "edge_max_ms": 24.1465,
+              "inside_over_150": [],
+              "edge_over_150": []
+            },
+            "2": {
+              "frames": 34,
+              "p95_ms": 16.782,
+              "p99_ms": 24.28,
+              "max_ms": 27.9479,
+              "over_50": 0,
+              "over_150": 0,
+              "mode": "level/level/3",
+              "cards": [
+                "SP_001:905074",
+                "SP_003:905073",
+                "SP_011:905040"
+              ],
+              "visible_qpc": 67831.3455716,
+              "touch_qpc": 67831.9269875,
+              "edge_max_ms": 32.7809,
+              "inside_over_150": [],
+              "edge_over_150": []
+            },
+            "3": {
+              "frames": 34,
+              "p95_ms": 16.741,
+              "p99_ms": 16.811,
+              "max_ms": 16.8382,
+              "over_50": 0,
+              "over_150": 0,
+              "mode": "level/level/3",
+              "cards": [
+                "SP_001:905074",
+                "SP_003:905073",
+                "SP_011:905040"
+              ],
+              "visible_qpc": 67831.3325403,
+              "touch_qpc": 67831.9365412,
+              "edge_max_ms": 20.42,
+              "inside_over_150": [],
+              "edge_over_150": []
+            },
+            "4": {
+              "frames": 34,
+              "p95_ms": 16.777,
+              "p99_ms": 16.826,
+              "max_ms": 16.8484,
+              "over_50": 0,
+              "over_150": 0,
+              "mode": "level/level/3",
+              "cards": [
+                "SP_001:905074",
+                "SP_003:905073",
+                "SP_011:905040"
+              ],
+              "visible_qpc": 67831.3260296,
+              "touch_qpc": 67831.9320321,
+              "edge_max_ms": 20.5649,
+              "inside_over_150": [],
+              "edge_over_150": []
+            }
+          },
+          "diagnostic_overlap": false
+        },
+        {
+          "batch": "r1.level16",
+          "tick": 5458,
+          "begin": 67854.4548707,
+          "end": 67855.0318653,
+          "seats": {
+            "1": {
+              "frames": 5,
+              "p95_ms": 386.071,
+              "p99_ms": 454.827,
+              "max_ms": 472.0159,
+              "over_50": 1,
+              "over_150": 1,
+              "mode": "level/level/3",
+              "cards": [
+                "UG_006:0",
+                "UG_007:0",
+                "UG_008:0"
+              ],
+              "visible_qpc": 67854.4492242,
+              "touch_qpc": 67855.0710276,
+              "edge_max_ms": 16.8189,
+              "inside_over_150": [
+                [
+                  67854.4976622,
+                  67854.9696781,
+                  472.0159
+                ]
+              ],
+              "edge_over_150": []
+            },
+            "2": {
+              "frames": 34,
+              "p95_ms": 28.379,
+              "p99_ms": 30.165,
+              "max_ms": 30.4105,
+              "over_50": 0,
+              "over_150": 0,
+              "mode": "level/level/3",
+              "cards": [
+                "UG_006:0",
+                "UG_007:0",
+                "UG_008:0"
+              ],
+              "visible_qpc": 67854.4548707,
+              "touch_qpc": 67855.032283,
+              "edge_max_ms": 16.7715,
+              "inside_over_150": [],
+              "edge_over_150": []
+            },
+            "3": {
+              "frames": 3,
+              "p95_ms": 16.746,
+              "p99_ms": 16.751,
+              "max_ms": 16.7523,
+              "over_50": 0,
+              "over_150": 0,
+              "mode": "level/level/3",
+              "cards": [
+                "UG_006:0",
+                "UG_007:0",
+                "UG_008:0"
+              ],
+              "visible_qpc": 67854.4495567,
+              "touch_qpc": 67855.2364729,
+              "edge_max_ms": 708.4742,
+              "inside_over_150": [],
+              "edge_over_150": [
+                [
+                  67854.5050856,
+                  67855.2135598,
+                  708.4742
+                ]
+              ]
+            },
+            "4": {
+              "frames": 33,
+              "p95_ms": 27.274,
+              "p99_ms": 28.179,
+              "max_ms": 28.4029,
+              "over_50": 0,
+              "over_150": 0,
+              "mode": "level/level/3",
+              "cards": [
+                "UG_006:0",
+                "UG_007:0",
+                "UG_008:0"
+              ],
+              "visible_qpc": 67854.4442897,
+              "touch_qpc": 67855.0318653,
+              "edge_max_ms": 18.6726,
+              "inside_over_150": [],
+              "edge_over_150": []
+            }
+          },
+          "diagnostic_overlap": false
+        },
+        {
+          "batch": "r1.level17",
+          "tick": 5848,
+          "begin": 67874.8701835,
+          "end": 67875.4306251,
+          "seats": {
+            "1": {
+              "frames": 33,
+              "p95_ms": 19.591,
+              "p99_ms": 27.449,
+              "max_ms": 29.1324,
+              "over_50": 0,
+              "over_150": 0,
+              "mode": "level/level/3",
+              "cards": [
+                "SP_007:905138",
+                "SP_013:905036",
+                "SP_003:905073"
+              ],
+              "visible_qpc": 67874.8513392,
+              "touch_qpc": 67875.4366293,
+              "edge_max_ms": 16.7373,
+              "inside_over_150": [],
+              "edge_over_150": []
+            },
+            "2": {
+              "frames": 30,
+              "p95_ms": 16.735,
+              "p99_ms": 58.937,
+              "max_ms": 76.1737,
+              "over_50": 1,
+              "over_150": 0,
+              "mode": "level/level/3",
+              "cards": [
+                "SP_011:905040",
+                "SP_018:905024",
+                "SP_002:905040"
+              ],
+              "visible_qpc": 67874.8701835,
+              "touch_qpc": 67875.4412889,
+              "edge_max_ms": 16.742,
+              "inside_over_150": [],
+              "edge_over_150": []
+            },
+            "3": {
+              "frames": 33,
+              "p95_ms": 19.549,
+              "p99_ms": 24.402,
+              "max_ms": 24.7012,
+              "over_50": 0,
+              "over_150": 0,
+              "mode": "level/level/3",
+              "cards": [
+                "SP_011:905040",
+                "SP_007:905138",
+                "SP_001:905074"
+              ],
+              "visible_qpc": 67874.8500348,
+              "touch_qpc": 67875.4348217,
+              "edge_max_ms": 16.7407,
+              "inside_over_150": [],
+              "edge_over_150": []
+            },
+            "4": {
+              "frames": 34,
+              "p95_ms": 16.745,
+              "p99_ms": 21.392,
+              "max_ms": 23.674,
+              "over_50": 0,
+              "over_150": 0,
+              "mode": "level/level/3",
+              "cards": [
+                "SP_018:905024",
+                "SP_002:905040",
+                "SP_006:905023"
+              ],
+              "visible_qpc": 67874.8503902,
+              "touch_qpc": 67875.4306251,
+              "edge_max_ms": 38.2077,
+              "inside_over_150": [],
+              "edge_over_150": []
+            }
+          },
+          "diagnostic_overlap": false
+        },
+        {
+          "batch": "r1.level18",
+          "tick": 5908,
+          "begin": 67879.2463329,
+          "end": 67879.8295327,
+          "seats": {
+            "1": {
+              "frames": 34,
+              "p95_ms": 16.78,
+              "p99_ms": 16.87,
+              "max_ms": 16.8978,
+              "over_50": 0,
+              "over_150": 0,
+              "mode": "level/level/3",
+              "cards": [
+                "SP_007:905138",
+                "SP_013:905036",
+                "SP_003:905073"
+              ],
+              "visible_qpc": 67879.2294134,
+              "touch_qpc": 67879.8363124,
+              "edge_max_ms": 16.7412,
+              "inside_over_150": [],
+              "edge_over_150": []
+            },
+            "2": {
+              "frames": 34,
+              "p95_ms": 16.802,
+              "p99_ms": 23.762,
+              "max_ms": 27.1823,
+              "over_50": 0,
+              "over_150": 0,
+              "mode": "level/level/3",
+              "cards": [
+                "SP_002:905040",
+                "SP_006:905023",
+                "SP_003:905073"
+              ],
+              "visible_qpc": 67879.2349936,
+              "touch_qpc": 67879.8408887,
+              "edge_max_ms": 16.7445,
+              "inside_over_150": [],
+              "edge_over_150": []
+            },
+            "3": {
+              "frames": 35,
+              "p95_ms": 16.78,
+              "p99_ms": 25.854,
+              "max_ms": 30.5075,
+              "over_50": 0,
+              "over_150": 0,
+              "mode": "level/level/3",
+              "cards": [
+                "SP_007:905138",
+                "SP_001:905074",
+                "SP_003:905073"
+              ],
+              "visible_qpc": 67879.2295029,
+              "touch_qpc": 67879.8347594,
+              "edge_max_ms": 25.2125,
+              "inside_over_150": [],
+              "edge_over_150": []
+            },
+            "4": {
+              "frames": 34,
+              "p95_ms": 16.709,
+              "p99_ms": 16.782,
+              "max_ms": 16.8133,
+              "over_50": 0,
+              "over_150": 0,
+              "mode": "level/level/3",
+              "cards": [
+                "SP_002:905040",
+                "SP_006:905023",
+                "SP_007:905138"
+              ],
+              "visible_qpc": 67879.2463329,
+              "touch_qpc": 67879.8295327,
+              "edge_max_ms": 22.104,
+              "inside_over_150": [],
+              "edge_over_150": []
+            }
+          },
+          "diagnostic_overlap": false
+        },
+        {
+          "batch": "r1.level19",
+          "tick": 6094,
+          "begin": 67889.9505378,
+          "end": 67890.5132931,
+          "seats": {
+            "1": {
+              "frames": 33,
+              "p95_ms": 16.949,
+              "p99_ms": 24.984,
+              "max_ms": 28.7477,
+              "over_50": 0,
+              "over_150": 0,
+              "mode": "level/level/3",
+              "cards": [
+                "SP_007:905138",
+                "SP_013:905036",
+                "SP_003:905073"
+              ],
+              "visible_qpc": 67889.9505378,
+              "touch_qpc": 67890.5192412,
+              "edge_max_ms": 16.6767,
+              "inside_over_150": [],
+              "edge_over_150": []
+            },
+            "2": {
+              "frames": 32,
+              "p95_ms": 22.223,
+              "p99_ms": 31.965,
+              "max_ms": 33.4221,
+              "over_50": 0,
+              "over_150": 0,
+              "mode": "level/level/3",
+              "cards": [
+                "SP_002:905040",
+                "SP_006:905023",
+                "SP_003:905073"
+              ],
+              "visible_qpc": 67889.937394,
+              "touch_qpc": 67890.5239291,
+              "edge_max_ms": 16.7122,
+              "inside_over_150": [],
+              "edge_over_150": []
+            },
+            "3": {
+              "frames": 33,
+              "p95_ms": 16.797,
+              "p99_ms": 24.915,
+              "max_ms": 28.7042,
+              "over_50": 0,
+              "over_150": 0,
+              "mode": "level/level/3",
+              "cards": [
+                "SP_007:905138",
+                "SP_001:905074",
+                "SP_003:905073"
+              ],
+              "visible_qpc": 67889.9454322,
+              "touch_qpc": 67890.5170844,
+              "edge_max_ms": 19.202,
+              "inside_over_150": [],
+              "edge_over_150": []
+            },
+            "4": {
+              "frames": 33,
+              "p95_ms": 16.79,
+              "p99_ms": 24.898,
+              "max_ms": 28.6684,
+              "over_50": 0,
+              "over_150": 0,
+              "mode": "level/level/3",
+              "cards": [
+                "SP_002:905040",
+                "SP_004:905073",
+                "SP_006:905023"
+              ],
+              "visible_qpc": 67889.940481,
+              "touch_qpc": 67890.5132931,
+              "edge_max_ms": 27.7332,
+              "inside_over_150": [],
+              "edge_over_150": []
+            }
+          },
+          "diagnostic_overlap": false
+        },
+        {
+          "batch": "r1.level20",
+          "tick": 6448,
+          "begin": 67909.0647954,
+          "end": 67909.6241605,
+          "seats": {
+            "1": {
+              "frames": 33,
+              "p95_ms": 16.741,
+              "p99_ms": 16.844,
+              "max_ms": 16.8872,
+              "over_50": 0,
+              "over_150": 0,
+              "mode": "level/level/3",
+              "cards": [
+                "UG_006:0",
+                "UG_007:0",
+                "UG_008:0"
+              ],
+              "visible_qpc": 67909.0569329,
+              "touch_qpc": 67909.6357892,
+              "edge_max_ms": 26.1062,
+              "inside_over_150": [],
+              "edge_over_150": []
+            },
+            "2": {
+              "frames": 33,
+              "p95_ms": 16.713,
+              "p99_ms": 16.725,
+              "max_ms": 16.7308,
+              "over_50": 0,
+              "over_150": 0,
+              "mode": "level/level/3",
+              "cards": [
+                "UG_006:0",
+                "UG_007:0",
+                "UG_008:0"
+              ],
+              "visible_qpc": 67909.0632836,
+              "touch_qpc": 67909.6241605,
+              "edge_max_ms": 16.6639,
+              "inside_over_150": [],
+              "edge_over_150": []
+            },
+            "3": {
+              "frames": 31,
+              "p95_ms": 16.722,
+              "p99_ms": 17.048,
+              "max_ms": 17.184,
+              "over_50": 0,
+              "over_150": 0,
+              "mode": "level/level/3",
+              "cards": [
+                "UG_006:0",
+                "UG_007:0",
+                "UG_008:0"
+              ],
+              "visible_qpc": 67909.0647954,
+              "touch_qpc": 67909.6337121,
+              "edge_max_ms": 58.5027,
+              "inside_over_150": [],
+              "edge_over_150": []
+            },
+            "4": {
+              "frames": 33,
+              "p95_ms": 16.708,
+              "p99_ms": 16.713,
+              "max_ms": 16.7142,
+              "over_50": 0,
+              "over_150": 0,
+              "mode": "level/level/3",
+              "cards": [
+                "UG_006:0",
+                "UG_007:0",
+                "UG_008:0"
+              ],
+              "visible_qpc": 67909.0460506,
+              "touch_qpc": 67909.6292443,
+              "edge_max_ms": 16.642,
+              "inside_over_150": [],
+              "edge_over_150": []
+            }
+          },
+          "diagnostic_overlap": false
+        },
+        {
+          "batch": "r1.level21",
+          "tick": 7182,
+          "begin": 67946.4529256,
+          "end": 67947.0387456,
+          "seats": {
+            "1": {
+              "frames": 34,
+              "p95_ms": 27.839,
+              "p99_ms": 31.409,
+              "max_ms": 32.2715,
+              "over_50": 0,
+              "over_150": 0,
+              "mode": "level/level/3",
+              "cards": [
+                "SP_013:905036",
+                "SP_003:905073",
+                "SP_018:905024"
+              ],
+              "visible_qpc": 67946.4529256,
+              "touch_qpc": 67947.0511189,
+              "edge_max_ms": 31.8595,
+              "inside_over_150": [],
+              "edge_over_150": []
+            },
+            "2": {
+              "frames": 34,
+              "p95_ms": 25.332,
+              "p99_ms": 27.38,
+              "max_ms": 28.1583,
+              "over_50": 0,
+              "over_150": 0,
+              "mode": "level/level/3",
+              "cards": [
+                "SP_006:905023",
+                "SP_003:905073",
+                "SP_011:905040"
+              ],
+              "visible_qpc": 67946.4377273,
+              "touch_qpc": 67947.0387456,
+              "edge_max_ms": 16.6711,
+              "inside_over_150": [],
+              "edge_over_150": []
+            },
+            "3": {
+              "frames": 30,
+              "p95_ms": 18.934,
+              "p99_ms": 28.327,
+              "max_ms": 31.5431,
+              "over_50": 0,
+              "over_150": 0,
+              "mode": "level/level/3",
+              "cards": [
+                "SP_007:905138",
+                "SP_001:905074",
+                "SP_003:905073"
+              ],
+              "visible_qpc": 67946.4523914,
+              "touch_qpc": 67947.048528,
+              "edge_max_ms": 110.7228,
+              "inside_over_150": [],
+              "edge_over_150": []
+            },
+            "4": {
+              "frames": 35,
+              "p95_ms": 17.728,
+              "p99_ms": 25.372,
+              "max_ms": 28.402,
+              "over_50": 0,
+              "over_150": 0,
+              "mode": "level/level/3",
+              "cards": [
+                "SP_006:905023",
+                "SP_007:905138",
+                "SP_005:905088"
+              ],
+              "visible_qpc": 67946.4438907,
+              "touch_qpc": 67947.0434661,
+              "edge_max_ms": 26.5039,
+              "inside_over_150": [],
+              "edge_over_150": []
+            }
+          },
+          "diagnostic_overlap": false
+        },
+        {
+          "batch": "r1.level22",
+          "tick": 7740,
+          "begin": 67975.0751205,
+          "end": 67975.6257106,
+          "seats": {
+            "1": {
+              "frames": 28,
+              "p95_ms": 16.816,
+              "p99_ms": 20.11,
+              "max_ms": 21.3173,
+              "over_50": 0,
+              "over_150": 0,
+              "mode": "level/level/3",
+              "cards": [
+                "SP_003:905073",
+                "SP_007:905138",
+                "SP_013:905036"
+              ],
+              "visible_qpc": 67975.0706774,
+              "touch_qpc": 67975.6325776,
+              "edge_max_ms": 127.0214,
+              "inside_over_150": [],
+              "edge_over_150": []
+            },
+            "2": {
+              "frames": 33,
+              "p95_ms": 17.732,
+              "p99_ms": 18.792,
+              "max_ms": 19.2601,
+              "over_50": 0,
+              "over_150": 0,
+              "mode": "level/level/3",
+              "cards": [
+                "SP_006:905023",
+                "SP_003:905073",
+                "SP_011:905040"
+              ],
+              "visible_qpc": 67975.0751205,
+              "touch_qpc": 67975.6384646,
+              "edge_max_ms": 55.5121,
+              "inside_over_150": [],
+              "edge_over_150": []
+            },
+            "3": {
+              "frames": 29,
+              "p95_ms": 19.607,
+              "p99_ms": 21.543,
+              "max_ms": 21.5544,
+              "over_50": 0,
+              "over_150": 0,
+              "mode": "level/level/3",
+              "cards": [
+                "SP_007:905138",
+                "SP_001:905074",
+                "SP_003:905073"
+              ],
+              "visible_qpc": 67975.0717876,
+              "touch_qpc": 67975.6308268,
+              "edge_max_ms": 109.4719,
+              "inside_over_150": [],
+              "edge_over_150": []
+            },
+            "4": {
+              "frames": 32,
+              "p95_ms": 20.046,
+              "p99_ms": 24.967,
+              "max_ms": 25.3703,
+              "over_50": 0,
+              "over_150": 0,
+              "mode": "level/level/3",
+              "cards": [
+                "SP_020:905040",
+                "SP_021:905088",
+                "SP_022:905073"
+              ],
+              "visible_qpc": 67975.0553697,
+              "touch_qpc": 67975.6257106,
+              "edge_max_ms": 16.6776,
+              "inside_over_150": [],
+              "edge_over_150": []
+            }
+          },
+          "diagnostic_overlap": false
+        },
+        {
+          "batch": "r1.level23",
+          "tick": 7908,
+          "begin": 67984.140831,
+          "end": 67984.7254681,
+          "seats": {
+            "1": {
+              "frames": 34,
+              "p95_ms": 16.84,
+              "p99_ms": 20.458,
+              "max_ms": 22.1635,
+              "over_50": 0,
+              "over_150": 0,
+              "mode": "level/level/3",
+              "cards": [
+                "SP_003:905073",
+                "SP_007:905138",
+                "SP_013:905036"
+              ],
+              "visible_qpc": 67984.12902,
+              "touch_qpc": 67984.73271,
+              "edge_max_ms": 16.6705,
+              "inside_over_150": [],
+              "edge_over_150": []
+            },
+            "2": {
+              "frames": 33,
+              "p95_ms": 16.759,
+              "p99_ms": 21.951,
+              "max_ms": 24.3936,
+              "over_50": 0,
+              "over_150": 0,
+              "mode": "level/level/3",
+              "cards": [
+                "SP_006:905023",
+                "SP_003:905073",
+                "SP_011:905040"
+              ],
+              "visible_qpc": 67984.1407616,
+              "touch_qpc": 67984.7378674,
+              "edge_max_ms": 52.2012,
+              "inside_over_150": [],
+              "edge_over_150": []
+            },
+            "3": {
+              "frames": 34,
+              "p95_ms": 16.762,
+              "p99_ms": 18.347,
+              "max_ms": 19.1259,
+              "over_50": 0,
+              "over_150": 0,
+              "mode": "level/level/3",
+              "cards": [
+                "SP_007:905138",
+                "SP_001:905074",
+                "SP_003:905073"
+              ],
+              "visible_qpc": 67984.1301978,
+              "touch_qpc": 67984.7302279,
+              "edge_max_ms": 17.1099,
+              "inside_over_150": [],
+              "edge_over_150": []
+            },
+            "4": {
+              "frames": 32,
+              "p95_ms": 16.712,
+              "p99_ms": 16.733,
+              "max_ms": 16.7414,
+              "over_50": 0,
+              "over_150": 0,
+              "mode": "level/level/3",
+              "cards": [
+                "SP_022:905073",
+                "SP_003:905073",
+                "SP_006:905023"
+              ],
+              "visible_qpc": 67984.140831,
+              "touch_qpc": 67984.7254681,
+              "edge_max_ms": 78.7555,
+              "inside_over_150": [],
+              "edge_over_150": []
+            }
+          },
+          "diagnostic_overlap": false
+        },
+        {
+          "batch": "r1.level24",
+          "tick": 8918,
+          "begin": 68035.3613166,
+          "end": 68035.924251,
+          "seats": {
+            "1": {
+              "frames": 33,
+              "p95_ms": 23.967,
+              "p99_ms": 25.776,
+              "max_ms": 26.4157,
+              "over_50": 0,
+              "over_150": 0,
+              "mode": "level/level/3",
+              "cards": [
+                "UG_006:0",
+                "UG_007:0",
+                "UG_008:0"
+              ],
+              "visible_qpc": 68035.3370866,
+              "touch_qpc": 68035.9299559,
+              "edge_max_ms": 39.0466,
+              "inside_over_150": [],
+              "edge_over_150": []
+            },
+            "2": {
+              "frames": 25,
+              "p95_ms": 49.112,
+              "p99_ms": 50.855,
+              "max_ms": 51.2513,
+              "over_50": 1,
+              "over_150": 0,
+              "mode": "level/level/3",
+              "cards": [
+                "UG_006:0",
+                "UG_007:0",
+                "UG_008:0"
+              ],
+              "visible_qpc": 68035.3613166,
+              "touch_qpc": 68035.9363184,
+              "edge_max_ms": 100.7319,
+              "inside_over_150": [],
+              "edge_over_150": []
+            },
+            "3": {
+              "frames": 31,
+              "p95_ms": 16.736,
+              "p99_ms": 17.112,
+              "max_ms": 17.2655,
+              "over_50": 0,
+              "over_150": 0,
+              "mode": "level/level/3",
+              "cards": [
+                "UG_006:0",
+                "UG_007:0",
+                "UG_008:0"
+              ],
+              "visible_qpc": 68035.3455843,
+              "touch_qpc": 68035.9281929,
+              "edge_max_ms": 71.7494,
+              "inside_over_150": [],
+              "edge_over_150": []
+            },
+            "4": {
+              "frames": 32,
+              "p95_ms": 29.575,
+              "p99_ms": 41.15,
+              "max_ms": 41.624,
+              "over_50": 0,
+              "over_150": 0,
+              "mode": "level/level/3",
+              "cards": [
+                "UG_006:0",
+                "UG_007:0",
+                "UG_008:0"
+              ],
+              "visible_qpc": 68035.3430283,
+              "touch_qpc": 68035.924251,
+              "edge_max_ms": 17.352,
+              "inside_over_150": [],
+              "edge_over_150": []
+            }
+          },
+          "diagnostic_overlap": false
+        },
+        {
+          "batch": "r1.level25",
+          "tick": 9244,
+          "begin": 68052.3670026,
+          "end": 68052.9230285,
+          "seats": {
+            "1": {
+              "frames": 31,
+              "p95_ms": 20.014,
+              "p99_ms": 31.199,
+              "max_ms": 34.6316,
+              "over_50": 0,
+              "over_150": 0,
+              "mode": "level/level/3",
+              "cards": [
+                "SP_007:905138",
+                "SP_013:905036",
+                "SP_003:905073"
+              ],
+              "visible_qpc": 68052.3670026,
+              "touch_qpc": 68052.9290016,
+              "edge_max_ms": 38.6415,
+              "inside_over_150": [],
+              "edge_over_150": []
+            },
+            "2": {
+              "frames": 30,
+              "p95_ms": 36.532,
+              "p99_ms": 40.5,
+              "max_ms": 41.0601,
+              "over_50": 0,
+              "over_150": 0,
+              "mode": "level/level/3",
+              "cards": [
+                "SP_006:905023",
+                "SP_003:905073",
+                "SP_011:905040"
+              ],
+              "visible_qpc": 68052.3654368,
+              "touch_qpc": 68052.9241729,
+              "edge_max_ms": 16.673,
+              "inside_over_150": [],
+              "edge_over_150": []
+            },
+            "3": {
+              "frames": 31,
+              "p95_ms": 21.038,
+              "p99_ms": 41.36,
+              "max_ms": 48.2193,
+              "over_50": 0,
+              "over_150": 0,
+              "mode": "level/level/3",
+              "cards": [
+                "SP_007:905138",
+                "SP_001:905074",
+                "SP_003:905073"
+              ],
+              "visible_qpc": 68052.3568907,
+              "touch_qpc": 68052.9237332,
+              "edge_max_ms": 16.6738,
+              "inside_over_150": [],
+              "edge_over_150": []
+            },
+            "4": {
+              "frames": 32,
+              "p95_ms": 16.993,
+              "p99_ms": 21.568,
+              "max_ms": 23.4766,
+              "over_50": 0,
+              "over_150": 0,
+              "mode": "level/level/3",
+              "cards": [
+                "SP_006:905023",
+                "SP_007:905138",
+                "SP_003:905073"
+              ],
+              "visible_qpc": 68052.3600617,
+              "touch_qpc": 68052.9230285,
+              "edge_max_ms": 57.2688,
+              "inside_over_150": [],
+              "edge_over_150": []
+            }
+          },
+          "diagnostic_overlap": false
+        }
+      ],
+      "local_windows": [
+        {
+          "seat": "1",
+          "batch": "r1.level2",
+          "tick": 330,
+          "reward": "r1.p1.q1",
+          "mode": "level/level/3",
+          "cards": [
+            "UG_006:0",
+            "UG_007:0",
+            "UG_008:0"
+          ],
+          "picked": "UG_006",
+          "begin": 67587.4725218,
+          "end": 67588.0647857,
+          "diagnostic_overlap": false,
+          "frames": 34,
+          "p95_ms": 25.884,
+          "p99_ms": 28.784,
+          "max_ms": 29.4946,
+          "over_50": 0,
+          "over_150": 0,
+          "edge_max_ms": 16.729,
+          "inside_over_150": [],
+          "edge_over_150": []
+        },
+        {
+          "seat": "1",
+          "batch": "r1.level3",
+          "tick": 1048,
+          "reward": "r1.p1.q2",
+          "mode": "level/level/3",
+          "cards": [
+            "SP_006:905023",
+            "SP_007:905138",
+            "SP_013:905036"
+          ],
+          "picked": "SP_013",
+          "begin": 67624.0326057,
+          "end": 67624.6796016,
+          "diagnostic_overlap": false,
+          "frames": 37,
+          "p95_ms": 21.882,
+          "p99_ms": 35.075,
+          "max_ms": 40.7718,
+          "over_50": 0,
+          "over_150": 0,
+          "edge_max_ms": 16.7967,
+          "inside_over_150": [],
+          "edge_over_150": []
+        },
+        {
+          "seat": "1",
+          "batch": "r1.level4",
+          "tick": 1240,
+          "reward": "r1.p1.q3",
+          "mode": "level/level/3",
+          "cards": [
+            "UG_006:0",
+            "UG_007:0",
+            "UG_008:0"
+          ],
+          "picked": "UG_006",
+          "begin": 67634.3765886,
+          "end": 67634.980376,
+          "diagnostic_overlap": false,
+          "frames": 33,
+          "p95_ms": 21.153,
+          "p99_ms": 33.482,
+          "max_ms": 36.3022,
+          "over_50": 0,
+          "over_150": 0,
+          "edge_max_ms": 33.173,
+          "inside_over_150": [],
+          "edge_over_150": []
+        },
+        {
+          "seat": "1",
+          "batch": "r1.level5",
+          "tick": 2024,
+          "reward": "r1.p1.q4",
+          "mode": "level/level/3",
+          "cards": [
+            "SP_013:905036",
+            "SP_003:905073",
+            "SP_006:905023"
+          ],
+          "picked": "SP_013",
+          "begin": 67674.2322942,
+          "end": 67674.8278151,
+          "diagnostic_overlap": false,
+          "frames": 35,
+          "p95_ms": 16.824,
+          "p99_ms": 22.364,
+          "max_ms": 25.1477,
+          "over_50": 0,
+          "over_150": 0,
+          "edge_max_ms": 16.7145,
+          "inside_over_150": [],
+          "edge_over_150": []
+        },
+        {
+          "seat": "1",
+          "batch": "r1.level6",
+          "tick": 2164,
+          "reward": "r1.p1.q5",
+          "mode": "level/level/3",
+          "cards": [
+            "SP_003:905073",
+            "SP_011:905040",
+            "SP_006:905023"
+          ],
+          "picked": "SP_003",
+          "begin": 67681.9490891,
+          "end": 67682.5277569,
+          "diagnostic_overlap": false,
+          "frames": 34,
+          "p95_ms": 16.886,
+          "p99_ms": 17.098,
+          "max_ms": 17.1609,
+          "over_50": 0,
+          "over_150": 0,
+          "edge_max_ms": 16.6315,
+          "inside_over_150": [],
+          "edge_over_150": []
+        },
+        {
+          "seat": "1",
+          "batch": "r1.level7",
+          "tick": 2434,
+          "reward": "r1.p1.q6",
+          "mode": "level/level/3",
+          "cards": [
+            "SP_011:905040",
+            "SP_006:905023",
+            "SP_007:905138"
+          ],
+          "picked": "SP_007",
+          "begin": 67696.1321554,
+          "end": 67696.7781796,
+          "diagnostic_overlap": false,
+          "frames": 9,
+          "p95_ms": 298.832,
+          "p99_ms": 427.358,
+          "max_ms": 459.4891,
+          "over_50": 2,
+          "over_150": 1,
+          "edge_max_ms": 16.9153,
+          "inside_over_150": [
+            [
+              67696.2062095,
+              67696.6656986,
+              459.4891
+            ]
+          ],
+          "edge_over_150": []
+        },
+        {
+          "seat": "1",
+          "batch": "r1.level8",
+          "tick": 2832,
+          "reward": "r1.p1.q7",
+          "mode": "level/level/3",
+          "cards": [
+            "UG_006:0",
+            "UG_007:0",
+            "UG_008:0"
+          ],
+          "picked": "UG_006",
+          "begin": 67716.7669619,
+          "end": 67717.3775866,
+          "diagnostic_overlap": false,
+          "frames": 34,
+          "p95_ms": 23.605,
+          "p99_ms": 42.426,
+          "max_ms": 45.5217,
+          "over_50": 0,
+          "over_150": 0,
+          "edge_max_ms": 16.6695,
+          "inside_over_150": [],
+          "edge_over_150": []
+        },
+        {
+          "seat": "1",
+          "batch": "r1.level9",
+          "tick": 2954,
+          "reward": "r1.p1.q8",
+          "mode": "level/level/3",
+          "cards": [
+            "SP_011:905040",
+            "SP_018:905024",
+            "SP_006:905023"
+          ],
+          "picked": "SP_018",
+          "begin": 67723.6347266,
+          "end": 67724.2439835,
+          "diagnostic_overlap": false,
+          "frames": 36,
+          "p95_ms": 16.74,
+          "p99_ms": 17.103,
+          "max_ms": 17.2924,
+          "over_50": 0,
+          "over_150": 0,
+          "edge_max_ms": 16.6532,
+          "inside_over_150": [],
+          "edge_over_150": []
+        },
+        {
+          "seat": "1",
+          "batch": "r1.level10",
+          "tick": 3298,
+          "reward": "r1.p1.q9",
+          "mode": "level/level/3",
+          "cards": [
+            "SP_018:905024",
+            "SP_007:905138",
+            "SP_013:905036"
+          ],
+          "picked": "SP_013",
+          "begin": 67741.5379415,
+          "end": 67742.1266577,
+          "diagnostic_overlap": false,
+          "frames": 35,
+          "p95_ms": 16.827,
+          "p99_ms": 19.509,
+          "max_ms": 20.8867,
+          "over_50": 0,
+          "over_150": 0,
+          "edge_max_ms": 17.1535,
+          "inside_over_150": [],
+          "edge_over_150": []
+        },
+        {
+          "seat": "1",
+          "batch": "r1.level11",
+          "tick": 3488,
+          "reward": "r1.p1.q10",
+          "mode": "level/level/3",
+          "cards": [
+            "SP_007:905138",
+            "SP_013:905036",
+            "SP_003:905073"
+          ],
+          "picked": "SP_013",
+          "begin": 67751.7404122,
+          "end": 67752.3436973,
+          "diagnostic_overlap": false,
+          "frames": 35,
+          "p95_ms": 25.252,
+          "p99_ms": 28.243,
+          "max_ms": 29.411,
+          "over_50": 0,
+          "over_150": 0,
+          "edge_max_ms": 17.2647,
+          "inside_over_150": [],
+          "edge_over_150": []
+        },
+        {
+          "seat": "1",
+          "batch": "r1.level12",
+          "tick": 3790,
+          "reward": "r1.p1.q11",
+          "mode": "level/level/3",
+          "cards": [
+            "UG_006:0",
+            "UG_007:0",
+            "UG_008:0"
+          ],
+          "picked": "UG_006",
+          "begin": 67767.5751188,
+          "end": 67768.1748714,
+          "diagnostic_overlap": false,
+          "frames": 35,
+          "p95_ms": 16.81,
+          "p99_ms": 16.944,
+          "max_ms": 16.9915,
+          "over_50": 0,
+          "over_150": 0,
+          "edge_max_ms": 16.6457,
+          "inside_over_150": [],
+          "edge_over_150": []
+        },
+        {
+          "seat": "1",
+          "batch": "r1.EV_002",
+          "tick": 3866,
+          "reward": "r1.p1.q12",
+          "mode": "event/imprint/2",
+          "cards": [
+            "AU_007:905088",
+            "AU_008:905023"
+          ],
+          "picked": "AU_007",
+          "begin": 67772.0336568,
+          "end": 67772.6419818,
+          "diagnostic_overlap": false,
+          "frames": 36,
+          "p95_ms": 16.824,
+          "p99_ms": 17.018,
+          "max_ms": 17.0394,
+          "over_50": 0,
+          "over_150": 0,
+          "edge_max_ms": 16.6941,
+          "inside_over_150": [],
+          "edge_over_150": []
+        },
+        {
+          "seat": "1",
+          "batch": "r1.level13",
+          "tick": 3926,
+          "reward": "r1.p1.q13",
+          "mode": "level/level/3",
+          "cards": [
+            "SP_013:905036",
+            "SP_003:905073",
+            "SP_018:905024"
+          ],
+          "picked": "SP_013",
+          "begin": 67775.732286,
+          "end": 67776.3414942,
+          "diagnostic_overlap": false,
+          "frames": 35,
+          "p95_ms": 18.789,
+          "p99_ms": 35.713,
+          "max_ms": 42.1498,
+          "over_50": 0,
+          "over_150": 0,
+          "edge_max_ms": 16.8372,
+          "inside_over_150": [],
+          "edge_over_150": []
+        },
+        {
+          "seat": "1",
+          "batch": "r1.level14",
+          "tick": 4676,
+          "reward": "r1.p1.q14",
+          "mode": "level/level/3",
+          "cards": [
+            "SP_013:905036",
+            "SP_003:905073",
+            "SP_018:905024"
+          ],
+          "picked": "SP_013",
+          "begin": 67813.9812098,
+          "end": 67814.5716826,
+          "diagnostic_overlap": false,
+          "frames": 34,
+          "p95_ms": 16.78,
+          "p99_ms": 16.867,
+          "max_ms": 16.8816,
+          "over_50": 0,
+          "over_150": 0,
+          "edge_max_ms": 16.5579,
+          "inside_over_150": [],
+          "edge_over_150": []
+        },
+        {
+          "seat": "1",
+          "batch": "r1.level15",
+          "tick": 5010,
+          "reward": "r1.p1.q15",
+          "mode": "level/level/3",
+          "cards": [
+            "SP_003:905073",
+            "SP_018:905024",
+            "SP_007:905138"
+          ],
+          "picked": "SP_018",
+          "begin": 67831.3377808,
+          "end": 67831.9379917,
+          "diagnostic_overlap": false,
+          "frames": 35,
+          "p95_ms": 16.864,
+          "p99_ms": 21.694,
+          "max_ms": 24.1465,
+          "over_50": 0,
+          "over_150": 0,
+          "edge_max_ms": 16.841,
+          "inside_over_150": [],
+          "edge_over_150": []
+        },
+        {
+          "seat": "1",
+          "batch": "r1.level16",
+          "tick": 5458,
+          "reward": "r1.p1.q16",
+          "mode": "level/level/3",
+          "cards": [
+            "UG_006:0",
+            "UG_007:0",
+            "UG_008:0"
+          ],
+          "picked": "UG_006",
+          "begin": 67854.4492242,
+          "end": 67855.0710276,
+          "diagnostic_overlap": false,
+          "frames": 7,
+          "p95_ms": 343.098,
+          "p99_ms": 446.232,
+          "max_ms": 472.0159,
+          "over_50": 1,
+          "over_150": 1,
+          "edge_max_ms": 16.8189,
+          "inside_over_150": [
+            [
+              67854.4976622,
+              67854.9696781,
+              472.0159
+            ]
+          ],
+          "edge_over_150": []
+        },
+        {
+          "seat": "1",
+          "batch": "r1.attune1.7",
+          "tick": 5848,
+          "reward": "r1.p1.q18",
+          "mode": "attune/attune/2",
+          "cards": [
+            "EL_1:905024",
+            "EL_4:905074"
+          ],
+          "picked": "EL_1",
+          "begin": 67875.5378627,
+          "end": 67876.136491,
+          "diagnostic_overlap": false,
+          "frames": 35,
+          "p95_ms": 16.805,
+          "p99_ms": 16.956,
+          "max_ms": 17.0313,
+          "over_50": 0,
+          "over_150": 0,
+          "edge_max_ms": 16.7736,
+          "inside_over_150": [],
+          "edge_over_150": []
+        },
+        {
+          "seat": "1",
+          "batch": "r1.level17",
+          "tick": 5848,
+          "reward": "r1.p1.q17",
+          "mode": "level/level/3",
+          "cards": [
+            "SP_007:905138",
+            "SP_013:905036",
+            "SP_003:905073"
+          ],
+          "picked": "SP_013",
+          "begin": 67874.8513392,
+          "end": 67875.4366293,
+          "diagnostic_overlap": false,
+          "frames": 34,
+          "p95_ms": 19.235,
+          "p99_ms": 27.396,
+          "max_ms": 29.1324,
+          "over_50": 0,
+          "over_150": 0,
+          "edge_max_ms": 16.7373,
+          "inside_over_150": [],
+          "edge_over_150": []
+        },
+        {
+          "seat": "1",
+          "batch": "r1.level18",
+          "tick": 5908,
+          "reward": "r1.p1.q19",
+          "mode": "level/level/3",
+          "cards": [
+            "SP_007:905138",
+            "SP_013:905036",
+            "SP_003:905073"
+          ],
+          "picked": "SP_013",
+          "begin": 67879.2294134,
+          "end": 67879.8363124,
+          "diagnostic_overlap": false,
+          "frames": 35,
+          "p95_ms": 16.778,
+          "p99_ms": 16.869,
+          "max_ms": 16.8978,
+          "over_50": 0,
+          "over_150": 0,
+          "edge_max_ms": 16.7412,
+          "inside_over_150": [],
+          "edge_over_150": []
+        },
+        {
+          "seat": "1",
+          "batch": "r1.level19",
+          "tick": 6094,
+          "reward": "r1.p1.q20",
+          "mode": "level/level/3",
+          "cards": [
+            "SP_007:905138",
+            "SP_013:905036",
+            "SP_003:905073"
+          ],
+          "picked": "SP_013",
+          "begin": 67889.9505378,
+          "end": 67890.5192412,
+          "diagnostic_overlap": false,
+          "frames": 33,
+          "p95_ms": 16.949,
+          "p99_ms": 24.984,
+          "max_ms": 28.7477,
+          "over_50": 0,
+          "over_150": 0,
+          "edge_max_ms": 16.6767,
+          "inside_over_150": [],
+          "edge_over_150": []
+        },
+        {
+          "seat": "1",
+          "batch": "r1.level20",
+          "tick": 6448,
+          "reward": "r1.p1.q21",
+          "mode": "level/level/3",
+          "cards": [
+            "UG_006:0",
+            "UG_007:0",
+            "UG_008:0"
+          ],
+          "picked": "UG_006",
+          "begin": 67909.0569329,
+          "end": 67909.6357892,
+          "diagnostic_overlap": false,
+          "frames": 33,
+          "p95_ms": 16.741,
+          "p99_ms": 16.844,
+          "max_ms": 16.8872,
+          "over_50": 0,
+          "over_150": 0,
+          "edge_max_ms": 26.1062,
+          "inside_over_150": [],
+          "edge_over_150": []
+        },
+        {
+          "seat": "1",
+          "batch": "r1.level21",
+          "tick": 7182,
+          "reward": "r1.p1.q22",
+          "mode": "level/level/3",
+          "cards": [
+            "SP_013:905036",
+            "SP_003:905073",
+            "SP_018:905024"
+          ],
+          "picked": "SP_013",
+          "begin": 67946.4529256,
+          "end": 67947.0511189,
+          "diagnostic_overlap": false,
+          "frames": 34,
+          "p95_ms": 27.839,
+          "p99_ms": 31.409,
+          "max_ms": 32.2715,
+          "over_50": 0,
+          "over_150": 0,
+          "edge_max_ms": 31.8595,
+          "inside_over_150": [],
+          "edge_over_150": []
+        },
+        {
+          "seat": "1",
+          "batch": "r1.level22",
+          "tick": 7740,
+          "reward": "r1.p1.q23",
+          "mode": "level/level/3",
+          "cards": [
+            "SP_003:905073",
+            "SP_007:905138",
+            "SP_013:905036"
+          ],
+          "picked": "SP_013",
+          "begin": 67975.0706774,
+          "end": 67975.6325776,
+          "diagnostic_overlap": false,
+          "frames": 28,
+          "p95_ms": 16.816,
+          "p99_ms": 20.11,
+          "max_ms": 21.3173,
+          "over_50": 0,
+          "over_150": 0,
+          "edge_max_ms": 127.0214,
+          "inside_over_150": [],
+          "edge_over_150": []
+        },
+        {
+          "seat": "1",
+          "batch": "r1.level23",
+          "tick": 7908,
+          "reward": "r1.p1.q24",
+          "mode": "level/level/3",
+          "cards": [
+            "SP_003:905073",
+            "SP_007:905138",
+            "SP_013:905036"
+          ],
+          "picked": "SP_013",
+          "begin": 67984.12902,
+          "end": 67984.73271,
+          "diagnostic_overlap": false,
+          "frames": 35,
+          "p95_ms": 16.829,
+          "p99_ms": 20.406,
+          "max_ms": 22.1635,
+          "over_50": 0,
+          "over_150": 0,
+          "edge_max_ms": 16.6244,
+          "inside_over_150": [],
+          "edge_over_150": []
+        },
+        {
+          "seat": "1",
+          "batch": "r1.level24",
+          "tick": 8918,
+          "reward": "r1.p1.q25",
+          "mode": "level/level/3",
+          "cards": [
+            "UG_006:0",
+            "UG_007:0",
+            "UG_008:0"
+          ],
+          "picked": "UG_006",
+          "begin": 68035.3370866,
+          "end": 68035.9299559,
+          "diagnostic_overlap": false,
+          "frames": 35,
+          "p95_ms": 25.015,
+          "p99_ms": 34.752,
+          "max_ms": 39.0466,
+          "over_50": 0,
+          "over_150": 0,
+          "edge_max_ms": 31.9834,
+          "inside_over_150": [],
+          "edge_over_150": []
+        },
+        {
+          "seat": "1",
+          "batch": "r1.level25",
+          "tick": 9244,
+          "reward": "r1.p1.q26",
+          "mode": "level/level/3",
+          "cards": [
+            "SP_007:905138",
+            "SP_013:905036",
+            "SP_003:905073"
+          ],
+          "picked": "SP_013",
+          "begin": 68052.3670026,
+          "end": 68052.9290016,
+          "diagnostic_overlap": false,
+          "frames": 31,
+          "p95_ms": 20.014,
+          "p99_ms": 31.199,
+          "max_ms": 34.6316,
+          "over_50": 0,
+          "over_150": 0,
+          "edge_max_ms": 38.6415,
+          "inside_over_150": [],
+          "edge_over_150": []
+        },
+        {
+          "seat": "2",
+          "batch": "r1.level2",
+          "tick": 330,
+          "reward": "r1.p2.q1",
+          "mode": "level/level/3",
+          "cards": [
+            "UG_006:0",
+            "UG_007:0",
+            "UG_008:0"
+          ],
+          "picked": "UG_006",
+          "begin": 67587.4993595,
+          "end": 67588.0698255,
+          "diagnostic_overlap": false,
+          "frames": 32,
+          "p95_ms": 25.93,
+          "p99_ms": 28.562,
+          "max_ms": 29.2129,
+          "over_50": 0,
+          "over_150": 0,
+          "edge_max_ms": 16.6045,
+          "inside_over_150": [],
+          "edge_over_150": []
+        },
+        {
+          "seat": "2",
+          "batch": "r1.level3",
+          "tick": 1048,
+          "reward": "r1.p2.q2",
+          "mode": "level/level/3",
+          "cards": [
+            "SP_006:905023",
+            "SP_007:905138",
+            "SP_013:905036"
+          ],
+          "picked": "SP_006",
+          "begin": 67624.0370622,
+          "end": 67624.685156,
+          "diagnostic_overlap": false,
+          "frames": 37,
+          "p95_ms": 21.889,
+          "p99_ms": 35.871,
+          "max_ms": 42.0217,
+          "over_50": 0,
+          "over_150": 0,
+          "edge_max_ms": 16.8009,
+          "inside_over_150": [],
+          "edge_over_150": []
+        },
+        {
+          "seat": "2",
+          "batch": "r1.level4",
+          "tick": 1240,
+          "reward": "r1.p2.q3",
+          "mode": "level/level/3",
+          "cards": [
+            "UG_006:0",
+            "UG_007:0",
+            "UG_008:0"
+          ],
+          "picked": "UG_006",
+          "begin": 67634.3917795,
+          "end": 67634.9841721,
+          "diagnostic_overlap": false,
+          "frames": 33,
+          "p95_ms": 20.409,
+          "p99_ms": 26.85,
+          "max_ms": 29.3628,
+          "over_50": 0,
+          "over_150": 0,
+          "edge_max_ms": 33.3168,
+          "inside_over_150": [],
+          "edge_over_150": []
+        },
+        {
+          "seat": "2",
+          "batch": "r1.level5",
+          "tick": 2024,
+          "reward": "r1.p2.q4",
+          "mode": "level/level/3",
+          "cards": [
+            "SP_013:905036",
+            "SP_003:905073",
+            "SP_006:905023"
+          ],
+          "picked": "SP_006",
+          "begin": 67674.2365523,
+          "end": 67674.8323512,
+          "diagnostic_overlap": false,
+          "frames": 34,
+          "p95_ms": 21.516,
+          "p99_ms": 25.78,
+          "max_ms": 25.973,
+          "over_50": 0,
+          "over_150": 0,
+          "edge_max_ms": 16.6514,
+          "inside_over_150": [],
+          "edge_over_150": []
+        },
+        {
+          "seat": "2",
+          "batch": "r1.level6",
+          "tick": 2164,
+          "reward": "r1.p2.q5",
+          "mode": "level/level/3",
+          "cards": [
+            "SP_003:905073",
+            "SP_011:905040",
+            "SP_006:905023"
+          ],
+          "picked": "SP_011",
+          "begin": 67681.9363825,
+          "end": 67682.5321377,
+          "diagnostic_overlap": false,
+          "frames": 35,
+          "p95_ms": 16.758,
+          "p99_ms": 16.775,
+          "max_ms": 16.7805,
+          "over_50": 0,
+          "over_150": 0,
+          "edge_max_ms": 16.6327,
+          "inside_over_150": [],
+          "edge_over_150": []
+        },
+        {
+          "seat": "2",
+          "batch": "r1.level7",
+          "tick": 2434,
+          "reward": "r1.p2.q6",
+          "mode": "level/level/3",
+          "cards": [
+            "SP_011:905040",
+            "SP_006:905023",
+            "SP_007:905138"
+          ],
+          "picked": "SP_006",
+          "begin": 67696.1367352,
+          "end": 67696.7817683,
+          "diagnostic_overlap": false,
+          "frames": 10,
+          "p95_ms": 277.444,
+          "p99_ms": 410.316,
+          "max_ms": 443.5335,
+          "over_50": 2,
+          "over_150": 1,
+          "edge_max_ms": 16.7206,
+          "inside_over_150": [
+            [
+              67696.2496993,
+              67696.6932328,
+              443.5335
+            ]
+          ],
+          "edge_over_150": []
+        },
+        {
+          "seat": "2",
+          "batch": "r1.level8",
+          "tick": 2832,
+          "reward": "r1.p2.q7",
+          "mode": "level/level/3",
+          "cards": [
+            "UG_006:0",
+            "UG_007:0",
+            "UG_008:0"
+          ],
+          "picked": "UG_006",
+          "begin": 67716.7719094,
+          "end": 67717.3807414,
+          "diagnostic_overlap": false,
+          "frames": 36,
+          "p95_ms": 16.747,
+          "p99_ms": 16.791,
+          "max_ms": 16.8098,
+          "over_50": 0,
+          "over_150": 0,
+          "edge_max_ms": 16.6697,
+          "inside_over_150": [],
+          "edge_over_150": []
+        },
+        {
+          "seat": "2",
+          "batch": "r1.level9",
+          "tick": 2954,
+          "reward": "r1.p2.q8",
+          "mode": "level/level/3",
+          "cards": [
+            "SP_011:905040",
+            "SP_018:905024",
+            "SP_006:905023"
+          ],
+          "picked": "SP_006",
+          "begin": 67723.6410275,
+          "end": 67724.2475619,
+          "diagnostic_overlap": false,
+          "frames": 35,
+          "p95_ms": 16.735,
+          "p99_ms": 16.748,
+          "max_ms": 16.7518,
+          "over_50": 0,
+          "over_150": 0,
+          "edge_max_ms": 17.2566,
+          "inside_over_150": [],
+          "edge_over_150": []
+        },
+        {
+          "seat": "2",
+          "batch": "r1.level10",
+          "tick": 3298,
+          "reward": "r1.p2.q9",
+          "mode": "level/level/3",
+          "cards": [
+            "SP_018:905024",
+            "SP_006:905023",
+            "SP_007:905138"
+          ],
+          "picked": "SP_006",
+          "begin": 67741.5462516,
+          "end": 67742.1300145,
+          "diagnostic_overlap": false,
+          "frames": 34,
+          "p95_ms": 16.725,
+          "p99_ms": 20.843,
+          "max_ms": 22.8665,
+          "over_50": 0,
+          "over_150": 0,
+          "edge_max_ms": 16.7762,
+          "inside_over_150": [],
+          "edge_over_150": []
+        },
+        {
+          "seat": "2",
+          "batch": "r1.level11",
+          "tick": 3488,
+          "reward": "r1.p2.q10",
+          "mode": "level/level/3",
+          "cards": [
+            "SP_006:905023",
+            "SP_007:905138",
+            "SP_005:905088"
+          ],
+          "picked": "SP_006",
+          "begin": 67751.7467295,
+          "end": 67752.3303704,
+          "diagnostic_overlap": false,
+          "frames": 33,
+          "p95_ms": 25.162,
+          "p99_ms": 28.318,
+          "max_ms": 29.4155,
+          "over_50": 0,
+          "over_150": 0,
+          "edge_max_ms": 17.0514,
+          "inside_over_150": [],
+          "edge_over_150": []
+        },
+        {
+          "seat": "2",
+          "batch": "r1.level12",
+          "tick": 3790,
+          "reward": "r1.p2.q11",
+          "mode": "level/level/3",
+          "cards": [
+            "UG_006:0",
+            "UG_007:0",
+            "UG_008:0"
+          ],
+          "picked": "UG_006",
+          "begin": 67767.5789551,
+          "end": 67768.1793875,
+          "diagnostic_overlap": false,
+          "frames": 34,
+          "p95_ms": 17.439,
+          "p99_ms": 37.126,
+          "max_ms": 46.1838,
+          "over_50": 0,
+          "over_150": 0,
+          "edge_max_ms": 16.6512,
+          "inside_over_150": [],
+          "edge_over_150": []
+        },
+        {
+          "seat": "2",
+          "batch": "r1.EV_002",
+          "tick": 3866,
+          "reward": "r1.p2.q12",
+          "mode": "event/imprint/3",
+          "cards": [
+            "AU_014:905073",
+            "AU_007:905088",
+            "AU_008:905023"
+          ],
+          "picked": "AU_007",
+          "begin": 67772.0397225,
+          "end": 67772.6457887,
+          "diagnostic_overlap": false,
+          "frames": 35,
+          "p95_ms": 16.846,
+          "p99_ms": 42.482,
+          "max_ms": 55.6191,
+          "over_50": 1,
+          "over_150": 0,
+          "edge_max_ms": 16.6641,
+          "inside_over_150": [],
+          "edge_over_150": []
+        },
+        {
+          "seat": "2",
+          "batch": "r1.level13",
+          "tick": 3926,
+          "reward": "r1.p2.q13",
+          "mode": "level/level/3",
+          "cards": [
+            "SP_005:905088",
+            "SP_013:905036",
+            "SP_003:905073"
+          ],
+          "picked": "SP_003",
+          "begin": 67775.7353562,
+          "end": 67776.3290527,
+          "diagnostic_overlap": false,
+          "frames": 35,
+          "p95_ms": 16.82,
+          "p99_ms": 33.401,
+          "max_ms": 41.9093,
+          "over_50": 0,
+          "over_150": 0,
+          "edge_max_ms": 16.6365,
+          "inside_over_150": [],
+          "edge_over_150": []
+        },
+        {
+          "seat": "2",
+          "batch": "r1.level14",
+          "tick": 4676,
+          "reward": "r1.p2.q14",
+          "mode": "level/level/3",
+          "cards": [
+            "SP_013:905036",
+            "SP_001:905074",
+            "SP_003:905073"
+          ],
+          "picked": "SP_003",
+          "begin": 67813.9674582,
+          "end": 67814.5772257,
+          "diagnostic_overlap": false,
+          "frames": 36,
+          "p95_ms": 16.71,
+          "p99_ms": 16.739,
+          "max_ms": 16.7464,
+          "over_50": 0,
+          "over_150": 0,
+          "edge_max_ms": 16.6708,
+          "inside_over_150": [],
+          "edge_over_150": []
+        },
+        {
+          "seat": "2",
+          "batch": "r1.level15",
+          "tick": 5010,
+          "reward": "r1.p2.q15",
+          "mode": "level/level/3",
+          "cards": [
+            "SP_001:905074",
+            "SP_003:905073",
+            "SP_011:905040"
+          ],
+          "picked": "SP_011",
+          "begin": 67831.3455716,
+          "end": 67831.9269875,
+          "diagnostic_overlap": false,
+          "frames": 34,
+          "p95_ms": 16.782,
+          "p99_ms": 24.28,
+          "max_ms": 27.9479,
+          "over_50": 0,
+          "over_150": 0,
+          "edge_max_ms": 32.7809,
+          "inside_over_150": [],
+          "edge_over_150": []
+        },
+        {
+          "seat": "2",
+          "batch": "r1.level16",
+          "tick": 5458,
+          "reward": "r1.p2.q16",
+          "mode": "level/level/3",
+          "cards": [
+            "UG_006:0",
+            "UG_007:0",
+            "UG_008:0"
+          ],
+          "picked": "UG_006",
+          "begin": 67854.4548707,
+          "end": 67855.032283,
+          "diagnostic_overlap": false,
+          "frames": 34,
+          "p95_ms": 28.379,
+          "p99_ms": 30.165,
+          "max_ms": 30.4105,
+          "over_50": 0,
+          "over_150": 0,
+          "edge_max_ms": 16.7715,
+          "inside_over_150": [],
+          "edge_over_150": []
+        },
+        {
+          "seat": "2",
+          "batch": "r1.level17",
+          "tick": 5848,
+          "reward": "r1.p2.q17",
+          "mode": "level/level/3",
+          "cards": [
+            "SP_011:905040",
+            "SP_018:905024",
+            "SP_002:905040"
+          ],
+          "picked": "SP_002",
+          "begin": 67874.8701835,
+          "end": 67875.4412889,
+          "diagnostic_overlap": false,
+          "frames": 31,
+          "p95_ms": 16.74,
+          "p99_ms": 58.344,
+          "max_ms": 76.1737,
+          "over_50": 1,
+          "over_150": 0,
+          "edge_max_ms": 16.6537,
+          "inside_over_150": [],
+          "edge_over_150": []
+        },
+        {
+          "seat": "2",
+          "batch": "r1.attune2.7",
+          "tick": 5908,
+          "reward": "r1.p2.q19",
+          "mode": "attune/attune/2",
+          "cards": [
+            "EL_1:905024",
+            "EL_4:905074"
+          ],
+          "picked": "EL_1",
+          "begin": 67879.9268397,
+          "end": 67880.5254832,
+          "diagnostic_overlap": false,
+          "frames": 35,
+          "p95_ms": 16.771,
+          "p99_ms": 16.812,
+          "max_ms": 16.8118,
+          "over_50": 0,
+          "over_150": 0,
+          "edge_max_ms": 16.698,
+          "inside_over_150": [],
+          "edge_over_150": []
+        },
+        {
+          "seat": "2",
+          "batch": "r1.level18",
+          "tick": 5908,
+          "reward": "r1.p2.q18",
+          "mode": "level/level/3",
+          "cards": [
+            "SP_002:905040",
+            "SP_006:905023",
+            "SP_003:905073"
+          ],
+          "picked": "SP_006",
+          "begin": 67879.2349936,
+          "end": 67879.8408887,
+          "diagnostic_overlap": false,
+          "frames": 36,
+          "p95_ms": 16.8,
+          "p99_ms": 23.555,
+          "max_ms": 27.1823,
+          "over_50": 0,
+          "over_150": 0,
+          "edge_max_ms": 16.6452,
+          "inside_over_150": [],
+          "edge_over_150": []
+        },
+        {
+          "seat": "2",
+          "batch": "r1.level19",
+          "tick": 6094,
+          "reward": "r1.p2.q20",
+          "mode": "level/level/3",
+          "cards": [
+            "SP_002:905040",
+            "SP_006:905023",
+            "SP_003:905073"
+          ],
+          "picked": "SP_006",
+          "begin": 67889.937394,
+          "end": 67890.5239291,
+          "diagnostic_overlap": false,
+          "frames": 34,
+          "p95_ms": 21.042,
+          "p99_ms": 31.871,
+          "max_ms": 33.4221,
+          "over_50": 0,
+          "over_150": 0,
+          "edge_max_ms": 16.6946,
+          "inside_over_150": [],
+          "edge_over_150": []
+        },
+        {
+          "seat": "2",
+          "batch": "r1.level20",
+          "tick": 6448,
+          "reward": "r1.p2.q21",
+          "mode": "level/level/3",
+          "cards": [
+            "UG_006:0",
+            "UG_007:0",
+            "UG_008:0"
+          ],
+          "picked": "UG_006",
+          "begin": 67909.0632836,
+          "end": 67909.6241605,
+          "diagnostic_overlap": false,
+          "frames": 33,
+          "p95_ms": 16.713,
+          "p99_ms": 16.725,
+          "max_ms": 16.7308,
+          "over_50": 0,
+          "over_150": 0,
+          "edge_max_ms": 16.6639,
+          "inside_over_150": [],
+          "edge_over_150": []
+        },
+        {
+          "seat": "2",
+          "batch": "r1.level21",
+          "tick": 7182,
+          "reward": "r1.p2.q22",
+          "mode": "level/level/3",
+          "cards": [
+            "SP_006:905023",
+            "SP_003:905073",
+            "SP_011:905040"
+          ],
+          "picked": "SP_006",
+          "begin": 67946.4377273,
+          "end": 67947.0387456,
+          "diagnostic_overlap": false,
+          "frames": 35,
+          "p95_ms": 25.296,
+          "p99_ms": 27.357,
+          "max_ms": 28.1583,
+          "over_50": 0,
+          "over_150": 0,
+          "edge_max_ms": 22.4436,
+          "inside_over_150": [],
+          "edge_over_150": []
+        },
+        {
+          "seat": "2",
+          "batch": "r1.level22",
+          "tick": 7740,
+          "reward": "r1.p2.q23",
+          "mode": "level/level/3",
+          "cards": [
+            "SP_006:905023",
+            "SP_003:905073",
+            "SP_011:905040"
+          ],
+          "picked": "SP_006",
+          "begin": 67975.0751205,
+          "end": 67975.6384646,
+          "diagnostic_overlap": false,
+          "frames": 33,
+          "p95_ms": 17.732,
+          "p99_ms": 18.792,
+          "max_ms": 19.2601,
+          "over_50": 0,
+          "over_150": 0,
+          "edge_max_ms": 55.5121,
+          "inside_over_150": [],
+          "edge_over_150": []
+        },
+        {
+          "seat": "2",
+          "batch": "r1.level23",
+          "tick": 7908,
+          "reward": "r1.p2.q24",
+          "mode": "level/level/3",
+          "cards": [
+            "SP_006:905023",
+            "SP_003:905073",
+            "SP_011:905040"
+          ],
+          "picked": "SP_006",
+          "begin": 67984.1407616,
+          "end": 67984.7378674,
+          "diagnostic_overlap": false,
+          "frames": 34,
+          "p95_ms": 16.759,
+          "p99_ms": 21.875,
+          "max_ms": 24.3936,
+          "over_50": 0,
+          "over_150": 0,
+          "edge_max_ms": 52.2012,
+          "inside_over_150": [],
+          "edge_over_150": []
+        },
+        {
+          "seat": "2",
+          "batch": "r1.level24",
+          "tick": 8918,
+          "reward": "r1.p2.q25",
+          "mode": "level/level/3",
+          "cards": [
+            "UG_006:0",
+            "UG_007:0",
+            "UG_008:0"
+          ],
+          "picked": "UG_006",
+          "begin": 68035.3613166,
+          "end": 68035.9363184,
+          "diagnostic_overlap": false,
+          "frames": 26,
+          "p95_ms": 48.991,
+          "p99_ms": 50.838,
+          "max_ms": 51.2513,
+          "over_50": 1,
+          "over_150": 0,
+          "edge_max_ms": 100.7319,
+          "inside_over_150": [],
+          "edge_over_150": []
+        },
+        {
+          "seat": "2",
+          "batch": "r1.level25",
+          "tick": 9244,
+          "reward": "r1.p2.q26",
+          "mode": "level/level/3",
+          "cards": [
+            "SP_006:905023",
+            "SP_003:905073",
+            "SP_011:905040"
+          ],
+          "picked": "SP_006",
+          "begin": 68052.3654368,
+          "end": 68052.9241729,
+          "diagnostic_overlap": false,
+          "frames": 30,
+          "p95_ms": 36.532,
+          "p99_ms": 40.5,
+          "max_ms": 41.0601,
+          "over_50": 0,
+          "over_150": 0,
+          "edge_max_ms": 16.673,
+          "inside_over_150": [],
+          "edge_over_150": []
+        },
+        {
+          "seat": "3",
+          "batch": "r1.level2",
+          "tick": 330,
+          "reward": "r1.p3.q1",
+          "mode": "level/level/3",
+          "cards": [
+            "UG_006:0",
+            "UG_007:0",
+            "UG_008:0"
+          ],
+          "picked": "UG_006",
+          "begin": 67587.4923543,
+          "end": 67588.0631025,
+          "diagnostic_overlap": false,
+          "frames": 32,
+          "p95_ms": 28.719,
+          "p99_ms": 37.833,
+          "max_ms": 41.6668,
+          "over_50": 0,
+          "over_150": 0,
+          "edge_max_ms": 16.9027,
+          "inside_over_150": [],
+          "edge_over_150": []
+        },
+        {
+          "seat": "3",
+          "batch": "r1.level3",
+          "tick": 1048,
+          "reward": "r1.p3.q2",
+          "mode": "level/level/3",
+          "cards": [
+            "SP_006:905023",
+            "SP_007:905138",
+            "SP_013:905036"
+          ],
+          "picked": "SP_007",
+          "begin": 67624.0333806,
+          "end": 67624.6781823,
+          "diagnostic_overlap": false,
+          "frames": 10,
+          "p95_ms": 282.107,
+          "p99_ms": 443.169,
+          "max_ms": 483.4348,
+          "over_50": 1,
+          "over_150": 1,
+          "edge_max_ms": 16.7976,
+          "inside_over_150": [
+            [
+              67624.0970494,
+              67624.5804842,
+              483.4348
+            ]
+          ],
+          "edge_over_150": []
+        },
+        {
+          "seat": "3",
+          "batch": "r1.level4",
+          "tick": 1240,
+          "reward": "r1.p3.q3",
+          "mode": "level/level/3",
+          "cards": [
+            "UG_006:0",
+            "UG_007:0",
+            "UG_008:0"
+          ],
+          "picked": "UG_006",
+          "begin": 67634.3758715,
+          "end": 67634.9791464,
+          "diagnostic_overlap": false,
+          "frames": 33,
+          "p95_ms": 19.09,
+          "p99_ms": 27.258,
+          "max_ms": 29.529,
+          "over_50": 0,
+          "over_150": 0,
+          "edge_max_ms": 33.3219,
+          "inside_over_150": [],
+          "edge_over_150": []
+        },
+        {
+          "seat": "3",
+          "batch": "r1.level5",
+          "tick": 2024,
+          "reward": "r1.p3.q4",
+          "mode": "level/level/3",
+          "cards": [
+            "SP_013:905036",
+            "SP_003:905073",
+            "SP_006:905023"
+          ],
+          "picked": "SP_003",
+          "begin": 67674.2496697,
+          "end": 67674.8270935,
+          "diagnostic_overlap": false,
+          "frames": 32,
+          "p95_ms": 21.659,
+          "p99_ms": 44.828,
+          "max_ms": 53.5654,
+          "over_50": 1,
+          "over_150": 0,
+          "edge_max_ms": 16.7025,
+          "inside_over_150": [],
+          "edge_over_150": []
+        },
+        {
+          "seat": "3",
+          "batch": "r1.level6",
+          "tick": 2164,
+          "reward": "r1.p3.q5",
+          "mode": "level/level/3",
+          "cards": [
+            "SP_003:905073",
+            "SP_011:905040",
+            "SP_006:905023"
+          ],
+          "picked": "SP_003",
+          "begin": 67681.9487684,
+          "end": 67682.5260786,
+          "diagnostic_overlap": false,
+          "frames": 33,
+          "p95_ms": 17.12,
+          "p99_ms": 38.122,
+          "max_ms": 47.7478,
+          "over_50": 0,
+          "over_150": 0,
+          "edge_max_ms": 16.6335,
+          "inside_over_150": [],
+          "edge_over_150": []
+        },
+        {
+          "seat": "3",
+          "batch": "r1.level7",
+          "tick": 2434,
+          "reward": "r1.p3.q6",
+          "mode": "level/level/3",
+          "cards": [
+            "SP_011:905040",
+            "SP_006:905023",
+            "SP_007:905138"
+          ],
+          "picked": "SP_007",
+          "begin": 67696.1310599,
+          "end": 67696.7259238,
+          "diagnostic_overlap": false,
+          "frames": 33,
+          "p95_ms": 29.927,
+          "p99_ms": 43.992,
+          "max_ms": 48.9032,
+          "over_50": 0,
+          "over_150": 0,
+          "edge_max_ms": 16.7065,
+          "inside_over_150": [],
+          "edge_over_150": []
+        },
+        {
+          "seat": "3",
+          "batch": "r1.level8",
+          "tick": 2832,
+          "reward": "r1.p3.q7",
+          "mode": "level/level/3",
+          "cards": [
+            "UG_006:0",
+            "UG_007:0",
+            "UG_008:0"
+          ],
+          "picked": "UG_006",
+          "begin": 67716.7652207,
+          "end": 67717.3910047,
+          "diagnostic_overlap": false,
+          "frames": 37,
+          "p95_ms": 16.756,
+          "p99_ms": 19.001,
+          "max_ms": 20.2377,
+          "over_50": 0,
+          "over_150": 0,
+          "edge_max_ms": 16.6755,
+          "inside_over_150": [],
+          "edge_over_150": []
+        },
+        {
+          "seat": "3",
+          "batch": "r1.level9",
+          "tick": 2954,
+          "reward": "r1.p3.q8",
+          "mode": "level/level/3",
+          "cards": [
+            "SP_011:905040",
+            "SP_018:905024",
+            "SP_006:905023"
+          ],
+          "picked": "SP_011",
+          "begin": 67723.6339093,
+          "end": 67724.2416756,
+          "diagnostic_overlap": false,
+          "frames": 35,
+          "p95_ms": 17.892,
+          "p99_ms": 18.443,
+          "max_ms": 18.6842,
+          "over_50": 0,
+          "over_150": 0,
+          "edge_max_ms": 21.5906,
+          "inside_over_150": [],
+          "edge_over_150": []
+        },
+        {
+          "seat": "3",
+          "batch": "r1.level10",
+          "tick": 3298,
+          "reward": "r1.p3.q9",
+          "mode": "level/level/3",
+          "cards": [
+            "SP_018:905024",
+            "SP_006:905023",
+            "SP_007:905138"
+          ],
+          "picked": "SP_007",
+          "begin": 67741.534294,
+          "end": 67742.1233148,
+          "diagnostic_overlap": false,
+          "frames": 32,
+          "p95_ms": 16.71,
+          "p99_ms": 16.717,
+          "max_ms": 16.7181,
+          "over_50": 0,
+          "over_150": 0,
+          "edge_max_ms": 70.3525,
+          "inside_over_150": [],
+          "edge_over_150": []
+        },
+        {
+          "seat": "3",
+          "batch": "r1.level11",
+          "tick": 3488,
+          "reward": "r1.p3.q10",
+          "mode": "level/level/3",
+          "cards": [
+            "SP_006:905023",
+            "SP_007:905138",
+            "SP_005:905088"
+          ],
+          "picked": "SP_007",
+          "begin": 67751.7377406,
+          "end": 67752.3399112,
+          "diagnostic_overlap": false,
+          "frames": 35,
+          "p95_ms": 27.125,
+          "p99_ms": 30.089,
+          "max_ms": 30.2438,
+          "over_50": 0,
+          "over_150": 0,
+          "edge_max_ms": 16.6675,
+          "inside_over_150": [],
+          "edge_over_150": []
+        },
+        {
+          "seat": "3",
+          "batch": "r1.level12",
+          "tick": 3790,
+          "reward": "r1.p3.q11",
+          "mode": "level/level/3",
+          "cards": [
+            "UG_006:0",
+            "UG_007:0",
+            "UG_008:0"
+          ],
+          "picked": "UG_006",
+          "begin": 67767.5790227,
+          "end": 67768.1730267,
+          "diagnostic_overlap": false,
+          "frames": 34,
+          "p95_ms": 16.734,
+          "p99_ms": 16.738,
+          "max_ms": 16.7384,
+          "over_50": 0,
+          "over_150": 0,
+          "edge_max_ms": 26.5983,
+          "inside_over_150": [],
+          "edge_over_150": []
+        },
+        {
+          "seat": "3",
+          "batch": "r1.EV_002",
+          "tick": 3866,
+          "reward": "r1.p3.q12",
+          "mode": "event/imprint/2",
+          "cards": [
+            "AU_007:905088",
+            "AU_008:905023"
+          ],
+          "picked": "AU_007",
+          "begin": 67772.0343794,
+          "end": 67772.6387039,
+          "diagnostic_overlap": false,
+          "frames": 35,
+          "p95_ms": 16.841,
+          "p99_ms": 16.987,
+          "max_ms": 16.994,
+          "over_50": 0,
+          "over_150": 0,
+          "edge_max_ms": 16.6727,
+          "inside_over_150": [],
+          "edge_over_150": []
+        },
+        {
+          "seat": "3",
+          "batch": "r1.level13",
+          "tick": 3926,
+          "reward": "r1.p3.q13",
+          "mode": "level/level/3",
+          "cards": [
+            "SP_005:905088",
+            "SP_013:905036",
+            "SP_003:905073"
+          ],
+          "picked": "SP_003",
+          "begin": 67775.7315236,
+          "end": 67776.3388798,
+          "diagnostic_overlap": false,
+          "frames": 35,
+          "p95_ms": 16.799,
+          "p99_ms": 16.87,
+          "max_ms": 16.8909,
+          "over_50": 0,
+          "over_150": 0,
+          "edge_max_ms": 16.6365,
+          "inside_over_150": [],
+          "edge_over_150": []
+        },
+        {
+          "seat": "3",
+          "batch": "r1.level14",
+          "tick": 4676,
+          "reward": "r1.p3.q14",
+          "mode": "level/level/3",
+          "cards": [
+            "SP_013:905036",
+            "SP_001:905074",
+            "SP_003:905073"
+          ],
+          "picked": "SP_001",
+          "begin": 67813.9794003,
+          "end": 67814.5704116,
+          "diagnostic_overlap": false,
+          "frames": 33,
+          "p95_ms": 17.55,
+          "p99_ms": 27.858,
+          "max_ms": 32.1661,
+          "over_50": 0,
+          "over_150": 0,
+          "edge_max_ms": 16.6422,
+          "inside_over_150": [],
+          "edge_over_150": []
+        },
+        {
+          "seat": "3",
+          "batch": "r1.level15",
+          "tick": 5010,
+          "reward": "r1.p3.q15",
+          "mode": "level/level/3",
+          "cards": [
+            "SP_001:905074",
+            "SP_003:905073",
+            "SP_011:905040"
+          ],
+          "picked": "SP_001",
+          "begin": 67831.3325403,
+          "end": 67831.9365412,
+          "diagnostic_overlap": false,
+          "frames": 35,
+          "p95_ms": 16.781,
+          "p99_ms": 19.202,
+          "max_ms": 20.42,
+          "over_50": 0,
+          "over_150": 0,
+          "edge_max_ms": 16.7018,
+          "inside_over_150": [],
+          "edge_over_150": []
+        },
+        {
+          "seat": "3",
+          "batch": "r1.level16",
+          "tick": 5458,
+          "reward": "r1.p3.q16",
+          "mode": "level/level/3",
+          "cards": [
+            "UG_006:0",
+            "UG_007:0",
+            "UG_008:0"
+          ],
+          "picked": "UG_006",
+          "begin": 67854.4495567,
+          "end": 67855.2364729,
+          "diagnostic_overlap": false,
+          "frames": 6,
+          "p95_ms": 535.544,
+          "p99_ms": 673.888,
+          "max_ms": 708.4742,
+          "over_50": 1,
+          "over_150": 1,
+          "edge_max_ms": 16.7803,
+          "inside_over_150": [
+            [
+              67854.5050856,
+              67855.2135598,
+              708.4742
+            ]
+          ],
+          "edge_over_150": []
+        },
+        {
+          "seat": "3",
+          "batch": "r1.level17",
+          "tick": 5848,
+          "reward": "r1.p3.q17",
+          "mode": "level/level/3",
+          "cards": [
+            "SP_011:905040",
+            "SP_007:905138",
+            "SP_001:905074"
+          ],
+          "picked": "SP_007",
+          "begin": 67874.8500348,
+          "end": 67875.4348217,
+          "diagnostic_overlap": false,
+          "frames": 34,
+          "p95_ms": 19.198,
+          "p99_ms": 24.393,
+          "max_ms": 24.7012,
+          "over_50": 0,
+          "over_150": 0,
+          "edge_max_ms": 27.0092,
+          "inside_over_150": [],
+          "edge_over_150": []
+        },
+        {
+          "seat": "3",
+          "batch": "r1.level18",
+          "tick": 5908,
+          "reward": "r1.p3.q18",
+          "mode": "level/level/3",
+          "cards": [
+            "SP_007:905138",
+            "SP_001:905074",
+            "SP_003:905073"
+          ],
+          "picked": "SP_007",
+          "begin": 67879.2295029,
+          "end": 67879.8347594,
+          "diagnostic_overlap": false,
+          "frames": 35,
+          "p95_ms": 16.78,
+          "p99_ms": 25.854,
+          "max_ms": 30.5075,
+          "over_50": 0,
+          "over_150": 0,
+          "edge_max_ms": 25.2125,
+          "inside_over_150": [],
+          "edge_over_150": []
+        },
+        {
+          "seat": "3",
+          "batch": "r1.attune3.7",
+          "tick": 6094,
+          "reward": "r1.p3.q20",
+          "mode": "attune/attune/2",
+          "cards": [
+            "EL_1:905024",
+            "EL_4:905074"
+          ],
+          "picked": "EL_1",
+          "begin": 67890.6353768,
+          "end": 67891.2349944,
+          "diagnostic_overlap": false,
+          "frames": 35,
+          "p95_ms": 16.749,
+          "p99_ms": 17.132,
+          "max_ms": 17.3083,
+          "over_50": 0,
+          "over_150": 0,
+          "edge_max_ms": 16.6833,
+          "inside_over_150": [],
+          "edge_over_150": []
+        },
+        {
+          "seat": "3",
+          "batch": "r1.level19",
+          "tick": 6094,
+          "reward": "r1.p3.q19",
+          "mode": "level/level/3",
+          "cards": [
+            "SP_007:905138",
+            "SP_001:905074",
+            "SP_003:905073"
+          ],
+          "picked": "SP_007",
+          "begin": 67889.9454322,
+          "end": 67890.5170844,
+          "diagnostic_overlap": false,
+          "frames": 33,
+          "p95_ms": 16.797,
+          "p99_ms": 24.915,
+          "max_ms": 28.7042,
+          "over_50": 0,
+          "over_150": 0,
+          "edge_max_ms": 19.202,
+          "inside_over_150": [],
+          "edge_over_150": []
+        },
+        {
+          "seat": "3",
+          "batch": "r1.level20",
+          "tick": 6448,
+          "reward": "r1.p3.q21",
+          "mode": "level/level/3",
+          "cards": [
+            "UG_006:0",
+            "UG_007:0",
+            "UG_008:0"
+          ],
+          "picked": "UG_006",
+          "begin": 67909.0647954,
+          "end": 67909.6337121,
+          "diagnostic_overlap": false,
+          "frames": 31,
+          "p95_ms": 16.722,
+          "p99_ms": 17.048,
+          "max_ms": 17.184,
+          "over_50": 0,
+          "over_150": 0,
+          "edge_max_ms": 58.5027,
+          "inside_over_150": [],
+          "edge_over_150": []
+        },
+        {
+          "seat": "3",
+          "batch": "r1.level21",
+          "tick": 7182,
+          "reward": "r1.p3.q22",
+          "mode": "level/level/3",
+          "cards": [
+            "SP_007:905138",
+            "SP_001:905074",
+            "SP_003:905073"
+          ],
+          "picked": "SP_007",
+          "begin": 67946.4523914,
+          "end": 67947.048528,
+          "diagnostic_overlap": false,
+          "frames": 30,
+          "p95_ms": 18.934,
+          "p99_ms": 28.327,
+          "max_ms": 31.5431,
+          "over_50": 0,
+          "over_150": 0,
+          "edge_max_ms": 110.7228,
+          "inside_over_150": [],
+          "edge_over_150": []
+        },
+        {
+          "seat": "3",
+          "batch": "r1.level22",
+          "tick": 7740,
+          "reward": "r1.p3.q23",
+          "mode": "level/level/3",
+          "cards": [
+            "SP_007:905138",
+            "SP_001:905074",
+            "SP_003:905073"
+          ],
+          "picked": "SP_007",
+          "begin": 67975.0717876,
+          "end": 67975.6308268,
+          "diagnostic_overlap": false,
+          "frames": 29,
+          "p95_ms": 19.607,
+          "p99_ms": 21.543,
+          "max_ms": 21.5544,
+          "over_50": 0,
+          "over_150": 0,
+          "edge_max_ms": 109.4719,
+          "inside_over_150": [],
+          "edge_over_150": []
+        },
+        {
+          "seat": "3",
+          "batch": "r1.level23",
+          "tick": 7908,
+          "reward": "r1.p3.q24",
+          "mode": "level/level/3",
+          "cards": [
+            "SP_007:905138",
+            "SP_001:905074",
+            "SP_003:905073"
+          ],
+          "picked": "SP_007",
+          "begin": 67984.1301978,
+          "end": 67984.7302279,
+          "diagnostic_overlap": false,
+          "frames": 35,
+          "p95_ms": 16.869,
+          "p99_ms": 18.44,
+          "max_ms": 19.1259,
+          "over_50": 0,
+          "over_150": 0,
+          "edge_max_ms": 19.126,
+          "inside_over_150": [],
+          "edge_over_150": []
+        },
+        {
+          "seat": "3",
+          "batch": "r1.level24",
+          "tick": 8918,
+          "reward": "r1.p3.q25",
+          "mode": "level/level/3",
+          "cards": [
+            "UG_006:0",
+            "UG_007:0",
+            "UG_008:0"
+          ],
+          "picked": "UG_006",
+          "begin": 68035.3455843,
+          "end": 68035.9281929,
+          "diagnostic_overlap": false,
+          "frames": 31,
+          "p95_ms": 16.736,
+          "p99_ms": 17.112,
+          "max_ms": 17.2655,
+          "over_50": 0,
+          "over_150": 0,
+          "edge_max_ms": 71.7494,
+          "inside_over_150": [],
+          "edge_over_150": []
+        },
+        {
+          "seat": "3",
+          "batch": "r1.level25",
+          "tick": 9244,
+          "reward": "r1.p3.q26",
+          "mode": "level/level/3",
+          "cards": [
+            "SP_007:905138",
+            "SP_001:905074",
+            "SP_003:905073"
+          ],
+          "picked": "SP_007",
+          "begin": 68052.3568907,
+          "end": 68052.9237332,
+          "diagnostic_overlap": false,
+          "frames": 31,
+          "p95_ms": 21.038,
+          "p99_ms": 41.36,
+          "max_ms": 48.2193,
+          "over_50": 0,
+          "over_150": 0,
+          "edge_max_ms": 16.6738,
+          "inside_over_150": [],
+          "edge_over_150": []
+        },
+        {
+          "seat": "4",
+          "batch": "r1.level2",
+          "tick": 330,
+          "reward": "r1.p4.q1",
+          "mode": "level/level/3",
+          "cards": [
+            "UG_006:0",
+            "UG_007:0",
+            "UG_008:0"
+          ],
+          "picked": "UG_006",
+          "begin": 67587.4872924,
+          "end": 67588.0577659,
+          "diagnostic_overlap": false,
+          "frames": 24,
+          "p95_ms": 23.902,
+          "p99_ms": 136.176,
+          "max_ms": 169.6057,
+          "over_50": 1,
+          "over_150": 1,
+          "edge_max_ms": 16.7804,
+          "inside_over_150": [
+            [
+              67587.54828130001,
+              67587.717887,
+              169.6057
+            ]
+          ],
+          "edge_over_150": []
+        },
+        {
+          "seat": "4",
+          "batch": "r1.level3",
+          "tick": 1048,
+          "reward": "r1.p4.q2",
+          "mode": "level/level/3",
+          "cards": [
+            "SP_006:905023",
+            "SP_007:905138",
+            "SP_013:905036"
+          ],
+          "picked": "SP_007",
+          "begin": 67624.0257222,
+          "end": 67624.6731958,
+          "diagnostic_overlap": false,
+          "frames": 37,
+          "p95_ms": 21.711,
+          "p99_ms": 25.258,
+          "max_ms": 25.4375,
+          "over_50": 0,
+          "over_150": 0,
+          "edge_max_ms": 16.6825,
+          "inside_over_150": [],
+          "edge_over_150": []
+        },
+        {
+          "seat": "4",
+          "batch": "r1.level4",
+          "tick": 1240,
+          "reward": "r1.p4.q3",
+          "mode": "level/level/3",
+          "cards": [
+            "UG_006:0",
+            "UG_007:0",
+            "UG_008:0"
+          ],
+          "picked": "UG_006",
+          "begin": 67634.4070617,
+          "end": 67634.9729777,
+          "diagnostic_overlap": false,
+          "frames": 33,
+          "p95_ms": 19.618,
+          "p99_ms": 27.035,
+          "max_ms": 28.4936,
+          "over_50": 0,
+          "over_150": 0,
+          "edge_max_ms": 16.6813,
+          "inside_over_150": [],
+          "edge_over_150": []
+        },
+        {
+          "seat": "4",
+          "batch": "r1.level5",
+          "tick": 2024,
+          "reward": "r1.p4.q4",
+          "mode": "level/level/3",
+          "cards": [
+            "SP_013:905036",
+            "SP_003:905073",
+            "SP_006:905023"
+          ],
+          "picked": "SP_006",
+          "begin": 67674.2452243,
+          "end": 67674.8215803,
+          "diagnostic_overlap": false,
+          "frames": 32,
+          "p95_ms": 21.393,
+          "p99_ms": 34.478,
+          "max_ms": 38.5632,
+          "over_50": 0,
+          "over_150": 0,
+          "edge_max_ms": 16.7079,
+          "inside_over_150": [],
+          "edge_over_150": []
+        },
+        {
+          "seat": "4",
+          "batch": "r1.level6",
+          "tick": 2164,
+          "reward": "r1.p4.q5",
+          "mode": "level/level/3",
+          "cards": [
+            "SP_003:905073",
+            "SP_011:905040",
+            "SP_006:905023"
+          ],
+          "picked": "SP_006",
+          "begin": 67681.9447385,
+          "end": 67682.520485,
+          "diagnostic_overlap": false,
+          "frames": 33,
+          "p95_ms": 17.9,
+          "p99_ms": 23.594,
+          "max_ms": 25.4646,
+          "over_50": 0,
+          "over_150": 0,
+          "edge_max_ms": 16.7058,
+          "inside_over_150": [],
+          "edge_over_150": []
+        },
+        {
+          "seat": "4",
+          "batch": "r1.level7",
+          "tick": 2434,
+          "reward": "r1.p4.q6",
+          "mode": "level/level/3",
+          "cards": [
+            "SP_011:905040",
+            "SP_006:905023",
+            "SP_007:905138"
+          ],
+          "picked": "SP_007",
+          "begin": 67696.1270632,
+          "end": 67696.7372184,
+          "diagnostic_overlap": false,
+          "frames": 35,
+          "p95_ms": 25.341,
+          "p99_ms": 27.445,
+          "max_ms": 28.1197,
+          "over_50": 0,
+          "over_150": 0,
+          "edge_max_ms": 16.7079,
+          "inside_over_150": [],
+          "edge_over_150": []
+        },
+        {
+          "seat": "4",
+          "batch": "r1.level8",
+          "tick": 2832,
+          "reward": "r1.p4.q7",
+          "mode": "level/level/3",
+          "cards": [
+            "UG_006:0",
+            "UG_007:0",
+            "UG_008:0"
+          ],
+          "picked": "UG_006",
+          "begin": 67716.7767349,
+          "end": 67717.3856726,
+          "diagnostic_overlap": false,
+          "frames": 33,
+          "p95_ms": 22.221,
+          "p99_ms": 44.717,
+          "max_ms": 51.4888,
+          "over_50": 1,
+          "over_150": 0,
+          "edge_max_ms": 16.6881,
+          "inside_over_150": [],
+          "edge_over_150": []
+        },
+        {
+          "seat": "4",
+          "batch": "r1.level9",
+          "tick": 2954,
+          "reward": "r1.p4.q8",
+          "mode": "level/level/3",
+          "cards": [
+            "SP_011:905040",
+            "SP_018:905024",
+            "SP_006:905023"
+          ],
+          "picked": "SP_006",
+          "begin": 67723.6265015,
+          "end": 67724.2364161,
+          "diagnostic_overlap": false,
+          "frames": 35,
+          "p95_ms": 16.735,
+          "p99_ms": 16.755,
+          "max_ms": 16.7575,
+          "over_50": 0,
+          "over_150": 0,
+          "edge_max_ms": 16.7064,
+          "inside_over_150": [],
+          "edge_over_150": []
+        },
+        {
+          "seat": "4",
+          "batch": "r1.level10",
+          "tick": 3298,
+          "reward": "r1.p4.q9",
+          "mode": "level/level/3",
+          "cards": [
+            "SP_018:905024",
+            "SP_006:905023",
+            "SP_007:905138"
+          ],
+          "picked": "SP_007",
+          "begin": 67741.5466655,
+          "end": 67742.1189613,
+          "diagnostic_overlap": false,
+          "frames": 33,
+          "p95_ms": 16.715,
+          "p99_ms": 19.397,
+          "max_ms": 20.6585,
+          "over_50": 0,
+          "over_150": 0,
+          "edge_max_ms": 16.7092,
+          "inside_over_150": [],
+          "edge_over_150": []
+        },
+        {
+          "seat": "4",
+          "batch": "r1.level11",
+          "tick": 3488,
+          "reward": "r1.p4.q10",
+          "mode": "level/level/3",
+          "cards": [
+            "SP_006:905023",
+            "SP_007:905138",
+            "SP_005:905088"
+          ],
+          "picked": "SP_007",
+          "begin": 67751.7492966,
+          "end": 67752.3855827,
+          "diagnostic_overlap": false,
+          "frames": 9,
+          "p95_ms": 302.883,
+          "p99_ms": 455.001,
+          "max_ms": 493.0306,
+          "over_50": 1,
+          "over_150": 1,
+          "edge_max_ms": 34.071,
+          "inside_over_150": [
+            [
+              67751.7780465,
+              67752.2710771,
+              493.0306
+            ]
+          ],
+          "edge_over_150": []
+        },
+        {
+          "seat": "4",
+          "batch": "r1.level12",
+          "tick": 3790,
+          "reward": "r1.p4.q11",
+          "mode": "level/level/3",
+          "cards": [
+            "UG_006:0",
+            "UG_007:0",
+            "UG_008:0"
+          ],
+          "picked": "UG_006",
+          "begin": 67767.5837701,
+          "end": 67768.1681224,
+          "diagnostic_overlap": false,
+          "frames": 34,
+          "p95_ms": 16.724,
+          "p99_ms": 16.732,
+          "max_ms": 16.7362,
+          "over_50": 0,
+          "over_150": 0,
+          "edge_max_ms": 33.5099,
+          "inside_over_150": [],
+          "edge_over_150": []
+        },
+        {
+          "seat": "4",
+          "batch": "r1.EV_002",
+          "tick": 3866,
+          "reward": "r1.p4.q12",
+          "mode": "event/imprint/3",
+          "cards": [
+            "AU_014:905073",
+            "AU_007:905088",
+            "AU_008:905023"
+          ],
+          "picked": "AU_007",
+          "begin": 67772.0298386,
+          "end": 67772.6341105,
+          "diagnostic_overlap": false,
+          "frames": 35,
+          "p95_ms": 16.764,
+          "p99_ms": 16.928,
+          "max_ms": 16.9559,
+          "over_50": 0,
+          "over_150": 0,
+          "edge_max_ms": 26.6773,
+          "inside_over_150": [],
+          "edge_over_150": []
+        },
+        {
+          "seat": "4",
+          "batch": "r1.level13",
+          "tick": 3926,
+          "reward": "r1.p4.q13",
+          "mode": "level/level/3",
+          "cards": [
+            "SP_005:905088",
+            "SP_013:905036",
+            "SP_003:905073"
+          ],
+          "picked": "SP_003",
+          "begin": 67775.7266106,
+          "end": 67776.3343352,
+          "diagnostic_overlap": false,
+          "frames": 35,
+          "p95_ms": 16.856,
+          "p99_ms": 22.537,
+          "max_ms": 25.44,
+          "over_50": 0,
+          "over_150": 0,
+          "edge_max_ms": 16.6355,
+          "inside_over_150": [],
+          "edge_over_150": []
+        },
+        {
+          "seat": "4",
+          "batch": "r1.level14",
+          "tick": 4676,
+          "reward": "r1.p4.q14",
+          "mode": "level/level/3",
+          "cards": [
+            "SP_013:905036",
+            "SP_001:905074",
+            "SP_003:905073"
+          ],
+          "picked": "SP_003",
+          "begin": 67813.9764274,
+          "end": 67814.5653026,
+          "diagnostic_overlap": false,
+          "frames": 34,
+          "p95_ms": 16.726,
+          "p99_ms": 16.737,
+          "max_ms": 16.738,
+          "over_50": 0,
+          "over_150": 0,
+          "edge_max_ms": 27.9901,
+          "inside_over_150": [],
+          "edge_over_150": []
+        },
+        {
+          "seat": "4",
+          "batch": "r1.level15",
+          "tick": 5010,
+          "reward": "r1.p4.q15",
+          "mode": "level/level/3",
+          "cards": [
+            "SP_001:905074",
+            "SP_003:905073",
+            "SP_011:905040"
+          ],
+          "picked": "SP_003",
+          "begin": 67831.3260296,
+          "end": 67831.9320321,
+          "diagnostic_overlap": false,
+          "frames": 35,
+          "p95_ms": 16.801,
+          "p99_ms": 19.301,
+          "max_ms": 20.5649,
+          "over_50": 0,
+          "over_150": 0,
+          "edge_max_ms": 16.6834,
+          "inside_over_150": [],
+          "edge_over_150": []
+        },
+        {
+          "seat": "4",
+          "batch": "r1.level16",
+          "tick": 5458,
+          "reward": "r1.p4.q16",
+          "mode": "level/level/3",
+          "cards": [
+            "UG_006:0",
+            "UG_007:0",
+            "UG_008:0"
+          ],
+          "picked": "UG_006",
+          "begin": 67854.4442897,
+          "end": 67855.0318653,
+          "diagnostic_overlap": false,
+          "frames": 33,
+          "p95_ms": 27.274,
+          "p99_ms": 28.179,
+          "max_ms": 28.4029,
+          "over_50": 0,
+          "over_150": 0,
+          "edge_max_ms": 18.6726,
+          "inside_over_150": [],
+          "edge_over_150": []
+        },
+        {
+          "seat": "4",
+          "batch": "r1.level17",
+          "tick": 5848,
+          "reward": "r1.p4.q17",
+          "mode": "level/level/3",
+          "cards": [
+            "SP_018:905024",
+            "SP_002:905040",
+            "SP_006:905023"
+          ],
+          "picked": "SP_006",
+          "begin": 67874.8503902,
+          "end": 67875.4306251,
+          "diagnostic_overlap": false,
+          "frames": 34,
+          "p95_ms": 16.745,
+          "p99_ms": 21.392,
+          "max_ms": 23.674,
+          "over_50": 0,
+          "over_150": 0,
+          "edge_max_ms": 38.2077,
+          "inside_over_150": [],
+          "edge_over_150": []
+        },
+        {
+          "seat": "4",
+          "batch": "r1.level18",
+          "tick": 5908,
+          "reward": "r1.p4.q18",
+          "mode": "level/level/3",
+          "cards": [
+            "SP_002:905040",
+            "SP_006:905023",
+            "SP_007:905138"
+          ],
+          "picked": "SP_007",
+          "begin": 67879.2463329,
+          "end": 67879.8295327,
+          "diagnostic_overlap": false,
+          "frames": 34,
+          "p95_ms": 16.709,
+          "p99_ms": 16.782,
+          "max_ms": 16.8133,
+          "over_50": 0,
+          "over_150": 0,
+          "edge_max_ms": 22.104,
+          "inside_over_150": [],
+          "edge_over_150": []
+        },
+        {
+          "seat": "4",
+          "batch": "r1.level19",
+          "tick": 6094,
+          "reward": "r1.p4.q19",
+          "mode": "level/level/3",
+          "cards": [
+            "SP_002:905040",
+            "SP_004:905073",
+            "SP_006:905023"
+          ],
+          "picked": "SP_006",
+          "begin": 67889.940481,
+          "end": 67890.5132931,
+          "diagnostic_overlap": false,
+          "frames": 33,
+          "p95_ms": 16.79,
+          "p99_ms": 24.898,
+          "max_ms": 28.6684,
+          "over_50": 0,
+          "over_150": 0,
+          "edge_max_ms": 27.7332,
+          "inside_over_150": [],
+          "edge_over_150": []
+        },
+        {
+          "seat": "4",
+          "batch": "r1.level20",
+          "tick": 6448,
+          "reward": "r1.p4.q20",
+          "mode": "level/level/3",
+          "cards": [
+            "UG_006:0",
+            "UG_007:0",
+            "UG_008:0"
+          ],
+          "picked": "UG_006",
+          "begin": 67909.0460506,
+          "end": 67909.6292443,
+          "diagnostic_overlap": false,
+          "frames": 34,
+          "p95_ms": 16.708,
+          "p99_ms": 16.713,
+          "max_ms": 16.7142,
+          "over_50": 0,
+          "over_150": 0,
+          "edge_max_ms": 27.0334,
+          "inside_over_150": [],
+          "edge_over_150": []
+        },
+        {
+          "seat": "4",
+          "batch": "r1.level21",
+          "tick": 7182,
+          "reward": "r1.p4.q21",
+          "mode": "level/level/3",
+          "cards": [
+            "SP_006:905023",
+            "SP_007:905138",
+            "SP_005:905088"
+          ],
+          "picked": "SP_007",
+          "begin": 67946.4438907,
+          "end": 67947.0434661,
+          "diagnostic_overlap": false,
+          "frames": 35,
+          "p95_ms": 17.728,
+          "p99_ms": 25.372,
+          "max_ms": 28.402,
+          "over_50": 0,
+          "over_150": 0,
+          "edge_max_ms": 26.5039,
+          "inside_over_150": [],
+          "edge_over_150": []
+        },
+        {
+          "seat": "4",
+          "batch": "r1.level22",
+          "tick": 7740,
+          "reward": "r1.p4.q22",
+          "mode": "level/level/3",
+          "cards": [
+            "SP_020:905040",
+            "SP_021:905088",
+            "SP_022:905073"
+          ],
+          "picked": "SP_022",
+          "begin": 67975.0553697,
+          "end": 67975.6257106,
+          "diagnostic_overlap": false,
+          "frames": 34,
+          "p95_ms": 19.314,
+          "p99_ms": 24.941,
+          "max_ms": 25.3703,
+          "over_50": 0,
+          "over_150": 0,
+          "edge_max_ms": 32.8705,
+          "inside_over_150": [],
+          "edge_over_150": []
+        },
+        {
+          "seat": "4",
+          "batch": "r1.level23",
+          "tick": 7908,
+          "reward": "r1.p4.q23",
+          "mode": "level/level/3",
+          "cards": [
+            "SP_022:905073",
+            "SP_003:905073",
+            "SP_006:905023"
+          ],
+          "picked": "SP_006",
+          "begin": 67984.140831,
+          "end": 67984.7254681,
+          "diagnostic_overlap": false,
+          "frames": 32,
+          "p95_ms": 16.712,
+          "p99_ms": 16.733,
+          "max_ms": 16.7414,
+          "over_50": 0,
+          "over_150": 0,
+          "edge_max_ms": 78.7555,
+          "inside_over_150": [],
+          "edge_over_150": []
+        },
+        {
+          "seat": "4",
+          "batch": "r1.level24",
+          "tick": 8918,
+          "reward": "r1.p4.q24",
+          "mode": "level/level/3",
+          "cards": [
+            "UG_006:0",
+            "UG_007:0",
+            "UG_008:0"
+          ],
+          "picked": "UG_006",
+          "begin": 68035.3430283,
+          "end": 68035.924251,
+          "diagnostic_overlap": false,
+          "frames": 33,
+          "p95_ms": 28.619,
+          "p99_ms": 41.135,
+          "max_ms": 41.624,
+          "over_50": 0,
+          "over_150": 0,
+          "edge_max_ms": 31.2959,
+          "inside_over_150": [],
+          "edge_over_150": []
+        },
+        {
+          "seat": "4",
+          "batch": "r1.attune4.7",
+          "tick": 9244,
+          "reward": "r1.p4.q26",
+          "mode": "attune/attune/2",
+          "cards": [
+            "EL_1:905024",
+            "EL_4:905074"
+          ],
+          "picked": "EL_1",
+          "begin": 68053.0416679,
+          "end": 68053.6231613,
+          "diagnostic_overlap": false,
+          "frames": 34,
+          "p95_ms": 16.73,
+          "p99_ms": 27.005,
+          "max_ms": 32.0638,
+          "over_50": 0,
+          "over_150": 0,
+          "edge_max_ms": 16.6874,
+          "inside_over_150": [],
+          "edge_over_150": []
+        },
+        {
+          "seat": "4",
+          "batch": "r1.level25",
+          "tick": 9244,
+          "reward": "r1.p4.q25",
+          "mode": "level/level/3",
+          "cards": [
+            "SP_006:905023",
+            "SP_007:905138",
+            "SP_003:905073"
+          ],
+          "picked": "SP_007",
+          "begin": 68052.3600617,
+          "end": 68052.9230285,
+          "diagnostic_overlap": false,
+          "frames": 32,
+          "p95_ms": 16.993,
+          "p99_ms": 21.568,
+          "max_ms": 23.4766,
+          "over_50": 0,
+          "over_150": 0,
+          "edge_max_ms": 57.2688,
+          "inside_over_150": [],
+          "edge_over_150": []
+        }
+      ]
+    }
+  ],
+  "camp_object_peaks": {},
+  "excluded_probe_intervals": [],
+  "probe_combat": {
+    "1": {
+      "frames": 0,
+      "p95_ms": null,
+      "p99_ms": null,
+      "max_ms": null,
+      "over_50": 0,
+      "over_150": 0
+    },
+    "2": {
+      "frames": 0,
+      "p95_ms": null,
+      "p99_ms": null,
+      "max_ms": null,
+      "over_50": 0,
+      "over_150": 0
+    },
+    "3": {
+      "frames": 0,
+      "p95_ms": null,
+      "p99_ms": null,
+      "max_ms": null,
+      "over_50": 0,
+      "over_150": 0
+    },
+    "4": {
+      "frames": 0,
+      "p95_ms": null,
+      "p99_ms": null,
+      "max_ms": null,
+      "over_50": 0,
+      "over_150": 0
+    }
+  },
+  "common_selectable_frame_groups": {
+    "all": {
+      "level/level/3": {
+        "frames": 2994,
+        "p95_ms": 20.927,
+        "p99_ms": 38.603,
+        "max_ms": 493.0306,
+        "over_50": 12,
+        "over_150": 6
+      },
+      "event/imprint/2": {
+        "frames": 70,
+        "p95_ms": 16.888,
+        "p99_ms": 17.008,
+        "max_ms": 17.0394,
+        "over_50": 0,
+        "over_150": 0
+      },
+      "event/imprint/3": {
+        "frames": 69,
+        "p95_ms": 16.839,
+        "p99_ms": 29.344,
+        "max_ms": 55.6191,
+        "over_50": 1,
+        "over_150": 0
+      }
+    },
+    "first": {
+      "level/level/3": {
+        "frames": 2994,
+        "p95_ms": 20.927,
+        "p99_ms": 38.603,
+        "max_ms": 493.0306,
+        "over_50": 12,
+        "over_150": 6
+      },
+      "event/imprint/2": {
+        "frames": 70,
+        "p95_ms": 16.888,
+        "p99_ms": 17.008,
+        "max_ms": 17.0394,
+        "over_50": 0,
+        "over_150": 0
+      },
+      "event/imprint/3": {
+        "frames": 69,
+        "p95_ms": 16.839,
+        "p99_ms": 29.344,
+        "max_ms": 55.6191,
+        "over_50": 1,
+        "over_150": 0
+      }
+    }
+  },
+  "local_selectable_frame_groups": {
+    "all": {
+      "level/level/3": {
+        "frames": 3070,
+        "p95_ms": 20.896,
+        "p99_ms": 39.072,
+        "max_ms": 708.4742,
+        "over_50": 13,
+        "over_150": 7
+      },
+      "event/imprint/2": {
+        "frames": 71,
+        "p95_ms": 16.878,
+        "p99_ms": 17.008,
+        "max_ms": 17.0394,
+        "over_50": 0,
+        "over_150": 0
+      },
+      "attune/attune/2": {
+        "frames": 139,
+        "p95_ms": 16.792,
+        "p99_ms": 17.203,
+        "max_ms": 32.0638,
+        "over_50": 0,
+        "over_150": 0
+      },
+      "event/imprint/3": {
+        "frames": 70,
+        "p95_ms": 16.835,
+        "p99_ms": 28.958,
+        "max_ms": 55.6191,
+        "over_50": 1,
+        "over_150": 0
+      }
+    },
+    "first": {
+      "level/level/3": {
+        "frames": 3070,
+        "p95_ms": 20.896,
+        "p99_ms": 39.072,
+        "max_ms": 708.4742,
+        "over_50": 13,
+        "over_150": 7
+      },
+      "event/imprint/2": {
+        "frames": 71,
+        "p95_ms": 16.878,
+        "p99_ms": 17.008,
+        "max_ms": 17.0394,
+        "over_50": 0,
+        "over_150": 0
+      },
+      "attune/attune/2": {
+        "frames": 139,
+        "p95_ms": 16.792,
+        "p99_ms": 17.203,
+        "max_ms": 32.0638,
+        "over_50": 0,
+        "over_150": 0
+      },
+      "event/imprint/3": {
+        "frames": 70,
+        "p95_ms": 16.835,
+        "p99_ms": 28.958,
+        "max_ms": 55.6191,
+        "over_50": 1,
+        "over_150": 0
+      }
+    }
+  },
+  "combat_outside_open_menus": {
+    "1": {
+      "frames": 29891,
+      "p95_ms": 17.968,
+      "p99_ms": 29.256,
+      "max_ms": 90.0892,
+      "over_50": 18,
+      "over_150": 0
+    },
+    "2": {
+      "frames": 29918,
+      "p95_ms": 18.257,
+      "p99_ms": 28.191,
+      "max_ms": 88.6635,
+      "over_50": 15,
+      "over_150": 0
+    },
+    "3": {
+      "frames": 29950,
+      "p95_ms": 17.351,
+      "p99_ms": 25.399,
+      "max_ms": 132.6486,
+      "over_50": 27,
+      "over_150": 0
+    },
+    "4": {
+      "frames": 29865,
+      "p95_ms": 17.725,
+      "p99_ms": 29.635,
+      "max_ms": 282.2923,
+      "over_50": 39,
+      "over_150": 1
+    }
+  }
+}

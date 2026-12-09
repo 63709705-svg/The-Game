@@ -1,0 +1,45 @@
+{
+  "stage": "D:\\Y3\\秘法远征_开发迁移包_20261127\\.mifa_broadcast_camp_20261203",
+  "source": "D:\\Y3\\秘法远征_开发迁移包_20261127\\MifaExpeditionArena",
+  "source_untouched": {
+    "playtest_assets/run_check.py": "862bc8888e84a519920df5cd8ed63ea9c79777267cc37d6377e385966e5aa9af",
+    "maps/EntryMap/script/mifa_natural_party_check.lua": "5c08efae46301ca30f7286a13939e23f0bd62b8bb9697e0ed98351a2a5550f1e",
+    "maps/EntryMap/script/y3/util/sync.lua": "0a06e68d75c4b551d10e0a0b6b7ad7b54f1eebe8f92d7bbb24190ae1623c972b",
+    "Playtest.ps1": "b645469b473e0229f257c58c90fffd68d43607d0ed0bee861635ec988bad78f8",
+    "maps/EntryMap/script/mifa_native_scenario.lua": "4ac5d27719c7f70efa485274a18e872c5fbb8b7a90a50ba71251134e6800a80e",
+    "maps/EntryMap/script/mifa_meta_view.lua": "99436d72fd5f110506ee804633a2713bf70fcaea517d774e22256a21d55b410a",
+    "header.project": "0406792f37a63721bb06e4599337218b013970ffa73de14129749c6163e659bf"
+  },
+  "all_original_physical_files": 3609,
+  "changed_in_stage": {
+    "maps/EntryMap/script/mifa_natural_party_check.lua": "41dd6b8e2333bc8c7ac22b4687b27ed5b4115cc22fc03b42e5c42beaec1db3b7",
+    "maps/EntryMap/script/y3/util/sync.lua": "5238e0a53e92558a4aac036daed80814e47191dc4b2c0d720706b00e23296009",
+    "playtest_assets/camp_broadcast_supervisor.py": "86aa1752f317ca563222c68c13631b11122508ead31b10c54a68988b1e91f913",
+    "playtest_assets/run_check.py": "db1d402e9d90f48ff783041317738b42c8e9b66821fd24a26ac8badd6e763dbf"
+  },
+  "stage_default_options": [
+    "-CheckNaturalParty",
+    "-Players",
+    "4",
+    "-GameCamera",
+    "-IndependentPartyMovement",
+    "-ExpandedSpells",
+    "-TraceChoiceWait"
+  ],
+  "unmodified_copied_archive": "207af60690a233520b206239bb7efd7a98da92f90208eabb82b63a630550e1d3",
+  "independent_archive": true,
+  "capture": "Only the supervisor-bound fresh P1 Windows heap, allocation and expansion stacks. No display, CPU or all-host ETW sessions.",
+  "completion": "Original NATURAL_END verdict, per-seat native return and four natural exit codes",
+  "historical_real_one_round_replay": {
+    "run": "823727a69f464d2ab48bf775821a06ec",
+    "case_count_by_seat": {
+      "1": 7,
+      "2": 7,
+      "3": 7,
+      "4": 7
+    },
+    "exit_code": 0
+  },
+  "lua_parser": "installed lua54.dll; both changed map sources compiled without execution",
+  "heap_K_replay": "four allocation families; TID 320100"
+}

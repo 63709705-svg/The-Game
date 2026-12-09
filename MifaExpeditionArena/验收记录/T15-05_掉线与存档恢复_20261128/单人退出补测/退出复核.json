@@ -1,0 +1,85 @@
+{
+  "任务": "T15-05",
+  "范围": "占位版单端独立写档复测",
+  "场景": "faultsave",
+  "结果": "写档通过，标准窗口关闭后正常退出",
+  "写档结果": "通过",
+  "运行编号": "37fbf7895c2b4bc7925004b53d59f74d",
+  "原生会话": "1795825987",
+  "存档": {
+    "待重试错误": "write_failed",
+    "原生重试控件": "GameHUD.Button_00_8",
+    "尝试次数": 2,
+    "正额到账笔数": 1,
+    "余额": 40,
+    "修订号": 1,
+    "本局号": "37fbf7895c2b4bc7925004b53d59f74d.r1",
+    "原生账户头校验": "fa6a4458"
+  },
+  "会话结束": {
+    "方式": "主管向本轮窗口发出标准关闭请求，点击该窗口的原生退出确认，进程随后以退出码 0 结束",
+    "退出码": 0,
+    "P1进程": 149760,
+    "退出请求到进程退出秒": 47.434,
+    "收到ET_GAME_END": false,
+    "外部回执SHA256": "1e23fb3e8f1cd9428324299014d66e3f63c508cd2799316415899f3fc8c80ff7",
+    "窗口取证": {
+      "窗口": 3802428,
+      "模态窗口数": 1,
+      "窗口操作": [
+        {
+          "action": "WM_CLOSE",
+          "qpc_s": 1857673.5284553,
+          "hwnd": 3802428,
+          "parent": 3802428,
+          "title": "Y3",
+          "posted": true
+        },
+        {
+          "action": "BM_CLICK",
+          "qpc_s": 1857693.6592558,
+          "hwnd": 1443082,
+          "parent": 3409228,
+          "title": "是(&Y)",
+          "posted": true
+        }
+      ],
+      "标准关闭后点击原生确认": true,
+      "退出调用后地图仍响应的秒数": [
+        4,
+        12
+      ],
+      "原生退出调用已返回地图脚本": true,
+      "末次可见性采样": {
+        "hwnd": 3802428,
+        "own_window_exists": true,
+        "visible": true,
+        "title": "Y3"
+      },
+      "主管回收前仍存活": false,
+      "主管回收后原进程退出码": 0,
+      "窗口截图": [
+        "bound-game.png",
+        "camp-game.png",
+        "after-00-game.png",
+        "after-03-game.png",
+        "after-12-game.png",
+        "after-25-game.png",
+        "after-45-dialog1.png",
+        "after-45-game.png"
+      ],
+      "时间线SHA256": "2793c78b5124492c0b5054945b429f662b386a9f587a3e7dd60f5d7dfc917ce4"
+    },
+    "退出来源": "verified_window_close_before_cleanup"
+  },
+  "原始证据SHA256": {
+    "lua_player01_test_account1.log": "4aad039378289108368ef3c31558569f05049d5b13bcdbb20204d38d26f79737"
+  },
+  "原生截图SHA256": {
+    "faultsave_37fbf7895c2b4bc7925004b53d59f74d_p1_retry.png": "ec864889d7ec989c8da785baf40217041397e9b40ea0ff11307d49050bd1523a",
+    "faultsave_37fbf7895c2b4bc7925004b53d59f74d_p1_saved.png": "9e30fe3ed8abfff8106b49198fbd71df654462330e22c43022a540e5d17c6c8e",
+    "faultsave_37fbf7895c2b4bc7925004b53d59f74d_p1_camp.png": "e50d454ff2cb6bc71d8319cdd38c41fcccb398a7d5d090da4e777fb8a6833533",
+    "faultsave_37fbf7895c2b4bc7925004b53d59f74d_p1_after4.png": "b2dd0b18fe1a20715da62ba27646d4772f8c1b9fa42ac8dd255e79b22407eb9e",
+    "faultsave_37fbf7895c2b4bc7925004b53d59f74d_p1_after12.png": "4ba6cf4050417671415ac9ca391af83472819bdec8cadddedea2cb8fa7946a22"
+  }
+}

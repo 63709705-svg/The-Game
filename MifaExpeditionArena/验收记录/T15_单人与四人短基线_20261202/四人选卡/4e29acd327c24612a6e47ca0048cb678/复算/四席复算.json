@@ -1,0 +1,2367 @@
+{
+  "room": "4e29acd327c24612a6e47ca0048cb678",
+  "scope": "four_seat_prefix_to_last_common_population",
+  "last_common_population_tick_if_partial": 1960,
+  "hz": 10000000,
+  "source": {
+    "method": "NVIDIA FrameView SDK public per-frame pipe",
+    "selected_capture": "NVIDIA FrameView SDK public per-frame pipe",
+    "frames_in_room": "performance/present.csv",
+    "note": "Interrupted room has no collector stop receipt; native ETL is preserved, SDK frames are used for the four-seat prefix."
+  },
+  "frameview_comparison": {},
+  "battle_qpc": [
+    21696.9834119,
+    21797.7153614
+  ],
+  "processes": {
+    "1": {
+      "pid": 77584,
+      "swapchain": "0x2371736e020",
+      "counts_by_chain": {
+        "0x2371736e020": 5915
+      }
+    },
+    "2": {
+      "pid": 77100,
+      "swapchain": "0x201517b4ff0",
+      "counts_by_chain": {
+        "0x201517b4ff0": 5969
+      }
+    },
+    "3": {
+      "pid": 78188,
+      "swapchain": "0x1e29ef3aab0",
+      "counts_by_chain": {
+        "0x1e29ef3aab0": 4886
+      }
+    },
+    "4": {
+      "pid": 77896,
+      "swapchain": "0x14119a0af20",
+      "counts_by_chain": {
+        "0x14119a0af20": 6044
+      }
+    }
+  },
+  "batches": [
+    {
+      "tick": 330,
+      "batch": "r1.level2",
+      "common": [
+        21713.4612786,
+        21714.0259763
+      ],
+      "duration_ms": 564.698,
+      "four_visible_spread_ms": 12.175,
+      "four_touch_spread_ms": 7.038,
+      "control": [
+        [
+          "before",
+          21712.6322487,
+          21713.1969464
+        ],
+        [
+          "after",
+          21714.3688966,
+          21714.9335943
+        ]
+      ],
+      "seats": {
+        "1": {
+          "visible": 21713.4612786,
+          "touch": 21714.0259763,
+          "sent": 21714.0270024,
+          "pause": [
+            21713.4584414,
+            21714.1122492
+          ],
+          "option": "UG_006",
+          "reward": "r1.p1.q1",
+          "kind": "level"
+        },
+        "2": {
+          "visible": 21713.4589978,
+          "touch": 21714.0275293,
+          "sent": 21714.0287209,
+          "pause": [
+            21713.4563218,
+            21714.1139835
+          ],
+          "option": "UG_006",
+          "reward": "r1.p2.q1",
+          "kind": "level"
+        },
+        "3": {
+          "visible": 21713.4491033,
+          "touch": 21714.0330147,
+          "sent": 21714.0338356,
+          "pause": [
+            21713.4469464,
+            21714.1188966
+          ],
+          "option": "UG_006",
+          "reward": "r1.p3.q1",
+          "kind": "level"
+        },
+        "4": {
+          "visible": 21713.459468,
+          "touch": 21714.0276456,
+          "sent": 21714.0287071,
+          "pause": [
+            21713.4563253,
+            21714.1139203
+          ],
+          "option": "UG_006",
+          "reward": "r1.p4.q1",
+          "kind": "level"
+        }
+      }
+    },
+    {
+      "tick": 1048,
+      "batch": "r1.level3",
+      "common": [
+        21750.0157175,
+        21750.6080854
+      ],
+      "duration_ms": 592.368,
+      "four_visible_spread_ms": 17.526,
+      "four_touch_spread_ms": 6.613,
+      "control": [
+        [
+          "before",
+          21749.1546565,
+          21749.7470244
+        ],
+        [
+          "after",
+          21750.9613814,
+          21751.5537493
+        ]
+      ],
+      "seats": {
+        "1": {
+          "visible": 21750.0155022,
+          "touch": 21750.6080854,
+          "sent": 21750.608896,
+          "pause": [
+            21750.0132818,
+            21750.7093313
+          ],
+          "option": "SP_013",
+          "reward": "r1.p1.q2",
+          "kind": "level"
+        },
+        "2": {
+          "visible": 21750.0157175,
+          "touch": 21750.6097499,
+          "sent": 21750.6109178,
+          "pause": [
+            21750.0138875,
+            21750.7113814
+          ],
+          "option": "SP_006",
+          "reward": "r1.p2.q2",
+          "kind": "level"
+        },
+        "3": {
+          "visible": 21750.0015307,
+          "touch": 21750.6146979,
+          "sent": 21750.615457,
+          "pause": [
+            21750.0004375,
+            21750.698422
+          ],
+          "option": "SP_007",
+          "reward": "r1.p3.q2",
+          "kind": "level"
+        },
+        "4": {
+          "visible": 21749.9981916,
+          "touch": 21750.6097642,
+          "sent": 21750.6109194,
+          "pause": [
+            21749.9970244,
+            21750.710441
+          ],
+          "option": "SP_007",
+          "reward": "r1.p4.q2",
+          "kind": "level"
+        }
+      }
+    },
+    {
+      "tick": 1256,
+      "batch": "r1.level4",
+      "common": [
+        21761.1173241,
+        21761.7080909
+      ],
+      "duration_ms": 590.767,
+      "four_visible_spread_ms": 18.338,
+      "four_touch_spread_ms": 5.913,
+      "control": [
+        [
+          "before",
+          21760.2567283,
+          21760.8474951
+        ],
+        [
+          "after",
+          21762.0649216,
+          21762.6556884
+        ]
+      ],
+      "seats": {
+        "1": {
+          "visible": 21761.0989915,
+          "touch": 21761.7080909,
+          "sent": 21761.7103554,
+          "pause": [
+            21761.0974951,
+            21761.8081856
+          ],
+          "option": "UG_006",
+          "reward": "r1.p1.q3",
+          "kind": "level"
+        },
+        "2": {
+          "visible": 21761.0989864,
+          "touch": 21761.7093475,
+          "sent": 21761.7107685,
+          "pause": [
+            21761.0975886,
+            21761.8100006
+          ],
+          "option": "UG_006",
+          "reward": "r1.p2.q3",
+          "kind": "level"
+        },
+        "3": {
+          "visible": 21761.1036979,
+          "touch": 21761.7140038,
+          "sent": 21761.7146987,
+          "pause": [
+            21761.1024522,
+            21761.8149216
+          ],
+          "option": "UG_006",
+          "reward": "r1.p3.q3",
+          "kind": "level"
+        },
+        "4": {
+          "visible": 21761.1173241,
+          "touch": 21761.709902,
+          "sent": 21761.7107631,
+          "pause": [
+            21761.1157693,
+            21761.8097948
+          ],
+          "option": "UG_006",
+          "reward": "r1.p4.q3",
+          "kind": "level"
+        }
+      }
+    },
+    {
+      "tick": 1892,
+      "batch": "r1.level5",
+      "common": [
+        21793.6014998,
+        21794.2057632
+      ],
+      "duration_ms": 604.263,
+      "four_visible_spread_ms": 5.852,
+      "four_touch_spread_ms": 7.416,
+      "control": [
+        [
+          "before",
+          21792.7401982,
+          21793.3444616
+        ],
+        [
+          "after",
+          21794.5629966,
+          21795.167260000002
+        ]
+      ],
+      "seats": {
+        "1": {
+          "visible": 21793.5956482,
+          "touch": 21794.2057632,
+          "sent": 21794.2063994,
+          "pause": [
+            21793.5944616,
+            21794.3069428
+          ],
+          "option": "SP_013",
+          "reward": "r1.p1.q4",
+          "kind": "level"
+        },
+        "2": {
+          "visible": 21793.5979303,
+          "touch": 21794.2077651,
+          "sent": 21794.2088255,
+          "pause": [
+            21793.5966503,
+            21794.3089009
+          ],
+          "option": "SP_006",
+          "reward": "r1.p2.q4",
+          "kind": "level"
+        },
+        "3": {
+          "visible": 21793.6014998,
+          "touch": 21794.2131792,
+          "sent": 21794.2138928,
+          "pause": [
+            21793.6003501,
+            21794.3129966
+          ],
+          "option": "SP_003",
+          "reward": "r1.p3.q4",
+          "kind": "level"
+        },
+        "4": {
+          "visible": 21793.5972113,
+          "touch": 21794.207676,
+          "sent": 21794.2089158,
+          "pause": [
+            21793.5957023,
+            21794.3090139
+          ],
+          "option": "SP_006",
+          "reward": "r1.p4.q4",
+          "kind": "level"
+        }
+      }
+    }
+  ],
+  "excluded": [],
+  "pause_counts": {
+    "1": 4,
+    "2": 4,
+    "3": 4,
+    "4": 4
+  },
+  "common_pause_ticks": 4,
+  "windows": {
+    "battle": [
+      [
+        21696.9834119,
+        21797.7153614
+      ]
+    ],
+    "any_menu": [
+      [
+        21713.4469464,
+        21714.1188966
+      ],
+      [
+        21749.9970244,
+        21750.7113814
+      ],
+      [
+        21761.0974951,
+        21761.8149216
+      ],
+      [
+        21793.5944616,
+        21794.3129966
+      ]
+    ],
+    "common_pause": [
+      [
+        21713.4584414,
+        21714.1122492
+      ],
+      [
+        21750.0138875,
+        21750.698422
+      ],
+      [
+        21761.1157693,
+        21761.8081856
+      ],
+      [
+        21793.6003501,
+        21794.3069428
+      ]
+    ],
+    "common_visible": [
+      [
+        21713.4612786,
+        21714.0259763
+      ],
+      [
+        21750.0157175,
+        21750.6080854
+      ],
+      [
+        21761.1173241,
+        21761.7080909
+      ],
+      [
+        21793.6014998,
+        21794.2057632
+      ]
+    ],
+    "adjacent_control": [
+      [
+        21712.6322487,
+        21713.1969464
+      ],
+      [
+        21714.3688966,
+        21714.9335943
+      ],
+      [
+        21749.1546565,
+        21749.7470244
+      ],
+      [
+        21750.9613814,
+        21751.5537493
+      ],
+      [
+        21760.2567283,
+        21760.8474951
+      ],
+      [
+        21762.0649216,
+        21762.6556884
+      ],
+      [
+        21792.7401982,
+        21793.3444616
+      ],
+      [
+        21794.5629966,
+        21795.167260000002
+      ]
+    ],
+    "non_menu": [
+      [
+        21696.9834119,
+        21713.4469464
+      ],
+      [
+        21714.1188966,
+        21749.9970244
+      ],
+      [
+        21750.7113814,
+        21761.0974951
+      ],
+      [
+        21761.8149216,
+        21793.5944616
+      ],
+      [
+        21794.3129966,
+        21797.7153614
+      ]
+    ],
+    "menu_outside_common_visible": [
+      [
+        21713.4469464,
+        21713.4612786
+      ],
+      [
+        21714.0259763,
+        21714.1188966
+      ],
+      [
+        21749.9970244,
+        21750.0157175
+      ],
+      [
+        21750.6080854,
+        21750.7113814
+      ],
+      [
+        21761.0974951,
+        21761.1173241
+      ],
+      [
+        21761.7080909,
+        21761.8149216
+      ],
+      [
+        21793.5944616,
+        21793.6014998
+      ],
+      [
+        21794.2057632,
+        21794.3129966
+      ]
+    ]
+  },
+  "seats": {
+    "1": {
+      "battle": {
+        "windows": 1,
+        "seconds": 100.73195,
+        "n": 5914,
+        "histogram": {
+          "le_16.667_ms": 2958,
+          "le_33.333_ms": 2955,
+          "le_50.000_ms": 1,
+          "le_100.000_ms": 0,
+          "le_200.000_ms": 0,
+          "le_500.000_ms": 0,
+          "gt_500_ms": 0
+        },
+        "coverage_pct": 97.8511,
+        "p50": 16.666,
+        "p95": 16.77,
+        "p99": 16.865,
+        "max_ms": 34.352,
+        "edge_max_ms": 34.352,
+        "over": {
+          "33.333333": 1,
+          "50": 0,
+          "100": 0,
+          "200": 0,
+          "250": 0,
+          "500": 0
+        },
+        "slow_frames_per_min": 0.0
+      },
+      "any_menu": {
+        "windows": 4,
+        "seconds": 2.82227,
+        "n": 165,
+        "histogram": {
+          "le_16.667_ms": 82,
+          "le_33.333_ms": 83,
+          "le_50.000_ms": 0,
+          "le_100.000_ms": 0,
+          "le_200.000_ms": 0,
+          "le_500.000_ms": 0,
+          "gt_500_ms": 0
+        },
+        "coverage_pct": 97.4326,
+        "p50": 16.667,
+        "p95": 16.776,
+        "p99": 17.056,
+        "max_ms": 21.437,
+        "edge_max_ms": 21.437,
+        "over": {
+          "33.333333": 0,
+          "50": 0,
+          "100": 0,
+          "200": 0,
+          "250": 0,
+          "500": 0
+        },
+        "slow_frames_per_min": 0.0
+      },
+      "common_pause": {
+        "windows": 4,
+        "seconds": 2.73735,
+        "n": 161,
+        "histogram": {
+          "le_16.667_ms": 80,
+          "le_33.333_ms": 81,
+          "le_50.000_ms": 0,
+          "le_100.000_ms": 0,
+          "le_200.000_ms": 0,
+          "le_500.000_ms": 0,
+          "gt_500_ms": 0
+        },
+        "coverage_pct": 97.8483,
+        "p50": 16.667,
+        "p95": 16.772,
+        "p99": 16.947,
+        "max_ms": 17.132,
+        "edge_max_ms": 21.437,
+        "over": {
+          "33.333333": 0,
+          "50": 0,
+          "100": 0,
+          "200": 0,
+          "250": 0,
+          "500": 0
+        },
+        "slow_frames_per_min": 0.0
+      },
+      "common_visible": {
+        "windows": 4,
+        "seconds": 2.3521,
+        "n": 139,
+        "histogram": {
+          "le_16.667_ms": 71,
+          "le_33.333_ms": 68,
+          "le_50.000_ms": 0,
+          "le_100.000_ms": 0,
+          "le_200.000_ms": 0,
+          "le_500.000_ms": 0,
+          "gt_500_ms": 0
+        },
+        "coverage_pct": 98.2818,
+        "p50": 16.666,
+        "p95": 16.778,
+        "p99": 16.971,
+        "max_ms": 17.132,
+        "edge_max_ms": 21.437,
+        "over": {
+          "33.333333": 0,
+          "50": 0,
+          "100": 0,
+          "200": 0,
+          "250": 0,
+          "500": 0
+        },
+        "slow_frames_per_min": 0.0
+      },
+      "adjacent_control": {
+        "windows": 8,
+        "seconds": 4.70419,
+        "n": 255,
+        "histogram": {
+          "le_16.667_ms": 125,
+          "le_33.333_ms": 130,
+          "le_50.000_ms": 0,
+          "le_100.000_ms": 0,
+          "le_200.000_ms": 0,
+          "le_500.000_ms": 0,
+          "gt_500_ms": 0
+        },
+        "coverage_pct": 90.3393,
+        "p50": 16.667,
+        "p95": 16.778,
+        "p99": 16.875,
+        "max_ms": 17.034,
+        "edge_max_ms": 17.034,
+        "over": {
+          "33.333333": 0,
+          "50": 0,
+          "100": 0,
+          "200": 0,
+          "250": 0,
+          "500": 0
+        },
+        "slow_frames_per_min": 0.0
+      },
+      "non_menu": {
+        "windows": 5,
+        "seconds": 97.90968,
+        "n": 5741,
+        "histogram": {
+          "le_16.667_ms": 2873,
+          "le_33.333_ms": 2867,
+          "le_50.000_ms": 1,
+          "le_100.000_ms": 0,
+          "le_200.000_ms": 0,
+          "le_500.000_ms": 0,
+          "gt_500_ms": 0
+        },
+        "coverage_pct": 97.7268,
+        "p50": 16.666,
+        "p95": 16.77,
+        "p99": 16.863,
+        "max_ms": 34.352,
+        "edge_max_ms": 34.352,
+        "over": {
+          "33.333333": 1,
+          "50": 0,
+          "100": 0,
+          "200": 0,
+          "250": 0,
+          "500": 0
+        },
+        "slow_frames_per_min": 0.0
+      },
+      "menu_outside_common_visible": {
+        "windows": 8,
+        "seconds": 0.47017,
+        "n": 19,
+        "histogram": {
+          "le_16.667_ms": 8,
+          "le_33.333_ms": 11,
+          "le_50.000_ms": 0,
+          "le_100.000_ms": 0,
+          "le_200.000_ms": 0,
+          "le_500.000_ms": 0,
+          "gt_500_ms": 0
+        },
+        "coverage_pct": 67.3705,
+        "p50": 16.67,
+        "p95": 16.741,
+        "p99": 16.762,
+        "max_ms": 16.767,
+        "edge_max_ms": 21.437,
+        "over": {
+          "33.333333": 0,
+          "50": 0,
+          "100": 0,
+          "200": 0,
+          "250": 0,
+          "500": 0
+        },
+        "slow_frames_per_min": 0.0
+      }
+    },
+    "2": {
+      "battle": {
+        "windows": 1,
+        "seconds": 100.73195,
+        "n": 5968,
+        "histogram": {
+          "le_16.667_ms": 2975,
+          "le_33.333_ms": 2992,
+          "le_50.000_ms": 1,
+          "le_100.000_ms": 0,
+          "le_200.000_ms": 0,
+          "le_500.000_ms": 0,
+          "gt_500_ms": 0
+        },
+        "coverage_pct": 98.7424,
+        "p50": 16.667,
+        "p95": 16.753,
+        "p99": 16.831,
+        "max_ms": 33.495,
+        "edge_max_ms": 33.495,
+        "over": {
+          "33.333333": 1,
+          "50": 0,
+          "100": 0,
+          "200": 0,
+          "250": 0,
+          "500": 0
+        },
+        "slow_frames_per_min": 0.0
+      },
+      "any_menu": {
+        "windows": 4,
+        "seconds": 2.82227,
+        "n": 164,
+        "histogram": {
+          "le_16.667_ms": 82,
+          "le_33.333_ms": 82,
+          "le_50.000_ms": 0,
+          "le_100.000_ms": 0,
+          "le_200.000_ms": 0,
+          "le_500.000_ms": 0,
+          "gt_500_ms": 0
+        },
+        "coverage_pct": 96.8422,
+        "p50": 16.666,
+        "p95": 16.776,
+        "p99": 16.971,
+        "max_ms": 17.11,
+        "edge_max_ms": 17.11,
+        "over": {
+          "33.333333": 0,
+          "50": 0,
+          "100": 0,
+          "200": 0,
+          "250": 0,
+          "500": 0
+        },
+        "slow_frames_per_min": 0.0
+      },
+      "common_pause": {
+        "windows": 4,
+        "seconds": 2.73735,
+        "n": 160,
+        "histogram": {
+          "le_16.667_ms": 79,
+          "le_33.333_ms": 81,
+          "le_50.000_ms": 0,
+          "le_100.000_ms": 0,
+          "le_200.000_ms": 0,
+          "le_500.000_ms": 0,
+          "gt_500_ms": 0
+        },
+        "coverage_pct": 97.4004,
+        "p50": 16.668,
+        "p95": 16.768,
+        "p99": 16.877,
+        "max_ms": 17.011,
+        "edge_max_ms": 17.11,
+        "over": {
+          "33.333333": 0,
+          "50": 0,
+          "100": 0,
+          "200": 0,
+          "250": 0,
+          "500": 0
+        },
+        "slow_frames_per_min": 0.0
+      },
+      "common_visible": {
+        "windows": 4,
+        "seconds": 2.3521,
+        "n": 138,
+        "histogram": {
+          "le_16.667_ms": 70,
+          "le_33.333_ms": 68,
+          "le_50.000_ms": 0,
+          "le_100.000_ms": 0,
+          "le_200.000_ms": 0,
+          "le_500.000_ms": 0,
+          "gt_500_ms": 0
+        },
+        "coverage_pct": 97.7605,
+        "p50": 16.666,
+        "p95": 16.778,
+        "p99": 16.903,
+        "max_ms": 17.011,
+        "edge_max_ms": 17.11,
+        "over": {
+          "33.333333": 0,
+          "50": 0,
+          "100": 0,
+          "200": 0,
+          "250": 0,
+          "500": 0
+        },
+        "slow_frames_per_min": 0.0
+      },
+      "adjacent_control": {
+        "windows": 8,
+        "seconds": 4.70419,
+        "n": 269,
+        "histogram": {
+          "le_16.667_ms": 135,
+          "le_33.333_ms": 134,
+          "le_50.000_ms": 0,
+          "le_100.000_ms": 0,
+          "le_200.000_ms": 0,
+          "le_500.000_ms": 0,
+          "gt_500_ms": 0
+        },
+        "coverage_pct": 95.3006,
+        "p50": 16.666,
+        "p95": 16.739,
+        "p99": 16.8,
+        "max_ms": 17.049,
+        "edge_max_ms": 17.049,
+        "over": {
+          "33.333333": 0,
+          "50": 0,
+          "100": 0,
+          "200": 0,
+          "250": 0,
+          "500": 0
+        },
+        "slow_frames_per_min": 0.0
+      },
+      "non_menu": {
+        "windows": 5,
+        "seconds": 97.90968,
+        "n": 5796,
+        "histogram": {
+          "le_16.667_ms": 2889,
+          "le_33.333_ms": 2906,
+          "le_50.000_ms": 1,
+          "le_100.000_ms": 0,
+          "le_200.000_ms": 0,
+          "le_500.000_ms": 0,
+          "gt_500_ms": 0
+        },
+        "coverage_pct": 98.6609,
+        "p50": 16.667,
+        "p95": 16.752,
+        "p99": 16.831,
+        "max_ms": 33.495,
+        "edge_max_ms": 33.495,
+        "over": {
+          "33.333333": 1,
+          "50": 0,
+          "100": 0,
+          "200": 0,
+          "250": 0,
+          "500": 0
+        },
+        "slow_frames_per_min": 0.0
+      },
+      "menu_outside_common_visible": {
+        "windows": 8,
+        "seconds": 0.47017,
+        "n": 19,
+        "histogram": {
+          "le_16.667_ms": 8,
+          "le_33.333_ms": 11,
+          "le_50.000_ms": 0,
+          "le_100.000_ms": 0,
+          "le_200.000_ms": 0,
+          "le_500.000_ms": 0,
+          "gt_500_ms": 0
+        },
+        "coverage_pct": 67.3697,
+        "p50": 16.675,
+        "p95": 16.743,
+        "p99": 16.754,
+        "max_ms": 16.757,
+        "edge_max_ms": 17.11,
+        "over": {
+          "33.333333": 0,
+          "50": 0,
+          "100": 0,
+          "200": 0,
+          "250": 0,
+          "500": 0
+        },
+        "slow_frames_per_min": 0.0
+      }
+    },
+    "3": {
+      "battle": {
+        "windows": 1,
+        "seconds": 100.73195,
+        "n": 4885,
+        "histogram": {
+          "le_16.667_ms": 2428,
+          "le_33.333_ms": 2455,
+          "le_50.000_ms": 2,
+          "le_100.000_ms": 0,
+          "le_200.000_ms": 0,
+          "le_500.000_ms": 0,
+          "gt_500_ms": 0
+        },
+        "coverage_pct": 80.8238,
+        "p50": 16.667,
+        "p95": 16.749,
+        "p99": 16.826,
+        "max_ms": 35.777,
+        "edge_max_ms": 35.777,
+        "over": {
+          "33.333333": 2,
+          "50": 0,
+          "100": 0,
+          "200": 0,
+          "250": 0,
+          "500": 0
+        },
+        "slow_frames_per_min": 0.0
+      },
+      "any_menu": {
+        "windows": 4,
+        "seconds": 2.82227,
+        "n": 126,
+        "histogram": {
+          "le_16.667_ms": 64,
+          "le_33.333_ms": 62,
+          "le_50.000_ms": 0,
+          "le_100.000_ms": 0,
+          "le_200.000_ms": 0,
+          "le_500.000_ms": 0,
+          "gt_500_ms": 0
+        },
+        "coverage_pct": 74.4028,
+        "p50": 16.663,
+        "p95": 16.776,
+        "p99": 18.221,
+        "max_ms": 23.505,
+        "edge_max_ms": 23.505,
+        "over": {
+          "33.333333": 0,
+          "50": 0,
+          "100": 0,
+          "200": 0,
+          "250": 0,
+          "500": 0
+        },
+        "slow_frames_per_min": 0.0
+      },
+      "common_pause": {
+        "windows": 4,
+        "seconds": 2.73735,
+        "n": 123,
+        "histogram": {
+          "le_16.667_ms": 62,
+          "le_33.333_ms": 61,
+          "le_50.000_ms": 0,
+          "le_100.000_ms": 0,
+          "le_200.000_ms": 0,
+          "le_500.000_ms": 0,
+          "gt_500_ms": 0
+        },
+        "coverage_pct": 74.827,
+        "p50": 16.663,
+        "p95": 16.769,
+        "p99": 17.68,
+        "max_ms": 23.505,
+        "edge_max_ms": 23.505,
+        "over": {
+          "33.333333": 0,
+          "50": 0,
+          "100": 0,
+          "200": 0,
+          "250": 0,
+          "500": 0
+        },
+        "slow_frames_per_min": 0.0
+      },
+      "common_visible": {
+        "windows": 4,
+        "seconds": 2.3521,
+        "n": 106,
+        "histogram": {
+          "le_16.667_ms": 54,
+          "le_33.333_ms": 52,
+          "le_50.000_ms": 0,
+          "le_100.000_ms": 0,
+          "le_200.000_ms": 0,
+          "le_500.000_ms": 0,
+          "gt_500_ms": 0
+        },
+        "coverage_pct": 75.0336,
+        "p50": 16.663,
+        "p95": 16.768,
+        "p99": 17.861,
+        "max_ms": 23.505,
+        "edge_max_ms": 23.505,
+        "over": {
+          "33.333333": 0,
+          "50": 0,
+          "100": 0,
+          "200": 0,
+          "250": 0,
+          "500": 0
+        },
+        "slow_frames_per_min": 0.0
+      },
+      "adjacent_control": {
+        "windows": 8,
+        "seconds": 4.70419,
+        "n": 207,
+        "histogram": {
+          "le_16.667_ms": 106,
+          "le_33.333_ms": 101,
+          "le_50.000_ms": 0,
+          "le_100.000_ms": 0,
+          "le_200.000_ms": 0,
+          "le_500.000_ms": 0,
+          "gt_500_ms": 0
+        },
+        "coverage_pct": 73.338,
+        "p50": 16.665,
+        "p95": 16.731,
+        "p99": 16.784,
+        "max_ms": 17.038,
+        "edge_max_ms": 17.038,
+        "over": {
+          "33.333333": 0,
+          "50": 0,
+          "100": 0,
+          "200": 0,
+          "250": 0,
+          "500": 0
+        },
+        "slow_frames_per_min": 0.0
+      },
+      "non_menu": {
+        "windows": 5,
+        "seconds": 97.90968,
+        "n": 4753,
+        "histogram": {
+          "le_16.667_ms": 2361,
+          "le_33.333_ms": 2390,
+          "le_50.000_ms": 2,
+          "le_100.000_ms": 0,
+          "le_200.000_ms": 0,
+          "le_500.000_ms": 0,
+          "gt_500_ms": 0
+        },
+        "coverage_pct": 80.9068,
+        "p50": 16.667,
+        "p95": 16.749,
+        "p99": 16.825,
+        "max_ms": 35.777,
+        "edge_max_ms": 35.777,
+        "over": {
+          "33.333333": 2,
+          "50": 0,
+          "100": 0,
+          "200": 0,
+          "250": 0,
+          "500": 0
+        },
+        "slow_frames_per_min": 0.0
+      },
+      "menu_outside_common_visible": {
+        "windows": 8,
+        "seconds": 0.47017,
+        "n": 15,
+        "histogram": {
+          "le_16.667_ms": 7,
+          "le_33.333_ms": 8,
+          "le_50.000_ms": 0,
+          "le_100.000_ms": 0,
+          "le_200.000_ms": 0,
+          "le_500.000_ms": 0,
+          "gt_500_ms": 0
+        },
+        "coverage_pct": 53.1806,
+        "p50": 16.677,
+        "p95": 16.745,
+        "p99": 16.767,
+        "max_ms": 16.772,
+        "edge_max_ms": 18.323,
+        "over": {
+          "33.333333": 0,
+          "50": 0,
+          "100": 0,
+          "200": 0,
+          "250": 0,
+          "500": 0
+        },
+        "slow_frames_per_min": 0.0
+      }
+    },
+    "4": {
+      "battle": {
+        "windows": 1,
+        "seconds": 100.73195,
+        "n": 6043,
+        "histogram": {
+          "le_16.667_ms": 3008,
+          "le_33.333_ms": 3035,
+          "le_50.000_ms": 0,
+          "le_100.000_ms": 0,
+          "le_200.000_ms": 0,
+          "le_500.000_ms": 0,
+          "gt_500_ms": 0
+        },
+        "coverage_pct": 99.983,
+        "p50": 16.667,
+        "p95": 16.749,
+        "p99": 16.834,
+        "max_ms": 33.186,
+        "edge_max_ms": 33.186,
+        "over": {
+          "33.333333": 0,
+          "50": 0,
+          "100": 0,
+          "200": 0,
+          "250": 0,
+          "500": 0
+        },
+        "slow_frames_per_min": 0.0
+      },
+      "any_menu": {
+        "windows": 4,
+        "seconds": 2.82227,
+        "n": 165,
+        "histogram": {
+          "le_16.667_ms": 86,
+          "le_33.333_ms": 79,
+          "le_50.000_ms": 0,
+          "le_100.000_ms": 0,
+          "le_200.000_ms": 0,
+          "le_500.000_ms": 0,
+          "gt_500_ms": 0
+        },
+        "coverage_pct": 97.4321,
+        "p50": 16.666,
+        "p95": 16.757,
+        "p99": 16.824,
+        "max_ms": 17.727,
+        "edge_max_ms": 17.727,
+        "over": {
+          "33.333333": 0,
+          "50": 0,
+          "100": 0,
+          "200": 0,
+          "250": 0,
+          "500": 0
+        },
+        "slow_frames_per_min": 0.0
+      },
+      "common_pause": {
+        "windows": 4,
+        "seconds": 2.73735,
+        "n": 161,
+        "histogram": {
+          "le_16.667_ms": 83,
+          "le_33.333_ms": 78,
+          "le_50.000_ms": 0,
+          "le_100.000_ms": 0,
+          "le_200.000_ms": 0,
+          "le_500.000_ms": 0,
+          "gt_500_ms": 0
+        },
+        "coverage_pct": 98.0238,
+        "p50": 16.666,
+        "p95": 16.759,
+        "p99": 16.825,
+        "max_ms": 17.727,
+        "edge_max_ms": 17.727,
+        "over": {
+          "33.333333": 0,
+          "50": 0,
+          "100": 0,
+          "200": 0,
+          "250": 0,
+          "500": 0
+        },
+        "slow_frames_per_min": 0.0
+      },
+      "common_visible": {
+        "windows": 4,
+        "seconds": 2.3521,
+        "n": 139,
+        "histogram": {
+          "le_16.667_ms": 74,
+          "le_33.333_ms": 65,
+          "le_50.000_ms": 0,
+          "le_100.000_ms": 0,
+          "le_200.000_ms": 0,
+          "le_500.000_ms": 0,
+          "gt_500_ms": 0
+        },
+        "coverage_pct": 98.486,
+        "p50": 16.664,
+        "p95": 16.762,
+        "p99": 16.83,
+        "max_ms": 17.727,
+        "edge_max_ms": 17.727,
+        "over": {
+          "33.333333": 0,
+          "50": 0,
+          "100": 0,
+          "200": 0,
+          "250": 0,
+          "500": 0
+        },
+        "slow_frames_per_min": 0.0
+      },
+      "adjacent_control": {
+        "windows": 8,
+        "seconds": 4.70419,
+        "n": 273,
+        "histogram": {
+          "le_16.667_ms": 141,
+          "le_33.333_ms": 132,
+          "le_50.000_ms": 0,
+          "le_100.000_ms": 0,
+          "le_200.000_ms": 0,
+          "le_500.000_ms": 0,
+          "gt_500_ms": 0
+        },
+        "coverage_pct": 96.7177,
+        "p50": 16.665,
+        "p95": 16.734,
+        "p99": 16.873,
+        "max_ms": 17.965,
+        "edge_max_ms": 17.965,
+        "over": {
+          "33.333333": 0,
+          "50": 0,
+          "100": 0,
+          "200": 0,
+          "250": 0,
+          "500": 0
+        },
+        "slow_frames_per_min": 0.0
+      },
+      "non_menu": {
+        "windows": 5,
+        "seconds": 97.90968,
+        "n": 5870,
+        "histogram": {
+          "le_16.667_ms": 2919,
+          "le_33.333_ms": 2951,
+          "le_50.000_ms": 0,
+          "le_100.000_ms": 0,
+          "le_200.000_ms": 0,
+          "le_500.000_ms": 0,
+          "gt_500_ms": 0
+        },
+        "coverage_pct": 99.9202,
+        "p50": 16.667,
+        "p95": 16.749,
+        "p99": 16.833,
+        "max_ms": 33.186,
+        "edge_max_ms": 33.186,
+        "over": {
+          "33.333333": 0,
+          "50": 0,
+          "100": 0,
+          "200": 0,
+          "250": 0,
+          "500": 0
+        },
+        "slow_frames_per_min": 0.0
+      },
+      "menu_outside_common_visible": {
+        "windows": 8,
+        "seconds": 0.47017,
+        "n": 19,
+        "histogram": {
+          "le_16.667_ms": 8,
+          "le_33.333_ms": 11,
+          "le_50.000_ms": 0,
+          "le_100.000_ms": 0,
+          "le_200.000_ms": 0,
+          "le_500.000_ms": 0,
+          "gt_500_ms": 0
+        },
+        "coverage_pct": 67.3661,
+        "p50": 16.674,
+        "p95": 16.739,
+        "p99": 16.767,
+        "max_ms": 16.774,
+        "edge_max_ms": 16.786,
+        "over": {
+          "33.333333": 0,
+          "50": 0,
+          "100": 0,
+          "200": 0,
+          "250": 0,
+          "500": 0
+        },
+        "slow_frames_per_min": 0.0
+      }
+    }
+  },
+  "worst": {
+    "1": {
+      "battle": {
+        "ms": 34.352,
+        "qpc": [
+          21697.022285500003,
+          21697.0566375
+        ],
+        "relative_to_battle_s": 0.0732,
+        "phase_at_start": "stage_1",
+        "previous_population": null,
+        "batches": [],
+        "during_any_local_menu": false,
+        "peers": {
+          "2": {
+            "submissions": 1,
+            "overlap_peak_ms": 33.495
+          },
+          "3": {
+            "submissions": 0,
+            "overlap_peak_ms": 35.777
+          },
+          "4": {
+            "submissions": 1,
+            "overlap_peak_ms": 33.186
+          }
+        }
+      },
+      "common_visible": {
+        "ms": 21.437,
+        "qpc": [
+          21713.4551019,
+          21713.4765389
+        ],
+        "relative_to_battle_s": 16.4931,
+        "phase_at_start": "stage_1",
+        "previous_population": {
+          "tick": 320,
+          "mobs": 18,
+          "living": 4,
+          "level": 1,
+          "shots": 4,
+          "areas": 0,
+          "age_s": 0.5052
+        },
+        "batches": [
+          "r1.level2"
+        ],
+        "during_any_local_menu": true,
+        "peers": {
+          "2": {
+            "submissions": 1,
+            "overlap_peak_ms": 17.11
+          },
+          "3": {
+            "submissions": 0,
+            "overlap_peak_ms": null
+          },
+          "4": {
+            "submissions": 1,
+            "overlap_peak_ms": 16.703
+          }
+        }
+      },
+      "common_pause": {
+        "ms": 21.437,
+        "qpc": [
+          21713.4551019,
+          21713.4765389
+        ],
+        "relative_to_battle_s": 16.4931,
+        "phase_at_start": "stage_1",
+        "previous_population": {
+          "tick": 320,
+          "mobs": 18,
+          "living": 4,
+          "level": 1,
+          "shots": 4,
+          "areas": 0,
+          "age_s": 0.5052
+        },
+        "batches": [
+          "r1.level2"
+        ],
+        "during_any_local_menu": true,
+        "peers": {
+          "2": {
+            "submissions": 1,
+            "overlap_peak_ms": 17.11
+          },
+          "3": {
+            "submissions": 0,
+            "overlap_peak_ms": null
+          },
+          "4": {
+            "submissions": 1,
+            "overlap_peak_ms": 16.703
+          }
+        }
+      },
+      "any_menu": {
+        "ms": 21.437,
+        "qpc": [
+          21713.4551019,
+          21713.4765389
+        ],
+        "relative_to_battle_s": 16.4931,
+        "phase_at_start": "stage_1",
+        "previous_population": {
+          "tick": 320,
+          "mobs": 18,
+          "living": 4,
+          "level": 1,
+          "shots": 4,
+          "areas": 0,
+          "age_s": 0.5052
+        },
+        "batches": [
+          "r1.level2"
+        ],
+        "during_any_local_menu": true,
+        "peers": {
+          "2": {
+            "submissions": 1,
+            "overlap_peak_ms": 17.11
+          },
+          "3": {
+            "submissions": 0,
+            "overlap_peak_ms": null
+          },
+          "4": {
+            "submissions": 1,
+            "overlap_peak_ms": 16.703
+          }
+        }
+      },
+      "non_menu": {
+        "ms": 34.352,
+        "qpc": [
+          21697.022285500003,
+          21697.0566375
+        ],
+        "relative_to_battle_s": 0.0732,
+        "phase_at_start": "stage_1",
+        "previous_population": null,
+        "batches": [],
+        "during_any_local_menu": false,
+        "peers": {
+          "2": {
+            "submissions": 1,
+            "overlap_peak_ms": 33.495
+          },
+          "3": {
+            "submissions": 0,
+            "overlap_peak_ms": 35.777
+          },
+          "4": {
+            "submissions": 1,
+            "overlap_peak_ms": 33.186
+          }
+        }
+      },
+      "adjacent_control": {
+        "ms": 17.034,
+        "qpc": [
+          21792.836937,
+          21792.853971
+        ],
+        "relative_to_battle_s": 95.8706,
+        "phase_at_start": "stage_1",
+        "previous_population": {
+          "tick": 1860,
+          "mobs": 19,
+          "living": 4,
+          "level": 4,
+          "shots": 7,
+          "areas": 3,
+          "age_s": 0.8408
+        },
+        "batches": [],
+        "during_any_local_menu": false,
+        "peers": {
+          "2": {
+            "submissions": 0,
+            "overlap_peak_ms": 17.049
+          },
+          "3": {
+            "submissions": 1,
+            "overlap_peak_ms": 17.038
+          },
+          "4": {
+            "submissions": 1,
+            "overlap_peak_ms": 17.04
+          }
+        }
+      }
+    },
+    "2": {
+      "battle": {
+        "ms": 33.495,
+        "qpc": [
+          21697.0220975,
+          21697.0555925
+        ],
+        "relative_to_battle_s": 0.0722,
+        "phase_at_start": "stage_1",
+        "previous_population": null,
+        "batches": [],
+        "during_any_local_menu": false,
+        "peers": {
+          "1": {
+            "submissions": 1,
+            "overlap_peak_ms": 34.352
+          },
+          "3": {
+            "submissions": 0,
+            "overlap_peak_ms": 35.777
+          },
+          "4": {
+            "submissions": 1,
+            "overlap_peak_ms": 33.186
+          }
+        }
+      },
+      "common_visible": {
+        "ms": 17.11,
+        "qpc": [
+          21713.4550939,
+          21713.4722039
+        ],
+        "relative_to_battle_s": 16.4888,
+        "phase_at_start": "stage_1",
+        "previous_population": {
+          "tick": 320,
+          "mobs": 18,
+          "living": 4,
+          "level": 1,
+          "shots": 4,
+          "areas": 0,
+          "age_s": 0.5029
+        },
+        "batches": [
+          "r1.level2"
+        ],
+        "during_any_local_menu": true,
+        "peers": {
+          "1": {
+            "submissions": 1,
+            "overlap_peak_ms": 21.437
+          },
+          "3": {
+            "submissions": 0,
+            "overlap_peak_ms": null
+          },
+          "4": {
+            "submissions": 1,
+            "overlap_peak_ms": 16.703
+          }
+        }
+      },
+      "common_pause": {
+        "ms": 17.11,
+        "qpc": [
+          21713.4550939,
+          21713.4722039
+        ],
+        "relative_to_battle_s": 16.4888,
+        "phase_at_start": "stage_1",
+        "previous_population": {
+          "tick": 320,
+          "mobs": 18,
+          "living": 4,
+          "level": 1,
+          "shots": 4,
+          "areas": 0,
+          "age_s": 0.5029
+        },
+        "batches": [
+          "r1.level2"
+        ],
+        "during_any_local_menu": true,
+        "peers": {
+          "1": {
+            "submissions": 1,
+            "overlap_peak_ms": 21.437
+          },
+          "3": {
+            "submissions": 0,
+            "overlap_peak_ms": null
+          },
+          "4": {
+            "submissions": 1,
+            "overlap_peak_ms": 16.703
+          }
+        }
+      },
+      "any_menu": {
+        "ms": 17.11,
+        "qpc": [
+          21713.4550939,
+          21713.4722039
+        ],
+        "relative_to_battle_s": 16.4888,
+        "phase_at_start": "stage_1",
+        "previous_population": {
+          "tick": 320,
+          "mobs": 18,
+          "living": 4,
+          "level": 1,
+          "shots": 4,
+          "areas": 0,
+          "age_s": 0.5029
+        },
+        "batches": [
+          "r1.level2"
+        ],
+        "during_any_local_menu": true,
+        "peers": {
+          "1": {
+            "submissions": 1,
+            "overlap_peak_ms": 21.437
+          },
+          "3": {
+            "submissions": 0,
+            "overlap_peak_ms": null
+          },
+          "4": {
+            "submissions": 1,
+            "overlap_peak_ms": 16.703
+          }
+        }
+      },
+      "non_menu": {
+        "ms": 33.495,
+        "qpc": [
+          21697.0220975,
+          21697.0555925
+        ],
+        "relative_to_battle_s": 0.0722,
+        "phase_at_start": "stage_1",
+        "previous_population": null,
+        "batches": [],
+        "during_any_local_menu": false,
+        "peers": {
+          "1": {
+            "submissions": 1,
+            "overlap_peak_ms": 34.352
+          },
+          "3": {
+            "submissions": 0,
+            "overlap_peak_ms": 35.777
+          },
+          "4": {
+            "submissions": 1,
+            "overlap_peak_ms": 33.186
+          }
+        }
+      },
+      "adjacent_control": {
+        "ms": 17.049,
+        "qpc": [
+          21792.8369286,
+          21792.8539776
+        ],
+        "relative_to_battle_s": 95.8706,
+        "phase_at_start": "stage_1",
+        "previous_population": {
+          "tick": 1860,
+          "mobs": 19,
+          "living": 4,
+          "level": 4,
+          "shots": 7,
+          "areas": 3,
+          "age_s": 0.8395
+        },
+        "batches": [],
+        "during_any_local_menu": false,
+        "peers": {
+          "1": {
+            "submissions": 2,
+            "overlap_peak_ms": 17.034
+          },
+          "3": {
+            "submissions": 1,
+            "overlap_peak_ms": 17.038
+          },
+          "4": {
+            "submissions": 1,
+            "overlap_peak_ms": 17.04
+          }
+        }
+      }
+    },
+    "3": {
+      "battle": {
+        "ms": 35.777,
+        "qpc": [
+          21697.0220896,
+          21697.0578666
+        ],
+        "relative_to_battle_s": 0.0745,
+        "phase_at_start": "stage_1",
+        "previous_population": null,
+        "batches": [],
+        "during_any_local_menu": false,
+        "peers": {
+          "1": {
+            "submissions": 2,
+            "overlap_peak_ms": 34.352
+          },
+          "2": {
+            "submissions": 3,
+            "overlap_peak_ms": 33.495
+          },
+          "4": {
+            "submissions": 2,
+            "overlap_peak_ms": 33.186
+          }
+        }
+      },
+      "common_visible": {
+        "ms": 23.505,
+        "qpc": [
+          21750.0377328,
+          21750.0612378
+        ],
+        "relative_to_battle_s": 53.0778,
+        "phase_at_start": "stage_1",
+        "previous_population": {
+          "tick": 1040,
+          "mobs": 21,
+          "living": 4,
+          "level": 2,
+          "shots": 2,
+          "areas": 0,
+          "age_s": 0.4372
+        },
+        "batches": [
+          "r1.level3"
+        ],
+        "during_any_local_menu": true,
+        "peers": {
+          "1": {
+            "submissions": 2,
+            "overlap_peak_ms": 16.671
+          },
+          "2": {
+            "submissions": 2,
+            "overlap_peak_ms": 16.708
+          },
+          "4": {
+            "submissions": 2,
+            "overlap_peak_ms": 16.747
+          }
+        }
+      },
+      "common_pause": {
+        "ms": 23.505,
+        "qpc": [
+          21750.0377328,
+          21750.0612378
+        ],
+        "relative_to_battle_s": 53.0778,
+        "phase_at_start": "stage_1",
+        "previous_population": {
+          "tick": 1040,
+          "mobs": 21,
+          "living": 4,
+          "level": 2,
+          "shots": 2,
+          "areas": 0,
+          "age_s": 0.4372
+        },
+        "batches": [
+          "r1.level3"
+        ],
+        "during_any_local_menu": true,
+        "peers": {
+          "1": {
+            "submissions": 2,
+            "overlap_peak_ms": 16.671
+          },
+          "2": {
+            "submissions": 2,
+            "overlap_peak_ms": 16.708
+          },
+          "4": {
+            "submissions": 2,
+            "overlap_peak_ms": 16.747
+          }
+        }
+      },
+      "any_menu": {
+        "ms": 23.505,
+        "qpc": [
+          21750.0377328,
+          21750.0612378
+        ],
+        "relative_to_battle_s": 53.0778,
+        "phase_at_start": "stage_1",
+        "previous_population": {
+          "tick": 1040,
+          "mobs": 21,
+          "living": 4,
+          "level": 2,
+          "shots": 2,
+          "areas": 0,
+          "age_s": 0.4372
+        },
+        "batches": [
+          "r1.level3"
+        ],
+        "during_any_local_menu": true,
+        "peers": {
+          "1": {
+            "submissions": 2,
+            "overlap_peak_ms": 16.671
+          },
+          "2": {
+            "submissions": 2,
+            "overlap_peak_ms": 16.708
+          },
+          "4": {
+            "submissions": 2,
+            "overlap_peak_ms": 16.747
+          }
+        }
+      },
+      "non_menu": {
+        "ms": 35.777,
+        "qpc": [
+          21697.0220896,
+          21697.0578666
+        ],
+        "relative_to_battle_s": 0.0745,
+        "phase_at_start": "stage_1",
+        "previous_population": null,
+        "batches": [],
+        "during_any_local_menu": false,
+        "peers": {
+          "1": {
+            "submissions": 2,
+            "overlap_peak_ms": 34.352
+          },
+          "2": {
+            "submissions": 3,
+            "overlap_peak_ms": 33.495
+          },
+          "4": {
+            "submissions": 2,
+            "overlap_peak_ms": 33.186
+          }
+        }
+      },
+      "adjacent_control": {
+        "ms": 17.038,
+        "qpc": [
+          21792.8369234,
+          21792.8539614
+        ],
+        "relative_to_battle_s": 95.8705,
+        "phase_at_start": "stage_1",
+        "previous_population": {
+          "tick": 1860,
+          "mobs": 19,
+          "living": 4,
+          "level": 4,
+          "shots": 7,
+          "areas": 3,
+          "age_s": 0.835
+        },
+        "batches": [],
+        "during_any_local_menu": false,
+        "peers": {
+          "1": {
+            "submissions": 1,
+            "overlap_peak_ms": 17.034
+          },
+          "2": {
+            "submissions": 1,
+            "overlap_peak_ms": 17.049
+          },
+          "4": {
+            "submissions": 1,
+            "overlap_peak_ms": 17.04
+          }
+        }
+      }
+    },
+    "4": {
+      "battle": {
+        "ms": 33.186,
+        "qpc": [
+          21697.022081,
+          21697.055267
+        ],
+        "relative_to_battle_s": 0.0719,
+        "phase_at_start": "stage_1",
+        "previous_population": null,
+        "batches": [],
+        "during_any_local_menu": false,
+        "peers": {
+          "1": {
+            "submissions": 1,
+            "overlap_peak_ms": 34.352
+          },
+          "2": {
+            "submissions": 1,
+            "overlap_peak_ms": 33.495
+          },
+          "3": {
+            "submissions": 1,
+            "overlap_peak_ms": 35.777
+          }
+        }
+      },
+      "common_visible": {
+        "ms": 17.727,
+        "qpc": [
+          21713.4884004,
+          21713.5061274
+        ],
+        "relative_to_battle_s": 16.5227,
+        "phase_at_start": "stage_1",
+        "previous_population": {
+          "tick": 320,
+          "mobs": 18,
+          "living": 4,
+          "level": 1,
+          "shots": 4,
+          "areas": 0,
+          "age_s": 0.536
+        },
+        "batches": [
+          "r1.level2"
+        ],
+        "during_any_local_menu": true,
+        "peers": {
+          "1": {
+            "submissions": 2,
+            "overlap_peak_ms": 17.132
+          },
+          "2": {
+            "submissions": 2,
+            "overlap_peak_ms": 17.011
+          },
+          "3": {
+            "submissions": 0,
+            "overlap_peak_ms": null
+          }
+        }
+      },
+      "common_pause": {
+        "ms": 17.727,
+        "qpc": [
+          21713.4884004,
+          21713.5061274
+        ],
+        "relative_to_battle_s": 16.5227,
+        "phase_at_start": "stage_1",
+        "previous_population": {
+          "tick": 320,
+          "mobs": 18,
+          "living": 4,
+          "level": 1,
+          "shots": 4,
+          "areas": 0,
+          "age_s": 0.536
+        },
+        "batches": [
+          "r1.level2"
+        ],
+        "during_any_local_menu": true,
+        "peers": {
+          "1": {
+            "submissions": 2,
+            "overlap_peak_ms": 17.132
+          },
+          "2": {
+            "submissions": 2,
+            "overlap_peak_ms": 17.011
+          },
+          "3": {
+            "submissions": 0,
+            "overlap_peak_ms": null
+          }
+        }
+      },
+      "any_menu": {
+        "ms": 17.727,
+        "qpc": [
+          21713.4884004,
+          21713.5061274
+        ],
+        "relative_to_battle_s": 16.5227,
+        "phase_at_start": "stage_1",
+        "previous_population": {
+          "tick": 320,
+          "mobs": 18,
+          "living": 4,
+          "level": 1,
+          "shots": 4,
+          "areas": 0,
+          "age_s": 0.536
+        },
+        "batches": [
+          "r1.level2"
+        ],
+        "during_any_local_menu": true,
+        "peers": {
+          "1": {
+            "submissions": 2,
+            "overlap_peak_ms": 17.132
+          },
+          "2": {
+            "submissions": 2,
+            "overlap_peak_ms": 17.011
+          },
+          "3": {
+            "submissions": 0,
+            "overlap_peak_ms": null
+          }
+        }
+      },
+      "non_menu": {
+        "ms": 33.186,
+        "qpc": [
+          21697.022081,
+          21697.055267
+        ],
+        "relative_to_battle_s": 0.0719,
+        "phase_at_start": "stage_1",
+        "previous_population": null,
+        "batches": [],
+        "during_any_local_menu": false,
+        "peers": {
+          "1": {
+            "submissions": 1,
+            "overlap_peak_ms": 34.352
+          },
+          "2": {
+            "submissions": 1,
+            "overlap_peak_ms": 33.495
+          },
+          "3": {
+            "submissions": 1,
+            "overlap_peak_ms": 35.777
+          }
+        }
+      },
+      "adjacent_control": {
+        "ms": 17.965,
+        "qpc": [
+          21714.571644300002,
+          21714.5896093
+        ],
+        "relative_to_battle_s": 17.6062,
+        "phase_at_start": "stage_1",
+        "previous_population": {
+          "tick": 320,
+          "mobs": 18,
+          "living": 4,
+          "level": 1,
+          "shots": 4,
+          "areas": 0,
+          "age_s": 1.6193
+        },
+        "batches": [],
+        "during_any_local_menu": false,
+        "peers": {
+          "1": {
+            "submissions": 2,
+            "overlap_peak_ms": 16.72
+          },
+          "2": {
+            "submissions": 2,
+            "overlap_peak_ms": 16.714
+          },
+          "3": {
+            "submissions": 0,
+            "overlap_peak_ms": null
+          }
+        }
+      }
+    }
+  },
+  "game": {
+    "1": {
+      "stages": {
+        "battle": 21696.9764372,
+        "stage_1": 21696.9768302
+      },
+      "outcome": {},
+      "build": [
+        [
+          330,
+          "UG_006",
+          "1",
+          "ui"
+        ],
+        [
+          1048,
+          "SP_013",
+          "1",
+          "ui"
+        ],
+        [
+          1256,
+          "UG_006",
+          "2",
+          "ui"
+        ],
+        [
+          1892,
+          "SP_013",
+          "2",
+          "ui"
+        ]
+      ],
+      "contacts": {
+        "SP_003": 73,
+        "SP_013": 24
+      },
+      "cast_events": {
+        "SP_003 CAST_COMMITTED": 79,
+        "SP_013 AREA_CAST": 9
+      },
+      "markers": {
+        "NATURAL_INPUT": [
+          {
+            "round": "1",
+            "tick": "1",
+            "pool": "expanded",
+            "size": "25",
+            "builds": "seat_preferences",
+            "account": "room_memory"
+          }
+        ]
+      },
+      "flags": {
+        "movement": true,
+        "account": false,
+        "end": false
+      },
+      "offered_spells": [
+        "SP_003",
+        "SP_006",
+        "SP_007",
+        "SP_013"
+      ]
+    },
+    "2": {
+      "stages": {
+        "battle": 21696.9782592,
+        "stage_1": 21696.9786007
+      },
+      "outcome": {},
+      "build": [
+        [
+          330,
+          "UG_006",
+          "1",
+          "ui"
+        ],
+        [
+          1048,
+          "SP_006",
+          "1",
+          "ui"
+        ],
+        [
+          1256,
+          "UG_006",
+          "2",
+          "ui"
+        ],
+        [
+          1892,
+          "SP_006",
+          "2",
+          "ui"
+        ]
+      ],
+      "contacts": {
+        "SP_003": 71,
+        "SP_006": 2
+      },
+      "cast_events": {
+        "SP_003 CAST_COMMITTED": 75,
+        "SP_006 CAST_COMMITTED": 264
+      },
+      "markers": {
+        "NATURAL_INPUT": [
+          {
+            "round": "1",
+            "tick": "1",
+            "pool": "expanded",
+            "size": "25",
+            "builds": "seat_preferences",
+            "account": "room_memory"
+          }
+        ]
+      },
+      "flags": {
+        "movement": true,
+        "account": false,
+        "end": false
+      },
+      "offered_spells": [
+        "SP_003",
+        "SP_006",
+        "SP_007",
+        "SP_013"
+      ]
+    },
+    "3": {
+      "stages": {
+        "battle": 21696.9834119,
+        "stage_1": 21696.9837103
+      },
+      "outcome": {},
+      "build": [
+        [
+          330,
+          "UG_006",
+          "1",
+          "ui"
+        ],
+        [
+          1048,
+          "SP_007",
+          "1",
+          "ui"
+        ],
+        [
+          1256,
+          "UG_006",
+          "2",
+          "ui"
+        ],
+        [
+          1892,
+          "SP_003",
+          "2",
+          "ui"
+        ]
+      ],
+      "contacts": {
+        "SP_003": 79
+      },
+      "cast_events": {
+        "SP_003 CAST_COMMITTED": 81,
+        "SP_007 AREA_CAST": 27
+      },
+      "markers": {
+        "NATURAL_INPUT": [
+          {
+            "round": "1",
+            "tick": "1",
+            "pool": "expanded",
+            "size": "25",
+            "builds": "seat_preferences",
+            "account": "room_memory"
+          }
+        ]
+      },
+      "flags": {
+        "movement": true,
+        "account": false,
+        "end": false
+      },
+      "offered_spells": [
+        "SP_003",
+        "SP_006",
+        "SP_007",
+        "SP_013"
+      ]
+    },
+    "4": {
+      "stages": {
+        "battle": 21696.9783456,
+        "stage_1": 21696.9786793
+      },
+      "outcome": {},
+      "build": [
+        [
+          330,
+          "UG_006",
+          "1",
+          "ui"
+        ],
+        [
+          1048,
+          "SP_007",
+          "1",
+          "ui"
+        ],
+        [
+          1256,
+          "UG_006",
+          "2",
+          "ui"
+        ],
+        [
+          1892,
+          "SP_006",
+          "1",
+          "ui"
+        ]
+      ],
+      "contacts": {
+        "SP_003": 90,
+        "SP_007": 6
+      },
+      "cast_events": {
+        "SP_003 CAST_COMMITTED": 94,
+        "SP_007 AREA_CAST": 27,
+        "SP_006 CAST_COMMITTED": 16
+      },
+      "markers": {
+        "NATURAL_INPUT": [
+          {
+            "round": "1",
+            "tick": "1",
+            "pool": "expanded",
+            "size": "25",
+            "builds": "seat_preferences",
+            "account": "room_memory"
+          }
+        ]
+      },
+      "flags": {
+        "movement": true,
+        "account": false,
+        "end": false
+      },
+      "offered_spells": [
+        "SP_003",
+        "SP_006",
+        "SP_007",
+        "SP_013"
+      ]
+    }
+  }
+}

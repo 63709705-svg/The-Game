@@ -1,0 +1,17 @@
+{
+  "lua": "lua54.dll",
+  "results": [
+    "PASS idle source never lays a footprint or damages enemies; the empty instance expires.",
+    "PASS true L-turn, inclusive 55 cm edge, outside/gap miss, returning across the same segment hits once per pulse; pause, lingering and expiry.",
+    "PASS no line after a discontinuous reposition; hit pulses use current live enemy coordinates.",
+    "PASS synchronous lethal hit can remove the owner, open the boss, finish or reset mid-pulse; later targets and duplicate receipts are skipped.",
+    "PASS independent ranks and ownership; natural 0.32/s starts at 63 and 125 even in an empty arena; excluded from demo."
+  ],
+  "source_sha256": {
+    "maps/EntryMap/script/mifa_rockyroad.lua": "2da22e3cd43b2f39f4a3fed9655eb358572f6d6b7510698f820a81d76bbd0d61",
+    "maps/EntryMap/script/mifa_rockyroad_check.lua": "662e2fada68121e48070d88a73e17c5ee92270344f778d89a95c9d11de0220bb",
+    "maps/EntryMap/script/mifa_rockyroad_view.lua": "4d7f662bd60e75e4ba5335c45fe4c12934a5c2a2445233274f05c4904b0f3ba4",
+    "playtest_assets/verify_rockyroad.py": "26b80c9c2bc4af90f1dd4bd522489514e860e441a1563aacac8fe27d15ac0701",
+    "playtest_assets/test_rockyroad_edges_offline.lua": "387958bda4fcdcbe39f7bf97cdb6bebe0bef4ef1cd44c6bff379d5165dd63078"
+  }
+}

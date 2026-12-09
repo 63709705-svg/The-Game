@@ -1,0 +1,82 @@
+{
+  "conditions": "Y3 lua54.dll, scripted SDK boundary, no native games, no native rendering",
+  "dll_sha256": "4a377a8c21fb1a697ad34e9f98fb87f9d8b5f0349997ee8083d989cfb78bd711",
+  "regressions": {
+    "test_piercing_missile_offline": "PASS normal expansion level 6/7 ownership and four slots; original base pool and level 3/5 cardinal offers.\nPASS straight swept missile: 6 contacts in path-distance/actor-ID order in 2 ticks, once per actor; enemy 140 and ally 14; no homing; full range 900 cm; terrain wins ties.\nPASS separate shots independently applied 140 and 154 HP; level 7 with power rank 1 applied 246.4 and ignited. Four synchronous source/encounter closures stopped the remainder of the segment.\nPASS pause, ghost/rescue, real death, departure, boss entry, settlement, reset and full effect release. Automatic starts in 200 ticks: 46, 91, 137, 182.\n",
+    "test_piercing_room_offline": "PASS full two-seat scenario control flow on simulated SDK: six level choices per seat, separate HUDs, 13 cases, 2 missiles, 6 ordered damage receipts. Native rendering, buttons, timing and network require Y3.\n",
+    "test_expanded_cardinal_offline": "level_2_damage=142.780 level_2_radius_cm=26.880 level_7_burn_first_hit=207.680 repeat_rays=4 automatic_groups_in_200_ticks=14\nPASS production reward queue and combat with simulated SDK objects: base and expanded pools, seat ownership, rank cap, four slots, attunement, first hit, orb isolation, pause, repeat snapshot, ghost, boss entry, departure, reset, and autocast\n",
+    "test_boss_attacks_offline": "Swept hero/terrain contact, stable tie, pending/flight split, direct stage skip, tracking, pause, death and restart passed\nNative renderer binding: capsule edges, moving tracking label/foot ring and full warning teardown passed\n"
+  },
+  "prior_cardinal_trace_events": 372,
+  "prior_trace_sha256": "d27a6edf1f2b6e8c80b50f8b7fdd36c3589156d7f07cd497bbfb656f1467390c",
+  "staged_trace_sha256": "d27a6edf1f2b6e8c80b50f8b7fdd36c3589156d7f07cd497bbfb656f1467390c",
+  "simulated_room_verifier_only": {
+    "run": "offline_fixture",
+    "seats": 2,
+    "cases_per_client": 13,
+    "equal_events_per_client": 123,
+    "missiles_per_client": 2,
+    "unique_target_hits_per_client": 6,
+    "level_one_damage": 140,
+    "level_two_damage": 154
+  },
+  "rejected_single_seat_hp_tamper": true,
+  "files": {
+    "maps/EntryMap/script/mifa_combat.lua": {
+      "base": "e09a9c251b106a59b128a0247bf25e6362df49b05bb4c3c028bc621cd32bca16",
+      "staged": "d1f03f3cdbe413d9c66d5c294f2fb68d40eb0d3fe9b403d8d666f1ced8712df1"
+    },
+    "maps/EntryMap/script/mifa_spell_build.lua": {
+      "base": "077560563e3c2204d463770243a5a9981a9ccaf74ec3a25b632f47570faebef0",
+      "staged": "7d2593211c65329853558a2574e206d62cc4a4ad8b7df160e8ac3b79380842c6"
+    },
+    "maps/EntryMap/script/mifa_progression.lua": {
+      "base": "70c0f2d28c2395dd26457a4e60f951104440f361871f48d830d61bd188975a84",
+      "staged": "73e0741c8077cff21298b034b0732d7915e48242a46f8d5ec5389f7f4ccc0a6d"
+    },
+    "maps/EntryMap/script/mifa_choice_view.lua": {
+      "base": "39c15d313692da9e7718c5250191ef9f37e8ef8916c221c3584398b1d7381b21",
+      "staged": "6f5f2413d1e1e399e966e86e40bcb9a8ab3377b1624602b3a03d0665a3930c71"
+    },
+    "maps/EntryMap/script/mifa_spell_icons.lua": {
+      "base": "8f57062d64c285d1b3e097dac479a1ebdd8e3aa3c6ea267545032311e83b1d4a",
+      "staged": "03de9f9ebcf4975ef7eaf80fb1e4ad88ef7bef85fdba54e66f0533cba7319943"
+    },
+    "maps/EntryMap/script/mifa_arena.lua": {
+      "base": "87cbb42de3124a9a15b5ac845941f016dbb65a7e0bb6ce4e9142ce8a88c6c72e",
+      "staged": "70edd749cba84e5362394a5c374fb46c8f1f128fd6f15d3e27b10868f8f74e3d"
+    },
+    "maps/EntryMap/script/mifa_training.lua": {
+      "base": "9bd9fbc1c83f46d3c00b6d4503a9eb4dc243a6d4d6f0633f34219f94836272c0",
+      "staged": "d27b98ab6d837d36d94623b31dd1910114f17de633831192e46f717e45bdcab0"
+    },
+    "maps/EntryMap/script/mifa_cardinal_check.lua": {
+      "base": "ccfc9ae86aea10dea419e7614d4be7b8463430499434c398d4b4e08f15966bd7",
+      "staged": "d5b418aed2a173bccf3d6d9a98535b6238a1f6a3543e8039b3b4e7bd485473c7"
+    },
+    "maps/EntryMap/script/mifa_piercing_check.lua": {
+      "base": null,
+      "staged": "295a53cc704a481a51976cfe83c3cc4d5af677023531d5c372ca3bccc48a712f"
+    },
+    "Playtest.ps1": {
+      "base": "d24253837e703b0852d52fec2f208545a5eb4d7788a6795190ec55c069988718",
+      "staged": "817726d48bfdc1c15e8a21143763d398f248e3742778b70e735d297f43415081"
+    },
+    "playtest_assets/run_check.py": {
+      "base": "3710b1f7c520c732a33d1f79ee868106864f64119794d479751c0fffd9fd9bd3",
+      "staged": "52b2a308d8928be47fd7afa7cfbc38fcb684b5973202748d74ba96d59d5816cc"
+    },
+    "playtest_assets/verify_piercing.py": {
+      "base": null,
+      "staged": "3752c0a428aca7f8e40fbfd595b107799a1b833eb9116f7c845cbf7e0a7e1083"
+    },
+    "playtest_assets/test_piercing_missile_offline.lua": {
+      "base": null,
+      "staged": "9cb64e6c1789e3563acdcb5d90cc516397aef3898c564f751ccfc68c93ef84e9"
+    },
+    "playtest_assets/test_piercing_room_offline.lua": {
+      "base": null,
+      "staged": "4f6b0e0702ae2448b886c74748985fda9138add52311cd43e7fd67c86581108d"
+    }
+  }
+}

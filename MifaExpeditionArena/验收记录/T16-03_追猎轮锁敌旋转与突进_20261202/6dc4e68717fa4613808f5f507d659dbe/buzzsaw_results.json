@@ -1,0 +1,183 @@
+{
+  "run": "6dc4e68717fa4613808f5f507d659dbe",
+  "seats": 2,
+  "matching_events": 1010,
+  "cases_per_seat": 36,
+  "native_inputs_per_seat": 22,
+  "phases": {
+    "east": {
+      "level": 1,
+      "damage": 144,
+      "origin_xy": [
+        0.0,
+        0.0
+      ],
+      "lock_initial_xy": [
+        360.0,
+        0.0
+      ],
+      "committed_lock_xy": [
+        360.0,
+        0.0
+      ],
+      "end_xy": [
+        450.0,
+        0.0
+      ],
+      "distance_cm": 450.0,
+      "end_age": 13,
+      "contacts": [
+        {
+          "age": 8,
+          "role": "near",
+          "target": 201,
+          "fraction": 0.25,
+          "contact_xy": [
+            90.0,
+            0.0
+          ]
+        },
+        {
+          "age": 10,
+          "role": "edge",
+          "target": 202,
+          "fraction": 0.72222,
+          "contact_xy": [
+            268.0,
+            0.0
+          ]
+        },
+        {
+          "age": 11,
+          "role": "lock",
+          "target": 200,
+          "fraction": 0.33333,
+          "contact_xy": [
+            312.0,
+            0.0
+          ]
+        },
+        {
+          "age": 12,
+          "role": "past",
+          "target": 204,
+          "fraction": 0.02778,
+          "contact_xy": [
+            362.0,
+            0.0
+          ]
+        }
+      ],
+      "native_final_hp": {
+        "lock": 7856.0,
+        "near": 7856.0,
+        "edge": 7856.0,
+        "outside": 8000.0,
+        "past": 7856.0,
+        "beyond": 8000.0,
+        "cross": 8000.0
+      }
+    },
+    "north": {
+      "level": 2,
+      "damage": 158.4,
+      "origin_xy": [
+        0.0,
+        0.0
+      ],
+      "lock_initial_xy": [
+        310.0,
+        0.0
+      ],
+      "committed_lock_xy": [
+        0.0,
+        330.0
+      ],
+      "end_xy": [
+        0.0,
+        420.0
+      ],
+      "distance_cm": 420.0,
+      "end_age": 12,
+      "contacts": [
+        {
+          "age": 8,
+          "role": "near",
+          "target": 228,
+          "fraction": 0.25,
+          "contact_xy": [
+            0.0,
+            90.0
+          ]
+        },
+        {
+          "age": 10,
+          "role": "edge",
+          "target": 229,
+          "fraction": 0.72222,
+          "contact_xy": [
+            0.0,
+            268.0
+          ]
+        },
+        {
+          "age": 11,
+          "role": "past",
+          "target": 231,
+          "fraction": 0.65278,
+          "contact_xy": [
+            0.0,
+            335.0
+          ]
+        }
+      ],
+      "native_final_hp": {
+        "lock": 8000.0,
+        "near": 7841.6,
+        "edge": 7841.6,
+        "outside": 8000.0,
+        "past": 7841.6,
+        "beyond": 8000.0,
+        "cross": 8000.0
+      }
+    }
+  },
+  "early_exits": [
+    {
+      "reason": "target_lost",
+      "phase": "spin",
+      "age": 3,
+      "center": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "reason": "target_lost",
+      "phase": "dash",
+      "age": 9,
+      "center": [
+        144.0,
+        0.0
+      ]
+    },
+    {
+      "reason": "out_of_range",
+      "phase": "spin",
+      "age": 3,
+      "center": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "reason": "round_ended",
+      "phase": "dash",
+      "age": 8,
+      "center": [
+        144.0,
+        0.0
+      ]
+    }
+  ]
+}

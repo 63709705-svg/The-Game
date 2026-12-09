@@ -1,0 +1,622 @@
+--- a/maps/EntryMap/script/mifa_arena.lua
++++ b/maps/EntryMap/script/mifa_arena.lua
+@@ -68,7 +68,8 @@
+     local managed_round = mode=='manual' and not (legacy_check or field_check or options.save_phase or options.round_reader)
+     local scenario_test=options.round_test or options.cardinal_test or options.seal_test or options.imprint_test~=nil or options.build_test~=nil or options.element_test~=nil or options.pace_test~=nil or options.boss_test~=nil or options.meta_test~=nil
+     local expedition_enabled=managed_round and (not scenario_test or options.pace_test~=nil or options.boss_test~=nil or options.meta_test~=nil)
+-    local isolated_account=options.art_test or options.identity_pair_test or options.input_pair_test or options.natural_party_test
++    local duo_check=arg.lua_mifa_duo_roles=='yes'
++    local isolated_account=options.art_test or options.identity_pair_test or options.input_pair_test or options.natural_party_test or duo_check
+     local account_enabled=expedition_enabled and (not scenario_test or options.meta_test~=nil or isolated_account)
+     local short_spell_check=arg.lua_mifa_piercing=='yes' and 'mifa_piercing_check'
+         or arg.lua_mifa_lampfield=='yes' and 'mifa_lampfield_check'
+@@ -99,6 +100,7 @@
+             'short spell fixture requires the two-seat tuned expansion room without an account session')
+     end
+     local account
++    local roles
+     local training, round_view, seal, seal_view
+     local observe
+     local function record(kind, detail)
+@@ -152,6 +154,7 @@
+         return ghost.enter(h,...)
+     end
+     world.on_hero_revive=function(h)
++        if roles then world.present_role(h.unit,h.role_id,h.id) end
+         rescue.on_revive(h.id)
+         ghost.release(h,'revived')
+     end
+@@ -405,7 +408,8 @@
+                 unit:add_state('禁止普攻')
+                 unit:add_state('禁止施法')
+                 unit:set_attr('移动速度', 200)
+-                local slot = {id=id, player=player, unit=unit, lane=lane, moving_casts=0}
++                local slot = {id=id, player=player, unit=unit, lane=lane, moving_casts=0,role_id=roles and roles.get(id)}
++                if slot.role_id then world.present_role(unit,slot.role_id,id) end
+                 players[#players + 1] = slot
+                 slots_by_id[id] = slot
+                 if field_combat then combat.register_hero(slot) end
+@@ -467,11 +471,30 @@
+             local slot=slots_by_id[id]
+             return slot~=nil and not slot.departed and not combat.has_left(id) and slot.player:is_alive()
+         end
++        if account_enabled and (not scenario_test or duo_check) then
++            local Roles=require 'mifa_roles'
++            world.present_role=function(unit,role,id)
++                unit:set_name(('P%d · %s'):format(id,Roles.catalog[role].name))
++                unit:set_name_show_type('单位名')
++                unit:set_outline_visible(role=='CH_002')
++                if role=='CH_002' then
++                    y3.game.set_object_color(unit,255,180,92,46,1)
++                    unit:set_outlined_color(250,164,66)
++                else
++                    y3.game.set_object_color(unit,255,255,255,0,1)
++                end
++            end
++            roles=Roles.new{phase=function() return training.phase() end,round=input_context.round,online=online,
++                apply=function(id,role)
++                    slots_by_id[id].role_id=role
++                    combat.select_role(id,role)
++                end,record=record}
++        end
+         if account_enabled then
+             local backend
+             if fault_check then
+                 backend,input_context.fail_next_account_write=require('mifa_fault_pair_check').storage(run_id,record)
+-            elseif options.natural_party_test and options.expanded_spells then
++            elseif duo_check or options.natural_party_test and options.expanded_spells then
+                 backend=require('mifa_natural_party_check').room_accounts()
+             end
+             account=require('mifa_account_session').new{
+@@ -491,7 +514,7 @@
+             run=run_id,round=input_context.round,tick=input_context.tick,record=record,test=options.round_test or options.boss_test~=nil,
+             save_backend=short_spell_check and require(short_spell_check).save_backend or nil,
+             player=y3.player.get_by_id,paused=growth.paused,growth=growth.state,
+-            expedition=world.expedition,account=account,
++            expedition=world.expedition,account=account,roles=roles,
+             pending_rewards=function()
+                 if growth.paused() then return true end
+                 for id=1,4 do if #growth.queue(id)>0 then return true end end
+@@ -570,7 +593,7 @@
+         }
+         round_view=require('mifa_training_view').new{
+             feedback=world.feedback,
+-            snapshot=training.state,submit=training.request,record=record,test=scenario_test,
++            snapshot=training.state,submit=training.request,record=record,test=scenario_test,roles=roles,
+             meta_snapshot=account and account.snapshot,meta_request=account and account.request,hero=Arena.get_hero,
+         }
+     end
+@@ -913,6 +936,13 @@
+             if options.identity_pair_test then
+                 assert(options.boss_test==2 and not options.developer_camera,'identity pair requires two seats and normal follow')
+                 check='mifa_identity_pair_check'
++            end
++            if duo_check then
++                assert(options.pace_test==2 and roles,'role check requires two expedition seats')
++                input_context.expected_players=2
++                input_context.role_selection=roles
++                input_context.role_view={test_native_click=round_view.test_native_click,inspect=round_view.inspect_roles}
++                check='mifa_duo_roles_check'
+             end
+             observe=require(options.art_test and 'mifa_art_check' or check).start(input_context)
+         elseif options.round_reader then
+--- /dev/null
++++ b/maps/EntryMap/script/mifa_roles.lua
+@@ -0,0 +1,86 @@
++-- Trial roles are room choices. Permanent unlocks and skins belong to the account.
++local Roles={default='CH_001',order={'CH_001','CH_002'},catalog={
++    CH_001={name='闻烛',spell='SP_003'},
++    CH_002={name='赫照',spell='SP_018'},
++}}
++local channel='mifa_camp_role'
++local ready_channel='mifa_camp_role_ready'
++
++function Roles.new(ctx)
++    local api={}
++    local seats,revisions={},{}
++    local sent_round,sent_revision,sent_role
++    local gate,attempt,clock=nil,0,0
++    function api.get(id) return seats[id] or Roles.default end
++    function api.party()
++        local members={}
++        for id=1,4 do
++            if ctx.online(id) then members[#members+1]=('P%d %s'):format(id,Roles.catalog[api.get(id)].name) end
++        end
++        return table.concat(members,'　')
++    end
++    function api.locking() return gate~=nil end
++    function api.send(id,round,role)
++        if gate or ctx.phase()~='prepare' or round~=ctx.round() or not ctx.online(id) or not Roles.catalog[role] then return false end
++        if sent_round~=round then sent_round,sent_revision=round,revisions[id] or 0 end
++        sent_revision,sent_role=math.max(sent_revision,revisions[id] or 0)+1,role
++        y3.sync.send(channel,{round=round,role=role,revision=sent_revision})
++        return true
++    end
++    local function apply(id,role,revision)
++        ctx.apply(id,role)
++        seats[id],revisions[id]=role,revision
++    end
++    local function valid(data,source)
++        return source and type(data)=='table' and Roles.catalog[data.role] and math.type(data.revision)=='integer'
++            and data.revision>=0 and data.round==ctx.round() and ctx.phase()=='prepare' and ctx.online(source:get_id())
++    end
++    y3.sync.onSync(channel,function(data,source)
++        if not valid(data,source) then return end
++        local id=source:get_id()
++        local ok=data.revision>(revisions[id] or 0) and not (gate and gate.ack[id])
++        if ok then apply(id,data.role,data.revision) end
++        ctx.record('ROLE_SELECT',('player=%d role=%s starter=%s accepted=%d revision=%d'):format(
++            id,data.role,Roles.catalog[data.role].spell,ok and 1 or 0,revisions[id] or 0))
++    end)
++    -- Each peer freezes its local buttons on receipt of the host's start, then
++    -- acknowledges its last click. This also covers a role packet still in flight.
++    function api.start(commit)
++        if gate then return false end
++        attempt=attempt+1
++        gate={id=attempt,round=ctx.round(),ack={},commit=commit,deadline=clock+100}
++        y3.player.with_local(function(p)
++            local id=p:get_id()
++            if not ctx.online(id) then return end
++            local revision,role=revisions[id] or 0,api.get(id)
++            if sent_round==gate.round and sent_revision>revision then revision,role=sent_revision,sent_role end
++            y3.sync.send(ready_channel,{round=gate.round,attempt=gate.id,role=role,revision=revision})
++        end)
++        return true
++    end
++    y3.sync.onSync(ready_channel,function(data,source)
++        if not gate or not valid(data,source) or data.attempt~=gate.id then return end
++        local id=source:get_id()
++        if gate.ack[id] or data.revision<(revisions[id] or 0) then return end
++        if data.revision>(revisions[id] or 0) then apply(id,data.role,data.revision) end
++        if api.get(id)==data.role then gate.ack[id]=true end
++    end)
++    function api.step()
++        clock=clock+1
++        if not gate then return end
++        for id=1,4 do
++            if ctx.online(id) and not gate.ack[id] then
++                if clock>=gate.deadline then
++                    ctx.record('ROLE_START_TIMEOUT',('attempt=%d missing=%d'):format(gate.id,id))
++                    gate=nil
++                end
++                return
++            end
++        end
++        local commit=gate.commit
++        gate=nil
++        commit()
++    end
++    return api
++end
++return Roles
+--- a/maps/EntryMap/script/mifa_spell_build.lua
++++ b/maps/EntryMap/script/mifa_spell_build.lua
+@@ -85,12 +85,17 @@
+     local entry=spells[id] or cards[id] or expanded_imprints[id]
+     return entry and entry.name or element_names[id]
+ end
+-function Build.new(permanent_rank,expanded_spells)
+-    return {slots={'SP_003'},SP_003=1,permanent_rank=permanent_rank or 0,expanded_spells=expanded_spells or nil,
++function Build.spell_base_damage(id) return spells[id].damage end
++function Build.new(permanent_rank,expanded_spells,role)
++    local first=role and assert(require('mifa_roles').catalog[role]).spell or 'SP_003'
++    return {slots={first},[first]=1,starter_spell=role and first or nil,permanent_rank=permanent_rank or 0,expanded_spells=expanded_spells or nil,
+         UG_006=0,UG_007=0,UG_008=0,AU_007=0,AU_008=0,AU_009=0}
+ end
++local function available(state,id)
++    return not expansion_only[id] or state.expanded_spells or id==state.starter_spell
++end
+ function Build.spell_level(state,id)
+-    if expansion_only[id] and not state.expanded_spells then return 0 end
++    if not available(state,id) then return 0 end
+     for _,slot in ipairs(state.slots or starter) do
+         if slot==id then return state[id] or 1 end
+     end
+@@ -122,7 +127,7 @@
+ end
+ function Build.frequency(state,id)
+     local definition=spells[id or 'SP_003']
+-    if not definition or (expansion_only[id] and not state.expanded_spells) then return nil end
++    if not definition or not available(state,id) then return nil end
+     local multiplier=Build.rate_units(state)/100
+     return definition.frequency*multiplier,multiplier
+ end
+@@ -135,7 +140,7 @@
+ function Build.stats(state,id)
+     id=id or 'SP_003'
+     local definition=spells[id]
+-    if not definition or (expansion_only[id] and not state.expanded_spells) then return nil end
++    if not definition or not available(state,id) then return nil end
+     local slots={table.unpack(state.slots or starter)}
+     local levels={SP_003=0,SP_007=0,SP_013=0}
+     local spell_elements={}
+@@ -203,7 +208,7 @@
+         hunt_rank=id=='SP_001' and ranks.AU_003 or expansion_only[id] and 0 or ranks.AU_009}
+ end
+ function Build.preview(state,id)
+-    if expansion_only[id] and not state.expanded_spells then return nil end
++    if not available(state,id) then return nil end
+     if spells[id] then
+         local level=Build.spell_level(state,id)
+         if level>=Build.max_spell_level or (level==0 and #(state.slots or starter)>=Build.slot_limit) then return nil end
+@@ -213,7 +218,7 @@
+     local card=cards[id] or expanded_imprints[id]
+     if not card then return nil end
+     local rank=state[id] or 0
+-    local owner=card.owner or 'SP_003'
++    local owner=card.owner or (not card.max_rank and state.starter_spell) or 'SP_003'
+     if card.max_rank and (rank>=card.max_rank or Build.spell_level(state,owner)==0) then return nil end
+     local next_state={}
+     for key,value in pairs(state) do next_state[key]=value end
+--- a/maps/EntryMap/script/mifa_combat.lua
++++ b/maps/EntryMap/script/mifa_combat.lua
+@@ -5,7 +5,7 @@
+ local Elements = require 'mifa_elements'
+ local first_terrain=require('mifa_spitter').first_terrain
+ local SPELL = {speed_per_tick=60,lifetime=60,friendly_percent=10}
+-local AREA_SPELLS={'SP_007','SP_013'}
++local AREA_SPELLS={'SP_007','SP_013','SP_018'}
+ local EXPANDED_AUTO_SPELLS={'SP_007','SP_013','SP_006','SP_011','SP_018','SP_005','SP_002','SP_004',
+     'SP_008','SP_012','SP_010','SP_009','SP_014','SP_015','SP_016','SP_017','SP_019','SP_020','SP_021','SP_022',
+     'SP_023','SP_024','SP_025'}
+@@ -182,14 +182,25 @@
+     end
+     function api.register_hero(slot)
+         assert(math.type(slot.id)=='integer' and slot.id>=1 and slot.id<=4 and not actors[slot.id], 'invalid or occupied hero seat')
+-        local actor = register(slot.unit, 'hero', slot.id, 100, 'CH_001', slot.player)
+-        actor.build, actor.cast_credit, actor.area_credit = Build.new(nil,ctx.expanded_spells), 0, {}
++        local actor = register(slot.unit, 'hero', slot.id, 100, slot.role_id or 'CH_001', slot.player)
++        actor.role_id=slot.role_id or 'CH_001'
++        actor.build, actor.cast_credit, actor.area_credit = Build.new(nil,ctx.expanded_spells,slot.role_id), 0, {}
+         actor.departed = absent_roles[slot.id] or false
+         actor.revive_listener = slot.unit:event('单位-复活',function() on_revive(actor) end)
+         heroes[#heroes+1] = actor
+         table.sort(heroes,function(a,b) return a.id<b.id end)
+         return actor
+     end
++    function api.select_role(id,role)
++        local actor=assert(api.hero(id))
++        if actor.role_id==role then return end
++        actions.remove(actor)
++        actor.kind,actor.role_id=role,role
++        actor.build=Build.new(actor.build.permanent_rank,ctx.expanded_spells,role)
++        actor.cast_credit,actor.area_credit=0,{}
++        if ctx.present_role then ctx.present_role(actor.unit,role,id) end
++        actions.register(actor)
++    end
+     function api.register_enemy(unit, kind, hp)
+         local actor = register(unit, 'enemy', next_enemy, hp or 30, kind or 'EN_001')
+         next_enemy = next_enemy + 1
+@@ -214,7 +225,7 @@
+     end
+     function api.spell_stats(actor,spell)
+         if not registered(actor) or actor.team~='hero' then return nil end
+-        return Build.stats(actor.build,spell)
++        return Build.stats(actor.build,spell or actor.build.starter_spell)
+     end
+     function api.element_snapshot(source,stats)
+         local elements={table.unpack(stats.elements or {})}
+--- a/maps/EntryMap/script/mifa_progression.lua
++++ b/maps/EntryMap/script/mifa_progression.lua
+@@ -156,6 +156,7 @@
+         end
+         local spell_offer=pace_first and at_level%4~=0 or not pace_first and at_level%2==1
+         if not options.legacy_choices and at_level>=3 and spell_offer then
++            if at_level==3 and hero.build.starter_spell then collect({hero.build.starter_spell},false) end
+             if hero.build.expanded_spells then
+                 local ordered={}
+                 -- The level-nine rotation opens on Missile/Solar/Cardinal; Solar leads at ten.
+--- a/maps/EntryMap/script/mifa_meta_view.lua
++++ b/maps/EntryMap/script/mifa_meta_view.lua
+@@ -1,6 +1,7 @@
+ -- Local expedition camp. Browsing is local; account mutations travel through the owner's sync channel.
+ local View={}
+ local Build=require 'mifa_spell_build'
++local Roles=require 'mifa_roles'
+ local icons=require 'mifa_spell_icons'
+ local channel='mifa_account_ui'
+ local C={panel={13,29,36},tile={25,46,51},line={66,91,94},ink={240,245,237},dim={175,195,194},
+@@ -24,6 +25,7 @@
+     local function available(action,s,m)
+         local p=m.profile
+         if s.phase~='prepare' then return false end
++        if Roles.catalog[action] then return ctx.roles~=nil and tab=='prepare' and not ctx.roles.locking() end
+         if action=='buy' then return m.status=='ready' and p and p.rank<p.max_rank and p.balance>=p.next_cost end
+         if action=='retry_profile' then return m.status=='load_failed' or m.status=='purchase_failed' end
+         if action=='start' then return m.status=='ready' and s.can_start end
+@@ -33,6 +35,7 @@
+         local id=viewer:get_id()
+         local s,m=ctx.snapshot(id),ctx.meta_snapshot(id)
+         if not ui or not ui.visible or not s or s.round~=open_round or not m or not available(action,s,m) then return false end
++        if Roles.catalog[action] then return ctx.roles.send(id,s.round,action) end
+         if action=='density' then
+             ctx.feedback.set_density(ctx.feedback.inspect().density=='full' and 'low' or 'full')
+             api.show(viewer,s)
+@@ -130,6 +133,12 @@
+         label(root,'first','all',125,10,614,24,C.mint,'左')
+         label(root,'second','all',125,-44,614,23,C.ink,'左')
+         label(root,'third','all',125,-93,614,22,C.dim,'左')
++        if ctx.roles then
++            for index,id in ipairs(Roles.order) do
++                local def=Roles.catalog[id]
++                button(id,'roles',-46+(index-1)*300,8,275,48,def.name..' · '..Build.name(def.spell))
++            end
++        end
+         box(root,'all',0,-147,924,2,C.line)
+         label(root,'status','all',-150,-206,623,22,C.dim,'左')
+         button('start','start',331,-207,226,58,'开始远征')
+@@ -162,12 +171,22 @@
+         local rank=known and ('锋研 %d / %d 级　永久伤害 +%g%%'):format(p.rank,p.max_rank,p.permanent_percent) or '锋研等级'..unknown
+         local hunt=known and (p.hunt_unlocked and '珠猎已解锁' or '珠猎待解锁') or '任务进度'..unknown
+         local action,feedback
++        local selected=ctx.roles and ctx.roles.get(viewer:get_id()) or Roles.default
++        local role=Roles.catalog[selected]
+         if tab=='prepare' then
+-            content('figure','闻烛  ·  逐影珠');content('heading','闻烛出征')
+-            content('first',rank);content('second',hunt)
+-            content('third','成功破除一次封像，并正常结束该局。')
++            content('figure',role.name..'  ·  '..Build.name(role.spell))
++            if ctx.roles then
++                content('heading','选择巡灯者 · 占位试玩')
++                content('first','')
++                content('second','本席 '..role.name..'　起始术式 '..Build.name(role.spell))
++                content('third',ctx.roles.party())
++            else
++                content('heading','闻烛出征');content('first',rank);content('second',hunt)
++                content('third','成功破除一次封像，并正常结束该局。')
++            end
+             feedback=s.can_start and '坚持八分钟，击败渊脊长君。' or
+                 (s.host==viewer:get_id() and '等待队友的远征档案就绪。' or '等待队长开始远征。')
++            if ctx.roles and ctx.roles.locking() then feedback='正在确认全队出征角色…' end
+             action='start'
+         elseif tab=='research' then
+             content('figure','术式研习');content('heading','锋研')
+@@ -175,13 +194,14 @@
+             local next_text='档案读取后显示下一级加成。'
+             local price=''
+             if known then
++                local base=Build.spell_base_damage(role.spell)
++                local caption='下局'..Build.name(role.spell)..'起始伤害  '
+                 if p.rank==p.max_rank then
+                     next_text='已达到最高等级。'
+-                    price=('下局逐影珠起始伤害  %g'):format(Build.base_damage*(1+p.permanent_percent/100))
++                    price=caption..('%g'):format(base*(1+p.permanent_percent/100))
+                 else
+                     next_text=('下一级永久伤害  +%g%%'):format(p.next_percent)
+-                    price=('下局逐影珠起始伤害  %g → %g'):format(Build.base_damage*(1+p.permanent_percent/100),
+-                        Build.base_damage*(1+p.next_percent/100))
++                    price=caption..('%g → %g'):format(base*(1+p.permanent_percent/100),base*(1+p.next_percent/100))
+                 end
+             end
+             content('second',next_text);content('third',price)
+@@ -220,7 +240,7 @@
+         if ui.w~=w or ui.h~=h then ui.root:set_ui_size(w/scale,h/scale);ui.root:set_absolute_pos(w/2,h/2) end
+         for _,n in ipairs(ui.nodes) do
+             local show=n.group=='all' or n.group==action or n.group=='portrait' and is_portrait or
+-                n.group=='research_icon' and tab=='research' or n.group=='task_icon' and tab=='tasks'
++                n.group=='research_icon' and tab=='research' or n.group=='task_icon' and tab=='tasks' or n.group=='roles' and tab=='prepare'
+             if n.visible~=show then
+                 n.v:set_visible(show);n.visible=show
+                 if show and n.button then ui.enabled[n.button]=nil end
+@@ -230,7 +250,8 @@
+         for name,b in pairs(ui.buttons) do
+             local enabled=available(name,s,m) and not (pending and (name=='start' or name=='buy' or name=='retry_profile'))
+             if ui.enabled[name]~=enabled then b:set_button_enable(enabled);ui.enabled[name]=enabled end
+-            local color=(name=='prepare' or name=='research' or name=='tasks') and (name==tab and C.button or C.tile)
++            local color=Roles.catalog[name] and (name==selected and C.button or C.tile)
++                or (name=='prepare' or name=='research' or name=='tasks') and (name==tab and C.button or C.tile)
+                 or enabled and C.button or C.off
+             if ui.last_color[name..'_box']~=color then
+                 ui.texts[name..'_box']:set_text_color(table.unpack(color));ui.last_color[name..'_box']=color
+--- a/maps/EntryMap/script/mifa_training.lua
++++ b/maps/EntryMap/script/mifa_training.lua
+@@ -55,7 +55,8 @@
+             expedition=not not expedition,stage=expedition and expedition.state().stage or nil,
+             death_scene=death_scene,paused=(phase=='battle' or phase=='boss') and ctx.paused() or false,host=owner,result=result,
+             save_status=s and s.status or 'none',save_error=s and s.error or nil,attempt=s and s.attempt or 0,
+-            can_start=phase=='prepare' and owner==id and ctx.online(id) and (not account or account.ready()),
++            can_start=phase=='prepare' and owner==id and ctx.online(id) and (not account or account.ready())
++                and (not ctx.roles or not ctx.roles.locking()),
+             can_retry=s~=nil and s.status=='failed' and ctx.online(id),
+             can_return=phase=='result' and can_return() and owner==id}
+     end
+@@ -146,6 +147,7 @@
+     function api.control_step()
+         control=control+1
+         if account and phase=='prepare' then account.step() end
++        if ctx.roles and phase=='prepare' then ctx.roles.step() end
+         if phase=='confirm' and control>=next_save then
+             if death_scene then ctx.clean(); death_scene=false end
+             set_phase('saving')
+@@ -171,9 +173,14 @@
+     function api.request(id,round,action,attempt)
+         if type(id)~='number' or id<1 or id>4 or round~=ctx.round() or not ctx.online(id) then return false end
+         if action=='start' and phase=='prepare' and host()==id and (not account or account.ready()) then
+-            set_phase('battle')
+-            if account then account.depart() end
+-            ctx.start()
++            local function depart()
++                if phase~='prepare' or not host() or (account and not account.ready()) then return end
++                set_phase('battle')
++                if account then account.depart() end
++                ctx.start()
++            end
++            if ctx.roles then return ctx.roles.start(depart) end
++            depart()
+         elseif action=='return' and phase=='result' and can_return() and host()==id then
+             prepare()
+         elseif action=='retry' and (phase=='result' or phase=='saving') then
+--- a/maps/EntryMap/script/mifa_training_view.lua
++++ b/maps/EntryMap/script/mifa_training_view.lua
+@@ -291,6 +291,15 @@
+     function api.test_repeat_meta()
+         return meta and meta.test_repeat() or false
+     end
++    function api.inspect_roles()
++        local menu=meta and meta.inspect()
++        local out={visible=false,buttons={},width=y3.ui.get_window_width(),height=y3.ui.get_window_height()}
++        if not ctx.roles or not menu or not menu.visible or menu.tab~='prepare' then return out end
++        for _,role in ipairs(require('mifa_roles').order) do out.buttons[role]=menu.buttons[role] end
++        y3.player.with_local(function(viewer) out.selected=ctx.roles.get(viewer:get_id()) end)
++        out.visible=true
++        return out
++    end
+     function api.inspect()
+         local out={visible=false,buttons={}}
+         if not ui or not ui.phase then return out end
+--- a/maps/EntryMap/script/mifa_growth_view.lua
++++ b/maps/EntryMap/script/mifa_growth_view.lua
+@@ -138,7 +138,7 @@
+                     hud.damage_panel:set_absolute_pos(x,height-145*scale)
+                     hud.damage_line:set_absolute_pos(x,height-155*scale)
+                     hud.damage_parts:set_absolute_pos(x,height-186*scale)
+-                    local title=('逐影珠　伤害 %g'):format(math.floor(build.damage*100+.5)/100)
++                    local title=('%s　伤害 %g'):format(Build.name(build.spell_id or 'SP_003'),math.floor(build.damage*100+.5)/100)
+                     local parts=('永久锋研 +%g%%　 本局 +%g%%'):format(build.permanent_percent,build.local_percent)
+                     hud.damage_line:set_text(title);hud.damage_parts:set_text(parts)
+                     hud.damage_text=title..'　'..parts
+--- a/maps/EntryMap/script/mifa_unit_actions.lua
++++ b/maps/EntryMap/script/mifa_unit_actions.lua
+@@ -6,6 +6,8 @@
+     EN_005={model=101479,source=101479,socket='fx_03'}, -- The model binds this socket to mouth_bone.
+     BS_001={model=100786,source=100786},
+ }
++-- Both trial roles use the same validated rig and socket until final art arrives.
++assets.CH_002=assets.CH_001
+ function Actions.new(world)
+     local api={}
+     local actors,order={},{}
+@@ -42,14 +44,14 @@
+         local s=actors[a]
+         if not s then return end
+         local moving=a.unit:is_moving()
+-        local clip=moving and 'walk' or assets.CH_001.cast
++        local clip=moving and 'walk' or assets[a.kind].cast
+         -- No upper-body layer is authored for this placeholder. While walking only the hand flashes.
+         if not moving and s.last_pose~=world.tick() then
+             a.unit:play_animation(clip,1,0,.32,false,true,.06,false)
+             s.pose_until=world.tick()+7
+             s.last_pose=world.tick()
+         end
+-        local socket=assets.CH_001.socket
++        local socket=assets[a.kind].socket
+         local fx=flash(a,s,socket,resource,.32)
+         if world.feedback and fx then world.feedback.projectile(fx,a.id,0) end
+         event(a,moving and 'cast_moving' or 'cast_still',clip,socket,key,resource)
+@@ -87,7 +89,7 @@
+             if not a.locked and not a.departed and a.unit:is_exist() and a.unit:is_alive() then
+                 local moving=a.unit:is_moving()
+                 if s.pose_until and moving then
+-                    a.unit:stop_animation(assets.CH_001.cast)
++                    a.unit:stop_animation(assets[a.kind].cast)
+                     event(a,'yield_walk','walk')
+                 end
+                 if s.pose_until and (moving or tick>=s.pose_until) then s.pose_until=nil end
+--- /dev/null
++++ b/playtest_assets/test_duo_roles_offline.lua
+@@ -0,0 +1,105 @@
++-- Two independent simulated sync endpoints, using the production camp controller.
++local Roles=require 'mifa_roles'
++local Build=require 'mifa_spell_build'
++local active,round,phase=1,1,'prepare'
++local endpoints,callbacks,messages,commits={},{},{},{}
++local live={true,true}
++local function viewer(id) return {get_id=function() return id end} end
++y3={sync={onSync=function(name,cb) callbacks[active][name]=cb end,
++    send=function(name,packet) messages[#messages+1]={name=name,packet=packet,seat=active} end},
++    player={with_local=function(cb) cb(viewer(active)) end}}
++for seat=1,2 do
++    active=seat
++    callbacks[seat]={}
++    commits[seat]=0
++    endpoints[seat]=Roles.new{round=function() return round end,phase=function() return phase end,
++        online=function(id) return live[id] end,record=function() end,apply=function() end}
++end
++local function click(seat,role)
++    active=seat; assert(endpoints[seat].send(seat,round,role))
++    return messages[#messages]
++end
++local function deliver(m)
++    for peer=1,2 do
++        active=peer; callbacks[peer][m.name](m.packet,viewer(m.seat))
++    end
++end
++local function start()
++    local acks={}
++    for peer=1,2 do
++        active=peer
++        assert(endpoints[peer].start(function() commits[peer]=commits[peer]+1 end))
++        acks[peer]=messages[#messages]
++    end
++    return acks
++end
++local function step(n)
++    for _=1,n do for peer=1,2 do active=peer; endpoints[peer].step() end end
++end
++local sun,orb='CH_002','CH_001'
++local first=click(1,sun);local latest=click(1,orb)
++deliver(latest);deliver(first);deliver(latest)
++local second=click(2,sun)
++local acks=start()
++assert(not endpoints[2].send(2,round,orb))
++deliver(acks[2]);deliver(second);step(1)
++assert(commits[1]==0 and commits[2]==0)
++deliver(acks[1]);step(1)
++for peer=1,2 do
++    assert(commits[peer]==1 and endpoints[peer].get(1)==orb and endpoints[peer].get(2)==sun)
++end
++phase='battle'; assert(not endpoints[1].send(1,round,sun))
++round,phase=2,'prepare';deliver(first)
++local same=click(1,sun);deliver(same)
++assert(endpoints[2].get(1)==sun and endpoints[2].get(2)==sun)
++local expired=start();deliver(expired[1]);step(100)
++assert(not endpoints[1].locking() and commits[1]==1)
++local retried=start();deliver(expired[2]);deliver(retried[1]);step(1)
++assert(endpoints[1].locking() and commits[1]==1)
++live[2]=false;step(1)
++assert(commits[1]==2 and commits[2]==2 and endpoints[1].party()=='P1 赫照')
++print('PASS remote ownership, same/different roles, reordered rapid clicks, start while role is in flight, late/duplicate/old packets, timeout retry, departure')
++
++local fixture=assert(loadfile('playtest_assets/test_piercing_missile_offline.lua'))('fixtures_only')
++for _,expanded in ipairs({false,true}) do
++    local f=fixture(expanded)
++    local a,b=f:hero(1,0,0),f:hero(2,1000,0)
++    f.c.select_role(a.id,sun);f.c.select_role(b.id,sun)
++    assert(a.build~=b.build and a.build.slots~=b.build.slots)
++    assert(Build.spell_level(a.build,'SP_003')==0 and f.c.spell_stats(b).spell_id=='SP_018')
++    assert(f.c.apply_upgrade(a,'SP_018'))
++    local a_stats,b_stats=f.c.spell_stats(a),f.c.spell_stats(b)
++    assert(math.abs(a_stats.damage-56.1)<1e-7 and b_stats.damage==51 and b_stats.radius==223)
++    f.c.select_role(b.id,orb)
++    local enemy1=f:enemy(140,0,1000)
++    local enemy2=f:enemy(1080,0,1000)
++    assert(not f.c.cast(a,enemy1))
++    f.c.set_autocast(true);f:step(21)
++    assert(enemy1.unit:get_hp()<1000 and enemy2.unit:get_hp()<1000)
++    local pulses=f:records('AREA_PULSE','SP_018');local shots=f:records('CAST_COMMITTED','SP_003')
++    assert(#pulses==1 and pulses[1].source=='1' and #shots==1 and shots[1].source=='2')
++    assert(f.c.spell_stats(b).damage==10 and f.c.spell_stats(a).spell_level==2)
++    local growth=require('mifa_progression').new(f.world,f.c,{pace='tuned'})
++    local serial=0
++    for level=2,3 do
++        while growth.state().level<level do
++            serial=serial+1
++            local drop=assert(growth.on_enemy_death({id=100+serial,kind='EN_005',team='enemy',
++                round=f.r,life=1,death_recorded=true},0,0))
++            f.t=f.t+1;assert(growth.try_pickup(drop.id,1))
++            for _=1,8 do f.t=f.t+1;growth.step() end
++        end
++        for seat,spell in ipairs({'SP_018','SP_003'}) do
++            local s=growth.choice_state(seat)
++            if level==3 then assert(s.choices[1].id==spell) end
++            assert(growth.submit(seat,f.r,s.batch_id,s.reward_id,level==3 and spell or 'UG_007','ui'))
++        end
++    end
++    local original=a.build
++    assert(f.c.melee(enemy1,a,200,500) and a.death_recorded)
++    function a.unit:reborn(p) self.p,self.hp=p,50 end
++    assert(f.c.revive(a,a.unit:get_point()))
++    assert(a.build==original and a.life==2 and a.role_id==sun and f.c.spell_stats(a).spell_level==3)
++    assert(f.c.spell_stats(b).spell_level==2 and #a.build.slots==1 and #b.build.slots==1)
++end
++print('PASS default and expanded pools, independent starter cards and hits, native-wrapper revive preserves role and upgraded build')

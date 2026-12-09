@@ -1,0 +1,1007 @@
+[
+  {
+    "begin": 51485.8337783,
+    "end": 51486.0492837,
+    "wait_ms": 215.5053999958909,
+    "heartbeat_gap_ms": 15.928900000290014,
+    "sample": null
+  },
+  {
+    "begin": 51486.0498007,
+    "end": 51486.2654028,
+    "wait_ms": 215.60210000461666,
+    "heartbeat_gap_ms": 15.620800004398916,
+    "sample": {
+      "method": "two_thread_context_snapshots_no_va_clone",
+      "pid": 100996,
+      "before_qpc": 51486.1899075,
+      "after_capture_qpc": 51486.1901902,
+      "first_walk_done_qpc": 51486.1903035,
+      "second_begin_qpc": 51486.190524,
+      "second_capture_end_qpc": 51486.1907458,
+      "second_walk_done_qpc": 51486.1908786,
+      "stable_reads_end_qpc": 51486.1910044,
+      "after_release_qpc": 51486.2061488,
+      "capture_ms": 0.28270000620977953,
+      "second_capture_ms": 0.221800000872463,
+      "threads": [
+        {
+          "tid": 99068,
+          "role": "known_wait",
+          "thread_created": 134404777755391865,
+          "same_sp": true,
+          "same_pc": true,
+          "identical_bounded_stack": true,
+          "stack_bytes_checked": 5336,
+          "first_pc": {
+            "module": "ntdll.dll",
+            "rva": "0xa3d74",
+            "nearest_symbol": "NtWaitForSingleObject",
+            "symbol_offset": 20
+          },
+          "second_pc": {
+            "module": "ntdll.dll",
+            "rva": "0xa3d74",
+            "nearest_symbol": "NtWaitForSingleObject",
+            "symbol_offset": 20
+          },
+          "frames": [
+            {
+              "module": "ntdll.dll",
+              "rva": "0xa3d74",
+              "nearest_symbol": "NtWaitForSingleObject",
+              "symbol_offset": 20
+            },
+            {
+              "module": "KERNELBASE.dll",
+              "rva": "0x50e9e",
+              "nearest_symbol": "WaitForSingleObjectEx",
+              "symbol_offset": 142
+            },
+            {
+              "module": "libffi-8.dll",
+              "rva": "0x4771",
+              "nearest_symbol": "ffi_prep_go_closure",
+              "symbol_offset": 113
+            },
+            {
+              "module": "libffi-8.dll",
+              "rva": "0x4493",
+              "nearest_symbol": "ffi_call_go",
+              "symbol_offset": 451
+            },
+            {
+              "module": "libffi-8.dll",
+              "rva": "0x42c2",
+              "nearest_symbol": "ffi_call",
+              "symbol_offset": 18
+            },
+            {
+              "module": "_ctypes.pyd",
+              "rva": "0x3e56"
+            },
+            {
+              "module": "_ctypes.pyd",
+              "rva": "0x2c1b"
+            },
+            {
+              "module": "_ctypes.pyd",
+              "rva": "0x27f8"
+            },
+            {
+              "module": "python312.dll",
+              "rva": "0x82018",
+              "nearest_symbol": "PyObject_Vectorcall",
+              "symbol_offset": 1672
+            },
+            {
+              "module": "python312.dll",
+              "rva": "0x819c5",
+              "nearest_symbol": "PyObject_Vectorcall",
+              "symbol_offset": 53
+            },
+            {
+              "module": "python312.dll",
+              "rva": "0x82ea5",
+              "nearest_symbol": "_PyEval_EvalFrameDefault",
+              "symbol_offset": 2197
+            },
+            {
+              "module": "python312.dll",
+              "rva": "0x381e4",
+              "nearest_symbol": "_PyObject_ClearManagedDict",
+              "symbol_offset": 900
+            },
+            {
+              "module": "python312.dll",
+              "rva": "0x36b66",
+              "nearest_symbol": "PyEval_EvalCode",
+              "symbol_offset": 182
+            },
+            {
+              "module": "python312.dll",
+              "rva": "0xee838",
+              "nearest_symbol": "_Py_SourceAsString",
+              "symbol_offset": 2316
+            },
+            {
+              "module": "python312.dll",
+              "rva": "0xeea70",
+              "nearest_symbol": "_PyModule_ClearDict",
+              "symbol_offset": 508
+            },
+            {
+              "module": "python312.dll",
+              "rva": "0xca5d4",
+              "nearest_symbol": "PyDict_DelItemString",
+              "symbol_offset": 252
+            },
+            {
+              "module": "python312.dll",
+              "rva": "0xca432",
+              "nearest_symbol": "_PyRun_SimpleFileObject",
+              "symbol_offset": 294
+            },
+            {
+              "module": "python312.dll",
+              "rva": "0xccd19",
+              "nearest_symbol": "_PyRun_AnyFileObject",
+              "symbol_offset": 77
+            },
+            {
+              "module": "python312.dll",
+              "rva": "0xcceea",
+              "nearest_symbol": "_PyEval_MakePendingCalls",
+              "symbol_offset": 282
+            },
+            {
+              "module": "python312.dll",
+              "rva": "0xccbeb",
+              "nearest_symbol": "PyErr_SetExcFromWindowsErrWithFilenameObjects",
+              "symbol_offset": 611
+            },
+            {
+              "module": "python312.dll",
+              "rva": "0x28f1b",
+              "nearest_symbol": "PyMem_GetAllocator",
+              "symbol_offset": 1535
+            },
+            {
+              "module": "python312.dll",
+              "rva": "0x28700",
+              "nearest_symbol": "Py_RunMain",
+              "symbol_offset": 24
+            },
+            {
+              "module": "python312.dll",
+              "rva": "0x286e3",
+              "nearest_symbol": "Py_Main",
+              "symbol_offset": 43
+            },
+            {
+              "module": "python.exe",
+              "rva": "0x1230"
+            },
+            {
+              "module": "KERNEL32.DLL",
+              "rva": "0x153e0",
+              "nearest_symbol": "BaseThreadInitThunk",
+              "symbol_offset": 16
+            },
+            {
+              "module": "ntdll.dll",
+              "rva": "0x485b",
+              "nearest_symbol": "RtlUserThreadStart",
+              "symbol_offset": 43
+            }
+          ],
+          "stack_status": "verified_two_contexts_and_bytes"
+        }
+      ]
+    }
+  },
+  {
+    "begin": 51486.2661602,
+    "end": 51486.4815212,
+    "wait_ms": 215.36100000230363,
+    "heartbeat_gap_ms": 15.971900000295136,
+    "sample": null
+  },
+  {
+    "begin": 51486.4821195,
+    "end": 51486.6972812,
+    "wait_ms": 215.16170000541024,
+    "heartbeat_gap_ms": 15.721499999926891,
+    "sample": {
+      "method": "two_thread_context_snapshots_no_va_clone",
+      "pid": 100996,
+      "before_qpc": 51486.6226122,
+      "after_capture_qpc": 51486.6229937,
+      "first_walk_done_qpc": 51486.6230794,
+      "second_begin_qpc": 51486.6231413,
+      "second_capture_end_qpc": 51486.6233854,
+      "second_walk_done_qpc": 51486.6234405,
+      "stable_reads_end_qpc": 51486.623508,
+      "after_release_qpc": 51486.630344,
+      "capture_ms": 0.3815000018221326,
+      "second_capture_ms": 0.24410000332864001,
+      "threads": [
+        {
+          "tid": 99068,
+          "role": "known_wait",
+          "thread_created": 134404777755391865,
+          "same_sp": true,
+          "same_pc": true,
+          "identical_bounded_stack": true,
+          "stack_bytes_checked": 5336,
+          "first_pc": {
+            "module": "ntdll.dll",
+            "rva": "0xa3d74",
+            "nearest_symbol": "NtWaitForSingleObject",
+            "symbol_offset": 20
+          },
+          "second_pc": {
+            "module": "ntdll.dll",
+            "rva": "0xa3d74",
+            "nearest_symbol": "NtWaitForSingleObject",
+            "symbol_offset": 20
+          },
+          "frames": [
+            {
+              "module": "ntdll.dll",
+              "rva": "0xa3d74",
+              "nearest_symbol": "NtWaitForSingleObject",
+              "symbol_offset": 20
+            },
+            {
+              "module": "KERNELBASE.dll",
+              "rva": "0x50e9e",
+              "nearest_symbol": "WaitForSingleObjectEx",
+              "symbol_offset": 142
+            },
+            {
+              "module": "libffi-8.dll",
+              "rva": "0x4771",
+              "nearest_symbol": "ffi_prep_go_closure",
+              "symbol_offset": 113
+            },
+            {
+              "module": "libffi-8.dll",
+              "rva": "0x4493",
+              "nearest_symbol": "ffi_call_go",
+              "symbol_offset": 451
+            },
+            {
+              "module": "libffi-8.dll",
+              "rva": "0x42c2",
+              "nearest_symbol": "ffi_call",
+              "symbol_offset": 18
+            },
+            {
+              "module": "_ctypes.pyd",
+              "rva": "0x3e56"
+            },
+            {
+              "module": "_ctypes.pyd",
+              "rva": "0x2c1b"
+            },
+            {
+              "module": "_ctypes.pyd",
+              "rva": "0x27f8"
+            },
+            {
+              "module": "python312.dll",
+              "rva": "0x82018",
+              "nearest_symbol": "PyObject_Vectorcall",
+              "symbol_offset": 1672
+            },
+            {
+              "module": "python312.dll",
+              "rva": "0x819c5",
+              "nearest_symbol": "PyObject_Vectorcall",
+              "symbol_offset": 53
+            },
+            {
+              "module": "python312.dll",
+              "rva": "0x82ea5",
+              "nearest_symbol": "_PyEval_EvalFrameDefault",
+              "symbol_offset": 2197
+            },
+            {
+              "module": "python312.dll",
+              "rva": "0x381e4",
+              "nearest_symbol": "_PyObject_ClearManagedDict",
+              "symbol_offset": 900
+            },
+            {
+              "module": "python312.dll",
+              "rva": "0x36b66",
+              "nearest_symbol": "PyEval_EvalCode",
+              "symbol_offset": 182
+            },
+            {
+              "module": "python312.dll",
+              "rva": "0xee838",
+              "nearest_symbol": "_Py_SourceAsString",
+              "symbol_offset": 2316
+            },
+            {
+              "module": "python312.dll",
+              "rva": "0xeea70",
+              "nearest_symbol": "_PyModule_ClearDict",
+              "symbol_offset": 508
+            },
+            {
+              "module": "python312.dll",
+              "rva": "0xca5d4",
+              "nearest_symbol": "PyDict_DelItemString",
+              "symbol_offset": 252
+            },
+            {
+              "module": "python312.dll",
+              "rva": "0xca432",
+              "nearest_symbol": "_PyRun_SimpleFileObject",
+              "symbol_offset": 294
+            },
+            {
+              "module": "python312.dll",
+              "rva": "0xccd19",
+              "nearest_symbol": "_PyRun_AnyFileObject",
+              "symbol_offset": 77
+            },
+            {
+              "module": "python312.dll",
+              "rva": "0xcceea",
+              "nearest_symbol": "_PyEval_MakePendingCalls",
+              "symbol_offset": 282
+            },
+            {
+              "module": "python312.dll",
+              "rva": "0xccbeb",
+              "nearest_symbol": "PyErr_SetExcFromWindowsErrWithFilenameObjects",
+              "symbol_offset": 611
+            },
+            {
+              "module": "python312.dll",
+              "rva": "0x28f1b",
+              "nearest_symbol": "PyMem_GetAllocator",
+              "symbol_offset": 1535
+            },
+            {
+              "module": "python312.dll",
+              "rva": "0x28700",
+              "nearest_symbol": "Py_RunMain",
+              "symbol_offset": 24
+            },
+            {
+              "module": "python312.dll",
+              "rva": "0x286e3",
+              "nearest_symbol": "Py_Main",
+              "symbol_offset": 43
+            },
+            {
+              "module": "python.exe",
+              "rva": "0x1230"
+            },
+            {
+              "module": "KERNEL32.DLL",
+              "rva": "0x153e0",
+              "nearest_symbol": "BaseThreadInitThunk",
+              "symbol_offset": 16
+            },
+            {
+              "module": "ntdll.dll",
+              "rva": "0x485b",
+              "nearest_symbol": "RtlUserThreadStart",
+              "symbol_offset": 43
+            }
+          ],
+          "stack_status": "verified_two_contexts_and_bytes"
+        }
+      ]
+    }
+  },
+  {
+    "begin": 51486.6982664,
+    "end": 51486.9136214,
+    "wait_ms": 215.3550000002724,
+    "heartbeat_gap_ms": 16.09259999531787,
+    "sample": null
+  },
+  {
+    "begin": 51486.9144079,
+    "end": 51487.1301782,
+    "wait_ms": 215.77029999752995,
+    "heartbeat_gap_ms": 15.842000000702683,
+    "sample": {
+      "method": "two_thread_context_snapshots_no_va_clone",
+      "pid": 100996,
+      "before_qpc": 51487.0551338,
+      "after_capture_qpc": 51487.0554946,
+      "first_walk_done_qpc": 51487.0555814,
+      "second_begin_qpc": 51487.0556457,
+      "second_capture_end_qpc": 51487.0558045,
+      "second_walk_done_qpc": 51487.0558531,
+      "stable_reads_end_qpc": 51487.0558952,
+      "after_release_qpc": 51487.0615015,
+      "capture_ms": 0.36079999699722975,
+      "second_capture_ms": 0.1588000013725832,
+      "threads": [
+        {
+          "tid": 99068,
+          "role": "known_wait",
+          "thread_created": 134404777755391865,
+          "same_sp": true,
+          "same_pc": true,
+          "identical_bounded_stack": true,
+          "stack_bytes_checked": 5336,
+          "first_pc": {
+            "module": "ntdll.dll",
+            "rva": "0xa3d74",
+            "nearest_symbol": "NtWaitForSingleObject",
+            "symbol_offset": 20
+          },
+          "second_pc": {
+            "module": "ntdll.dll",
+            "rva": "0xa3d74",
+            "nearest_symbol": "NtWaitForSingleObject",
+            "symbol_offset": 20
+          },
+          "frames": [
+            {
+              "module": "ntdll.dll",
+              "rva": "0xa3d74",
+              "nearest_symbol": "NtWaitForSingleObject",
+              "symbol_offset": 20
+            },
+            {
+              "module": "KERNELBASE.dll",
+              "rva": "0x50e9e",
+              "nearest_symbol": "WaitForSingleObjectEx",
+              "symbol_offset": 142
+            },
+            {
+              "module": "libffi-8.dll",
+              "rva": "0x4771",
+              "nearest_symbol": "ffi_prep_go_closure",
+              "symbol_offset": 113
+            },
+            {
+              "module": "libffi-8.dll",
+              "rva": "0x4493",
+              "nearest_symbol": "ffi_call_go",
+              "symbol_offset": 451
+            },
+            {
+              "module": "libffi-8.dll",
+              "rva": "0x42c2",
+              "nearest_symbol": "ffi_call",
+              "symbol_offset": 18
+            },
+            {
+              "module": "_ctypes.pyd",
+              "rva": "0x3e56"
+            },
+            {
+              "module": "_ctypes.pyd",
+              "rva": "0x2c1b"
+            },
+            {
+              "module": "_ctypes.pyd",
+              "rva": "0x27f8"
+            },
+            {
+              "module": "python312.dll",
+              "rva": "0x82018",
+              "nearest_symbol": "PyObject_Vectorcall",
+              "symbol_offset": 1672
+            },
+            {
+              "module": "python312.dll",
+              "rva": "0x819c5",
+              "nearest_symbol": "PyObject_Vectorcall",
+              "symbol_offset": 53
+            },
+            {
+              "module": "python312.dll",
+              "rva": "0x82ea5",
+              "nearest_symbol": "_PyEval_EvalFrameDefault",
+              "symbol_offset": 2197
+            },
+            {
+              "module": "python312.dll",
+              "rva": "0x381e4",
+              "nearest_symbol": "_PyObject_ClearManagedDict",
+              "symbol_offset": 900
+            },
+            {
+              "module": "python312.dll",
+              "rva": "0x36b66",
+              "nearest_symbol": "PyEval_EvalCode",
+              "symbol_offset": 182
+            },
+            {
+              "module": "python312.dll",
+              "rva": "0xee838",
+              "nearest_symbol": "_Py_SourceAsString",
+              "symbol_offset": 2316
+            },
+            {
+              "module": "python312.dll",
+              "rva": "0xeea70",
+              "nearest_symbol": "_PyModule_ClearDict",
+              "symbol_offset": 508
+            },
+            {
+              "module": "python312.dll",
+              "rva": "0xca5d4",
+              "nearest_symbol": "PyDict_DelItemString",
+              "symbol_offset": 252
+            },
+            {
+              "module": "python312.dll",
+              "rva": "0xca432",
+              "nearest_symbol": "_PyRun_SimpleFileObject",
+              "symbol_offset": 294
+            },
+            {
+              "module": "python312.dll",
+              "rva": "0xccd19",
+              "nearest_symbol": "_PyRun_AnyFileObject",
+              "symbol_offset": 77
+            },
+            {
+              "module": "python312.dll",
+              "rva": "0xcceea",
+              "nearest_symbol": "_PyEval_MakePendingCalls",
+              "symbol_offset": 282
+            },
+            {
+              "module": "python312.dll",
+              "rva": "0xccbeb",
+              "nearest_symbol": "PyErr_SetExcFromWindowsErrWithFilenameObjects",
+              "symbol_offset": 611
+            },
+            {
+              "module": "python312.dll",
+              "rva": "0x28f1b",
+              "nearest_symbol": "PyMem_GetAllocator",
+              "symbol_offset": 1535
+            },
+            {
+              "module": "python312.dll",
+              "rva": "0x28700",
+              "nearest_symbol": "Py_RunMain",
+              "symbol_offset": 24
+            },
+            {
+              "module": "python312.dll",
+              "rva": "0x286e3",
+              "nearest_symbol": "Py_Main",
+              "symbol_offset": 43
+            },
+            {
+              "module": "python.exe",
+              "rva": "0x1230"
+            },
+            {
+              "module": "KERNEL32.DLL",
+              "rva": "0x153e0",
+              "nearest_symbol": "BaseThreadInitThunk",
+              "symbol_offset": 16
+            },
+            {
+              "module": "ntdll.dll",
+              "rva": "0x485b",
+              "nearest_symbol": "RtlUserThreadStart",
+              "symbol_offset": 43
+            }
+          ],
+          "stack_status": "verified_two_contexts_and_bytes"
+        }
+      ]
+    }
+  },
+  {
+    "begin": 51487.1312559,
+    "end": 51487.3470829,
+    "wait_ms": 215.82699999999022,
+    "heartbeat_gap_ms": 16.0632999977679,
+    "sample": null
+  },
+  {
+    "begin": 51487.3477004,
+    "end": 51487.5631958,
+    "wait_ms": 215.4953999997815,
+    "heartbeat_gap_ms": 16.615900000033434,
+    "sample": {
+      "method": "two_thread_context_snapshots_no_va_clone",
+      "pid": 100996,
+      "before_qpc": 51487.4880844,
+      "after_capture_qpc": 51487.4886951,
+      "first_walk_done_qpc": 51487.4887768,
+      "second_begin_qpc": 51487.4888423,
+      "second_capture_end_qpc": 51487.4892969,
+      "second_walk_done_qpc": 51487.4893602,
+      "stable_reads_end_qpc": 51487.4894079,
+      "after_release_qpc": 51487.494732,
+      "capture_ms": 0.6107000008341856,
+      "second_capture_ms": 0.4545999981928617,
+      "threads": [
+        {
+          "tid": 99068,
+          "role": "known_wait",
+          "thread_created": 134404777755391865,
+          "same_sp": true,
+          "same_pc": true,
+          "identical_bounded_stack": true,
+          "stack_bytes_checked": 5336,
+          "first_pc": {
+            "module": "ntdll.dll",
+            "rva": "0xa3d74",
+            "nearest_symbol": "NtWaitForSingleObject",
+            "symbol_offset": 20
+          },
+          "second_pc": {
+            "module": "ntdll.dll",
+            "rva": "0xa3d74",
+            "nearest_symbol": "NtWaitForSingleObject",
+            "symbol_offset": 20
+          },
+          "frames": [
+            {
+              "module": "ntdll.dll",
+              "rva": "0xa3d74",
+              "nearest_symbol": "NtWaitForSingleObject",
+              "symbol_offset": 20
+            },
+            {
+              "module": "KERNELBASE.dll",
+              "rva": "0x50e9e",
+              "nearest_symbol": "WaitForSingleObjectEx",
+              "symbol_offset": 142
+            },
+            {
+              "module": "libffi-8.dll",
+              "rva": "0x4771",
+              "nearest_symbol": "ffi_prep_go_closure",
+              "symbol_offset": 113
+            },
+            {
+              "module": "libffi-8.dll",
+              "rva": "0x4493",
+              "nearest_symbol": "ffi_call_go",
+              "symbol_offset": 451
+            },
+            {
+              "module": "libffi-8.dll",
+              "rva": "0x42c2",
+              "nearest_symbol": "ffi_call",
+              "symbol_offset": 18
+            },
+            {
+              "module": "_ctypes.pyd",
+              "rva": "0x3e56"
+            },
+            {
+              "module": "_ctypes.pyd",
+              "rva": "0x2c1b"
+            },
+            {
+              "module": "_ctypes.pyd",
+              "rva": "0x27f8"
+            },
+            {
+              "module": "python312.dll",
+              "rva": "0x82018",
+              "nearest_symbol": "PyObject_Vectorcall",
+              "symbol_offset": 1672
+            },
+            {
+              "module": "python312.dll",
+              "rva": "0x819c5",
+              "nearest_symbol": "PyObject_Vectorcall",
+              "symbol_offset": 53
+            },
+            {
+              "module": "python312.dll",
+              "rva": "0x82ea5",
+              "nearest_symbol": "_PyEval_EvalFrameDefault",
+              "symbol_offset": 2197
+            },
+            {
+              "module": "python312.dll",
+              "rva": "0x381e4",
+              "nearest_symbol": "_PyObject_ClearManagedDict",
+              "symbol_offset": 900
+            },
+            {
+              "module": "python312.dll",
+              "rva": "0x36b66",
+              "nearest_symbol": "PyEval_EvalCode",
+              "symbol_offset": 182
+            },
+            {
+              "module": "python312.dll",
+              "rva": "0xee838",
+              "nearest_symbol": "_Py_SourceAsString",
+              "symbol_offset": 2316
+            },
+            {
+              "module": "python312.dll",
+              "rva": "0xeea70",
+              "nearest_symbol": "_PyModule_ClearDict",
+              "symbol_offset": 508
+            },
+            {
+              "module": "python312.dll",
+              "rva": "0xca5d4",
+              "nearest_symbol": "PyDict_DelItemString",
+              "symbol_offset": 252
+            },
+            {
+              "module": "python312.dll",
+              "rva": "0xca432",
+              "nearest_symbol": "_PyRun_SimpleFileObject",
+              "symbol_offset": 294
+            },
+            {
+              "module": "python312.dll",
+              "rva": "0xccd19",
+              "nearest_symbol": "_PyRun_AnyFileObject",
+              "symbol_offset": 77
+            },
+            {
+              "module": "python312.dll",
+              "rva": "0xcceea",
+              "nearest_symbol": "_PyEval_MakePendingCalls",
+              "symbol_offset": 282
+            },
+            {
+              "module": "python312.dll",
+              "rva": "0xccbeb",
+              "nearest_symbol": "PyErr_SetExcFromWindowsErrWithFilenameObjects",
+              "symbol_offset": 611
+            },
+            {
+              "module": "python312.dll",
+              "rva": "0x28f1b",
+              "nearest_symbol": "PyMem_GetAllocator",
+              "symbol_offset": 1535
+            },
+            {
+              "module": "python312.dll",
+              "rva": "0x28700",
+              "nearest_symbol": "Py_RunMain",
+              "symbol_offset": 24
+            },
+            {
+              "module": "python312.dll",
+              "rva": "0x286e3",
+              "nearest_symbol": "Py_Main",
+              "symbol_offset": 43
+            },
+            {
+              "module": "python.exe",
+              "rva": "0x1230"
+            },
+            {
+              "module": "KERNEL32.DLL",
+              "rva": "0x153e0",
+              "nearest_symbol": "BaseThreadInitThunk",
+              "symbol_offset": 16
+            },
+            {
+              "module": "ntdll.dll",
+              "rva": "0x485b",
+              "nearest_symbol": "RtlUserThreadStart",
+              "symbol_offset": 43
+            }
+          ],
+          "stack_status": "verified_two_contexts_and_bytes"
+        }
+      ]
+    }
+  },
+  {
+    "begin": 51487.5641223,
+    "end": 51487.7798369,
+    "wait_ms": 215.71460000268416,
+    "heartbeat_gap_ms": 16.7109000030905,
+    "sample": null
+  },
+  {
+    "begin": 51487.78096,
+    "end": 51487.9969335,
+    "wait_ms": 215.97350000229198,
+    "heartbeat_gap_ms": 15.97070000570966,
+    "sample": {
+      "method": "two_thread_context_snapshots_no_va_clone",
+      "pid": 100996,
+      "before_qpc": 51487.9210708,
+      "after_capture_qpc": 51487.9216754,
+      "first_walk_done_qpc": 51487.9217815,
+      "second_begin_qpc": 51487.9218498,
+      "second_capture_end_qpc": 51487.9221107,
+      "second_walk_done_qpc": 51487.9221536,
+      "stable_reads_end_qpc": 51487.9221893,
+      "after_release_qpc": 51487.928133,
+      "capture_ms": 0.6045999980415218,
+      "second_capture_ms": 0.2609000002848916,
+      "threads": [
+        {
+          "tid": 99068,
+          "role": "known_wait",
+          "thread_created": 134404777755391865,
+          "same_sp": true,
+          "same_pc": true,
+          "identical_bounded_stack": true,
+          "stack_bytes_checked": 5336,
+          "first_pc": {
+            "module": "ntdll.dll",
+            "rva": "0xa3d74",
+            "nearest_symbol": "NtWaitForSingleObject",
+            "symbol_offset": 20
+          },
+          "second_pc": {
+            "module": "ntdll.dll",
+            "rva": "0xa3d74",
+            "nearest_symbol": "NtWaitForSingleObject",
+            "symbol_offset": 20
+          },
+          "frames": [
+            {
+              "module": "ntdll.dll",
+              "rva": "0xa3d74",
+              "nearest_symbol": "NtWaitForSingleObject",
+              "symbol_offset": 20
+            },
+            {
+              "module": "KERNELBASE.dll",
+              "rva": "0x50e9e",
+              "nearest_symbol": "WaitForSingleObjectEx",
+              "symbol_offset": 142
+            },
+            {
+              "module": "libffi-8.dll",
+              "rva": "0x4771",
+              "nearest_symbol": "ffi_prep_go_closure",
+              "symbol_offset": 113
+            },
+            {
+              "module": "libffi-8.dll",
+              "rva": "0x4493",
+              "nearest_symbol": "ffi_call_go",
+              "symbol_offset": 451
+            },
+            {
+              "module": "libffi-8.dll",
+              "rva": "0x42c2",
+              "nearest_symbol": "ffi_call",
+              "symbol_offset": 18
+            },
+            {
+              "module": "_ctypes.pyd",
+              "rva": "0x3e56"
+            },
+            {
+              "module": "_ctypes.pyd",
+              "rva": "0x2c1b"
+            },
+            {
+              "module": "_ctypes.pyd",
+              "rva": "0x27f8"
+            },
+            {
+              "module": "python312.dll",
+              "rva": "0x82018",
+              "nearest_symbol": "PyObject_Vectorcall",
+              "symbol_offset": 1672
+            },
+            {
+              "module": "python312.dll",
+              "rva": "0x819c5",
+              "nearest_symbol": "PyObject_Vectorcall",
+              "symbol_offset": 53
+            },
+            {
+              "module": "python312.dll",
+              "rva": "0x82ea5",
+              "nearest_symbol": "_PyEval_EvalFrameDefault",
+              "symbol_offset": 2197
+            },
+            {
+              "module": "python312.dll",
+              "rva": "0x381e4",
+              "nearest_symbol": "_PyObject_ClearManagedDict",
+              "symbol_offset": 900
+            },
+            {
+              "module": "python312.dll",
+              "rva": "0x36b66",
+              "nearest_symbol": "PyEval_EvalCode",
+              "symbol_offset": 182
+            },
+            {
+              "module": "python312.dll",
+              "rva": "0xee838",
+              "nearest_symbol": "_Py_SourceAsString",
+              "symbol_offset": 2316
+            },
+            {
+              "module": "python312.dll",
+              "rva": "0xeea70",
+              "nearest_symbol": "_PyModule_ClearDict",
+              "symbol_offset": 508
+            },
+            {
+              "module": "python312.dll",
+              "rva": "0xca5d4",
+              "nearest_symbol": "PyDict_DelItemString",
+              "symbol_offset": 252
+            },
+            {
+              "module": "python312.dll",
+              "rva": "0xca432",
+              "nearest_symbol": "_PyRun_SimpleFileObject",
+              "symbol_offset": 294
+            },
+            {
+              "module": "python312.dll",
+              "rva": "0xccd19",
+              "nearest_symbol": "_PyRun_AnyFileObject",
+              "symbol_offset": 77
+            },
+            {
+              "module": "python312.dll",
+              "rva": "0xcceea",
+              "nearest_symbol": "_PyEval_MakePendingCalls",
+              "symbol_offset": 282
+            },
+            {
+              "module": "python312.dll",
+              "rva": "0xccbeb",
+              "nearest_symbol": "PyErr_SetExcFromWindowsErrWithFilenameObjects",
+              "symbol_offset": 611
+            },
+            {
+              "module": "python312.dll",
+              "rva": "0x28f1b",
+              "nearest_symbol": "PyMem_GetAllocator",
+              "symbol_offset": 1535
+            },
+            {
+              "module": "python312.dll",
+              "rva": "0x28700",
+              "nearest_symbol": "Py_RunMain",
+              "symbol_offset": 24
+            },
+            {
+              "module": "python312.dll",
+              "rva": "0x286e3",
+              "nearest_symbol": "Py_Main",
+              "symbol_offset": 43
+            },
+            {
+              "module": "python.exe",
+              "rva": "0x1230"
+            },
+            {
+              "module": "KERNEL32.DLL",
+              "rva": "0x153e0",
+              "nearest_symbol": "BaseThreadInitThunk",
+              "symbol_offset": 16
+            },
+            {
+              "module": "ntdll.dll",
+              "rva": "0x485b",
+              "nearest_symbol": "RtlUserThreadStart",
+              "symbol_offset": 43
+            }
+          ],
+          "stack_status": "verified_two_contexts_and_bytes"
+        }
+      ]
+    }
+  }
+]

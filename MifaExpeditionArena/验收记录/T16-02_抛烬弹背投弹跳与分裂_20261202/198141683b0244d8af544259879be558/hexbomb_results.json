@@ -1,0 +1,144 @@
+{
+  "run": "198141683b0244d8af544259879be558",
+  "seats": 2,
+  "matching_events": 1149,
+  "cases_per_seat": 34,
+  "native_inputs_per_seat": 23,
+  "casts": [
+    {
+      "phase": "plain1",
+      "cast": 1,
+      "facing": -180.0,
+      "facing_after": -90.0,
+      "arcs": [
+        {
+          "node": 1,
+          "kind": "base",
+          "age_at_impact": 12,
+          "xy": [
+            0.0,
+            360.0
+          ],
+          "damage": 223.5,
+          "radius": 144.0,
+          "hit_roles": [
+            "base",
+            "overlap"
+          ]
+        }
+      ]
+    },
+    {
+      "phase": "plain2",
+      "cast": 2,
+      "facing": -90.0,
+      "facing_after": 0.0,
+      "arcs": [
+        {
+          "node": 1,
+          "kind": "base",
+          "age_at_impact": 12,
+          "xy": [
+            360.0,
+            0.0
+          ],
+          "damage": 245.85,
+          "radius": 144.0,
+          "hit_roles": [
+            "base",
+            "overlap"
+          ]
+        }
+      ]
+    },
+    {
+      "phase": "bounce",
+      "cast": 3,
+      "facing": -180.0,
+      "facing_after": -90.0,
+      "arcs": [
+        {
+          "node": 1,
+          "kind": "base",
+          "age_at_impact": 12,
+          "xy": [
+            0.0,
+            360.0
+          ],
+          "damage": 245.85,
+          "radius": 144.0,
+          "hit_roles": [
+            "base",
+            "overlap"
+          ]
+        },
+        {
+          "node": 2,
+          "kind": "bounce",
+          "age_at_impact": 20,
+          "xy": [
+            0.0,
+            600.0
+          ],
+          "damage": 184.3875,
+          "radius": 108.0,
+          "hit_roles": [
+            "overlap",
+            "bounce"
+          ]
+        }
+      ]
+    },
+    {
+      "phase": "split",
+      "cast": 4,
+      "facing": -180.0,
+      "facing_after": -90.0,
+      "arcs": [
+        {
+          "node": 1,
+          "kind": "base",
+          "age_at_impact": 12,
+          "xy": [
+            0.0,
+            360.0
+          ],
+          "damage": 245.85,
+          "radius": 144.0,
+          "hit_roles": [
+            "base",
+            "overlap"
+          ]
+        },
+        {
+          "node": 3,
+          "kind": "left",
+          "age_at_impact": 20,
+          "xy": [
+            -155.56,
+            515.56
+          ],
+          "damage": 122.925,
+          "radius": 86.4,
+          "hit_roles": [
+            "left"
+          ]
+        },
+        {
+          "node": 4,
+          "kind": "right",
+          "age_at_impact": 20,
+          "xy": [
+            155.56,
+            515.56
+          ],
+          "damage": 122.925,
+          "radius": 86.4,
+          "hit_roles": [
+            "right"
+          ]
+        }
+      ]
+    }
+  ]
+}

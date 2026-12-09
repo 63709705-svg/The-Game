@@ -1,0 +1,140 @@
+{
+  "run": "67856304ec3341e88815af978d9c04d3",
+  "captured_menu_count": 2,
+  "observed_texture_threads": 2,
+  "known_input_sizes_bytes": [
+    524288,
+    1048576,
+    2097152,
+    4194304,
+    8388608
+  ],
+  "records": [
+    {
+      "seat": "4",
+      "tick": 330,
+      "tid": 157504,
+      "stack_status": "verified_two_contexts_and_bytes",
+      "minimum_sample_separation_ms": 1.2572,
+      "maximum_sample_separation_ms": 29.8935,
+      "first": {
+        "rcx_remaining_bytes": 1253456,
+        "r8_input_bytes": 4194304,
+        "al_fill_byte": 0,
+        "destination_page_offset": 0,
+        "matches_known_engine_size": true,
+        "remaining_within_input": true
+      },
+      "second": {
+        "rcx_remaining_bytes": 1138768,
+        "r8_input_bytes": 4194304,
+        "al_fill_byte": 0,
+        "destination_page_offset": 0,
+        "matches_known_engine_size": true,
+        "remaining_within_input": true
+      },
+      "change_in_remaining_bytes": -114688,
+      "observed_native_frame_contexts": [
+        {
+          "marker": "first_context",
+          "begin": 62655.9539489,
+          "end": 62655.9700595,
+          "frame_start": 62655.8741794,
+          "frame_end": 62656.0549004,
+          "frame_duration_ms": 180.721,
+          "elapsed_before_ms": 79.77,
+          "remaining_after_ms": 84.841,
+          "wholly_inside": true,
+          "prior_present_call_ms": 0.2881,
+          "present_tid": 164856,
+          "peer_presents_in_interval": {
+            "1": 12,
+            "2": 4,
+            "3": 11
+          }
+        },
+        {
+          "marker": "second_context",
+          "begin": 62655.9713167,
+          "end": 62655.9838424,
+          "frame_start": 62655.8741794,
+          "frame_end": 62656.0549004,
+          "frame_duration_ms": 180.721,
+          "elapsed_before_ms": 97.137,
+          "remaining_after_ms": 71.058,
+          "wholly_inside": true,
+          "prior_present_call_ms": 0.2881,
+          "present_tid": 164856,
+          "peer_presents_in_interval": {
+            "1": 12,
+            "2": 4,
+            "3": 11
+          }
+        }
+      ]
+    },
+    {
+      "seat": "4",
+      "tick": 5830,
+      "tid": 164984,
+      "stack_status": "verified_two_contexts_and_bytes",
+      "minimum_sample_separation_ms": 1.6982,
+      "maximum_sample_separation_ms": 42.118,
+      "first": {
+        "rcx_remaining_bytes": 6590544,
+        "r8_input_bytes": 8388608,
+        "al_fill_byte": 0,
+        "destination_page_offset": 0,
+        "matches_known_engine_size": true,
+        "remaining_within_input": true
+      },
+      "second": {
+        "rcx_remaining_bytes": 6066256,
+        "r8_input_bytes": 8388608,
+        "al_fill_byte": 0,
+        "destination_page_offset": 0,
+        "matches_known_engine_size": true,
+        "remaining_within_input": true
+      },
+      "change_in_remaining_bytes": -524288,
+      "observed_native_frame_contexts": [
+        {
+          "marker": "first_context",
+          "begin": 62941.4598945,
+          "end": 62941.4864639,
+          "frame_start": 62941.336916199994,
+          "frame_end": 62942.198688,
+          "frame_duration_ms": 861.7718,
+          "elapsed_before_ms": 122.978,
+          "remaining_after_ms": 712.224,
+          "wholly_inside": true,
+          "prior_present_call_ms": 0.2474,
+          "present_tid": 164856,
+          "peer_presents_in_interval": {
+            "1": 51,
+            "2": 50,
+            "3": 49
+          }
+        },
+        {
+          "marker": "second_context",
+          "begin": 62941.4881621,
+          "end": 62941.5020125,
+          "frame_start": 62941.336916199994,
+          "frame_end": 62942.198688,
+          "frame_duration_ms": 861.7718,
+          "elapsed_before_ms": 151.246,
+          "remaining_after_ms": 696.675,
+          "wholly_inside": true,
+          "prior_present_call_ms": 0.2474,
+          "present_tid": 164856,
+          "peer_presents_in_interval": {
+            "1": 51,
+            "2": 50,
+            "3": 49
+          }
+        }
+      ]
+    }
+  ]
+}

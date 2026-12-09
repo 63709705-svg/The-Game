@@ -1,0 +1,792 @@
+{
+  "passed": true,
+  "tick_hz": 20,
+  "runs": [
+    {
+      "run": "c2e005d45adb44f8aefdddef92324dc6",
+      "profile": "baseline",
+      "policy": "survey2",
+      "speed": "2",
+      "native_fixture_cases": 4,
+      "growth": {
+        "first": 10,
+        "step": 2,
+        "cap": 26,
+        "team_level": 32,
+        "xp": 2,
+        "total": 736,
+        "deaths": 170,
+        "drops": 170,
+        "pickups": 163
+      },
+      "choices": {
+        "levels": [
+          [
+            2,
+            236
+          ],
+          [
+            3,
+            522
+          ],
+          [
+            4,
+            740
+          ],
+          [
+            5,
+            956
+          ],
+          [
+            6,
+            1378
+          ],
+          [
+            7,
+            1682
+          ],
+          [
+            8,
+            2044
+          ],
+          [
+            9,
+            2468
+          ],
+          [
+            10,
+            2820
+          ],
+          [
+            11,
+            3622
+          ],
+          [
+            12,
+            4072
+          ],
+          [
+            13,
+            4366
+          ],
+          [
+            14,
+            4788
+          ],
+          [
+            15,
+            5098
+          ],
+          [
+            16,
+            5408
+          ],
+          [
+            17,
+            5726
+          ],
+          [
+            18,
+            6068
+          ],
+          [
+            19,
+            6384
+          ],
+          [
+            20,
+            6538
+          ],
+          [
+            21,
+            6830
+          ],
+          [
+            22,
+            7194
+          ],
+          [
+            23,
+            7374
+          ],
+          [
+            24,
+            7606
+          ],
+          [
+            25,
+            7772
+          ],
+          [
+            26,
+            8104
+          ],
+          [
+            27,
+            8338
+          ],
+          [
+            28,
+            8622
+          ],
+          [
+            29,
+            8814
+          ],
+          [
+            30,
+            9022
+          ],
+          [
+            31,
+            9306
+          ],
+          [
+            32,
+            9570
+          ]
+        ],
+        "spell_levels": {
+          "SP_003": 14,
+          "SP_007": 0,
+          "SP_013": 9
+        },
+        "attunements": [
+          {
+            "spell": "SP_003",
+            "node": 7,
+            "element": "EL_1",
+            "tick": 2820
+          },
+          {
+            "spell": "SP_003",
+            "node": 14,
+            "element": "EL_4",
+            "tick": 6384
+          },
+          {
+            "spell": "SP_013",
+            "node": 7,
+            "element": "EL_1",
+            "tick": 8814
+          }
+        ],
+        "imprint": {
+          "id": "AU_007",
+          "tick": 3688
+        },
+        "native_choices": 35,
+        "paused_control_ticks": 423
+      },
+      "milestone_ticks": {
+        "first_level": 236,
+        "seal_open": 3000,
+        "seal_cleared": 3688,
+        "imprint": 3688,
+        "first_injury": 130,
+        "lowest_hp_hit": {
+          "tick": 130,
+          "hp": 94.0,
+          "kind": "melee"
+        },
+        "boss_entry": 9600
+      },
+      "phases": [
+        {
+          "stage": 1,
+          "sampled_seconds": 120,
+          "kills": 33,
+          "kills_with_two_stationary_samples": 2,
+          "ranged_warnings": 0,
+          "ranged_shots": 0,
+          "seconds_with_warning_or_projectile": 0,
+          "first_threat_tick": null,
+          "longest_observed_ranged_pressure": null,
+          "stationary_kill_window": {
+            "start": 1920,
+            "end": 1980,
+            "sampled_seconds": 4,
+            "displacement_cm": 0.0,
+            "kills": 1
+          },
+          "hero_hits": 1,
+          "minimum_sampled_hp": 94.0,
+          "incoming_kinds": {
+            "melee": 1
+          }
+        },
+        {
+          "stage": 2,
+          "sampled_seconds": 120,
+          "kills": 40,
+          "kills_with_two_stationary_samples": 1,
+          "ranged_warnings": 2,
+          "ranged_shots": 1,
+          "seconds_with_warning_or_projectile": 5,
+          "first_threat_tick": 2480,
+          "longest_observed_ranged_pressure": {
+            "start": 2720,
+            "end": 2780,
+            "sampled_seconds": 4,
+            "displacement_cm": 207.9,
+            "kills": 1
+          },
+          "stationary_kill_window": null,
+          "hero_hits": 0,
+          "minimum_sampled_hp": 94.0,
+          "incoming_kinds": {}
+        },
+        {
+          "stage": 3,
+          "sampled_seconds": 120,
+          "kills": 45,
+          "kills_with_two_stationary_samples": 3,
+          "ranged_warnings": 3,
+          "ranged_shots": 1,
+          "seconds_with_warning_or_projectile": 5,
+          "first_threat_tick": 6700,
+          "longest_observed_ranged_pressure": {
+            "start": 6700,
+            "end": 6760,
+            "sampled_seconds": 4,
+            "displacement_cm": 584.8,
+            "kills": 1
+          },
+          "stationary_kill_window": {
+            "start": 7140,
+            "end": 7180,
+            "sampled_seconds": 3,
+            "displacement_cm": 0.0,
+            "kills": 1
+          },
+          "hero_hits": 0,
+          "minimum_sampled_hp": 94.0,
+          "incoming_kinds": {}
+        },
+        {
+          "stage": 4,
+          "sampled_seconds": 120,
+          "kills": 52,
+          "kills_with_two_stationary_samples": 1,
+          "ranged_warnings": 10,
+          "ranged_shots": 1,
+          "seconds_with_warning_or_projectile": 12,
+          "first_threat_tick": 7800,
+          "longest_observed_ranged_pressure": {
+            "start": 8040,
+            "end": 8120,
+            "sampled_seconds": 5,
+            "displacement_cm": 542.1,
+            "kills": 2
+          },
+          "stationary_kill_window": {
+            "start": 8440,
+            "end": 8480,
+            "sampled_seconds": 3,
+            "displacement_cm": 0.0,
+            "kills": 1
+          },
+          "hero_hits": 0,
+          "minimum_sampled_hp": 94.0,
+          "incoming_kinds": {}
+        }
+      ],
+      "native_hero": {
+        "samples": 480,
+        "level": 1,
+        "experience": 0,
+        "max_hp": 100
+      },
+      "sampled_hp_range": [
+        94.0,
+        100.0
+      ],
+      "recording": {
+        "frames": 1008,
+        "first": 1,
+        "last": 1008,
+        "nearest_frames": {
+          "first_level": {
+            "frame": 24,
+            "battle_tick": 236
+          },
+          "seal_open": {
+            "frame": 313,
+            "battle_tick": 3000
+          },
+          "seal_cleared": {
+            "frame": 384,
+            "battle_tick": 3688
+          },
+          "imprint": {
+            "frame": 384,
+            "battle_tick": 3688
+          },
+          "first_injury": {
+            "frame": 13,
+            "battle_tick": 130
+          },
+          "boss_entry": {
+            "frame": 1006,
+            "battle_tick": 9600
+          },
+          "SP_003_node7": {
+            "frame": 293,
+            "battle_tick": 2820
+          },
+          "SP_003_node14": {
+            "frame": 664,
+            "battle_tick": 6384
+          },
+          "SP_013_node7": {
+            "frame": 921,
+            "battle_tick": 8814
+          },
+          "stage1_stationary_kill_window_start": {
+            "frame": 200,
+            "battle_tick": 1922
+          },
+          "stage1_stationary_kill_window_end": {
+            "frame": 206,
+            "battle_tick": 1982
+          },
+          "stage2_longest_observed_ranged_pressure_start": {
+            "frame": 282,
+            "battle_tick": 2716
+          },
+          "stage2_longest_observed_ranged_pressure_end": {
+            "frame": 288,
+            "battle_tick": 2776
+          },
+          "stage3_longest_observed_ranged_pressure_start": {
+            "frame": 699,
+            "battle_tick": 6704
+          },
+          "stage3_longest_observed_ranged_pressure_end": {
+            "frame": 705,
+            "battle_tick": 6764
+          },
+          "stage3_stationary_kill_window_start": {
+            "frame": 744,
+            "battle_tick": 7141
+          },
+          "stage3_stationary_kill_window_end": {
+            "frame": 748,
+            "battle_tick": 7181
+          },
+          "stage4_longest_observed_ranged_pressure_start": {
+            "frame": 839,
+            "battle_tick": 8039
+          },
+          "stage4_longest_observed_ranged_pressure_end": {
+            "frame": 848,
+            "battle_tick": 8116
+          },
+          "stage4_stationary_kill_window_start": {
+            "frame": 882,
+            "battle_tick": 8443
+          },
+          "stage4_stationary_kill_window_end": {
+            "frame": 886,
+            "battle_tick": 8483
+          },
+          "lowest_hp_hit": {
+            "frame": 13,
+            "battle_tick": 130
+          }
+        },
+        "manifest": "第一局_调整前_回放索引.json",
+        "video": "第一局_调整前（4倍速）.mp4",
+        "sha256": "e38a044ccb0f5e03f15e6e617a16b35c41718fd29638e9c629e61a4a255979e4",
+        "width": 640,
+        "height": 352,
+        "encoded_fps": 24.0,
+        "encoded_frames": 3024,
+        "seconds": 126.0,
+        "unique_capture_slots": 1005,
+        "held_previous_frame": [
+          25,
+          385,
+          666
+        ]
+      }
+    },
+    {
+      "run": "4258e01ff015453f9ca6a0c7986acbbb",
+      "profile": "tuned",
+      "policy": "survey2",
+      "speed": "2",
+      "native_fixture_cases": 6,
+      "growth": {
+        "first": 22,
+        "step": 2,
+        "cap": 38,
+        "team_level": 22,
+        "xp": 10,
+        "total": 736,
+        "deaths": 170,
+        "drops": 170,
+        "pickups": 163
+      },
+      "choices": {
+        "levels": [
+          [
+            2,
+            458
+          ],
+          [
+            3,
+            992
+          ],
+          [
+            4,
+            1422
+          ],
+          [
+            5,
+            1872
+          ],
+          [
+            6,
+            2490
+          ],
+          [
+            7,
+            2816
+          ],
+          [
+            8,
+            3668
+          ],
+          [
+            9,
+            4180
+          ],
+          [
+            10,
+            4648
+          ],
+          [
+            11,
+            5124
+          ],
+          [
+            12,
+            5506
+          ],
+          [
+            13,
+            6024
+          ],
+          [
+            14,
+            6302
+          ],
+          [
+            15,
+            6922
+          ],
+          [
+            16,
+            7376
+          ],
+          [
+            17,
+            7662
+          ],
+          [
+            18,
+            8046
+          ],
+          [
+            19,
+            8378
+          ],
+          [
+            20,
+            8726
+          ],
+          [
+            21,
+            9072
+          ],
+          [
+            22,
+            9464
+          ]
+        ],
+        "spell_levels": {
+          "SP_003": 14,
+          "SP_007": 0,
+          "SP_013": 2
+        },
+        "attunements": [
+          {
+            "spell": "SP_003",
+            "node": 7,
+            "element": "EL_1",
+            "tick": 4648
+          },
+          {
+            "spell": "SP_003",
+            "node": 14,
+            "element": "EL_4",
+            "tick": 8378
+          }
+        ],
+        "imprint": {
+          "id": "AU_007",
+          "tick": 3569
+        },
+        "native_choices": 24,
+        "paused_control_ticks": 290
+      },
+      "milestone_ticks": {
+        "first_level": 458,
+        "seal_open": 3000,
+        "seal_cleared": 3569,
+        "imprint": 3569,
+        "first_injury": 130,
+        "lowest_hp_hit": {
+          "tick": 130,
+          "hp": 94.0,
+          "kind": "melee"
+        },
+        "boss_entry": 9600
+      },
+      "phases": [
+        {
+          "stage": 1,
+          "sampled_seconds": 120,
+          "kills": 33,
+          "kills_with_two_stationary_samples": 0,
+          "ranged_warnings": 0,
+          "ranged_shots": 0,
+          "seconds_with_warning_or_projectile": 0,
+          "first_threat_tick": null,
+          "longest_observed_ranged_pressure": null,
+          "stationary_kill_window": null,
+          "hero_hits": 1,
+          "minimum_sampled_hp": 94.0,
+          "incoming_kinds": {
+            "melee": 1
+          }
+        },
+        {
+          "stage": 2,
+          "sampled_seconds": 120,
+          "kills": 39,
+          "kills_with_two_stationary_samples": 0,
+          "ranged_warnings": 7,
+          "ranged_shots": 4,
+          "seconds_with_warning_or_projectile": 15,
+          "first_threat_tick": 2400,
+          "longest_observed_ranged_pressure": {
+            "start": 3340,
+            "end": 3400,
+            "sampled_seconds": 4,
+            "displacement_cm": 580.4,
+            "kills": 1
+          },
+          "stationary_kill_window": null,
+          "hero_hits": 0,
+          "minimum_sampled_hp": 94.0,
+          "incoming_kinds": {}
+        },
+        {
+          "stage": 3,
+          "sampled_seconds": 120,
+          "kills": 46,
+          "kills_with_two_stationary_samples": 2,
+          "ranged_warnings": 6,
+          "ranged_shots": 2,
+          "seconds_with_warning_or_projectile": 9,
+          "first_threat_tick": 5680,
+          "longest_observed_ranged_pressure": {
+            "start": 5840,
+            "end": 5900,
+            "sampled_seconds": 4,
+            "displacement_cm": 571.9,
+            "kills": 2
+          },
+          "stationary_kill_window": {
+            "start": 7140,
+            "end": 7180,
+            "sampled_seconds": 3,
+            "displacement_cm": 0.0,
+            "kills": 1
+          },
+          "hero_hits": 0,
+          "minimum_sampled_hp": 94.0,
+          "incoming_kinds": {}
+        },
+        {
+          "stage": 4,
+          "sampled_seconds": 120,
+          "kills": 52,
+          "kills_with_two_stationary_samples": 1,
+          "ranged_warnings": 2,
+          "ranged_shots": 0,
+          "seconds_with_warning_or_projectile": 2,
+          "first_threat_tick": 7340,
+          "longest_observed_ranged_pressure": {
+            "start": 7340,
+            "end": 7340,
+            "sampled_seconds": 1,
+            "displacement_cm": 0.0,
+            "kills": 0
+          },
+          "stationary_kill_window": {
+            "start": 8440,
+            "end": 8480,
+            "sampled_seconds": 3,
+            "displacement_cm": 0.0,
+            "kills": 1
+          },
+          "hero_hits": 0,
+          "minimum_sampled_hp": 94.0,
+          "incoming_kinds": {}
+        }
+      ],
+      "native_hero": {
+        "samples": 480,
+        "level": 1,
+        "experience": 0,
+        "max_hp": 100
+      },
+      "sampled_hp_range": [
+        94.0,
+        100.0
+      ],
+      "recording": {
+        "frames": 994,
+        "first": 1,
+        "last": 994,
+        "nearest_frames": {
+          "first_level": {
+            "frame": 46,
+            "battle_tick": 458
+          },
+          "seal_open": {
+            "frame": 308,
+            "battle_tick": 3002
+          },
+          "seal_cleared": {
+            "frame": 365,
+            "battle_tick": 3569
+          },
+          "imprint": {
+            "frame": 365,
+            "battle_tick": 3569
+          },
+          "first_injury": {
+            "frame": 13,
+            "battle_tick": 130
+          },
+          "boss_entry": {
+            "frame": 992,
+            "battle_tick": 9600
+          },
+          "SP_003_node7": {
+            "frame": 477,
+            "battle_tick": 4648
+          },
+          "SP_003_node14": {
+            "frame": 863,
+            "battle_tick": 8378
+          },
+          "stage2_longest_observed_ranged_pressure_start": {
+            "frame": 342,
+            "battle_tick": 3342
+          },
+          "stage2_longest_observed_ranged_pressure_end": {
+            "frame": 348,
+            "battle_tick": 3402
+          },
+          "stage3_longest_observed_ranged_pressure_start": {
+            "frame": 601,
+            "battle_tick": 5841
+          },
+          "stage3_longest_observed_ranged_pressure_end": {
+            "frame": 607,
+            "battle_tick": 5901
+          },
+          "stage3_stationary_kill_window_start": {
+            "frame": 735,
+            "battle_tick": 7142
+          },
+          "stage3_stationary_kill_window_end": {
+            "frame": 739,
+            "battle_tick": 7182
+          },
+          "stage4_longest_observed_ranged_pressure_start": {
+            "frame": 755,
+            "battle_tick": 7342
+          },
+          "stage4_longest_observed_ranged_pressure_end": {
+            "frame": 755,
+            "battle_tick": 7342
+          },
+          "stage4_stationary_kill_window_start": {
+            "frame": 871,
+            "battle_tick": 8437
+          },
+          "stage4_stationary_kill_window_end": {
+            "frame": 875,
+            "battle_tick": 8477
+          },
+          "lowest_hp_hit": {
+            "frame": 13,
+            "battle_tick": 130
+          }
+        },
+        "manifest": "第二局_调整后_回放索引.json",
+        "video": "第二局_调整后（4倍速）.mp4",
+        "sha256": "d1690209cd36bf3bef2880eff11eefe1a1020118c80eaba9afe51151b06c07c5",
+        "width": 640,
+        "height": 352,
+        "encoded_fps": 24.0,
+        "encoded_frames": 2982,
+        "seconds": 124.25,
+        "unique_capture_slots": 993,
+        "held_previous_frame": [
+          310
+        ]
+      }
+    }
+  ],
+  "comparison": {
+    "first_level_seconds": [
+      11.8,
+      22.9
+    ],
+    "first_attunement_seconds": [
+      141.0,
+      232.4
+    ],
+    "second_attunement_seconds": [
+      319.2,
+      418.9
+    ],
+    "total_xp": [
+      736,
+      736
+    ],
+    "longest_completed_level_waits": [
+      {
+        "from_level": 10,
+        "to_level": 11,
+        "start_tick": 2820,
+        "end_tick": 3622,
+        "seconds": 40.1
+      },
+      {
+        "from_level": 7,
+        "to_level": 8,
+        "start_tick": 2816,
+        "end_tick": 3668,
+        "seconds": 42.6
+      }
+    ]
+  }
+}

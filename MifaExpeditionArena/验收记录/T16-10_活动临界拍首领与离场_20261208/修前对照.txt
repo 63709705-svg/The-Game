@@ -1,0 +1,36 @@
+seal_spawn [旧版本路径，预期未通过]
+.../seal_spawn.lua:113: tick 9568: 33 live enemies exceed cap 32
+stack traceback:
+	[C]: in function 'assert'
+	.../seal_spawn.lua:113: in local 'measure_population'
+	.../seal_spawn.lua:156: in local 'run'
+	.../seal_spawn.lua:224: in main chunk
+	[C]: in function 'dofile'
+	[string "function require(n)..."]:6: in function <[string "function require(n)..."]:6>
+	[C]: in function 'xpcall'
+	[string "function require(n)..."]:6: in main chunk
+
+boss_gate [旧版本路径，预期未通过]
+OLD_GATE staged=true queued=0 entered=true
+.../boss_gate.lua:182: assertion failed!
+stack traceback:
+	[C]: in function 'assert'
+	.../boss_gate.lua:182: in local 'run'
+	.../boss_gate.lua:228: in main chunk
+	[C]: in function 'dofile'
+	[string "function require(n)..."]:6: in function <[string "function require(n)..."]:6>
+	[C]: in function 'xpcall'
+	[string "function require(n)..."]:6: in main chunk
+
+seal_bonus [旧版本路径，预期未通过]
+OLD_BONUS round=1 bonus=60
+SYNC07_SEAL round=1 bonus=60 payment=160 cold_balance=160 first=submitted resend=already_present event_awards_total=1
+OLD_BONUS round=2 bonus=60
+.../seal_bonus.lua:44: assertion failed!
+stack traceback:
+	[C]: in function 'assert'
+	.../seal_bonus.lua:44: in main chunk
+	[C]: in function 'dofile'
+	[string "function require(n)..."]:6: in function <[string "function require(n)..."]:6>
+	[C]: in function 'xpcall'
+	[string "function require(n)..."]:6: in main chunk

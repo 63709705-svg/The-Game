@@ -1,0 +1,62 @@
+SUITE test_reward_pool_reroll_offline
+PASS task imprints and common fallback: duplicate redraw requests preserved the original hand even after same-tick loss of eligibility; the control tick released the pin and refreshed only its owner.
+PASS natural chest, automatic scroll grant and extra chest: no redraw, one bonus, independent child reward and both copies of the request rejected.
+PASS ordinary level: slot 3 UG_008 (tier 2) survived shrink and redraw; UG_006 filtered, personal count 1->0 exactly once, old and unfunded requests kept both hands.
+PASS pre-tick new-spell acquisition invalidated the old fixed category; the pending banish only refreshed the hand and spent no allowance.
+PASS learned-spell follow-up and attunement: fixed sets remained selectable after repeated redraw attempts, and only the ordinary level logged a paid redraw.
+SUITE test_reroll_offline
+PASS historical account plus blank account, rank one costs 250, duplicate purchase, higher price closed, per-seat departure 1/0
+PASS one debit and revision, duplicate redraw, stale and unversioned selection, foreign reward, zero-balance cards and tiers, deadline, normal commit
+PASS new expedition reads saved study, old expedition rejected, fresh per-run counts 1/0
+PASS event and new-spell follow-up keep their reward types, normal choice and per-run allowance
+PASS single legal candidate remains selectable with identical preview and no debit
+SUITE test_choice_pin_round_offline
+PASS ordinary level 2: two paid redraws kept slot 2 UG_007 tier 2, no duplicate, unchanged peer/deadline, fixed card selected
+PASS next round restores personal pin; control tick removes capped spell, fills available cards, keeps 2 redraws; old click rejected
+SUITE test_banish_offline
+PASS personal ID list, foreign/empty/stale requests, basic banishment 3->2 without refill, clears pin, event general fallback, relic query contract only
+PASS imprint ban across successive events, last-card refusal keeps remaining use, same event after new round offers ID again
+PASS filtered-empty plus soft cap: only the affected seat advances, empty notice once, no compensation minted, queued event and team simulation resume
+PASS expanded levels 3-25 including slot milestones, late spell pools and personal ownership
+PASS same-batch paid reroll excludes the banished ID; peer can still choose it
+SUITE test_event_pin_offline
+PASS EV_001 P1 fixed slot 3 across 3->2->1, one spend, old click and latest replay rejected; P2/P3 revisions and balance unchanged.
+PASS same-tick locked imprint rejected; general fallback can be pinned, soft cap releases it, double-empty removes only P1 with one notice and zero grants.
+PASS capped pin refreshed to other legal imprints before common fallback, singleton cannot spend a spare pin, teammates awarded once.
+PASS EV_002 starts without a parent pin; EV_004 all seats empty, no award, no stuck pause or repeated empty notice.
+PASS fallback maintained original third slot and tier through shrink; restored priority pool released the fallback, and the subsequently chosen pinned imprint was awarded exactly once.
+SUITE test_relic_chest_pin_offline
+PASS natural + extra: pin slot 3 remains at physical slot 3 with 2 then 1 card; duplicate and free reroll refused, one scroll bonus, independent child with exactly 1 pin left.
+PASS three independent hands: both personal pins survive 3->2 refresh; 2->1 removes only the ineligible pin, leaves its spent balance, rejects old revision, and completes the batch.
+PASS same-frame ownership change and banish of pinned candidate: both release cleanly; no refunded pin, no duplicate charge, no stale grant.
+SUITE test_relic_queue_offline
+PASS same tick level,event,relic,attune; own spell follow-up and newly earned attunement counted once, objective deduplicated
+PASS same tick event,level,attune,relic; own spell follow-up and newly earned attunement counted once, objective deduplicated
+PASS same tick relic,level,attune,event; own spell follow-up and newly earned attunement counted once, objective deduplicated
+PASS four chests in stable order: three cards, own/ban filtering, one empty seat, all empty, replay, stale/foreign claims and reentrant notice
+PASS old session closed, fresh round opens same physical ID with fresh inventory and ban list; disconnected seat forfeits its claim
+PASS previous-tick chest before two levels earned on the following tick; same-tick event and chest follow levels 2 and 3, ten unique awards
+PASS terminal tick records earned level before settlement and cancels the unopened upgrade, event and chest
+SUITE test_new_spell_followup_offline
+PASS normal four-seat learn/hold, peer keeps its offer, duplicate and foreign receipts, disconnect, fresh child timeout and same-tick event
+PASS live expanded rewards at 3/13/20 preserve slot starting levels 1/3/4 through their personal follow-ups; no duplicate awards
+PASS one valid card, empty personal pool retains acquisition, future batch intact, prior-round receipt rejected
+SUITE test_choice_studies_offline
+PASS migrated and blank profiles; each research costs 300 once, upload fault and retry, stale duplicate, rank cap, battle guard, personal departure 1/0, reload
+PASS 2 redraws: pinned slot 2 and tier 2, deduped peers; zero balance, non-member, repeated pin, exclusion, max rank, new-spell reclassification
+SUITE test_common_refine_offline
+MEASURE P1 stacks=0 actual normal=10.00 critical=15.00
+MEASURE P2 stacks=0 actual normal=10.00 critical=15.00
+MEASURE P1 stacks=0 actual normal=10.00 critical=15.00
+MEASURE P1 stacks=1 actual normal=10.00 critical=15.10
+MEASURE P2 stacks=0 actual normal=10.00 critical=15.00
+MEASURE P1 stacks=2 actual normal=10.00 critical=15.20
+PASS held only, tier-1 manual confirmation only, redisplay/reroll/stale/refined/peer/timeout/duplicate submissions, restart and old-round rejection
+MEASURE P1 stacks=0 actual normal=10.00 critical=15.00
+MEASURE P2 stacks=0 actual normal=10.00 critical=15.00
+MEASURE P1 stacks=0 actual normal=10.00 critical=15.00
+MEASURE P1 stacks=1 actual normal=10.00 critical=15.10
+MEASURE P2 stacks=0 actual normal=10.00 critical=15.00
+MEASURE P1 stacks=1 actual normal=11.00 critical=19.91
+PASS one completed rescue and one confirmed common choice add independently
+PASS identical tier-1 UG_010: event fallback gives +10 card/+0 relic, ordinary level adds +10 card/+1 relic; measured critical 16 then 17.1, normal 10

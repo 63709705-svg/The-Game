@@ -1,0 +1,15 @@
+PASS three maximum health values: exact 60/40/20 percent and 0.001 HP on each side; zero HP, zero maximum and overheal
+PASS solo and two seats: native reward logic grants RL_023 through ordinary, scroll bonus and extra chest. Already below 40% when acquired, one recipient immediately gets 60 armor
+MEASURE hit=enter60 before=100.000000 raw=42.000000 hp_lost=42.000000 after=58.000000 armor=0->30
+MEASURE hit=enter40 before=58.000000 raw=31.000000 hp_lost=22.930712 after=35.069288 armor=30->60
+MEASURE hit=enter20 before=35.069288 raw=33.000000 hp_lost=18.056169 after=17.013119 armor=60->90
+MEASURE hit=remain before=17.013119 raw=3.000000 hp_lost=1.214196 after=15.798923 armor=90->90
+PASS four incoming hits in the same combat tick: each uses its pre-hit armor. Duplicate reject and repeated refresh leave HP, armor and speed unchanged
+MEASURE regen_tick=100 hp=20.798923 tier=90->60 speed=170.000
+MEASURE regen_tick=500 hp=40.798923 tier=60->30 speed=185.000
+MEASURE regen_tick=900 hp=60.798923 tier=30->0 speed=200.000
+MEASURE hit=cross_all before=100.000000 raw=85.000000 hp_lost=85.000000 after=15.000000 armor=0->90
+PASS regen immediately retracts 90/60/30 armor and all movement modifiers; one hit crosses all tiers. In-flight 19 damage remains, the next actual hit deals 10
+PASS maximum-HP crossing, ghost, actual death and half-health revival, settlement and new-round cleanup
+PASS shard heal 20->21 and level heal 35->45 update armor in the pickup/level tick; pickup notice observes the new speed before the next combat tick
+PASS stacked with companion and armor edge: 110 total armor, 21 damage and 145 cm/s. Ally leaves: 90 armor, 155 cm/s. Healing restores 0 armor and 200 cm/s

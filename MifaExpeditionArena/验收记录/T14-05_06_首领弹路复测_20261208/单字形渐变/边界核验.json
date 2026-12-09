@@ -1,0 +1,188 @@
+{
+  "passed": true,
+  "edges": {
+    "run": "e7cb09a1782f4032bb09d2fe37dce935",
+    "fixture_cases": 32,
+    "audio": {
+      "barrage": {
+        "sound_object_id": 134299890,
+        "source_asset_id": 100026,
+        "native_3d_instances": 6
+      },
+      "tracking": {
+        "sound_object_id": 134299891,
+        "source_asset_id": 100007,
+        "native_3d_instances": 2
+      }
+    },
+    "handoff": {
+      "tick": 9600,
+      "unbroken_seals": 3,
+      "removed_seal_actors": [
+        14,
+        15,
+        16
+      ],
+      "old_enemies": 2,
+      "owed_batches": 1,
+      "awards_before_boss": 1
+    },
+    "barrage_boundary": {
+      "inside": {
+        "key": "r1.v19.2",
+        "axis_distance_cm": 44.0,
+        "radius_cm": 47.0,
+        "along_cm": 365.0,
+        "fire_tick": 9644,
+        "edge_checked_tick": 9655,
+        "damage_at_original_position": 13.0,
+        "terminal_tick": 9655,
+        "terminal_reason": "hit"
+      },
+      "outside": {
+        "key": "r1.v19.5",
+        "axis_distance_cm": 53.0,
+        "radius_cm": 47.0,
+        "along_cm": 365.0,
+        "fire_tick": 9718,
+        "edge_checked_tick": 9733,
+        "damage_at_original_position": 0,
+        "terminal_tick": 9735,
+        "terminal_reason": "hit"
+      }
+    },
+    "pauses": {
+      "warning": {
+        "origin": "fixture",
+        "tick": 9815,
+        "key": "r1.v19.12",
+        "position": [
+          3110.0,
+          1300.0
+        ]
+      },
+      "projectile": {
+        "origin": "attune",
+        "tick": 9851,
+        "key": "r1.v19.12",
+        "position": [
+          3091.0,
+          1300.0
+        ]
+      }
+    },
+    "tracking": {
+      "key": "r1.v19.12",
+      "old_life": 1,
+      "new_life": 2,
+      "end": "target_invalid"
+    },
+    "threshold_skip": {
+      "key": "r2.bossedge.skip_to_three",
+      "tick": 9691,
+      "before": 2600.0,
+      "after": 780.0,
+      "cancelled_pending": [
+        "r2.v14.4",
+        "r2.v14.5",
+        "r2.v14.6"
+      ],
+      "surviving_in_flight": [
+        "r2.v14.1",
+        "r2.v14.3"
+      ]
+    },
+    "ties": [
+      {
+        "key": "r1.bossedge.same_tick_lethal",
+        "tick": 9862,
+        "phase": 2,
+        "previous_hp": 1612.0,
+        "remaining_hazards": 0,
+        "outcome": "win",
+        "reason": "boss_defeated"
+      },
+      {
+        "key": "r2.bossedge.same_tick_lethal",
+        "tick": 9767,
+        "phase": 3,
+        "previous_hp": 719.0,
+        "remaining_hazards": 0,
+        "outcome": "win",
+        "reason": "boss_defeated"
+      }
+    ],
+    "attacks_by_round": [
+      {
+        "warnings": 12,
+        "fired": {
+          "barrage": 11,
+          "tracking": 1
+        },
+        "cancelled": 0,
+        "stage_fans_degrees": {
+          "1": [
+            -24.0,
+            0.0,
+            24.0
+          ],
+          "2": [
+            -38.0,
+            -18.0,
+            0.0,
+            18.0,
+            38.0
+          ]
+        },
+        "warning_ticks": {
+          "barrage": [
+            28
+          ],
+          "tracking": [
+            36
+          ]
+        },
+        "terminal_reasons": {
+          "hit": 3,
+          "target_invalid": 1,
+          "timeout": 8
+        }
+      },
+      {
+        "warnings": 12,
+        "fired": {
+          "barrage": 8,
+          "tracking": 1
+        },
+        "cancelled": 3,
+        "stage_fans_degrees": {
+          "1": [
+            -24.0,
+            0.0,
+            24.0
+          ],
+          "3": [
+            -42.0,
+            -21.0,
+            0.0,
+            21.0,
+            42.0
+          ]
+        },
+        "warning_ticks": {
+          "barrage": [
+            28
+          ],
+          "tracking": [
+            36
+          ]
+        },
+        "terminal_reasons": {
+          "boss_dead": 6,
+          "hit": 1,
+          "timeout": 2
+        }
+      }
+    ]
+  }
+}

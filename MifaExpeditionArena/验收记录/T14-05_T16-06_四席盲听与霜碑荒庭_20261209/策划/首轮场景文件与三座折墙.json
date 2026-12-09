@@ -1,0 +1,161 @@
+{
+  "three_independent_instances": [
+    {
+      "id": 1001,
+      "name": "原野折墙 01.01",
+      "entity_id": 100491,
+      "pos": [
+        -55.1,
+        0.0,
+        -54.23333333333333
+      ]
+    },
+    {
+      "id": 1056,
+      "name": "原野折墙 18.01",
+      "entity_id": 100491,
+      "pos": [
+        -14.8,
+        0.0,
+        54.8
+      ]
+    },
+    {
+      "id": 1115,
+      "name": "原野折墙 36.01",
+      "entity_id": 100491,
+      "pos": [
+        56.225,
+        0.0,
+        -28.0
+      ]
+    }
+  ],
+  "native_layout": {
+    "gmp_sha256": "c063957e796dc9fe41d98d168d11eb96e41c72bc3afe3426040935b11a6dec88",
+    "terrain_vertex_counts": {
+      "172": 1651,
+      "2": 1408,
+      "72": 489,
+      "157": 677
+    },
+    "native_model_instances": {
+      "100491": 168,
+      "100477": 18,
+      "40116": 191,
+      "40115": 49,
+      "40310": 6,
+      "40201": 150,
+      "40112": 124,
+      "100575": 198,
+      "40001": 15
+    },
+    "wall_vertices": 52,
+    "wall_profiles": {
+      "north": {
+        "distinct_positions": 6,
+        "inset_range_cm": 680
+      },
+      "south": {
+        "distinct_positions": 6,
+        "inset_range_cm": 890
+      },
+      "east": {
+        "distinct_positions": 7,
+        "inset_range_cm": 770
+      },
+      "west": {
+        "distinct_positions": 6,
+        "inset_range_cm": 880
+      }
+    },
+    "collision_groups": {
+      "rock": 16,
+      "stump": 6,
+      "pillar": 6
+    },
+    "grid_spacing_cm": 50,
+    "hero_clearance_cm": 50,
+    "obstacle_nav_padding_cm": 50,
+    "reachable_cells": 47438,
+    "walkable_cells": 47438,
+    "regions_reached": {
+      "spawn": true,
+      "rescue": true,
+      "event_west": true,
+      "event_east": true,
+      "boss": true
+    },
+    "road_waypoints_reached": 25,
+    "passed": true
+  },
+  "verified_manifests": {
+    "mp_001": {
+      "manifest": "playtest_assets/mp_001/manifest.json",
+      "verified_dependencies": 75,
+      "model_id": [
+        40115,
+        40116,
+        506058
+      ],
+      "terrain_id": [
+        2,
+        72,
+        157,
+        172,
+        228,
+        229,
+        230,
+        231
+      ]
+    },
+    "mp_001_props": {
+      "manifest": "playtest_assets/mp_001_props/manifest.json",
+      "verified_dependencies": 14,
+      "model_id": [
+        40310,
+        100477
+      ]
+    },
+    "stone_rail_100491": {
+      "manifest": "playtest_assets/stone_rail_100491/manifest.json",
+      "verified_dependencies": 8,
+      "model_id": 100491
+    },
+    "ob_009": {
+      "manifest": "playtest_assets/ob_009/manifest.json",
+      "verified_dependencies": 9,
+      "model_id": [
+        100065
+      ]
+    },
+    "area_spells": {
+      "manifest": "playtest_assets/area_spells/manifest.json",
+      "verified_dependencies": 69,
+      "effect_id": [
+        101492,
+        102532,
+        102533,
+        102547,
+        102702,
+        102724
+      ]
+    }
+  },
+  "same_model_count": 168,
+  "ground_and_boundary_sources": {
+    "maps/EntryMap/terrain.json": {
+      "bytes": 495711,
+      "sha256": "19b15ca1c3265f4933b478ba13c3bde0772ffe1c53334b359a90a17625fecf17"
+    },
+    "maps/EntryMap/resourceobjectdata.data": {
+      "bytes": 43938,
+      "sha256": "3baf7dcbd4d62151ec14fdf319a81a1a543627094882b06efa1315b2044913d7"
+    },
+    "maps/EntryMap/18788034817599141076651042656137991337.gmp": {
+      "bytes": 6822998,
+      "sha256": "c063957e796dc9fe41d98d168d11eb96e41c72bc3afe3426040935b11a6dec88"
+    }
+  },
+  "physical_file_count_scope": "terrain.json是编辑端地表文件，GMP是打包后场景；resourceobjectdata.data是实体摆放记录。共享资产依赖按各随包清单复核，本体、依赖与摆放次数分开。"
+}

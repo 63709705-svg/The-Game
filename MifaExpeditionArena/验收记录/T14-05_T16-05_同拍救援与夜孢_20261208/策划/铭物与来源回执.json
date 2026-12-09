@@ -1,0 +1,430 @@
+{
+  "source_snapshot": "2026-10-28",
+  "source_fingerprints": {
+    "秘法远征_策划资料包_20261028/参考资料/原始美术资源表.xlsx": "73f3d5130653e1dc923e648e4ab0d4a005797ae3e30460e938f86e626f42c1bb",
+    "秘法远征_策划资料包_20261028/美术资源/秘法远征_策划与美术制作总表.xlsx": "85f031b8ec61cf9d97076f4f6c7d412a39eec0f6fdeca04890faca51e60e7112",
+    "秘法远征_策划资料包_20261028/数据/art_requirements.json": "895e604a1f0de1967812aac73267ae3fb6d8e6e44843966f89f9c9d3adde3eef",
+    "秘法远征_策划资料包_20261028/数据/combat_catalog.json": "6d3e0bccf619520723a1ccee5362d931d77d9605e97201555fa0d5b6d1a58c4c",
+    "秘法远征_策划资料包_20261028/策划正文/07_界面交互与设置.md": "b0c6292c364e023eaaa3f76e38840a6e7a8c6f57c4eb14db4f0c2385459b877b",
+    "MifaExpeditionArena/maps/EntryMap/script/mifa_progression.lua": "9c0bb170bd996fcfbc90140387eb700c3fa37d6de28d057c44f3de907d44910d",
+    "MifaExpeditionArena/maps/EntryMap/script/mifa_training.lua": "985f95ae79d631275d1d90e36ac3954f8e17a12a2d9820d90810322a1bf90037",
+    "MifaExpeditionArena/maps/EntryMap/script/mifa_training_view.lua": "9c6b10ef48d4ca6e07ca74300ab7b7c4f8696d19f6b46052b2b92e4fc5e6c278",
+    "MifaExpeditionArena/maps/EntryMap/script/mifa_choice_view.lua": "b3ec54b519ab94e195271fe0a366f91613ead78b8e19e96e462fb1362530ad5f",
+    "MifaExpeditionArena/maps/EntryMap/script/mifa_relics.lua": "c25ab06fe45b12f21cfda7a802a1ccd41500c4b84fcb684b43e8e8eb30a5e6a3"
+  },
+  "source_gaps": {
+    "GAP_002": {
+      "action": "已补制作需求；新图标需设计，不能将缺参考误判为缺功能",
+      "source_issue": "5个研习方向缺源表图标参考",
+      "checked": {
+        "RS_004": {
+          "name": "生息研",
+          "family": "AF_RS_004",
+          "source_ids": [],
+          "deliverable": "图标与选中/禁用/锁定状态，复用卡框；条件触发可用公共提示",
+          "reference_stat": "Max Health"
+        },
+        "RS_005": {
+          "name": "锐击研",
+          "family": "AF_RS_005",
+          "source_ids": [],
+          "deliverable": "图标与选中/禁用/锁定状态，复用卡框；条件触发可用公共提示",
+          "reference_stat": "Critical Damage"
+        },
+        "RS_006": {
+          "name": "识研",
+          "family": "AF_RS_006",
+          "source_ids": [],
+          "deliverable": "图标与选中/禁用/锁定状态，复用卡框；条件触发可用公共提示",
+          "reference_stat": "Mana Gain"
+        },
+        "RS_007": {
+          "name": "援域研",
+          "family": "AF_RS_007",
+          "source_ids": [],
+          "deliverable": "图标与选中/禁用/锁定状态，复用卡框；条件触发可用公共提示",
+          "reference_stat": "Revive Circle"
+        },
+        "RS_008": {
+          "name": "壁研",
+          "family": "AF_RS_008",
+          "source_ids": [],
+          "deliverable": "图标与选中/禁用/锁定状态，复用卡框；条件触发可用公共提示",
+          "reference_stat": "Armor"
+        }
+      }
+    },
+    "GAP_007": {
+      "action": "万圣节南瓜只保留参考，暂不纳入基线制作",
+      "source_issue": "节日道具尚无项目策划",
+      "checked": {
+        "name": "Halloween Pumpkins",
+        "sheet": "角色皮肤与场景",
+        "row": 185,
+        "raw_values": [
+          "0.13节日期间",
+          "已找到公开说明/展示线索；未取得场景工程、Prefab、模型或贴图源文件",
+          "官方更新",
+          "场景南瓜和角色南瓜皮肤分别记录"
+        ],
+        "rationale": "万圣节大厅/主菜单装饰未列现有物件策划；季节可选内容，不能与南瓜角色皮肤合并。",
+        "source_url": "https://steamcommunity.com/games/2904000/announcements/detail/568141414092767361",
+        "direct_content": []
+      }
+    },
+    "GAP_012": {
+      "action": "以策划07的12页流程为准补齐，页面截图不当完整交互规范",
+      "source_issue": "6个既有页面缺直接来源行",
+      "checked": {
+        "UI_HOME": {
+          "name": "主菜单",
+          "family": "AF_UI_COMMON",
+          "source_ids": [],
+          "deliverable": "继续准备、档案状态、设置、退出；未有档案提供开始入口；读档失败提供重试，不能直接覆盖；控件完整状态",
+          "page_spec": "| UI_HOME | 主菜单 | 继续准备、档案状态、设置、退出 | 未有档案提供开始入口；读档失败提供重试，不能直接覆盖 |"
+        },
+        "UI_RUN_SETUP": {
+          "name": "远征设置",
+          "family": "AF_UI_COMMON",
+          "source_ids": [],
+          "deliverable": "地区、难度、普通或长夜模式、誓约；展示未解锁条件；设置锁定时解释原因；控件完整状态",
+          "page_spec": "| UI_RUN_SETUP | 远征设置 | 地区、难度、普通或长夜模式、誓约 | 展示未解锁条件；设置锁定时解释原因 |"
+        },
+        "UI_RESEARCH": {
+          "name": "研习与精研",
+          "family": "AF_UI_COMMON",
+          "source_ids": [],
+          "deliverable": "当前等级、下一等级、成本、余额；购买、激活、退款；显示不足数量及实际影响；控件完整状态",
+          "page_spec": "| UI_RESEARCH | 研习与精研 | 当前等级、下一等级、成本、余额 | 购买、激活、退款；显示不足数量及实际影响 |"
+        },
+        "UI_QUEST": {
+          "name": "巡灯委托",
+          "family": "AF_UI_COMMON",
+          "source_ids": [],
+          "deliverable": "目标、进度、奖励、计数范围；区分本局和累计；已完成与已领取分开；控件完整状态",
+          "page_spec": "| UI_QUEST | 巡灯委托 | 目标、进度、奖励、计数范围 | 区分本局和累计；已完成与已领取分开 |"
+        },
+        "UI_ASCEND": {
+          "name": "承灯",
+          "family": "AF_UI_COMMON",
+          "source_ids": [],
+          "deliverable": "前置条件、花费、重置内容、奖励；涉及重置的内容明确列出，提交中禁重复点击；控件完整状态",
+          "page_spec": "| UI_ASCEND | 承灯 | 前置条件、花费、重置内容、奖励 | 涉及重置的内容明确列出，提交中禁重复点击 |"
+        },
+        "UI_SETTINGS": {
+          "name": "设置",
+          "family": "AF_UI_COMMON",
+          "source_ids": [],
+          "deliverable": "显示、音频、操作、可见度、辅助显示；即时预览、恢复默认、保存或取消；控件完整状态",
+          "page_spec": "| UI_SETTINGS | 设置 | 显示、音频、操作、可见度、辅助显示 | 即时预览、恢复默认、保存或取消 |"
+        }
+      }
+    },
+    "GAP_018": {
+      "action": "本次补3项属于抛烬弹，不代表补全新三术式的12项专名；持续保留未知",
+      "source_issue": "新三术式12项刻印专名仍有缺口",
+      "unknowns": {
+        "SP_023": "公告只说明每个新术式4个刻印，名称和参数未披露",
+        "SP_024": "公告只说明每个新术式4个刻印，名称和参数未披露",
+        "SP_025": "公告只说明每个新术式4个刻印，名称和参数未披露"
+      },
+      "existing": {
+        "AU_075": "SP_009",
+        "AU_076": "SP_009",
+        "AU_077": "SP_009"
+      }
+    }
+  },
+  "retired": {
+    "FX-147": {
+      "name": "Savior Focus",
+      "sheet": "法术特效与UI",
+      "row": 154,
+      "raw_values": [
+        "旧版",
+        "公开网页参考；未取得可编辑源资产",
+        "官方更新",
+        "2026-07-01官方明确移除；不计入当前24项。"
+      ],
+      "rationale": "Savior Focus 已移除；仅保留历史资料，不纳入24个现行铭物制作。",
+      "source_url": "https://steamcommunity.com/games/2904000/announcements/detail/679628250084805575",
+      "direct_content": []
+    },
+    "FX-148": {
+      "name": "Steady Hand",
+      "sheet": "法术特效与UI",
+      "row": 155,
+      "raw_values": [
+        "旧版",
+        "公开网页参考；未取得可编辑源资产",
+        "官方更新",
+        "2026-07-01官方明确移除；不计入当前24项。"
+      ],
+      "rationale": "Steady Hand 已移除；仅保留历史资料，不纳入24个现行铭物制作。",
+      "source_url": "https://steamcommunity.com/games/2904000/announcements/detail/679628250084805575",
+      "direct_content": []
+    },
+    "FX-149": {
+      "name": "Resilient Revival",
+      "sheet": "法术特效与UI",
+      "row": 156,
+      "raw_values": [
+        "旧版",
+        "公开网页参考；未取得可编辑源资产",
+        "官方更新",
+        "2026-07-01官方明确移除；不计入当前24项。"
+      ],
+      "rationale": "Resilient Revival 已移除；仅保留历史资料，不纳入24个现行铭物制作。",
+      "source_url": "https://steamcommunity.com/games/2904000/announcements/detail/679628250084805575",
+      "direct_content": []
+    }
+  },
+  "visible_vocabulary": {
+    "营地": {
+      "file": "MifaExpeditionArena/maps/EntryMap/script/mifa_meta_view.lua",
+      "localized_terms": []
+    },
+    "选卡及领取提示": {
+      "file": "MifaExpeditionArena/maps/EntryMap/script/mifa_choice_view.lua",
+      "localized_terms": [
+        [
+          97,
+          "if bonus then return '已获续铭 · 补领'..Build.name(bonus) end"
+        ],
+        [
+          98,
+          "return '已获续铭 · 没有可补领的铭物'"
+        ],
+        [
+          324,
+          "p.title=submitted and '已领取铭物' or card_count==1 and '领取铭物' or '选择铭物'"
+        ],
+        [
+          496,
+          "local source=s.chest_source=='extra' and '续铭额外匣' or '铭物匣'"
+        ],
+        [
+          497,
+          "p.subtitle=source..' · 选择一件本局生效的铭物'"
+        ],
+        [
+          673,
+          "elseif change.category=='relic' then text=('已获得铭物 · %s'):format(change.name)"
+        ]
+      ]
+    },
+    "战斗HUD": {
+      "file": "MifaExpeditionArena/maps/EntryMap/script/mifa_growth_view.lua",
+      "localized_terms": []
+    },
+    "结果": {
+      "file": "MifaExpeditionArena/maps/EntryMap/script/mifa_training_view.lua",
+      "localized_terms": [
+        [
+          167,
+          "p.texts.relic_toggle=control('relic_toggle',-222,-119,184,'本局铭物',nil)"
+        ],
+        [
+          290,
+          "content(p,'relic_toggle',page>0 and '收起铭物' or ('本局铭物（%d）'):format(#book.ids))"
+        ],
+        [
+          292,
+          "content(p,'relic_heading',#book.ids==0 and '本局未获得铭物'"
+        ],
+        [
+          293,
+          "or ('本席铭物　%d 件　%d / %d 页'):format(#book.ids,page,pages))"
+        ]
+      ]
+    }
+  },
+  "current_cards": [
+    [
+      "RL_001",
+      "调律余势",
+      "律"
+    ],
+    [
+      "RL_002",
+      "定息",
+      "定"
+    ],
+    [
+      "RL_003",
+      "危步",
+      "危"
+    ],
+    [
+      "RL_004",
+      "履约甲",
+      "甲"
+    ],
+    [
+      "RL_005",
+      "历练壁",
+      "壁"
+    ],
+    [
+      "RL_006",
+      "蓄运",
+      "运"
+    ],
+    [
+      "RL_007",
+      "共饮",
+      "饮"
+    ],
+    [
+      "RL_008",
+      "余露",
+      "露"
+    ],
+    [
+      "RL_009",
+      "避伤回息",
+      "避"
+    ],
+    [
+      "RL_010",
+      "惊步",
+      "惊"
+    ],
+    [
+      "RL_011",
+      "援手之力",
+      "援"
+    ],
+    [
+      "RL_012",
+      "履约回响",
+      "响"
+    ],
+    [
+      "RL_013",
+      "险中求知",
+      "知"
+    ],
+    [
+      "RL_014",
+      "进境回息",
+      "息"
+    ],
+    [
+      "RL_015",
+      "素炼",
+      "素"
+    ],
+    [
+      "RL_016",
+      "续铭",
+      "卷"
+    ],
+    [
+      "RL_017",
+      "并肩疾行",
+      "行"
+    ],
+    [
+      "RL_018",
+      "拾屑回生",
+      "生"
+    ],
+    [
+      "RL_019",
+      "负甲锋",
+      "锋"
+    ],
+    [
+      "RL_020",
+      "定期奇遇",
+      "遇"
+    ],
+    [
+      "RL_021",
+      "同路甲",
+      "伴"
+    ],
+    [
+      "RL_022",
+      "静候疾行",
+      "静"
+    ],
+    [
+      "RL_023",
+      "背水甲",
+      "背"
+    ],
+    [
+      "RL_024",
+      "暴击回流",
+      "流"
+    ]
+  ],
+  "native_originals": {
+    "01a8f564fb5845408a9f57fb65e8aa66": {
+      "seats": 1,
+      "shared_pools": 1,
+      "counts": [
+        20
+      ],
+      "logs": {
+        "MifaExpeditionArena/验收记录/素炼与铭物资格核对_20261207/单人/01a8f564fb5845408a9f57fb65e8aa66/lua_player01_test_account1.log": "4c6ddf35d60963b0347218448a2af1fd48562d51386a4e090c889ab04b87b20e"
+      }
+    },
+    "1189b274b970480fb1e462173bdefde3": {
+      "seats": 2,
+      "shared_pools": 4,
+      "counts": [
+        24,
+        24,
+        23,
+        23
+      ],
+      "logs": {
+        "MifaExpeditionArena/验收记录/素炼与铭物资格核对_20261207/双人/1189b274b970480fb1e462173bdefde3/lua_player01_test_account1.log": "0f285b9086dec937e646a4e23b444b5b50f0224eb770679eab02056b1aa7aa4d",
+        "MifaExpeditionArena/验收记录/素炼与铭物资格核对_20261207/双人/1189b274b970480fb1e462173bdefde3/lua_player02_test_account2.log": "eead0a865905a9854260f5611afdf17de78cdf82c0bc4a159f9d4627455813d0"
+      }
+    },
+    "68710e371f4a4a76a9bbc09b145c134c": {
+      "seats": 3,
+      "shared_pools": 6,
+      "counts": [
+        24,
+        24,
+        24,
+        23,
+        23,
+        23
+      ],
+      "logs": {
+        "MifaExpeditionArena/验收记录/素炼与铭物资格核对_20261207/三人/68710e371f4a4a76a9bbc09b145c134c/lua_player01_test_account1.log": "ab559594034844cc68ad861e373e8dc409a060a6ed3e5cc2147deee9f6348b8d",
+        "MifaExpeditionArena/验收记录/素炼与铭物资格核对_20261207/三人/68710e371f4a4a76a9bbc09b145c134c/lua_player02_test_account2.log": "37084528a276076bab71917f96412c8f3b49723b96d616a563fc0df782007fcd",
+        "MifaExpeditionArena/验收记录/素炼与铭物资格核对_20261207/三人/68710e371f4a4a76a9bbc09b145c134c/lua_player03_test_account3.log": "f3547661bc6fe873a0665f5379b1d6a9f0d4752138c64d824963f5cc08003c62"
+      }
+    }
+  },
+  "current_lua": {
+    "MifaExpeditionArena/playtest_assets/audit_relic_legacy_eligibility.lua": {
+      "sha256": "56b97399aeb4a6a4509ac85abcb8a26c7750ee1fff67ceafd95170aa5081c0d9",
+      "passed": [
+        "PASS isolated profiles: P1 v1 -> v2 kept 186, rank 2, hunt and exact v1 backup; legacy settled match stayed paid. P2 v2 without optional research kept 40, hunt false. P3 fresh remained unwritten.",
+        "PASS seats=1 normal=20 bonus=19 extra=18; each legal set identical across these account shapes, including actual bonus RL_015.",
+        "PASS seats=3 normal=24 bonus=23 extra=22; each legal set identical across these account shapes, including actual bonus RL_015.",
+        "PASS display, normal choice, renewal and extra chest did not write the accounts; corrupted account was refused intact."
+      ]
+    },
+    "MifaExpeditionArena/验收记录/T14-05_T16-05_同拍救援与夜孢_20261208/策划/结算铭物与旧档.lua": {
+      "sha256": "7b8833d00b6e26f395cdcefbf0ed544d9b1047e6db19422d86dff1dfc4070114",
+      "passed": [
+        "PASS two formal chest choices: six retired aliases rejected for each seat; current card accepted and present in inventory.",
+        "PASS synthetic v1 carried extinct references: same backup bytes, 186 balance/2 rank preserved, settled old match adds 0, new match +40 exactly once.",
+        "PASS locked inventory 0 / 1, 1 pages: glyphs/counts/order, owner isolation, no writes or sync on paging, post-clean snapshot, normal return and reset.",
+        "PASS locked inventory 1 / 1, 1 pages: glyphs/counts/order, owner isolation, no writes or sync on paging, post-clean snapshot, normal return and reset.",
+        "PASS locked inventory 3 / 1, 1 pages: glyphs/counts/order, owner isolation, no writes or sync on paging, post-clean snapshot, normal return and reset.",
+        "PASS locked inventory 4 / 1, 2 pages: glyphs/counts/order, owner isolation, no writes or sync on paging, post-clean snapshot, normal return and reset.",
+        "PASS locked inventory 24 / 1, 8 pages: glyphs/counts/order, owner isolation, no writes or sync on paging, post-clean snapshot, normal return and reset."
+      ]
+    }
+  }
+}

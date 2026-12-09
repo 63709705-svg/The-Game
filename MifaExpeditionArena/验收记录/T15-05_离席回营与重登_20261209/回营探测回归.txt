@@ -1,0 +1,19 @@
+PASS test_settlement_presence_offline.lua
+Transport loss of either seat, connected late ACK, write retry, confirmed disconnect and voluntary leave passed.
+PASS test_settlement_retry_offline.lua
+PASS four-seat loss, P3 head write failed: balances=40/40/0/40, other seats each committed once
+PASS P2 took over after saved P1 left; return blocked until P3 retry, ACK attempts=1/1/2/1
+PASS delayed and duplicate ACKs and settlement replay, camp reload: balances=40/40/40/40 revisions=1/1/1/1
+PASS result-page acknowledgement: late owner success cleared only its timeout, wrong sender/match/attempt, failure, duplicate and success after a real write failure left other receipts intact.
+PASS manual retry superseded attempt 1 immediately; P3 late success during saving and P4 late already_present after the second timeout allowed return without another credit. Three reopened profiles held 120 coins at revision 3.
+PASS test_settlement_handoff_offline.lua
+choice loss: claimant alone 0; stranger 0; claimant rejoined in seat 1, 40 once
+seal loss: head failure -> retry, crash after credit -> replay only; balance 140, revision 2
+explicit quit: retired owner ticket without adding currency
+owner already saw terminal result: solo cold recovery uses domain payout, ignores supplied amount
+failed reservation upload retries; 64 unresolved tickets survive capacity limit
+duplicate terminal observation preserves already-acknowledged recipient
+unfinished single-seat run retires at next cold login
+partial reservation before departure permits the remaining party to start
+unavailable first seat did not prevent the second seat from sealing or recovering
+3/3 通过。失败 []

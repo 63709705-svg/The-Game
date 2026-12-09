@@ -1,0 +1,698 @@
+{
+  "positive_pid": 174516,
+  "positive_tid": 174520,
+  "known_operations": 15,
+  "exact_matches": 15,
+  "with_user_stack": 15,
+  "retained_owner_pids": [
+    174516
+  ],
+  "negative_fixture": {
+    "completed": true,
+    "operations": 8
+  },
+  "retained_negative_rows": 0,
+  "etl_files_created": 0,
+  "kernel_session_enabled_ms": 1120.7843999945908,
+  "session_freed_query_status": 4201,
+  "real_time_buffers_lost": 0,
+  "etw_events_lost": 0,
+  "consumer_events_lost": 0,
+  "target_thread_total_virtual_events": 176,
+  "enabled_flags": "0x0",
+  "positive_operations": [
+    {
+      "operation": "reserve32",
+      "matches": [
+        {
+          "qpc": 637649022338,
+          "origin_tid": 174520,
+          "owner_pid": 174516,
+          "flags": 8192,
+          "size_B": 33554432,
+          "reservation": "reservation1",
+          "generation": 1,
+          "offset": 0,
+          "stacks": [
+            [
+              "ntdll.dll+0xa3ff4",
+              "libffi-8.dll+0x4771",
+              "libffi-8.dll+0x4493",
+              "libffi-8.dll+0x42c2",
+              "_ctypes.pyd+0x3e56",
+              "_ctypes.pyd+0x2c1b",
+              "_ctypes.pyd+0x27f8",
+              "python312.dll+0x82018",
+              "python312.dll+0x819c5",
+              "python312.dll+0x82ea5",
+              "python312.dll+0x381e4",
+              "python312.dll+0x36b66",
+              "python312.dll+0xee838",
+              "python312.dll+0xeea70",
+              "python312.dll+0xca5d4",
+              "python312.dll+0xca432",
+              "python312.dll+0xccd19",
+              "python312.dll+0xcceea",
+              "python312.dll+0xccbeb",
+              "python312.dll+0x28f1b",
+              "python312.dll+0x28700",
+              "python312.dll+0x286e3",
+              "python.exe+0x1230",
+              "KERNEL32.DLL+0x153e0",
+              "ntdll.dll+0x485b"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "operation": "reserve15",
+      "matches": [
+        {
+          "qpc": 637649022565,
+          "origin_tid": 174520,
+          "owner_pid": 174516,
+          "flags": 8192,
+          "size_B": 16580608,
+          "reservation": "reservation2",
+          "generation": 1,
+          "offset": 0,
+          "stacks": [
+            [
+              "ntdll.dll+0xa3ff4",
+              "KERNELBASE.dll+0x61d1c",
+              "libffi-8.dll+0x4771",
+              "libffi-8.dll+0x4493",
+              "libffi-8.dll+0x42c2",
+              "_ctypes.pyd+0x3e56",
+              "_ctypes.pyd+0x2c1b",
+              "_ctypes.pyd+0x27f8",
+              "python312.dll+0x82018",
+              "python312.dll+0x819c5",
+              "python312.dll+0x82ea5",
+              "python312.dll+0x381e4",
+              "python312.dll+0x36b66",
+              "python312.dll+0xee838",
+              "python312.dll+0xeea70",
+              "python312.dll+0xca5d4",
+              "python312.dll+0xca432",
+              "python312.dll+0xccd19",
+              "python312.dll+0xcceea",
+              "python312.dll+0xccbeb",
+              "python312.dll+0x28f1b",
+              "python312.dll+0x28700",
+              "python312.dll+0x286e3",
+              "python.exe+0x1230",
+              "KERNEL32.DLL+0x153e0",
+              "ntdll.dll+0x485b"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "operation": "arena1",
+      "matches": [
+        {
+          "qpc": 637649022701,
+          "origin_tid": 174520,
+          "owner_pid": 174516,
+          "flags": 12288,
+          "size_B": 1048576,
+          "reservation": "reservation3",
+          "generation": 1,
+          "offset": 0,
+          "stacks": [
+            [
+              "ntdll.dll+0xa3ff4",
+              "KERNELBASE.dll+0x61d1c",
+              "libffi-8.dll+0x4771",
+              "libffi-8.dll+0x4493",
+              "libffi-8.dll+0x42c2",
+              "_ctypes.pyd+0x3e56",
+              "_ctypes.pyd+0x2c1b",
+              "_ctypes.pyd+0x27f8",
+              "python312.dll+0x82018",
+              "python312.dll+0x819c5",
+              "python312.dll+0x82ea5",
+              "python312.dll+0x381e4",
+              "python312.dll+0x36b66",
+              "python312.dll+0xee838",
+              "python312.dll+0xeea70",
+              "python312.dll+0xca5d4",
+              "python312.dll+0xca432",
+              "python312.dll+0xccd19",
+              "python312.dll+0xcceea",
+              "python312.dll+0xccbeb",
+              "python312.dll+0x28f1b",
+              "python312.dll+0x28700",
+              "python312.dll+0x286e3",
+              "python.exe+0x1230",
+              "KERNEL32.DLL+0x153e0",
+              "ntdll.dll+0x485b"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "operation": "commit32",
+      "matches": [
+        {
+          "qpc": 637649022812,
+          "origin_tid": 174520,
+          "owner_pid": 174516,
+          "flags": 4096,
+          "size_B": 12288,
+          "reservation": "reservation1",
+          "generation": 1,
+          "offset": 65536,
+          "stacks": [
+            [
+              "ntdll.dll+0xa3ff4",
+              "KERNELBASE.dll+0x61d1c",
+              "libffi-8.dll+0x4771",
+              "libffi-8.dll+0x4493",
+              "libffi-8.dll+0x42c2",
+              "_ctypes.pyd+0x3e56",
+              "_ctypes.pyd+0x2c1b",
+              "_ctypes.pyd+0x27f8",
+              "python312.dll+0x82018",
+              "python312.dll+0x819c5",
+              "python312.dll+0x82ea5",
+              "python312.dll+0x381e4",
+              "python312.dll+0x36b66",
+              "python312.dll+0xee838",
+              "python312.dll+0xeea70",
+              "python312.dll+0xca5d4",
+              "python312.dll+0xca432",
+              "python312.dll+0xccd19",
+              "python312.dll+0xcceea",
+              "python312.dll+0xccbeb",
+              "python312.dll+0x28f1b",
+              "python312.dll+0x28700",
+              "python312.dll+0x286e3",
+              "python.exe+0x1230",
+              "KERNEL32.DLL+0x153e0",
+              "ntdll.dll+0x485b"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "operation": "commit15",
+      "matches": [
+        {
+          "qpc": 637649022882,
+          "origin_tid": 174520,
+          "owner_pid": 174516,
+          "flags": 4096,
+          "size_B": 8192,
+          "reservation": "reservation2",
+          "generation": 1,
+          "offset": 65536,
+          "stacks": [
+            [
+              "ntdll.dll+0xa3ff4",
+              "KERNELBASE.dll+0x61d1c",
+              "libffi-8.dll+0x4771",
+              "libffi-8.dll+0x4493",
+              "libffi-8.dll+0x42c2",
+              "_ctypes.pyd+0x3e56",
+              "_ctypes.pyd+0x2c1b",
+              "_ctypes.pyd+0x27f8",
+              "python312.dll+0x82018",
+              "python312.dll+0x819c5",
+              "python312.dll+0x82ea5",
+              "python312.dll+0x381e4",
+              "python312.dll+0x36b66",
+              "python312.dll+0xee838",
+              "python312.dll+0xeea70",
+              "python312.dll+0xca5d4",
+              "python312.dll+0xca432",
+              "python312.dll+0xccd19",
+              "python312.dll+0xcceea",
+              "python312.dll+0xccbeb",
+              "python312.dll+0x28f1b",
+              "python312.dll+0x28700",
+              "python312.dll+0x286e3",
+              "python.exe+0x1230",
+              "KERNEL32.DLL+0x153e0",
+              "ntdll.dll+0x485b"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "operation": "decommit32",
+      "matches": [
+        {
+          "qpc": 637649022950,
+          "origin_tid": 174520,
+          "owner_pid": 174516,
+          "flags": 16384,
+          "size_B": 4096,
+          "reservation": "reservation1",
+          "generation": 1,
+          "offset": 69632,
+          "stacks": [
+            [
+              "ntdll.dll+0xa40b4",
+              "KERNELBASE.dll+0x626fd",
+              "libffi-8.dll+0x4771",
+              "libffi-8.dll+0x4493",
+              "libffi-8.dll+0x42c2",
+              "_ctypes.pyd+0x3e56",
+              "_ctypes.pyd+0x2c1b",
+              "_ctypes.pyd+0x27f8",
+              "python312.dll+0x82018",
+              "python312.dll+0x819c5",
+              "python312.dll+0x82ea5",
+              "python312.dll+0x381e4",
+              "python312.dll+0x36b66",
+              "python312.dll+0xee838",
+              "python312.dll+0xeea70",
+              "python312.dll+0xca5d4",
+              "python312.dll+0xca432",
+              "python312.dll+0xccd19",
+              "python312.dll+0xcceea",
+              "python312.dll+0xccbeb",
+              "python312.dll+0x28f1b",
+              "python312.dll+0x28700",
+              "python312.dll+0x286e3",
+              "python.exe+0x1230",
+              "KERNEL32.DLL+0x153e0",
+              "ntdll.dll+0x485b"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "operation": "release32",
+      "matches": [
+        {
+          "qpc": 637649023107,
+          "origin_tid": 174520,
+          "owner_pid": 174516,
+          "flags": 32768,
+          "size_B": 33554432,
+          "reservation": "reservation1",
+          "generation": 1,
+          "offset": 0,
+          "stacks": [
+            [
+              "ntdll.dll+0xa40b4",
+              "KERNELBASE.dll+0x626fd",
+              "libffi-8.dll+0x4771",
+              "libffi-8.dll+0x4493",
+              "libffi-8.dll+0x42c2",
+              "_ctypes.pyd+0x3e56",
+              "_ctypes.pyd+0x2c1b",
+              "_ctypes.pyd+0x27f8",
+              "python312.dll+0x82018",
+              "python312.dll+0x819c5",
+              "python312.dll+0x82ea5",
+              "python312.dll+0x381e4",
+              "python312.dll+0x36b66",
+              "python312.dll+0xee838",
+              "python312.dll+0xeea70",
+              "python312.dll+0xca5d4",
+              "python312.dll+0xca432",
+              "python312.dll+0xccd19",
+              "python312.dll+0xcceea",
+              "python312.dll+0xccbeb",
+              "python312.dll+0x28f1b",
+              "python312.dll+0x28700",
+              "python312.dll+0x286e3",
+              "python.exe+0x1230",
+              "KERNEL32.DLL+0x153e0",
+              "ntdll.dll+0x485b"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "operation": "reuse32",
+      "matches": [
+        {
+          "qpc": 637649023232,
+          "origin_tid": 174520,
+          "owner_pid": 174516,
+          "flags": 8192,
+          "size_B": 33554432,
+          "reservation": "reservation1",
+          "generation": 2,
+          "offset": 0,
+          "stacks": [
+            [
+              "ntdll.dll+0xa3ff4",
+              "libffi-8.dll+0x4771",
+              "libffi-8.dll+0x4493",
+              "libffi-8.dll+0x42c2",
+              "_ctypes.pyd+0x3e56",
+              "_ctypes.pyd+0x2c1b",
+              "_ctypes.pyd+0x27f8",
+              "python312.dll+0x82018",
+              "python312.dll+0x819c5",
+              "python312.dll+0x82ea5",
+              "python312.dll+0x381e4",
+              "python312.dll+0x36b66",
+              "python312.dll+0xee838",
+              "python312.dll+0xeea70",
+              "python312.dll+0xca5d4",
+              "python312.dll+0xca432",
+              "python312.dll+0xccd19",
+              "python312.dll+0xcceea",
+              "python312.dll+0xccbeb",
+              "python312.dll+0x28f1b",
+              "python312.dll+0x28700",
+              "python312.dll+0x286e3",
+              "python.exe+0x1230",
+              "KERNEL32.DLL+0x153e0",
+              "ntdll.dll+0x485b"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "operation": "commit_reused32",
+      "matches": [
+        {
+          "qpc": 637649023309,
+          "origin_tid": 174520,
+          "owner_pid": 174516,
+          "flags": 4096,
+          "size_B": 4096,
+          "reservation": "reservation1",
+          "generation": 2,
+          "offset": 65536,
+          "stacks": [
+            [
+              "ntdll.dll+0xa3ff4",
+              "KERNELBASE.dll+0x61d1c",
+              "libffi-8.dll+0x4771",
+              "libffi-8.dll+0x4493",
+              "libffi-8.dll+0x42c2",
+              "_ctypes.pyd+0x3e56",
+              "_ctypes.pyd+0x2c1b",
+              "_ctypes.pyd+0x27f8",
+              "python312.dll+0x82018",
+              "python312.dll+0x819c5",
+              "python312.dll+0x82ea5",
+              "python312.dll+0x381e4",
+              "python312.dll+0x36b66",
+              "python312.dll+0xee838",
+              "python312.dll+0xeea70",
+              "python312.dll+0xca5d4",
+              "python312.dll+0xca432",
+              "python312.dll+0xccd19",
+              "python312.dll+0xcceea",
+              "python312.dll+0xccbeb",
+              "python312.dll+0x28f1b",
+              "python312.dll+0x28700",
+              "python312.dll+0x286e3",
+              "python.exe+0x1230",
+              "KERNEL32.DLL+0x153e0",
+              "ntdll.dll+0x485b"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "operation": "late_commit15",
+      "matches": [
+        {
+          "qpc": 637649023365,
+          "origin_tid": 174520,
+          "owner_pid": 174516,
+          "flags": 4096,
+          "size_B": 4096,
+          "reservation": "reservation2",
+          "generation": 1,
+          "offset": 73728,
+          "stacks": [
+            [
+              "ntdll.dll+0xa3ff4",
+              "KERNELBASE.dll+0x61d1c",
+              "libffi-8.dll+0x4771",
+              "libffi-8.dll+0x4493",
+              "libffi-8.dll+0x42c2",
+              "_ctypes.pyd+0x3e56",
+              "_ctypes.pyd+0x2c1b",
+              "_ctypes.pyd+0x27f8",
+              "python312.dll+0x82018",
+              "python312.dll+0x819c5",
+              "python312.dll+0x82ea5",
+              "python312.dll+0x381e4",
+              "python312.dll+0x36b66",
+              "python312.dll+0xee838",
+              "python312.dll+0xeea70",
+              "python312.dll+0xca5d4",
+              "python312.dll+0xca432",
+              "python312.dll+0xccd19",
+              "python312.dll+0xcceea",
+              "python312.dll+0xccbeb",
+              "python312.dll+0x28f1b",
+              "python312.dll+0x28700",
+              "python312.dll+0x286e3",
+              "python.exe+0x1230",
+              "KERNEL32.DLL+0x153e0",
+              "ntdll.dll+0x485b"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "operation": "commit_existing32",
+      "matches": [
+        {
+          "qpc": 637649023416,
+          "origin_tid": 174520,
+          "owner_pid": 174516,
+          "flags": 4096,
+          "size_B": 4096,
+          "reservation": "existing",
+          "generation": "preexisting_unknown",
+          "offset": 196608,
+          "stacks": [
+            [
+              "ntdll.dll+0xa3ff4",
+              "KERNELBASE.dll+0x61d1c",
+              "libffi-8.dll+0x4771",
+              "libffi-8.dll+0x4493",
+              "libffi-8.dll+0x42c2",
+              "_ctypes.pyd+0x3e56",
+              "_ctypes.pyd+0x2c1b",
+              "_ctypes.pyd+0x27f8",
+              "python312.dll+0x82018",
+              "python312.dll+0x819c5",
+              "python312.dll+0x82ea5",
+              "python312.dll+0x381e4",
+              "python312.dll+0x36b66",
+              "python312.dll+0xee838",
+              "python312.dll+0xeea70",
+              "python312.dll+0xca5d4",
+              "python312.dll+0xca432",
+              "python312.dll+0xccd19",
+              "python312.dll+0xcceea",
+              "python312.dll+0xccbeb",
+              "python312.dll+0x28f1b",
+              "python312.dll+0x28700",
+              "python312.dll+0x286e3",
+              "python.exe+0x1230",
+              "KERNEL32.DLL+0x153e0",
+              "ntdll.dll+0x485b"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "operation": "release_reused32",
+      "matches": [
+        {
+          "qpc": 637649026941,
+          "origin_tid": 174520,
+          "owner_pid": 174516,
+          "flags": 32768,
+          "size_B": 33554432,
+          "reservation": "reservation1",
+          "generation": 2,
+          "offset": 0,
+          "stacks": [
+            [
+              "ntdll.dll+0xa40b4",
+              "KERNELBASE.dll+0x626fd",
+              "libffi-8.dll+0x4771",
+              "libffi-8.dll+0x4493",
+              "libffi-8.dll+0x42c2",
+              "_ctypes.pyd+0x3e56",
+              "_ctypes.pyd+0x2c1b",
+              "_ctypes.pyd+0x27f8",
+              "python312.dll+0x82018",
+              "python312.dll+0x819c5",
+              "python312.dll+0x82ea5",
+              "python312.dll+0x381e4",
+              "python312.dll+0x36b66",
+              "python312.dll+0xee838",
+              "python312.dll+0xeea70",
+              "python312.dll+0xca5d4",
+              "python312.dll+0xca432",
+              "python312.dll+0xccd19",
+              "python312.dll+0xcceea",
+              "python312.dll+0xccbeb",
+              "python312.dll+0x28f1b",
+              "python312.dll+0x28700",
+              "python312.dll+0x286e3",
+              "python.exe+0x1230",
+              "KERNEL32.DLL+0x153e0",
+              "ntdll.dll+0x485b"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "operation": "release15",
+      "matches": [
+        {
+          "qpc": 637649027103,
+          "origin_tid": 174520,
+          "owner_pid": 174516,
+          "flags": 32768,
+          "size_B": 16580608,
+          "reservation": "reservation2",
+          "generation": 1,
+          "offset": 0,
+          "stacks": [
+            [
+              "ntdll.dll+0xa40b4",
+              "KERNELBASE.dll+0x626fd",
+              "libffi-8.dll+0x4771",
+              "libffi-8.dll+0x4493",
+              "libffi-8.dll+0x42c2",
+              "_ctypes.pyd+0x3e56",
+              "_ctypes.pyd+0x2c1b",
+              "_ctypes.pyd+0x27f8",
+              "python312.dll+0x82018",
+              "python312.dll+0x819c5",
+              "python312.dll+0x82ea5",
+              "python312.dll+0x381e4",
+              "python312.dll+0x36b66",
+              "python312.dll+0xee838",
+              "python312.dll+0xeea70",
+              "python312.dll+0xca5d4",
+              "python312.dll+0xca432",
+              "python312.dll+0xccd19",
+              "python312.dll+0xcceea",
+              "python312.dll+0xccbeb",
+              "python312.dll+0x28f1b",
+              "python312.dll+0x28700",
+              "python312.dll+0x286e3",
+              "python.exe+0x1230",
+              "KERNEL32.DLL+0x153e0",
+              "ntdll.dll+0x485b"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "operation": "release1",
+      "matches": [
+        {
+          "qpc": 637649027197,
+          "origin_tid": 174520,
+          "owner_pid": 174516,
+          "flags": 32768,
+          "size_B": 1048576,
+          "reservation": "reservation3",
+          "generation": 1,
+          "offset": 0,
+          "stacks": [
+            [
+              "ntdll.dll+0xa40b4",
+              "KERNELBASE.dll+0x626fd",
+              "libffi-8.dll+0x4771",
+              "libffi-8.dll+0x4493",
+              "libffi-8.dll+0x42c2",
+              "_ctypes.pyd+0x3e56",
+              "_ctypes.pyd+0x2c1b",
+              "_ctypes.pyd+0x27f8",
+              "python312.dll+0x82018",
+              "python312.dll+0x819c5",
+              "python312.dll+0x82ea5",
+              "python312.dll+0x381e4",
+              "python312.dll+0x36b66",
+              "python312.dll+0xee838",
+              "python312.dll+0xeea70",
+              "python312.dll+0xca5d4",
+              "python312.dll+0xca432",
+              "python312.dll+0xccd19",
+              "python312.dll+0xcceea",
+              "python312.dll+0xccbeb",
+              "python312.dll+0x28f1b",
+              "python312.dll+0x28700",
+              "python312.dll+0x286e3",
+              "python.exe+0x1230",
+              "KERNEL32.DLL+0x153e0",
+              "ntdll.dll+0x485b"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "operation": "release_existing32",
+      "matches": [
+        {
+          "qpc": 637649027284,
+          "origin_tid": 174520,
+          "owner_pid": 174516,
+          "flags": 32768,
+          "size_B": 33554432,
+          "reservation": "existing",
+          "generation": "preexisting_unknown",
+          "offset": 0,
+          "stacks": [
+            [
+              "ntdll.dll+0xa40b4",
+              "KERNELBASE.dll+0x626fd",
+              "libffi-8.dll+0x4771",
+              "libffi-8.dll+0x4493",
+              "libffi-8.dll+0x42c2",
+              "_ctypes.pyd+0x3e56",
+              "_ctypes.pyd+0x2c1b",
+              "_ctypes.pyd+0x27f8",
+              "python312.dll+0x82018",
+              "python312.dll+0x819c5",
+              "python312.dll+0x82ea5",
+              "python312.dll+0x381e4",
+              "python312.dll+0x36b66",
+              "python312.dll+0xee838",
+              "python312.dll+0xeea70",
+              "python312.dll+0xca5d4",
+              "python312.dll+0xca432",
+              "python312.dll+0xccd19",
+              "python312.dll+0xcceea",
+              "python312.dll+0xccbeb",
+              "python312.dll+0x28f1b",
+              "python312.dll+0x28700",
+              "python312.dll+0x286e3",
+              "python.exe+0x1230",
+              "KERNEL32.DLL+0x153e0",
+              "ntdll.dll+0x485b"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

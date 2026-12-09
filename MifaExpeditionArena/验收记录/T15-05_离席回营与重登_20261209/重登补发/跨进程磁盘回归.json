@@ -1,0 +1,253 @@
+{
+  "环境": "独立进程加载 Y3 lua54.dll；独立文件替代玩家云存档；无 Y3 联机房",
+  "用例": [
+    {
+      "封像": false,
+      "对局": "5c27957396c34cecad8abe212b8b7656.r1",
+      "步骤": [
+        {
+          "pid": 90008,
+          "stage": "writer",
+          "accounts": {
+            "101": {
+              "balance": 40,
+              "revision": 1,
+              "status": "ready"
+            },
+            "202": {
+              "balance": 0,
+              "revision": 0,
+              "status": "ready"
+            }
+          },
+          "ack_messages": 0,
+          "log": [
+            "action=reserve seat=1 origin=1 match=5c27957396c34cecad8abe212b8b7656.r1 code=reserved",
+            "action=reserve seat=2 origin=2 match=5c27957396c34cecad8abe212b8b7656.r1 code=reserved",
+            "action=seal seat=1 origin=1 match=5c27957396c34cecad8abe212b8b7656.r1 code=sealed",
+            "action=ack seat=1 origin=1 match=5c27957396c34cecad8abe212b8b7656.r1 code=cleared"
+          ],
+          "账本SHA256": {
+            "101.json": "db1dbdf3eb91e22d93bc13ac87b9e1848d4e43cd87218fc14762326c7e885a64",
+            "202.json": "adc65c89b60d3a75f538b19086a7bcb715759e04969ed42b6c704d87ada362e4"
+          }
+        },
+        {
+          "pid": 89952,
+          "stage": "solo",
+          "accounts": {
+            "202": {
+              "balance": 0,
+              "revision": 0,
+              "status": "awaiting_witness"
+            }
+          },
+          "ack_messages": 0,
+          "log": [
+            "action=recover seat=1 origin=2 match=5c27957396c34cecad8abe212b8b7656.r1 code=awaiting_witness"
+          ],
+          "账本SHA256": {
+            "101.json": "db1dbdf3eb91e22d93bc13ac87b9e1848d4e43cd87218fc14762326c7e885a64",
+            "202.json": "adc65c89b60d3a75f538b19086a7bcb715759e04969ed42b6c704d87ada362e4"
+          }
+        },
+        {
+          "pid": 88892,
+          "stage": "stop_before_ack",
+          "accounts": {
+            "101": {
+              "balance": 40,
+              "revision": 1,
+              "status": "ready"
+            },
+            "202": {
+              "balance": 40,
+              "revision": 1,
+              "status": "ready"
+            }
+          },
+          "ack_messages": 1,
+          "log": [
+            "action=recover seat=1 origin=2 match=5c27957396c34cecad8abe212b8b7656.r1 code=submitted"
+          ],
+          "账本SHA256": {
+            "101.json": "db1dbdf3eb91e22d93bc13ac87b9e1848d4e43cd87218fc14762326c7e885a64",
+            "202.json": "9e8460073e9bf49ee128153aaa50f33793d4c16c108070e4696eb137d772b410"
+          }
+        },
+        {
+          "pid": 88336,
+          "stage": "replay",
+          "accounts": {
+            "101": {
+              "balance": 40,
+              "revision": 1,
+              "status": "ready"
+            },
+            "202": {
+              "balance": 40,
+              "revision": 1,
+              "status": "ready"
+            }
+          },
+          "ack_messages": 1,
+          "log": [
+            "action=recover seat=1 origin=2 match=5c27957396c34cecad8abe212b8b7656.r1 code=already_present",
+            "action=ack seat=2 origin=2 match=5c27957396c34cecad8abe212b8b7656.r1 code=cleared",
+            "action=ack seat=1 origin=2 match=5c27957396c34cecad8abe212b8b7656.r1 code=cleared"
+          ],
+          "账本SHA256": {
+            "101.json": "8a6756c04919ca4d9fb30e451cc7f7ce8e18e25959760cb8e9721f39d1440c54",
+            "202.json": "7862d3b4b6b5d6f1c1ada0f8dc5ef75d873e1e080036cb766de79a7fa4c8bbd0"
+          }
+        },
+        {
+          "pid": 85488,
+          "stage": "repeat",
+          "accounts": {
+            "101": {
+              "balance": 40,
+              "revision": 1,
+              "status": "ready"
+            },
+            "202": {
+              "balance": 40,
+              "revision": 1,
+              "status": "ready"
+            }
+          },
+          "ack_messages": 0,
+          "log": [],
+          "账本SHA256": {
+            "101.json": "8a6756c04919ca4d9fb30e451cc7f7ce8e18e25959760cb8e9721f39d1440c54",
+            "202.json": "7862d3b4b6b5d6f1c1ada0f8dc5ef75d873e1e080036cb766de79a7fa4c8bbd0"
+          }
+        }
+      ]
+    },
+    {
+      "封像": true,
+      "对局": "170bfba9091542c0be37a5ba1c4bc8c8.r1",
+      "步骤": [
+        {
+          "pid": 88568,
+          "stage": "writer",
+          "accounts": {
+            "101": {
+              "balance": 140,
+              "revision": 2,
+              "status": "ready"
+            },
+            "202": {
+              "balance": 40,
+              "revision": 1,
+              "status": "ready"
+            }
+          },
+          "ack_messages": 0,
+          "log": [
+            "action=reserve seat=1 origin=1 match=170bfba9091542c0be37a5ba1c4bc8c8.r1 code=reserved",
+            "action=reserve seat=2 origin=2 match=170bfba9091542c0be37a5ba1c4bc8c8.r1 code=reserved",
+            "action=seal seat=1 origin=1 match=170bfba9091542c0be37a5ba1c4bc8c8.r1 code=sealed",
+            "action=ack seat=1 origin=1 match=170bfba9091542c0be37a5ba1c4bc8c8.r1 code=cleared"
+          ],
+          "账本SHA256": {
+            "101.json": "824827342ec437f8471be161b81bc171b22689370c82481e470d279593f67ea8",
+            "202.json": "4e763cbc95e7dd3d94d5dec3451a4e5e2aef28210ff070e0355a76c6df0c0faf"
+          }
+        },
+        {
+          "pid": 81856,
+          "stage": "solo",
+          "accounts": {
+            "202": {
+              "balance": 40,
+              "revision": 1,
+              "status": "awaiting_witness"
+            }
+          },
+          "ack_messages": 0,
+          "log": [
+            "action=recover seat=1 origin=2 match=170bfba9091542c0be37a5ba1c4bc8c8.r1 code=awaiting_witness"
+          ],
+          "账本SHA256": {
+            "101.json": "824827342ec437f8471be161b81bc171b22689370c82481e470d279593f67ea8",
+            "202.json": "4e763cbc95e7dd3d94d5dec3451a4e5e2aef28210ff070e0355a76c6df0c0faf"
+          }
+        },
+        {
+          "pid": 87816,
+          "stage": "stop_before_ack",
+          "accounts": {
+            "101": {
+              "balance": 140,
+              "revision": 2,
+              "status": "ready"
+            },
+            "202": {
+              "balance": 140,
+              "revision": 2,
+              "status": "ready"
+            }
+          },
+          "ack_messages": 1,
+          "log": [
+            "action=recover seat=1 origin=2 match=170bfba9091542c0be37a5ba1c4bc8c8.r1 code=submitted"
+          ],
+          "账本SHA256": {
+            "101.json": "824827342ec437f8471be161b81bc171b22689370c82481e470d279593f67ea8",
+            "202.json": "6acf631b3690a7b7b70829dc79de97871bfc99ee9cd2b551c90d9b98ce8db922"
+          }
+        },
+        {
+          "pid": 88860,
+          "stage": "replay",
+          "accounts": {
+            "101": {
+              "balance": 140,
+              "revision": 2,
+              "status": "ready"
+            },
+            "202": {
+              "balance": 140,
+              "revision": 2,
+              "status": "ready"
+            }
+          },
+          "ack_messages": 1,
+          "log": [
+            "action=recover seat=1 origin=2 match=170bfba9091542c0be37a5ba1c4bc8c8.r1 code=already_present",
+            "action=ack seat=2 origin=2 match=170bfba9091542c0be37a5ba1c4bc8c8.r1 code=cleared",
+            "action=ack seat=1 origin=2 match=170bfba9091542c0be37a5ba1c4bc8c8.r1 code=cleared"
+          ],
+          "账本SHA256": {
+            "101.json": "cfb2ff70cbd49ab9e334f724876df509f21edd45035547802167fe5a3277f74d",
+            "202.json": "cd05b672682fa99248abf85e57f1adfc7ca76176007ad21566ab41c000547d50"
+          }
+        },
+        {
+          "pid": 88196,
+          "stage": "repeat",
+          "accounts": {
+            "101": {
+              "balance": 140,
+              "revision": 2,
+              "status": "ready"
+            },
+            "202": {
+              "balance": 140,
+              "revision": 2,
+              "status": "ready"
+            }
+          },
+          "ack_messages": 0,
+          "log": [],
+          "账本SHA256": {
+            "101.json": "cfb2ff70cbd49ab9e334f724876df509f21edd45035547802167fe5a3277f74d",
+            "202.json": "cd05b672682fa99248abf85e57f1adfc7ca76176007ad21566ab41c000547d50"
+          }
+        }
+      ]
+    }
+  ]
+}

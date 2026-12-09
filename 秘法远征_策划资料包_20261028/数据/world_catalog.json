@@ -1,0 +1,1331 @@
+{
+  "title": "秘法远征 世界与敌人映射目录",
+  "retrieved_at": "2026-10-28",
+  "version_basis": "官方公开公告至 2026-10-22；涉及数字的社区条目和历史补丁需实机复核",
+  "scope_note": "已检索名单，不保证原作全集。O官方公开事实；C社区记录；新名称均为D原创方案。current_*为null表示未知，不表示0。可能历史别名保留独立记录并标记，禁止直接按记录数当独立怪物数。社区wiki.gg本轮直接读取403，C项取自搜索索引摘要，待实机复核。",
+  "sources": {
+    "L01": "https://steamcommunity.com/games/2904000/announcements/detail/715662120170030646",
+    "L02": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1803527891705420",
+    "L03": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1811772772212289",
+    "L04": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1814309641411995",
+    "L05": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1825727806710984",
+    "L06": "https://steamcommunity.com/games/2904000/announcements/detail/499478556610396578",
+    "L07": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1835236783560523",
+    "L08": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1832700592801059",
+    "L09": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1800357164375473",
+    "L10": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1784506358980282",
+    "L11": "https://thespellbrigade.wiki.gg/wiki/Objectives",
+    "L12": "https://thespellbrigade.wiki.gg/wiki/Quests",
+    "L13": "https://thespellbrigade.wiki.gg/wiki/Verdant_Meadows",
+    "L14": "https://thespellbrigade.wiki.gg/wiki/Frozen_Ancients",
+    "L15": "https://thespellbrigade.wiki.gg/wiki/Pyrestorm_Pit",
+    "L16": "https://thespellbrigade.wiki.gg/wiki/Astral_Riftlands",
+    "L17": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1836506165565534"
+  },
+  "records": [
+    {
+      "kind": "map",
+      "id": "MP_001",
+      "source_name": "Verdant Meadows",
+      "new_name": "苔灯原野",
+      "source_url": "https://steamcommunity.com/games/2904000/announcements/detail/715662120170030646",
+      "source_id": "L01",
+      "evidence": "O",
+      "known_values": {
+        "environment": "道路加速"
+      },
+      "unknowns": [
+        "布局尺寸",
+        "可选布局全集",
+        "敌人波次表",
+        "加速值"
+      ]
+    },
+    {
+      "kind": "map",
+      "id": "MP_002",
+      "source_name": "Frozen Ancients",
+      "new_name": "霜碑荒庭",
+      "source_url": "https://steamcommunity.com/games/2904000/announcements/detail/715662120170030646",
+      "source_id": "L01",
+      "evidence": "O",
+      "known_values": {
+        "environment": "冰面、可踩踏减弱的霜枝、击退并按比例伤害非首领的喷泉"
+      },
+      "unknowns": [
+        "布局尺寸",
+        "冰面物理参数",
+        "喷泉现行伤害公式"
+      ]
+    },
+    {
+      "kind": "map",
+      "id": "MP_003",
+      "source_name": "Pyrestorm Pit",
+      "new_name": "熔脉环坑",
+      "source_url": "https://steamcommunity.com/games/2904000/announcements/detail/715662120170030646",
+      "source_id": "L01",
+      "evidence": "O",
+      "known_values": {
+        "environment": "熔岩连续伤害递增；旋风可被元素调律"
+      },
+      "unknowns": [
+        "布局尺寸",
+        "熔岩伤害曲线",
+        "旋风路径与相性交互"
+      ]
+    },
+    {
+      "kind": "map",
+      "id": "MP_004",
+      "source_name": "Astral Riftlands",
+      "new_name": "浮隙群岛",
+      "source_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1811772772212289",
+      "source_id": "L03",
+      "evidence": "O",
+      "known_values": {
+        "environment": "第四领域；新增三类专属敌人"
+      },
+      "unknowns": [
+        "布局尺寸",
+        "水流参数",
+        "传送裂隙刷新规则"
+      ]
+    },
+    {
+      "kind": "event",
+      "id": "EV_001",
+      "source_name": "Bewitching Fungi",
+      "new_name": "拾集夜孢",
+      "source_url": "https://thespellbrigade.wiki.gg/wiki/Objectives",
+      "source_id": "L11",
+      "evidence": "C",
+      "known_values": {
+        "community_target_per_player": 19,
+        "action": "拾取"
+      },
+      "unknowns": [
+        "现行目标数量",
+        "时限",
+        "多人数缩放公式",
+        "失败后果"
+      ]
+    },
+    {
+      "kind": "event",
+      "id": "EV_002",
+      "source_name": "Crush the Statues",
+      "new_name": "破除封像",
+      "source_url": "https://thespellbrigade.wiki.gg/wiki/Objectives",
+      "source_id": "L11",
+      "evidence": "C",
+      "known_values": {
+        "community_target_per_player": 8,
+        "action": "摧毁"
+      },
+      "unknowns": [
+        "现行目标数量",
+        "时限",
+        "多人数缩放公式",
+        "失败后果"
+      ]
+    },
+    {
+      "kind": "event",
+      "id": "EV_003",
+      "source_name": "Hunt Down the Golden Crab",
+      "new_name": "追缉辉壳",
+      "source_url": "https://thespellbrigade.wiki.gg/wiki/Objectives",
+      "source_id": "L11",
+      "evidence": "C",
+      "known_values": {
+        "action": "追击目标"
+      },
+      "unknowns": [
+        "现行目标数量",
+        "时限",
+        "多人数缩放公式",
+        "失败后果"
+      ]
+    },
+    {
+      "kind": "event",
+      "id": "EV_004",
+      "source_name": "Sacrifice",
+      "new_name": "献火镇域",
+      "source_url": "https://thespellbrigade.wiki.gg/wiki/Objectives",
+      "source_id": "L11",
+      "evidence": "C",
+      "known_values": {
+        "action": "区域内击杀"
+      },
+      "unknowns": [
+        "现行目标数量",
+        "时限",
+        "多人数缩放公式",
+        "失败后果"
+      ]
+    },
+    {
+      "kind": "event",
+      "id": "EV_005",
+      "source_name": "Seal the Rift",
+      "new_name": "缝合隙口",
+      "source_url": "https://thespellbrigade.wiki.gg/wiki/Objectives",
+      "source_id": "L11",
+      "evidence": "C",
+      "known_values": {
+        "action": "占据区域"
+      },
+      "unknowns": [
+        "现行目标数量",
+        "时限",
+        "多人数缩放公式",
+        "失败后果"
+      ]
+    },
+    {
+      "kind": "event",
+      "id": "EV_006",
+      "source_name": "Soul Sludge",
+      "new_name": "净除黯泥",
+      "source_url": "https://thespellbrigade.wiki.gg/wiki/Objectives",
+      "source_id": "L11",
+      "evidence": "C",
+      "known_values": {
+        "action": "清除地面污层"
+      },
+      "unknowns": [
+        "现行目标数量",
+        "时限",
+        "多人数缩放公式",
+        "失败后果"
+      ]
+    },
+    {
+      "kind": "event",
+      "id": "EV_007",
+      "source_name": "Unstable Spell Cores",
+      "new_name": "回收失衡核",
+      "source_url": "https://thespellbrigade.wiki.gg/wiki/Objectives",
+      "source_id": "L11",
+      "evidence": "C",
+      "known_values": {
+        "community_target_solo": 5,
+        "action": "推动搬运"
+      },
+      "unknowns": [
+        "现行目标数量",
+        "时限",
+        "多人数缩放公式",
+        "失败后果"
+      ]
+    },
+    {
+      "kind": "event",
+      "id": "EV_008",
+      "source_name": "Light the Braziers",
+      "new_name": "续燃巡灯",
+      "source_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1811772772212289",
+      "source_id": "L03",
+      "evidence": "O",
+      "known_values": {
+        "action": "顺序点燃",
+        "success_reward": "每位玩家获得刻印"
+      },
+      "unknowns": [
+        "数量",
+        "交互方式",
+        "错误序列处理",
+        "时限"
+      ]
+    },
+    {
+      "kind": "event",
+      "id": "EV_009",
+      "source_name": "Herd the Mana Beasts",
+      "new_name": "引渡灵兽",
+      "source_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1814309641411995",
+      "source_id": "L04",
+      "evidence": "O",
+      "known_values": {
+        "action": "将游荡目标赶入围栏"
+      },
+      "unknowns": [
+        "数量",
+        "时限",
+        "多人缩放"
+      ]
+    },
+    {
+      "kind": "enemy",
+      "id": "EN_001",
+      "source_name": "Flesh Crab",
+      "new_name": "灰壳爬兽",
+      "source_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1803527891705420",
+      "source_id": "L02",
+      "evidence": "O",
+      "known_values": {
+        "reported_behavior": "名称见历史版本；基础行为未在所查公告完整列明",
+        "current_hp": null,
+        "current_damage": null,
+        "current_move_speed": null
+      },
+      "unknowns": [
+        "现行数值",
+        "刷新权重",
+        "完整行为与动画事件"
+      ]
+    },
+    {
+      "kind": "enemy",
+      "id": "EN_002",
+      "source_name": "Crabling",
+      "new_name": "碎壳幼兽",
+      "source_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1803527891705420",
+      "source_id": "L02",
+      "evidence": "O",
+      "known_values": {
+        "reported_behavior": "普通敌人新变体",
+        "current_hp": null,
+        "current_damage": null,
+        "current_move_speed": null
+      },
+      "unknowns": [
+        "现行数值",
+        "刷新权重",
+        "完整行为与动画事件"
+      ]
+    },
+    {
+      "kind": "enemy",
+      "id": "EN_003",
+      "source_name": "Tripod",
+      "new_name": "三足游兽",
+      "source_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1803527891705420",
+      "source_id": "L02",
+      "evidence": "O",
+      "known_values": {
+        "reported_behavior": "普通敌人新变体",
+        "current_hp": null,
+        "current_damage": null,
+        "current_move_speed": null
+      },
+      "unknowns": [
+        "现行数值",
+        "刷新权重",
+        "完整行为与动画事件"
+      ]
+    },
+    {
+      "kind": "enemy",
+      "id": "EN_004",
+      "source_name": "Snipjaw",
+      "new_name": "剪颚虫",
+      "source_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1803527891705420",
+      "source_id": "L02",
+      "evidence": "O",
+      "known_values": {
+        "reported_behavior": "普通敌人新变体",
+        "current_hp": null,
+        "current_damage": null,
+        "current_move_speed": null
+      },
+      "unknowns": [
+        "现行数值",
+        "刷新权重",
+        "完整行为与动画事件"
+      ]
+    },
+    {
+      "kind": "enemy",
+      "id": "EN_005",
+      "source_name": "Bile Spitter",
+      "new_name": "蚀液喷兽",
+      "source_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1836506165565534",
+      "source_id": "L17",
+      "evidence": "O",
+      "known_values": {
+        "reported_behavior": "其弹体与部分敌方弹体可互相销毁",
+        "current_hp": null,
+        "current_damage": null,
+        "current_move_speed": null
+      },
+      "unknowns": [
+        "现行数值",
+        "刷新权重",
+        "完整行为与动画事件"
+      ]
+    },
+    {
+      "kind": "enemy",
+      "id": "EN_006",
+      "source_name": "Teethy Worm",
+      "new_name": "齿轮地蠕",
+      "source_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1811772772212289",
+      "source_id": "L03",
+      "evidence": "O",
+      "known_values": {
+        "reported_behavior": "2025旧版血量调整见historical_values",
+        "current_hp": null,
+        "current_damage": null,
+        "current_move_speed": null,
+        "historical_values": {
+          "version": "0.12.0.5763 2025-09-24",
+          "hp": 900,
+          "current_validated": false
+        }
+      },
+      "unknowns": [
+        "现行数值",
+        "刷新权重",
+        "完整行为与动画事件"
+      ]
+    },
+    {
+      "kind": "enemy",
+      "id": "EN_007",
+      "source_name": "Baby Worm",
+      "new_name": "幼齿蠕",
+      "source_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1811772772212289",
+      "source_id": "L03",
+      "evidence": "O",
+      "known_values": {
+        "reported_behavior": "2025旧版血量及接触伤害调整见historical_values",
+        "current_hp": null,
+        "current_damage": null,
+        "current_move_speed": null,
+        "historical_values": {
+          "version": "0.12.0.5763 2025-09-24",
+          "hp": 125,
+          "contact_damage": 30,
+          "current_validated": false
+        }
+      },
+      "unknowns": [
+        "现行数值",
+        "刷新权重",
+        "完整行为与动画事件"
+      ]
+    },
+    {
+      "kind": "enemy",
+      "id": "EN_008",
+      "source_name": "Gnasher",
+      "new_name": "掘地颚兽",
+      "source_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1814309641411995",
+      "source_id": "L04",
+      "evidence": "O",
+      "known_values": {
+        "reported_behavior": "腐化后可冲向敌人",
+        "current_hp": null,
+        "current_damage": null,
+        "current_move_speed": null
+      },
+      "unknowns": [
+        "现行数值",
+        "刷新权重",
+        "完整行为与动画事件"
+      ]
+    },
+    {
+      "kind": "enemy",
+      "id": "EN_009",
+      "source_name": "Sneaky Bug",
+      "new_name": "背窥甲虫",
+      "source_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1784506358980282",
+      "source_id": "L10",
+      "evidence": "O",
+      "known_values": {
+        "reported_behavior": "玩家背对时接近",
+        "current_hp": null,
+        "current_damage": null,
+        "current_move_speed": null
+      },
+      "unknowns": [
+        "现行数值",
+        "刷新权重",
+        "完整行为与动画事件"
+      ]
+    },
+    {
+      "kind": "enemy",
+      "id": "EN_010",
+      "source_name": "Flying Manta",
+      "new_name": "掠焰翼兽",
+      "source_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1784506358980282",
+      "source_id": "L10",
+      "evidence": "O",
+      "known_values": {
+        "reported_behavior": "熔脉环境的飞行追击敌人",
+        "current_hp": null,
+        "current_damage": null,
+        "current_move_speed": null
+      },
+      "unknowns": [
+        "现行数值",
+        "刷新权重",
+        "完整行为与动画事件"
+      ]
+    },
+    {
+      "kind": "enemy",
+      "id": "EN_011",
+      "source_name": "Void Hopper",
+      "new_name": "坠隙跳兽",
+      "source_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1811772772212289",
+      "source_id": "L03",
+      "evidence": "O",
+      "known_values": {
+        "reported_behavior": "从上方伏击",
+        "current_hp": null,
+        "current_damage": null,
+        "current_move_speed": null
+      },
+      "unknowns": [
+        "现行数值",
+        "刷新权重",
+        "完整行为与动画事件"
+      ]
+    },
+    {
+      "kind": "enemy",
+      "id": "EN_012",
+      "source_name": "Rift Sentinel",
+      "new_name": "裂隙花卫",
+      "source_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1811772772212289",
+      "source_id": "L03",
+      "evidence": "O",
+      "known_values": {
+        "reported_behavior": "固定炮台式射击",
+        "current_hp": null,
+        "current_damage": null,
+        "current_move_speed": null
+      },
+      "unknowns": [
+        "现行数值",
+        "刷新权重",
+        "完整行为与动画事件"
+      ]
+    },
+    {
+      "kind": "enemy",
+      "id": "EN_013",
+      "source_name": "Stinky Crab",
+      "new_name": "腐雾壳兽",
+      "source_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1811772772212289",
+      "source_id": "L03",
+      "evidence": "O",
+      "known_values": {
+        "reported_behavior": "死亡留下伤害云",
+        "current_hp": null,
+        "current_damage": null,
+        "current_move_speed": null
+      },
+      "unknowns": [
+        "现行数值",
+        "刷新权重",
+        "完整行为与动画事件"
+      ]
+    },
+    {
+      "kind": "enemy",
+      "id": "EN_014",
+      "source_name": "Broodmaw",
+      "new_name": "育卵噬母",
+      "source_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1814309641411995",
+      "source_id": "L04",
+      "evidence": "O",
+      "known_values": {
+        "reported_behavior": "产卵并延时孵化",
+        "current_hp": null,
+        "current_damage": null,
+        "current_move_speed": null
+      },
+      "unknowns": [
+        "现行数值",
+        "刷新权重",
+        "完整行为与动画事件"
+      ]
+    },
+    {
+      "kind": "enemy",
+      "id": "EN_015",
+      "source_name": "Stampeder",
+      "new_name": "奔潮巨兽",
+      "source_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1803527891705420",
+      "source_id": "L02",
+      "evidence": "O",
+      "known_values": {
+        "reported_behavior": "随难度采用不同配置",
+        "current_hp": null,
+        "current_damage": null,
+        "current_move_speed": null
+      },
+      "unknowns": [
+        "现行数值",
+        "刷新权重",
+        "完整行为与动画事件"
+      ]
+    },
+    {
+      "kind": "enemy",
+      "id": "EN_016",
+      "source_name": "Swarmling",
+      "new_name": "群袭幼虫",
+      "source_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1803527891705420",
+      "source_id": "L02",
+      "evidence": "O",
+      "known_values": {
+        "reported_behavior": "随难度采用不同配置",
+        "current_hp": null,
+        "current_damage": null,
+        "current_move_speed": null
+      },
+      "unknowns": [
+        "现行数值",
+        "刷新权重",
+        "完整行为与动画事件"
+      ]
+    },
+    {
+      "kind": "enemy",
+      "id": "EN_017",
+      "source_name": "Frostroot",
+      "new_name": "冻根妖株",
+      "source_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1811772772212289",
+      "source_id": "L03",
+      "evidence": "O",
+      "known_values": {
+        "reported_behavior": "血量随进程缩放曾调整",
+        "current_hp": null,
+        "current_damage": null,
+        "current_move_speed": null
+      },
+      "unknowns": [
+        "现行数值",
+        "刷新权重",
+        "完整行为与动画事件"
+      ]
+    },
+    {
+      "kind": "enemy",
+      "id": "EN_018",
+      "source_name": "Baby Manta",
+      "new_name": "幼翼兽",
+      "source_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1836506165565534",
+      "source_id": "L17",
+      "evidence": "O",
+      "known_values": {
+        "reported_behavior": "可被玩家标记",
+        "current_hp": null,
+        "current_damage": null,
+        "current_move_speed": null
+      },
+      "unknowns": [
+        "现行数值",
+        "刷新权重",
+        "完整行为与动画事件"
+      ]
+    },
+    {
+      "kind": "enemy",
+      "id": "EN_019",
+      "source_name": "Mana Hoarder",
+      "new_name": "窃屑灵",
+      "source_url": "https://steamcommunity.com/games/2904000/announcements/detail/499478556610396578",
+      "source_id": "L06",
+      "evidence": "O",
+      "known_values": {
+        "reported_behavior": "1.0新增",
+        "current_hp": null,
+        "current_damage": null,
+        "current_move_speed": null
+      },
+      "unknowns": [
+        "现行数值",
+        "刷新权重",
+        "完整行为与动画事件"
+      ]
+    },
+    {
+      "kind": "enemy",
+      "id": "EN_020",
+      "source_name": "Scroll Hoarder",
+      "new_name": "窃铭灵",
+      "source_url": "https://steamcommunity.com/games/2904000/announcements/detail/499478556610396578",
+      "source_id": "L06",
+      "evidence": "O",
+      "known_values": {
+        "reported_behavior": "1.0新增",
+        "current_hp": null,
+        "current_damage": null,
+        "current_move_speed": null
+      },
+      "unknowns": [
+        "现行数值",
+        "刷新权重",
+        "完整行为与动画事件"
+      ]
+    },
+    {
+      "kind": "enemy",
+      "id": "EN_021",
+      "source_name": "Bloat Crab",
+      "new_name": "胀囊壳兽",
+      "source_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1825727806710984",
+      "source_id": "L05",
+      "evidence": "O",
+      "known_values": {
+        "reported_behavior": "基础爆炸类型；现行详细逻辑未披露",
+        "current_hp": null,
+        "current_damage": null,
+        "current_move_speed": null
+      },
+      "unknowns": [
+        "现行数值",
+        "刷新权重",
+        "完整行为与动画事件"
+      ]
+    },
+    {
+      "kind": "enemy",
+      "id": "EN_022",
+      "source_name": "Shaman",
+      "new_name": "回生巫兽",
+      "source_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1825727806710984",
+      "source_id": "L05",
+      "evidence": "O",
+      "known_values": {
+        "reported_behavior": "基础治疗类型；现行详细逻辑未披露",
+        "current_hp": null,
+        "current_damage": null,
+        "current_move_speed": null
+      },
+      "unknowns": [
+        "现行数值",
+        "刷新权重",
+        "完整行为与动画事件"
+      ]
+    },
+    {
+      "kind": "enemy",
+      "id": "EN_023",
+      "source_name": "Elder Bloat Crab",
+      "new_name": "古囊壳王",
+      "source_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1825727806710984",
+      "source_id": "L05",
+      "evidence": "O",
+      "known_values": {
+        "reported_behavior": "高血量爆炸精英",
+        "current_hp": null,
+        "current_damage": null,
+        "current_move_speed": null
+      },
+      "unknowns": [
+        "现行数值",
+        "刷新权重",
+        "完整行为与动画事件"
+      ]
+    },
+    {
+      "kind": "enemy",
+      "id": "EN_024",
+      "source_name": "Elder Teethy Worm",
+      "new_name": "巨齿蠕母",
+      "source_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1825727806710984",
+      "source_id": "L05",
+      "evidence": "O",
+      "known_values": {
+        "reported_behavior": "死亡留下较小蠕虫",
+        "current_hp": null,
+        "current_damage": null,
+        "current_move_speed": null
+      },
+      "unknowns": [
+        "现行数值",
+        "刷新权重",
+        "完整行为与动画事件"
+      ]
+    },
+    {
+      "kind": "enemy",
+      "id": "EN_025",
+      "source_name": "Elder Shaman",
+      "new_name": "多臂回生者",
+      "source_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1825727806710984",
+      "source_id": "L05",
+      "evidence": "O",
+      "known_values": {
+        "reported_behavior": "飞行；强化治疗并处理元素负面效果",
+        "current_hp": null,
+        "current_damage": null,
+        "current_move_speed": null
+      },
+      "unknowns": [
+        "现行数值",
+        "刷新权重",
+        "完整行为与动画事件"
+      ]
+    },
+    {
+      "kind": "enemy",
+      "id": "EN_026",
+      "source_name": "Spread Spitter",
+      "new_name": "散蚀喷兽",
+      "source_url": "https://steamcommunity.com/games/2904000/announcements/detail/499478556610396578",
+      "source_id": "L06",
+      "evidence": "O",
+      "known_values": {
+        "reported_behavior": "喷射变体",
+        "current_hp": null,
+        "current_damage": null,
+        "current_move_speed": null
+      },
+      "unknowns": [
+        "现行数值",
+        "刷新权重",
+        "完整行为与动画事件"
+      ]
+    },
+    {
+      "kind": "enemy",
+      "id": "EN_027",
+      "source_name": "Fast Baby Worms",
+      "new_name": "疾行幼蠕",
+      "source_url": "https://steamcommunity.com/games/2904000/announcements/detail/499478556610396578",
+      "source_id": "L06",
+      "evidence": "O",
+      "known_values": {
+        "reported_behavior": "高速变体",
+        "current_hp": null,
+        "current_damage": null,
+        "current_move_speed": null
+      },
+      "unknowns": [
+        "现行数值",
+        "刷新权重",
+        "完整行为与动画事件"
+      ]
+    },
+    {
+      "kind": "enemy",
+      "id": "EN_028",
+      "source_name": "Fast Bloat Crab",
+      "new_name": "迅爆壳兽",
+      "source_url": "https://steamcommunity.com/games/2904000/announcements/detail/499478556610396578",
+      "source_id": "L06",
+      "evidence": "O",
+      "known_values": {
+        "reported_behavior": "高速变体",
+        "current_hp": null,
+        "current_damage": null,
+        "current_move_speed": null
+      },
+      "unknowns": [
+        "现行数值",
+        "刷新权重",
+        "完整行为与动画事件"
+      ]
+    },
+    {
+      "kind": "enemy",
+      "id": "EN_029",
+      "source_name": "Fast Shaman",
+      "new_name": "疾咒巫兽",
+      "source_url": "https://steamcommunity.com/games/2904000/announcements/detail/499478556610396578",
+      "source_id": "L06",
+      "evidence": "O",
+      "known_values": {
+        "reported_behavior": "高速变体",
+        "current_hp": null,
+        "current_damage": null,
+        "current_move_speed": null
+      },
+      "unknowns": [
+        "现行数值",
+        "刷新权重",
+        "完整行为与动画事件"
+      ]
+    },
+    {
+      "kind": "enemy",
+      "id": "EN_030",
+      "source_name": "Buffer",
+      "new_name": "回生辅兽",
+      "source_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1814309641411995",
+      "source_id": "L04",
+      "evidence": "O",
+      "known_values": {
+        "reported_behavior": "历史用名；腐化后治疗玩家",
+        "current_hp": null,
+        "current_damage": null,
+        "current_move_speed": null
+      },
+      "unknowns": [
+        "现行数值",
+        "刷新权重",
+        "完整行为与动画事件",
+        "与其他名称是否同一物种"
+      ]
+    },
+    {
+      "kind": "enemy",
+      "id": "EN_031",
+      "source_name": "Exploding Tick",
+      "new_name": "爆囊寄虫",
+      "source_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1814309641411995",
+      "source_id": "L04",
+      "evidence": "O",
+      "known_values": {
+        "reported_behavior": "历史用名；腐化后接近敌人爆炸",
+        "current_hp": null,
+        "current_damage": null,
+        "current_move_speed": null
+      },
+      "unknowns": [
+        "现行数值",
+        "刷新权重",
+        "完整行为与动画事件",
+        "与其他名称是否同一物种"
+      ]
+    },
+    {
+      "kind": "boss",
+      "id": "BS_001",
+      "source_name": "Sol’phish, the Long One",
+      "new_name": "渊脊长君",
+      "source_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1803527891705420",
+      "source_id": "L02",
+      "evidence": "O",
+      "known_values": {
+        "phases": 3,
+        "reported_attacks": [
+          "阶段弹幕",
+          "追踪弹"
+        ],
+        "current_hp": null
+      },
+      "unknowns": [
+        "现行技能参数",
+        "各阶段阈值",
+        "伤害公式"
+      ]
+    },
+    {
+      "kind": "boss",
+      "id": "BS_002",
+      "source_name": "Krog’wa, the Bloated One",
+      "new_name": "囊腹吞母",
+      "source_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1803527891705420",
+      "source_id": "L02",
+      "evidence": "O",
+      "known_values": {
+        "realm_binding": "可在任意领域随机出现",
+        "unlock": "击败首个首领后加入池",
+        "current_hp": null
+      },
+      "unknowns": [
+        "现行技能参数",
+        "抽取权重",
+        "阶段阈值"
+      ]
+    },
+    {
+      "kind": "boss",
+      "id": "BS_003",
+      "source_name": "Mul’gath, the Twisted One",
+      "new_name": "缠骨异王",
+      "source_url": "https://steamcommunity.com/games/2904000/announcements/detail/499478556610396578",
+      "source_id": "L06",
+      "evidence": "O",
+      "known_values": {
+        "introduced": "1.0",
+        "current_hp": null
+      },
+      "unknowns": [
+        "现行技能参数",
+        "解锁条件",
+        "阶段阈值"
+      ]
+    },
+    {
+      "kind": "object",
+      "id": "OB_001",
+      "source_name": "Roads",
+      "new_name": "巡灯石道",
+      "source_url": "https://steamcommunity.com/games/2904000/announcements/detail/715662120170030646",
+      "source_id": "L01",
+      "evidence": "O",
+      "known_values": {
+        "role": "环境机制"
+      },
+      "unknowns": [
+        "尺寸",
+        "碰撞",
+        "交互半径",
+        "现行详细数值"
+      ]
+    },
+    {
+      "kind": "object",
+      "id": "OB_002",
+      "source_name": "Ice Patches",
+      "new_name": "镜霜地",
+      "source_url": "https://steamcommunity.com/games/2904000/announcements/detail/715662120170030646",
+      "source_id": "L01",
+      "evidence": "O",
+      "known_values": {
+        "role": "环境机制"
+      },
+      "unknowns": [
+        "尺寸",
+        "碰撞",
+        "交互半径",
+        "现行详细数值"
+      ]
+    },
+    {
+      "kind": "object",
+      "id": "OB_003",
+      "source_name": "Frost Branch",
+      "new_name": "寒棘簇",
+      "source_url": "https://steamcommunity.com/games/2904000/announcements/detail/715662120170030646",
+      "source_id": "L01",
+      "evidence": "O",
+      "known_values": {
+        "role": "环境机制"
+      },
+      "unknowns": [
+        "尺寸",
+        "碰撞",
+        "交互半径",
+        "现行详细数值"
+      ]
+    },
+    {
+      "kind": "object",
+      "id": "OB_004",
+      "source_name": "Geysers",
+      "new_name": "硫息泉",
+      "source_url": "https://steamcommunity.com/games/2904000/announcements/detail/715662120170030646",
+      "source_id": "L01",
+      "evidence": "O",
+      "known_values": {
+        "role": "环境机制"
+      },
+      "unknowns": [
+        "尺寸",
+        "碰撞",
+        "交互半径",
+        "现行详细数值"
+      ]
+    },
+    {
+      "kind": "object",
+      "id": "OB_005",
+      "source_name": "Lava",
+      "new_name": "熔灼池",
+      "source_url": "https://steamcommunity.com/games/2904000/announcements/detail/715662120170030646",
+      "source_id": "L01",
+      "evidence": "O",
+      "known_values": {
+        "role": "环境机制"
+      },
+      "unknowns": [
+        "尺寸",
+        "碰撞",
+        "交互半径",
+        "现行详细数值"
+      ]
+    },
+    {
+      "kind": "object",
+      "id": "OB_006",
+      "source_name": "Tornadoes",
+      "new_name": "灼旋涡",
+      "source_url": "https://steamcommunity.com/games/2904000/announcements/detail/715662120170030646",
+      "source_id": "L01",
+      "evidence": "O",
+      "known_values": {
+        "role": "环境机制"
+      },
+      "unknowns": [
+        "尺寸",
+        "碰撞",
+        "交互半径",
+        "现行详细数值"
+      ]
+    },
+    {
+      "kind": "object",
+      "id": "OB_007",
+      "source_name": "Rivers",
+      "new_name": "浮光流",
+      "source_url": "https://steamcommunity.com/games/2904000/announcements/detail/715662120170030646",
+      "source_id": "L01",
+      "evidence": "O",
+      "known_values": {
+        "role": "环境机制"
+      },
+      "unknowns": [
+        "尺寸",
+        "碰撞",
+        "交互半径",
+        "现行详细数值"
+      ]
+    },
+    {
+      "kind": "object",
+      "id": "OB_008",
+      "source_name": "Unstable Rifts",
+      "new_name": "双生隙门",
+      "source_url": "https://thespellbrigade.wiki.gg/wiki/Astral_Riftlands",
+      "source_id": "L16",
+      "evidence": "C",
+      "known_values": {
+        "role": "社区报道成对传送"
+      },
+      "unknowns": [
+        "尺寸",
+        "碰撞",
+        "交互半径",
+        "现行详细数值"
+      ]
+    },
+    {
+      "kind": "object",
+      "id": "OB_009",
+      "source_name": "Statues",
+      "new_name": "缚兽封像",
+      "source_url": "https://thespellbrigade.wiki.gg/wiki/Objectives",
+      "source_id": "L11",
+      "evidence": "C",
+      "known_values": {
+        "role": "事件目标"
+      },
+      "unknowns": [
+        "尺寸",
+        "碰撞",
+        "交互半径",
+        "现行详细数值"
+      ]
+    },
+    {
+      "kind": "object",
+      "id": "OB_010",
+      "source_name": "Death Shrine / Blood Shrine",
+      "new_name": "献火碑",
+      "source_url": "https://steamcommunity.com/games/2904000/announcements/detail/715662120170030646",
+      "source_id": "L01",
+      "evidence": "O",
+      "known_values": {
+        "role": "事件变体；公告存在两种称呼"
+      },
+      "unknowns": [
+        "尺寸",
+        "碰撞",
+        "交互半径",
+        "现行详细数值"
+      ]
+    },
+    {
+      "kind": "object",
+      "id": "OB_011",
+      "source_name": "Braziers",
+      "new_name": "巡灯火座",
+      "source_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1811772772212289",
+      "source_id": "L03",
+      "evidence": "O",
+      "known_values": {
+        "role": "事件交互"
+      },
+      "unknowns": [
+        "尺寸",
+        "碰撞",
+        "交互半径",
+        "现行详细数值"
+      ]
+    },
+    {
+      "kind": "object",
+      "id": "OB_012",
+      "source_name": "Mana Beast Pen",
+      "new_name": "归灵围栏",
+      "source_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1832700592801059",
+      "source_id": "L08",
+      "evidence": "O",
+      "known_values": {
+        "role": "双入口；收容完成后不得逃出"
+      },
+      "unknowns": [
+        "尺寸",
+        "碰撞",
+        "交互半径",
+        "现行详细数值"
+      ]
+    },
+    {
+      "kind": "object",
+      "id": "OB_013",
+      "source_name": "Revive Crystal",
+      "new_name": "返照晶",
+      "source_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1803527891705420",
+      "source_id": "L02",
+      "evidence": "O",
+      "known_values": {
+        "role": "死亡复活相关物"
+      },
+      "unknowns": [
+        "尺寸",
+        "碰撞",
+        "交互半径",
+        "现行详细数值"
+      ]
+    },
+    {
+      "kind": "object",
+      "id": "OB_014",
+      "source_name": "Scroll Chest",
+      "new_name": "铭物匣",
+      "source_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1836506165565534",
+      "source_id": "L17",
+      "evidence": "O",
+      "known_values": {
+        "role": "可受敌方弹体伤害"
+      },
+      "unknowns": [
+        "尺寸",
+        "碰撞",
+        "交互半径",
+        "现行详细数值"
+      ]
+    },
+    {
+      "kind": "object",
+      "id": "OB_015",
+      "source_name": "Unstable Spell Cores",
+      "new_name": "失衡核",
+      "source_url": "https://thespellbrigade.wiki.gg/wiki/Objectives",
+      "source_id": "L11",
+      "evidence": "C",
+      "known_values": {
+        "role": "事件可搬运物"
+      },
+      "unknowns": [
+        "尺寸",
+        "碰撞",
+        "交互半径",
+        "现行详细数值"
+      ]
+    },
+    {
+      "kind": "object",
+      "id": "OB_016",
+      "source_name": "Bewitching Fungi",
+      "new_name": "夜孢",
+      "source_url": "https://thespellbrigade.wiki.gg/wiki/Objectives",
+      "source_id": "L11",
+      "evidence": "C",
+      "known_values": {
+        "role": "事件收集物"
+      },
+      "unknowns": [
+        "尺寸",
+        "碰撞",
+        "交互半径",
+        "现行详细数值"
+      ]
+    },
+    {
+      "kind": "object",
+      "id": "OB_017",
+      "source_name": "Soul Sludge",
+      "new_name": "黯泥",
+      "source_url": "https://thespellbrigade.wiki.gg/wiki/Objectives",
+      "source_id": "L11",
+      "evidence": "C",
+      "known_values": {
+        "role": "事件清除物"
+      },
+      "unknowns": [
+        "尺寸",
+        "碰撞",
+        "交互半径",
+        "现行详细数值"
+      ]
+    },
+    {
+      "kind": "object",
+      "id": "OB_018",
+      "source_name": "Golden Crab",
+      "new_name": "辉壳兽",
+      "source_url": "https://thespellbrigade.wiki.gg/wiki/Objectives",
+      "source_id": "L11",
+      "evidence": "C",
+      "known_values": {
+        "role": "追击目标"
+      },
+      "unknowns": [
+        "尺寸",
+        "碰撞",
+        "交互半径",
+        "现行详细数值"
+      ]
+    },
+    {
+      "kind": "object",
+      "id": "OB_019",
+      "source_name": "Golden Crablodon",
+      "new_name": "巨辉壳兽",
+      "source_url": "https://steamcommunity.com/games/2904000/announcements/detail/715662120170030646",
+      "source_id": "L01",
+      "evidence": "O",
+      "known_values": {
+        "role": "追击目标变体"
+      },
+      "unknowns": [
+        "尺寸",
+        "碰撞",
+        "交互半径",
+        "现行详细数值"
+      ]
+    },
+    {
+      "kind": "object",
+      "id": "OB_020",
+      "source_name": "Golden Mothercrab",
+      "new_name": "育辉壳母",
+      "source_url": "https://steamcommunity.com/games/2904000/announcements/detail/715662120170030646",
+      "source_id": "L01",
+      "evidence": "O",
+      "known_values": {
+        "role": "追击目标变体"
+      },
+      "unknowns": [
+        "尺寸",
+        "碰撞",
+        "交互半径",
+        "现行详细数值"
+      ]
+    },
+    {
+      "kind": "object",
+      "id": "OB_021",
+      "source_name": "Mana Beasts",
+      "new_name": "灵兽",
+      "source_url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1814309641411995",
+      "source_id": "L04",
+      "evidence": "O",
+      "known_values": {
+        "role": "驱赶目标"
+      },
+      "unknowns": [
+        "尺寸",
+        "碰撞",
+        "交互半径",
+        "现行详细数值"
+      ]
+    }
+  ]
+}

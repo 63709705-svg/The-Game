@@ -1,0 +1,98 @@
+{
+  "run": "d675493aa3b2454e993a37f4bb4c6ba3",
+  "seats": {
+    "1": {
+      "samples": 2553,
+      "battle_samples": 2513,
+      "sample_every_ticks": 1,
+      "source": "lua_player01_核桃爱好者.log",
+      "source_sha256": "31f107532fdc032f723225d9cb764ab94769b2eb29e2defd1a69867c765f5144",
+      "max_focus_error_cm": 27.896,
+      "min_inside_clearance_cm": 23.0,
+      "max_screen_center_offset_fraction": 0.00806,
+      "viewports_px": [
+        [
+          3840,
+          2160
+        ]
+      ],
+      "max_separation_cm": 11443.45,
+      "walls": {
+        "north": {
+          "at_wall_cm": [
+            5425.0,
+            -1825.0
+          ],
+          "wall_clearance_cm": 23.0,
+          "slide_cm": 319.15,
+          "retreat_cm": 1454.52,
+          "last_second_held_drift_cm": 0.0
+        },
+        "east": {
+          "at_wall_cm": [
+            1875.0,
+            5275.0
+          ],
+          "wall_clearance_cm": 43.0,
+          "slide_cm": 372.28,
+          "retreat_cm": 1486.13,
+          "last_second_held_drift_cm": 0.0
+        }
+      },
+      "distance_from_camp_on_return_cm": 0.0
+    },
+    "2": {
+      "samples": 2553,
+      "battle_samples": 2513,
+      "sample_every_ticks": 1,
+      "source": "lua_player02_test_account2.log",
+      "source_sha256": "56428d470c1365fba3bb89e0ba4bcd9cfdb0478db05acbb8ff9035f5471026dc",
+      "max_focus_error_cm": 28.492,
+      "min_inside_clearance_cm": 23.56,
+      "max_screen_center_offset_fraction": 0.01171,
+      "viewports_px": [
+        [
+          3840,
+          2160
+        ]
+      ],
+      "max_separation_cm": 11443.45,
+      "walls": {
+        "south": {
+          "at_wall_cm": [
+            -5224.44,
+            -1075.05
+          ],
+          "wall_clearance_cm": 23.56,
+          "slide_cm": 320.0,
+          "retreat_cm": 1501.24,
+          "last_second_held_drift_cm": 0.0
+        },
+        "west": {
+          "at_wall_cm": [
+            -2675.0,
+            -5225.0
+          ],
+          "wall_clearance_cm": 33.0,
+          "slide_cm": 367.9,
+          "retreat_cm": 1441.45,
+          "last_second_held_drift_cm": 0.0
+        }
+      },
+      "distance_from_camp_on_return_cm": 43.86
+    }
+  },
+  "stages": [
+    "camp",
+    "split_ns",
+    "push_ns",
+    "slide_ns",
+    "retreat_ns",
+    "split_ew",
+    "push_ew",
+    "slide_ew",
+    "retreat_ew",
+    "return"
+  ],
+  "passed": true
+}

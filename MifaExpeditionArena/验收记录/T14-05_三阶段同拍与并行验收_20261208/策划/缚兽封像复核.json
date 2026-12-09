@@ -1,0 +1,126 @@
+{
+  "run": "129ced41a50746cbb926459716ffd525",
+  "seats": 2,
+  "session": "1796531675",
+  "seals": [
+    {
+      "slot": 1,
+      "seal": "10",
+      "enemy": "13",
+      "position": [
+        -1090,
+        -2400
+      ],
+      "orb": "r1.e13.l1",
+      "xp": 4
+    },
+    {
+      "slot": 2,
+      "seal": "11",
+      "enemy": "14",
+      "position": [
+        2040,
+        1890
+      ],
+      "orb": "r1.e14.l1",
+      "xp": 4
+    },
+    {
+      "slot": 3,
+      "seal": "12",
+      "enemy": "15",
+      "position": [
+        2460,
+        1890
+      ],
+      "orb": "r1.e15.l1",
+      "xp": 4
+    }
+  ],
+  "event_rewards": 2,
+  "team_xp": 12,
+  "原生受击与放怪": [
+    {
+      "像": "10",
+      "打击拍": [
+        3001,
+        3002,
+        3003
+      ],
+      "三次实扣后生命": [
+        20,
+        10,
+        0
+      ],
+      "破像后剩余": 2,
+      "释放怪": "13",
+      "出生位置": [
+        -1090,
+        -2400
+      ],
+      "距两名施法者摆位厘米": [
+        180.71,
+        180.71
+      ]
+    },
+    {
+      "像": "11",
+      "打击拍": [
+        3019,
+        3020,
+        3021
+      ],
+      "三次实扣后生命": [
+        20,
+        10,
+        0
+      ],
+      "破像后剩余": 1,
+      "释放怪": "14",
+      "出生位置": [
+        2040,
+        1890
+      ],
+      "距两名施法者摆位厘米": [
+        180.71,
+        180.71
+      ]
+    },
+    {
+      "像": "12",
+      "打击拍": [
+        3033,
+        3034,
+        3035
+      ],
+      "三次实扣后生命": [
+        20,
+        10,
+        0
+      ],
+      "破像后剩余": 0,
+      "释放怪": "15",
+      "出生位置": [
+        2460,
+        1890
+      ],
+      "距两名施法者摆位厘米": [
+        180.71,
+        180.71
+      ]
+    }
+  ],
+  "原件SHA256": {
+    "lua_player01_test_account1.log": "58b152f66acbc8aa8b168ca2bad246eab22c195e90f04680ac97024ff46f532b",
+    "lua_player02_test_account2.log": "6c4559e30bf902ed3f325541e0851097e7e27f3a52c74028ebbb00c3d6bd528c"
+  },
+  "当前版封锁退避与重开回归": [
+    "slot 1: blocked, retried, one EN_001 at (-1350, 660); one orb worth 4",
+    "slot 2: blocked, retried, one EN_001 at (1000, 660); one orb worth 4",
+    "slot 3: blocked, retried, one EN_001 at (1350, 660); one orb worth 4",
+    "PASS seat=1 receipt=offline-seal.r1.EV_002 status=submitted tasks=2/2 granted=RL_015 revision=1",
+    "PASS seat=2 receipt=offline-seal.r1.EV_002 status=submitted tasks=2/2 granted=RL_015 revision=1",
+    "PASS clearing an unfinished seal before the final hit made zero account submissions",
+    "reset clears blocked release; no late enemy or reward"
+  ]
+}

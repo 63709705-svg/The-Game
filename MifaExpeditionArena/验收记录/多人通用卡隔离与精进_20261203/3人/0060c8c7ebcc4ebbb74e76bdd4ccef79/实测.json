@@ -1,0 +1,453 @@
+{
+  "run": "0060c8c7ebcc4ebbb74e76bdd4ccef79",
+  "clients": 3,
+  "target_cards": {
+    "1": {
+      "UG_006": 10
+    },
+    "2": {
+      "UG_005": 12,
+      "UG_012": 7
+    },
+    "3": {
+      "UG_011": 8
+    }
+  },
+  "combat": {
+    "1": {
+      "damage": {
+        "before": {
+          "hp_before": 1200.0,
+          "hp_after": 1190.0,
+          "damage": 10.0,
+          "target": 10,
+          "cast": "r1.s1"
+        },
+        "after": {
+          "hp_before": 1200.0,
+          "hp_after": 1189.0,
+          "damage": 11.0,
+          "target": 18,
+          "cast": "r1.s4"
+        }
+      },
+      "movement": {
+        "before": {
+          "speed_cm_s": 200.0,
+          "moved_cm": 400.0,
+          "ticks": 40,
+          "from": [
+            1053.333,
+            -350.0
+          ],
+          "to": [
+            1453.333,
+            -350.0
+          ]
+        },
+        "after": {
+          "speed_cm_s": 200.0,
+          "moved_cm": 400.0,
+          "ticks": 40,
+          "from": [
+            1053.333,
+            -350.0
+          ],
+          "to": [
+            1453.333,
+            -350.0
+          ]
+        }
+      }
+    },
+    "2": {
+      "damage": {
+        "before": {
+          "hp_before": 1200.0,
+          "hp_after": 1190.0,
+          "damage": 10.0,
+          "target": 11,
+          "cast": "r1.s2"
+        },
+        "after": {
+          "hp_before": 1200.0,
+          "hp_after": 1190.0,
+          "damage": 10.0,
+          "target": 19,
+          "cast": "r1.s5"
+        }
+      },
+      "movement": {
+        "before": {
+          "speed_cm_s": 200.0,
+          "moved_cm": 400.0,
+          "ticks": 40,
+          "from": [
+            1053.333,
+            -350.0
+          ],
+          "to": [
+            1453.333,
+            -350.0
+          ]
+        },
+        "after": {
+          "speed_cm_s": 224.0,
+          "moved_cm": 448.0,
+          "ticks": 40,
+          "from": [
+            1059.733,
+            -350.0
+          ],
+          "to": [
+            1507.733,
+            -350.0
+          ]
+        }
+      }
+    },
+    "3": {
+      "damage": {
+        "before": {
+          "hp_before": 1200.0,
+          "hp_after": 1190.0,
+          "damage": 10.0,
+          "target": 12,
+          "cast": "r1.s3"
+        },
+        "after": {
+          "hp_before": 1200.0,
+          "hp_after": 1190.0,
+          "damage": 10.0,
+          "target": 20,
+          "cast": "r1.s6"
+        }
+      },
+      "movement": {
+        "before": {
+          "speed_cm_s": 200.0,
+          "moved_cm": 400.0,
+          "ticks": 40,
+          "from": [
+            1053.333,
+            -350.0
+          ],
+          "to": [
+            1453.333,
+            -350.0
+          ]
+        },
+        "after": {
+          "speed_cm_s": 200.0,
+          "moved_cm": 400.0,
+          "ticks": 40,
+          "from": [
+            1053.333,
+            -350.0
+          ],
+          "to": [
+            1453.333,
+            -350.0
+          ]
+        }
+      }
+    }
+  },
+  "pickups": {
+    "range": [
+      {
+        "stage": "baseline",
+        "seat": 1,
+        "outside_cm": 241.0,
+        "collected_cm": 240.0,
+        "orb": "r1.e13.l1"
+      },
+      {
+        "stage": "baseline",
+        "seat": 2,
+        "outside_cm": 241.0,
+        "collected_cm": 240.0,
+        "orb": "r1.e14.l1"
+      },
+      {
+        "stage": "baseline",
+        "seat": 3,
+        "outside_cm": 241.0,
+        "collected_cm": 240.0,
+        "orb": "r1.e15.l1"
+      },
+      {
+        "stage": "edge",
+        "seat": 1,
+        "outside_cm": 241.0,
+        "collected_cm": 240.0,
+        "orb": "r1.e97.l1"
+      },
+      {
+        "stage": "edge",
+        "seat": 2,
+        "outside_cm": 241.0,
+        "collected_cm": 240.0,
+        "orb": "r1.e98.l1"
+      },
+      {
+        "stage": "edge",
+        "seat": 3,
+        "outside_cm": 260.2,
+        "collected_cm": 259.2,
+        "orb": "r1.e99.l1"
+      }
+    ],
+    "contests": [
+      {
+        "stage": "nearest",
+        "a": 3,
+        "b": 2,
+        "distance_a_cm": 205.0,
+        "distance_b_cm": 175.0,
+        "collector": 2,
+        "orb": "r1.e100.l1"
+      },
+      {
+        "stage": "tie",
+        "a": 3,
+        "b": 2,
+        "distance_a_cm": 180.0,
+        "distance_b_cm": 180.0,
+        "collector": 2,
+        "orb": "r1.e101.l1"
+      }
+    ],
+    "rotation": [
+      {
+        "turn": 1,
+        "cycle": 1,
+        "killer": 2,
+        "collector": 1,
+        "orb": "r1.e102.l1",
+        "base": 6,
+        "bonus_pct": 0,
+        "gained": 6,
+        "total_before": 505,
+        "total_after": 511,
+        "remainder_before": 12,
+        "remainder_after": 12
+      },
+      {
+        "turn": 2,
+        "cycle": 1,
+        "killer": 3,
+        "collector": 2,
+        "orb": "r1.e103.l1",
+        "base": 6,
+        "bonus_pct": 7,
+        "gained": 6,
+        "total_before": 511,
+        "total_after": 517,
+        "remainder_before": 12,
+        "remainder_after": 54
+      },
+      {
+        "turn": 3,
+        "cycle": 1,
+        "killer": 1,
+        "collector": 3,
+        "orb": "r1.e104.l1",
+        "base": 6,
+        "bonus_pct": 0,
+        "gained": 6,
+        "total_before": 517,
+        "total_after": 523,
+        "remainder_before": 54,
+        "remainder_after": 54
+      },
+      {
+        "turn": 4,
+        "cycle": 2,
+        "killer": 2,
+        "collector": 1,
+        "orb": "r1.e105.l1",
+        "base": 6,
+        "bonus_pct": 0,
+        "gained": 6,
+        "total_before": 523,
+        "total_after": 529,
+        "remainder_before": 54,
+        "remainder_after": 54
+      },
+      {
+        "turn": 5,
+        "cycle": 2,
+        "killer": 3,
+        "collector": 2,
+        "orb": "r1.e106.l1",
+        "base": 6,
+        "bonus_pct": 7,
+        "gained": 6,
+        "total_before": 529,
+        "total_after": 535,
+        "remainder_before": 54,
+        "remainder_after": 96
+      },
+      {
+        "turn": 6,
+        "cycle": 2,
+        "killer": 1,
+        "collector": 3,
+        "orb": "r1.e107.l1",
+        "base": 6,
+        "bonus_pct": 0,
+        "gained": 6,
+        "total_before": 535,
+        "total_after": 541,
+        "remainder_before": 96,
+        "remainder_after": 96
+      },
+      {
+        "turn": 7,
+        "cycle": 3,
+        "killer": 2,
+        "collector": 1,
+        "orb": "r1.e108.l1",
+        "base": 6,
+        "bonus_pct": 0,
+        "gained": 6,
+        "total_before": 541,
+        "total_after": 547,
+        "remainder_before": 96,
+        "remainder_after": 96
+      },
+      {
+        "turn": 8,
+        "cycle": 3,
+        "killer": 3,
+        "collector": 2,
+        "orb": "r1.e109.l1",
+        "base": 6,
+        "bonus_pct": 7,
+        "gained": 7,
+        "total_before": 547,
+        "total_after": 554,
+        "remainder_before": 96,
+        "remainder_after": 38
+      },
+      {
+        "turn": 9,
+        "cycle": 3,
+        "killer": 1,
+        "collector": 3,
+        "orb": "r1.e110.l1",
+        "base": 6,
+        "bonus_pct": 0,
+        "gained": 6,
+        "total_before": 554,
+        "total_after": 560,
+        "remainder_before": 38,
+        "remainder_after": 38
+      }
+    ],
+    "per_seat": [
+      {
+        "seat": 1,
+        "pickups": 3,
+        "base": 18,
+        "credited_cents": 1800
+      },
+      {
+        "seat": 2,
+        "pickups": 3,
+        "base": 18,
+        "credited_cents": 1926
+      },
+      {
+        "seat": 3,
+        "pickups": 3,
+        "base": 18,
+        "credited_cents": 1800
+      }
+    ],
+    "cycles": 3,
+    "xp_owner": 2,
+    "range_owner": 3,
+    "xp_pct": 7,
+    "credited_cents": 5526,
+    "extra_whole_payouts": 1
+  },
+  "synced_events": 245,
+  "native_cases_per_client": 27,
+  "synced_event_counts": {
+    "ROLE_SELECT": 3,
+    "COMMONPARTY_DAMAGE": 6,
+    "COMMONPARTY_SPEED": 6,
+    "XP_TEAM": 95,
+    "PARTY_XP": 17,
+    "PARTY_RANGE": 6,
+    "CHOICE_APPLIED": 36,
+    "CHOICE_INPUT_SYNC": 36,
+    "COMMONPARTY_CARD": 36,
+    "PARTY_CONTEST": 2,
+    "PARTY_XP_SUMMARY": 1,
+    "COMMONPARTY_END": 1
+  },
+  "native_ui_selections_per_owner": [
+    12,
+    12,
+    12
+  ],
+  "captures": [
+    {
+      "file": "commonparty_0060c8c7ebcc4ebbb74e76bdd4ccef79_p1_L2.png",
+      "seat": 1,
+      "level": 2,
+      "sha256": "beb6ab04247e0358c4b077c16117e71055e82367b3db79d9864cf76e02bd86a1"
+    },
+    {
+      "file": "commonparty_0060c8c7ebcc4ebbb74e76bdd4ccef79_p1_L8.png",
+      "seat": 1,
+      "level": 8,
+      "sha256": "95bc35315fa7cabed641aad80886555f2f4b4a670cfa00d7deb230ef819d925b"
+    },
+    {
+      "file": "commonparty_0060c8c7ebcc4ebbb74e76bdd4ccef79_p1_L12.png",
+      "seat": 1,
+      "level": 12,
+      "sha256": "142ed0688390b36f68b8f6af2776892f5cfefa049ad4d794b54df119843c94e1"
+    },
+    {
+      "file": "commonparty_0060c8c7ebcc4ebbb74e76bdd4ccef79_p2_L2.png",
+      "seat": 2,
+      "level": 2,
+      "sha256": "1683ecc7c6edc1db5650b96aa46e179316cf52a1621b0dafd092796cb100abd8"
+    },
+    {
+      "file": "commonparty_0060c8c7ebcc4ebbb74e76bdd4ccef79_p2_L8.png",
+      "seat": 2,
+      "level": 8,
+      "sha256": "ff58724d394c9c334861e0832a8d37b9a7e769ff930c631892f0aa5f76040225"
+    },
+    {
+      "file": "commonparty_0060c8c7ebcc4ebbb74e76bdd4ccef79_p2_L12.png",
+      "seat": 2,
+      "level": 12,
+      "sha256": "cde3a30c9fdb7551b341c5ac673746d118902f53bf6e0e872a736929458e6838"
+    },
+    {
+      "file": "commonparty_0060c8c7ebcc4ebbb74e76bdd4ccef79_p3_L2.png",
+      "seat": 3,
+      "level": 2,
+      "sha256": "af5aebee777374ab95a283a40edaa402c8c73d6f506d6dc9fe5578b8da2bb540"
+    },
+    {
+      "file": "commonparty_0060c8c7ebcc4ebbb74e76bdd4ccef79_p3_L8.png",
+      "seat": 3,
+      "level": 8,
+      "sha256": "41ed5e0c1242f6b4f343b26c170e661a841fc288a26445d8002964402f351066"
+    },
+    {
+      "file": "commonparty_0060c8c7ebcc4ebbb74e76bdd4ccef79_p3_L12.png",
+      "seat": 3,
+      "level": 12,
+      "sha256": "f71be8f0a92d02eff0149d6867616678637cedaaf6327d7e43875032173cb34f"
+    }
+  ]
+}

@@ -1,0 +1,309 @@
+{
+  "run": "e6eff046ad6041f3855b4a1b8d86cfab",
+  "pid": 82692,
+  "real_pe_sha256": "e0ea7374ebf15da0c45bf7572b66b8b60f9c988035ed1a065a2e22b0f920d6ed",
+  "header": {
+    "qpc_frequency_hz": 10000000,
+    "clock_type": 1,
+    "header_events_lost": 0,
+    "header_buffers_lost": 0,
+    "consumer_events_lost": 0
+  },
+  "configured_opcodes": [
+    33,
+    34,
+    37,
+    42
+  ],
+  "events": [
+    {
+      "qpc": 502295689001,
+      "tid": 69716,
+      "op": 37,
+      "size_B": 135168,
+      "heap_token": "37961d67dea5e13f994611eb",
+      "page_offset_B": 4032,
+      "schema_version": 3,
+      "payload_B": 60,
+      "native_window": "block02_direct_work",
+      "reservation": "85369b7c6b5dcddc76e73e12",
+      "offset_B": 13725632,
+      "reservation_sizes_B": {
+        "before": 16580608,
+        "after": 16580608,
+        "stable_end": 16580608
+      },
+      "matching_heap_events": {
+        "37": 1
+      },
+      "stackwalk_occurrences": 1,
+      "inline_occurrences": 0,
+      "coverage": "exact",
+      "stack_id": 1
+    },
+    {
+      "qpc": 502295689473,
+      "tid": 80744,
+      "op": 37,
+      "size_B": 135168,
+      "heap_token": "37961d67dea5e13f994611eb",
+      "page_offset_B": 4032,
+      "schema_version": 3,
+      "payload_B": 60,
+      "native_window": "block02_direct_work",
+      "reservation": "85369b7c6b5dcddc76e73e12",
+      "offset_B": 13860800,
+      "reservation_sizes_B": {
+        "before": 16580608,
+        "after": 16580608,
+        "stable_end": 16580608
+      },
+      "matching_heap_events": {
+        "37": 1
+      },
+      "stackwalk_occurrences": 1,
+      "inline_occurrences": 0,
+      "coverage": "exact",
+      "stack_id": 1
+    },
+    {
+      "qpc": 502297361551,
+      "tid": 69716,
+      "op": 37,
+      "size_B": 147456,
+      "heap_token": "37961d67dea5e13f994611eb",
+      "page_offset_B": 4032,
+      "schema_version": 3,
+      "payload_B": 60,
+      "native_window": "block02_direct_work",
+      "reservation": "85369b7c6b5dcddc76e73e12",
+      "offset_B": 13995968,
+      "reservation_sizes_B": {
+        "before": 16580608,
+        "after": 16580608,
+        "stable_end": 16580608
+      },
+      "matching_heap_events": {
+        "37": 1
+      },
+      "stackwalk_occurrences": 1,
+      "inline_occurrences": 0,
+      "coverage": "exact",
+      "stack_id": 2
+    },
+    {
+      "qpc": 502297363730,
+      "tid": 69716,
+      "op": 37,
+      "size_B": 266240,
+      "heap_token": "37961d67dea5e13f994611eb",
+      "page_offset_B": 4032,
+      "schema_version": 3,
+      "payload_B": 60,
+      "native_window": "block02_direct_work",
+      "reservation": "85369b7c6b5dcddc76e73e12",
+      "offset_B": 14143424,
+      "reservation_sizes_B": {
+        "before": 16580608,
+        "after": 16580608,
+        "stable_end": 16580608
+      },
+      "matching_heap_events": {
+        "37": 1
+      },
+      "stackwalk_occurrences": 1,
+      "inline_occurrences": 0,
+      "coverage": "exact",
+      "stack_id": 1
+    },
+    {
+      "qpc": 502360209829,
+      "tid": 87168,
+      "op": 37,
+      "size_B": 90112,
+      "heap_token": "37961d67dea5e13f994611eb",
+      "page_offset_B": 4032,
+      "schema_version": 3,
+      "payload_B": 60,
+      "native_window": "block02_direct_work",
+      "reservation": "85369b7c6b5dcddc76e73e12",
+      "offset_B": 14409664,
+      "reservation_sizes_B": {
+        "before": 16580608,
+        "after": 16580608,
+        "stable_end": 16580608
+      },
+      "matching_heap_events": {
+        "37": 1
+      },
+      "stackwalk_occurrences": 1,
+      "inline_occurrences": 0,
+      "coverage": "exact",
+      "stack_id": 3
+    },
+    {
+      "qpc": 502390526029,
+      "tid": 85936,
+      "op": 37,
+      "size_B": 90112,
+      "heap_token": "37961d67dea5e13f994611eb",
+      "page_offset_B": 4032,
+      "schema_version": 3,
+      "payload_B": 60,
+      "native_window": "block02_direct_after",
+      "reservation": "85369b7c6b5dcddc76e73e12",
+      "offset_B": 14499776,
+      "reservation_sizes_B": {
+        "before": 16580608,
+        "after": 16580608,
+        "stable_end": 16580608
+      },
+      "matching_heap_events": {
+        "37": 1
+      },
+      "stackwalk_occurrences": 1,
+      "inline_occurrences": 0,
+      "coverage": "exact",
+      "stack_id": 4
+    }
+  ],
+  "coverage": {
+    "37": {
+      "exact": 6
+    },
+    "42": {}
+  },
+  "stacks": [
+    {
+      "id": 1,
+      "frames": [
+        "ntdll.dll+0xa48a4",
+        "ntdll.dll+0x1171b5",
+        "ntdll.dll+0xbaae0",
+        "ntdll.dll+0x20893",
+        "ntdll.dll+0x2ba21",
+        "ntdll.dll+0x2929c",
+        "Game_x64h.exe+0xf16b84",
+        "Game_x64h.exe+0xefd779",
+        "Game_x64h.exe+0x7156ec",
+        "Game_x64h.exe+0xa78c52",
+        "Game_x64h.exe+0xa68856",
+        "Game_x64h.exe+0x71a9a5",
+        "Game_x64h.exe+0x71d0af",
+        "Game_x64h.exe+0x71c882",
+        "Game_x64h.exe+0x87182d",
+        "Game_x64h.exe+0xa66e13",
+        "Game_x64h.exe+0x871a29",
+        "Game_x64h.exe+0x34029d",
+        "Game_x64h.exe+0x2071ed",
+        "Game_x64h.exe+0x20d69c",
+        "Game_x64h.exe+0x337dbec",
+        "Game_x64h.exe+0x175ff97",
+        "Game_x64h.exe+0x8bc0c3",
+        "Game_x64h.exe+0x85d10e",
+        "KERNEL32.DLL+0x153e0",
+        "ntdll.dll+0x485b"
+      ]
+    },
+    {
+      "id": 2,
+      "frames": [
+        "ntdll.dll+0xa48a4",
+        "ntdll.dll+0x1171b5",
+        "ntdll.dll+0xbaae0",
+        "ntdll.dll+0x20893",
+        "ntdll.dll+0x2ba21",
+        "ntdll.dll+0x2929c",
+        "Game_x64h.exe+0xf16b84",
+        "Game_x64h.exe+0x71ab21",
+        "Game_x64h.exe+0x71d0af",
+        "Game_x64h.exe+0x71c882",
+        "Game_x64h.exe+0x87182d",
+        "Game_x64h.exe+0xa66e13",
+        "Game_x64h.exe+0x871a29",
+        "Game_x64h.exe+0x34029d",
+        "Game_x64h.exe+0x2071ed",
+        "Game_x64h.exe+0x20d69c",
+        "Game_x64h.exe+0x337dbec",
+        "Game_x64h.exe+0x175ff97",
+        "Game_x64h.exe+0x8bc0c3",
+        "Game_x64h.exe+0x85d10e",
+        "KERNEL32.DLL+0x153e0",
+        "ntdll.dll+0x485b"
+      ]
+    },
+    {
+      "id": 3,
+      "frames": [
+        "ntdll.dll+0xa48a4",
+        "ntdll.dll+0x1171b5",
+        "ntdll.dll+0xbaae0",
+        "ntdll.dll+0x20893",
+        "ntdll.dll+0x2ba21",
+        "ntdll.dll+0x2929c",
+        "NtUniSdkMpay.DLL+0x167440",
+        "NtUniSdkMpay.DLL+0x63e85",
+        "NtUniSdkMpay.DLL+0xccfff",
+        "NtUniSdkMpay.DLL+0x10be8c",
+        "NtUniSdkMpay.DLL+0xd582b",
+        "NtUniSdkMpay.DLL+0xd531b",
+        "NtUniSdkMpay.DLL+0xd562b",
+        "NtUniSdkMpay.DLL+0xc6ea4",
+        "NtUniSdkMpay.DLL+0xcbdf1",
+        "NtUniSdkMpay.DLL+0xe53e5",
+        "NtUniSdkMpay.DLL+0x124b33",
+        "NtUniSdkMpay.DLL+0x11bd6d",
+        "NtUniSdkMpay.DLL+0x5f71d",
+        "NtUniSdkMpay.DLL+0x3f1f2",
+        "NtUniSdkMpay.DLL+0x3f50a",
+        "NtUniSdkMpay.DLL+0x30957",
+        "NtUniSdkMpay.DLL+0x3109a",
+        "NtUniSdkMpay.DLL+0x2e8583",
+        "NtUniSdkMpay.DLL+0x2ed54f",
+        "NtUniSdkMpay.DLL+0x2e8faa",
+        "NtUniSdkMpay.DLL+0x2e6e6e",
+        "NtUniSdkMpay.DLL+0x2ebf1f",
+        "NtUniSdkMpay.DLL+0x15f90d",
+        "KERNEL32.DLL+0x153e0",
+        "ntdll.dll+0x485b"
+      ]
+    },
+    {
+      "id": 4,
+      "frames": [
+        "ntdll.dll+0xa48a4",
+        "ntdll.dll+0x1171b5",
+        "ntdll.dll+0xbaae0",
+        "ntdll.dll+0x20893",
+        "ntdll.dll+0x2ba21",
+        "ntdll.dll+0x2929c",
+        "NtUniSdkBase.dll+0x201c18",
+        "NtUniSdkBase.dll+0xdbd45",
+        "NtUniSdkBase.dll+0x144b6f",
+        "NtUniSdkBase.dll+0x183d4c",
+        "NtUniSdkBase.dll+0x14d39b",
+        "NtUniSdkBase.dll+0x14ce8b",
+        "NtUniSdkBase.dll+0x14d19b",
+        "NtUniSdkBase.dll+0x13ea14",
+        "NtUniSdkBase.dll+0x143961",
+        "NtUniSdkBase.dll+0x15d2e5",
+        "NtUniSdkBase.dll+0x19c963",
+        "NtUniSdkBase.dll+0x193c6d",
+        "NtUniSdkBase.dll+0xd762d",
+        "NtUniSdkBase.dll+0x7ab0d",
+        "NtUniSdkBase.dll+0x7ac26",
+        "NtUniSdkBase.dll+0x7643c",
+        "NtUniSdkBase.dll+0x75bef",
+        "NtUniSdkBase.dll+0x76a9a",
+        "NtUniSdkBase.dll+0xd0b73",
+        "NtUniSdkBase.dll+0xd587f",
+        "NtUniSdkBase.dll+0xd159a",
+        "NtUniSdkBase.dll+0xd289e",
+        "NtUniSdkBase.dll+0xd2c4f",
+        "NtUniSdkBase.dll+0x1f7409",
+        "KERNEL32.DLL+0x153e0",
+        "ntdll.dll+0x485b"
+      ]
+    }
+  ]
+}

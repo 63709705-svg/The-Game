@@ -1,0 +1,165 @@
+{
+  "seed_tag": "mifa-potion-verify013-v1:",
+  "seed_count": 32768,
+  "distinct_seed_count": 32768,
+  "rows_compared_in_two_fresh_lua_vms": 32768,
+  "matched_additional_drops": 389,
+  "mismatches": 0,
+  "boundary_rows": {
+    "1": [
+      1888271347,
+      1,
+      1,
+      1
+    ],
+    "54": [
+      497937097,
+      54,
+      1,
+      1
+    ],
+    "55": [
+      1786967742,
+      55,
+      1,
+      1
+    ],
+    "56": [
+      99944583,
+      56,
+      0,
+      1
+    ],
+    "65": [
+      1155948733,
+      65,
+      0,
+      1
+    ],
+    "66": [
+      1244161373,
+      66,
+      0,
+      1
+    ],
+    "67": [
+      1772990973,
+      67,
+      0,
+      0
+    ],
+    "1000": [
+      1036675708,
+      1000,
+      0,
+      0
+    ]
+  },
+  "conditions": [
+    {
+      "threshold": 55,
+      "n": 32768,
+      "hits": 1744,
+      "observed_pct": 5.3223,
+      "wilson_95_pct": [
+        5.0844,
+        5.5706
+      ],
+      "eight_blocks": [
+        216,
+        234,
+        215,
+        221,
+        208,
+        211,
+        197,
+        242
+      ]
+    },
+    {
+      "threshold": 66,
+      "n": 32768,
+      "hits": 2133,
+      "observed_pct": 6.5094,
+      "wilson_95_pct": [
+        6.2474,
+        6.7816
+      ],
+      "eight_blocks": [
+        257,
+        290,
+        262,
+        269,
+        245,
+        267,
+        258,
+        285
+      ]
+    }
+  ],
+  "csv_sha256": "7daae7889d8fe9f126b10e0a3aaea8aefce151cb81fe58830e64b0b10fb0dc85",
+  "lua_dll_sha256": "4a377a8c21fb1a697ad34e9f98fb87f9d8b5f0349997ee8083d989cfb78bd711",
+  "source_sha256": {
+    "mifa_potions.lua": "ba4282ad11e33d10b0b842132b8ba44eec7e612e8092158d40a8fe18843b99bf",
+    "mifa_progression.lua": "f31f8ff97d4ea98f8c3dc641ad3bfd3e33711939c312a5a1ab32d6ad16fdfe3f",
+    "mifa_relics.lua": "c25ab06fe45b12f21cfda7a802a1ccd41500c4b84fcb684b43e8e8eb30a5e6a3",
+    "mifa_health_receipt.lua": "ec8bca9ceb00c871ff2fe9e59af8843afb7d7427a30de73754af3df29b61934c",
+    "mifa_map_layout.lua": "599fdf7a72d743e89c1c010620764db4451447d7d0f4dca04a5b4a20205dfa6a",
+    "mifa_roles.lua": "fa7a1c6e576f064e5ca8b61245c3cc20709a0387de5911d9a1d2dbaee88fc27d",
+    "mifa_combat.lua": "e7acd7a3dfefba4d5aae347acadb5c9dd263c8a54cfefa254e2c3f863205ecc5",
+    "mifa_spell_build.lua": "7bc23151ad06e776d715f21eba1b97d3f67417c810372a3018f5215d530db29a"
+  },
+  "fixture_sha256": "b3fdd196cb3d9221aed71784a8a2ec66b93b69290a255820feebff6edc3305e2",
+  "probe_sha256": "4d870d012aeb0594780244e80249fe43d076b2d862e8b1fb0f4bfce2b7869b56",
+  "historical_native_pair": {
+    "room": "085732d649964078b29cc19380e5859b",
+    "identical_rows": [
+      {
+        "id": "r1.e10.l1.potion",
+        "seed": 20261498,
+        "roll": 56,
+        "chance": 55,
+        "hit": 0
+      },
+      {
+        "id": "r1.e11.l1.potion",
+        "seed": 20263331,
+        "roll": 55,
+        "chance": 55,
+        "hit": 1
+      },
+      {
+        "id": "r1.e12.l1.potion",
+        "seed": 20261467,
+        "roll": 55,
+        "chance": 55,
+        "hit": 1
+      },
+      {
+        "id": "r1.e16.l1.potion",
+        "seed": 20262102,
+        "roll": 55,
+        "chance": 55,
+        "hit": 1
+      },
+      {
+        "id": "r1.e17.l1.potion",
+        "seed": 20263140,
+        "roll": 55,
+        "chance": 55,
+        "hit": 1
+      },
+      {
+        "id": "r1.e18.l1.potion",
+        "seed": 20261874,
+        "roll": 55,
+        "chance": 55,
+        "hit": 1
+      }
+    ],
+    "logs": {
+      "lua_player01_test_account1.log": "d7948639358cb4b27c9c8b3fd4242208c608ba4363a82853cf65a83822ffd886",
+      "lua_player02_test_account2.log": "4da655d1fc840fe27f2d7f49bed2713e2be57560c279cd5294322b155468c1c9"
+    }
+  }
+}

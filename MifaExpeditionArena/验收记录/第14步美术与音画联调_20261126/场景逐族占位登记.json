@@ -1,0 +1,122 @@
+{
+  "交付状态": "玩法验证占位。工程与策划包未登记本项目定制正式交付或用户审美确认。",
+  "资产记录": [
+    {
+      "内容ID": "MP_001",
+      "需求ID": "REQ_MP_001",
+      "名称": "苔灯原野",
+      "资产族": "AF_MP_001",
+      "占位清单": [
+        "playtest_assets/mp_001/manifest.json",
+        "playtest_assets/mp_001_props/manifest.json",
+        "playtest_assets/stone_rail_100491/manifest.json",
+        "maps/EntryMap/script/mifa_map_layout.lua"
+      ],
+      "Y3编号与配置": {
+        "地表": [
+          2,
+          72,
+          157,
+          172
+        ],
+        "实景模型": [
+          100491,
+          100477,
+          40116,
+          40115,
+          40310
+        ]
+      }
+    },
+    {
+      "内容ID": "OB_001",
+      "需求ID": "REQ_OB_001",
+      "名称": "巡灯石道",
+      "资产族": "AF_OB_001",
+      "占位清单": [
+        "playtest_assets/mp_001/manifest.json",
+        "maps/EntryMap/script/mifa_road_surface.lua",
+        "maps/EntryMap/script/mifa_road.lua"
+      ],
+      "Y3编号与配置": {
+        "地表": 157,
+        "基础速度加成": 0.25,
+        "离路余速拍数": 20
+      }
+    },
+    {
+      "内容ID": "OB_009",
+      "需求ID": "REQ_OB_009",
+      "名称": "缚兽封像",
+      "资产族": "AF_OB_009",
+      "占位清单": [
+        "playtest_assets/ob_009/manifest.json",
+        "playtest_assets/area_spells/manifest.json",
+        "maps/EntryMap/script/mifa_seal.lua"
+      ],
+      "Y3编号与配置": {
+        "物编": 201339863,
+        "主体模型": 100065,
+        "击碎特效": 102702
+      }
+    },
+    {
+      "内容ID": "EV_002",
+      "需求ID": "REQ_EV_002",
+      "名称": "破除封像",
+      "资产族": "AF_EVENT_COMMON",
+      "占位清单": [
+        "maps/EntryMap/script/mifa_seal.lua",
+        "maps/EntryMap/script/mifa_seal_view.lua"
+      ],
+      "Y3编号与配置": {
+        "复用主体": "OB_009",
+        "原生HUD": "GameHUD / TextLabel",
+        "模型": 100065
+      }
+    }
+  ],
+  "工程根目录": "E:\\Y3\\MifaExpeditionArena",
+  "本轮取景": [
+    {
+      "file": "封像完整与三处指引.png",
+      "source": "seal_865c25320cf6450b89de610688cfcf3c_active.png",
+      "run": "865c25320cf6450b89de610688cfcf3c",
+      "sha256": "52130a47ffe6308ea88bf8de05404cbe5a0e2bb9578b7d4a47ae0342922249b8"
+    },
+    {
+      "file": "封像受损.png",
+      "source": "seal_865c25320cf6450b89de610688cfcf3c_damaged.png",
+      "run": "865c25320cf6450b89de610688cfcf3c",
+      "sha256": "3be4c7940d38eb457ea9a3f83531aaca4087751d4a0ced73e0b88f672d7cd1f2"
+    },
+    {
+      "file": "封像击碎.png",
+      "source": "seal_865c25320cf6450b89de610688cfcf3c_destroyed.png",
+      "run": "865c25320cf6450b89de610688cfcf3c",
+      "sha256": "eb11778200be6d8e1ef108bbc62c629dd78b96078fc331db6a39e4402ba1006e"
+    },
+    {
+      "file": "封像超时与指引清除.png",
+      "source": "seal_865c25320cf6450b89de610688cfcf3c_timeout.png",
+      "run": "865c25320cf6450b89de610688cfcf3c",
+      "sha256": "f04f01c6e9921fad7ecfe964d16df1e27802530d0b32300520a56a4c7f19bd0d"
+    }
+  ],
+  "本轮原生日志": "封像三态实机.log",
+  "本轮实测": "封像三态与清理复核.json",
+  "地表核对": "场景资产与道路复核.json",
+  "同一地形参考图与历史碰撞实测": [
+    "验收记录/深色苔灯原野与封像_20261125/首图全景.png",
+    "验收记录/深色苔灯原野与封像_20261125/出生视角.png",
+    "验收记录/深色苔灯原野与封像_20261125/四面围墙.jpg",
+    "验收记录/深色苔灯原野与封像_20261125/混合障碍近景.png",
+    "验收记录/深色苔灯原野与封像_20261125/障碍模型与止步距离.json"
+  ],
+  "正常视野走读": [
+    "完整图中两座东侧封像有独立模型与血条，右侧还列出三处目标方位和距离。",
+    "受损图中西侧1号名字增加“受损”，主体暖色并保留剩余血量。击碎图同位置出现短暂爆散，模型、血条及1号指引消失。",
+    "超时图取消全部方向行。全景参考图显示环状道路与中央交叉道。四向实机参考分别显示折墙转折处，近景可见岩石、树桩及路碑。"
+  ],
+  "剩余正式交付": "苔灯原野正式地面、道路模块及封像完整/受损/破坏美术文件和项目版本均待到件。"
+}

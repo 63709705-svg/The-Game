@@ -1,0 +1,245 @@
+{
+  "selected": [
+    "SP_001",
+    "AU_002"
+  ],
+  "reuse_control": "AU_062",
+  "native": {
+    "SP_001": {
+      "room": {
+        "run": "aaa2e75cf39f416d88120efef05ac259",
+        "seats": 2,
+        "cases_per_client": 28,
+        "native_card_inputs_per_client": 14,
+        "locks": 5,
+        "damage_receipts": 12,
+        "first_target_ticks": [
+          114,
+          125,
+          136
+        ],
+        "first_target_hp": [
+          156.4,
+          10.8,
+          0.0
+        ],
+        "lock_angles_degrees": [
+          53.13,
+          -150.642,
+          -53.13
+        ],
+        "movement_samples": 59,
+        "last_inside": {
+          "tick": 231,
+          "cm": 749.5
+        },
+        "first_outside": {
+          "tick": 232,
+          "cm": 760.5
+        },
+        "outside_observed_ticks": 38,
+        "steady_outside_health": 5519.52,
+        "reentry_tick": 270,
+        "fresh_lock_tick": 282,
+        "end_reasons": [
+          "target_dead",
+          "target_removed",
+          "target_out_of_range",
+          "target_removed",
+          "round_ended"
+        ],
+        "matching_events_per_client": 387
+      },
+      "raw_inputs": {
+        "../../T16-03_引灯束锁敌与断束_20261130/aaa2e75cf39f416d88120efef05ac259/lua_player01_玩家_1.log": "7da4e5e40f2b4e735806e641379b71bf726de2602f18090a4dc638a0779662d0",
+        "../../T16-03_引灯束锁敌与断束_20261130/aaa2e75cf39f416d88120efef05ac259/lua_player02_玩家_2.log": "981c7e83ef7815517f656151873ebb4379d595e8d8e45a4e3e7c498e52da3c03"
+      }
+    },
+    "AU_002": {
+      "room": {
+        "run": "7cde5b829c7f4a318ed7b76a2d1f4841",
+        "seats": 2,
+        "cases_per_client": 23,
+        "synchronized_events": 425,
+        "native_choices_each": 14,
+        "fork_total_two_targets": 174.72,
+        "fork_share_per_target": 87.36,
+        "ordinary_damage": 145.6,
+        "beam_damage_receipts": 23,
+        "same_pulse_ticks": [
+          3024,
+          3035,
+          3046,
+          3056,
+          3067,
+          3077,
+          3088,
+          3098,
+          3109
+        ],
+        "per_lock_ticks": {
+          "1": [
+            3024,
+            3035,
+            3046
+          ],
+          "2": [
+            3024,
+            3035,
+            3046,
+            3056,
+            3067,
+            3077,
+            3088,
+            3098,
+            3109
+          ],
+          "3": [
+            3024,
+            3035,
+            3046,
+            3056,
+            3067,
+            3077,
+            3088,
+            3098,
+            3109
+          ],
+          "4": [
+            3098,
+            3109
+          ]
+        },
+        "branch_ids": {
+          "lost": "1",
+          "retained": "2",
+          "peer": "3",
+          "refilled": "4"
+        },
+        "last_inside": {
+          "tick": 3053,
+          "cm": 749.5
+        },
+        "first_outside": {
+          "tick": 3054,
+          "cm": 760.5
+        },
+        "outside_samples": 44,
+        "unchanged_outside_hp": 4737.92,
+        "empty_slot_damage_ticks": [
+          3056,
+          3067,
+          3077,
+          3088
+        ],
+        "reentry_tick": 3098,
+        "refilled_tick": 3098,
+        "movement_samples": 86
+      },
+      "raw_inputs": {
+        "../../T16-03_岔光束分摊与独立锁定_20261130/7cde5b829c7f4a318ed7b76a2d1f4841/lua_player01_玩家_1.log": "c32aeec0910082371723384fca4ccea1dbbaa357e797afba133b27dcbe8aba1c",
+        "../../T16-03_岔光束分摊与独立锁定_20261130/7cde5b829c7f4a318ed7b76a2d1f4841/lua_player02_玩家_2.log": "867cc858bd0316fcdf47e700657bc4ea33241f0cb0540df0e6074c6e296d7e95"
+      }
+    },
+    "AU_062": {
+      "room": {
+        "run": "ab3378ca3f05400c85759805bfaa64c9",
+        "seats": 2,
+        "cases_per_client": 26,
+        "matching_events": 578,
+        "native_inputs_per_seat": 15,
+        "ticks_observed": 170,
+        "direct_hit_amount": 145.6,
+        "aura_hit_amount": 36.4,
+        "aura_pulse_ticks": [
+          3025,
+          3036,
+          3047,
+          3057,
+          3068,
+          3078,
+          3089,
+          3099,
+          3110,
+          3120,
+          3131,
+          3141,
+          3152
+        ],
+        "aura_direct_id": 105,
+        "first_side_target": {
+          "id": 106,
+          "hit_ticks": [
+            3057,
+            3068,
+            3078
+          ],
+          "final_hp": 7890.8
+        },
+        "second_side_target": {
+          "id": 107,
+          "hit_ticks": [
+            3120,
+            3131,
+            3141,
+            3152
+          ],
+          "final_hp": 7854.4
+        },
+        "total_real_hp_receipts": 37,
+        "radius_at_first_direct": 60,
+        "full_radius_tick": 3065,
+        "last_inside": {
+          "tick": 3156,
+          "cm": 747.05
+        },
+        "first_outside": {
+          "tick": 3157,
+          "cm": 751.86
+        },
+        "outside_samples": 38,
+        "ordinary_bystander_final_hp": 8000.0,
+        "post_break_nearest_observer_distance": 90.85
+      },
+      "raw_inputs": {
+        "../../T16-03_束域断束双端复测_20261202/ab3378ca3f05400c85759805bfaa64c9/lua_player01_test_account1.log": "caeefa92ade44e319c35c99af04bcc437b0559e65c180e7d7f37019a838a9166",
+        "../../T16-03_束域断束双端复测_20261202/ab3378ca3f05400c85759805bfaa64c9/lua_player02_test_account2.log": "07b00209b79f6d9e99f4ccdccb3852e431986c2c99eab178ee389ed48f576881"
+      }
+    }
+  },
+  "current_lua": {
+    "test_beam_edges_offline": [
+      "PASS base game gate and expansion filter: allies, objectives, invulnerable units and 750.01 cm are skipped; the lower ID wins a tie at exactly 750 cm; replayed hit key is rejected.",
+      "PASS duplicate requests every tick: the shared damage gate admits only ticks 0, 11 and 22.",
+      "PASS both endpoints move: one visual updates its midpoint, heading (53.13 to 126.87 degrees) and length (500 to 200 cm); settlement removes it.",
+      "PASS boundary crossed on tick 22: zero damage from the old lock on that tick and for two intervals outside; returning inside creates a distinct lock.",
+      "PASS sustained lock for 200 active ticks: 19 unique 104-point pulses, 10/11 ticks apart, all on the original target despite a closer enemy and 15 paused callbacks.",
+      "PASS two owners on one target: distinct locks; a departing owner stops at one hit while the other reaches three; removing the target clears the remaining beam.",
+      "PASS lethal pulse with synchronous settlement: one death receipt, spare target unharmed and the beam fully released."
+    ],
+    "test_fork_beam_edges_offline": [
+      "PASS rank 0: 1 distinct targets, 104.000000 each, 104.000000 combined",
+      "PASS rank 1: 2 distinct targets, 62.400000 each, 124.800000 combined",
+      "PASS rank 2: 3 distinct targets, 48.533333 each, 145.600000 combined",
+      "PASS rank 3: 4 distinct targets, 41.600000 each, 166.400000 combined",
+      "PASS rank 4: 5 distinct targets, 37.440000 each, 187.200000 combined",
+      "PASS rank 5: 6 distinct targets, 34.666667 each, 208.000000 combined",
+      "PASS rank 6: 7 distinct targets, 32.685714 each, 228.800000 combined",
+      "PASS rank six with 1-2 targets: empty slots stay empty, surviving slot and cadence persist, returning to 750 cm creates a new lock",
+      "PASS taking the imprint during a held lock: no free pulse or clock reset, next due tick applies two equal shares",
+      "PASS fork + seeking + four power ranks: highest current HP and stable tie ID, two HP deltas of 109.2",
+      "PASS overlapping owners: shared target takes 62.4 and 104 independently; pause adds no hit and peer departure preserves both owner locks",
+      "PASS individual lethal hit: one death, no same-tick replacement hit, surviving branch fires on time, vacant branch refills on next pulse",
+      "PASS synchronous finish on first lethal hit: one death, one pulse, zero damage to the other enemy, all locks removed"
+    ],
+    "光束两靶暂停与重开.lua": [
+      "PASS rank 0: two targets 104.000000 + 0.000000 = 104.000000, pause: 0 new pulses, reopened old lock r1.b1 / new r2.b1",
+      "PASS rank 1: two targets 62.400000 + 62.400000 = 124.800000, pause: 0 new pulses, reopened old lock r1.b1 / new r2.b1",
+      "PASS rank 2: two targets 48.533333 + 48.533333 = 97.066667, pause: 0 new pulses, reopened old lock r1.b1 / new r2.b1",
+      "PASS rank 3: two targets 41.600000 + 41.600000 = 83.200000, pause: 0 new pulses, reopened old lock r1.b1 / new r2.b1",
+      "PASS rank 4: two targets 37.440000 + 37.440000 = 74.880000, pause: 0 new pulses, reopened old lock r1.b1 / new r2.b1",
+      "PASS rank 5: two targets 34.666667 + 34.666667 = 69.333333, pause: 0 new pulses, reopened old lock r1.b1 / new r2.b1",
+      "PASS rank 6: two targets 32.685714 + 32.685714 = 65.371429, pause: 0 new pulses, reopened old lock r1.b1 / new r2.b1"
+    ]
+  }
+}

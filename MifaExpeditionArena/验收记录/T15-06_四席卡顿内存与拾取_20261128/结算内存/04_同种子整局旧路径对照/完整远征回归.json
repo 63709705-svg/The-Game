@@ -1,0 +1,4860 @@
+{
+  "run": "308e71b0c0974ab2ae76e24f646a7559",
+  "process": {
+    "run": "308e71b0c0974ab2ae76e24f646a7559",
+    "pid": 226408,
+    "image": "Game_x64h.exe",
+    "creation_filetime": 134403193897232889,
+    "source": "supervised Y3 process handle",
+    "observed_utc": "2026-11-28T06:03:09.739575+00:00",
+    "observed_qpc_s": 1877446.3323658
+  },
+  "start_qpc_s": 1877465.876996,
+  "end_qpc_s": 1879629.5661617,
+  "native": {
+    "cases": 33,
+    "rounds": 4,
+    "cycles": [
+      {
+        "round": 1,
+        "match": "308e71b0c0974ab2ae76e24f646a7559.r1",
+        "begin_to_settled_s": 535.072,
+        "speed": 1,
+        "kills": 524,
+        "battle_ticks": 10052,
+        "reward": 160,
+        "balance": 160,
+        "revision": 1
+      },
+      {
+        "round": 2,
+        "match": "308e71b0c0974ab2ae76e24f646a7559.r2",
+        "begin_to_settled_s": 535.209,
+        "speed": 1,
+        "kills": 564,
+        "battle_ticks": 10042,
+        "reward": 160,
+        "balance": 320,
+        "revision": 2
+      },
+      {
+        "round": 3,
+        "match": "308e71b0c0974ab2ae76e24f646a7559.r3",
+        "begin_to_settled_s": 535.694,
+        "speed": 1,
+        "kills": 531,
+        "battle_ticks": 10051,
+        "reward": 160,
+        "balance": 480,
+        "revision": 3
+      },
+      {
+        "round": 4,
+        "match": "308e71b0c0974ab2ae76e24f646a7559.r4",
+        "begin_to_settled_s": 533.428,
+        "speed": 1,
+        "kills": 538,
+        "battle_ticks": 10030,
+        "reward": 100,
+        "balance": 580,
+        "revision": 4
+      }
+    ],
+    "choices": 115,
+    "spells": {
+      "orb": 3245,
+      "imprint": 0,
+      "vortex": 143
+    },
+    "reported_peaks": {
+      "max_enemies": 31,
+      "max_projectiles": 4,
+      "max_particles": 23
+    },
+    "native_samples": 1983,
+    "largest_native_sample_gap_s": 1.218,
+    "sample_count_by_phase": {
+      "prepare": 22,
+      "field": 1578,
+      "choice": 115,
+      "seal": 140,
+      "boss": 80,
+      "confirm": 4,
+      "saving": 2,
+      "result": 42
+    },
+    "native_elapsed_ns": 2163689165700,
+    "完整远征回归": {
+      "完整局数": 4,
+      "自然抵达首领局数": 4,
+      "原速普通战斗总秒": 1920.0,
+      "原速6至8分钟段累计秒": 480.0,
+      "普通战斗段墙钟总秒": 2000.471,
+      "实测配置": {
+        "操作策略": "survey2",
+        "配置": "tuned",
+        "普通战斗速度": 1,
+        "调度": [
+          {
+            "interval": 18,
+            "cap": 12,
+            "floor": 8,
+            "pack": 3,
+            "ranged": 0,
+            "melee": 100,
+            "ranged_cap": 0
+          },
+          {
+            "interval": 16,
+            "cap": 18,
+            "floor": 14,
+            "pack": 4,
+            "ranged": 8,
+            "melee": 92,
+            "ranged_cap": 2
+          },
+          {
+            "interval": 14,
+            "cap": 25,
+            "floor": 19,
+            "pack": 5,
+            "ranged": 12,
+            "melee": 88,
+            "ranged_cap": 3
+          },
+          {
+            "interval": 12,
+            "cap": 32,
+            "floor": 25,
+            "pack": 6,
+            "ranged": 16,
+            "melee": 84,
+            "ranged_cap": 4
+          }
+        ]
+      },
+      "工程输入": {
+        "文件数": 1492,
+        "文件": "expedition-inputs.json",
+        "SHA256": "3963e0793d4695420bd4f5f00e7dda4c288f66aa71c879514a14216777f5b6c5"
+      },
+      "逐局": [
+        {
+          "局次": 1,
+          "普通战斗秒": 480.0,
+          "抵达首领": true,
+          "四段": [
+            {
+              "起止战斗秒": [
+                0.0,
+                120.0
+              ],
+              "阶段": "opening",
+              "自然生成只数": 52,
+              "击杀只数": 40,
+              "全图活怪峰值": 12,
+              "按战斗拍加权的平均活怪数": 11.565,
+              "全图空场秒数": 0.5,
+              "击杀间隔样本数": 39,
+              "段内击杀间隔中位秒": 2.9,
+              "段内击杀间隔P95秒": 8.0,
+              "镜头投影": {
+                "样本数": 120,
+                "平均": 11.57,
+                "中位数": 12.0,
+                "最大": 12,
+                "说明": "每战斗秒检查存活普通怪脚下中心是否投影在窗口内。与实际可辨模型数分别记录。"
+              },
+              "墙钟秒": 123.231,
+              "全部帧间隔": {
+                "count": 7393,
+                "segment_seconds": 123.2305,
+                "covered_seconds": 123.2145,
+                "coverage_pct": 99.987,
+                "first_interval_start_s": 0.01294,
+                "last_present_to_segment_end_s": 0.00307,
+                "inferred_capture_gaps": 0,
+                "largest_missing_gap_ms": 0,
+                "mean_fps_over_measured_intervals": 60.001,
+                "p50_ms": 16.667,
+                "p95_ms": 17.119,
+                "p99_ms": 17.462,
+                "max_ms": 17.861,
+                "over_33_333ms_frames": 0,
+                "over_50ms_frames": 0,
+                "over_100ms_frames": 0
+              },
+              "剔除选卡的近似帧时间": {
+                "样本数": 7206,
+                "p50_ms": 16.667,
+                "p95_ms": 17.113,
+                "p99_ms": 17.462,
+                "max_ms": 17.861
+              },
+              "原生阶段采样": {
+                "field": 110,
+                "choice": 5
+              },
+              "对象采样峰值": {
+                "peak_enemies": 12,
+                "peak_projectiles": 1,
+                "peak_particles": 4,
+                "orbs": 5,
+                "areas": 0,
+                "audio": 2,
+                "tracked_units": 14
+              }
+            },
+            {
+              "起止战斗秒": [
+                120.0,
+                240.0
+              ],
+              "阶段": "seal",
+              "自然生成只数": 86,
+              "击杀只数": 80,
+              "全图活怪峰值": 18,
+              "按战斗拍加权的平均活怪数": 17.58,
+              "全图空场秒数": 0.0,
+              "击杀间隔样本数": 79,
+              "段内击杀间隔中位秒": 1.05,
+              "段内击杀间隔P95秒": 3.05,
+              "镜头投影": {
+                "样本数": 120,
+                "平均": 17.1,
+                "中位数": 18.0,
+                "最大": 18,
+                "说明": "每战斗秒检查存活普通怪脚下中心是否投影在窗口内。与实际可辨模型数分别记录。"
+              },
+              "墙钟秒": 125.902,
+              "全部帧间隔": {
+                "count": 7553,
+                "segment_seconds": 125.9019,
+                "covered_seconds": 125.8811,
+                "coverage_pct": 99.983,
+                "first_interval_start_s": 0.01362,
+                "last_present_to_segment_end_s": 0.00717,
+                "inferred_capture_gaps": 0,
+                "largest_missing_gap_ms": 0,
+                "mean_fps_over_measured_intervals": 60.001,
+                "p50_ms": 16.665,
+                "p95_ms": 16.943,
+                "p99_ms": 17.497,
+                "max_ms": 18.16,
+                "over_33_333ms_frames": 0,
+                "over_50ms_frames": 0,
+                "over_100ms_frames": 0
+              },
+              "剔除选卡的近似帧时间": {
+                "样本数": 7210,
+                "p50_ms": 16.665,
+                "p95_ms": 16.945,
+                "p99_ms": 17.497,
+                "max_ms": 18.16
+              },
+              "原生阶段采样": {
+                "field": 71,
+                "choice": 8,
+                "seal": 41
+              },
+              "对象采样峰值": {
+                "peak_enemies": 18,
+                "peak_projectiles": 3,
+                "peak_particles": 19,
+                "orbs": 33,
+                "areas": 0,
+                "audio": 2,
+                "tracked_units": 23
+              }
+            },
+            {
+              "起止战斗秒": [
+                240.0,
+                360.0
+              ],
+              "阶段": "mixed",
+              "自然生成只数": 158,
+              "击杀只数": 154,
+              "全图活怪峰值": 25,
+              "按战斗拍加权的平均活怪数": 22.988,
+              "全图空场秒数": 0.0,
+              "击杀间隔样本数": 153,
+              "段内击杀间隔中位秒": 0.9,
+              "段内击杀间隔P95秒": 1.1,
+              "镜头投影": {
+                "样本数": 120,
+                "平均": 21.87,
+                "中位数": 23.0,
+                "最大": 25,
+                "说明": "每战斗秒检查存活普通怪脚下中心是否投影在窗口内。与实际可辨模型数分别记录。"
+              },
+              "墙钟秒": 126.562,
+              "全部帧间隔": {
+                "count": 7593,
+                "segment_seconds": 126.5622,
+                "covered_seconds": 126.5478,
+                "coverage_pct": 99.989,
+                "first_interval_start_s": 0.00952,
+                "last_present_to_segment_end_s": 0.00491,
+                "inferred_capture_gaps": 0,
+                "largest_missing_gap_ms": 0,
+                "mean_fps_over_measured_intervals": 60.001,
+                "p50_ms": 16.666,
+                "p95_ms": 16.887,
+                "p99_ms": 17.437,
+                "max_ms": 19.077,
+                "over_33_333ms_frames": 0,
+                "over_50ms_frames": 0,
+                "over_100ms_frames": 0
+              },
+              "剔除选卡的近似帧时间": {
+                "样本数": 7225,
+                "p50_ms": 16.666,
+                "p95_ms": 16.886,
+                "p99_ms": 17.442,
+                "max_ms": 19.077
+              },
+              "原生阶段采样": {
+                "field": 111,
+                "choice": 9
+              },
+              "对象采样峰值": {
+                "peak_enemies": 25,
+                "peak_projectiles": 4,
+                "peak_particles": 20,
+                "orbs": 67,
+                "areas": 0,
+                "audio": 2,
+                "tracked_units": 28
+              }
+            },
+            {
+              "起止战斗秒": [
+                360.0,
+                480.0
+              ],
+              "阶段": "build",
+              "自然生成只数": 254,
+              "击杀只数": 250,
+              "全图活怪峰值": 28,
+              "按战斗拍加权的平均活怪数": 25.577,
+              "全图空场秒数": 0.0,
+              "击杀间隔样本数": 249,
+              "段内击杀间隔中位秒": 0.4,
+              "段内击杀间隔P95秒": 1.0,
+              "镜头投影": {
+                "样本数": 120,
+                "平均": 23.01,
+                "中位数": 24.0,
+                "最大": 28,
+                "说明": "每战斗秒检查存活普通怪脚下中心是否投影在窗口内。与实际可辨模型数分别记录。"
+              },
+              "墙钟秒": 123.922,
+              "全部帧间隔": {
+                "count": 7434,
+                "segment_seconds": 123.9223,
+                "covered_seconds": 123.8979,
+                "coverage_pct": 99.98,
+                "first_interval_start_s": 0.01174,
+                "last_present_to_segment_end_s": 0.01269,
+                "inferred_capture_gaps": 0,
+                "largest_missing_gap_ms": 0,
+                "mean_fps_over_measured_intervals": 60.001,
+                "p50_ms": 16.668,
+                "p95_ms": 17.161,
+                "p99_ms": 17.413,
+                "max_ms": 18.376,
+                "over_33_333ms_frames": 0,
+                "over_50ms_frames": 0,
+                "over_100ms_frames": 0
+              },
+              "剔除选卡的近似帧时间": {
+                "样本数": 7211,
+                "p50_ms": 16.668,
+                "p95_ms": 17.162,
+                "p99_ms": 17.414,
+                "max_ms": 18.376
+              },
+              "原生阶段采样": {
+                "field": 104,
+                "choice": 6
+              },
+              "对象采样峰值": {
+                "peak_enemies": 28,
+                "peak_projectiles": 4,
+                "peak_particles": 23,
+                "orbs": 159,
+                "areas": 1,
+                "audio": 3,
+                "tracked_units": 32
+              }
+            }
+          ],
+          "灵屑": {
+            "掉落": 524,
+            "入账": 371,
+            "团队总经验": 1486
+          },
+          "结算结果": "win",
+          "普通怪建模路径": {
+            "swap": 550
+          },
+          "普通怪派生模板": {},
+          "灵屑显示控件": {
+            "展示对次": 1049,
+            "新建控件对": 1049,
+            "复用对次": 0,
+            "已移除控件对": 1049,
+            "同时展示峰值对数": 114,
+            "模式": "create"
+          }
+        },
+        {
+          "局次": 2,
+          "普通战斗秒": 480.0,
+          "抵达首领": true,
+          "四段": [
+            {
+              "起止战斗秒": [
+                0.0,
+                120.0
+              ],
+              "阶段": "opening",
+              "自然生成只数": 52,
+              "击杀只数": 40,
+              "全图活怪峰值": 12,
+              "按战斗拍加权的平均活怪数": 11.539,
+              "全图空场秒数": 0.5,
+              "击杀间隔样本数": 39,
+              "段内击杀间隔中位秒": 2.0,
+              "段内击杀间隔P95秒": 9.05,
+              "镜头投影": {
+                "样本数": 120,
+                "平均": 11.4,
+                "中位数": 12.0,
+                "最大": 12,
+                "说明": "每战斗秒检查存活普通怪脚下中心是否投影在窗口内。与实际可辨模型数分别记录。"
+              },
+              "墙钟秒": 123.248,
+              "全部帧间隔": {
+                "count": 7394,
+                "segment_seconds": 123.2478,
+                "covered_seconds": 123.2317,
+                "coverage_pct": 99.987,
+                "first_interval_start_s": 0.01293,
+                "last_present_to_segment_end_s": 0.00318,
+                "inferred_capture_gaps": 0,
+                "largest_missing_gap_ms": 0,
+                "mean_fps_over_measured_intervals": 60.001,
+                "p50_ms": 16.668,
+                "p95_ms": 17.192,
+                "p99_ms": 17.378,
+                "max_ms": 17.862,
+                "over_33_333ms_frames": 0,
+                "over_50ms_frames": 0,
+                "over_100ms_frames": 0
+              },
+              "剔除选卡的近似帧时间": {
+                "样本数": 7203,
+                "p50_ms": 16.668,
+                "p95_ms": 17.191,
+                "p99_ms": 17.378,
+                "max_ms": 17.862
+              },
+              "原生阶段采样": {
+                "field": 104,
+                "choice": 5
+              },
+              "对象采样峰值": {
+                "peak_enemies": 12,
+                "peak_projectiles": 1,
+                "peak_particles": 4,
+                "orbs": 5,
+                "areas": 0,
+                "audio": 2,
+                "tracked_units": 14
+              }
+            },
+            {
+              "起止战斗秒": [
+                120.0,
+                240.0
+              ],
+              "阶段": "seal",
+              "自然生成只数": 89,
+              "击杀只数": 84,
+              "全图活怪峰值": 18,
+              "按战斗拍加权的平均活怪数": 17.555,
+              "全图空场秒数": 0.0,
+              "击杀间隔样本数": 83,
+              "段内击杀间隔中位秒": 1.0,
+              "段内击杀间隔P95秒": 3.95,
+              "镜头投影": {
+                "样本数": 120,
+                "平均": 16.72,
+                "中位数": 18.0,
+                "最大": 18,
+                "说明": "每战斗秒检查存活普通怪脚下中心是否投影在窗口内。与实际可辨模型数分别记录。"
+              },
+              "墙钟秒": 125.905,
+              "全部帧间隔": {
+                "count": 7553,
+                "segment_seconds": 125.9052,
+                "covered_seconds": 125.881,
+                "coverage_pct": 99.981,
+                "first_interval_start_s": 0.01313,
+                "last_present_to_segment_end_s": 0.01114,
+                "inferred_capture_gaps": 0,
+                "largest_missing_gap_ms": 0,
+                "mean_fps_over_measured_intervals": 60.001,
+                "p50_ms": 16.665,
+                "p95_ms": 17.191,
+                "p99_ms": 17.356,
+                "max_ms": 17.67,
+                "over_33_333ms_frames": 0,
+                "over_50ms_frames": 0,
+                "over_100ms_frames": 0
+              },
+              "剔除选卡的近似帧时间": {
+                "样本数": 7211,
+                "p50_ms": 16.665,
+                "p95_ms": 17.19,
+                "p99_ms": 17.353,
+                "max_ms": 17.67
+              },
+              "原生阶段采样": {
+                "field": 74,
+                "choice": 8,
+                "seal": 32
+              },
+              "对象采样峰值": {
+                "peak_enemies": 18,
+                "peak_projectiles": 3,
+                "peak_particles": 17,
+                "orbs": 36,
+                "areas": 0,
+                "audio": 2,
+                "tracked_units": 23
+              }
+            },
+            {
+              "起止战斗秒": [
+                240.0,
+                360.0
+              ],
+              "阶段": "mixed",
+              "自然生成只数": 176,
+              "击杀只数": 174,
+              "全图活怪峰值": 25,
+              "按战斗拍加权的平均活怪数": 21.822,
+              "全图空场秒数": 0.0,
+              "击杀间隔样本数": 173,
+              "段内击杀间隔中位秒": 0.8,
+              "段内击杀间隔P95秒": 1.1,
+              "镜头投影": {
+                "样本数": 120,
+                "平均": 21.46,
+                "中位数": 21.0,
+                "最大": 25,
+                "说明": "每战斗秒检查存活普通怪脚下中心是否投影在窗口内。与实际可辨模型数分别记录。"
+              },
+              "墙钟秒": 127.212,
+              "全部帧间隔": {
+                "count": 7632,
+                "segment_seconds": 127.2124,
+                "covered_seconds": 127.1978,
+                "coverage_pct": 99.989,
+                "first_interval_start_s": 0.00557,
+                "last_present_to_segment_end_s": 0.00894,
+                "inferred_capture_gaps": 0,
+                "largest_missing_gap_ms": 0,
+                "mean_fps_over_measured_intervals": 60.001,
+                "p50_ms": 16.667,
+                "p95_ms": 17.16,
+                "p99_ms": 17.375,
+                "max_ms": 19.332,
+                "over_33_333ms_frames": 0,
+                "over_50ms_frames": 0,
+                "over_100ms_frames": 0
+              },
+              "剔除选卡的近似帧时间": {
+                "样本数": 7212,
+                "p50_ms": 16.667,
+                "p95_ms": 17.159,
+                "p99_ms": 17.376,
+                "max_ms": 19.332
+              },
+              "原生阶段采样": {
+                "field": 104,
+                "choice": 10
+              },
+              "对象采样峰值": {
+                "peak_enemies": 25,
+                "peak_projectiles": 4,
+                "peak_particles": 19,
+                "orbs": 75,
+                "areas": 1,
+                "audio": 3,
+                "tracked_units": 28
+              }
+            },
+            {
+              "起止战斗秒": [
+                360.0,
+                480.0
+              ],
+              "阶段": "build",
+              "自然生成只数": 272,
+              "击杀只数": 266,
+              "全图活怪峰值": 31,
+              "按战斗拍加权的平均活怪数": 25.555,
+              "全图空场秒数": 0.0,
+              "击杀间隔样本数": 265,
+              "段内击杀间隔中位秒": 0.35,
+              "段内击杀间隔P95秒": 1.0,
+              "镜头投影": {
+                "样本数": 120,
+                "平均": 23.45,
+                "中位数": 24.0,
+                "最大": 27,
+                "说明": "每战斗秒检查存活普通怪脚下中心是否投影在窗口内。与实际可辨模型数分别记录。"
+              },
+              "墙钟秒": 123.927,
+              "全部帧间隔": {
+                "count": 7435,
+                "segment_seconds": 123.9273,
+                "covered_seconds": 123.9146,
+                "coverage_pct": 99.99,
+                "first_interval_start_s": 0.0077,
+                "last_present_to_segment_end_s": 0.00513,
+                "inferred_capture_gaps": 0,
+                "largest_missing_gap_ms": 0,
+                "mean_fps_over_measured_intervals": 60.001,
+                "p50_ms": 16.665,
+                "p95_ms": 17.062,
+                "p99_ms": 17.337,
+                "max_ms": 18.14,
+                "over_33_333ms_frames": 0,
+                "over_50ms_frames": 0,
+                "over_100ms_frames": 0
+              },
+              "剔除选卡的近似帧时间": {
+                "样本数": 7210,
+                "p50_ms": 16.665,
+                "p95_ms": 17.049,
+                "p99_ms": 17.334,
+                "max_ms": 18.14
+              },
+              "原生阶段采样": {
+                "field": 104,
+                "choice": 6
+              },
+              "对象采样峰值": {
+                "peak_enemies": 31,
+                "peak_projectiles": 4,
+                "peak_particles": 23,
+                "orbs": 177,
+                "areas": 1,
+                "audio": 3,
+                "tracked_units": 33
+              }
+            }
+          ],
+          "灵屑": {
+            "掉落": 564,
+            "入账": 389,
+            "团队总经验": 1580
+          },
+          "结算结果": "win",
+          "普通怪建模路径": {
+            "swap": 589
+          },
+          "普通怪派生模板": {},
+          "灵屑显示控件": {
+            "展示对次": 1087,
+            "新建控件对": 1087,
+            "复用对次": 0,
+            "已移除控件对": 1087,
+            "同时展示峰值对数": 136,
+            "模式": "create"
+          }
+        },
+        {
+          "局次": 3,
+          "普通战斗秒": 480.0,
+          "抵达首领": true,
+          "四段": [
+            {
+              "起止战斗秒": [
+                0.0,
+                120.0
+              ],
+              "阶段": "opening",
+              "自然生成只数": 49,
+              "击杀只数": 37,
+              "全图活怪峰值": 12,
+              "按战斗拍加权的平均活怪数": 11.58,
+              "全图空场秒数": 0.5,
+              "击杀间隔样本数": 36,
+              "段内击杀间隔中位秒": 2.975,
+              "段内击杀间隔P95秒": 7.1,
+              "镜头投影": {
+                "样本数": 120,
+                "平均": 11.53,
+                "中位数": 12.0,
+                "最大": 12,
+                "说明": "每战斗秒检查存活普通怪脚下中心是否投影在窗口内。与实际可辨模型数分别记录。"
+              },
+              "墙钟秒": 123.227,
+              "全部帧间隔": {
+                "count": 7393,
+                "segment_seconds": 123.2265,
+                "covered_seconds": 123.2145,
+                "coverage_pct": 99.99,
+                "first_interval_start_s": 0.00978,
+                "last_present_to_segment_end_s": 0.00222,
+                "inferred_capture_gaps": 0,
+                "largest_missing_gap_ms": 0,
+                "mean_fps_over_measured_intervals": 60.001,
+                "p50_ms": 16.666,
+                "p95_ms": 17.128,
+                "p99_ms": 17.302,
+                "max_ms": 17.841,
+                "over_33_333ms_frames": 0,
+                "over_50ms_frames": 0,
+                "over_100ms_frames": 0
+              },
+              "剔除选卡的近似帧时间": {
+                "样本数": 7206,
+                "p50_ms": 16.666,
+                "p95_ms": 17.131,
+                "p99_ms": 17.302,
+                "max_ms": 17.841
+              },
+              "原生阶段采样": {
+                "field": 110,
+                "choice": 5
+              },
+              "对象采样峰值": {
+                "peak_enemies": 12,
+                "peak_projectiles": 1,
+                "peak_particles": 4,
+                "orbs": 4,
+                "areas": 0,
+                "audio": 2,
+                "tracked_units": 14
+              }
+            },
+            {
+              "起止战斗秒": [
+                120.0,
+                240.0
+              ],
+              "阶段": "seal",
+              "自然生成只数": 90,
+              "击杀只数": 84,
+              "全图活怪峰值": 18,
+              "按战斗拍加权的平均活怪数": 17.583,
+              "全图空场秒数": 0.0,
+              "击杀间隔样本数": 83,
+              "段内击杀间隔中位秒": 1.0,
+              "段内击杀间隔P95秒": 3.05,
+              "镜头投影": {
+                "样本数": 120,
+                "平均": 16.89,
+                "中位数": 18.0,
+                "最大": 18,
+                "说明": "每战斗秒检查存活普通怪脚下中心是否投影在窗口内。与实际可辨模型数分别记录。"
+              },
+              "墙钟秒": 125.911,
+              "全部帧间隔": {
+                "count": 7553,
+                "segment_seconds": 125.9112,
+                "covered_seconds": 125.8818,
+                "coverage_pct": 99.977,
+                "first_interval_start_s": 0.01444,
+                "last_present_to_segment_end_s": 0.01497,
+                "inferred_capture_gaps": 0,
+                "largest_missing_gap_ms": 0,
+                "mean_fps_over_measured_intervals": 60.001,
+                "p50_ms": 16.666,
+                "p95_ms": 17.236,
+                "p99_ms": 17.453,
+                "max_ms": 18.126,
+                "over_33_333ms_frames": 0,
+                "over_50ms_frames": 0,
+                "over_100ms_frames": 0
+              },
+              "剔除选卡的近似帧时间": {
+                "样本数": 7222,
+                "p50_ms": 16.666,
+                "p95_ms": 17.235,
+                "p99_ms": 17.455,
+                "max_ms": 18.044
+              },
+              "原生阶段采样": {
+                "field": 74,
+                "choice": 8,
+                "seal": 31
+              },
+              "对象采样峰值": {
+                "peak_enemies": 18,
+                "peak_projectiles": 3,
+                "peak_particles": 19,
+                "orbs": 32,
+                "areas": 0,
+                "audio": 2,
+                "tracked_units": 23
+              }
+            },
+            {
+              "起止战斗秒": [
+                240.0,
+                360.0
+              ],
+              "阶段": "mixed",
+              "自然生成只数": 164,
+              "击杀只数": 161,
+              "全图活怪峰值": 25,
+              "按战斗拍加权的平均活怪数": 21.827,
+              "全图空场秒数": 0.0,
+              "击杀间隔样本数": 160,
+              "段内击杀间隔中位秒": 0.9,
+              "段内击杀间隔P95秒": 1.05,
+              "镜头投影": {
+                "样本数": 120,
+                "平均": 21.27,
+                "中位数": 21.0,
+                "最大": 25,
+                "说明": "每战斗秒检查存活普通怪脚下中心是否投影在窗口内。与实际可辨模型数分别记录。"
+              },
+              "墙钟秒": 126.546,
+              "全部帧间隔": {
+                "count": 7592,
+                "segment_seconds": 126.5459,
+                "covered_seconds": 126.5312,
+                "coverage_pct": 99.988,
+                "first_interval_start_s": 0.00101,
+                "last_present_to_segment_end_s": 0.01367,
+                "inferred_capture_gaps": 0,
+                "largest_missing_gap_ms": 0,
+                "mean_fps_over_measured_intervals": 60.001,
+                "p50_ms": 16.666,
+                "p95_ms": 17.202,
+                "p99_ms": 17.43,
+                "max_ms": 18.046,
+                "over_33_333ms_frames": 0,
+                "over_50ms_frames": 0,
+                "over_100ms_frames": 0
+              },
+              "剔除选卡的近似帧时间": {
+                "样本数": 7213,
+                "p50_ms": 16.667,
+                "p95_ms": 17.197,
+                "p99_ms": 17.431,
+                "max_ms": 18.046
+              },
+              "原生阶段采样": {
+                "field": 107,
+                "choice": 9
+              },
+              "对象采样峰值": {
+                "peak_enemies": 25,
+                "peak_projectiles": 3,
+                "peak_particles": 19,
+                "orbs": 77,
+                "areas": 0,
+                "audio": 2,
+                "tracked_units": 28
+              }
+            },
+            {
+              "起止战斗秒": [
+                360.0,
+                480.0
+              ],
+              "阶段": "build",
+              "自然生成只数": 252,
+              "击杀只数": 248,
+              "全图活怪峰值": 28,
+              "按战斗拍加权的平均活怪数": 25.539,
+              "全图空场秒数": 0.0,
+              "击杀间隔样本数": 247,
+              "段内击杀间隔中位秒": 0.35,
+              "段内击杀间隔P95秒": 1.0,
+              "镜头投影": {
+                "样本数": 120,
+                "平均": 23.65,
+                "中位数": 25.0,
+                "最大": 28,
+                "说明": "每战斗秒检查存活普通怪脚下中心是否投影在窗口内。与实际可辨模型数分别记录。"
+              },
+              "墙钟秒": 124.596,
+              "全部帧间隔": {
+                "count": 7474,
+                "segment_seconds": 124.5962,
+                "covered_seconds": 124.5811,
+                "coverage_pct": 99.988,
+                "first_interval_start_s": 0.00295,
+                "last_present_to_segment_end_s": 0.01216,
+                "inferred_capture_gaps": 0,
+                "largest_missing_gap_ms": 0,
+                "mean_fps_over_measured_intervals": 59.993,
+                "p50_ms": 16.666,
+                "p95_ms": 16.86,
+                "p99_ms": 17.329,
+                "max_ms": 47.138,
+                "over_33_333ms_frames": 1,
+                "over_50ms_frames": 0,
+                "over_100ms_frames": 0
+              },
+              "剔除选卡的近似帧时间": {
+                "样本数": 7215,
+                "p50_ms": 16.666,
+                "p95_ms": 16.858,
+                "p99_ms": 17.332,
+                "max_ms": 47.138
+              },
+              "原生阶段采样": {
+                "field": 112,
+                "choice": 7
+              },
+              "对象采样峰值": {
+                "peak_enemies": 28,
+                "peak_projectiles": 4,
+                "peak_particles": 23,
+                "orbs": 142,
+                "areas": 1,
+                "audio": 3,
+                "tracked_units": 30
+              }
+            }
+          ],
+          "灵屑": {
+            "掉落": 531,
+            "入账": 387,
+            "团队总经验": 1552
+          },
+          "结算结果": "win",
+          "普通怪建模路径": {
+            "swap": 555
+          },
+          "普通怪派生模板": {},
+          "灵屑显示控件": {
+            "展示对次": 848,
+            "新建控件对": 848,
+            "复用对次": 0,
+            "已移除控件对": 848,
+            "同时展示峰值对数": 80,
+            "模式": "create"
+          }
+        },
+        {
+          "局次": 4,
+          "普通战斗秒": 480.0,
+          "抵达首领": true,
+          "四段": [
+            {
+              "起止战斗秒": [
+                0.0,
+                120.0
+              ],
+              "阶段": "opening",
+              "自然生成只数": 51,
+              "击杀只数": 39,
+              "全图活怪峰值": 12,
+              "按战斗拍加权的平均活怪数": 11.578,
+              "全图空场秒数": 0.5,
+              "击杀间隔样本数": 38,
+              "段内击杀间隔中位秒": 2.0,
+              "段内击杀间隔P95秒": 9.15,
+              "镜头投影": {
+                "样本数": 120,
+                "平均": 11.61,
+                "中位数": 12.0,
+                "最大": 12,
+                "说明": "每战斗秒检查存活普通怪脚下中心是否投影在窗口内。与实际可辨模型数分别记录。"
+              },
+              "墙钟秒": 123.278,
+              "全部帧间隔": {
+                "count": 7396,
+                "segment_seconds": 123.2783,
+                "covered_seconds": 123.2645,
+                "coverage_pct": 99.989,
+                "first_interval_start_s": 0.00658,
+                "last_present_to_segment_end_s": 0.00718,
+                "inferred_capture_gaps": 0,
+                "largest_missing_gap_ms": 0,
+                "mean_fps_over_measured_intervals": 60.001,
+                "p50_ms": 16.665,
+                "p95_ms": 16.84,
+                "p99_ms": 17.228,
+                "max_ms": 25.091,
+                "over_33_333ms_frames": 0,
+                "over_50ms_frames": 0,
+                "over_100ms_frames": 0
+              },
+              "剔除选卡的近似帧时间": {
+                "样本数": 7207,
+                "p50_ms": 16.665,
+                "p95_ms": 16.84,
+                "p99_ms": 17.224,
+                "max_ms": 25.091
+              },
+              "原生阶段采样": {
+                "field": 105,
+                "choice": 5
+              },
+              "对象采样峰值": {
+                "peak_enemies": 12,
+                "peak_projectiles": 1,
+                "peak_particles": 4,
+                "orbs": 3,
+                "areas": 0,
+                "audio": 2,
+                "tracked_units": 14
+              }
+            },
+            {
+              "起止战斗秒": [
+                120.0,
+                240.0
+              ],
+              "阶段": "seal",
+              "自然生成只数": 90,
+              "击杀只数": 84,
+              "全图活怪峰值": 18,
+              "按战斗拍加权的平均活怪数": 17.514,
+              "全图空场秒数": 0.0,
+              "击杀间隔样本数": 83,
+              "段内击杀间隔中位秒": 1.05,
+              "段内击杀间隔P95秒": 3.0,
+              "镜头投影": {
+                "样本数": 120,
+                "平均": 17.4,
+                "中位数": 18.0,
+                "最大": 18,
+                "说明": "每战斗秒检查存活普通怪脚下中心是否投影在窗口内。与实际可辨模型数分别记录。"
+              },
+              "墙钟秒": 125.878,
+              "全部帧间隔": {
+                "count": 7552,
+                "segment_seconds": 125.8775,
+                "covered_seconds": 125.8645,
+                "coverage_pct": 99.99,
+                "first_interval_start_s": 0.00949,
+                "last_present_to_segment_end_s": 0.00358,
+                "inferred_capture_gaps": 0,
+                "largest_missing_gap_ms": 0,
+                "mean_fps_over_measured_intervals": 60.001,
+                "p50_ms": 16.667,
+                "p95_ms": 16.845,
+                "p99_ms": 17.091,
+                "max_ms": 17.994,
+                "over_33_333ms_frames": 0,
+                "over_50ms_frames": 0,
+                "over_100ms_frames": 0
+              },
+              "剔除选卡的近似帧时间": {
+                "样本数": 7211,
+                "p50_ms": 16.667,
+                "p95_ms": 16.845,
+                "p99_ms": 17.082,
+                "max_ms": 17.994
+              },
+              "原生阶段采样": {
+                "field": 70,
+                "choice": 8,
+                "seal": 36
+              },
+              "对象采样峰值": {
+                "peak_enemies": 18,
+                "peak_projectiles": 3,
+                "peak_particles": 19,
+                "orbs": 36,
+                "areas": 0,
+                "audio": 2,
+                "tracked_units": 23
+              }
+            },
+            {
+              "起止战斗秒": [
+                240.0,
+                360.0
+              ],
+              "阶段": "mixed",
+              "自然生成只数": 173,
+              "击杀只数": 171,
+              "全图活怪峰值": 25,
+              "按战斗拍加权的平均活怪数": 21.703,
+              "全图空场秒数": 0.0,
+              "击杀间隔样本数": 170,
+              "段内击杀间隔中位秒": 0.85,
+              "段内击杀间隔P95秒": 1.05,
+              "镜头投影": {
+                "样本数": 120,
+                "平均": 20.93,
+                "中位数": 21.0,
+                "最大": 25,
+                "说明": "每战斗秒检查存活普通怪脚下中心是否投影在窗口内。与实际可辨模型数分别记录。"
+              },
+              "墙钟秒": 127.845,
+              "全部帧间隔": {
+                "count": 7670,
+                "segment_seconds": 127.8453,
+                "covered_seconds": 127.8309,
+                "coverage_pct": 99.989,
+                "first_interval_start_s": 0.01329,
+                "last_present_to_segment_end_s": 0.00105,
+                "inferred_capture_gaps": 0,
+                "largest_missing_gap_ms": 0,
+                "mean_fps_over_measured_intervals": 60.001,
+                "p50_ms": 16.666,
+                "p95_ms": 16.909,
+                "p99_ms": 17.29,
+                "max_ms": 18.36,
+                "over_33_333ms_frames": 0,
+                "over_50ms_frames": 0,
+                "over_100ms_frames": 0
+              },
+              "剔除选卡的近似帧时间": {
+                "样本数": 7216,
+                "p50_ms": 16.666,
+                "p95_ms": 16.906,
+                "p99_ms": 17.287,
+                "max_ms": 18.36
+              },
+              "原生阶段采样": {
+                "field": 111,
+                "choice": 11
+              },
+              "对象采样峰值": {
+                "peak_enemies": 25,
+                "peak_projectiles": 4,
+                "peak_particles": 22,
+                "orbs": 63,
+                "areas": 1,
+                "audio": 3,
+                "tracked_units": 27
+              }
+            },
+            {
+              "起止战斗秒": [
+                360.0,
+                480.0
+              ],
+              "阶段": "build",
+              "自然生成只数": 250,
+              "击杀只数": 244,
+              "全图活怪峰值": 30,
+              "按战斗拍加权的平均活怪数": 25.869,
+              "全图空场秒数": 0.0,
+              "击杀间隔样本数": 243,
+              "段内击杀间隔中位秒": 0.4,
+              "段内击杀间隔P95秒": 1.05,
+              "镜头投影": {
+                "样本数": 120,
+                "平均": 22.18,
+                "中位数": 22.0,
+                "最大": 30,
+                "说明": "每战斗秒检查存活普通怪脚下中心是否投影在窗口内。与实际可辨模型数分别记录。"
+              },
+              "墙钟秒": 123.28,
+              "全部帧间隔": {
+                "count": 7395,
+                "segment_seconds": 123.28,
+                "covered_seconds": 123.2472,
+                "coverage_pct": 99.973,
+                "first_interval_start_s": 0.01636,
+                "last_present_to_segment_end_s": 0.01645,
+                "inferred_capture_gaps": 0,
+                "largest_missing_gap_ms": 0,
+                "mean_fps_over_measured_intervals": 60.001,
+                "p50_ms": 16.665,
+                "p95_ms": 17.104,
+                "p99_ms": 17.469,
+                "max_ms": 17.813,
+                "over_33_333ms_frames": 0,
+                "over_50ms_frames": 0,
+                "over_100ms_frames": 0
+              },
+              "剔除选卡的近似帧时间": {
+                "样本数": 7207,
+                "p50_ms": 16.665,
+                "p95_ms": 17.104,
+                "p99_ms": 17.469,
+                "max_ms": 17.813
+              },
+              "原生阶段采样": {
+                "field": 107,
+                "choice": 5
+              },
+              "对象采样峰值": {
+                "peak_enemies": 30,
+                "peak_projectiles": 4,
+                "peak_particles": 23,
+                "orbs": 144,
+                "areas": 1,
+                "audio": 3,
+                "tracked_units": 33
+              }
+            }
+          ],
+          "灵屑": {
+            "掉落": 538,
+            "入账": 392,
+            "团队总经验": 1578
+          },
+          "结算结果": "loss",
+          "普通怪建模路径": {
+            "swap": 564
+          },
+          "普通怪派生模板": {},
+          "灵屑显示控件": {
+            "展示对次": 936,
+            "新建控件对": 936,
+            "复用对次": 0,
+            "已移除控件对": 936,
+            "同时展示峰值对数": 86,
+            "模式": "create"
+          }
+        }
+      ],
+      "伤害与奖励": {
+        "run": "308e71b0c0974ab2ae76e24f646a7559",
+        "sha256": "d3bd6ad60fe38561e2ef7245cf6ba7f496e93a12d2c802f90a6330c64c418139",
+        "rounds": [
+          {
+            "round": 1,
+            "logging": "default",
+            "unique_hits": 968,
+            "successful_seals": 1,
+            "reward": 160,
+            "balance": 160
+          },
+          {
+            "round": 2,
+            "logging": "default",
+            "unique_hits": 924,
+            "successful_seals": 1,
+            "reward": 160,
+            "balance": 320
+          },
+          {
+            "round": 3,
+            "logging": "default",
+            "unique_hits": 999,
+            "successful_seals": 1,
+            "reward": 160,
+            "balance": 480
+          },
+          {
+            "round": 4,
+            "logging": "default",
+            "unique_hits": 985,
+            "successful_seals": 1,
+            "reward": 100,
+            "balance": 580
+          }
+        ]
+      },
+      "回收后内存": {
+        "完整采样窗数": 13,
+        "各局结算": [
+          {
+            "round": 1,
+            "point": 3,
+            "window": {
+              "process_ws_B": {
+                "median": 1904357376,
+                "min": 1904357376,
+                "max": 1904357376
+              },
+              "process_private_B": {
+                "median": 2141065216,
+                "min": 2141065216,
+                "max": 2141065216
+              }
+            },
+            "native_private_commit_B": 2042773504,
+            "lua_pre_gc_KiB": 11733.904,
+            "lua_post_gc_KiB": 7494.624
+          },
+          {
+            "round": 2,
+            "point": 6,
+            "window": {
+              "process_ws_B": {
+                "median": 1943187456,
+                "min": 1943187456,
+                "max": 1943187456
+              },
+              "process_private_B": {
+                "median": 2184720384,
+                "min": 2184720384,
+                "max": 2184720384
+              }
+            },
+            "native_private_commit_B": 2086346752,
+            "lua_pre_gc_KiB": 11513.863,
+            "lua_post_gc_KiB": 7521.916
+          },
+          {
+            "round": 3,
+            "point": 9,
+            "window": {
+              "process_ws_B": {
+                "median": 1952555008,
+                "min": 1952555008,
+                "max": 1952555008
+              },
+              "process_private_B": {
+                "median": 2194337792,
+                "min": 2194337792,
+                "max": 2194337792
+              }
+            },
+            "native_private_commit_B": 2095935488,
+            "lua_pre_gc_KiB": 11584.466,
+            "lua_post_gc_KiB": 7642.941
+          },
+          {
+            "round": 4,
+            "point": 12,
+            "window": {
+              "process_ws_B": {
+                "median": 1960865792,
+                "min": 1960865792,
+                "max": 1960865792
+              },
+              "process_private_B": {
+                "median": 2204041216,
+                "min": 2204041216,
+                "max": 2204041216
+              }
+            },
+            "native_private_commit_B": 2105618432,
+            "lua_pre_gc_KiB": 10883.428,
+            "lua_post_gc_KiB": 7636.674
+          }
+        ],
+        "结算后首末与逐局变化": {
+          "rounds": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "first_point": 3,
+          "last_point": 12,
+          "first_to_last_change": {
+            "private_commit_B": 62844928,
+            "private_reserved_uncommitted_B": 532480,
+            "private_resident_B": 56209408,
+            "private_nonshareable_resident_B": 56209408,
+            "image_commit_B": 0,
+            "image_reserved_uncommitted_B": 0,
+            "image_resident_B": 262144,
+            "image_nonshareable_resident_B": 4096,
+            "mapped_commit_B": 0,
+            "mapped_reserved_uncommitted_B": 0,
+            "mapped_resident_B": 36864,
+            "mapped_nonshareable_resident_B": 0,
+            "unclassified_commit_B": 0,
+            "unclassified_reserved_uncommitted_B": 0,
+            "unclassified_resident_B": 0,
+            "unclassified_nonshareable_resident_B": 0,
+            "private_commit_read_write_B": 62537728,
+            "private_commit_read_only_B": 0,
+            "private_commit_executable_B": 110592,
+            "private_commit_no_access_B": 196608,
+            "private_commit_other_B": 0,
+            "classified_ws_total_B": 56508416,
+            "private_allocation_base_count": 21,
+            "process_ws_at_scan_B": 56508416,
+            "process_private_at_scan_B": 62976000,
+            "resident_minus_process_ws_at_scan_B": 0,
+            "private_usage_minus_mem_private_commit_B": 131072,
+            "handle_count": -2,
+            "gdi_count": 0,
+            "user_object_count": 0,
+            "process_ws_B": 56508416,
+            "process_private_B": 62976000,
+            "lua_heap_B": 145458.17599999998,
+            "sdk_log_file_bytes": 20970193,
+            "probe_units": 0,
+            "probe_particles": 0,
+            "probe_timers": 0,
+            "sdk_unit_strong": 1,
+            "sdk_unit_weak": 1,
+            "sdk_area_strong": 0,
+            "sdk_area_weak": 0,
+            "sdk_destructible_strong": 0,
+            "sdk_destructible_weak": 0,
+            "sdk_ability_strong": 0,
+            "sdk_ability_weak": 0,
+            "sdk_buff_strong": 0,
+            "sdk_buff_weak": 0,
+            "sdk_player_strong": 0,
+            "sdk_player_weak": 0,
+            "sdk_projectile_strong": 0,
+            "sdk_projectile_weak": 0,
+            "sdk_item_strong": 0,
+            "sdk_item_weak": 0,
+            "sdk_strong": 1,
+            "sdk_weak": 1,
+            "sdk_triggers": 0,
+            "sdk_triggers_alive": 0,
+            "sdk_ui": 32,
+            "choice_panels": 1,
+            "choice_nodes": 32,
+            "sdk_timer": 0,
+            "sdk_timer_alive": 0,
+            "sdk_ctimer": 0,
+            "sdk_ctimer_alive": 0,
+            "sdk_ltimer": 0,
+            "sdk_ltimer_alive": 0
+          },
+          "private_commit_allocation_components": {
+            "private_commit_new_base_B": 34267136,
+            "private_commit_gone_base_B": 28672,
+            "private_commit_change_at_existing_bases_B": 28606464,
+            "private_commit_new_minus_gone_base_B": 34238464,
+            "private_commit_total_change_B": 62844928
+          },
+          "step_changes": [
+            {
+              "private_commit_B": 43573248,
+              "private_reserved_uncommitted_B": 3145728,
+              "private_resident_B": 38596608,
+              "private_nonshareable_resident_B": 38596608,
+              "image_commit_B": 0,
+              "image_reserved_uncommitted_B": 0,
+              "image_resident_B": 225280,
+              "image_nonshareable_resident_B": 4096,
+              "mapped_commit_B": 0,
+              "mapped_reserved_uncommitted_B": 0,
+              "mapped_resident_B": 8192,
+              "mapped_nonshareable_resident_B": 0,
+              "unclassified_commit_B": 0,
+              "unclassified_reserved_uncommitted_B": 0,
+              "unclassified_resident_B": 0,
+              "unclassified_nonshareable_resident_B": 0,
+              "private_commit_read_write_B": 43442176,
+              "private_commit_read_only_B": 0,
+              "private_commit_executable_B": 32768,
+              "private_commit_no_access_B": 98304,
+              "private_commit_other_B": 0,
+              "classified_ws_total_B": 38830080,
+              "private_allocation_base_count": 11,
+              "process_ws_at_scan_B": 38830080,
+              "process_private_at_scan_B": 43655168,
+              "resident_minus_process_ws_at_scan_B": 0,
+              "private_usage_minus_mem_private_commit_B": 81920,
+              "handle_count": -2,
+              "gdi_count": 0,
+              "user_object_count": 0,
+              "process_ws_B": 38830080,
+              "process_private_B": 43655168,
+              "lua_heap_B": 27947.00800000038,
+              "sdk_log_file_bytes": 6976573,
+              "probe_units": 0,
+              "probe_particles": 0,
+              "probe_timers": 0,
+              "sdk_unit_strong": 1,
+              "sdk_unit_weak": 0,
+              "sdk_area_strong": 0,
+              "sdk_area_weak": 0,
+              "sdk_destructible_strong": 0,
+              "sdk_destructible_weak": 0,
+              "sdk_ability_strong": 0,
+              "sdk_ability_weak": 0,
+              "sdk_buff_strong": 0,
+              "sdk_buff_weak": 0,
+              "sdk_player_strong": 0,
+              "sdk_player_weak": 0,
+              "sdk_projectile_strong": 0,
+              "sdk_projectile_weak": 0,
+              "sdk_item_strong": 0,
+              "sdk_item_weak": 0,
+              "sdk_strong": 1,
+              "sdk_weak": 0,
+              "sdk_triggers": 0,
+              "sdk_triggers_alive": 0,
+              "sdk_ui": 32,
+              "choice_panels": 1,
+              "choice_nodes": 32,
+              "sdk_timer": 0,
+              "sdk_timer_alive": 0,
+              "sdk_ctimer": 0,
+              "sdk_ctimer_alive": 0,
+              "sdk_ltimer": 0,
+              "sdk_ltimer_alive": 0
+            },
+            {
+              "private_commit_B": 9588736,
+              "private_reserved_uncommitted_B": -9555968,
+              "private_resident_B": 9351168,
+              "private_nonshareable_resident_B": 9351168,
+              "image_commit_B": 0,
+              "image_reserved_uncommitted_B": 0,
+              "image_resident_B": 0,
+              "image_nonshareable_resident_B": 0,
+              "mapped_commit_B": 0,
+              "mapped_reserved_uncommitted_B": 0,
+              "mapped_resident_B": 16384,
+              "mapped_nonshareable_resident_B": 0,
+              "unclassified_commit_B": 0,
+              "unclassified_reserved_uncommitted_B": 0,
+              "unclassified_resident_B": 0,
+              "unclassified_nonshareable_resident_B": 0,
+              "private_commit_read_write_B": 9506816,
+              "private_commit_read_only_B": 0,
+              "private_commit_executable_B": 32768,
+              "private_commit_no_access_B": 49152,
+              "private_commit_other_B": 0,
+              "classified_ws_total_B": 9367552,
+              "private_allocation_base_count": 4,
+              "process_ws_at_scan_B": 9367552,
+              "process_private_at_scan_B": 9617408,
+              "resident_minus_process_ws_at_scan_B": 0,
+              "private_usage_minus_mem_private_commit_B": 28672,
+              "handle_count": 0,
+              "gdi_count": 0,
+              "user_object_count": 0,
+              "process_ws_B": 9367552,
+              "process_private_B": 9617408,
+              "lua_heap_B": 123929.59999999963,
+              "sdk_log_file_bytes": 7077978,
+              "probe_units": 0,
+              "probe_particles": 0,
+              "probe_timers": 0,
+              "sdk_unit_strong": 0,
+              "sdk_unit_weak": 0,
+              "sdk_area_strong": 0,
+              "sdk_area_weak": 0,
+              "sdk_destructible_strong": 0,
+              "sdk_destructible_weak": 0,
+              "sdk_ability_strong": 0,
+              "sdk_ability_weak": 0,
+              "sdk_buff_strong": 0,
+              "sdk_buff_weak": 0,
+              "sdk_player_strong": 0,
+              "sdk_player_weak": 0,
+              "sdk_projectile_strong": 0,
+              "sdk_projectile_weak": 0,
+              "sdk_item_strong": 0,
+              "sdk_item_weak": 0,
+              "sdk_strong": 0,
+              "sdk_weak": 0,
+              "sdk_triggers": 0,
+              "sdk_triggers_alive": 0,
+              "sdk_ui": 0,
+              "choice_panels": 0,
+              "choice_nodes": 0,
+              "sdk_timer": 0,
+              "sdk_timer_alive": 0,
+              "sdk_ctimer": 0,
+              "sdk_ctimer_alive": 0,
+              "sdk_ltimer": 0,
+              "sdk_ltimer_alive": 0
+            },
+            {
+              "private_commit_B": 9682944,
+              "private_reserved_uncommitted_B": 6942720,
+              "private_resident_B": 8261632,
+              "private_nonshareable_resident_B": 8261632,
+              "image_commit_B": 0,
+              "image_reserved_uncommitted_B": 0,
+              "image_resident_B": 36864,
+              "image_nonshareable_resident_B": 0,
+              "mapped_commit_B": 0,
+              "mapped_reserved_uncommitted_B": 0,
+              "mapped_resident_B": 12288,
+              "mapped_nonshareable_resident_B": 0,
+              "unclassified_commit_B": 0,
+              "unclassified_reserved_uncommitted_B": 0,
+              "unclassified_resident_B": 0,
+              "unclassified_nonshareable_resident_B": 0,
+              "private_commit_read_write_B": 9588736,
+              "private_commit_read_only_B": 0,
+              "private_commit_executable_B": 45056,
+              "private_commit_no_access_B": 49152,
+              "private_commit_other_B": 0,
+              "classified_ws_total_B": 8310784,
+              "private_allocation_base_count": 6,
+              "process_ws_at_scan_B": 8310784,
+              "process_private_at_scan_B": 9703424,
+              "resident_minus_process_ws_at_scan_B": 0,
+              "private_usage_minus_mem_private_commit_B": 20480,
+              "handle_count": 0,
+              "gdi_count": 0,
+              "user_object_count": 0,
+              "process_ws_B": 8310784,
+              "process_private_B": 9703424,
+              "lua_heap_B": -6418.43200000003,
+              "sdk_log_file_bytes": 6915642,
+              "probe_units": 0,
+              "probe_particles": 0,
+              "probe_timers": 0,
+              "sdk_unit_strong": 0,
+              "sdk_unit_weak": 1,
+              "sdk_area_strong": 0,
+              "sdk_area_weak": 0,
+              "sdk_destructible_strong": 0,
+              "sdk_destructible_weak": 0,
+              "sdk_ability_strong": 0,
+              "sdk_ability_weak": 0,
+              "sdk_buff_strong": 0,
+              "sdk_buff_weak": 0,
+              "sdk_player_strong": 0,
+              "sdk_player_weak": 0,
+              "sdk_projectile_strong": 0,
+              "sdk_projectile_weak": 0,
+              "sdk_item_strong": 0,
+              "sdk_item_weak": 0,
+              "sdk_strong": 0,
+              "sdk_weak": 1,
+              "sdk_triggers": 0,
+              "sdk_triggers_alive": 0,
+              "sdk_ui": 0,
+              "choice_panels": 0,
+              "choice_nodes": 0,
+              "sdk_timer": 0,
+              "sdk_timer_alive": 0,
+              "sdk_ctimer": 0,
+              "sdk_ctimer_alive": 0,
+              "sdk_ltimer": 0,
+              "sdk_ltimer_alive": 0
+            }
+          ]
+        }
+      },
+      "专项对照": {
+        "随机种子": 150628,
+        "单位建模": "swap",
+        "灵屑控件": "create"
+      },
+      "取样说明": "投影按战斗秒采集普通活怪脚下中心，遮挡和HUD会影响画面可辨数。截图只取该局实到的早、中、末采样时刻。阶段帧耗按原始QPC切分，段内含选卡。剔除选卡的分位数使用最近的原生阶段标记。所有局采用相同的默认日志输出。各局使用同一进程、独立局号和正常存档。"
+    }
+  },
+  "host_marker_read_delay_s": {
+    "SOAK30_BEGIN": 0.40524,
+    "SOAK30_FINISH": 0.3468
+  },
+  "frame_source": {
+    "pid": 226408,
+    "source": "NVIDIA FrameView SDK public per-frame pipe",
+    "frequency_hz": 10000000,
+    "selected_swapchain": "0x18B6D2020E0",
+    "events_by_swapchain_in_window": {
+      "0x18B6D2020E0": 129822
+    },
+    "raw_unique_events": 130517,
+    "chunk_count": 309,
+    "failed_chunks": 0,
+    "reordered_event_intervals": [],
+    "raw_sdk_intervals_confirmed_for_every_frame": true,
+    "sdk_only_without_reordered_intervals": {
+      "count": 129821,
+      "segment_seconds": 2163.6892,
+      "covered_seconds": 2163.6624,
+      "coverage_pct": 99.999,
+      "first_interval_start_s": 0.01312,
+      "last_present_to_segment_end_s": 0.0138,
+      "inferred_capture_gaps": 0,
+      "largest_missing_gap_ms": 0,
+      "mean_fps_over_measured_intervals": 60.001,
+      "p50_ms": 16.666,
+      "p95_ms": 17.1,
+      "p99_ms": 17.386,
+      "max_ms": 47.138,
+      "over_33_333ms_frames": 1,
+      "over_50ms_frames": 0,
+      "over_100ms_frames": 0
+    },
+    "first_raw_qpc_s": 1877458.0978339,
+    "last_raw_qpc_s": 1879635.2191185,
+    "positive_display_intervals": {
+      "count": 129822,
+      "events_without_positive_display_interval": 0,
+      "p50_ms": 16.666,
+      "p95_ms": 16.739,
+      "p99_ms": 16.773,
+      "max_ms": 33.37
+    },
+    "continuous_present_intervals": true,
+    "qpc_sdk_gap_count": 0,
+    "qpc_sdk_unobserved_ms": 0,
+    "largest_qpc_sdk_gaps": []
+  },
+  "frames": {
+    "count": 129821,
+    "segment_seconds": 2163.6892,
+    "covered_seconds": 2163.6624,
+    "coverage_pct": 99.999,
+    "first_interval_start_s": 0.01312,
+    "last_present_to_segment_end_s": 0.0138,
+    "inferred_capture_gaps": 0,
+    "largest_missing_gap_ms": 0,
+    "mean_fps_over_measured_intervals": 60.001,
+    "p50_ms": 16.666,
+    "p95_ms": 17.1,
+    "p99_ms": 17.386,
+    "max_ms": 47.138,
+    "over_33_333ms_frames": 1,
+    "over_50ms_frames": 0,
+    "over_100ms_frames": 0
+  },
+  "frames_by_phase": {
+    "prepare": {
+      "frames": 1426,
+      "p50_ms": 16.665,
+      "p95_ms": 16.917,
+      "p99_ms": 17.291,
+      "max_ms": 17.628
+    },
+    "field": {
+      "frames": 105756,
+      "p50_ms": 16.666,
+      "p95_ms": 17.101,
+      "p99_ms": 17.39,
+      "max_ms": 47.138
+    },
+    "choice": {
+      "frames": 4509,
+      "p50_ms": 16.666,
+      "p95_ms": 17.149,
+      "p99_ms": 17.389,
+      "max_ms": 18.126
+    },
+    "seal": {
+      "frames": 9766,
+      "p50_ms": 16.665,
+      "p95_ms": 17.132,
+      "p99_ms": 17.4,
+      "max_ms": 18.16
+    },
+    "boss": {
+      "frames": 5328,
+      "p50_ms": 16.665,
+      "p95_ms": 16.902,
+      "p99_ms": 17.26,
+      "max_ms": 17.973
+    },
+    "confirm": {
+      "frames": 216,
+      "p50_ms": 16.658,
+      "p95_ms": 17.125,
+      "p99_ms": 17.325,
+      "max_ms": 17.352
+    },
+    "saving": {
+      "frames": 23,
+      "p50_ms": 16.692,
+      "p95_ms": 17.037,
+      "p99_ms": 17.143,
+      "max_ms": 17.17
+    },
+    "result": {
+      "frames": 2797,
+      "p50_ms": 16.665,
+      "p95_ms": 17.113,
+      "p99_ms": 17.319,
+      "max_ms": 17.606
+    }
+  },
+  "largest_frames": [
+    {
+      "offset_s": 1532.4502,
+      "present_ms": 47.138,
+      "phase": "field",
+      "round": 3,
+      "native_tick": 8586,
+      "preceding_native_sample_age_s": 0.0025,
+      "enemies": 26,
+      "projectiles": 2,
+      "particles": 8
+    },
+    {
+      "offset_s": 1664.3926,
+      "present_ms": 25.091,
+      "phase": "field",
+      "round": 4,
+      "native_tick": 756,
+      "preceding_native_sample_age_s": 0.5497,
+      "enemies": 12,
+      "projectiles": 0,
+      "particles": 1
+    },
+    {
+      "offset_s": 1568.924,
+      "present_ms": 21.621,
+      "phase": "field",
+      "round": 3,
+      "native_tick": 9284,
+      "preceding_native_sample_age_s": 0.2936,
+      "enemies": 25,
+      "projectiles": 3,
+      "particles": 16
+    },
+    {
+      "offset_s": 1501.1413,
+      "present_ms": 21.067,
+      "phase": "field",
+      "round": 3,
+      "native_tick": 7968,
+      "preceding_native_sample_age_s": 0.9418,
+      "enemies": 26,
+      "projectiles": 1,
+      "particles": 13
+    },
+    {
+      "offset_s": 1655.3538,
+      "present_ms": 19.517,
+      "phase": "field",
+      "round": 4,
+      "native_tick": 577,
+      "preceding_native_sample_age_s": 1.1272,
+      "enemies": 12,
+      "projectiles": 0,
+      "particles": 2
+    },
+    {
+      "offset_s": 811.1016,
+      "present_ms": 19.332,
+      "phase": "field",
+      "round": 2,
+      "native_tick": 5113,
+      "preceding_native_sample_age_s": 0.8922,
+      "enemies": 25,
+      "projectiles": 1,
+      "particles": 14
+    },
+    {
+      "offset_s": 297.1603,
+      "present_ms": 19.077,
+      "phase": "field",
+      "round": 1,
+      "native_tick": 5602,
+      "preceding_native_sample_age_s": 1.1624,
+      "enemies": 25,
+      "projectiles": 2,
+      "particles": 6
+    },
+    {
+      "offset_s": 392.7413,
+      "present_ms": 18.376,
+      "phase": "field",
+      "round": 1,
+      "native_tick": 7429,
+      "preceding_native_sample_age_s": 0.1305,
+      "enemies": 27,
+      "projectiles": 2,
+      "particles": 20
+    },
+    {
+      "offset_s": 1951.2809,
+      "present_ms": 18.36,
+      "phase": "field",
+      "round": 4,
+      "native_tick": 6252,
+      "preceding_native_sample_age_s": 0.2493,
+      "enemies": 21,
+      "projectiles": 2,
+      "particles": 13
+    },
+    {
+      "offset_s": 403.0243,
+      "present_ms": 18.342,
+      "phase": "field",
+      "round": 1,
+      "native_tick": 7621,
+      "preceding_native_sample_age_s": 0.8149,
+      "enemies": 27,
+      "projectiles": 3,
+      "particles": 15
+    }
+  ],
+  "memory": {
+    "samples": 5265,
+    "working_set_B": {
+      "first": 1802137600,
+      "last": 1963241472,
+      "min": 1790566400,
+      "median": 1946292224,
+      "peak": 1977868288,
+      "delta": 161103872
+    },
+    "private_B": {
+      "first": 2021449728,
+      "last": 2209894400,
+      "min": 2009845760,
+      "median": 2188247040,
+      "peak": 2227777536,
+      "delta": 188444672
+    },
+    "process_lifetime_peak_working_set_B": 1982926848
+  },
+  "memory_sampling": {
+    "raw_first_qpc_s": 1877446.5744421,
+    "raw_last_qpc_s": 1879629.9129956,
+    "max_gap_s": 0.607,
+    "median_gap_s": 0.41,
+    "gaps_over_twice_median_count": 0,
+    "last_sample_from_finish_s": 0.347,
+    "observed_viewport_samples": {
+      "1902x1033": 5265
+    },
+    "window_unobserved_samples": 0,
+    "foreground_samples": 5175,
+    "minimized_samples": 0
+  },
+  "supplemental_memory": null,
+  "baselines": [
+    {
+      "stage": "prepare",
+      "round": 1,
+      "offset_s": 0.699,
+      "nearest_memory": {
+        "working_set_B": 1802137600,
+        "private_B": 2021449728,
+        "signed_distance_s": -0.294,
+        "source": "supervisor",
+        "attributed_phase": "prepare",
+        "attributed_round": 1
+      },
+      "window_memory": {
+        "samples": 6,
+        "working_set_B": {
+          "first": 1802137600,
+          "last": 1790615552,
+          "min": 1790607360,
+          "median": 1792657408.0,
+          "peak": 1802137600,
+          "delta": -11522048
+        },
+        "private_B": {
+          "first": 2021449728,
+          "last": 2009911296,
+          "min": 2009903104,
+          "median": 2011957248.0,
+          "peak": 2021449728,
+          "delta": -11538432
+        },
+        "process_lifetime_peak_working_set_B": 1803051008
+      },
+      "window_source": "supervisor",
+      "objects": {
+        "heroes": 1,
+        "enemies": 0,
+        "hero_shots": 0,
+        "spit_shots": 0,
+        "projectiles": 0,
+        "particles": 0,
+        "tracked_units": 1,
+        "old_units": 0,
+        "old_particles": 0,
+        "orbs": 0,
+        "areas": 0,
+        "area_fx": 0,
+        "choice": 0,
+        "warnings": 0,
+        "bursts": 0,
+        "timers": 4,
+        "ctimers": 4,
+        "ltimers": 0,
+        "old_timers": 0,
+        "round_timers": 0,
+        "stale_callbacks": 0,
+        "audio": 0,
+        "loops": 0,
+        "demands": 0
+      },
+      "timer_ids": {
+        "timer_ids": [
+          1,
+          3,
+          4,
+          5
+        ],
+        "ctimer_ids": [
+          2,
+          3,
+          4,
+          6
+        ],
+        "ltimer_ids": []
+      }
+    },
+    {
+      "stage": "result",
+      "round": 1,
+      "offset_s": 531.773,
+      "nearest_memory": {
+        "working_set_B": 1906040832,
+        "private_B": 2142748672,
+        "signed_distance_s": 0.271,
+        "source": "supervisor",
+        "attributed_phase": "result",
+        "attributed_round": 1
+      },
+      "window_memory": {
+        "samples": 10,
+        "working_set_B": {
+          "first": 1906040832,
+          "last": 1906040832,
+          "min": 1906040832,
+          "median": 1906040832.0,
+          "peak": 1906040832,
+          "delta": 0
+        },
+        "private_B": {
+          "first": 2142748672,
+          "last": 2142748672,
+          "min": 2142748672,
+          "median": 2142748672.0,
+          "peak": 2142748672,
+          "delta": 0
+        },
+        "process_lifetime_peak_working_set_B": 1915961344
+      },
+      "window_source": "supervisor",
+      "objects": {
+        "heroes": 0,
+        "enemies": 0,
+        "hero_shots": 0,
+        "spit_shots": 0,
+        "projectiles": 0,
+        "particles": 0,
+        "tracked_units": 0,
+        "old_units": 0,
+        "old_particles": 0,
+        "orbs": 0,
+        "areas": 0,
+        "area_fx": 0,
+        "choice": 0,
+        "warnings": 0,
+        "bursts": 0,
+        "timers": 4,
+        "ctimers": 4,
+        "ltimers": 0,
+        "old_timers": 0,
+        "round_timers": 0,
+        "stale_callbacks": 0,
+        "audio": 0,
+        "loops": 0,
+        "demands": 0
+      },
+      "timer_ids": {
+        "timer_ids": [
+          1,
+          3,
+          4,
+          5
+        ],
+        "ctimer_ids": [
+          2,
+          3,
+          4,
+          6
+        ],
+        "ltimer_ids": []
+      }
+    },
+    {
+      "stage": "prepare",
+      "round": 2,
+      "offset_s": 540.673,
+      "nearest_memory": {
+        "working_set_B": 1907204096,
+        "private_B": 2146357248,
+        "signed_distance_s": 0.293,
+        "source": "supervisor",
+        "attributed_phase": "prepare",
+        "attributed_round": 2
+      },
+      "window_memory": {
+        "samples": 6,
+        "working_set_B": {
+          "first": 1907154944,
+          "last": 1907224576,
+          "min": 1907154944,
+          "median": 1907216384.0,
+          "peak": 1907224576,
+          "delta": 69632
+        },
+        "private_B": {
+          "first": 2146357248,
+          "last": 2146357248,
+          "min": 2146357248,
+          "median": 2146357248.0,
+          "peak": 2146357248,
+          "delta": 0
+        },
+        "process_lifetime_peak_working_set_B": 1915961344
+      },
+      "window_source": "supervisor",
+      "objects": {
+        "heroes": 1,
+        "enemies": 0,
+        "hero_shots": 0,
+        "spit_shots": 0,
+        "projectiles": 0,
+        "particles": 0,
+        "tracked_units": 1,
+        "old_units": 0,
+        "old_particles": 0,
+        "orbs": 0,
+        "areas": 0,
+        "area_fx": 0,
+        "choice": 0,
+        "warnings": 0,
+        "bursts": 0,
+        "timers": 4,
+        "ctimers": 4,
+        "ltimers": 0,
+        "old_timers": 0,
+        "round_timers": 0,
+        "stale_callbacks": 0,
+        "audio": 0,
+        "loops": 0,
+        "demands": 0
+      },
+      "timer_ids": {
+        "timer_ids": [
+          1,
+          3,
+          4,
+          5
+        ],
+        "ctimer_ids": [
+          2,
+          3,
+          4,
+          6
+        ],
+        "ltimer_ids": []
+      }
+    },
+    {
+      "stage": "result",
+      "round": 2,
+      "offset_s": 1071.866,
+      "nearest_memory": {
+        "working_set_B": 1945075712,
+        "private_B": 2186608640,
+        "signed_distance_s": -0.218,
+        "source": "supervisor",
+        "attributed_phase": "result",
+        "attributed_round": 2
+      },
+      "window_memory": {
+        "samples": 9,
+        "working_set_B": {
+          "first": 1945255936,
+          "last": 1945075712,
+          "min": 1945075712,
+          "median": 1945075712,
+          "peak": 1945255936,
+          "delta": -180224
+        },
+        "private_B": {
+          "first": 2186788864,
+          "last": 2186608640,
+          "min": 2186608640,
+          "median": 2186608640,
+          "peak": 2186788864,
+          "delta": -180224
+        },
+        "process_lifetime_peak_working_set_B": 1966239744
+      },
+      "window_source": "supervisor",
+      "objects": {
+        "heroes": 0,
+        "enemies": 0,
+        "hero_shots": 0,
+        "spit_shots": 0,
+        "projectiles": 0,
+        "particles": 0,
+        "tracked_units": 0,
+        "old_units": 0,
+        "old_particles": 0,
+        "orbs": 0,
+        "areas": 0,
+        "area_fx": 0,
+        "choice": 0,
+        "warnings": 0,
+        "bursts": 0,
+        "timers": 4,
+        "ctimers": 4,
+        "ltimers": 0,
+        "old_timers": 0,
+        "round_timers": 0,
+        "stale_callbacks": 0,
+        "audio": 0,
+        "loops": 0,
+        "demands": 0
+      },
+      "timer_ids": {
+        "timer_ids": [
+          1,
+          3,
+          4,
+          5
+        ],
+        "ctimer_ids": [
+          2,
+          3,
+          4,
+          6
+        ],
+        "ltimer_ids": []
+      }
+    },
+    {
+      "stage": "prepare",
+      "round": 3,
+      "offset_s": 1080.765,
+      "nearest_memory": {
+        "working_set_B": 1945419776,
+        "private_B": 2189959168,
+        "signed_distance_s": -0.218,
+        "source": "supervisor",
+        "attributed_phase": "prepare",
+        "attributed_round": 3
+      },
+      "window_memory": {
+        "samples": 6,
+        "working_set_B": {
+          "first": 1944895488,
+          "last": 1945419776,
+          "min": 1944895488,
+          "median": 1945419776.0,
+          "peak": 1945419776,
+          "delta": 524288
+        },
+        "private_B": {
+          "first": 2188599296,
+          "last": 2189959168,
+          "min": 2188599296,
+          "median": 2189959168.0,
+          "peak": 2189959168,
+          "delta": 1359872
+        },
+        "process_lifetime_peak_working_set_B": 1966239744
+      },
+      "window_source": "supervisor",
+      "objects": {
+        "heroes": 1,
+        "enemies": 0,
+        "hero_shots": 0,
+        "spit_shots": 0,
+        "projectiles": 0,
+        "particles": 0,
+        "tracked_units": 1,
+        "old_units": 0,
+        "old_particles": 0,
+        "orbs": 0,
+        "areas": 0,
+        "area_fx": 0,
+        "choice": 0,
+        "warnings": 0,
+        "bursts": 0,
+        "timers": 4,
+        "ctimers": 4,
+        "ltimers": 0,
+        "old_timers": 0,
+        "round_timers": 0,
+        "stale_callbacks": 0,
+        "audio": 0,
+        "loops": 0,
+        "demands": 0
+      },
+      "timer_ids": {
+        "timer_ids": [
+          1,
+          3,
+          4,
+          5
+        ],
+        "ctimer_ids": [
+          2,
+          3,
+          4,
+          6
+        ],
+        "ltimer_ids": []
+      }
+    },
+    {
+      "stage": "result",
+      "round": 3,
+      "offset_s": 1612.395,
+      "nearest_memory": {
+        "working_set_B": 1954541568,
+        "private_B": 2196324352,
+        "signed_distance_s": 0.222,
+        "source": "supervisor",
+        "attributed_phase": "result",
+        "attributed_round": 3
+      },
+      "window_memory": {
+        "samples": 10,
+        "working_set_B": {
+          "first": 1954541568,
+          "last": 1954541568,
+          "min": 1954541568,
+          "median": 1954541568.0,
+          "peak": 1954541568,
+          "delta": 0
+        },
+        "private_B": {
+          "first": 2196324352,
+          "last": 2196324352,
+          "min": 2196324352,
+          "median": 2196324352.0,
+          "peak": 2196324352,
+          "delta": 0
+        },
+        "process_lifetime_peak_working_set_B": 1978519552
+      },
+      "window_source": "supervisor",
+      "objects": {
+        "heroes": 0,
+        "enemies": 0,
+        "hero_shots": 0,
+        "spit_shots": 0,
+        "projectiles": 0,
+        "particles": 0,
+        "tracked_units": 0,
+        "old_units": 0,
+        "old_particles": 0,
+        "orbs": 0,
+        "areas": 0,
+        "area_fx": 0,
+        "choice": 0,
+        "warnings": 0,
+        "bursts": 0,
+        "timers": 4,
+        "ctimers": 4,
+        "ltimers": 0,
+        "old_timers": 0,
+        "round_timers": 0,
+        "stale_callbacks": 0,
+        "audio": 0,
+        "loops": 0,
+        "demands": 0
+      },
+      "timer_ids": {
+        "timer_ids": [
+          1,
+          3,
+          4,
+          5
+        ],
+        "ctimer_ids": [
+          2,
+          3,
+          4,
+          6
+        ],
+        "ltimer_ids": []
+      }
+    },
+    {
+      "stage": "prepare",
+      "round": 4,
+      "offset_s": 1621.294,
+      "nearest_memory": {
+        "working_set_B": 1955196928,
+        "private_B": 2199605248,
+        "signed_distance_s": 0.246,
+        "source": "supervisor",
+        "attributed_phase": "prepare",
+        "attributed_round": 4
+      },
+      "window_memory": {
+        "samples": 6,
+        "working_set_B": {
+          "first": 1955192832,
+          "last": 1955213312,
+          "min": 1955192832,
+          "median": 1955196928.0,
+          "peak": 1955213312,
+          "delta": 20480
+        },
+        "private_B": {
+          "first": 2199605248,
+          "last": 2199621632,
+          "min": 2199605248,
+          "median": 2199605248.0,
+          "peak": 2199621632,
+          "delta": 16384
+        },
+        "process_lifetime_peak_working_set_B": 1978519552
+      },
+      "window_source": "supervisor",
+      "objects": {
+        "heroes": 1,
+        "enemies": 0,
+        "hero_shots": 0,
+        "spit_shots": 0,
+        "projectiles": 0,
+        "particles": 0,
+        "tracked_units": 1,
+        "old_units": 0,
+        "old_particles": 0,
+        "orbs": 0,
+        "areas": 0,
+        "area_fx": 0,
+        "choice": 0,
+        "warnings": 0,
+        "bursts": 0,
+        "timers": 4,
+        "ctimers": 4,
+        "ltimers": 0,
+        "old_timers": 0,
+        "round_timers": 0,
+        "stale_callbacks": 0,
+        "audio": 0,
+        "loops": 0,
+        "demands": 0
+      },
+      "timer_ids": {
+        "timer_ids": [
+          1,
+          3,
+          4,
+          5
+        ],
+        "ctimer_ids": [
+          2,
+          3,
+          4,
+          6
+        ],
+        "ltimer_ids": []
+      }
+    },
+    {
+      "stage": "result",
+      "round": 4,
+      "offset_s": 2150.723,
+      "nearest_memory": {
+        "working_set_B": 1962508288,
+        "private_B": 2206785536,
+        "signed_distance_s": -0.264,
+        "source": "supervisor",
+        "attributed_phase": "result",
+        "attributed_round": 4
+      },
+      "window_memory": {
+        "samples": 10,
+        "working_set_B": {
+          "first": 1962622976,
+          "last": 1962508288,
+          "min": 1962508288,
+          "median": 1962508288.0,
+          "peak": 1962622976,
+          "delta": -114688
+        },
+        "private_B": {
+          "first": 2206900224,
+          "last": 2205814784,
+          "min": 2205814784,
+          "median": 2206300160.0,
+          "peak": 2206900224,
+          "delta": -1085440
+        },
+        "process_lifetime_peak_working_set_B": 1982926848
+      },
+      "window_source": "supervisor",
+      "objects": {
+        "heroes": 0,
+        "enemies": 0,
+        "hero_shots": 0,
+        "spit_shots": 0,
+        "projectiles": 0,
+        "particles": 0,
+        "tracked_units": 0,
+        "old_units": 0,
+        "old_particles": 0,
+        "orbs": 0,
+        "areas": 0,
+        "area_fx": 0,
+        "choice": 0,
+        "warnings": 0,
+        "bursts": 0,
+        "timers": 4,
+        "ctimers": 4,
+        "ltimers": 0,
+        "old_timers": 0,
+        "round_timers": 0,
+        "stale_callbacks": 0,
+        "audio": 0,
+        "loops": 0,
+        "demands": 0
+      },
+      "timer_ids": {
+        "timer_ids": [
+          1,
+          3,
+          4,
+          5
+        ],
+        "ctimer_ids": [
+          2,
+          3,
+          4,
+          6
+        ],
+        "ltimer_ids": []
+      }
+    },
+    {
+      "stage": "prepare",
+      "round": 5,
+      "offset_s": 2159.623,
+      "nearest_memory": {
+        "working_set_B": 1963323392,
+        "private_B": 2209976320,
+        "signed_distance_s": -0.256,
+        "source": "supervisor",
+        "attributed_phase": "prepare",
+        "attributed_round": 5
+      },
+      "window_memory": {
+        "samples": 6,
+        "working_set_B": {
+          "first": 1963323392,
+          "last": 1963323392,
+          "min": 1963323392,
+          "median": 1963323392.0,
+          "peak": 1963323392,
+          "delta": 0
+        },
+        "private_B": {
+          "first": 2209976320,
+          "last": 2209976320,
+          "min": 2209976320,
+          "median": 2209976320.0,
+          "peak": 2209976320,
+          "delta": 0
+        },
+        "process_lifetime_peak_working_set_B": 1982926848
+      },
+      "window_source": "supervisor",
+      "objects": {
+        "heroes": 1,
+        "enemies": 0,
+        "hero_shots": 0,
+        "spit_shots": 0,
+        "projectiles": 0,
+        "particles": 0,
+        "tracked_units": 1,
+        "old_units": 0,
+        "old_particles": 0,
+        "orbs": 0,
+        "areas": 0,
+        "area_fx": 0,
+        "choice": 0,
+        "warnings": 0,
+        "bursts": 0,
+        "timers": 4,
+        "ctimers": 4,
+        "ltimers": 0,
+        "old_timers": 0,
+        "round_timers": 0,
+        "stale_callbacks": 0,
+        "audio": 0,
+        "loops": 0,
+        "demands": 0
+      },
+      "timer_ids": {
+        "timer_ids": [
+          1,
+          3,
+          4,
+          5
+        ],
+        "ctimer_ids": [
+          2,
+          3,
+          4,
+          6
+        ],
+        "ltimer_ids": []
+      }
+    }
+  ],
+  "memory_trends": {
+    "prepare": {
+      "working_set_B": {
+        "values_B": [
+          1792657408,
+          1907216384,
+          1945419776,
+          1955196928,
+          1963323392
+        ],
+        "first_to_last_B": 170665984,
+        "step_deltas_B": [
+          114558976,
+          38203392,
+          9777152,
+          8126464
+        ],
+        "last_three_deltas_B": [
+          38203392,
+          9777152,
+          8126464
+        ],
+        "rising_tail_steps": 4,
+        "longest_rising_steps": 4,
+        "three_or_more_successively_higher_points": true,
+        "interpretation": "连续上扬，内存趋势待复核"
+      },
+      "private_B": {
+        "values_B": [
+          2011957248,
+          2146357248,
+          2189959168,
+          2199605248,
+          2209976320
+        ],
+        "first_to_last_B": 198019072,
+        "step_deltas_B": [
+          134400000,
+          43601920,
+          9646080,
+          10371072
+        ],
+        "last_three_deltas_B": [
+          43601920,
+          9646080,
+          10371072
+        ],
+        "rising_tail_steps": 4,
+        "longest_rising_steps": 4,
+        "three_or_more_successively_higher_points": true,
+        "interpretation": "连续上扬，内存趋势待复核"
+      },
+      "rounds_using_nearest_only": []
+    },
+    "result": {
+      "working_set_B": {
+        "values_B": [
+          1906040832,
+          1945075712,
+          1954541568,
+          1962508288
+        ],
+        "first_to_last_B": 56467456,
+        "step_deltas_B": [
+          39034880,
+          9465856,
+          7966720
+        ],
+        "last_three_deltas_B": [
+          39034880,
+          9465856,
+          7966720
+        ],
+        "rising_tail_steps": 3,
+        "longest_rising_steps": 3,
+        "three_or_more_successively_higher_points": true,
+        "interpretation": "连续上扬，内存趋势待复核"
+      },
+      "private_B": {
+        "values_B": [
+          2142748672,
+          2186608640,
+          2196324352,
+          2206300160
+        ],
+        "first_to_last_B": 63551488,
+        "step_deltas_B": [
+          43859968,
+          9715712,
+          9975808
+        ],
+        "last_three_deltas_B": [
+          43859968,
+          9715712,
+          9975808
+        ],
+        "rising_tail_steps": 3,
+        "longest_rising_steps": 3,
+        "three_or_more_successively_higher_points": true,
+        "interpretation": "连续上扬，内存趋势待复核"
+      },
+      "rounds_using_nearest_only": []
+    }
+  },
+  "cleanup_resources": {
+    "prepare": {
+      "rounds": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "timers": {
+        "timers": {
+          "counts": [
+            4,
+            4,
+            4,
+            4,
+            4
+          ],
+          "identical_ids_all_rounds": true,
+          "first_ids": [
+            1,
+            3,
+            4,
+            5
+          ],
+          "last_ids": [
+            1,
+            3,
+            4,
+            5
+          ],
+          "new_ids_at_final": [],
+          "replaced_initial_ids": []
+        },
+        "ctimers": {
+          "counts": [
+            4,
+            4,
+            4,
+            4,
+            4
+          ],
+          "identical_ids_all_rounds": true,
+          "first_ids": [
+            2,
+            3,
+            4,
+            6
+          ],
+          "last_ids": [
+            2,
+            3,
+            4,
+            6
+          ],
+          "new_ids_at_final": [],
+          "replaced_initial_ids": []
+        },
+        "ltimers": {
+          "counts": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "identical_ids_all_rounds": true,
+          "first_ids": [],
+          "last_ids": [],
+          "new_ids_at_final": [],
+          "replaced_initial_ids": []
+        }
+      },
+      "clean_object_maxima": {
+        "enemies": 0,
+        "hero_shots": 0,
+        "spit_shots": 0,
+        "projectiles": 0,
+        "particles": 0,
+        "old_units": 0,
+        "old_particles": 0,
+        "orbs": 0,
+        "areas": 0,
+        "area_fx": 0,
+        "choice": 0,
+        "warnings": 0,
+        "bursts": 0,
+        "old_timers": 0,
+        "round_timers": 0,
+        "stale_callbacks": 0,
+        "loops": 0,
+        "demands": 0
+      },
+      "one_shot_or_other_active_audio_counts": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "result": {
+      "rounds": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "timers": {
+        "timers": {
+          "counts": [
+            4,
+            4,
+            4,
+            4
+          ],
+          "identical_ids_all_rounds": true,
+          "first_ids": [
+            1,
+            3,
+            4,
+            5
+          ],
+          "last_ids": [
+            1,
+            3,
+            4,
+            5
+          ],
+          "new_ids_at_final": [],
+          "replaced_initial_ids": []
+        },
+        "ctimers": {
+          "counts": [
+            4,
+            4,
+            4,
+            4
+          ],
+          "identical_ids_all_rounds": true,
+          "first_ids": [
+            2,
+            3,
+            4,
+            6
+          ],
+          "last_ids": [
+            2,
+            3,
+            4,
+            6
+          ],
+          "new_ids_at_final": [],
+          "replaced_initial_ids": []
+        },
+        "ltimers": {
+          "counts": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "identical_ids_all_rounds": true,
+          "first_ids": [],
+          "last_ids": [],
+          "new_ids_at_final": [],
+          "replaced_initial_ids": []
+        }
+      },
+      "clean_object_maxima": {
+        "enemies": 0,
+        "hero_shots": 0,
+        "spit_shots": 0,
+        "projectiles": 0,
+        "particles": 0,
+        "old_units": 0,
+        "old_particles": 0,
+        "orbs": 0,
+        "areas": 0,
+        "area_fx": 0,
+        "choice": 0,
+        "warnings": 0,
+        "bursts": 0,
+        "old_timers": 0,
+        "round_timers": 0,
+        "stale_callbacks": 0,
+        "loops": 0,
+        "demands": 0
+      },
+      "one_shot_or_other_active_audio_counts": [
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "minutes": [
+    {
+      "from_s": 0.0,
+      "to_s": 60.0,
+      "frames": {
+        "count": 3599,
+        "segment_seconds": 60.0,
+        "covered_seconds": 59.9822,
+        "coverage_pct": 99.97,
+        "first_interval_start_s": 0.01312,
+        "last_present_to_segment_end_s": 0.00472,
+        "inferred_capture_gaps": 0,
+        "largest_missing_gap_ms": 0,
+        "mean_fps_over_measured_intervals": 60.001,
+        "p50_ms": 16.668,
+        "p95_ms": 16.973,
+        "p99_ms": 17.47,
+        "max_ms": 17.861,
+        "over_33_333ms_frames": 0,
+        "over_50ms_frames": 0,
+        "over_100ms_frames": 0,
+        "intervals_reconstructed_from_event_qpc": 0
+      },
+      "memory": {
+        "samples": 145,
+        "working_set_B": {
+          "first": 1802137600,
+          "last": 1817714688,
+          "min": 1790566400,
+          "median": 1817505792,
+          "peak": 1829085184,
+          "delta": 15577088
+        },
+        "private_B": {
+          "first": 2021449728,
+          "last": 2047053824,
+          "min": 2009845760,
+          "median": 2046869504,
+          "peak": 2063360000,
+          "delta": 25604096
+        },
+        "process_lifetime_peak_working_set_B": 1839493120
+      },
+      "native_samples": 56,
+      "object_peaks": {
+        "peak_enemies": 12,
+        "peak_projectiles": 1,
+        "peak_particles": 4
+      }
+    },
+    {
+      "from_s": 60.0,
+      "to_s": 120.0,
+      "frames": {
+        "count": 3599,
+        "segment_seconds": 60.0,
+        "covered_seconds": 59.9823,
+        "coverage_pct": 99.97,
+        "first_interval_start_s": 0.012,
+        "last_present_to_segment_end_s": 0.00574,
+        "inferred_capture_gaps": 0,
+        "largest_missing_gap_ms": 0,
+        "mean_fps_over_measured_intervals": 60.001,
+        "p50_ms": 16.665,
+        "p95_ms": 17.152,
+        "p99_ms": 17.464,
+        "max_ms": 17.859,
+        "over_33_333ms_frames": 0,
+        "over_50ms_frames": 0,
+        "over_100ms_frames": 0,
+        "intervals_reconstructed_from_event_qpc": 0
+      },
+      "memory": {
+        "samples": 146,
+        "working_set_B": {
+          "first": 1817645056,
+          "last": 1816944640,
+          "min": 1816944640,
+          "median": 1820483584.0,
+          "peak": 1822253056,
+          "delta": -700416
+        },
+        "private_B": {
+          "first": 2046984192,
+          "last": 2046140416,
+          "min": 2046140416,
+          "median": 2049734656.0,
+          "peak": 2051706880,
+          "delta": -843776
+        },
+        "process_lifetime_peak_working_set_B": 1839493120
+      },
+      "native_samples": 56,
+      "object_peaks": {
+        "peak_enemies": 12,
+        "peak_projectiles": 1,
+        "peak_particles": 4
+      }
+    },
+    {
+      "from_s": 120.0,
+      "to_s": 180.0,
+      "frames": {
+        "count": 3599,
+        "segment_seconds": 60.0,
+        "covered_seconds": 59.9823,
+        "coverage_pct": 99.97,
+        "first_interval_start_s": 0.01102,
+        "last_present_to_segment_end_s": 0.0067,
+        "inferred_capture_gaps": 0,
+        "largest_missing_gap_ms": 0,
+        "mean_fps_over_measured_intervals": 60.001,
+        "p50_ms": 16.667,
+        "p95_ms": 17.141,
+        "p99_ms": 17.503,
+        "max_ms": 18.16,
+        "over_33_333ms_frames": 0,
+        "over_50ms_frames": 0,
+        "over_100ms_frames": 0,
+        "intervals_reconstructed_from_event_qpc": 0
+      },
+      "memory": {
+        "samples": 146,
+        "working_set_B": {
+          "first": 1816846336,
+          "last": 1839271936,
+          "min": 1816846336,
+          "median": 1833994240.0,
+          "peak": 1839878144,
+          "delta": 22425600
+        },
+        "private_B": {
+          "first": 2046009344,
+          "last": 2071158784,
+          "min": 2046009344,
+          "median": 2063794176.0,
+          "peak": 2072592384,
+          "delta": 25149440
+        },
+        "process_lifetime_peak_working_set_B": 1840160768
+      },
+      "native_samples": 56,
+      "object_peaks": {
+        "peak_enemies": 18,
+        "peak_projectiles": 3,
+        "peak_particles": 15
+      }
+    },
+    {
+      "from_s": 180.0,
+      "to_s": 240.0,
+      "frames": {
+        "count": 3599,
+        "segment_seconds": 60.0,
+        "covered_seconds": 59.9822,
+        "coverage_pct": 99.97,
+        "first_interval_start_s": 0.01009,
+        "last_present_to_segment_end_s": 0.00773,
+        "inferred_capture_gaps": 0,
+        "largest_missing_gap_ms": 0,
+        "mean_fps_over_measured_intervals": 60.001,
+        "p50_ms": 16.664,
+        "p95_ms": 16.882,
+        "p99_ms": 17.477,
+        "max_ms": 18.069,
+        "over_33_333ms_frames": 0,
+        "over_50ms_frames": 0,
+        "over_100ms_frames": 0,
+        "intervals_reconstructed_from_event_qpc": 0
+      },
+      "memory": {
+        "samples": 147,
+        "working_set_B": {
+          "first": 1839271936,
+          "last": 1854238720,
+          "min": 1837477888,
+          "median": 1846104064,
+          "peak": 1854271488,
+          "delta": 14966784
+        },
+        "private_B": {
+          "first": 2071158784,
+          "last": 2088468480,
+          "min": 2069368832,
+          "median": 2079948800,
+          "peak": 2088501248,
+          "delta": 17309696
+        },
+        "process_lifetime_peak_working_set_B": 1854271488
+      },
+      "native_samples": 57,
+      "object_peaks": {
+        "peak_enemies": 18,
+        "peak_projectiles": 3,
+        "peak_particles": 19
+      }
+    },
+    {
+      "from_s": 240.0,
+      "to_s": 300.0,
+      "frames": {
+        "count": 3599,
+        "segment_seconds": 60.0,
+        "covered_seconds": 59.9821,
+        "coverage_pct": 99.97,
+        "first_interval_start_s": 0.00901,
+        "last_present_to_segment_end_s": 0.00884,
+        "inferred_capture_gaps": 0,
+        "largest_missing_gap_ms": 0,
+        "mean_fps_over_measured_intervals": 60.001,
+        "p50_ms": 16.663,
+        "p95_ms": 16.9,
+        "p99_ms": 17.471,
+        "max_ms": 19.077,
+        "over_33_333ms_frames": 0,
+        "over_50ms_frames": 0,
+        "over_100ms_frames": 0,
+        "intervals_reconstructed_from_event_qpc": 0
+      },
+      "memory": {
+        "samples": 146,
+        "working_set_B": {
+          "first": 1854357504,
+          "last": 1872920576,
+          "min": 1852243968,
+          "median": 1860546560.0,
+          "peak": 1879977984,
+          "delta": 18563072
+        },
+        "private_B": {
+          "first": 2088591360,
+          "last": 2108596224,
+          "min": 2086432768,
+          "median": 2097971200.0,
+          "peak": 2118512640,
+          "delta": 20004864
+        },
+        "process_lifetime_peak_working_set_B": 1890873344
+      },
+      "native_samples": 58,
+      "object_peaks": {
+        "peak_enemies": 25,
+        "peak_projectiles": 3,
+        "peak_particles": 20
+      }
+    },
+    {
+      "from_s": 300.0,
+      "to_s": 360.0,
+      "frames": {
+        "count": 3599,
+        "segment_seconds": 60.0,
+        "covered_seconds": 59.9822,
+        "coverage_pct": 99.97,
+        "first_interval_start_s": 0.00796,
+        "last_present_to_segment_end_s": 0.00986,
+        "inferred_capture_gaps": 0,
+        "largest_missing_gap_ms": 0,
+        "mean_fps_over_measured_intervals": 60.001,
+        "p50_ms": 16.666,
+        "p95_ms": 16.88,
+        "p99_ms": 17.41,
+        "max_ms": 17.893,
+        "over_33_333ms_frames": 0,
+        "over_50ms_frames": 0,
+        "over_100ms_frames": 0,
+        "intervals_reconstructed_from_event_qpc": 0
+      },
+      "memory": {
+        "samples": 146,
+        "working_set_B": {
+          "first": 1872920576,
+          "last": 1876025344,
+          "min": 1871044608,
+          "median": 1874085888.0,
+          "peak": 1876025344,
+          "delta": 3104768
+        },
+        "private_B": {
+          "first": 2108596224,
+          "last": 2111111168,
+          "min": 2105311232,
+          "median": 2108526592.0,
+          "peak": 2111127552,
+          "delta": 2514944
+        },
+        "process_lifetime_peak_working_set_B": 1890873344
+      },
+      "native_samples": 58,
+      "object_peaks": {
+        "peak_enemies": 25,
+        "peak_projectiles": 4,
+        "peak_particles": 20
+      }
+    },
+    {
+      "from_s": 360.0,
+      "to_s": 420.0,
+      "frames": {
+        "count": 3599,
+        "segment_seconds": 60.0,
+        "covered_seconds": 59.9821,
+        "coverage_pct": 99.97,
+        "first_interval_start_s": 0.00692,
+        "last_present_to_segment_end_s": 0.011,
+        "inferred_capture_gaps": 0,
+        "largest_missing_gap_ms": 0,
+        "mean_fps_over_measured_intervals": 60.001,
+        "p50_ms": 16.668,
+        "p95_ms": 16.928,
+        "p99_ms": 17.506,
+        "max_ms": 18.376,
+        "over_33_333ms_frames": 0,
+        "over_50ms_frames": 0,
+        "over_100ms_frames": 0,
+        "intervals_reconstructed_from_event_qpc": 0
+      },
+      "memory": {
+        "samples": 146,
+        "working_set_B": {
+          "first": 1875386368,
+          "last": 1889894400,
+          "min": 1875386368,
+          "median": 1881726976.0,
+          "peak": 1890398208,
+          "delta": 14508032
+        },
+        "private_B": {
+          "first": 2110472192,
+          "last": 2130194432,
+          "min": 2110472192,
+          "median": 2120708096.0,
+          "peak": 2131750912,
+          "delta": 19722240
+        },
+        "process_lifetime_peak_working_set_B": 1890873344
+      },
+      "native_samples": 54,
+      "object_peaks": {
+        "peak_enemies": 28,
+        "peak_projectiles": 4,
+        "peak_particles": 22
+      }
+    },
+    {
+      "from_s": 420.0,
+      "to_s": 480.0,
+      "frames": {
+        "count": 3599,
+        "segment_seconds": 60.0,
+        "covered_seconds": 59.9824,
+        "coverage_pct": 99.971,
+        "first_interval_start_s": 0.00571,
+        "last_present_to_segment_end_s": 0.01186,
+        "inferred_capture_gaps": 0,
+        "largest_missing_gap_ms": 0,
+        "mean_fps_over_measured_intervals": 60.001,
+        "p50_ms": 16.668,
+        "p95_ms": 17.187,
+        "p99_ms": 17.383,
+        "max_ms": 18.0,
+        "over_33_333ms_frames": 0,
+        "over_50ms_frames": 0,
+        "over_100ms_frames": 0,
+        "intervals_reconstructed_from_event_qpc": 0
+      },
+      "memory": {
+        "samples": 146,
+        "working_set_B": {
+          "first": 1889783808,
+          "last": 1905823744,
+          "min": 1889538048,
+          "median": 1904650240.0,
+          "peak": 1910542336,
+          "delta": 16039936
+        },
+        "private_B": {
+          "first": 2130079744,
+          "last": 2144247808,
+          "min": 2129833984,
+          "median": 2141644800.0,
+          "peak": 2150580224,
+          "delta": 14168064
+        },
+        "process_lifetime_peak_working_set_B": 1915961344
+      },
+      "native_samples": 53,
+      "object_peaks": {
+        "peak_enemies": 28,
+        "peak_projectiles": 4,
+        "peak_particles": 22
+      }
+    },
+    {
+      "from_s": 480.0,
+      "to_s": 540.0,
+      "frames": {
+        "count": 3599,
+        "segment_seconds": 60.0,
+        "covered_seconds": 59.9821,
+        "coverage_pct": 99.97,
+        "first_interval_start_s": 0.00488,
+        "last_present_to_segment_end_s": 0.01301,
+        "inferred_capture_gaps": 0,
+        "largest_missing_gap_ms": 0,
+        "mean_fps_over_measured_intervals": 60.001,
+        "p50_ms": 16.664,
+        "p95_ms": 17.169,
+        "p99_ms": 17.36,
+        "max_ms": 17.552,
+        "over_33_333ms_frames": 0,
+        "over_50ms_frames": 0,
+        "over_100ms_frames": 0,
+        "intervals_reconstructed_from_event_qpc": 0
+      },
+      "memory": {
+        "samples": 146,
+        "working_set_B": {
+          "first": 1907875840,
+          "last": 1904635904,
+          "min": 1904357376,
+          "median": 1906511872.0,
+          "peak": 1911881728,
+          "delta": -3239936
+        },
+        "private_B": {
+          "first": 2144575488,
+          "last": 2142330880,
+          "min": 2141065216,
+          "median": 2142859264.0,
+          "peak": 2149150720,
+          "delta": -2244608
+        },
+        "process_lifetime_peak_working_set_B": 1915961344
+      },
+      "native_samples": 53,
+      "object_peaks": {
+        "peak_enemies": 28,
+        "peak_projectiles": 3,
+        "peak_particles": 23
+      }
+    },
+    {
+      "from_s": 540.0,
+      "to_s": 600.0,
+      "frames": {
+        "count": 3599,
+        "segment_seconds": 60.0,
+        "covered_seconds": 59.9822,
+        "coverage_pct": 99.97,
+        "first_interval_start_s": 0.00371,
+        "last_present_to_segment_end_s": 0.01411,
+        "inferred_capture_gaps": 0,
+        "largest_missing_gap_ms": 0,
+        "mean_fps_over_measured_intervals": 60.001,
+        "p50_ms": 16.666,
+        "p95_ms": 17.194,
+        "p99_ms": 17.374,
+        "max_ms": 17.597,
+        "over_33_333ms_frames": 0,
+        "over_50ms_frames": 0,
+        "over_100ms_frames": 0,
+        "intervals_reconstructed_from_event_qpc": 0
+      },
+      "memory": {
+        "samples": 145,
+        "working_set_B": {
+          "first": 1907154944,
+          "last": 1906249728,
+          "min": 1906249728,
+          "median": 1907306496,
+          "peak": 1917825024,
+          "delta": -905216
+        },
+        "private_B": {
+          "first": 2146357248,
+          "last": 2143404032,
+          "min": 2143404032,
+          "median": 2144817152,
+          "peak": 2158297088,
+          "delta": -2953216
+        },
+        "process_lifetime_peak_working_set_B": 1927245824
+      },
+      "native_samples": 52,
+      "object_peaks": {
+        "peak_enemies": 12,
+        "peak_projectiles": 1,
+        "peak_particles": 4
+      }
+    },
+    {
+      "from_s": 600.0,
+      "to_s": 660.0,
+      "frames": {
+        "count": 3599,
+        "segment_seconds": 60.0,
+        "covered_seconds": 59.9824,
+        "coverage_pct": 99.971,
+        "first_interval_start_s": 0.00255,
+        "last_present_to_segment_end_s": 0.01507,
+        "inferred_capture_gaps": 0,
+        "largest_missing_gap_ms": 0,
+        "mean_fps_over_measured_intervals": 60.001,
+        "p50_ms": 16.669,
+        "p95_ms": 17.187,
+        "p99_ms": 17.385,
+        "max_ms": 17.862,
+        "over_33_333ms_frames": 0,
+        "over_50ms_frames": 0,
+        "over_100ms_frames": 0,
+        "intervals_reconstructed_from_event_qpc": 0
+      },
+      "memory": {
+        "samples": 147,
+        "working_set_B": {
+          "first": 1906249728,
+          "last": 1904136192,
+          "min": 1903288320,
+          "median": 1906106368,
+          "peak": 1908350976,
+          "delta": -2113536
+        },
+        "private_B": {
+          "first": 2143404032,
+          "last": 2141253632,
+          "min": 2140766208,
+          "median": 2143404032,
+          "peak": 2145505280,
+          "delta": -2150400
+        },
+        "process_lifetime_peak_working_set_B": 1927245824
+      },
+      "native_samples": 54,
+      "object_peaks": {
+        "peak_enemies": 12,
+        "peak_projectiles": 1,
+        "peak_particles": 4
+      }
+    },
+    {
+      "from_s": 660.0,
+      "to_s": 720.0,
+      "frames": {
+        "count": 3599,
+        "segment_seconds": 60.0,
+        "covered_seconds": 59.9823,
+        "coverage_pct": 99.97,
+        "first_interval_start_s": 0.0021,
+        "last_present_to_segment_end_s": 0.01565,
+        "inferred_capture_gaps": 0,
+        "largest_missing_gap_ms": 0,
+        "mean_fps_over_measured_intervals": 60.001,
+        "p50_ms": 16.668,
+        "p95_ms": 17.186,
+        "p99_ms": 17.326,
+        "max_ms": 17.542,
+        "over_33_333ms_frames": 0,
+        "over_50ms_frames": 0,
+        "over_100ms_frames": 0,
+        "intervals_reconstructed_from_event_qpc": 0
+      },
+      "memory": {
+        "samples": 146,
+        "working_set_B": {
+          "first": 1904136192,
+          "last": 1906429952,
+          "min": 1903534080,
+          "median": 1905758208.0,
+          "peak": 1908834304,
+          "delta": 2293760
+        },
+        "private_B": {
+          "first": 2141253632,
+          "last": 2144325632,
+          "min": 2140651520,
+          "median": 2144509952.0,
+          "peak": 2147643392,
+          "delta": 3072000
+        },
+        "process_lifetime_peak_working_set_B": 1927245824
+      },
+      "native_samples": 53,
+      "object_peaks": {
+        "peak_enemies": 18,
+        "peak_projectiles": 3,
+        "peak_particles": 14
+      }
+    },
+    {
+      "from_s": 720.0,
+      "to_s": 780.0,
+      "frames": {
+        "count": 3600,
+        "segment_seconds": 60.0,
+        "covered_seconds": 59.9989,
+        "coverage_pct": 99.998,
+        "first_interval_start_s": 0.00064,
+        "last_present_to_segment_end_s": 0.00044,
+        "inferred_capture_gaps": 0,
+        "largest_missing_gap_ms": 0,
+        "mean_fps_over_measured_intervals": 60.001,
+        "p50_ms": 16.664,
+        "p95_ms": 17.191,
+        "p99_ms": 17.372,
+        "max_ms": 17.67,
+        "over_33_333ms_frames": 0,
+        "over_50ms_frames": 0,
+        "over_100ms_frames": 0,
+        "intervals_reconstructed_from_event_qpc": 0
+      },
+      "memory": {
+        "samples": 146,
+        "working_set_B": {
+          "first": 1906429952,
+          "last": 1908056064,
+          "min": 1905201152,
+          "median": 1907748864.0,
+          "peak": 1915351040,
+          "delta": 1626112
+        },
+        "private_B": {
+          "first": 2144325632,
+          "last": 2148839424,
+          "min": 2143096832,
+          "median": 2148644864.0,
+          "peak": 2157477888,
+          "delta": 4513792
+        },
+        "process_lifetime_peak_working_set_B": 1927245824
+      },
+      "native_samples": 55,
+      "object_peaks": {
+        "peak_enemies": 18,
+        "peak_projectiles": 3,
+        "peak_particles": 17
+      }
+    },
+    {
+      "from_s": 780.0,
+      "to_s": 840.0,
+      "frames": {
+        "count": 3599,
+        "segment_seconds": 60.0,
+        "covered_seconds": 59.9825,
+        "coverage_pct": 99.971,
+        "first_interval_start_s": 0.01608,
+        "last_present_to_segment_end_s": 0.00141,
+        "inferred_capture_gaps": 0,
+        "largest_missing_gap_ms": 0,
+        "mean_fps_over_measured_intervals": 60.001,
+        "p50_ms": 16.664,
+        "p95_ms": 17.206,
+        "p99_ms": 17.4,
+        "max_ms": 19.332,
+        "over_33_333ms_frames": 0,
+        "over_50ms_frames": 0,
+        "over_100ms_frames": 0,
+        "intervals_reconstructed_from_event_qpc": 0
+      },
+      "memory": {
+        "samples": 146,
+        "working_set_B": {
+          "first": 1908006912,
+          "last": 1918697472,
+          "min": 1906614272,
+          "median": 1910192128.0,
+          "peak": 1924706304,
+          "delta": 10690560
+        },
+        "private_B": {
+          "first": 2148790272,
+          "last": 2159570944,
+          "min": 2147385344,
+          "median": 2151225344.0,
+          "peak": 2169176064,
+          "delta": 10780672
+        },
+        "process_lifetime_peak_working_set_B": 1929879552
+      },
+      "native_samples": 54,
+      "object_peaks": {
+        "peak_enemies": 25,
+        "peak_projectiles": 4,
+        "peak_particles": 19
+      }
+    },
+    {
+      "from_s": 840.0,
+      "to_s": 900.0,
+      "frames": {
+        "count": 3599,
+        "segment_seconds": 60.0,
+        "covered_seconds": 59.9823,
+        "coverage_pct": 99.97,
+        "first_interval_start_s": 0.01515,
+        "last_present_to_segment_end_s": 0.00255,
+        "inferred_capture_gaps": 0,
+        "largest_missing_gap_ms": 0,
+        "mean_fps_over_measured_intervals": 60.001,
+        "p50_ms": 16.669,
+        "p95_ms": 17.158,
+        "p99_ms": 17.365,
+        "max_ms": 17.61,
+        "over_33_333ms_frames": 0,
+        "over_50ms_frames": 0,
+        "over_100ms_frames": 0,
+        "intervals_reconstructed_from_event_qpc": 0
+      },
+      "memory": {
+        "samples": 146,
+        "working_set_B": {
+          "first": 1918697472,
+          "last": 1931513856,
+          "min": 1917362176,
+          "median": 1928288256.0,
+          "peak": 1936130048,
+          "delta": 12816384
+        },
+        "private_B": {
+          "first": 2159570944,
+          "last": 2174418944,
+          "min": 2158186496,
+          "median": 2172389376.0,
+          "peak": 2178027520,
+          "delta": 14848000
+        },
+        "process_lifetime_peak_working_set_B": 1936130048
+      },
+      "native_samples": 55,
+      "object_peaks": {
+        "peak_enemies": 25,
+        "peak_projectiles": 4,
+        "peak_particles": 18
+      }
+    },
+    {
+      "from_s": 900.0,
+      "to_s": 960.0,
+      "frames": {
+        "count": 3599,
+        "segment_seconds": 60.0,
+        "covered_seconds": 59.9823,
+        "coverage_pct": 99.97,
+        "first_interval_start_s": 0.01412,
+        "last_present_to_segment_end_s": 0.00361,
+        "inferred_capture_gaps": 0,
+        "largest_missing_gap_ms": 0,
+        "mean_fps_over_measured_intervals": 60.001,
+        "p50_ms": 16.665,
+        "p95_ms": 17.054,
+        "p99_ms": 17.331,
+        "max_ms": 17.669,
+        "over_33_333ms_frames": 0,
+        "over_50ms_frames": 0,
+        "over_100ms_frames": 0,
+        "intervals_reconstructed_from_event_qpc": 0
+      },
+      "memory": {
+        "samples": 146,
+        "working_set_B": {
+          "first": 1942749184,
+          "last": 1947574272,
+          "min": 1936388096,
+          "median": 1941528576.0,
+          "peak": 1947574272,
+          "delta": 4825088
+        },
+        "private_B": {
+          "first": 2190290944,
+          "last": 2191032320,
+          "min": 2179706880,
+          "median": 2186141696.0,
+          "peak": 2191032320,
+          "delta": 741376
+        },
+        "process_lifetime_peak_working_set_B": 1950928896
+      },
+      "native_samples": 52,
+      "object_peaks": {
+        "peak_enemies": 28,
+        "peak_projectiles": 4,
+        "peak_particles": 22
+      }
+    },
+    {
+      "from_s": 960.0,
+      "to_s": 1020.0,
+      "frames": {
+        "count": 3599,
+        "segment_seconds": 60.0,
+        "covered_seconds": 59.9823,
+        "coverage_pct": 99.971,
+        "first_interval_start_s": 0.01311,
+        "last_present_to_segment_end_s": 0.00459,
+        "inferred_capture_gaps": 0,
+        "largest_missing_gap_ms": 0,
+        "mean_fps_over_measured_intervals": 60.001,
+        "p50_ms": 16.665,
+        "p95_ms": 17.044,
+        "p99_ms": 17.324,
+        "max_ms": 17.514,
+        "over_33_333ms_frames": 0,
+        "over_50ms_frames": 0,
+        "over_100ms_frames": 0,
+        "intervals_reconstructed_from_event_qpc": 0
+      },
+      "memory": {
+        "samples": 146,
+        "working_set_B": {
+          "first": 1947574272,
+          "last": 1942654976,
+          "min": 1940262912,
+          "median": 1946351616.0,
+          "peak": 1964609536,
+          "delta": -4919296
+        },
+        "private_B": {
+          "first": 2191032320,
+          "last": 2184761344,
+          "min": 2182369280,
+          "median": 2189264896.0,
+          "peak": 2207338496,
+          "delta": -6270976
+        },
+        "process_lifetime_peak_working_set_B": 1966239744
+      },
+      "native_samples": 53,
+      "object_peaks": {
+        "peak_enemies": 29,
+        "peak_projectiles": 4,
+        "peak_particles": 23
+      }
+    },
+    {
+      "from_s": 1020.0,
+      "to_s": 1080.0,
+      "frames": {
+        "count": 3599,
+        "segment_seconds": 60.0,
+        "covered_seconds": 59.9825,
+        "coverage_pct": 99.971,
+        "first_interval_start_s": 0.01196,
+        "last_present_to_segment_end_s": 0.00555,
+        "inferred_capture_gaps": 0,
+        "largest_missing_gap_ms": 0,
+        "mean_fps_over_measured_intervals": 60.001,
+        "p50_ms": 16.664,
+        "p95_ms": 17.068,
+        "p99_ms": 17.301,
+        "max_ms": 18.14,
+        "over_33_333ms_frames": 0,
+        "over_50ms_frames": 0,
+        "over_100ms_frames": 0,
+        "intervals_reconstructed_from_event_qpc": 0
+      },
+      "memory": {
+        "samples": 146,
+        "working_set_B": {
+          "first": 1943805952,
+          "last": 1943187456,
+          "min": 1943187456,
+          "median": 1945255936.0,
+          "peak": 1951756288,
+          "delta": -618496
+        },
+        "private_B": {
+          "first": 2186452992,
+          "last": 2184720384,
+          "min": 2184720384,
+          "median": 2186866688.0,
+          "peak": 2193584128,
+          "delta": -1732608
+        },
+        "process_lifetime_peak_working_set_B": 1966239744
+      },
+      "native_samples": 57,
+      "object_peaks": {
+        "peak_enemies": 31,
+        "peak_projectiles": 3,
+        "peak_particles": 23
+      }
+    },
+    {
+      "from_s": 1080.0,
+      "to_s": 1140.0,
+      "frames": {
+        "count": 3599,
+        "segment_seconds": 60.0,
+        "covered_seconds": 59.9822,
+        "coverage_pct": 99.97,
+        "first_interval_start_s": 0.0111,
+        "last_present_to_segment_end_s": 0.00669,
+        "inferred_capture_gaps": 0,
+        "largest_missing_gap_ms": 0,
+        "mean_fps_over_measured_intervals": 60.001,
+        "p50_ms": 16.668,
+        "p95_ms": 17.019,
+        "p99_ms": 17.286,
+        "max_ms": 17.841,
+        "over_33_333ms_frames": 0,
+        "over_50ms_frames": 0,
+        "over_100ms_frames": 0,
+        "intervals_reconstructed_from_event_qpc": 0
+      },
+      "memory": {
+        "samples": 146,
+        "working_set_B": {
+          "first": 1944895488,
+          "last": 1945903104,
+          "min": 1944895488,
+          "median": 1947279360.0,
+          "peak": 1963188224,
+          "delta": 1007616
+        },
+        "private_B": {
+          "first": 2188599296,
+          "last": 2187157504,
+          "min": 2187157504,
+          "median": 2189328384.0,
+          "peak": 2209177600,
+          "delta": -1441792
+        },
+        "process_lifetime_peak_working_set_B": 1967001600
+      },
+      "native_samples": 56,
+      "object_peaks": {
+        "peak_enemies": 12,
+        "peak_projectiles": 1,
+        "peak_particles": 4
+      }
+    },
+    {
+      "from_s": 1140.0,
+      "to_s": 1200.0,
+      "frames": {
+        "count": 3599,
+        "segment_seconds": 60.0,
+        "covered_seconds": 59.9822,
+        "coverage_pct": 99.97,
+        "first_interval_start_s": 0.01004,
+        "last_present_to_segment_end_s": 0.00772,
+        "inferred_capture_gaps": 0,
+        "largest_missing_gap_ms": 0,
+        "mean_fps_over_measured_intervals": 60.001,
+        "p50_ms": 16.665,
+        "p95_ms": 17.166,
+        "p99_ms": 17.304,
+        "max_ms": 17.561,
+        "over_33_333ms_frames": 0,
+        "over_50ms_frames": 0,
+        "over_100ms_frames": 0,
+        "intervals_reconstructed_from_event_qpc": 0
+      },
+      "memory": {
+        "samples": 146,
+        "working_set_B": {
+          "first": 1945903104,
+          "last": 1946980352,
+          "min": 1945903104,
+          "median": 1946361856.0,
+          "peak": 1947877376,
+          "delta": 1077248
+        },
+        "private_B": {
+          "first": 2187157504,
+          "last": 2188247040,
+          "min": 2187157504,
+          "median": 2187616256.0,
+          "peak": 2189131776,
+          "delta": 1089536
+        },
+        "process_lifetime_peak_working_set_B": 1967001600
+      },
+      "native_samples": 54,
+      "object_peaks": {
+        "peak_enemies": 12,
+        "peak_projectiles": 1,
+        "peak_particles": 4
+      }
+    },
+    {
+      "from_s": 1200.0,
+      "to_s": 1260.0,
+      "frames": {
+        "count": 3599,
+        "segment_seconds": 60.0,
+        "covered_seconds": 59.9818,
+        "coverage_pct": 99.97,
+        "first_interval_start_s": 0.00937,
+        "last_present_to_segment_end_s": 0.00882,
+        "inferred_capture_gaps": 0,
+        "largest_missing_gap_ms": 0,
+        "mean_fps_over_measured_intervals": 60.002,
+        "p50_ms": 16.667,
+        "p95_ms": 17.144,
+        "p99_ms": 17.3,
+        "max_ms": 17.67,
+        "over_33_333ms_frames": 0,
+        "over_50ms_frames": 0,
+        "over_100ms_frames": 0,
+        "intervals_reconstructed_from_event_qpc": 0
+      },
+      "memory": {
+        "samples": 147,
+        "working_set_B": {
+          "first": 1946750976,
+          "last": 1949868032,
+          "min": 1945726976,
+          "median": 1947754496,
+          "peak": 1951301632,
+          "delta": 3117056
+        },
+        "private_B": {
+          "first": 2188017664,
+          "last": 2191962112,
+          "min": 2186993664,
+          "median": 2190557184,
+          "peak": 2193797120,
+          "delta": 3944448
+        },
+        "process_lifetime_peak_working_set_B": 1967001600
+      },
+      "native_samples": 56,
+      "object_peaks": {
+        "peak_enemies": 18,
+        "peak_projectiles": 3,
+        "peak_particles": 14
+      }
+    },
+    {
+      "from_s": 1260.0,
+      "to_s": 1320.0,
+      "frames": {
+        "count": 3599,
+        "segment_seconds": 60.0,
+        "covered_seconds": 59.9822,
+        "coverage_pct": 99.97,
+        "first_interval_start_s": 0.00785,
+        "last_present_to_segment_end_s": 0.00995,
+        "inferred_capture_gaps": 0,
+        "largest_missing_gap_ms": 0,
+        "mean_fps_over_measured_intervals": 60.001,
+        "p50_ms": 16.664,
+        "p95_ms": 17.296,
+        "p99_ms": 17.505,
+        "max_ms": 18.044,
+        "over_33_333ms_frames": 0,
+        "over_50ms_frames": 0,
+        "over_100ms_frames": 0,
+        "intervals_reconstructed_from_event_qpc": 0
+      },
+      "memory": {
+        "samples": 146,
+        "working_set_B": {
+          "first": 1949425664,
+          "last": 1948946432,
+          "min": 1946771456,
+          "median": 1948569600.0,
+          "peak": 1950187520,
+          "delta": -479232
+        },
+        "private_B": {
+          "first": 2191519744,
+          "last": 2190639104,
+          "min": 2188865536,
+          "median": 2190577664.0,
+          "peak": 2192863232,
+          "delta": -880640
+        },
+        "process_lifetime_peak_working_set_B": 1967001600
+      },
+      "native_samples": 54,
+      "object_peaks": {
+        "peak_enemies": 18,
+        "peak_projectiles": 3,
+        "peak_particles": 19
+      }
+    },
+    {
+      "from_s": 1320.0,
+      "to_s": 1380.0,
+      "frames": {
+        "count": 3599,
+        "segment_seconds": 60.0,
+        "covered_seconds": 59.9823,
+        "coverage_pct": 99.97,
+        "first_interval_start_s": 0.00675,
+        "last_present_to_segment_end_s": 0.01098,
+        "inferred_capture_gaps": 0,
+        "largest_missing_gap_ms": 0,
+        "mean_fps_over_measured_intervals": 60.001,
+        "p50_ms": 16.669,
+        "p95_ms": 17.292,
+        "p99_ms": 17.489,
+        "max_ms": 18.126,
+        "over_33_333ms_frames": 0,
+        "over_50ms_frames": 0,
+        "over_100ms_frames": 0,
+        "intervals_reconstructed_from_event_qpc": 0
+      },
+      "memory": {
+        "samples": 146,
+        "working_set_B": {
+          "first": 1948405760,
+          "last": 1945862144,
+          "min": 1945862144,
+          "median": 1949401088.0,
+          "peak": 1956438016,
+          "delta": -2543616
+        },
+        "private_B": {
+          "first": 2191015936,
+          "last": 2190135296,
+          "min": 2190135296,
+          "median": 2192433152.0,
+          "peak": 2206105600,
+          "delta": -880640
+        },
+        "process_lifetime_peak_working_set_B": 1967001600
+      },
+      "native_samples": 54,
+      "object_peaks": {
+        "peak_enemies": 25,
+        "peak_projectiles": 3,
+        "peak_particles": 19
+      }
+    },
+    {
+      "from_s": 1380.0,
+      "to_s": 1440.0,
+      "frames": {
+        "count": 3599,
+        "segment_seconds": 60.0,
+        "covered_seconds": 59.9823,
+        "coverage_pct": 99.97,
+        "first_interval_start_s": 0.00581,
+        "last_present_to_segment_end_s": 0.01189,
+        "inferred_capture_gaps": 0,
+        "largest_missing_gap_ms": 0,
+        "mean_fps_over_measured_intervals": 60.001,
+        "p50_ms": 16.666,
+        "p95_ms": 17.143,
+        "p99_ms": 17.428,
+        "max_ms": 18.046,
+        "over_33_333ms_frames": 0,
+        "over_50ms_frames": 0,
+        "over_100ms_frames": 0,
+        "intervals_reconstructed_from_event_qpc": 0
+      },
+      "memory": {
+        "samples": 146,
+        "working_set_B": {
+          "first": 1945862144,
+          "last": 1948356608,
+          "min": 1945051136,
+          "median": 1947068416.0,
+          "peak": 1950064640,
+          "delta": 2494464
+        },
+        "private_B": {
+          "first": 2190135296,
+          "last": 2193145856,
+          "min": 2189295616,
+          "median": 2191794176.0,
+          "peak": 2194857984,
+          "delta": 3010560
+        },
+        "process_lifetime_peak_working_set_B": 1967001600
+      },
+      "native_samples": 55,
+      "object_peaks": {
+        "peak_enemies": 25,
+        "peak_projectiles": 3,
+        "peak_particles": 18
+      }
+    },
+    {
+      "from_s": 1440.0,
+      "to_s": 1500.0,
+      "frames": {
+        "count": 3599,
+        "segment_seconds": 60.0,
+        "covered_seconds": 59.9823,
+        "coverage_pct": 99.971,
+        "first_interval_start_s": 0.00461,
+        "last_present_to_segment_end_s": 0.01304,
+        "inferred_capture_gaps": 0,
+        "largest_missing_gap_ms": 0,
+        "mean_fps_over_measured_intervals": 60.001,
+        "p50_ms": 16.666,
+        "p95_ms": 17.119,
+        "p99_ms": 17.371,
+        "max_ms": 17.966,
+        "over_33_333ms_frames": 0,
+        "over_50ms_frames": 0,
+        "over_100ms_frames": 0,
+        "intervals_reconstructed_from_event_qpc": 0
+      },
+      "memory": {
+        "samples": 146,
+        "working_set_B": {
+          "first": 1948356608,
+          "last": 1958035456,
+          "min": 1947508736,
+          "median": 1953611776.0,
+          "peak": 1958526976,
+          "delta": 9678848
+        },
+        "private_B": {
+          "first": 2193145856,
+          "last": 2200555520,
+          "min": 2192257024,
+          "median": 2196107264.0,
+          "peak": 2201059328,
+          "delta": 7409664
+        },
+        "process_lifetime_peak_working_set_B": 1967001600
+      },
+      "native_samples": 56,
+      "object_peaks": {
+        "peak_enemies": 27,
+        "peak_projectiles": 3,
+        "peak_particles": 23
+      }
+    },
+    {
+      "from_s": 1500.0,
+      "to_s": 1560.0,
+      "frames": {
+        "count": 3598,
+        "segment_seconds": 60.0,
+        "covered_seconds": 59.9822,
+        "coverage_pct": 99.97,
+        "first_interval_start_s": 0.00372,
+        "last_present_to_segment_end_s": 0.01409,
+        "inferred_capture_gaps": 0,
+        "largest_missing_gap_ms": 0,
+        "mean_fps_over_measured_intervals": 59.984,
+        "p50_ms": 16.667,
+        "p95_ms": 16.846,
+        "p99_ms": 17.315,
+        "max_ms": 47.138,
+        "over_33_333ms_frames": 1,
+        "over_50ms_frames": 0,
+        "over_100ms_frames": 0,
+        "intervals_reconstructed_from_event_qpc": 0
+      },
+      "memory": {
+        "samples": 146,
+        "working_set_B": {
+          "first": 1957969920,
+          "last": 1959579648,
+          "min": 1955168256,
+          "median": 1958111232.0,
+          "peak": 1973329920,
+          "delta": 1609728
+        },
+        "private_B": {
+          "first": 2200489984,
+          "last": 2203271168,
+          "min": 2197680128,
+          "median": 2200604672.0,
+          "peak": 2219704320,
+          "delta": 2781184
+        },
+        "process_lifetime_peak_working_set_B": 1978519552
+      },
+      "native_samples": 59,
+      "object_peaks": {
+        "peak_enemies": 28,
+        "peak_projectiles": 4,
+        "peak_particles": 23
+      }
+    },
+    {
+      "from_s": 1560.0,
+      "to_s": 1620.0,
+      "frames": {
+        "count": 3599,
+        "segment_seconds": 60.0,
+        "covered_seconds": 59.9823,
+        "coverage_pct": 99.97,
+        "first_interval_start_s": 0.00258,
+        "last_present_to_segment_end_s": 0.01516,
+        "inferred_capture_gaps": 0,
+        "largest_missing_gap_ms": 0,
+        "mean_fps_over_measured_intervals": 60.001,
+        "p50_ms": 16.665,
+        "p95_ms": 16.836,
+        "p99_ms": 17.205,
+        "max_ms": 21.621,
+        "over_33_333ms_frames": 0,
+        "over_50ms_frames": 0,
+        "over_100ms_frames": 0,
+        "intervals_reconstructed_from_event_qpc": 0
+      },
+      "memory": {
+        "samples": 145,
+        "working_set_B": {
+          "first": 1959579648,
+          "last": 1952555008,
+          "min": 1952555008,
+          "median": 1954762752,
+          "peak": 1959579648,
+          "delta": -7024640
+        },
+        "private_B": {
+          "first": 2203271168,
+          "last": 2194337792,
+          "min": 2194337792,
+          "median": 2196586496,
+          "peak": 2203271168,
+          "delta": -8933376
+        },
+        "process_lifetime_peak_working_set_B": 1978519552
+      },
+      "native_samples": 56,
+      "object_peaks": {
+        "peak_enemies": 28,
+        "peak_projectiles": 4,
+        "peak_particles": 20
+      }
+    },
+    {
+      "from_s": 1620.0,
+      "to_s": 1680.0,
+      "frames": {
+        "count": 3599,
+        "segment_seconds": 60.0,
+        "covered_seconds": 59.9823,
+        "coverage_pct": 99.971,
+        "first_interval_start_s": 0.0015,
+        "last_present_to_segment_end_s": 0.01614,
+        "inferred_capture_gaps": 0,
+        "largest_missing_gap_ms": 0,
+        "mean_fps_over_measured_intervals": 60.001,
+        "p50_ms": 16.663,
+        "p95_ms": 16.829,
+        "p99_ms": 17.092,
+        "max_ms": 25.091,
+        "over_33_333ms_frames": 0,
+        "over_50ms_frames": 0,
+        "over_100ms_frames": 0,
+        "intervals_reconstructed_from_event_qpc": 0
+      },
+      "memory": {
+        "samples": 146,
+        "working_set_B": {
+          "first": 1952555008,
+          "last": 1953796096,
+          "min": 1952555008,
+          "median": 1955045376.0,
+          "peak": 1964654592,
+          "delta": 1241088
+        },
+        "private_B": {
+          "first": 2194337792,
+          "last": 2197422080,
+          "min": 2194337792,
+          "median": 2197731328.0,
+          "peak": 2212536320,
+          "delta": 3084288
+        },
+        "process_lifetime_peak_working_set_B": 1978519552
+      },
+      "native_samples": 56,
+      "object_peaks": {
+        "peak_enemies": 12,
+        "peak_projectiles": 1,
+        "peak_particles": 4
+      }
+    },
+    {
+      "from_s": 1680.0,
+      "to_s": 1740.0,
+      "frames": {
+        "count": 3600,
+        "segment_seconds": 60.0,
+        "covered_seconds": 59.9989,
+        "coverage_pct": 99.998,
+        "first_interval_start_s": 0.00051,
+        "last_present_to_segment_end_s": 0.00059,
+        "inferred_capture_gaps": 0,
+        "largest_missing_gap_ms": 0,
+        "mean_fps_over_measured_intervals": 60.001,
+        "p50_ms": 16.666,
+        "p95_ms": 16.844,
+        "p99_ms": 17.25,
+        "max_ms": 17.718,
+        "over_33_333ms_frames": 0,
+        "over_50ms_frames": 0,
+        "over_100ms_frames": 0,
+        "intervals_reconstructed_from_event_qpc": 0
+      },
+      "memory": {
+        "samples": 146,
+        "working_set_B": {
+          "first": 1953796096,
+          "last": 1953001472,
+          "min": 1952546816,
+          "median": 1952854016.0,
+          "peak": 1954926592,
+          "delta": -794624
+        },
+        "private_B": {
+          "first": 2197422080,
+          "last": 2196955136,
+          "min": 2196406272,
+          "median": 2196785152.0,
+          "peak": 2198880256,
+          "delta": -466944
+        },
+        "process_lifetime_peak_working_set_B": 1978519552
+      },
+      "native_samples": 53,
+      "object_peaks": {
+        "peak_enemies": 12,
+        "peak_projectiles": 1,
+        "peak_particles": 4
+      }
+    },
+    {
+      "from_s": 1740.0,
+      "to_s": 1800.0,
+      "frames": {
+        "count": 3599,
+        "segment_seconds": 60.0,
+        "covered_seconds": 59.9824,
+        "coverage_pct": 99.971,
+        "first_interval_start_s": 0.01607,
+        "last_present_to_segment_end_s": 0.00158,
+        "inferred_capture_gaps": 0,
+        "largest_missing_gap_ms": 0,
+        "mean_fps_over_measured_intervals": 60.001,
+        "p50_ms": 16.665,
+        "p95_ms": 16.854,
+        "p99_ms": 17.237,
+        "max_ms": 17.862,
+        "over_33_333ms_frames": 0,
+        "over_50ms_frames": 0,
+        "over_100ms_frames": 0,
+        "intervals_reconstructed_from_event_qpc": 0
+      },
+      "memory": {
+        "samples": 146,
+        "working_set_B": {
+          "first": 1952894976,
+          "last": 1954791424,
+          "min": 1952886784,
+          "median": 1954439168.0,
+          "peak": 1957691392,
+          "delta": 1896448
+        },
+        "private_B": {
+          "first": 2196848640,
+          "last": 2200018944,
+          "min": 2196840448,
+          "median": 2199019520.0,
+          "peak": 2203758592,
+          "delta": 3170304
+        },
+        "process_lifetime_peak_working_set_B": 1978519552
+      },
+      "native_samples": 53,
+      "object_peaks": {
+        "peak_enemies": 18,
+        "peak_projectiles": 3,
+        "peak_particles": 15
+      }
+    },
+    {
+      "from_s": 1800.0,
+      "to_s": 1860.0,
+      "frames": {
+        "count": 3599,
+        "segment_seconds": 60.0,
+        "covered_seconds": 59.9822,
+        "coverage_pct": 99.97,
+        "first_interval_start_s": 0.01516,
+        "last_present_to_segment_end_s": 0.00269,
+        "inferred_capture_gaps": 0,
+        "largest_missing_gap_ms": 0,
+        "mean_fps_over_measured_intervals": 60.001,
+        "p50_ms": 16.668,
+        "p95_ms": 16.839,
+        "p99_ms": 16.936,
+        "max_ms": 17.378,
+        "over_33_333ms_frames": 0,
+        "over_50ms_frames": 0,
+        "over_100ms_frames": 0,
+        "intervals_reconstructed_from_event_qpc": 0
+      },
+      "memory": {
+        "samples": 147,
+        "working_set_B": {
+          "first": 1954791424,
+          "last": 1955627008,
+          "min": 1954684928,
+          "median": 1955942400,
+          "peak": 1957421056,
+          "delta": 835584
+        },
+        "private_B": {
+          "first": 2200018944,
+          "last": 2200043520,
+          "min": 2199117824,
+          "median": 2201051136,
+          "peak": 2203332608,
+          "delta": 24576
+        },
+        "process_lifetime_peak_working_set_B": 1978519552
+      },
+      "native_samples": 54,
+      "object_peaks": {
+        "peak_enemies": 18,
+        "peak_projectiles": 3,
+        "peak_particles": 19
+      }
+    },
+    {
+      "from_s": 1860.0,
+      "to_s": 1920.0,
+      "frames": {
+        "count": 3599,
+        "segment_seconds": 60.0,
+        "covered_seconds": 59.9822,
+        "coverage_pct": 99.97,
+        "first_interval_start_s": 0.01409,
+        "last_present_to_segment_end_s": 0.00373,
+        "inferred_capture_gaps": 0,
+        "largest_missing_gap_ms": 0,
+        "mean_fps_over_measured_intervals": 60.001,
+        "p50_ms": 16.668,
+        "p95_ms": 16.851,
+        "p99_ms": 17.133,
+        "max_ms": 17.994,
+        "over_33_333ms_frames": 0,
+        "over_50ms_frames": 0,
+        "over_100ms_frames": 0,
+        "intervals_reconstructed_from_event_qpc": 0
+      },
+      "memory": {
+        "samples": 146,
+        "working_set_B": {
+          "first": 1955627008,
+          "last": 1958019072,
+          "min": 1955520512,
+          "median": 1957539840.0,
+          "peak": 1966424064,
+          "delta": 2392064
+        },
+        "private_B": {
+          "first": 2200043520,
+          "last": 2201915392,
+          "min": 2199928832,
+          "median": 2201714688.0,
+          "peak": 2213998592,
+          "delta": 1871872
+        },
+        "process_lifetime_peak_working_set_B": 1978519552
+      },
+      "native_samples": 57,
+      "object_peaks": {
+        "peak_enemies": 25,
+        "peak_projectiles": 3,
+        "peak_particles": 20
+      }
+    },
+    {
+      "from_s": 1920.0,
+      "to_s": 1980.0,
+      "frames": {
+        "count": 3599,
+        "segment_seconds": 60.0,
+        "covered_seconds": 59.9829,
+        "coverage_pct": 99.972,
+        "first_interval_start_s": 0.01298,
+        "last_present_to_segment_end_s": 0.0041,
+        "inferred_capture_gaps": 0,
+        "largest_missing_gap_ms": 0,
+        "mean_fps_over_measured_intervals": 60.0,
+        "p50_ms": 16.665,
+        "p95_ms": 16.906,
+        "p99_ms": 17.294,
+        "max_ms": 18.36,
+        "over_33_333ms_frames": 0,
+        "over_50ms_frames": 0,
+        "over_100ms_frames": 0,
+        "intervals_reconstructed_from_event_qpc": 0
+      },
+      "memory": {
+        "samples": 146,
+        "working_set_B": {
+          "first": 1957953536,
+          "last": 1957994496,
+          "min": 1956708352,
+          "median": 1958100992.0,
+          "peak": 1959927808,
+          "delta": 40960
+        },
+        "private_B": {
+          "first": 2201849856,
+          "last": 2202472448,
+          "min": 2200604672,
+          "median": 2202193920.0,
+          "peak": 2204327936,
+          "delta": 622592
+        },
+        "process_lifetime_peak_working_set_B": 1978519552
+      },
+      "native_samples": 58,
+      "object_peaks": {
+        "peak_enemies": 25,
+        "peak_projectiles": 4,
+        "peak_particles": 22
+      }
+    },
+    {
+      "from_s": 1980.0,
+      "to_s": 2040.0,
+      "frames": {
+        "count": 3599,
+        "segment_seconds": 60.0,
+        "covered_seconds": 59.9822,
+        "coverage_pct": 99.97,
+        "first_interval_start_s": 0.01197,
+        "last_present_to_segment_end_s": 0.00583,
+        "inferred_capture_gaps": 0,
+        "largest_missing_gap_ms": 0,
+        "mean_fps_over_measured_intervals": 60.001,
+        "p50_ms": 16.665,
+        "p95_ms": 17.267,
+        "p99_ms": 17.485,
+        "max_ms": 18.038,
+        "over_33_333ms_frames": 0,
+        "over_50ms_frames": 0,
+        "over_100ms_frames": 0,
+        "intervals_reconstructed_from_event_qpc": 0
+      },
+      "memory": {
+        "samples": 146,
+        "working_set_B": {
+          "first": 1957896192,
+          "last": 1961476096,
+          "min": 1957158912,
+          "median": 1961443328.0,
+          "peak": 1966026752,
+          "delta": 3579904
+        },
+        "private_B": {
+          "first": 2202374144,
+          "last": 2207006720,
+          "min": 2201636864,
+          "median": 2206859264.0,
+          "peak": 2211012608,
+          "delta": 4632576
+        },
+        "process_lifetime_peak_working_set_B": 1978519552
+      },
+      "native_samples": 56,
+      "object_peaks": {
+        "peak_enemies": 28,
+        "peak_projectiles": 4,
+        "peak_particles": 21
+      }
+    },
+    {
+      "from_s": 2040.0,
+      "to_s": 2100.0,
+      "frames": {
+        "count": 3599,
+        "segment_seconds": 60.0,
+        "covered_seconds": 59.9823,
+        "coverage_pct": 99.971,
+        "first_interval_start_s": 0.01093,
+        "last_present_to_segment_end_s": 0.00677,
+        "inferred_capture_gaps": 0,
+        "largest_missing_gap_ms": 0,
+        "mean_fps_over_measured_intervals": 60.001,
+        "p50_ms": 16.665,
+        "p95_ms": 16.852,
+        "p99_ms": 17.455,
+        "max_ms": 17.813,
+        "over_33_333ms_frames": 0,
+        "over_50ms_frames": 0,
+        "over_100ms_frames": 0,
+        "intervals_reconstructed_from_event_qpc": 0
+      },
+      "memory": {
+        "samples": 146,
+        "working_set_B": {
+          "first": 1961349120,
+          "last": 1970360320,
+          "min": 1959784448,
+          "median": 1964865536.0,
+          "peak": 1977868288,
+          "delta": 9011200
+        },
+        "private_B": {
+          "first": 2206875648,
+          "last": 2217238528,
+          "min": 2205327360,
+          "median": 2209148928.0,
+          "peak": 2227777536,
+          "delta": 10362880
+        },
+        "process_lifetime_peak_working_set_B": 1982926848
+      },
+      "native_samples": 55,
+      "object_peaks": {
+        "peak_enemies": 30,
+        "peak_projectiles": 4,
+        "peak_particles": 23
+      }
+    },
+    {
+      "from_s": 2100.0,
+      "to_s": 2160.0,
+      "frames": {
+        "count": 3599,
+        "segment_seconds": 60.0,
+        "covered_seconds": 59.9822,
+        "coverage_pct": 99.97,
+        "first_interval_start_s": 0.0099,
+        "last_present_to_segment_end_s": 0.00789,
+        "inferred_capture_gaps": 0,
+        "largest_missing_gap_ms": 0,
+        "mean_fps_over_measured_intervals": 60.001,
+        "p50_ms": 16.665,
+        "p95_ms": 16.829,
+        "p99_ms": 17.169,
+        "max_ms": 17.973,
+        "over_33_333ms_frames": 0,
+        "over_50ms_frames": 0,
+        "over_100ms_frames": 0,
+        "intervals_reconstructed_from_event_qpc": 0
+      },
+      "memory": {
+        "samples": 145,
+        "working_set_B": {
+          "first": 1969987584,
+          "last": 1963323392,
+          "min": 1960865792,
+          "median": 1966460928,
+          "peak": 1972457472,
+          "delta": -6664192
+        },
+        "private_B": {
+          "first": 2216865792,
+          "last": 2209976320,
+          "min": 2204041216,
+          "median": 2211270656,
+          "peak": 2218668032,
+          "delta": -6889472
+        },
+        "process_lifetime_peak_working_set_B": 1982926848
+      },
+      "native_samples": 52,
+      "object_peaks": {
+        "peak_enemies": 28,
+        "peak_projectiles": 3,
+        "peak_particles": 22
+      }
+    },
+    {
+      "from_s": 2160.0,
+      "to_s": 2163.689,
+      "frames": {
+        "count": 220,
+        "segment_seconds": 3.6892,
+        "covered_seconds": 3.6666,
+        "coverage_pct": 99.389,
+        "first_interval_start_s": 0.00874,
+        "last_present_to_segment_end_s": 0.0138,
+        "inferred_capture_gaps": 0,
+        "largest_missing_gap_ms": 0,
+        "mean_fps_over_measured_intervals": 60.001,
+        "p50_ms": 16.665,
+        "p95_ms": 16.872,
+        "p99_ms": 17.16,
+        "max_ms": 17.288,
+        "over_33_333ms_frames": 0,
+        "over_50ms_frames": 0,
+        "over_100ms_frames": 0,
+        "intervals_reconstructed_from_event_qpc": 0
+      },
+      "memory": {
+        "samples": 9,
+        "working_set_B": {
+          "first": 1963323392,
+          "last": 1963241472,
+          "min": 1963241472,
+          "median": 1963323392,
+          "peak": 1963323392,
+          "delta": -81920
+        },
+        "private_B": {
+          "first": 2209976320,
+          "last": 2209894400,
+          "min": 2209894400,
+          "median": 2209976320,
+          "peak": 2209976320,
+          "delta": -81920
+        },
+        "process_lifetime_peak_working_set_B": 1982926848
+      },
+      "native_samples": 3,
+      "object_peaks": {
+        "peak_enemies": 0,
+        "peak_projectiles": 0,
+        "peak_particles": 0
+      }
+    }
+  ],
+  "screenshots": [
+    {
+      "stage": "opening",
+      "file": "soak30_308e71b0c0974ab2ae76e24f646a7559_opening.png",
+      "offset_s": 16.869,
+      "size": [
+        1280,
+        695
+      ],
+      "sha256": "581f9a7c1b3112673b020b40e15fdf482ff6446ce37c5a5b92c8bfb8cd9077a5"
+    },
+    {
+      "stage": "r1_early",
+      "file": "soak30_308e71b0c0974ab2ae76e24f646a7559_r1_early.png",
+      "offset_s": 35.4,
+      "size": [
+        1280,
+        695
+      ],
+      "sha256": "7085c1bb6f81316d57317827e77ee46ee3e5e64e91da25376b43e0151e92e6da"
+    },
+    {
+      "stage": "r1_middle",
+      "file": "soak30_308e71b0c0974ab2ae76e24f646a7559_r1_middle.png",
+      "offset_s": 285.2,
+      "size": [
+        1280,
+        695
+      ],
+      "sha256": "7395fd6815ad748f5b26dfe66a96b0c1c25f199ee83581fb394820f877cb6966"
+    },
+    {
+      "stage": "r1_late",
+      "file": "soak30_308e71b0c0974ab2ae76e24f646a7559_r1_late.png",
+      "offset_s": 442.402,
+      "size": [
+        1280,
+        695
+      ],
+      "sha256": "04ca0a7aa5082ff478ef2b21594fec9d3a579e0454227aad17ef586d7cbe5774"
+    },
+    {
+      "stage": "r2_early",
+      "file": "soak30_308e71b0c0974ab2ae76e24f646a7559_r2_early.png",
+      "offset_s": 575.373,
+      "size": [
+        1280,
+        695
+      ],
+      "sha256": "b5cd99c99104925e1e037c25a099aaf6c409472113d97d3892bbb32490ca9cf4"
+    },
+    {
+      "stage": "r2_middle",
+      "file": "soak30_308e71b0c0974ab2ae76e24f646a7559_r2_middle.png",
+      "offset_s": 825.162,
+      "size": [
+        1280,
+        695
+      ],
+      "sha256": "4fd03d15f3336e751c8563579f0f8420251ae98f23b6be73af5f90b32cd51fef"
+    },
+    {
+      "stage": "middle",
+      "file": "soak30_308e71b0c0974ab2ae76e24f646a7559_middle.png",
+      "offset_s": 900.057,
+      "size": [
+        1280,
+        695
+      ],
+      "sha256": "393b5321c67e1f7e62e3f4814acf95aeba79056095c306bdf94fbc5fdd002cae"
+    },
+    {
+      "stage": "r2_late",
+      "file": "soak30_308e71b0c0974ab2ae76e24f646a7559_r2_late.png",
+      "offset_s": 983.011,
+      "size": [
+        1280,
+        695
+      ],
+      "sha256": "898dc256572f14bff1e500c1e85ef73951f0247434fbbd56d433dadb41722d48"
+    },
+    {
+      "stage": "r3_early",
+      "file": "soak30_308e71b0c0974ab2ae76e24f646a7559_r3_early.png",
+      "offset_s": 1115.4,
+      "size": [
+        1280,
+        695
+      ],
+      "sha256": "739c37636088e9adca1edb3be6a22c892093f56060161e7adf13ac9b593845b1"
+    },
+    {
+      "stage": "r3_middle",
+      "file": "soak30_308e71b0c0974ab2ae76e24f646a7559_r3_middle.png",
+      "offset_s": 1365.194,
+      "size": [
+        1280,
+        695
+      ],
+      "sha256": "9b80cd6096a08689346b6ceb5639fbb54beae647d1439f1756f1eecb66d5d037"
+    },
+    {
+      "stage": "r3_late",
+      "file": "soak30_308e71b0c0974ab2ae76e24f646a7559_r3_late.png",
+      "offset_s": 1522.406,
+      "size": [
+        1280,
+        695
+      ],
+      "sha256": "44657ca52574e9e6af90bca1471403837972833bf7627166aa1825563c56c4fa"
+    },
+    {
+      "stage": "r4_early",
+      "file": "soak30_308e71b0c0974ab2ae76e24f646a7559_r4_early.png",
+      "offset_s": 1655.328,
+      "size": [
+        1280,
+        695
+      ],
+      "sha256": "b6bf72d923d9704df9ca1807040ad826897ff48d241b2fed8289936b51e1abb6"
+    },
+    {
+      "stage": "r4_middle",
+      "file": "soak30_308e71b0c0974ab2ae76e24f646a7559_r4_middle.png",
+      "offset_s": 1906.437,
+      "size": [
+        1280,
+        695
+      ],
+      "sha256": "375baf3ac522a1bce50aa3535113261c7009305063ba39126efbfd3b330f682e"
+    },
+    {
+      "stage": "r4_late",
+      "file": "soak30_308e71b0c0974ab2ae76e24f646a7559_r4_late.png",
+      "offset_s": 2063.633,
+      "size": [
+        1280,
+        695
+      ],
+      "sha256": "ce559dc6630c2d669063a6233d392523448f924f4840858059ce5ed5c3dba83e"
+    },
+    {
+      "stage": "final",
+      "file": "soak30_308e71b0c0974ab2ae76e24f646a7559_final.png",
+      "offset_s": 2163.689,
+      "size": [
+        1280,
+        695
+      ],
+      "sha256": "c9a75a105be9c342d6fe8789f044e7bf29da256da8df78668ea75475820904a7"
+    }
+  ],
+  "scope": "占位资源、原速运行。帧间隔取同一游戏进程主交换链相邻 Present 调用间距 MsBetweenPresents。若原始 SDK 行序存在经无符号回绕和前后间隔共同确认的相邻互换，受影响的三项改用原始呈现事件按 QPC 排序的间距。原行号、原值、重算值及排除这三项的统计在 frame_source 中列出。阶段按最近一次原生阶段采样或场景标记归属。内存在清理标记前后2秒内按当前阶段及局号取中位数，缺少同阶段样本时列出距标记最近的原始读数。连续三个同类时点上升标记为趋势待复核。对象回收和内存走势独立评定，帧耗时及内存性能门槛待定。"
+}

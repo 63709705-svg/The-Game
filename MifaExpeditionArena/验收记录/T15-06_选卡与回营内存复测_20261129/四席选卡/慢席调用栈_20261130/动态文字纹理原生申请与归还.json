@@ -1,0 +1,125 @@
+{
+  "image_sha256": "e0ea7374ebf15da0c45bf7572b66b8b60f9c988035ed1a065a2e22b0f920d6ed",
+  "clock": "static PE; real stall stack and input byte counts are separate evidence",
+  "allocation": [
+    [
+      "0xa14f89",
+      "mov",
+      "edx, 0x10"
+    ],
+    [
+      "0xa14f8e",
+      "mov",
+      "rcx, qword ptr [rcx + 0x48]"
+    ],
+    [
+      "0xa14f92",
+      "call",
+      "0xefd730"
+    ],
+    [
+      "0xefd74a",
+      "lea",
+      "eax, [rbx + 8]"
+    ],
+    [
+      "0xefd74d",
+      "cmp",
+      "rdx, rax"
+    ],
+    [
+      "0xefd750",
+      "cmova",
+      "rax, rdx"
+    ],
+    [
+      "0xefd754",
+      "lea",
+      "rdi, [rax - 1]"
+    ],
+    [
+      "0xefd758",
+      "lea",
+      "rax, [rcx + 8]"
+    ],
+    [
+      "0xefd75c",
+      "add",
+      "rax, rdi"
+    ],
+    [
+      "0xefd771",
+      "mov",
+      "rcx, rax"
+    ],
+    [
+      "0xefd774",
+      "call",
+      "0xefcf20"
+    ],
+    [
+      "0xefcf20",
+      "jmp",
+      "0xf16b40"
+    ],
+    [
+      "0xf16b46",
+      "mov",
+      "rbx, rcx"
+    ],
+    [
+      "0xf16b79",
+      "mov",
+      "r8, rbx"
+    ],
+    [
+      "0xf16b7e",
+      "call",
+      "qword ptr [rip + 0x391daf4]",
+      "0x4834678",
+      "KERNEL32.dll!HeapAlloc"
+    ]
+  ],
+  "requested_native_B": [
+    524311,
+    1048599,
+    2097175,
+    4194327,
+    8388631
+  ],
+  "release": [
+    [
+      "0xa15072",
+      "mov",
+      "rcx, r14"
+    ],
+    [
+      "0xa15075",
+      "call",
+      "0xefd700"
+    ],
+    [
+      "0xefd70d",
+      "mov",
+      "rcx, qword ptr [rcx - 8]"
+    ],
+    [
+      "0xefd711",
+      "call",
+      "0xefcd80"
+    ],
+    [
+      "0xefcd80",
+      "jmp",
+      "0xf16ae0"
+    ],
+    [
+      "0xf16af6",
+      "call",
+      "qword ptr [rip + 0x391dadc]",
+      "0x48345d8",
+      "KERNEL32.dll!HeapFree"
+    ]
+  ],
+  "limit": "The PE proves a call through those imports. A specific live allocation and lifetime require the event and stack from the same room."
+}

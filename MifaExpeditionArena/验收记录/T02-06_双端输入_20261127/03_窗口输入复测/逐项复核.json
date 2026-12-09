@@ -1,0 +1,794 @@
+{
+  "protocol": "T02-06",
+  "units": "cm, 20 Hz",
+  "rules": {
+    "speed_relative_tolerance": 0.05,
+    "stop_stable_cm": 1.0,
+    "stop_latency_ticks": 2,
+    "wall_stable_cm": 5.0,
+    "choice_position_cm": 1.0,
+    "peer_agreement_cm": 0.1
+  },
+  "files": {
+    "P1": {
+      "file": "lua_player01_test_account1.log",
+      "run": "9d01d37856764c13b3804fb68ec0a744",
+      "sha256": "2b23bebebe6001324514fac559231747da2f2fcc87d17d620e79cabb25c87b74"
+    },
+    "P2": {
+      "file": "lua_player02_test_account2.log",
+      "run": "9d01d37856764c13b3804fb68ec0a744",
+      "sha256": "78aba90b246fdf03d40bafb15120c972c8ba37860368372bc0a48879ae4bc7f1"
+    }
+  },
+  "clients": {
+    "P1": {
+      "scenario_card_input": "external_mouse",
+      "suite_end": {
+        "status": "证据不足",
+        "reason": "缺少唯一的完整开始或正常结束标记",
+        "errors": [
+          ".../maps/EntryMap/script/mifa_native_scenario.lua:22:_two_ui_submissions"
+        ]
+      },
+      "owner_edges": {
+        "status": "通过",
+        "local_key_edges": 10,
+        "source": "local_handler_injection"
+      },
+      "native_choice_trace": {
+        "INPAIR_CARD_READY": [
+          {
+            "line": 991,
+            "log_time": "11-27 22:11:35.533",
+            "tick": "460",
+            "seat": "1",
+            "index": "1",
+            "batch": "r1.level2",
+            "option": "UG_006",
+            "x": "682.00",
+            "y": "555.00",
+            "width": "1920",
+            "height": "1080"
+          }
+        ],
+        "CHOICE_INPUT_SENT": [],
+        "CHOICE_INPUT_SYNC": [],
+        "INPAIR_ERROR": [
+          {
+            "line": 10683,
+            "log_time": "11-27 22:15:37.433",
+            "tick": "505",
+            "detail": ".../maps/EntryMap/script/mifa_native_scenario.lua:22:_two_ui_submissions"
+          }
+        ]
+      },
+      "P1": {
+        "speed": {
+          "status": "通过",
+          "duration_s": 1,
+          "comparable_conditions": true,
+          "direction_difference_deg": 45.0,
+          "ratio": 1.00001,
+          "axis": {
+            "ticks": [
+              38,
+              58
+            ],
+            "mask": 1,
+            "source": "injected",
+            "start_xy_cm": [
+              573.333,
+              800.0
+            ],
+            "end_xy_cm": [
+              773.333,
+              800.0
+            ],
+            "displacement_cm": 200.0,
+            "path_cm": 200.0,
+            "native_speeds_cm_s": [
+              200.0
+            ],
+            "road_states": [
+              0
+            ]
+          },
+          "diagonal": {
+            "ticks": [
+              131,
+              151
+            ],
+            "mask": 9,
+            "source": "injected",
+            "start_xy_cm": [
+              558.521,
+              851.854
+            ],
+            "end_xy_cm": [
+              699.943,
+              993.276
+            ],
+            "displacement_cm": 200.001,
+            "path_cm": 200.001,
+            "native_speeds_cm_s": [
+              200.0
+            ],
+            "road_states": [
+              0
+            ]
+          }
+        },
+        "stop_axis": {
+          "status": "通过",
+          "release_tick": 64,
+          "first_sample_tick": 65,
+          "input_source": "injected",
+          "settled_after_ticks": 1,
+          "settled_after_ms": 50,
+          "max_travel_after_release_cm": 0.0,
+          "stable_window_steps": [
+            7,
+            25
+          ],
+          "stable_diameter_cm": 0
+        },
+        "stop_diagonal": {
+          "status": "通过",
+          "release_tick": 158,
+          "first_sample_tick": 158,
+          "input_source": "injected",
+          "settled_after_ticks": 1,
+          "settled_after_ms": 50,
+          "max_travel_after_release_cm": 6.667,
+          "stable_window_steps": [
+            7,
+            25
+          ],
+          "stable_diameter_cm": 0
+        },
+        "wall_ns": {
+          "status": "通过",
+          "side": "north",
+          "pressed_mask": 1,
+          "samples": 90,
+          "stable_samples": 30,
+          "stable_tick_range": [
+            260,
+            289
+          ],
+          "advance_cm": 253.333,
+          "min_gap_cm": 46.667,
+          "stable_gap_range_cm": [
+            46.667,
+            46.667
+          ],
+          "normal_range_cm": 0.0,
+          "position_diameter_cm": 0,
+          "native_moving_state_transitions": 0
+        },
+        "wall_ew": {
+          "status": "通过",
+          "side": "east",
+          "pressed_mask": 8,
+          "samples": 90,
+          "stable_samples": 30,
+          "stable_tick_range": [
+            374,
+            403
+          ],
+          "advance_cm": 251.577,
+          "min_gap_cm": 48.423,
+          "stable_gap_range_cm": [
+            48.423,
+            48.423
+          ],
+          "normal_range_cm": 0.0,
+          "position_diameter_cm": 0,
+          "native_moving_state_transitions": 0
+        },
+        "choice": {
+          "status": "证据不足",
+          "reason": "CHOICE_INPUT_SENT {'source': 1, 'origin': 'ui', 'option': 'UG_006'} 要求一条记录，找到 0 条"
+        }
+      },
+      "P2": {
+        "speed": {
+          "status": "通过",
+          "duration_s": 1,
+          "comparable_conditions": true,
+          "direction_difference_deg": 45.0,
+          "ratio": 0.99999,
+          "axis": {
+            "ticks": [
+              38,
+              58
+            ],
+            "mask": 1,
+            "source": "injected",
+            "start_xy_cm": [
+              573.333,
+              1300.0
+            ],
+            "end_xy_cm": [
+              773.333,
+              1300.0
+            ],
+            "displacement_cm": 200.0,
+            "path_cm": 200.0,
+            "native_speeds_cm_s": [
+              200.0
+            ],
+            "road_states": [
+              0
+            ]
+          },
+          "diagonal": {
+            "ticks": [
+              131,
+              151
+            ],
+            "mask": 9,
+            "source": "injected",
+            "start_xy_cm": [
+              556.569,
+              1356.569
+            ],
+            "end_xy_cm": [
+              697.99,
+              1497.99
+            ],
+            "displacement_cm": 199.999,
+            "path_cm": 199.999,
+            "native_speeds_cm_s": [
+              200.0
+            ],
+            "road_states": [
+              0
+            ]
+          }
+        },
+        "stop_axis": {
+          "status": "通过",
+          "release_tick": 64,
+          "first_sample_tick": 65,
+          "input_source": "injected",
+          "settled_after_ticks": 1,
+          "settled_after_ms": 50,
+          "max_travel_after_release_cm": 0.0,
+          "stable_window_steps": [
+            7,
+            25
+          ],
+          "stable_diameter_cm": 0
+        },
+        "stop_diagonal": {
+          "status": "通过",
+          "release_tick": 158,
+          "first_sample_tick": 158,
+          "input_source": "injected",
+          "settled_after_ticks": 1,
+          "settled_after_ms": 50,
+          "max_travel_after_release_cm": 6.667,
+          "stable_window_steps": [
+            7,
+            25
+          ],
+          "stable_diameter_cm": 0
+        },
+        "wall_ns": {
+          "status": "通过",
+          "side": "south",
+          "pressed_mask": 4,
+          "samples": 90,
+          "stable_samples": 30,
+          "stable_tick_range": [
+            260,
+            289
+          ],
+          "advance_cm": 253.333,
+          "min_gap_cm": 46.667,
+          "stable_gap_range_cm": [
+            46.667,
+            46.667
+          ],
+          "normal_range_cm": 0.0,
+          "position_diameter_cm": 0,
+          "native_moving_state_transitions": 0
+        },
+        "wall_ew": {
+          "status": "通过",
+          "side": "west",
+          "pressed_mask": 2,
+          "samples": 90,
+          "stable_samples": 30,
+          "stable_tick_range": [
+            374,
+            403
+          ],
+          "advance_cm": 253.333,
+          "min_gap_cm": 46.667,
+          "stable_gap_range_cm": [
+            46.667,
+            46.667
+          ],
+          "normal_range_cm": 0.0,
+          "position_diameter_cm": 0,
+          "native_moving_state_transitions": 0
+        },
+        "choice": {
+          "status": "证据不足",
+          "reason": "CHOICE_INPUT_SYNC {'source': 2, 'origin': 'ui', 'accepted': 1} 要求一条记录，找到 0 条"
+        }
+      }
+    },
+    "P2": {
+      "scenario_card_input": "external_mouse",
+      "suite_end": {
+        "status": "证据不足",
+        "reason": "缺少唯一的完整开始或正常结束标记",
+        "errors": [
+          ".../maps/EntryMap/script/mifa_native_scenario.lua:22:_two_ui_submissions"
+        ]
+      },
+      "owner_edges": {
+        "status": "通过",
+        "local_key_edges": 10,
+        "source": "local_handler_injection"
+      },
+      "native_choice_trace": {
+        "INPAIR_CARD_READY": [
+          {
+            "line": 987,
+            "log_time": "11-27 22:11:35.533",
+            "tick": "460",
+            "seat": "2",
+            "index": "1",
+            "batch": "r1.level2",
+            "option": "UG_006",
+            "x": "682.00",
+            "y": "555.00",
+            "width": "1920",
+            "height": "1080"
+          }
+        ],
+        "CHOICE_INPUT_SENT": [],
+        "CHOICE_INPUT_SYNC": [],
+        "INPAIR_ERROR": [
+          {
+            "line": 10679,
+            "log_time": "11-27 22:15:37.433",
+            "tick": "505",
+            "detail": ".../maps/EntryMap/script/mifa_native_scenario.lua:22:_two_ui_submissions"
+          }
+        ]
+      },
+      "P1": {
+        "speed": {
+          "status": "通过",
+          "duration_s": 1,
+          "comparable_conditions": true,
+          "direction_difference_deg": 45.0,
+          "ratio": 1.00001,
+          "axis": {
+            "ticks": [
+              38,
+              58
+            ],
+            "mask": 1,
+            "source": "injected",
+            "start_xy_cm": [
+              573.333,
+              800.0
+            ],
+            "end_xy_cm": [
+              773.333,
+              800.0
+            ],
+            "displacement_cm": 200.0,
+            "path_cm": 200.0,
+            "native_speeds_cm_s": [
+              200.0
+            ],
+            "road_states": [
+              0
+            ]
+          },
+          "diagonal": {
+            "ticks": [
+              131,
+              151
+            ],
+            "mask": 9,
+            "source": "injected",
+            "start_xy_cm": [
+              558.521,
+              851.854
+            ],
+            "end_xy_cm": [
+              699.943,
+              993.276
+            ],
+            "displacement_cm": 200.001,
+            "path_cm": 200.001,
+            "native_speeds_cm_s": [
+              200.0
+            ],
+            "road_states": [
+              0
+            ]
+          }
+        },
+        "stop_axis": {
+          "status": "通过",
+          "release_tick": 64,
+          "first_sample_tick": 65,
+          "input_source": "injected",
+          "settled_after_ticks": 1,
+          "settled_after_ms": 50,
+          "max_travel_after_release_cm": 0.0,
+          "stable_window_steps": [
+            7,
+            25
+          ],
+          "stable_diameter_cm": 0
+        },
+        "stop_diagonal": {
+          "status": "通过",
+          "release_tick": 158,
+          "first_sample_tick": 158,
+          "input_source": "injected",
+          "settled_after_ticks": 1,
+          "settled_after_ms": 50,
+          "max_travel_after_release_cm": 6.667,
+          "stable_window_steps": [
+            7,
+            25
+          ],
+          "stable_diameter_cm": 0
+        },
+        "wall_ns": {
+          "status": "通过",
+          "side": "north",
+          "pressed_mask": 1,
+          "samples": 90,
+          "stable_samples": 30,
+          "stable_tick_range": [
+            260,
+            289
+          ],
+          "advance_cm": 253.333,
+          "min_gap_cm": 46.667,
+          "stable_gap_range_cm": [
+            46.667,
+            46.667
+          ],
+          "normal_range_cm": 0.0,
+          "position_diameter_cm": 0,
+          "native_moving_state_transitions": 0
+        },
+        "wall_ew": {
+          "status": "通过",
+          "side": "east",
+          "pressed_mask": 8,
+          "samples": 90,
+          "stable_samples": 30,
+          "stable_tick_range": [
+            374,
+            403
+          ],
+          "advance_cm": 251.577,
+          "min_gap_cm": 48.423,
+          "stable_gap_range_cm": [
+            48.423,
+            48.423
+          ],
+          "normal_range_cm": 0.0,
+          "position_diameter_cm": 0,
+          "native_moving_state_transitions": 0
+        },
+        "choice": {
+          "status": "证据不足",
+          "reason": "CHOICE_INPUT_SYNC {'source': 1, 'origin': 'ui', 'accepted': 1} 要求一条记录，找到 0 条"
+        }
+      },
+      "P2": {
+        "speed": {
+          "status": "通过",
+          "duration_s": 1,
+          "comparable_conditions": true,
+          "direction_difference_deg": 45.0,
+          "ratio": 0.99999,
+          "axis": {
+            "ticks": [
+              38,
+              58
+            ],
+            "mask": 1,
+            "source": "injected",
+            "start_xy_cm": [
+              573.333,
+              1300.0
+            ],
+            "end_xy_cm": [
+              773.333,
+              1300.0
+            ],
+            "displacement_cm": 200.0,
+            "path_cm": 200.0,
+            "native_speeds_cm_s": [
+              200.0
+            ],
+            "road_states": [
+              0
+            ]
+          },
+          "diagonal": {
+            "ticks": [
+              131,
+              151
+            ],
+            "mask": 9,
+            "source": "injected",
+            "start_xy_cm": [
+              556.569,
+              1356.569
+            ],
+            "end_xy_cm": [
+              697.99,
+              1497.99
+            ],
+            "displacement_cm": 199.999,
+            "path_cm": 199.999,
+            "native_speeds_cm_s": [
+              200.0
+            ],
+            "road_states": [
+              0
+            ]
+          }
+        },
+        "stop_axis": {
+          "status": "通过",
+          "release_tick": 64,
+          "first_sample_tick": 65,
+          "input_source": "injected",
+          "settled_after_ticks": 1,
+          "settled_after_ms": 50,
+          "max_travel_after_release_cm": 0.0,
+          "stable_window_steps": [
+            7,
+            25
+          ],
+          "stable_diameter_cm": 0
+        },
+        "stop_diagonal": {
+          "status": "通过",
+          "release_tick": 158,
+          "first_sample_tick": 158,
+          "input_source": "injected",
+          "settled_after_ticks": 1,
+          "settled_after_ms": 50,
+          "max_travel_after_release_cm": 6.667,
+          "stable_window_steps": [
+            7,
+            25
+          ],
+          "stable_diameter_cm": 0
+        },
+        "wall_ns": {
+          "status": "通过",
+          "side": "south",
+          "pressed_mask": 4,
+          "samples": 90,
+          "stable_samples": 30,
+          "stable_tick_range": [
+            260,
+            289
+          ],
+          "advance_cm": 253.333,
+          "min_gap_cm": 46.667,
+          "stable_gap_range_cm": [
+            46.667,
+            46.667
+          ],
+          "normal_range_cm": 0.0,
+          "position_diameter_cm": 0,
+          "native_moving_state_transitions": 0
+        },
+        "wall_ew": {
+          "status": "通过",
+          "side": "west",
+          "pressed_mask": 2,
+          "samples": 90,
+          "stable_samples": 30,
+          "stable_tick_range": [
+            374,
+            403
+          ],
+          "advance_cm": 253.333,
+          "min_gap_cm": 46.667,
+          "stable_gap_range_cm": [
+            46.667,
+            46.667
+          ],
+          "normal_range_cm": 0.0,
+          "position_diameter_cm": 0,
+          "native_moving_state_transitions": 0
+        },
+        "choice": {
+          "status": "证据不足",
+          "reason": "CHOICE_INPUT_SENT {'source': 2, 'origin': 'ui', 'option': 'UG_006'} 要求一条记录，找到 0 条"
+        }
+      }
+    }
+  },
+  "run": "9d01d37856764c13b3804fb68ec0a744",
+  "agreement": {
+    "status": "通过",
+    "shared_actor_samples": 10340,
+    "different_ticks": 0,
+    "max_peer_error_cm": 0.0
+  },
+  "os_clicks": {
+    "status": "证据不足",
+    "reason": "CHOICE_INPUT_SENT {'source': 1, 'origin': 'ui', 'option': 'UG_006'} 要求一条记录，找到 0 条"
+  },
+  "captures": {
+    "status": "通过",
+    "images": {
+      "inpair_9d01d37856764c13b3804fb68ec0a744_p1_camp.png": {
+        "tick": 0,
+        "width": 1280,
+        "height": 720,
+        "sha256": "b50662614f942a08a2eae7d252fe7ab343028a9192e32e6f49ae59baa8ce9b96"
+      },
+      "inpair_9d01d37856764c13b3804fb68ec0a744_p1_axis.png": {
+        "tick": 64,
+        "width": 1280,
+        "height": 720,
+        "sha256": "5335350da53c4079da85ef9221b86ea502a50f5479e1a72e235ddfeda048facd"
+      },
+      "inpair_9d01d37856764c13b3804fb68ec0a744_p1_stop_axis.png": {
+        "tick": 94,
+        "width": 1280,
+        "height": 720,
+        "sha256": "956659ad845420740b2f877eeddd1b70b760b74d6f5c9e6e3a432bceb66edfdc"
+      },
+      "inpair_9d01d37856764c13b3804fb68ec0a744_p1_diagonal.png": {
+        "tick": 157,
+        "width": 1280,
+        "height": 720,
+        "sha256": "115b60f807a83d4bc337adb0efc73aa097a81125ec7403ca3c4c59d379f67518"
+      },
+      "inpair_9d01d37856764c13b3804fb68ec0a744_p1_stop_diagonal.png": {
+        "tick": 187,
+        "width": 1280,
+        "height": 720,
+        "sha256": "3063b1ac90776ceb6dc4a8a8ce7fa0f4f97fedb048650ea12612250f65ab959d"
+      },
+      "inpair_9d01d37856764c13b3804fb68ec0a744_p1_wall_ns.png": {
+        "tick": 289,
+        "width": 1280,
+        "height": 720,
+        "sha256": "b1ac5366e68e0569a412e84e1c6ab9def1206c0d2d9f1af3258157412cdbb569"
+      },
+      "inpair_9d01d37856764c13b3804fb68ec0a744_p1_wall_ew.png": {
+        "tick": 403,
+        "width": 1280,
+        "height": 720,
+        "sha256": "b2ee6900032ce3aaca546ba892fa83394e5bd48e253da5902fa3e293a10b012a"
+      },
+      "inpair_9d01d37856764c13b3804fb68ec0a744_p1_card_open.png": {
+        "tick": 460,
+        "width": 1280,
+        "height": 720,
+        "sha256": "38ad5c06544930563f9a4030656816773b2da30695fad95118660d4a915f50c5"
+      },
+      "inpair_9d01d37856764c13b3804fb68ec0a744_p1_card_after.png": {
+        "tick": 505,
+        "width": 1280,
+        "height": 720,
+        "sha256": "71817c91c7f911bed01b3d8ece887030384577d3e472572c2f381b89eba19e7d"
+      },
+      "inpair_9d01d37856764c13b3804fb68ec0a744_p2_camp.png": {
+        "tick": 0,
+        "width": 1280,
+        "height": 720,
+        "sha256": "ab4e66e5416376182c5f3a8392ecd3b905fd34bb9f87519a74f3e95e81fb71db"
+      },
+      "inpair_9d01d37856764c13b3804fb68ec0a744_p2_axis.png": {
+        "tick": 64,
+        "width": 1280,
+        "height": 720,
+        "sha256": "369bf31f53ed13a57fce4c5fad60de454cc72b4f86c26bd5f0f3b4593be17781"
+      },
+      "inpair_9d01d37856764c13b3804fb68ec0a744_p2_stop_axis.png": {
+        "tick": 94,
+        "width": 1280,
+        "height": 720,
+        "sha256": "7d1bda9e1e957f24d59113290a8d19a2dd69e47a59cf435b2c9da8da0a89d64e"
+      },
+      "inpair_9d01d37856764c13b3804fb68ec0a744_p2_diagonal.png": {
+        "tick": 157,
+        "width": 1280,
+        "height": 720,
+        "sha256": "82ab9b00591abb5691f79861cf51c040cbc914d8faa890df2683bde0cb41f449"
+      },
+      "inpair_9d01d37856764c13b3804fb68ec0a744_p2_stop_diagonal.png": {
+        "tick": 187,
+        "width": 1280,
+        "height": 720,
+        "sha256": "92177f6b06e956c2d5e7b3dfc18b8d500aaf6df970d2c98d3819038a23cd8638"
+      },
+      "inpair_9d01d37856764c13b3804fb68ec0a744_p2_wall_ns.png": {
+        "tick": 289,
+        "width": 1280,
+        "height": 720,
+        "sha256": "7cae0cb8c4ebfd51bb594f66249aaaae732f21267c94c1fd810d8f8f19fe0fa9"
+      },
+      "inpair_9d01d37856764c13b3804fb68ec0a744_p2_wall_ew.png": {
+        "tick": 403,
+        "width": 1280,
+        "height": 720,
+        "sha256": "645062573f5cbdc874d8432b08ebb9c18ee1fb69ccc7ef023973d13968dee7e4"
+      },
+      "inpair_9d01d37856764c13b3804fb68ec0a744_p2_card_open.png": {
+        "tick": 460,
+        "width": 1280,
+        "height": 720,
+        "sha256": "d7757f98bda9bd426630f03c309e77df68d5d201d84621612ce15583bffbbfbf"
+      },
+      "inpair_9d01d37856764c13b3804fb68ec0a744_p2_card_after.png": {
+        "tick": 505,
+        "width": 1280,
+        "height": 720,
+        "sha256": "03ed3e6fb0092c55d9ed713506ef3663d08e1dd4874995fd5dc362cf041e08d2"
+      }
+    }
+  },
+  "checks": {
+    "双人停步": {
+      "status": "通过",
+      "peer": {
+        "status": "通过",
+        "shared_actor_samples": 120,
+        "different_ticks": 0,
+        "max_peer_error_cm": 0.0
+      }
+    },
+    "斜移速度": {
+      "status": "通过",
+      "peer": {
+        "status": "通过",
+        "shared_actor_samples": 140,
+        "different_ticks": 0,
+        "max_peer_error_cm": 0.0
+      }
+    },
+    "持续贴墙": {
+      "status": "通过",
+      "peer": {
+        "status": "通过",
+        "shared_actor_samples": 360,
+        "different_ticks": 0,
+        "max_peer_error_cm": 0.0
+      }
+    },
+    "选卡点击": {
+      "status": "证据不足",
+      "peer": {
+        "status": "通过",
+        "shared_actor_samples": 9720,
+        "different_ticks": 0,
+        "max_peer_error_cm": 0.0
+      }
+    }
+  },
+  "native_choice_observation": {
+    "status": "证据不足",
+    "scenario_input": "external_mouse",
+    "detail": "按席核对卡片就绪、本端 UI 发出、双端权威接受、原生移动订单及恢复战斗后45拍的位置"
+  },
+  "status": "证据不足"
+}

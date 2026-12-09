@@ -1,0 +1,1765 @@
+{
+  "pixels": "Stone pixels like 255,158,44 within 20 per channel. Normal tolerance 3 px. A long line needs at least 80% of tested stone samples. Cap and tail RGB tolerance 24.",
+  "seats": {
+    "1": {
+      "cases": 53,
+      "failures": 0,
+      "log": "lua_player01_test_account1.log",
+      "log_sha256": "5c69ef4380298916e2cfe373419dcf85d57e8c51e8578cf1779e8f93da6844ce",
+      "frames": {
+        "danger_mix": {
+          "capture_tick": 9616,
+          "warn_tick": 9616,
+          "offset": 0,
+          "density": "low",
+          "file": "art_41342a49eeaf43b3a96174e89177041f_p1_danger_mix.png",
+          "png": true,
+          "lines": [
+            {
+              "lane": 1,
+              "role": "axis",
+              "orange": 110,
+              "samples": 110,
+              "detected": true
+            },
+            {
+              "lane": 1,
+              "role": "+edge",
+              "orange": 109,
+              "samples": 109,
+              "detected": true
+            },
+            {
+              "lane": 1,
+              "role": "-edge",
+              "orange": 111,
+              "samples": 111,
+              "detected": true
+            },
+            {
+              "lane": 2,
+              "role": "axis",
+              "orange": 101,
+              "samples": 101,
+              "detected": true
+            },
+            {
+              "lane": 2,
+              "role": "+edge",
+              "orange": 101,
+              "samples": 101,
+              "detected": true
+            },
+            {
+              "lane": 2,
+              "role": "-edge",
+              "orange": 101,
+              "samples": 101,
+              "detected": true
+            },
+            {
+              "lane": 3,
+              "role": "axis",
+              "orange": 125,
+              "samples": 125,
+              "detected": true
+            },
+            {
+              "lane": 3,
+              "role": "+edge",
+              "orange": 125,
+              "samples": 125,
+              "detected": true
+            },
+            {
+              "lane": 3,
+              "role": "-edge",
+              "orange": 124,
+              "samples": 124,
+              "detected": true
+            }
+          ],
+          "axes": 3,
+          "edges": 6,
+          "sha256": "1b87c19ad16e0614869da66f90ef7f1d0a6505e8a6701bb7a6c746fc591d379a",
+          "reference": {
+            "center": [
+              1229,
+              533
+            ],
+            "samples": 49,
+            "blue": 0,
+            "green": 49,
+            "median_rgb": [
+              22,
+              245,
+              160
+            ],
+            "nearby": {
+              "blue": {
+                "pixels": 0,
+                "bbox": null
+              },
+              "green": {
+                "pixels": 432,
+                "bbox": [
+                  1220,
+                  521,
+                  1237,
+                  544
+                ]
+              }
+            },
+            "color": "green"
+          }
+        },
+        "fan1_t2": {
+          "capture_tick": 9618,
+          "warn_tick": 9616,
+          "offset": 2,
+          "density": "low",
+          "file": "art_41342a49eeaf43b3a96174e89177041f_p1_fan1_t2.png",
+          "png": false
+        },
+        "fan1_t5": {
+          "capture_tick": 9621,
+          "warn_tick": 9616,
+          "offset": 5,
+          "density": "low",
+          "file": "art_41342a49eeaf43b3a96174e89177041f_p1_fan1_t5.png",
+          "png": false
+        },
+        "fan1_t12": {
+          "capture_tick": 9628,
+          "warn_tick": 9616,
+          "offset": 12,
+          "density": "low",
+          "file": "art_41342a49eeaf43b3a96174e89177041f_p1_fan1_t12.png",
+          "png": false
+        },
+        "fan2_t3": {
+          "capture_tick": 9693,
+          "warn_tick": 9690,
+          "offset": 3,
+          "density": "full",
+          "file": "art_41342a49eeaf43b3a96174e89177041f_p1_fan2_t3.png",
+          "png": true,
+          "lines": [
+            {
+              "lane": 4,
+              "role": "axis",
+              "orange": 116,
+              "samples": 116,
+              "detected": true
+            },
+            {
+              "lane": 4,
+              "role": "+edge",
+              "orange": 115,
+              "samples": 115,
+              "detected": true
+            },
+            {
+              "lane": 4,
+              "role": "-edge",
+              "orange": 117,
+              "samples": 117,
+              "detected": true
+            },
+            {
+              "lane": 5,
+              "role": "axis",
+              "orange": 101,
+              "samples": 101,
+              "detected": true
+            },
+            {
+              "lane": 5,
+              "role": "+edge",
+              "orange": 101,
+              "samples": 101,
+              "detected": true
+            },
+            {
+              "lane": 5,
+              "role": "-edge",
+              "orange": 101,
+              "samples": 101,
+              "detected": true
+            },
+            {
+              "lane": 6,
+              "role": "axis",
+              "orange": 116,
+              "samples": 116,
+              "detected": true
+            },
+            {
+              "lane": 6,
+              "role": "+edge",
+              "orange": 118,
+              "samples": 118,
+              "detected": true
+            },
+            {
+              "lane": 6,
+              "role": "-edge",
+              "orange": 117,
+              "samples": 117,
+              "detected": true
+            }
+          ],
+          "axes": 3,
+          "edges": 6,
+          "sha256": "2c75a2d6c9d3470484b00b0d13b97ecbaf8f3547dd96ee9c0ae371caf8040a07"
+        },
+        "fan2_t4": {
+          "capture_tick": 9694,
+          "warn_tick": 9690,
+          "offset": 4,
+          "density": "full",
+          "file": "art_41342a49eeaf43b3a96174e89177041f_p1_fan2_t4.png",
+          "png": false
+        },
+        "fan2_t17": {
+          "capture_tick": 9707,
+          "warn_tick": 9690,
+          "offset": 17,
+          "density": "full",
+          "file": "art_41342a49eeaf43b3a96174e89177041f_p1_fan2_t17.png",
+          "png": false
+        },
+        "wing3_t1": {
+          "capture_tick": 9765,
+          "warn_tick": 9764,
+          "offset": 1,
+          "density": "full",
+          "file": "art_41342a49eeaf43b3a96174e89177041f_p1_wing3_t1.png",
+          "png": true,
+          "lines": [
+            {
+              "lane": 7,
+              "role": "axis",
+              "orange": 81,
+              "samples": 81,
+              "detected": true
+            },
+            {
+              "lane": 7,
+              "role": "+edge",
+              "orange": 80,
+              "samples": 80,
+              "detected": true
+            },
+            {
+              "lane": 7,
+              "role": "-edge",
+              "orange": 80,
+              "samples": 80,
+              "detected": true
+            },
+            {
+              "lane": 8,
+              "role": "axis",
+              "orange": 43,
+              "samples": 43,
+              "detected": true
+            },
+            {
+              "lane": 8,
+              "role": "+edge",
+              "orange": 101,
+              "samples": 101,
+              "detected": true
+            },
+            {
+              "lane": 8,
+              "role": "-edge",
+              "orange": 43,
+              "samples": 43,
+              "detected": true
+            },
+            {
+              "lane": 9,
+              "role": "axis",
+              "orange": 76,
+              "samples": 76,
+              "detected": true
+            },
+            {
+              "lane": 9,
+              "role": "+edge",
+              "orange": 76,
+              "samples": 76,
+              "detected": true
+            },
+            {
+              "lane": 9,
+              "role": "-edge",
+              "orange": 76,
+              "samples": 76,
+              "detected": true
+            }
+          ],
+          "axes": 3,
+          "edges": 6,
+          "sha256": "17a5a2635b36b02814324e29acaf72d860993585385571646c4e79a34db380ed"
+        },
+        "wing3_t3": {
+          "capture_tick": 9767,
+          "warn_tick": 9764,
+          "offset": 3,
+          "density": "full",
+          "file": "art_41342a49eeaf43b3a96174e89177041f_p1_wing3_t3.png",
+          "png": false
+        },
+        "wing3_t6": {
+          "capture_tick": 9770,
+          "warn_tick": 9764,
+          "offset": 6,
+          "density": "full",
+          "file": "art_41342a49eeaf43b3a96174e89177041f_p1_wing3_t6.png",
+          "png": false
+        },
+        "wing3_t10": {
+          "capture_tick": 9774,
+          "warn_tick": 9764,
+          "offset": 10,
+          "density": "full",
+          "file": "art_41342a49eeaf43b3a96174e89177041f_p1_wing3_t10.png",
+          "png": false
+        }
+      }
+    },
+    "2": {
+      "cases": 53,
+      "failures": 0,
+      "log": "lua_player02_test_account2.log",
+      "log_sha256": "356669c31dab758672eaf0d3beadff8f31353b6b8446e727fd8801edb4064dd6",
+      "frames": {
+        "danger_mix": {
+          "capture_tick": 9616,
+          "warn_tick": 9616,
+          "offset": 0,
+          "density": "low",
+          "file": "art_41342a49eeaf43b3a96174e89177041f_p2_danger_mix.png",
+          "png": true,
+          "lines": [
+            {
+              "lane": 1,
+              "role": "axis",
+              "orange": 109,
+              "samples": 109,
+              "detected": true
+            },
+            {
+              "lane": 1,
+              "role": "+edge",
+              "orange": 109,
+              "samples": 109,
+              "detected": true
+            },
+            {
+              "lane": 1,
+              "role": "-edge",
+              "orange": 109,
+              "samples": 109,
+              "detected": true
+            },
+            {
+              "lane": 2,
+              "role": "axis",
+              "orange": 101,
+              "samples": 101,
+              "detected": true
+            },
+            {
+              "lane": 2,
+              "role": "+edge",
+              "orange": 101,
+              "samples": 101,
+              "detected": true
+            },
+            {
+              "lane": 2,
+              "role": "-edge",
+              "orange": 101,
+              "samples": 101,
+              "detected": true
+            },
+            {
+              "lane": 3,
+              "role": "axis",
+              "orange": 126,
+              "samples": 126,
+              "detected": true
+            },
+            {
+              "lane": 3,
+              "role": "+edge",
+              "orange": 127,
+              "samples": 127,
+              "detected": true
+            },
+            {
+              "lane": 3,
+              "role": "-edge",
+              "orange": 125,
+              "samples": 125,
+              "detected": true
+            }
+          ],
+          "axes": 3,
+          "edges": 6,
+          "sha256": "36e2209e7aab69747d962a285a7f72c5c6f467b0cb0dfcb87f2d85b9f19f1ad0",
+          "reference": {
+            "center": [
+              1229,
+              533
+            ],
+            "samples": 49,
+            "blue": 0,
+            "green": 49,
+            "median_rgb": [
+              22,
+              245,
+              160
+            ],
+            "nearby": {
+              "blue": {
+                "pixels": 0,
+                "bbox": null
+              },
+              "green": {
+                "pixels": 432,
+                "bbox": [
+                  1220,
+                  521,
+                  1237,
+                  544
+                ]
+              }
+            },
+            "color": "green"
+          }
+        },
+        "fan1_t2": {
+          "capture_tick": 9618,
+          "warn_tick": 9616,
+          "offset": 2,
+          "density": "low",
+          "file": "art_41342a49eeaf43b3a96174e89177041f_p2_fan1_t2.png",
+          "png": false
+        },
+        "fan1_t5": {
+          "capture_tick": 9621,
+          "warn_tick": 9616,
+          "offset": 5,
+          "density": "low",
+          "file": "art_41342a49eeaf43b3a96174e89177041f_p2_fan1_t5.png",
+          "png": false
+        },
+        "fan1_t12": {
+          "capture_tick": 9628,
+          "warn_tick": 9616,
+          "offset": 12,
+          "density": "low",
+          "file": "art_41342a49eeaf43b3a96174e89177041f_p2_fan1_t12.png",
+          "png": false
+        },
+        "fan2_t3": {
+          "capture_tick": 9693,
+          "warn_tick": 9690,
+          "offset": 3,
+          "density": "full",
+          "file": "art_41342a49eeaf43b3a96174e89177041f_p2_fan2_t3.png",
+          "png": true,
+          "lines": [
+            {
+              "lane": 4,
+              "role": "axis",
+              "orange": 117,
+              "samples": 117,
+              "detected": true
+            },
+            {
+              "lane": 4,
+              "role": "+edge",
+              "orange": 116,
+              "samples": 116,
+              "detected": true
+            },
+            {
+              "lane": 4,
+              "role": "-edge",
+              "orange": 116,
+              "samples": 116,
+              "detected": true
+            },
+            {
+              "lane": 5,
+              "role": "axis",
+              "orange": 101,
+              "samples": 101,
+              "detected": true
+            },
+            {
+              "lane": 5,
+              "role": "+edge",
+              "orange": 101,
+              "samples": 101,
+              "detected": true
+            },
+            {
+              "lane": 5,
+              "role": "-edge",
+              "orange": 101,
+              "samples": 101,
+              "detected": true
+            },
+            {
+              "lane": 6,
+              "role": "axis",
+              "orange": 116,
+              "samples": 116,
+              "detected": true
+            },
+            {
+              "lane": 6,
+              "role": "+edge",
+              "orange": 116,
+              "samples": 116,
+              "detected": true
+            },
+            {
+              "lane": 6,
+              "role": "-edge",
+              "orange": 115,
+              "samples": 115,
+              "detected": true
+            }
+          ],
+          "axes": 3,
+          "edges": 6,
+          "sha256": "732a08386ecec03e66ad77a1858bf05cee2046cbd48326f2211aa47dc4b933b0"
+        },
+        "fan2_t4": {
+          "capture_tick": 9694,
+          "warn_tick": 9690,
+          "offset": 4,
+          "density": "full",
+          "file": "art_41342a49eeaf43b3a96174e89177041f_p2_fan2_t4.png",
+          "png": false
+        },
+        "fan2_t17": {
+          "capture_tick": 9707,
+          "warn_tick": 9690,
+          "offset": 17,
+          "density": "full",
+          "file": "art_41342a49eeaf43b3a96174e89177041f_p2_fan2_t17.png",
+          "png": false
+        },
+        "wing3_t1": {
+          "capture_tick": 9765,
+          "warn_tick": 9764,
+          "offset": 1,
+          "density": "full",
+          "file": "art_41342a49eeaf43b3a96174e89177041f_p2_wing3_t1.png",
+          "png": true,
+          "lines": [
+            {
+              "lane": 7,
+              "role": "axis",
+              "orange": 121,
+              "samples": 121,
+              "detected": true
+            },
+            {
+              "lane": 7,
+              "role": "+edge",
+              "orange": 121,
+              "samples": 121,
+              "detected": true
+            },
+            {
+              "lane": 7,
+              "role": "-edge",
+              "orange": 122,
+              "samples": 122,
+              "detected": true
+            },
+            {
+              "lane": 8,
+              "role": "axis",
+              "orange": 101,
+              "samples": 101,
+              "detected": true
+            },
+            {
+              "lane": 8,
+              "role": "+edge",
+              "orange": 101,
+              "samples": 101,
+              "detected": true
+            },
+            {
+              "lane": 8,
+              "role": "-edge",
+              "orange": 101,
+              "samples": 101,
+              "detected": true
+            },
+            {
+              "lane": 9,
+              "role": "axis",
+              "orange": 114,
+              "samples": 114,
+              "detected": true
+            },
+            {
+              "lane": 9,
+              "role": "+edge",
+              "orange": 115,
+              "samples": 115,
+              "detected": true
+            },
+            {
+              "lane": 9,
+              "role": "-edge",
+              "orange": 114,
+              "samples": 114,
+              "detected": true
+            }
+          ],
+          "axes": 3,
+          "edges": 6,
+          "sha256": "a58d36a2e36c87c7fb8bb1934984bd3c60d4fe59021265a2476ad5ba9e0e41d4"
+        },
+        "wing3_t3": {
+          "capture_tick": 9767,
+          "warn_tick": 9764,
+          "offset": 3,
+          "density": "full",
+          "file": "art_41342a49eeaf43b3a96174e89177041f_p2_wing3_t3.png",
+          "png": false
+        },
+        "wing3_t6": {
+          "capture_tick": 9770,
+          "warn_tick": 9764,
+          "offset": 6,
+          "density": "full",
+          "file": "art_41342a49eeaf43b3a96174e89177041f_p2_wing3_t6.png",
+          "png": false
+        },
+        "wing3_t10": {
+          "capture_tick": 9774,
+          "warn_tick": 9764,
+          "offset": 10,
+          "density": "full",
+          "file": "art_41342a49eeaf43b3a96174e89177041f_p2_wing3_t10.png",
+          "png": false
+        }
+      }
+    },
+    "3": {
+      "cases": 53,
+      "failures": 0,
+      "log": "lua_player03_test_account3.log",
+      "log_sha256": "8a26f1a91145d686649fc289dd27205f4f23e3eea564ec999aa8b85e7a6a8a72",
+      "frames": {
+        "danger_mix": {
+          "capture_tick": 9616,
+          "warn_tick": 9616,
+          "offset": 0,
+          "density": "low",
+          "file": "art_41342a49eeaf43b3a96174e89177041f_p3_danger_mix.png",
+          "png": true,
+          "lines": [
+            {
+              "lane": 1,
+              "role": "axis",
+              "orange": 108,
+              "samples": 108,
+              "detected": true
+            },
+            {
+              "lane": 1,
+              "role": "+edge",
+              "orange": 108,
+              "samples": 108,
+              "detected": true
+            },
+            {
+              "lane": 1,
+              "role": "-edge",
+              "orange": 109,
+              "samples": 109,
+              "detected": true
+            },
+            {
+              "lane": 2,
+              "role": "axis",
+              "orange": 102,
+              "samples": 102,
+              "detected": true
+            },
+            {
+              "lane": 2,
+              "role": "+edge",
+              "orange": 102,
+              "samples": 102,
+              "detected": true
+            },
+            {
+              "lane": 2,
+              "role": "-edge",
+              "orange": 102,
+              "samples": 102,
+              "detected": true
+            },
+            {
+              "lane": 3,
+              "role": "axis",
+              "orange": 127,
+              "samples": 127,
+              "detected": true
+            },
+            {
+              "lane": 3,
+              "role": "+edge",
+              "orange": 128,
+              "samples": 128,
+              "detected": true
+            },
+            {
+              "lane": 3,
+              "role": "-edge",
+              "orange": 127,
+              "samples": 127,
+              "detected": true
+            }
+          ],
+          "axes": 3,
+          "edges": 6,
+          "sha256": "62b81edf6d7f85c095e56da3f5216b263fc097da79cf94b6450b5fdc62adfd29",
+          "reference": {
+            "center": [
+              1229,
+              533
+            ],
+            "samples": 49,
+            "blue": 0,
+            "green": 49,
+            "median_rgb": [
+              22,
+              245,
+              160
+            ],
+            "nearby": {
+              "blue": {
+                "pixels": 0,
+                "bbox": null
+              },
+              "green": {
+                "pixels": 432,
+                "bbox": [
+                  1220,
+                  521,
+                  1237,
+                  544
+                ]
+              }
+            },
+            "color": "green"
+          }
+        },
+        "fan1_t2": {
+          "capture_tick": 9618,
+          "warn_tick": 9616,
+          "offset": 2,
+          "density": "low",
+          "file": "art_41342a49eeaf43b3a96174e89177041f_p3_fan1_t2.png",
+          "png": false
+        },
+        "fan1_t5": {
+          "capture_tick": 9621,
+          "warn_tick": 9616,
+          "offset": 5,
+          "density": "low",
+          "file": "art_41342a49eeaf43b3a96174e89177041f_p3_fan1_t5.png",
+          "png": false
+        },
+        "fan1_t12": {
+          "capture_tick": 9628,
+          "warn_tick": 9616,
+          "offset": 12,
+          "density": "low",
+          "file": "art_41342a49eeaf43b3a96174e89177041f_p3_fan1_t12.png",
+          "png": false
+        },
+        "fan2_t3": {
+          "capture_tick": 9693,
+          "warn_tick": 9690,
+          "offset": 3,
+          "density": "full",
+          "file": "art_41342a49eeaf43b3a96174e89177041f_p3_fan2_t3.png",
+          "png": true,
+          "lines": [
+            {
+              "lane": 4,
+              "role": "axis",
+              "orange": 116,
+              "samples": 116,
+              "detected": true
+            },
+            {
+              "lane": 4,
+              "role": "+edge",
+              "orange": 116,
+              "samples": 116,
+              "detected": true
+            },
+            {
+              "lane": 4,
+              "role": "-edge",
+              "orange": 117,
+              "samples": 117,
+              "detected": true
+            },
+            {
+              "lane": 5,
+              "role": "axis",
+              "orange": 101,
+              "samples": 101,
+              "detected": true
+            },
+            {
+              "lane": 5,
+              "role": "+edge",
+              "orange": 101,
+              "samples": 101,
+              "detected": true
+            },
+            {
+              "lane": 5,
+              "role": "-edge",
+              "orange": 101,
+              "samples": 101,
+              "detected": true
+            },
+            {
+              "lane": 6,
+              "role": "axis",
+              "orange": 116,
+              "samples": 116,
+              "detected": true
+            },
+            {
+              "lane": 6,
+              "role": "+edge",
+              "orange": 117,
+              "samples": 117,
+              "detected": true
+            },
+            {
+              "lane": 6,
+              "role": "-edge",
+              "orange": 116,
+              "samples": 116,
+              "detected": true
+            }
+          ],
+          "axes": 3,
+          "edges": 6,
+          "sha256": "0eaab6076af33e1369877781c071c7e990683a67805dc5aa4e3a3dd7ca7e1f27"
+        },
+        "fan2_t4": {
+          "capture_tick": 9694,
+          "warn_tick": 9690,
+          "offset": 4,
+          "density": "full",
+          "file": "art_41342a49eeaf43b3a96174e89177041f_p3_fan2_t4.png",
+          "png": false
+        },
+        "fan2_t17": {
+          "capture_tick": 9707,
+          "warn_tick": 9690,
+          "offset": 17,
+          "density": "full",
+          "file": "art_41342a49eeaf43b3a96174e89177041f_p3_fan2_t17.png",
+          "png": false
+        },
+        "wing3_t1": {
+          "capture_tick": 9765,
+          "warn_tick": 9764,
+          "offset": 1,
+          "density": "full",
+          "file": "art_41342a49eeaf43b3a96174e89177041f_p3_wing3_t1.png",
+          "png": true,
+          "lines": [
+            {
+              "lane": 7,
+              "role": "axis",
+              "orange": 114,
+              "samples": 114,
+              "detected": true
+            },
+            {
+              "lane": 7,
+              "role": "+edge",
+              "orange": 114,
+              "samples": 114,
+              "detected": true
+            },
+            {
+              "lane": 7,
+              "role": "-edge",
+              "orange": 114,
+              "samples": 114,
+              "detected": true
+            },
+            {
+              "lane": 8,
+              "role": "axis",
+              "orange": 97,
+              "samples": 97,
+              "detected": true
+            },
+            {
+              "lane": 8,
+              "role": "+edge",
+              "orange": 101,
+              "samples": 101,
+              "detected": true
+            },
+            {
+              "lane": 8,
+              "role": "-edge",
+              "orange": 97,
+              "samples": 97,
+              "detected": true
+            },
+            {
+              "lane": 9,
+              "role": "axis",
+              "orange": 122,
+              "samples": 122,
+              "detected": true
+            },
+            {
+              "lane": 9,
+              "role": "+edge",
+              "orange": 108,
+              "samples": 108,
+              "detected": true
+            },
+            {
+              "lane": 9,
+              "role": "-edge",
+              "orange": 121,
+              "samples": 121,
+              "detected": true
+            }
+          ],
+          "axes": 3,
+          "edges": 6,
+          "sha256": "adbd382c1ea5692704989f69fe59fde65c9b0cda0c0f295123580ea72266768c"
+        },
+        "wing3_t3": {
+          "capture_tick": 9767,
+          "warn_tick": 9764,
+          "offset": 3,
+          "density": "full",
+          "file": "art_41342a49eeaf43b3a96174e89177041f_p3_wing3_t3.png",
+          "png": false
+        },
+        "wing3_t6": {
+          "capture_tick": 9770,
+          "warn_tick": 9764,
+          "offset": 6,
+          "density": "full",
+          "file": "art_41342a49eeaf43b3a96174e89177041f_p3_wing3_t6.png",
+          "png": false
+        },
+        "wing3_t10": {
+          "capture_tick": 9774,
+          "warn_tick": 9764,
+          "offset": 10,
+          "density": "full",
+          "file": "art_41342a49eeaf43b3a96174e89177041f_p3_wing3_t10.png",
+          "png": false
+        }
+      }
+    },
+    "4": {
+      "cases": 53,
+      "failures": 0,
+      "log": "lua_player04_test_account4.log",
+      "log_sha256": "6c7fef64400875f365a0135be093b7be843b4419652fa56eee4cb0c70c7b13a1",
+      "frames": {
+        "danger_mix": {
+          "capture_tick": 9616,
+          "warn_tick": 9616,
+          "offset": 0,
+          "density": "low",
+          "file": "art_41342a49eeaf43b3a96174e89177041f_p4_danger_mix.png",
+          "png": true,
+          "lines": [
+            {
+              "lane": 1,
+              "role": "axis",
+              "orange": 107,
+              "samples": 107,
+              "detected": true
+            },
+            {
+              "lane": 1,
+              "role": "+edge",
+              "orange": 107,
+              "samples": 107,
+              "detected": true
+            },
+            {
+              "lane": 1,
+              "role": "-edge",
+              "orange": 108,
+              "samples": 108,
+              "detected": true
+            },
+            {
+              "lane": 2,
+              "role": "axis",
+              "orange": 102,
+              "samples": 102,
+              "detected": true
+            },
+            {
+              "lane": 2,
+              "role": "+edge",
+              "orange": 103,
+              "samples": 103,
+              "detected": true
+            },
+            {
+              "lane": 2,
+              "role": "-edge",
+              "orange": 102,
+              "samples": 102,
+              "detected": true
+            },
+            {
+              "lane": 3,
+              "role": "axis",
+              "orange": 129,
+              "samples": 129,
+              "detected": true
+            },
+            {
+              "lane": 3,
+              "role": "+edge",
+              "orange": 129,
+              "samples": 129,
+              "detected": true
+            },
+            {
+              "lane": 3,
+              "role": "-edge",
+              "orange": 128,
+              "samples": 128,
+              "detected": true
+            }
+          ],
+          "axes": 3,
+          "edges": 6,
+          "sha256": "d19143d6ceaeae93e6aaf44ee4593433e52f9a494664dab59e60420877dfb0b8",
+          "reference": {
+            "center": [
+              1229,
+              533
+            ],
+            "samples": 49,
+            "blue": 0,
+            "green": 49,
+            "median_rgb": [
+              22,
+              245,
+              160
+            ],
+            "nearby": {
+              "blue": {
+                "pixels": 0,
+                "bbox": null
+              },
+              "green": {
+                "pixels": 432,
+                "bbox": [
+                  1220,
+                  521,
+                  1237,
+                  544
+                ]
+              }
+            },
+            "color": "green"
+          }
+        },
+        "fan1_t2": {
+          "capture_tick": 9618,
+          "warn_tick": 9616,
+          "offset": 2,
+          "density": "low",
+          "file": "art_41342a49eeaf43b3a96174e89177041f_p4_fan1_t2.png",
+          "png": false
+        },
+        "fan1_t5": {
+          "capture_tick": 9621,
+          "warn_tick": 9616,
+          "offset": 5,
+          "density": "low",
+          "file": "art_41342a49eeaf43b3a96174e89177041f_p4_fan1_t5.png",
+          "png": false
+        },
+        "fan1_t12": {
+          "capture_tick": 9628,
+          "warn_tick": 9616,
+          "offset": 12,
+          "density": "low",
+          "file": "art_41342a49eeaf43b3a96174e89177041f_p4_fan1_t12.png",
+          "png": true,
+          "lines": [
+            {
+              "lane": 1,
+              "role": "axis",
+              "orange": 107,
+              "samples": 107,
+              "detected": true
+            },
+            {
+              "lane": 1,
+              "role": "+edge",
+              "orange": 107,
+              "samples": 107,
+              "detected": true
+            },
+            {
+              "lane": 1,
+              "role": "-edge",
+              "orange": 108,
+              "samples": 108,
+              "detected": true
+            },
+            {
+              "lane": 2,
+              "role": "axis",
+              "orange": 102,
+              "samples": 102,
+              "detected": true
+            },
+            {
+              "lane": 2,
+              "role": "+edge",
+              "orange": 103,
+              "samples": 103,
+              "detected": true
+            },
+            {
+              "lane": 2,
+              "role": "-edge",
+              "orange": 102,
+              "samples": 102,
+              "detected": true
+            },
+            {
+              "lane": 3,
+              "role": "axis",
+              "orange": 129,
+              "samples": 129,
+              "detected": true
+            },
+            {
+              "lane": 3,
+              "role": "+edge",
+              "orange": 129,
+              "samples": 129,
+              "detected": true
+            },
+            {
+              "lane": 3,
+              "role": "-edge",
+              "orange": 128,
+              "samples": 128,
+              "detected": true
+            }
+          ],
+          "axes": 3,
+          "edges": 6,
+          "sha256": "7093aa61279142676b5ab8a575b4d9375d679b75aa7a23bc9554ef1b4d095cea",
+          "reference": {
+            "center": [
+              1229,
+              533
+            ],
+            "samples": 49,
+            "blue": 0,
+            "green": 49,
+            "median_rgb": [
+              22,
+              245,
+              160
+            ],
+            "nearby": {
+              "blue": {
+                "pixels": 0,
+                "bbox": null
+              },
+              "green": {
+                "pixels": 432,
+                "bbox": [
+                  1220,
+                  521,
+                  1237,
+                  544
+                ]
+              }
+            },
+            "color": "green"
+          }
+        },
+        "fan2_t3": {
+          "capture_tick": 9693,
+          "warn_tick": 9690,
+          "offset": 3,
+          "density": "full",
+          "file": "art_41342a49eeaf43b3a96174e89177041f_p4_fan2_t3.png",
+          "png": true,
+          "lines": [
+            {
+              "lane": 4,
+              "role": "axis",
+              "orange": 118,
+              "samples": 118,
+              "detected": true
+            },
+            {
+              "lane": 4,
+              "role": "+edge",
+              "orange": 118,
+              "samples": 118,
+              "detected": true
+            },
+            {
+              "lane": 4,
+              "role": "-edge",
+              "orange": 119,
+              "samples": 119,
+              "detected": true
+            },
+            {
+              "lane": 5,
+              "role": "axis",
+              "orange": 101,
+              "samples": 101,
+              "detected": true
+            },
+            {
+              "lane": 5,
+              "role": "+edge",
+              "orange": 101,
+              "samples": 101,
+              "detected": true
+            },
+            {
+              "lane": 5,
+              "role": "-edge",
+              "orange": 101,
+              "samples": 101,
+              "detected": true
+            },
+            {
+              "lane": 6,
+              "role": "axis",
+              "orange": 114,
+              "samples": 114,
+              "detected": true
+            },
+            {
+              "lane": 6,
+              "role": "+edge",
+              "orange": 116,
+              "samples": 116,
+              "detected": true
+            },
+            {
+              "lane": 6,
+              "role": "-edge",
+              "orange": 114,
+              "samples": 114,
+              "detected": true
+            }
+          ],
+          "axes": 3,
+          "edges": 6,
+          "sha256": "f932377e1b498e2f61582d77586e3d1da98390851f8630fa7a278cd86b48d59c"
+        },
+        "fan2_t4": {
+          "capture_tick": 9694,
+          "warn_tick": 9690,
+          "offset": 4,
+          "density": "full",
+          "file": "art_41342a49eeaf43b3a96174e89177041f_p4_fan2_t4.png",
+          "png": false
+        },
+        "fan2_t17": {
+          "capture_tick": 9707,
+          "warn_tick": 9690,
+          "offset": 17,
+          "density": "full",
+          "file": "art_41342a49eeaf43b3a96174e89177041f_p4_fan2_t17.png",
+          "png": true,
+          "lines": [
+            {
+              "lane": 4,
+              "role": "axis",
+              "orange": 118,
+              "samples": 118,
+              "detected": true
+            },
+            {
+              "lane": 4,
+              "role": "+edge",
+              "orange": 118,
+              "samples": 118,
+              "detected": true
+            },
+            {
+              "lane": 4,
+              "role": "-edge",
+              "orange": 119,
+              "samples": 119,
+              "detected": true
+            },
+            {
+              "lane": 5,
+              "role": "axis",
+              "orange": 101,
+              "samples": 101,
+              "detected": true
+            },
+            {
+              "lane": 5,
+              "role": "+edge",
+              "orange": 101,
+              "samples": 101,
+              "detected": true
+            },
+            {
+              "lane": 5,
+              "role": "-edge",
+              "orange": 101,
+              "samples": 101,
+              "detected": true
+            },
+            {
+              "lane": 6,
+              "role": "axis",
+              "orange": 114,
+              "samples": 114,
+              "detected": true
+            },
+            {
+              "lane": 6,
+              "role": "+edge",
+              "orange": 116,
+              "samples": 116,
+              "detected": true
+            },
+            {
+              "lane": 6,
+              "role": "-edge",
+              "orange": 114,
+              "samples": 114,
+              "detected": true
+            }
+          ],
+          "axes": 3,
+          "edges": 6,
+          "sha256": "36eaed85def233fd654bc683861a24e47a9e51d99d0c402e604071b42d7e730d"
+        },
+        "wing3_t1": {
+          "capture_tick": 9765,
+          "warn_tick": 9764,
+          "offset": 1,
+          "density": "full",
+          "file": "art_41342a49eeaf43b3a96174e89177041f_p4_wing3_t1.png",
+          "png": true,
+          "lines": [
+            {
+              "lane": 7,
+              "role": "axis",
+              "orange": 118,
+              "samples": 118,
+              "detected": true
+            },
+            {
+              "lane": 7,
+              "role": "+edge",
+              "orange": 117,
+              "samples": 117,
+              "detected": true
+            },
+            {
+              "lane": 7,
+              "role": "-edge",
+              "orange": 118,
+              "samples": 118,
+              "detected": true
+            },
+            {
+              "lane": 8,
+              "role": "axis",
+              "orange": 101,
+              "samples": 101,
+              "detected": true
+            },
+            {
+              "lane": 8,
+              "role": "+edge",
+              "orange": 101,
+              "samples": 101,
+              "detected": true
+            },
+            {
+              "lane": 8,
+              "role": "-edge",
+              "orange": 101,
+              "samples": 101,
+              "detected": true
+            },
+            {
+              "lane": 9,
+              "role": "axis",
+              "orange": 119,
+              "samples": 119,
+              "detected": true
+            },
+            {
+              "lane": 9,
+              "role": "+edge",
+              "orange": 119,
+              "samples": 119,
+              "detected": true
+            },
+            {
+              "lane": 9,
+              "role": "-edge",
+              "orange": 119,
+              "samples": 119,
+              "detected": true
+            }
+          ],
+          "axes": 3,
+          "edges": 6,
+          "sha256": "7df025cc9e3af7a4ea737ee25a43d75f6b6b48cad2de17ebafc0d54f4cb02e9f",
+          "endcaps": [
+            {
+              "lane": 7,
+              "tail65": [
+                {
+                  "orange": 65,
+                  "in_frame": 65,
+                  "cropped": 0,
+                  "longest_gap_px": 0,
+                  "profile": "+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++"
+                },
+                {
+                  "orange": 65,
+                  "in_frame": 65,
+                  "cropped": 0,
+                  "longest_gap_px": 0,
+                  "profile": "+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++"
+                }
+              ],
+              "cap": {
+                "orange": 65,
+                "in_frame": 65,
+                "cropped": 0,
+                "longest_gap_px": 0,
+                "profile": "+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++"
+              }
+            },
+            {
+              "lane": 8,
+              "tail65": [
+                {
+                  "orange": 21,
+                  "in_frame": 51,
+                  "cropped": 14,
+                  "longest_gap_px": 30,
+                  "profile": "+++..............................++++++++++++++++++xxxxxxxxxxxxxx"
+                },
+                {
+                  "orange": 21,
+                  "in_frame": 51,
+                  "cropped": 14,
+                  "longest_gap_px": 30,
+                  "profile": "+++..............................++++++++++++++++++xxxxxxxxxxxxxx"
+                }
+              ],
+              "cap": {
+                "orange": 0,
+                "in_frame": 0,
+                "cropped": 69,
+                "longest_gap_px": 0,
+                "profile": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+              }
+            },
+            {
+              "lane": 9,
+              "tail65": [
+                {
+                  "orange": 65,
+                  "in_frame": 65,
+                  "cropped": 0,
+                  "longest_gap_px": 0,
+                  "profile": "+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++"
+                },
+                {
+                  "orange": 65,
+                  "in_frame": 65,
+                  "cropped": 0,
+                  "longest_gap_px": 0,
+                  "profile": "+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++"
+                }
+              ],
+              "cap": {
+                "orange": 65,
+                "in_frame": 65,
+                "cropped": 0,
+                "longest_gap_px": 0,
+                "profile": "+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++"
+              }
+            }
+          ]
+        },
+        "wing3_t3": {
+          "capture_tick": 9767,
+          "warn_tick": 9764,
+          "offset": 3,
+          "density": "full",
+          "file": "art_41342a49eeaf43b3a96174e89177041f_p4_wing3_t3.png",
+          "png": false
+        },
+        "wing3_t6": {
+          "capture_tick": 9770,
+          "warn_tick": 9764,
+          "offset": 6,
+          "density": "full",
+          "file": "art_41342a49eeaf43b3a96174e89177041f_p4_wing3_t6.png",
+          "png": false
+        },
+        "wing3_t10": {
+          "capture_tick": 9774,
+          "warn_tick": 9764,
+          "offset": 10,
+          "density": "full",
+          "file": "art_41342a49eeaf43b3a96174e89177041f_p4_wing3_t10.png",
+          "png": false
+        }
+      }
+    }
+  },
+  "missing": [
+    "art_41342a49eeaf43b3a96174e89177041f_p1_fan1_t2.png",
+    "art_41342a49eeaf43b3a96174e89177041f_p1_fan1_t5.png",
+    "art_41342a49eeaf43b3a96174e89177041f_p1_fan1_t12.png",
+    "art_41342a49eeaf43b3a96174e89177041f_p1_fan2_t4.png",
+    "art_41342a49eeaf43b3a96174e89177041f_p1_fan2_t17.png",
+    "art_41342a49eeaf43b3a96174e89177041f_p1_wing3_t3.png",
+    "art_41342a49eeaf43b3a96174e89177041f_p1_wing3_t6.png",
+    "art_41342a49eeaf43b3a96174e89177041f_p1_wing3_t10.png",
+    "art_41342a49eeaf43b3a96174e89177041f_p2_fan1_t2.png",
+    "art_41342a49eeaf43b3a96174e89177041f_p2_fan1_t5.png",
+    "art_41342a49eeaf43b3a96174e89177041f_p2_fan1_t12.png",
+    "art_41342a49eeaf43b3a96174e89177041f_p2_fan2_t4.png",
+    "art_41342a49eeaf43b3a96174e89177041f_p2_fan2_t17.png",
+    "art_41342a49eeaf43b3a96174e89177041f_p2_wing3_t3.png",
+    "art_41342a49eeaf43b3a96174e89177041f_p2_wing3_t6.png",
+    "art_41342a49eeaf43b3a96174e89177041f_p2_wing3_t10.png",
+    "art_41342a49eeaf43b3a96174e89177041f_p3_fan1_t2.png",
+    "art_41342a49eeaf43b3a96174e89177041f_p3_fan1_t5.png",
+    "art_41342a49eeaf43b3a96174e89177041f_p3_fan1_t12.png",
+    "art_41342a49eeaf43b3a96174e89177041f_p3_fan2_t4.png",
+    "art_41342a49eeaf43b3a96174e89177041f_p3_fan2_t17.png",
+    "art_41342a49eeaf43b3a96174e89177041f_p3_wing3_t3.png",
+    "art_41342a49eeaf43b3a96174e89177041f_p3_wing3_t6.png",
+    "art_41342a49eeaf43b3a96174e89177041f_p3_wing3_t10.png",
+    "art_41342a49eeaf43b3a96174e89177041f_p4_fan1_t2.png",
+    "art_41342a49eeaf43b3a96174e89177041f_p4_fan1_t5.png",
+    "art_41342a49eeaf43b3a96174e89177041f_p4_fan2_t4.png",
+    "art_41342a49eeaf43b3a96174e89177041f_p4_wing3_t3.png",
+    "art_41342a49eeaf43b3a96174e89177041f_p4_wing3_t6.png",
+    "art_41342a49eeaf43b3a96174e89177041f_p4_wing3_t10.png"
+  ],
+  "contacts": [
+    {
+      "wave": 1,
+      "group": 1,
+      "seat": 1,
+      "zone": "hit",
+      "key": "r1.v25.2",
+      "offset": 44.0,
+      "radius": 47.0,
+      "resolved": true,
+      "amount": 13.0,
+      "hp_before": 100.0,
+      "hp_after": 87.0,
+      "held_until": 9664,
+      "after_position_change": []
+    },
+    {
+      "wave": 1,
+      "group": 1,
+      "seat": 2,
+      "zone": "safe",
+      "key": "r1.v25.2",
+      "offset": -56.0,
+      "radius": 47.0,
+      "resolved": false,
+      "amount": 0,
+      "hp_before": 96.0,
+      "hp_after": 96.0,
+      "held_until": 9664,
+      "after_position_change": []
+    },
+    {
+      "wave": 1,
+      "group": 1,
+      "seat": 3,
+      "zone": "hit",
+      "key": "r1.v25.1",
+      "offset": 44.0,
+      "radius": 47.0,
+      "resolved": true,
+      "amount": 13.0,
+      "hp_before": 92.0,
+      "hp_after": 79.0,
+      "held_until": 9664,
+      "after_position_change": []
+    },
+    {
+      "wave": 1,
+      "group": 1,
+      "seat": 4,
+      "zone": "safe",
+      "key": "r1.v25.3",
+      "offset": -56.0,
+      "radius": 47.0,
+      "resolved": false,
+      "amount": 0,
+      "hp_before": 50.0,
+      "hp_after": 50.0,
+      "held_until": 9664,
+      "after_position_change": []
+    },
+    {
+      "wave": 2,
+      "group": 2,
+      "seat": 1,
+      "zone": "safe",
+      "key": "r1.v25.5",
+      "offset": -56.0,
+      "radius": 47.0,
+      "resolved": false,
+      "amount": 0,
+      "hp_before": 87.0,
+      "hp_after": 87.0,
+      "held_until": 9738,
+      "after_position_change": []
+    },
+    {
+      "wave": 2,
+      "group": 2,
+      "seat": 2,
+      "zone": "hit",
+      "key": "r1.v25.5",
+      "offset": 44.0,
+      "radius": 47.0,
+      "resolved": true,
+      "amount": 13.0,
+      "hp_before": 96.0,
+      "hp_after": 83.0,
+      "held_until": 9738,
+      "after_position_change": []
+    },
+    {
+      "wave": 2,
+      "group": 2,
+      "seat": 3,
+      "zone": "safe",
+      "key": "r1.v25.4",
+      "offset": 56.0,
+      "radius": 47.0,
+      "resolved": false,
+      "amount": 0,
+      "hp_before": 79.0,
+      "hp_after": 79.0,
+      "held_until": 9738,
+      "after_position_change": []
+    },
+    {
+      "wave": 2,
+      "group": 2,
+      "seat": 4,
+      "zone": "hit",
+      "key": "r1.v25.6",
+      "offset": -44.0,
+      "radius": 47.0,
+      "resolved": true,
+      "amount": 13.0,
+      "hp_before": 50.0,
+      "hp_after": 37.0,
+      "held_until": 9738,
+      "after_position_change": []
+    }
+  ],
+  "scope": "completed four-seat room",
+  "run": "41342a49eeaf43b3a96174e89177041f",
+  "fire": [
+    {
+      "group": 1,
+      "key": "r1.v25.1",
+      "warn": 9616,
+      "fired": 9644
+    },
+    {
+      "group": 1,
+      "key": "r1.v25.2",
+      "warn": 9616,
+      "fired": 9644
+    },
+    {
+      "group": 1,
+      "key": "r1.v25.3",
+      "warn": 9616,
+      "fired": 9644
+    },
+    {
+      "group": 2,
+      "key": "r1.v25.4",
+      "warn": 9690,
+      "fired": 9718
+    },
+    {
+      "group": 2,
+      "key": "r1.v25.5",
+      "warn": 9690,
+      "fired": 9718
+    },
+    {
+      "group": 2,
+      "key": "r1.v25.6",
+      "warn": 9690,
+      "fired": 9718
+    }
+  ]
+}

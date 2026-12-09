@@ -1,0 +1,77 @@
+test_still_stride_offline
+PASS both solo and two-person ordinary/scroll-bonus/extra chest paths actually grant one owner. No credit before acquisition, replay during tick 19 does not reset the first stack at tick 20
+PASS held input against a wall reaches 5 at 100 ticks and cannot bank ready stacks; short moves and short stops retain movement debt, interrupt partial standing, and never accumulate negative stacks
+PASS 0.001cm quantized coordinate boundary, frozen motion while paused, continued consumption without charging paused distance, actual death and revive, ghost, disconnect, fresh round
+PASS choice pause preserves a partial stand timer, encounter teleport keeps both counters, settlement immediately removes the live three-stack bonus
+PASS production WASD 20-tick lane: zero-stack ground baseline=216, road=266, five stacks x1.30, 16 armor x0.96, partner x1.25 gives 414.960 cm; after 20 sampled moves: 395.808, removal restores 319.200/332.500/266/216 without stealing layers
+
+test_companion_armor_offline
+PASS solo: exact eight of ten in the ordinary chest, both party relics excluded from bonus and physical-extra reward pools, forged selection denied
+PASS two seats actually acquire RL_021 through three distinct paths. Each pays one owner, who gets +20 beside a living ally and 0 when left alone
+PASS center distance in cm: 0/100=20, 100.001/120=19, 120.001=18, 180:240 diagonal=10, 288:384 diagonal=1, 480.001/500/far=0
+MEASURE armor=0 incoming=30.000000 outgoing=10.000000 movement=200.000
+MEASURE armor=20 incoming=24.537208 outgoing=12.000000 movement=190.000
+MEASURE armor=40 incoming=20.069153 outgoing=14.000000 movement=180.000
+PASS 3 actual seats / 2 contributions; isolated double ownership, no stacking on repeated refresh, current-position hit, dead/locked/ghost/offline source, revival, exit, new round
+PASS four seats: three separate living allies grant up to 60 in total, one departure from range leaves 40
+MEASURE WASD lane 20 ticks armor=0 displacement=200.000cm
+MEASURE WASD lane 20 ticks armor=20 displacement=190.000cm
+MEASURE WASD lane 20 ticks armor=40 displacement=180.000cm
+
+test_armor_edge_offline
+PASS seven-entry reference catalog: solo legal six, scroll awards RL_019 once and removes scroll/owned armor edge from extra pool
+PASS natural chest receipts, duplicate claims, two seats, 0/16+26+36/94 armor; incoming mitigation, permanent +12% and general damage, in-flight bolt and three burn pulses inherit exactly one multiplier
+PASS area damage and raw spell with guaranteed crit receive one armor multiplier, duplicate contacts pay nothing
+PASS live armor: lamp edge +20 once for any number of enemies, last one removed restores; one completed objective +10 and team level 3 contribute +3; unchanged refresh does not accumulate
+MEASURE 107 armor with haste, road, ally stride and -20 slow = 225.243750 (246 x .7325 x 1.25)
+PASS 399/400/401 armor with zero-armor speed 216 gives 0.54/0/0; leaving lamp removes 20 armor and restores 10.26; 401 armor still yields +401% damage. Removing relic preserves haste and active stride; ghost/rescue, leave and restart clean
+PASS shard-room seed finder against current live catalog: single/dual-seat and second-owner partial inventory, unchanged pre-search RNG and real award within 1/2 boxes
+
+test_periodic_omen_offline
+PASS live natural chest, no retroactive guarantee; personal luck with role/stack retains raw 4->28, effective 0, natural soft cap preserved, negative value remains negative, peer +2
+PASS five personal levels queued on one simulation tick after level 3; cadence frozen per reward. Event does not count. Pin protected, redraw still offers tier 4, banished guarantee replaced when legal, one award despite repeated receipt, peer hand unchanged
+PASS second guarantee at local count 10 survives pinning/redraw on a spell opportunity; count 11 ordinary; new round restores role luck, inventory and prior reward is stale
+PASS all 12 tier-4-capable common IDs banished using production actions; UG_005 supports no tier 4. Count 5 returns only remaining eligible ordinary/spell picks, never an invented tier, next level gets no deferred payout
+PASS exhausted owner after 13 real bans and four max-level spells: due level consumes only its ordinal, no payout, no frozen queue
+PASS scroll_bonus acquired at L2 from chest=parent receipt=r1.p1.q2 origin=scroll_bonus; luck raw/effective 4/4->4/0, count 0->1 at L3, original receipts cannot reset it, leave cleared it
+PASS extra acquired at L4 from chest=child receipt=r1.p1.q5 origin=choice; luck raw/effective 4/4->4/0, count 0->1 at L5, original receipts cannot reset it, leave cleared it
+
+test_shard_heal_offline
+PASS six-item solo reference: natural/scroll/extra pools include RL_018 when eligible; real scroll awards it once
+PASS six-item dual-seat reference: P1 natural, P2 personal extra after own scroll; no duplicate or recursive scroll
+PASS actual enemy death->XP shard->automatic attraction->arrival; 4/6/6 shared XP once, 2 contenders, killer/collector split, roll 15 heals 1, roll 16 misses; reentrant/repeated pickup rejected
+PASS roll 1 and native cap 99.75->100; full hits/misses restore 0; dead ghost keeps XP but no roll; old shard cleared, relic cleared, fresh pickup cannot heal
+PASS simultaneous two-holder pickups resolve by shard creation order, one draw per orb and two team credits; feedback only for actual health restored
+
+test_duo_stride_offline
+PASS 120/121cm, first edge T43, +25% through T142, expired T143, locked through T242, continuous contact ignored, next edge T245; pause and departure
+PASS real card/road +25%: 216→270, entering road 266→332.5, road linger expired at 24; slow, ghost, round end remove only their own deltas
+PASS dual owners spent one contact, third owner extended only shared target, no stacking on any seat; old effects and cooldowns cleared
+PASS seat two alone owns: re-enter exactly at T+200 succeeds; production round reset removes owned relic and old cooldowns
+PASS normal WASD command driver on unobstructed lane: 20 ticks measured 200/360 before, 250/450 during; targets 96/96 then 96/135 cm
+
+test_party_relic_eligibility_offline
+PASS solo: exact eligible pools natural=004/005/014/016, scroll=004/005/014, extra=005/014 after owning 004; no 017 award
+PASS duo: exact natural five, scroll four, extra four minus owned; 017 really awarded by scroll to P1 and by extra chest to P2; ghost retains party eligibility
+PASS 017 really awarded from the natural chest to its owner; leaving after receipt does not revoke ownership
+PASS native leave refreshes a visible 017 offer, keeps two eligible choices and the deadline, rejects old packets; scroll immediately uses the solo pool
+PASS submit racing the disconnect poll rechecks the actual roster and grants nothing
+PASS departure of an already-empty teammate releases the last 017-only claim with no relic and no stuck pause
+PASS 3->2 leaves multiplayer eligibility intact; 2->1 does not disturb an already-legal visible hand
+
+test_road_role_offline
+MEASURE one_second_displacement_cm=250/264/200/200
+MEASURE one_second_displacement_cm=200/200/250/264
+PASS four local HUDs, 20-tick linger, reentry without stacking, inactive unit, round reset and independent slow
+
+test_move_heartbeat_recovery_offline
+MEASURE held_key timeout_ticks=24 recovered_tick=28 second_timeout=52 second_recovery=56
+PASS movement heartbeat: continuous press, physical release, old packets, second timeout, focus keys, pause, new round, in-flight release and partial chord
+
+test_scroll_rewards_offline
+PASS all four relics appear in exactly three of the four possible opening samples; no duplicates, two seats, stable queued/displayed offers
+PASS each of three hidden legal bonuses can be drawn, both owners independently credited once, replays consume no RNG, one physical extra per parent, no nested renewal
+PASS held and banned bonuses completely exhaust both seats; zero random grants yet one extra, two skip notices, no frozen queue; old receipt and parent rejected after restart
+PASS a sole eligible bonus, synchronous reentry and opening callback, departed peer excluded, one personal award plus one bonus
+PASS extra chest excludes the scroll even for its non-owner; one seat empty, other seat takes its own eligible relic and play resumes
+

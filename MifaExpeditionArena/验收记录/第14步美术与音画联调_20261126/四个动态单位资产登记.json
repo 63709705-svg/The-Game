@@ -1,0 +1,399 @@
+{
+  "官方资源库版本": "202607201920",
+  "依赖文件根目录": "E:\\Y3\\官方美术资源\\files",
+  "官方资源索引": "E:\\Y3\\官方美术资源\\metadata\\resource-catalog.json",
+  "项目归属核对": {
+    "策划包": "E:\\Y3\\秘法远征_策划资料包_20261028",
+    "所见交付": "策划正文、数据与需求工作簿；四角色没有同编号正式模型交付。",
+    "其他候选": "E:\\Y3\\Boss_Feixujiangjun_01_Y3_Ready\\source_manifest.json",
+    "候选归属": "源清单命名为废墟将军，未将此角色对应到BS_001。",
+    "验收约定": "E:\\Y3\\MifaExpeditionArena\\AGENTS.md"
+  },
+  "正式替换待登记": [
+    "需求ID、交付方确认归属、版本、源文件、校验值与Y3发布号",
+    "骨架/材质/贴图/动作片段/挂点、单位比例和碰撞尺寸",
+    "释放或命中相对帧、循环与打断、玩法判定及四席回归、原生对照截图与回退包"
+  ],
+  "动态单位": {
+    "CH_001": {
+      "名称": "闻烛",
+      "正式交付状态": "待项目正式包，保留Y3官方占位",
+      "编辑器模型号": 200801,
+      "原始模型包": 504017,
+      "项目依赖": "随当前Y3内置模板或模型别名加载",
+      "单位模板": 134218426,
+      "核对参考": "E:\\Y3\\Y3_FBX\\角色\\504017\\report.json",
+      "骨骼数": 129,
+      "骨架文件": [
+        "Char/Characters/Reality/Reality_chn/x1/504017/504017.skeleton"
+      ],
+      "模型文件": [
+        "29/294c55c0-4b4d-d3f4-bf50-a5910f2c2921",
+        "4b/4b7cdb68-4603-ffae-d9f5-d7b31e0ed383",
+        "5a/5aeefc42-4222-9999-b86f-64a2a31ba355",
+        "f4/f405080d-45ce-646e-64f0-41a5f178b3c6"
+      ],
+      "网格文件": [
+        "44/44890934-422d-92f5-23b8-cfbd81f9c954",
+        "67/6786b7a0-4c63-229b-7489-b19dec87b2e2",
+        "6e/6ef69250-452b-1cc0-5a49-fe92a5c1de92",
+        "8b/8b23d6ca-402f-c554-3705-72b0f1a01f3d"
+      ],
+      "材质文件": [
+        "45/45cd07e4-c269-a4c7-fb0b-6daa4cf1f2d0",
+        "fa/fa4ad190-b38f-1c96-6100-4e6a6a3fde55"
+      ],
+      "贴图文件": [
+        "0a/0a81fd71-886b-73a7-5f20-20bbdc6dec4e.6",
+        "48/488033d9-1e26-cb3c-bfe1-db67d96dfe55.6",
+        "7e/7e68062e-3e2e-6502-80a1-6d33afdc59c5.6",
+        "b2/b2fadef2-1133-3de0-664e-3c35eba0d9c1.6",
+        "d9/d95b0525-44b2-40dd-647a-dc49f92e2f98.6",
+        "ea/ea89c267-9932-1253-39ef-04d3be0a19fa.6",
+        "ed/ed015d97-ad55-c671-a527-5dd96d584512.6",
+        "f9/f9862735-f02b-6592-c790-384916c42b19.6"
+      ],
+      "动作图": [
+        "Char/Graph/common.graph"
+      ],
+      "动作": {
+        "idle1": {
+          "路径": "Char/Characters/Reality/Reality_chn/x1/504017/ani/idle1.anim",
+          "原片秒数": 1.033,
+          "动作通道": 128,
+          "SHA256": "20a9a7d14daf886b8032d33a6ef4c614ad78ca6f025923d06f96e687cf289182"
+        },
+        "walk": {
+          "路径": "Char/Characters/Reality/Reality_chn/x1/504017/ani/walk.anim",
+          "原片秒数": 0.9,
+          "动作通道": 128,
+          "SHA256": "8bcf1b9b838d8053efa8b427fd6321f6ecce1364762ad9b90afd9fb28dfe9c20"
+        },
+        "ability_1": {
+          "路径": "Char/Characters/Reality/Reality_chn/x1/504017/ani/ability_1.anim",
+          "原片秒数": 0.667,
+          "动作通道": 128,
+          "SHA256": "4c37cb2250871242e1d073db1eb12a29f121a66cbea0378895c14201937c2500"
+        },
+        "die": {
+          "路径": "Char/Characters/Reality/Reality_chn/x1/504017/ani/die.anim",
+          "原片秒数": 2.2,
+          "动作通道": 124,
+          "SHA256": "1a332491d5aca4b40a961d270865fa78eb95b50fb85f79bb0abd545d1905d634"
+        }
+      },
+      "挂点": {
+        "right_hand_effect": [
+          "right_hand_effect",
+          "b_RightHand",
+          0.080927,
+          0.0,
+          0.0,
+          -0.0,
+          0.0,
+          0.0
+        ],
+        "Body": [
+          "Body",
+          "b_Spine",
+          0.0,
+          0.0,
+          0.0,
+          -0.0,
+          0.0,
+          0.0
+        ],
+        "HeadM": [
+          "HeadM",
+          "b_Head",
+          0.0,
+          0.0,
+          0.0,
+          -0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "时序": "首发及珠串续发在各自CAST_COMMITTED同拍从right_hand_effect脱开；站定播ability_1的0–0.32秒，行走沿原生步态发射。死亡由单位模板触发一次。"
+    },
+    "EN_001": {
+      "名称": "灰壳爬兽",
+      "正式交付状态": "待项目正式包，保留Y3官方占位",
+      "编辑器模型号": 203042,
+      "原始模型包": 506058,
+      "项目依赖": "随当前Y3内置模板或模型别名加载",
+      "单位模板": 201339863,
+      "核对参考": "E:\\Y3\\Y3_FBX\\角色\\506058\\report.json",
+      "骨骼数": 25,
+      "骨架文件": [
+        "Char/Characters/Cartoon/Cartoon_cto/h54/506058/506058.skeleton"
+      ],
+      "模型文件": [
+        "37/3709613e-41e5-0874-74d2-8b8677393d98",
+        "f3/f304b481-400a-257e-33a9-a3acc40b794c"
+      ],
+      "网格文件": [
+        "0f/0fea5f6a-4875-d463-3976-7c9560a06ffb",
+        "5a/5a976ff6-45ee-a047-3b95-34843d6914c1"
+      ],
+      "材质文件": [
+        "9b/9b19040f-69e6-35fb-0447-e40f2f299cad"
+      ],
+      "贴图文件": [
+        "6f/6fca116f-f66d-4f4e-8d5f-fe490db75f75.1",
+        "8f/8fcf69b9-a1c0-7e29-fe14-97e0ef479474.6",
+        "d0/d0db56da-f06a-496b-840f-e3b92317dea4.1",
+        "fa/fa10dc96-e9bb-f487-c513-14a2576bdf06.6"
+      ],
+      "动作图": [
+        "Char/Graph/common.graph"
+      ],
+      "动作": {
+        "idle1": {
+          "路径": "Char/Characters/Cartoon/Cartoon_cto/h54/506058/ani/idle1.anim",
+          "原片秒数": 2.033,
+          "动作通道": 24,
+          "SHA256": "d810af016228e4d158a050811f601feeacf45ad65b856df3d2a2a802e2a4819f"
+        },
+        "walk": {
+          "路径": "Char/Characters/Cartoon/Cartoon_cto/h54/506058/ani/walk.anim",
+          "原片秒数": 0.533,
+          "动作通道": 24,
+          "SHA256": "b38f5922d4a7e756163801ac13ee7590bc406f4b359f9c67285b1aeaa1dbf437"
+        },
+        "attack1": {
+          "路径": "Char/Characters/Cartoon/Cartoon_cto/h54/506058/ani/attack1.anim",
+          "原片秒数": 1.233,
+          "动作通道": 24,
+          "SHA256": "5344d68e812da0df2ca4f73247826f3b41238cdcf9236cea0ff688cdc942e25f"
+        },
+        "die": {
+          "路径": "Char/Characters/Cartoon/Cartoon_cto/h54/506058/ani/die.anim",
+          "原片秒数": 1.199,
+          "动作通道": 24,
+          "SHA256": "9298305973d8d88e0b4f4bd3c008bf60e2b7495d5d638c8c9f96786cabf88a68"
+        },
+        "hit": {
+          "路径": "Char/Characters/Cartoon/Cartoon_cto/h54/506058/ani/hit.anim",
+          "原片秒数": 0.866,
+          "动作通道": 24,
+          "SHA256": "05e8dc70f703f636379220d7e69b44b82654f9acd93b22e1c7b9e60f94477f71"
+        }
+      },
+      "挂点": {},
+      "时序": "原生move_to_pos驱动walk。判定近击成功同拍播attack1。本模型无编辑器自定义挂点；近击采用逻辑中心至目标距离，接触距离150厘米。"
+    },
+    "EN_005": {
+      "名称": "蚀液喷兽",
+      "正式交付状态": "待项目正式包，保留Y3官方占位",
+      "编辑器模型号": 101479,
+      "原始模型包": 101479,
+      "项目依赖": "E:\\Y3\\MifaExpeditionArena\\playtest_assets\\en_005\\manifest.json",
+      "单位模板": 201339863,
+      "核对参考": "E:\\Y3\\Y3_FBX\\角色\\101479\\report.json",
+      "骨骼数": 29,
+      "骨架文件": [
+        "Char/UP1NeoxExport/101479/qingwa.skeleton"
+      ],
+      "模型文件": [
+        "eb/ebed018f-b85f-45f5-b166-5102f3c4b71c"
+      ],
+      "网格文件": [
+        "0a/0af3df89-93cc-40a6-978d-fd6c0092444c"
+      ],
+      "材质文件": [
+        "b9/b937d53f-80d6-48f7-8e44-0ead20d7383c"
+      ],
+      "贴图文件": [
+        "0d/0d57fc79-6381-4ed6-a976-1434b46ddfc4.6",
+        "6f/6fca116f-f66d-4f4e-8d5f-fe490db75f75.1",
+        "d0/d0db56da-f06a-496b-840f-e3b92317dea4.1"
+      ],
+      "动作图": [
+        "Char/Graph/common.graph"
+      ],
+      "动作": {
+        "idle1": {
+          "路径": "Char/UP1NeoxExport/101479/ani/idle1.anim",
+          "原片秒数": 1.333,
+          "动作通道": 28,
+          "SHA256": "5be321eb3afe7801176be6fa6058e6155a2e7b0e77f220f76e77712252c02b19"
+        },
+        "walk": {
+          "路径": "Char/UP1NeoxExport/101479/ani/walk.anim",
+          "原片秒数": 2.666,
+          "动作通道": 28,
+          "SHA256": "2a26838736ed6b4735ace0df784a1ce1594ec5dddd336531e94b9a743c51f2eb"
+        },
+        "attack_prepare": {
+          "路径": "Char/UP1NeoxExport/101479/ani/attack_prepare.anim",
+          "原片秒数": 7.0,
+          "动作通道": 28,
+          "SHA256": "b551a1032708c1a2da9d0f704aff12ea0713cd8c4ad19a706f7b02b033ce3f49"
+        },
+        "attack1": {
+          "路径": "Char/UP1NeoxExport/101479/ani/attack1.anim",
+          "原片秒数": 0.633,
+          "动作通道": 28,
+          "SHA256": "def871292f6028eaa39c2f21e56b33dcec28227d487e07f5810935867f9829a3"
+        },
+        "die": {
+          "路径": "Char/UP1NeoxExport/101479/ani/die.anim",
+          "原片秒数": 2.0,
+          "动作通道": 28,
+          "SHA256": "81e28ba1c9a78c65d212c269af858d7f09c05571bfbb99db1fe15d955dffeb85"
+        },
+        "hit": {
+          "路径": "Char/UP1NeoxExport/101479/ani/hit.anim",
+          "原片秒数": 0.8,
+          "动作通道": 28,
+          "SHA256": "816dd9cf06b22ec7c587508278bb17f8f46368628ecc0cf2a4c5090bb67255a8"
+        }
+      },
+      "挂点": {
+        "fx_03": [
+          "fx_03",
+          "mouth_bone",
+          -0.0312539470196,
+          0.0328559398651,
+          0.0415093564987,
+          -0.0,
+          0.0,
+          0.0
+        ],
+        "blood": [
+          "blood",
+          "bip001 spine1",
+          0.0,
+          0.0,
+          0.0,
+          -0.0,
+          0.0,
+          0.0
+        ],
+        "head": [
+          "head",
+          "bip001 head",
+          0.0,
+          0.0,
+          0.0,
+          -0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "时序": "锁定方向并开始attack_prepare，20战斗拍后按票据发射，弹体从fx_03脱开并播attack1。预警取消不发弹。"
+    },
+    "BS_001": {
+      "名称": "渊脊长君",
+      "正式交付状态": "待项目正式包，保留Y3官方占位",
+      "编辑器模型号": 100786,
+      "原始模型包": 100786,
+      "项目依赖": "E:\\Y3\\MifaExpeditionArena\\playtest_assets\\boss_art\\manifest.json",
+      "单位模板": 201339863,
+      "核对参考": "E:\\Y3\\Y3_FBX\\角色\\100786\\report.json",
+      "骨骼数": 45,
+      "骨架文件": [
+        "Char/UP1NeoxExport/100786/creeps_yilong.skeleton"
+      ],
+      "模型文件": [
+        "34/34f26648-82fc-4085-be85-26ded8abe614"
+      ],
+      "网格文件": [
+        "9f/9fd6ff49-fdf6-455f-ab64-89b97c7e907a"
+      ],
+      "材质文件": [
+        "4f/4fcb31ba-8701-4b59-9241-a394fdffb86b"
+      ],
+      "贴图文件": [
+        "6f/6fca116f-f66d-4f4e-8d5f-fe490db75f75.1",
+        "79/79d39d12-e0cc-45ad-876b-d376a2aa6da7.6",
+        "d0/d0db56da-f06a-496b-840f-e3b92317dea4.1"
+      ],
+      "动作图": [
+        "Char/Graph/common.graph"
+      ],
+      "动作": {
+        "idle1": {
+          "路径": "Char/UP1NeoxExport/100786/ani/idle1.anim",
+          "原片秒数": 2.0,
+          "动作通道": 44,
+          "SHA256": "b7dec36226f63b234aec17be70d6cd5f9ba6edfb514c619f901013259e7a913d"
+        },
+        "walk": {
+          "路径": "Char/UP1NeoxExport/100786/ani/walk.anim",
+          "原片秒数": 1.066,
+          "动作通道": 44,
+          "SHA256": "abe4563fe5328668125256e9275607f629bf57b2f2481c2d3cdf32a476c948f9"
+        },
+        "attack1": {
+          "路径": "Char/UP1NeoxExport/100786/ani/attack1.anim",
+          "原片秒数": 1.066,
+          "动作通道": 44,
+          "SHA256": "6eac2c6a677f302196caf5dea945579092d8e8e3fce2307ceadcdf1d65999543"
+        },
+        "ability_20001": {
+          "路径": "Char/UP1NeoxExport/100786/ani/ability_20001.anim",
+          "原片秒数": 2.2,
+          "动作通道": 44,
+          "SHA256": "93eff6dbc3184f5354db603de029eee1f8cc738effbbd5a386b28ce153a75bee"
+        },
+        "hit": {
+          "路径": "Char/UP1NeoxExport/100786/ani/hit.anim",
+          "原片秒数": 0.866,
+          "动作通道": 44,
+          "SHA256": "e1e02fbf1113aea60f8d89b9dd999178b2ebe4ba507a753653d208cbea314230"
+        },
+        "die": {
+          "路径": "Char/UP1NeoxExport/100786/ani/die.anim",
+          "原片秒数": 3.166,
+          "动作通道": 44,
+          "SHA256": "6fb1c647ed1510da10fcb9b4beded83a53a17528fd5ad7620d7e83c05c309a1a"
+        }
+      },
+      "挂点": {
+        "attack1": [
+          "attack1",
+          "bip01 l hand",
+          0.0,
+          0.0,
+          0.0,
+          -0.0,
+          0.0,
+          0.0
+        ],
+        "attack2": [
+          "attack2",
+          "bip01 r hand",
+          0.0,
+          0.0,
+          0.0,
+          -0.0,
+          0.0,
+          0.0
+        ],
+        "hit_point": [
+          "hit_point",
+          "bip01 spine1",
+          0.0,
+          0.0,
+          0.0,
+          -0.0,
+          0.0,
+          0.0
+        ],
+        "head": [
+          "head",
+          "bip01 head",
+          0.0,
+          0.0,
+          0.0,
+          -0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "时序": "同一主体三阶段。普通弹幕预警28拍、追踪预警36拍，阶段取消尚未发射的预警；发弹时由原生挂点脱开，死亡在清场窗口内播完。"
+    }
+  }
+}

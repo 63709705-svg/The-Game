@@ -1,0 +1,38 @@
+秘法远征 · T02-C3 窗口镜头验收
+2026-11-27　苔灯原野 EntryMap　制作计划「任务明细」第 27 行
+
+验收结论　已完成。开发模式和正式模式各有 7 次前台窗口输入，全部取得 Y3 原生回执。两轮串行运行，均已确认试玩进程退出，共归档 16 张原生画面。
+
+开发镜头　通过
+本轮编号 eefc8682391e4b0795e94f8b723a7474。完整证据在「01_开发镜头」。
+
+操作          Y3 窗口中的实测变化
+I 平移        焦点从 (-430, -160) 厘米移到 (4, -160) 厘米，平移 4.34 米。
+E 转向        水平朝向从 270° 转到 285°。
+F 俯仰        俯角从 56° 降到 48°。
+滚轮上、下    各滚动一格，等效视距从 30 米缩至 28 米，再拉回 30 米。
+End 全图      镜头定位到地图中心 (0, 0)，俯角 88°，视野角 120°。物理眼距 43 米，等效视距 236.215 米。截图中可见原野外围墙和 P1 标识。
+Home 回角色   焦点回到角色 (-430, -160) 厘米处，偏差 0 厘米，恢复 31 米眼距、35° 视野角。
+
+本轮保留 483 个定时采样、7 个输入回调现场采样，以及操作前和每项操作后的 8 张原生截图。
+
+正式锁镜头　通过
+本轮编号 3b4bc3f2d3264a7cb85021f24bd9d3f4。完整证据在「03_正式镜头复测」。
+在正式游戏窗口重复同样的七项操作。Y3 收到五次键盘按下和两次滚轮回调。485 个定时样本以及 7 个回调现场样本全部保持原生跟随，观察点相对输入前的最大位移为 0 厘米，与角色的最大偏差也为 0 厘米。等效视距始终为 31 米，水平朝向 270°，俯角 56°，视野角 35°。其中 End 后仍保持角色近景。
+「02_正式锁镜头」保留了首次启动编号 a14782ecd11e4a7196ab75a93e7db0ae 的空操作回执。Windows 权限确认返回 1223（操作已取消），此轮没有启动试玩客户端。正式模式的数据和画面均来自随后的成功复测。
+
+取证方法
+在同机 Y3 2.0 前台游戏窗口，用 Windows 系统输入依次发送 I、E、F、滚轮上、滚轮下、End、Home。驱动按本轮原生日志的写入进程定位窗口，在投递前核对前台窗口与光标命中位置。每步等 Y3 记录输入回调和镜头状态后，再进行下一步。
+「窗口输入.json」记录 Windows 按键、滚轮方向、窗口和对应原生日志行号。「日志」保存原始 Y3 玩家日志。「截图」保存引擎渲染的输入前画面及七张操作后画面。「逐项复核.json」记录按原始日志独立复算的结果、画面尺寸及 SHA-256。
+本次使用前台系统输入自动化。镜头位置和角度取自实际引擎读数。等效视距按 35° 基准视野换算，物理眼距单列。美术和音效沿用玩法占位资源。
+
+归档复核（在迁移包根目录的 PowerShell 运行）
+$evidence = '.\MifaExpeditionArena\验收记录\T02-C3_窗口镜头_20261127'
+.\tools\python\python.exe -B .\MifaExpeditionArena\playtest_assets\verify_camera_window.py "$evidence\01_开发镜头" developer
+.\tools\python\python.exe -B .\MifaExpeditionArena\playtest_assets\verify_camera_window.py "$evidence\03_正式镜头复测" play
+
+实机复测入口
+从迁移包根目录运行下行。复测正式镜头时，把 -DeveloperCamera 改为 -GameCamera。每轮等待试玩退出后再开始下一轮。
+powershell -NoProfile -ExecutionPolicy Bypass -File .\MifaExpeditionArena\Playtest.ps1 -CheckCameraWindow -Solo -DeveloperCamera -Capture -InputSeconds 150
+窗口载入后，在与 Y3 相同权限的终端执行输入驱动。替换本轮日志编号，开发镜头用 developer，正式镜头用 play，回执文件使用新路径。
+.\tools\python\python.exe -B .\MifaExpeditionArena\playtest_assets\drive_camera_window.py ".\MifaExpeditionArena\maps\EntryMap\script\.log\<本轮编号>" developer "<新回执文件路径>"

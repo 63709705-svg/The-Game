@@ -1,0 +1,116 @@
+{
+  "run": "ccbc85d6f0f34e299fd6b958d647583d",
+  "sha256": "0de44530438425a4b1745edd92676bfeaa74a2929b0402cad00cd743b606a702",
+  "pc": "0x1546799",
+  "verified_instruction_boundary": true,
+  "function_bounds": [
+    "0x1546520",
+    "0x1546840"
+  ],
+  "at_pc": [
+    "rep movsb",
+    "byte ptr [rdi], byte ptr [rsi]"
+  ],
+  "instructions": [
+    [
+      "0x154677c",
+      "add",
+      "rsi, rbx"
+    ],
+    [
+      "0x154677f",
+      "add",
+      "rdi, rbx"
+    ],
+    [
+      "0x1546782",
+      "dec",
+      "rdx"
+    ],
+    [
+      "0x1546785",
+      "jne",
+      "0x1546720"
+    ],
+    [
+      "0x1546787",
+      "sfence",
+      ""
+    ],
+    [
+      "0x154678a",
+      "jmp",
+      "0x15467b0"
+    ],
+    [
+      "0x154678c",
+      "nop",
+      "dword ptr [rax]"
+    ],
+    [
+      "0x1546790",
+      "test",
+      "r9, 0x200000"
+    ],
+    [
+      "0x1546797",
+      "je",
+      "0x15467a0"
+    ],
+    [
+      "0x1546799",
+      "rep movsb",
+      "byte ptr [rdi], byte ptr [rsi]"
+    ],
+    [
+      "0x154679b",
+      "jmp",
+      "0x1546820"
+    ],
+    [
+      "0x15467a0",
+      "mov",
+      "rdx, rcx"
+    ],
+    [
+      "0x15467a3",
+      "shr",
+      "rcx, 2"
+    ],
+    [
+      "0x15467a7",
+      "rep movsd",
+      "dword ptr [rdi], dword ptr [rsi]"
+    ],
+    [
+      "0x15467a9",
+      "jmp",
+      "0x15467e1"
+    ],
+    [
+      "0x15467ab",
+      "nop",
+      "dword ptr [rax + rax]"
+    ],
+    [
+      "0x15467b0",
+      "mov",
+      "rdx, rcx"
+    ],
+    [
+      "0x15467b3",
+      "shr",
+      "rcx, 3"
+    ],
+    [
+      "0x15467b7",
+      "je",
+      "0x15467cc"
+    ],
+    [
+      "0x15467b9",
+      "mov",
+      "rax, qword ptr [rsi]"
+    ]
+  ]
+}

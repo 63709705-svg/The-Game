@@ -1,0 +1,71 @@
+{
+  "run": "e362a64a16d24130807770cd61aa4de0",
+  "receipt": {
+    "run": "e362a64a16d24130807770cd61aa4de0",
+    "started_qpc": 4425.7839142,
+    "ended_qpc": 4951.0082582,
+    "reason": "run_finished",
+    "own_cpu_s": 1.640625,
+    "log_polls": 13000,
+    "requested_chains": 0,
+    "nominated_presenters": {
+      "1": {
+        "tid": 51052,
+        "created": 134404306904656550,
+        "at_qpc": 4426.5707371
+      },
+      "2": {
+        "tid": 50348,
+        "created": 134404306935245238,
+        "at_qpc": 4429.7202497
+      },
+      "3": {
+        "tid": 51812,
+        "created": 134404306966916838,
+        "at_qpc": 4432.344905
+      },
+      "4": {
+        "tid": 52208,
+        "created": 134404306996391312,
+        "at_qpc": 4435.49013
+      }
+    },
+    "markers": {
+      "1": {
+        "open": 22,
+        "pulse": 335,
+        "close": 22
+      },
+      "2": {
+        "open": 22,
+        "pulse": 335,
+        "close": 22
+      },
+      "3": {
+        "open": 22,
+        "pulse": 335,
+        "close": 22
+      },
+      "4": {
+        "open": 22,
+        "pulse": 335,
+        "close": 22
+      }
+    },
+    "max_open_close_detection_ms": 40.4036999998425,
+    "minimum_silence_ms": 150,
+    "minimum_peer_lead_ms": 100,
+    "repeat_ms": 300,
+    "max_queries_per_seat_window": 3,
+    "methodology": "Same-process WCT only after the target seat misses native menu pulses and another seat in that same menu is active; offline DXGI-TID match required."
+  },
+  "wct_status": {},
+  "queries": [],
+  "all_menu_peaks_over_250ms": [],
+  "menu_event_lag_ms": {
+    "count": 176,
+    "median": 20.0305,
+    "max": 40.404
+  },
+  "limits": "WCT can only prove a supported, owner-carrying wait when a verified Present TID and complete sample align. A single thread node without owner is inconclusive."
+}

@@ -1,0 +1,46 @@
+[test_shard_heal_offline]
+PASS live solo natural/scroll/extra pools include RL_018 when eligible; real scroll awards it once
+PASS live dual-seat catalog of six: P1 natural, P2 personal extra after own scroll; no duplicate or recursive scroll
+PASS actual enemy death->XP shard->automatic attraction->arrival; 4/6/6 shared XP once, 2 contenders, killer/collector split, roll 15 heals 1, roll 16 misses; reentrant/repeated pickup rejected
+PASS roll 1 and native cap 99.75->100; full hits/misses restore 0; dead ghost keeps XP but no roll; old shard cleared, relic cleared, fresh pickup cannot heal
+PASS simultaneous two-holder pickups resolve by shard creation order, one draw per orb and two team credits; feedback only for actual health restored
+[test_party_relic_eligibility_offline]
+PASS solo: exact eligible pools natural=004/005/014/016, scroll=004/005/014, extra=005/014 after owning 004; no 017 award
+PASS duo: exact natural five, scroll four, extra four minus owned; 017 really awarded by scroll to P1 and by extra chest to P2; ghost retains party eligibility
+PASS 017 really awarded from the natural chest to its owner; leaving after receipt does not revoke ownership
+PASS native leave refreshes a visible 017 offer, keeps two eligible choices and the deadline, rejects old packets; scroll immediately uses the solo pool
+PASS submit racing the disconnect poll rechecks the actual roster and grants nothing
+PASS departure of an already-empty teammate releases the last 017-only claim with no relic and no stuck pause
+PASS 3->2 leaves multiplayer eligibility intact; 2->1 does not disturb an already-legal visible hand
+[test_duo_stride_offline]
+PASS 120/121cm, first edge T43, +25% through T142, expired T143, locked through T242, continuous contact ignored, next edge T245; pause and departure
+PASS real card/road +25%: 216→270, entering road 266→332.5, road linger expired at 24; slow, ghost, round end remove only their own deltas
+PASS dual owners spent one contact, third owner extended only shared target, no stacking on any seat; old effects and cooldowns cleared
+PASS seat two alone owns: re-enter exactly at T+200 succeeds; production round reset removes owned relic and old cooldowns
+PASS normal WASD command driver on unobstructed lane: 20 ticks measured 200/360 before, 250/450 during; targets 96/96 then 96/135 cm
+[test_scroll_rewards_offline]
+PASS all four relics appear in exactly three of the four possible opening samples; no duplicates, two seats, stable queued/displayed offers
+PASS each of three hidden legal bonuses can be drawn, both owners independently credited once, replays consume no RNG, one physical extra per parent, no nested renewal
+PASS held and banned bonuses completely exhaust both seats; zero random grants yet one extra, two skip notices, no frozen queue; old receipt and parent rejected after restart
+PASS a sole eligible bonus, synchronous reentry and opening callback, departed peer excluded, one personal award plus one bonus
+PASS extra chest excludes the scroll even for its non-owner; one seat empty, other seat takes its own eligible relic and play resumes
+[test_extra_chest_offline]
+PASS seats 1/2: one reservation, one retry, natural retained, one extra at (0,500), actual projectile hit only extra; parent propagated, chains and old receipts rejected, pending cleared
+PASS seats 2/1: one reservation, one retry, natural retained, one extra at (0,500), actual projectile hit only extra; parent propagated, chains and old receipts rejected, pending cleared
+PASS boss: pause withheld extra; later natural spawned beside existing extra, cleanup retired both exactly once, no late damage or awards
+PASS round_ended: pause withheld extra; later natural spawned beside existing extra, cleanup retired both exactly once, no late damage or awards
+[test_relic_chest_offline]
+EN_005: 1 swept projectile hits, opened on tick 1235; lowest contacting seat 2; awards 1
+EN_012: 2 swept projectile hits, destroyed on tick 1300; lowest contacting seat 0; awards 0
+PASS first collision: rock wins tie with chest
+PASS first collision: nearer moving hero absorbs shot before chest
+PASS no valid spawn, retry, 121cm outside, ghost excluded, boss/round cleanup, round-scoped IDs and stale hits
+PASS actual reward dispatcher: concurrent two-seat contact opened one chest, four eligible owners each claimed once, replay rejected; 3600 skipped occupied slot, second box at 6000
+[test_relic_queue_offline]
+PASS same tick level,event,relic,attune; own spell follow-up and newly earned attunement counted once, objective deduplicated
+PASS same tick event,level,attune,relic; own spell follow-up and newly earned attunement counted once, objective deduplicated
+PASS same tick relic,level,attune,event; own spell follow-up and newly earned attunement counted once, objective deduplicated
+PASS four chests in stable order: three cards, own/ban filtering, one empty seat, all empty, replay, stale/foreign claims and reentrant notice
+PASS old session closed, fresh round opens same physical ID with fresh inventory and ban list; disconnected seat forfeits its claim
+PASS previous-tick chest before two levels earned on the following tick; same-tick event and chest follow levels 2 and 3, ten unique awards
+PASS terminal tick records earned level before settlement and cancels the unopened upgrade, event and chest

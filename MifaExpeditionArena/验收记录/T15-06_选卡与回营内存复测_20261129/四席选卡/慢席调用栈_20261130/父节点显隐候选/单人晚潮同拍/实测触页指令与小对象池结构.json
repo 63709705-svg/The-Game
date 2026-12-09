@@ -1,0 +1,494 @@
+{
+  "run": "140b191024044b52b38c0095e4a265d2",
+  "pid": 150248,
+  "groups": [
+    {
+      "capacity_B": 1048576,
+      "net_new_addresses_pages": 0,
+      "new_still_committed_at_camp_pages": 0,
+      "warm_records": 20,
+      "warm_records_on_new_pages": 0,
+      "distinct_new_pages_with_touch": 0,
+      "distinct_new_pages_at_camp_with_touch": 0,
+      "modules_on_new_pages": {},
+      "sites_on_new_pages": [],
+      "sites_on_all_pages": [
+        [
+          "Game_x64h.exe+0x82e000",
+          15
+        ],
+        [
+          "Game_x64h.exe+0x82e12f",
+          5
+        ]
+      ]
+    },
+    {
+      "capacity_B": 16580608,
+      "net_new_addresses_pages": 0,
+      "new_still_committed_at_camp_pages": 0,
+      "warm_records": 3,
+      "warm_records_on_new_pages": 0,
+      "distinct_new_pages_with_touch": 0,
+      "distinct_new_pages_at_camp_with_touch": 0,
+      "modules_on_new_pages": {},
+      "sites_on_new_pages": [],
+      "sites_on_all_pages": [
+        [
+          "ntdll.dll+0xaa8d3",
+          2
+        ],
+        [
+          "Game_x64h.exe+0x60f5c4",
+          1
+        ]
+      ]
+    },
+    {
+      "capacity_B": 33554432,
+      "net_new_addresses_pages": 562,
+      "new_still_committed_at_camp_pages": 296,
+      "warm_records": 1577,
+      "warm_records_on_new_pages": 546,
+      "distinct_new_pages_with_touch": 517,
+      "distinct_new_pages_at_camp_with_touch": 264,
+      "modules_on_new_pages": {
+        "nvwgf2umx.dll": {
+          "distinct_pages": 102,
+          "still_at_camp": 42
+        },
+        "Game_x64h.exe": {
+          "distinct_pages": 415,
+          "still_at_camp": 222
+        }
+      },
+      "sites_on_new_pages": [
+        {
+          "pc": "Game_x64h.exe+0x329e01b",
+          "records": 415,
+          "distinct_new_pages": 415,
+          "distinct_new_pages_still_at_camp": 222
+        },
+        {
+          "pc": "nvwgf2umx.dll+0xeac153",
+          "records": 99,
+          "distinct_new_pages": 74,
+          "distinct_new_pages_still_at_camp": 36
+        },
+        {
+          "pc": "nvwgf2umx.dll+0xeac217",
+          "records": 6,
+          "distinct_new_pages": 6,
+          "distinct_new_pages_still_at_camp": 6
+        },
+        {
+          "pc": "nvwgf2umx.dll+0xeac19e",
+          "records": 6,
+          "distinct_new_pages": 6,
+          "distinct_new_pages_still_at_camp": 0
+        },
+        {
+          "pc": "nvwgf2umx.dll+0xeac25f",
+          "records": 6,
+          "distinct_new_pages": 6,
+          "distinct_new_pages_still_at_camp": 0
+        },
+        {
+          "pc": "nvwgf2umx.dll+0xeac203",
+          "records": 4,
+          "distinct_new_pages": 4,
+          "distinct_new_pages_still_at_camp": 4
+        },
+        {
+          "pc": "nvwgf2umx.dll+0xeabf5b",
+          "records": 4,
+          "distinct_new_pages": 4,
+          "distinct_new_pages_still_at_camp": 0
+        },
+        {
+          "pc": "nvwgf2umx.dll+0xeac161",
+          "records": 3,
+          "distinct_new_pages": 3,
+          "distinct_new_pages_still_at_camp": 0
+        },
+        {
+          "pc": "nvwgf2umx.dll+0xeac22b",
+          "records": 3,
+          "distinct_new_pages": 3,
+          "distinct_new_pages_still_at_camp": 0
+        }
+      ],
+      "sites_on_all_pages": [
+        [
+          "Game_x64h.exe+0x329e01b",
+          1345
+        ],
+        [
+          "nvwgf2umx.dll+0xeac153",
+          158
+        ],
+        [
+          "unmapped",
+          42
+        ],
+        [
+          "nvwgf2umx.dll+0xeac217",
+          6
+        ],
+        [
+          "nvwgf2umx.dll+0xeac19e",
+          6
+        ],
+        [
+          "nvwgf2umx.dll+0xeac25f",
+          6
+        ],
+        [
+          "nvwgf2umx.dll+0xeac203",
+          4
+        ],
+        [
+          "nvwgf2umx.dll+0xeabf5b",
+          4
+        ],
+        [
+          "nvwgf2umx.dll+0xeac161",
+          3
+        ],
+        [
+          "nvwgf2umx.dll+0xeac22b",
+          3
+        ]
+      ]
+    }
+  ],
+  "images": {
+    "Game_x64h.exe": {
+      "image": "Game_x64h.exe",
+      "sha256": "e0ea7374ebf15da0c45bf7572b66b8b60f9c988035ed1a065a2e22b0f920d6ed",
+      "at": {
+        "0x82df84": {
+          "function": [
+            "0x82df80",
+            "0x82e019"
+          ],
+          "mnemonic": "lea",
+          "args": "rax, [r8 - 1]",
+          "bytes": "498d40ff"
+        },
+        "0x82df88": {
+          "function": [
+            "0x82df80",
+            "0x82e019"
+          ],
+          "mnemonic": "cmp",
+          "args": "rax, 0x1ff",
+          "bytes": "483dff010000"
+        },
+        "0x82df94": {
+          "function": [
+            "0x82df80",
+            "0x82e019"
+          ],
+          "mnemonic": "shr",
+          "args": "r9d, 4",
+          "bytes": "41c1e904"
+        },
+        "0x82dff4": {
+          "function": [
+            "0x82df80",
+            "0x82e019"
+          ],
+          "mnemonic": "shl",
+          "args": "ecx, 4",
+          "bytes": "c1e104"
+        },
+        "0x82dffa": {
+          "function": [
+            "0x82df80",
+            "0x82e019"
+          ],
+          "mnemonic": "mov",
+          "args": "dword ptr [rax + 0x28], ecx",
+          "bytes": "894828"
+        },
+        "0x82e000": {
+          "function": [
+            "0x82df80",
+            "0x82e019"
+          ],
+          "mnemonic": "mov",
+          "args": "qword ptr [rdx], 0",
+          "bytes": "48c70200000000"
+        },
+        "0x82e00f": {
+          "function": [
+            "0x82df80",
+            "0x82e019"
+          ],
+          "mnemonic": "call",
+          "args": "0x82e020",
+          "bytes": "e80c000000"
+        },
+        "0x82e07a": {
+          "function": [
+            "0x82e020",
+            "0x82e1b5"
+          ],
+          "mnemonic": "mov",
+          "args": "r9d, 0x4000",
+          "bytes": "41b900400000"
+        },
+        "0x82e0f4": {
+          "function": [
+            "0x82e020",
+            "0x82e1b5"
+          ],
+          "mnemonic": "lea",
+          "args": "rax, [r8 + 0x30]",
+          "bytes": "498d4030"
+        },
+        "0x82e0fb": {
+          "function": [
+            "0x82e020",
+            "0x82e1b5"
+          ],
+          "mnemonic": "mov",
+          "args": "dword ptr [r8 + 0x2c], r9d",
+          "bytes": "4589482c"
+        },
+        "0x82e109": {
+          "function": [
+            "0x82e020",
+            "0x82e1b5"
+          ],
+          "mnemonic": "mov",
+          "args": "dword ptr [r8 + 0x28], ecx",
+          "bytes": "41894828"
+        },
+        "0x82e10d": {
+          "function": [
+            "0x82e020",
+            "0x82e1b5"
+          ],
+          "mnemonic": "mov",
+          "args": "qword ptr [r8 + 8], rdx",
+          "bytes": "49895008"
+        },
+        "0x82e111": {
+          "function": [
+            "0x82e020",
+            "0x82e1b5"
+          ],
+          "mnemonic": "and",
+          "args": "qword ptr [rdx], 0",
+          "bytes": "48832200"
+        },
+        "0x82e12f": {
+          "function": [
+            "0x82e020",
+            "0x82e1b5"
+          ],
+          "mnemonic": "mov",
+          "args": "dword ptr [r8 + 0x24], 0xffff",
+          "bytes": "41c74024ffff0000"
+        },
+        "0x82e145": {
+          "function": [
+            "0x82e020",
+            "0x82e1b5"
+          ],
+          "mnemonic": "mov",
+          "args": "dword ptr [r8 + 0x20], edx",
+          "bytes": "41895020"
+        },
+        "0x82e150": {
+          "function": [
+            "0x82e020",
+            "0x82e1b5"
+          ],
+          "mnemonic": "add",
+          "args": "qword ptr [rax + 8], r9",
+          "bytes": "4c014808"
+        },
+        "0x82e177": {
+          "function": [
+            "0x82e020",
+            "0x82e1b5"
+          ],
+          "mnemonic": "call",
+          "args": "0x82e260",
+          "bytes": "e8e4000000"
+        },
+        "0x82e2a9": {
+          "function": [
+            "0x82e260",
+            "0x82e416"
+          ],
+          "mnemonic": "mov",
+          "args": "edx, 0x100000",
+          "bytes": "ba00001000"
+        },
+        "0x82e2bc": {
+          "function": [
+            "0x82e260",
+            "0x82e416"
+          ],
+          "mnemonic": "call",
+          "args": "qword ptr [rip + 0x6f3b1c6]",
+          "bytes": "ff15c6b1f306"
+        },
+        "0x329e01b": {
+          "function": [
+            "0x329e010",
+            "0x329e020"
+          ],
+          "mnemonic": "rep movsb",
+          "args": "byte ptr [rdi], byte ptr [rsi]",
+          "bytes": "f3a4"
+        }
+      },
+      "arena_default_callbacks_in_image": {
+        "table": "0x7769488",
+        "allocation": "0x845230",
+        "release": "0x845200",
+        "windows_imports": [
+          "KERNEL32.dll!VirtualAlloc",
+          "KERNEL32.dll!VirtualFree"
+        ],
+        "allocation_code": [
+          [
+            "xor",
+            "ecx, ecx"
+          ],
+          [
+            "mov",
+            "r8d, 0x3000"
+          ],
+          [
+            "lea",
+            "r9d, [rcx + 4]"
+          ],
+          [
+            "jmp",
+            "qword ptr [rip + 0x3fef6a5]"
+          ]
+        ],
+        "release_code": [
+          [
+            "mov",
+            "rax, rdx"
+          ],
+          [
+            "test",
+            "rdx, rdx"
+          ],
+          [
+            "je",
+            "0x84521a"
+          ],
+          [
+            "xor",
+            "edx, edx"
+          ],
+          [
+            "mov",
+            "r8d, 0x8000"
+          ],
+          [
+            "mov",
+            "rcx, rax"
+          ],
+          [
+            "jmp",
+            "qword ptr [rip + 0x3fef6c6]"
+          ],
+          [
+            "ret",
+            ""
+          ]
+        ]
+      }
+    },
+    "nvwgf2umx.dll": {
+      "image": "nvwgf2umx.dll",
+      "sha256": "0de44530438425a4b1745edd92676bfeaa74a2929b0402cad00cd743b606a702",
+      "at": {
+        "0xeabf5b": {
+          "function": [
+            "0xeabf50",
+            "0xeabf60"
+          ],
+          "mnemonic": "rep movsb",
+          "args": "byte ptr [rdi], byte ptr [rsi]",
+          "bytes": "f3a4"
+        },
+        "0xeac153": {
+          "function": [
+            "0xeabf70",
+            "0xeac5e5"
+          ],
+          "mnemonic": "vmovdqa",
+          "args": "ymmword ptr [rcx], ymm1",
+          "bytes": "c5fd7f09"
+        },
+        "0xeac161": {
+          "function": [
+            "0xeabf70",
+            "0xeac5e5"
+          ],
+          "mnemonic": "vmovdqa",
+          "args": "ymmword ptr [rcx + 0x60], ymm4",
+          "bytes": "c5fd7f6160"
+        },
+        "0xeac19e": {
+          "function": [
+            "0xeabf70",
+            "0xeac5e5"
+          ],
+          "mnemonic": "vmovdqa",
+          "args": "ymmword ptr [rcx + 0xe0], ymm4",
+          "bytes": "c5fd7fa1e0000000"
+        },
+        "0xeac203": {
+          "function": [
+            "0xeabf70",
+            "0xeac5e5"
+          ],
+          "mnemonic": "vmovdqu",
+          "args": "ymmword ptr [rcx + r9 - 0xe0], ymm1",
+          "bytes": "c4a17e7f8c0920ffffff"
+        },
+        "0xeac217": {
+          "function": [
+            "0xeabf70",
+            "0xeac5e5"
+          ],
+          "mnemonic": "vmovdqu",
+          "args": "ymmword ptr [rcx + r9 - 0xc0], ymm1",
+          "bytes": "c4a17e7f8c0940ffffff"
+        },
+        "0xeac22b": {
+          "function": [
+            "0xeabf70",
+            "0xeac5e5"
+          ],
+          "mnemonic": "vmovdqu",
+          "args": "ymmword ptr [rcx + r9 - 0xa0], ymm1",
+          "bytes": "c4a17e7f8c0960ffffff"
+        },
+        "0xeac25f": {
+          "function": [
+            "0xeabf70",
+            "0xeac5e5"
+          ],
+          "mnemonic": "vmovdqu",
+          "args": "ymmword ptr [rcx + r8 - 0x20], ymm5",
+          "bytes": "c4a17e7f6c01e0"
+        }
+      }
+    }
+  },
+  "python_source": "https://github.com/python/cpython/blob/3.14/Objects/obmalloc.c",
+  "pool_header": "https://github.com/python/cpython/blob/3.14/Include/internal/pycore_obmalloc.h"
+}

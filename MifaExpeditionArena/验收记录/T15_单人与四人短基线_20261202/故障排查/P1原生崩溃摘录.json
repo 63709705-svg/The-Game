@@ -1,0 +1,293 @@
+{
+  "run": "4e29acd327c24612a6e47ca0048cb678",
+  "seat": 1,
+  "pid": 77584,
+  "process_start_filetime": 134406845070017469,
+  "dump_local_name": "Game_x64h.exe.77584.dmp",
+  "dump_bytes": 86038575,
+  "dump_sha256": "c22af5d6e9ffd61d9d10e5fb30e1f4b3c43c9313bfc7a1620cf13aa5b96af11b",
+  "dump_header_unix_utc": 1796211043,
+  "dump_flags": "0x200121",
+  "exception_tid": 77588,
+  "dump_threads": 130,
+  "exception_code": "0xc0000374",
+  "wer_event_record_ids": [
+    43171,
+    43172
+  ],
+  "wer_archive_directory": "AppCrash_Game_x64h.exe_135ccc3892f3ce39b76541ab7136e8e64d9b7f5_1029f74f_5ea2ec4f-c33a-45d6-abb3-e1cb638c8ca1",
+  "wer_archive_files": [
+    {
+      "name": "Report.wer",
+      "bytes": 36986
+    }
+  ],
+  "original_wer_temporary_dump_persisted": false,
+  "wer_fields": {
+    "EventType": "APPCRASH",
+    "EventTime": "134406846408006101",
+    "ReportIdentifier": "5ea2ec4f-c33a-45d6-abb3-e1cb638c8ca1",
+    "IntegratorReportIdentifier": "85daab1f-7411-4cc6-b959-2c44a5634309",
+    "Response.BucketId": "27e31441ff53f30475e970fa26fbed16",
+    "Response.LegacyBucketId": "1578917364068248854"
+  },
+  "modules_on_exception_stack": [
+    {
+      "name": "Game_x64h.exe",
+      "version": "1.0.0.1",
+      "pdb": "Game_x64h.pdb",
+      "matching_disk_pe": true,
+      "image_timestamp_hex": "6afc570e"
+    },
+    {
+      "name": "kernel32.dll",
+      "version": "10.0.22000.2538",
+      "pdb": "kernel32.pdb",
+      "matching_disk_pe": true,
+      "image_timestamp_hex": "32262a7b"
+    },
+    {
+      "name": "ntdll.dll",
+      "version": "10.0.22000.2538",
+      "pdb": "ntdll.pdb",
+      "matching_disk_pe": true,
+      "image_timestamp_hex": "8512d78c"
+    }
+  ],
+  "game_pe_sha256": "e0ea7374ebf15da0c45bf7572b66b8b60f9c988035ed1a065a2e22b0f920d6ed",
+  "exe_file_version_string": "1.0.0.4",
+  "pdb_required": {
+    "file": "Game_x64h.pdb",
+    "guid": "B3DFA094-E482-47C4-B6E0-1A1D9A9F4D18",
+    "age": 1
+  },
+  "stack_methods": "ExceptionStream context, exception thread stack and same-timestamp/SizeOfImage local PE .pdata/.xdata. Windows DbgHelp StackWalk64 plus independent x64 unwind metadata traversal agree on ordered module/RVA for all frames. No PDB download. No raw addresses or dump payloads exported.",
+  "native_stack": [
+    {
+      "module": "ntdll.dll",
+      "rva": "0x10c399",
+      "pe_runtime_function": [
+        "0x10c390",
+        "0x10c3a1"
+      ]
+    },
+    {
+      "module": "ntdll.dll",
+      "rva": "0x10c363",
+      "pe_runtime_function": [
+        "0x10c2cc",
+        "0x10c389"
+      ]
+    },
+    {
+      "module": "ntdll.dll",
+      "rva": "0x115182",
+      "pe_runtime_function": [
+        "0x115170",
+        "0x115188"
+      ]
+    },
+    {
+      "module": "ntdll.dll",
+      "rva": "0x11546a",
+      "pe_runtime_function": [
+        "0x1153f0",
+        "0x11547b"
+      ]
+    },
+    {
+      "module": "ntdll.dll",
+      "rva": "0x11f955",
+      "pe_runtime_function": [
+        "0x11f910",
+        "0x11f95b"
+      ]
+    },
+    {
+      "module": "ntdll.dll",
+      "rva": "0x28415",
+      "pe_runtime_function": [
+        "0x27bf0",
+        "0x28460"
+      ]
+    },
+    {
+      "module": "ntdll.dll",
+      "rva": "0x276e1",
+      "pe_runtime_function": [
+        "0x27690",
+        "0x2773f"
+      ]
+    },
+    {
+      "module": "Game_x64h.exe",
+      "rva": "0xf16afc",
+      "pe_runtime_function": [
+        "0xf16ae0",
+        "0xf16b1c"
+      ]
+    },
+    {
+      "module": "Game_x64h.exe",
+      "rva": "0x3c2a8e5",
+      "pe_runtime_function": [
+        "0x3c2a8b4",
+        "0x3c2a8ef"
+      ]
+    },
+    {
+      "module": "Game_x64h.exe",
+      "rva": "0x6fe7d0",
+      "pe_runtime_function": [
+        "0x6fe700",
+        "0x6fe987"
+      ]
+    },
+    {
+      "module": "Game_x64h.exe",
+      "rva": "0x34024d",
+      "pe_runtime_function": [
+        "0x3401c0",
+        "0x34039a"
+      ]
+    },
+    {
+      "module": "Game_x64h.exe",
+      "rva": "0x33b1ce",
+      "pe_runtime_function": [
+        "0x33b1a0",
+        "0x33b1d4"
+      ]
+    },
+    {
+      "module": "Game_x64h.exe",
+      "rva": "0x20d821",
+      "pe_runtime_function": [
+        "0x20d7dc",
+        "0x20d83a"
+      ]
+    },
+    {
+      "module": "Game_x64h.exe",
+      "rva": "0x33b8bd",
+      "pe_runtime_function": [
+        "0x33b7e0",
+        "0x33b941"
+      ]
+    },
+    {
+      "module": "Game_x64h.exe",
+      "rva": "0x20d69c",
+      "pe_runtime_function": [
+        "0x20d3f0",
+        "0x20d785"
+      ]
+    },
+    {
+      "module": "Game_x64h.exe",
+      "rva": "0x337dbec",
+      "pe_runtime_function": [
+        "0x337db54",
+        "0x337dc20"
+      ]
+    },
+    {
+      "module": "Game_x64h.exe",
+      "rva": "0x175ff97",
+      "pe_runtime_function": [
+        "0x175ff6c",
+        "0x175ffcc"
+      ]
+    },
+    {
+      "module": "Game_x64h.exe",
+      "rva": "0x8bc4bd",
+      "pe_runtime_function": [
+        "0x8bc4a0",
+        "0x8bc4d1"
+      ]
+    },
+    {
+      "module": "Game_x64h.exe",
+      "rva": "0x17c0816",
+      "pe_runtime_function": [
+        "0x17c0800",
+        "0x17c0823"
+      ]
+    },
+    {
+      "module": "Game_x64h.exe",
+      "rva": "0x855909",
+      "pe_runtime_function": [
+        "0x855820",
+        "0x85591f"
+      ]
+    },
+    {
+      "module": "Game_x64h.exe",
+      "rva": "0x1745807",
+      "pe_runtime_function": [
+        "0x17457e0",
+        "0x174580e"
+      ]
+    },
+    {
+      "module": "Game_x64h.exe",
+      "rva": "0xee6be6",
+      "pe_runtime_function": [
+        "0xee6ae0",
+        "0xee6c51"
+      ]
+    },
+    {
+      "module": "kernel32.dll",
+      "rva": "0x153e0",
+      "pe_runtime_function": [
+        "0x153d0",
+        "0x15410"
+      ]
+    },
+    {
+      "module": "ntdll.dll",
+      "rva": "0x485b",
+      "pe_runtime_function": [
+        "0x4830",
+        "0x488d"
+      ]
+    }
+  ],
+  "frame_annotations": {
+    "ntdll.dll+0x276e1": "RtlFreeHeap+0x51; direct export start and runtime function start 0x27690.",
+    "kernel32.dll+0x153e0": "BaseThreadInitThunk+0x10",
+    "ntdll.dll+0x485b": "RtlUserThreadStart+0x2b"
+  },
+  "historical_rtti_control": {
+    "image_sha256_matched": true,
+    "stable_sample_rva": "0x294438",
+    "matches": [
+      {
+        "class": ".?AVAnimGeometryRenderer@Messiah@@",
+        "slot": 16
+      }
+    ]
+  },
+  "direct_rtti_matches_current_return_frames": {},
+  "wer_retained_search": {
+    "event_id": 1001,
+    "retained_records": 1120,
+    "oldest_event": "2022-08-14",
+    "through_event": "2026-12-02 19:30:43",
+    "matched_app_or_bucket_records": [
+      {
+        "record": 43172,
+        "type": "APPCRASH",
+        "hash": "27e31441ff53f30475e970fa26fbed16"
+      },
+      {
+        "record": 42305,
+        "type": "RADAR_PRE_LEAK_64",
+        "hash": "5324ebee8e2104d28a5b6315f1e702c6"
+      }
+    ]
+  }
+}

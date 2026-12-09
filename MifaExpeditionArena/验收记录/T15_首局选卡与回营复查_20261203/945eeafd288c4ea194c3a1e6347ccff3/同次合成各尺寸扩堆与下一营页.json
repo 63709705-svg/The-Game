@@ -1,0 +1,175 @@
+{
+  "room": "945eeafd288c4ea194c3a1e6347ccff3",
+  "pid": 319672,
+  "render_tid": 319876,
+  "engine_sha256": "e0ea7374ebf15da0c45bf7572b66b8b60f9c988035ed1a065a2e22b0f920d6ed",
+  "etl_header": {
+    "qpc_frequency_hz": 10000000,
+    "clock_type": 1,
+    "header_events_lost": 0,
+    "header_buffers_lost": 0,
+    "consumer_events_lost": 0,
+    "target_snapshot_rundown_records": 14
+  },
+  "compositor_minus250_to_plus250_context": {
+    "after_all_P1_threads": {
+      "110592": 2,
+      "524288": 1,
+      "475136": 1,
+      "69632": 3,
+      "77824": 1,
+      "57344": 2,
+      "131072": 6,
+      "114688": 1,
+      "16384": 1,
+      "1048576": 1
+    },
+    "after_compositor_TID": {
+      "110592": 2
+    }
+  },
+  "post_250ms_heap_extends": [
+    {
+      "qpc": 1015564443646,
+      "after_prepare_ms": 41.3679,
+      "extent_B": 110592,
+      "exact_stack": true,
+      "engine_source": "CocosUIHandler render tick",
+      "stack": [
+        "ntdll.dll+0xa48a4",
+        "ntdll.dll+0x1171b5",
+        "ntdll.dll+0xbaae0",
+        "ntdll.dll+0x20893",
+        "ntdll.dll+0x2ba21",
+        "ntdll.dll+0x2929c",
+        "Game_x64h.exe+0xf16b84",
+        "Game_x64h.exe+0xefd779",
+        "Game_x64h.exe+0xa182a4",
+        "Game_x64h.exe+0xa17e85",
+        "Game_x64h.exe+0x6ae7b8",
+        "Game_x64h.exe+0x4b70d8",
+        "Game_x64h.exe+0x4e1ac6",
+        "Game_x64h.exe+0x3966a3",
+        "Game_x64h.exe+0x88a017",
+        "Game_x64h.exe+0x340289",
+        "Game_x64h.exe+0x33b1ce",
+        "Game_x64h.exe+0x20d821",
+        "Game_x64h.exe+0x33b8bd",
+        "Game_x64h.exe+0x20d69c",
+        "Game_x64h.exe+0x20d0cb",
+        "Game_x64h.exe+0x8bc311",
+        "Game_x64h.exe+0x85d10e",
+        "KERNEL32.DLL+0x153e0",
+        "ntdll.dll+0x485b"
+      ],
+      "native_heap_start_page_alignment": 4032,
+      "exact_VM_matches": 1,
+      "first_same_heap_request": {
+        "qpc": 1015564446204,
+        "tid": 319876,
+        "bytes": 108439,
+        "after_prepare_ms": 41.6237,
+        "after_expand_us": 255.8,
+        "overlap_with_extent_B": 9703
+      },
+      "ordered_control": "third",
+      "vm_qpc": 1015564443424,
+      "vm_after_prepare_ms": 41.3457,
+      "signed_first_and_last_block": [
+        "1a290cf8761c941c3c3df0af",
+        "ec5906a338d91666131414ef"
+      ],
+      "start_in_first_64KiB_B": 20480,
+      "captured_new_pages_in_two_capacity_groups": [
+        {
+          "capacity_B": 16580608,
+          "reservation_tag": "9af9f552370812f33ed3d7c098dbf22f",
+          "pages": [
+            [
+              2565,
+              27
+            ]
+          ],
+          "bytes": 110592,
+          "following_checkpoint": "same_position_without_observed_reversal"
+        }
+      ],
+      "strict_next_camp_B": 110592
+    },
+    {
+      "qpc": 1015564447414,
+      "after_prepare_ms": 41.7447,
+      "extent_B": 110592,
+      "exact_stack": true,
+      "engine_source": "CocosUIHandler render tick",
+      "stack": [
+        "ntdll.dll+0xa48a4",
+        "ntdll.dll+0x1171b5",
+        "ntdll.dll+0xbaae0",
+        "ntdll.dll+0x20893",
+        "ntdll.dll+0x2ba21",
+        "ntdll.dll+0x2929c",
+        "Game_x64h.exe+0xf16b84",
+        "Game_x64h.exe+0xefd779",
+        "Game_x64h.exe+0xa182a4",
+        "Game_x64h.exe+0xa17e85",
+        "Game_x64h.exe+0x6ae7b8",
+        "Game_x64h.exe+0x4b70d8",
+        "Game_x64h.exe+0x4e1ac6",
+        "Game_x64h.exe+0x3966a3",
+        "Game_x64h.exe+0x88a017",
+        "Game_x64h.exe+0x340289",
+        "Game_x64h.exe+0x33b1ce",
+        "Game_x64h.exe+0x20d821",
+        "Game_x64h.exe+0x33b8bd",
+        "Game_x64h.exe+0x20d69c",
+        "Game_x64h.exe+0x20d0cb",
+        "Game_x64h.exe+0x8bc311",
+        "Game_x64h.exe+0x85d10e",
+        "KERNEL32.DLL+0x153e0",
+        "ntdll.dll+0x485b"
+      ],
+      "native_heap_start_page_alignment": 4032,
+      "exact_VM_matches": 1,
+      "first_same_heap_request": {
+        "qpc": 1015564447605,
+        "tid": 319876,
+        "bytes": 110023,
+        "after_prepare_ms": 41.7638,
+        "after_expand_us": 19.1,
+        "overlap_with_extent_B": 9143
+      },
+      "ordered_control": "status",
+      "vm_qpc": 1015564447275,
+      "vm_after_prepare_ms": 41.7308,
+      "signed_first_and_last_block": [
+        "7e0f1d7ad082de000fcfb99c",
+        "ef07e2b7b166de7e83268493"
+      ],
+      "start_in_first_64KiB_B": 0,
+      "captured_new_pages_in_two_capacity_groups": [
+        {
+          "capacity_B": 16580608,
+          "reservation_tag": "9af9f552370812f33ed3d7c098dbf22f",
+          "pages": [
+            [
+              2592,
+              27
+            ]
+          ],
+          "bytes": 110592,
+          "following_checkpoint": "same_position_without_observed_reversal"
+        }
+      ],
+      "strict_next_camp_B": 110592
+    }
+  ],
+  "ordered_draw_count": 22,
+  "ordered_draw_request_B": 1115402,
+  "compositor_all_post_direct_commit_B": 221184,
+  "all_compositor_post_external_vm_count": 2,
+  "source_draws_with_positive_overlap_and_unique_stack_and_VM": 2,
+  "source_draw_direct_extent_B": 221184,
+  "source_draw_strict_next_camp_B": 221184,
+  "source_draw_requested_ranges_intersection_with_new_extents_B": 18846
+}

@@ -1,0 +1,45 @@
+{
+  "before_sha256": "c7afe539201c2ef88ea25713055adc2765ebbdfa9ed6bd12206b5375f6cbb59a",
+  "after_sha256": "c7afe539201c2ef88ea25713055adc2765ebbdfa9ed6bd12206b5375f6cbb59a",
+  "runner_sha256": "7ce5824e3e7ed4cc8ca1f240f110eea8492be4c21540b991a2de880533e74827",
+  "replay_source": "../T16-02_贯烛矢穿透与构筑_20261130/离线复跑/复跑贯烛矢.py",
+  "mode": "离线；合入前、合入后均使用正式地图 Lua 和同一份本机 Y3 Lua 5.4 运行库。",
+  "same_results": true,
+  "lua54_sha256": "4a377a8c21fb1a697ad34e9f98fb87f9d8b5f0349997ee8083d989cfb78bd711",
+  "tests": {
+    "default_integration_regression": {
+      "checks": [
+        "DEFAULT levels=2..9 seats=4 active_ticks=360 waiting_ticks=30 orb=76 mark=44 vortex=16 damage_receipts=260 native_test_double_loads=3 native_test_double_uploads=1"
+      ],
+      "events": 1261,
+      "sha256": "16caf533320ea3180fef9ef4c0c57225fb9af93de60cf04ccfddfdf5223ffb70"
+    },
+    "test_expanded_cardinal_offline": {
+      "checks": [
+        "level_2_damage=142.780 level_2_radius_cm=26.880 level_7_burn_first_hit=207.680 repeat_rays=4 automatic_groups_in_200_ticks=14",
+        "PASS production reward queue and combat with simulated SDK objects: base and expanded pools, seat ownership, rank cap, four slots, attunement, first hit, orb isolation, pause, repeat snapshot, ghost, boss entry, departure, reset, and autocast"
+      ],
+      "events": 372,
+      "sha256": "d27a6edf1f2b6e8c80b50f8b7fdd36c3589156d7f07cd497bbfb656f1467390c"
+    },
+    "test_piercing_missile_offline": {
+      "checks": [
+        "PASS normal expansion level 6/7 ownership and four slots; original base pool and level 3/5 cardinal offers.",
+        "PASS straight swept missile: 6 contacts in path-distance/actor-ID order in 2 ticks, once per actor; enemy 140 and ally 14; no homing; full range 900 cm; terrain wins ties.",
+        "PASS separate shots independently applied 140 and 154 HP; level 7 with power rank 1 applied 246.4 and ignited. Four synchronous source/encounter closures stopped the remainder of the segment.",
+        "PASS pause, ghost/rescue, real death, departure, boss entry, settlement, reset and full effect release. Automatic starts in 200 ticks: 46, 91, 137, 182."
+      ]
+    },
+    "test_piercing_room_offline": {
+      "checks": [
+        "PASS full two-seat scenario control flow on simulated SDK: six level choices per seat, separate HUDs, 13 cases, 2 missiles, 6 ordered damage receipts. Native rendering, buttons, timing and network require Y3."
+      ]
+    },
+    "test_boss_attacks_offline": {
+      "checks": [
+        "Swept hero/terrain contact, stable tie, pending/flight split, direct stage skip, tracking, pause, death and restart passed",
+        "Native renderer binding: capsule edges, moving tracking label/foot ring and full warning teardown passed"
+      ]
+    }
+  }
+}

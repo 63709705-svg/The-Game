@@ -1,0 +1,233 @@
+{
+  "boundaries": [
+    "luck=0 素品 0..709 count=710",
+    "luck=0 精制 710..959 count=250",
+    "luck=0 秘藏 960..999 count=40",
+    "luck=0 圣遗 1000..999 count=0",
+    "luck=2 素品 0..685 count=686",
+    "luck=2 精制 686..945 count=260",
+    "luck=2 秘藏 946..993 count=48",
+    "luck=2 圣遗 994..999 count=6",
+    "luck=25 素品 0..409 count=410",
+    "luck=25 精制 410..784 count=375",
+    "luck=25 秘藏 785..924 count=140",
+    "luck=25 圣遗 925..999 count=75",
+    "luck=32 素品 0..325 count=326",
+    "luck=32 精制 326..735 count=410",
+    "luck=32 秘藏 736..903 count=168",
+    "luck=32 圣遗 904..999 count=96",
+    "PASS 33000 roll/luck pairs; 50 legal and 2 missing catalogue tiers, each on a clean build."
+  ],
+  "production_regressions": {
+    "test_common_upgrade_pool_offline": [
+      "PASS all 13 catalogue upgrade rows, 4 tiers, missing grades, stacked and legacy values, 4 offer caps, all 33 reachable luck distributions",
+      "PASS opening and spell turns intact, 2 ordinary seats, one rarity and one independent identity roll per offered slot, local reads isolated, duplicate and unoffered submissions checked"
+    ],
+    "test_periodic_omen_offline": [
+      "PASS live natural chest, no retroactive guarantee; personal luck with role/stack retains raw 4->28, effective 0, natural soft cap preserved, negative value remains negative, peer +2",
+      "PASS five personal levels queued on one simulation tick after level 3; cadence frozen per reward. Event does not count. Pin protected, redraw still offers tier 4, banished guarantee replaced when legal, one award despite repeated receipt, peer hand unchanged",
+      "PASS second guarantee at local count 10 survives pinning/redraw on a spell opportunity; count 11 ordinary; new round restores role luck, inventory and prior reward is stale",
+      "PASS all 12 tier-4-capable common IDs banished using production actions; UG_005 supports no tier 4. Count 5 returns only remaining eligible ordinary/spell picks, never an invented tier, next level gets no deferred payout",
+      "PASS exhausted owner after 13 real bans and four max-level spells: due level consumes only its ordinal, no payout, no frozen queue",
+      "PASS scroll_bonus acquired at L2 from chest=parent receipt=r1.p1.q2 origin=scroll_bonus; luck raw/effective 4/4->4/0, count 0->1 at L3, original receipts cannot reset it, leave cleared it",
+      "PASS extra acquired at L4 from chest=child receipt=r1.p1.q5 origin=choice; luck raw/effective 4/4->4/0, count 0->1 at L5, original receipts cannot reset it, leave cleared it"
+    ],
+    "test_saved_luck_offline": [
+      "PASS full release catalog: solo and pair owners receive RL_006 exactly once by natural box, renewal bonus or extra box; acquisition starts at zero",
+      "PASS pre-acquisition level, chest, event and spell follow-up grant zero; ordinary new-spell parent grants once; new live offer carries owner luck 3 and peer luck 2; replay while waiting and after close does not grant",
+      "PASS debit with 1 charge left, stale/repeated requests, next unrerolled pinned reward, automatic timeout and cap; under RL_020 stored 3->10, raw 5->12, effective 0 on live card rolls; peer unaffected",
+      "PASS final reroll, zero-charge fresh level, failed action, old-round receipt rejection, and round cleanup",
+      "PASS fresh zero-charge level earns 0; unchanged single-candidate redraw consumes nothing and its following direct pick earns 1; departing seat loses saved luck"
+    ]
+  },
+  "original_room": "749bdd41dcc5496db7421300034059bc",
+  "native_logs": [
+    {
+      "file": "验收记录\\十种通用升级卡_20261203\\原生实测\\749bdd41dcc5496db7421300034059bc\\lua_player01_test_account1.log",
+      "sha256": "4cf3d7df9a8a37ff924035061507c13f3b42ec06fceb54bb6faebcccd8b11b45"
+    }
+  ],
+  "native_card_checks": {
+    "run": "749bdd41dcc5496db7421300034059bc",
+    "native_clients": 1,
+    "cards": {
+      "UG_001": {
+        "name": "壮息",
+        "round": 1,
+        "level": 4,
+        "tier": "素品",
+        "native_card": "0 → 100 点",
+        "catalog_delta": 100,
+        "effect": {
+          "tick": "93",
+          "before": "0",
+          "after": "100",
+          "max_before": "100",
+          "max_after": "200",
+          "hp_before": "100",
+          "hp_after": "200"
+        }
+      },
+      "UG_002": {
+        "name": "复息",
+        "round": 2,
+        "level": 4,
+        "tier": "素品",
+        "native_card": "0 → 1 点/秒",
+        "catalog_delta": 1,
+        "effect": {
+          "tick": "125",
+          "before": "0",
+          "after": "1",
+          "hp_before": "20",
+          "hp_after": "21",
+          "active_ticks": "20"
+        }
+      },
+      "UG_003": {
+        "name": "筑壁",
+        "round": 3,
+        "level": 4,
+        "tier": "精制",
+        "native_card": "0 → 26 点",
+        "catalog_delta": 26,
+        "effect": {
+          "tick": "93",
+          "before": "0",
+          "after": "26",
+          "raw_hit": "40",
+          "expected_loss": "30.80173",
+          "native_loss": "30.80173",
+          "hit": "r3.m22.1"
+        }
+      },
+      "UG_004": {
+        "name": "轻避",
+        "round": 2,
+        "level": 8,
+        "tier": "素品",
+        "native_card": "0 → 4 %",
+        "catalog_delta": 4,
+        "effect": {
+          "tick": "157",
+          "before": "0",
+          "after": "4",
+          "roll_in": "4",
+          "loss_in": "0.00000",
+          "roll_out": "5",
+          "loss_out": "40.00000",
+          "hits": "r2.m44.1,r2.m45.1"
+        }
+      },
+      "UG_005": {
+        "name": "疾步",
+        "round": 3,
+        "level": 8,
+        "tier": "素品",
+        "native_card": "0 → 8 %",
+        "catalog_delta": 8,
+        "effect": {
+          "tick": "193",
+          "before": "0",
+          "after": "8",
+          "base_speed": "200",
+          "native_speed": "216",
+          "walk_before": "400.0000",
+          "walk_after": "432.0000",
+          "ticks": "40,40",
+          "ratio": "1.08000"
+        }
+      },
+      "UG_009": {
+        "name": "准术",
+        "round": 1,
+        "level": 8,
+        "tier": "素品",
+        "native_card": "0 → 4 %",
+        "catalog_delta": 4,
+        "effect": {
+          "tick": "127",
+          "before": "0",
+          "after": "4",
+          "roll_in": "4",
+          "damage_in": "18.150",
+          "roll_out": "5",
+          "damage_out": "12.100",
+          "base": "12.100",
+          "hits": "r1.s1,r1.s2"
+        }
+      },
+      "UG_010": {
+        "name": "锐术",
+        "round": 1,
+        "level": 12,
+        "tier": "素品",
+        "native_card": "0 → 10 %",
+        "catalog_delta": 10,
+        "effect": {
+          "tick": "160",
+          "before": "0",
+          "after": "10",
+          "mult_before": "1.50000",
+          "mult_after": "1.60000",
+          "roll": "1",
+          "base": "12.100",
+          "actual": "19.360",
+          "hit": "r1.s3"
+        }
+      },
+      "UG_011": {
+        "name": "广引",
+        "round": 2,
+        "level": 12,
+        "tier": "素品",
+        "native_card": "0 → 8 %",
+        "catalog_delta": 8,
+        "effect": {
+          "tick": "213",
+          "before_cm": "240",
+          "after_cm": "259.200",
+          "baseline_safe_cm": "250",
+          "outside_cm": "260.200",
+          "collected_cm": "259.200"
+        }
+      },
+      "UG_012": {
+        "name": "精进",
+        "round": 3,
+        "level": 12,
+        "tier": "精制",
+        "native_card": "0 → 12 %",
+        "catalog_delta": 12,
+        "effect": {
+          "tick": "232",
+          "base": "18",
+          "before_pct": "0",
+          "after_pct": "12",
+          "expected": "20.16",
+          "observed": "20.16",
+          "visible_xp": "368",
+          "remainder": "16"
+        }
+      },
+      "UG_013": {
+        "name": "好运",
+        "round": 1,
+        "level": 16,
+        "tier": "素品",
+        "native_card": "0 → 2 点",
+        "catalog_delta": 2,
+        "effect": {
+          "tick": "224",
+          "observed_option": "UG_008",
+          "luck": "2",
+          "roll": "695",
+          "before_tier": "1",
+          "after_tier": "2",
+          "caption": "疾术_·_精制",
+          "actual_delta": "9"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,591 @@
+{
+  "room": "79f0af8cec194bdfa8c86f373baadc0c",
+  "window": "median from 1 s after RETURN to 0.5 s before SETTLED",
+  "seats": {
+    "1": [
+      {
+        "stage": "idle",
+        "action": "idle",
+        "ok": true,
+        "start_qpc": 98419.50736,
+        "return_qpc": 98419.5074078,
+        "settled_qpc": 98426.5238421,
+        "call_marker_ms": 0.0478,
+        "lua_before_KiB": 11981.749,
+        "lua_after_KiB": 11983.732,
+        "samples": 5,
+        "first_sample_qpc": 98420.5176215,
+        "last_sample_qpc": 98425.4249789,
+        "private_B": 1570631680,
+        "private_B_min": 1567023104,
+        "private_B_max": 1570631680,
+        "working_set_B": 791658496,
+        "working_set_B_min": 788049920,
+        "working_set_B_max": 791658496,
+        "capacity_groups": {
+          "16580608": {
+            "reservations": 45,
+            "committed_B": 734478336
+          },
+          "33554432": {
+            "reservations": 10,
+            "committed_B": 231673856
+          }
+        }
+      },
+      {
+        "stage": "odd",
+        "action": "engine",
+        "ok": true,
+        "start_qpc": 98426.5245518,
+        "return_qpc": 98426.727239,
+        "settled_qpc": 98433.5063021,
+        "call_marker_ms": 202.6872,
+        "lua_before_KiB": 12448.946,
+        "lua_after_KiB": 8456.24,
+        "samples": 5,
+        "first_sample_qpc": 98427.8874899,
+        "last_sample_qpc": 98432.8279879,
+        "private_B": 1567023104,
+        "private_B_min": 1567023104,
+        "private_B_max": 1567023104,
+        "private_B_delta": -3608576,
+        "working_set_B": 787943424,
+        "working_set_B_min": 785199104,
+        "working_set_B_max": 788914176,
+        "working_set_B_delta": -3715072,
+        "capacity_groups": {
+          "16580608": {
+            "reservations": 45,
+            "committed_B": 734478336,
+            "persisting_position_B": 734478336,
+            "newly_committed_B": 0,
+            "no_longer_committed_B": 0
+          },
+          "33554432": {
+            "reservations": 10,
+            "committed_B": 228065280,
+            "persisting_position_B": 228065280,
+            "newly_committed_B": 0,
+            "no_longer_committed_B": 3608576
+          }
+        }
+      },
+      {
+        "stage": "even",
+        "action": "idle",
+        "ok": true,
+        "start_qpc": 98433.5066938,
+        "return_qpc": 98433.5067495,
+        "settled_qpc": 98440.5225929,
+        "call_marker_ms": 0.0557,
+        "lua_before_KiB": 8917.654,
+        "lua_after_KiB": 8919.638,
+        "samples": 4,
+        "first_sample_qpc": 98435.2528343,
+        "last_sample_qpc": 98438.886465,
+        "private_B": 1567023104.0,
+        "private_B_min": 1567023104,
+        "private_B_max": 1567023104,
+        "private_B_delta": 0.0,
+        "working_set_B": 776660992.0,
+        "working_set_B_min": 776654848,
+        "working_set_B_max": 776683520,
+        "working_set_B_delta": -11282432.0,
+        "capacity_groups": {
+          "16580608": {
+            "reservations": 45,
+            "committed_B": 734478336,
+            "persisting_position_B": 734478336,
+            "newly_committed_B": 0,
+            "no_longer_committed_B": 0
+          },
+          "33554432": {
+            "reservations": 10,
+            "committed_B": 228065280,
+            "persisting_position_B": 228065280,
+            "newly_committed_B": 0,
+            "no_longer_committed_B": 0
+          }
+        }
+      },
+      {
+        "stage": "lua",
+        "action": "lua",
+        "ok": true,
+        "start_qpc": 98440.5230942,
+        "return_qpc": 98440.5303114,
+        "settled_qpc": 98447.5056533,
+        "call_marker_ms": 7.2172,
+        "lua_before_KiB": 9380.115,
+        "lua_after_KiB": 8433.286,
+        "samples": 4,
+        "first_sample_qpc": 98442.5106018,
+        "last_sample_qpc": 98446.17972,
+        "private_B": 1567023104.0,
+        "private_B_min": 1567023104,
+        "private_B_max": 1567023104,
+        "private_B_delta": 0.0,
+        "working_set_B": 776710144.0,
+        "working_set_B_min": 776695808,
+        "working_set_B_max": 776716288,
+        "working_set_B_delta": 49152.0,
+        "capacity_groups": {
+          "16580608": {
+            "reservations": 45,
+            "committed_B": 734478336,
+            "persisting_position_B": 734478336,
+            "newly_committed_B": 0,
+            "no_longer_committed_B": 0
+          },
+          "33554432": {
+            "reservations": 10,
+            "committed_B": 228065280,
+            "persisting_position_B": 228065280,
+            "newly_committed_B": 0,
+            "no_longer_committed_B": 0
+          }
+        }
+      }
+    ],
+    "3": [
+      {
+        "stage": "idle",
+        "action": "idle",
+        "ok": true,
+        "start_qpc": 98419.5227185,
+        "return_qpc": 98419.5227498,
+        "settled_qpc": 98426.5224252,
+        "call_marker_ms": 0.0313,
+        "lua_before_KiB": 13300.55,
+        "lua_after_KiB": 13302.533,
+        "samples": 4,
+        "first_sample_qpc": 98421.7688121,
+        "last_sample_qpc": 98425.4258525,
+        "private_B": 1602551808.0,
+        "private_B_min": 1602551808,
+        "private_B_max": 1602551808,
+        "working_set_B": 1000214528.0,
+        "working_set_B_min": 1000214528,
+        "working_set_B_max": 1000214528,
+        "capacity_groups": {
+          "16580608": {
+            "reservations": 45,
+            "committed_B": 733605888
+          },
+          "33554432": {
+            "reservations": 11,
+            "committed_B": 251527168
+          }
+        }
+      },
+      {
+        "stage": "odd",
+        "action": "engine",
+        "ok": true,
+        "start_qpc": 98426.5228447,
+        "return_qpc": 98426.9155565,
+        "settled_qpc": 98433.5386869,
+        "call_marker_ms": 392.7118,
+        "lua_before_KiB": 13759.461,
+        "lua_after_KiB": 8410.25,
+        "samples": 4,
+        "first_sample_qpc": 98429.1011718,
+        "last_sample_qpc": 98432.8291743,
+        "private_B": 1602551808.0,
+        "private_B_min": 1602551808,
+        "private_B_max": 1602551808,
+        "private_B_delta": 0.0,
+        "working_set_B": 1045680128.0,
+        "working_set_B_min": 1039753216,
+        "working_set_B_max": 1047146496,
+        "working_set_B_delta": 45465600.0,
+        "capacity_groups": {
+          "16580608": {
+            "reservations": 45,
+            "committed_B": 733605888,
+            "persisting_position_B": 733605888,
+            "newly_committed_B": 0,
+            "no_longer_committed_B": 0
+          },
+          "33554432": {
+            "reservations": 11,
+            "committed_B": 251527168,
+            "persisting_position_B": 251527168,
+            "newly_committed_B": 0,
+            "no_longer_committed_B": 0
+          }
+        }
+      },
+      {
+        "stage": "even",
+        "action": "idle",
+        "ok": true,
+        "start_qpc": 98433.5390662,
+        "return_qpc": 98433.5391185,
+        "settled_qpc": 98440.521266,
+        "call_marker_ms": 0.0523,
+        "lua_before_KiB": 8870.761,
+        "lua_after_KiB": 8872.744,
+        "samples": 4,
+        "first_sample_qpc": 98435.2534081,
+        "last_sample_qpc": 98438.8870459,
+        "private_B": 1600813056.0,
+        "private_B_min": 1599074304,
+        "private_B_max": 1602551808,
+        "private_B_delta": -1738752.0,
+        "working_set_B": 1026629632.0,
+        "working_set_B_min": 1024888832,
+        "working_set_B_max": 1028366336,
+        "working_set_B_delta": -19050496.0,
+        "capacity_groups": {
+          "16580608": {
+            "reservations": 45,
+            "committed_B": 733605888,
+            "persisting_position_B": 733605888,
+            "newly_committed_B": 0,
+            "no_longer_committed_B": 0
+          },
+          "33554432": {
+            "reservations": 11,
+            "committed_B": 251527168,
+            "persisting_position_B": 251527168,
+            "newly_committed_B": 0,
+            "no_longer_committed_B": 0
+          }
+        }
+      },
+      {
+        "stage": "lua",
+        "action": "lua",
+        "ok": true,
+        "start_qpc": 98440.5216668,
+        "return_qpc": 98440.5298325,
+        "settled_qpc": 98447.5208427,
+        "call_marker_ms": 8.1657,
+        "lua_before_KiB": 9330.844,
+        "lua_after_KiB": 8351.585,
+        "samples": 4,
+        "first_sample_qpc": 98442.511948,
+        "last_sample_qpc": 98446.180382,
+        "private_B": 1599074304.0,
+        "private_B_min": 1599074304,
+        "private_B_max": 1599074304,
+        "private_B_delta": -1738752.0,
+        "working_set_B": 1024915456.0,
+        "working_set_B_min": 1024897024,
+        "working_set_B_max": 1024917504,
+        "working_set_B_delta": -1714176.0,
+        "capacity_groups": {
+          "16580608": {
+            "reservations": 45,
+            "committed_B": 733605888,
+            "persisting_position_B": 733605888,
+            "newly_committed_B": 0,
+            "no_longer_committed_B": 0
+          },
+          "33554432": {
+            "reservations": 11,
+            "committed_B": 248164352,
+            "persisting_position_B": 248164352,
+            "newly_committed_B": 0,
+            "no_longer_committed_B": 3362816
+          }
+        }
+      }
+    ],
+    "2": [
+      {
+        "stage": "idle",
+        "action": "idle",
+        "ok": true,
+        "start_qpc": 98419.5165699,
+        "return_qpc": 98419.5165988,
+        "settled_qpc": 98426.5324051,
+        "call_marker_ms": 0.0289,
+        "lua_before_KiB": 12934.387,
+        "lua_after_KiB": 12936.37,
+        "samples": 5,
+        "first_sample_qpc": 98420.5189535,
+        "last_sample_qpc": 98425.4263908,
+        "private_B": 1578749952,
+        "private_B_min": 1578749952,
+        "private_B_max": 1578749952,
+        "working_set_B": 980381696,
+        "working_set_B_min": 980381696,
+        "working_set_B_max": 980381696,
+        "capacity_groups": {
+          "16580608": {
+            "reservations": 45,
+            "committed_B": 732786688
+          },
+          "33554432": {
+            "reservations": 10,
+            "committed_B": 231448576
+          }
+        }
+      },
+      {
+        "stage": "odd",
+        "action": "idle",
+        "ok": true,
+        "start_qpc": 98426.5327733,
+        "return_qpc": 98426.5328012,
+        "settled_qpc": 98433.5155459,
+        "call_marker_ms": 0.0279,
+        "lua_before_KiB": 13393.691,
+        "lua_after_KiB": 13395.667,
+        "samples": 5,
+        "first_sample_qpc": 98427.8922295,
+        "last_sample_qpc": 98432.8302582,
+        "private_B": 1578749952,
+        "private_B_min": 1578749952,
+        "private_B_max": 1578749952,
+        "private_B_delta": 0,
+        "working_set_B": 978870272,
+        "working_set_B_min": 972857344,
+        "working_set_B_max": 980295680,
+        "working_set_B_delta": -1511424,
+        "capacity_groups": {
+          "16580608": {
+            "reservations": 45,
+            "committed_B": 732786688,
+            "persisting_position_B": 732786688,
+            "newly_committed_B": 0,
+            "no_longer_committed_B": 0
+          },
+          "33554432": {
+            "reservations": 10,
+            "committed_B": 231448576,
+            "persisting_position_B": 231448576,
+            "newly_committed_B": 0,
+            "no_longer_committed_B": 0
+          }
+        }
+      },
+      {
+        "stage": "even",
+        "action": "engine",
+        "ok": true,
+        "start_qpc": 98433.5160153,
+        "return_qpc": 98433.8143064,
+        "settled_qpc": 98440.515584,
+        "call_marker_ms": 298.2911,
+        "lua_before_KiB": 12578.062,
+        "lua_after_KiB": 8464.76,
+        "samples": 4,
+        "first_sample_qpc": 98435.2538198,
+        "last_sample_qpc": 98438.8874567,
+        "private_B": 1578749952.0,
+        "private_B_min": 1578749952,
+        "private_B_max": 1578749952,
+        "private_B_delta": 0.0,
+        "working_set_B": 975843328.0,
+        "working_set_B_min": 975843328,
+        "working_set_B_max": 975843328,
+        "working_set_B_delta": -3026944.0,
+        "capacity_groups": {
+          "16580608": {
+            "reservations": 45,
+            "committed_B": 732786688,
+            "persisting_position_B": 732786688,
+            "newly_committed_B": 0,
+            "no_longer_committed_B": 0
+          },
+          "33554432": {
+            "reservations": 10,
+            "committed_B": 231448576,
+            "persisting_position_B": 231448576,
+            "newly_committed_B": 0,
+            "no_longer_committed_B": 0
+          }
+        }
+      },
+      {
+        "stage": "lua",
+        "action": "lua",
+        "ok": true,
+        "start_qpc": 98440.5158309,
+        "return_qpc": 98440.5223837,
+        "settled_qpc": 98447.5150676,
+        "call_marker_ms": 6.5528,
+        "lua_before_KiB": 8924.95,
+        "lua_after_KiB": 8420.806,
+        "samples": 4,
+        "first_sample_qpc": 98442.5132469,
+        "last_sample_qpc": 98446.1808276,
+        "private_B": 1578749952.0,
+        "private_B_min": 1578749952,
+        "private_B_max": 1578749952,
+        "private_B_delta": 0.0,
+        "working_set_B": 975843328.0,
+        "working_set_B_min": 975843328,
+        "working_set_B_max": 975843328,
+        "working_set_B_delta": 0.0,
+        "capacity_groups": {
+          "16580608": {
+            "reservations": 45,
+            "committed_B": 732786688,
+            "persisting_position_B": 732786688,
+            "newly_committed_B": 0,
+            "no_longer_committed_B": 0
+          },
+          "33554432": {
+            "reservations": 10,
+            "committed_B": 231448576,
+            "persisting_position_B": 231448576,
+            "newly_committed_B": 0,
+            "no_longer_committed_B": 0
+          }
+        }
+      }
+    ],
+    "4": [
+      {
+        "stage": "idle",
+        "action": "idle",
+        "ok": true,
+        "start_qpc": 98419.5173786,
+        "return_qpc": 98419.5174398,
+        "settled_qpc": 98426.5170103,
+        "call_marker_ms": 0.0612,
+        "lua_before_KiB": 14813.565,
+        "lua_after_KiB": 14815.549,
+        "samples": 5,
+        "first_sample_qpc": 98420.5193891,
+        "last_sample_qpc": 98425.4268942,
+        "private_B": 1574445056,
+        "private_B_min": 1574445056,
+        "private_B_max": 1574445056,
+        "working_set_B": 1041199104,
+        "working_set_B_min": 1041199104,
+        "working_set_B_max": 1041199104,
+        "capacity_groups": {
+          "16580608": {
+            "reservations": 45,
+            "committed_B": 744001536
+          },
+          "33554432": {
+            "reservations": 9,
+            "committed_B": 227852288
+          }
+        }
+      },
+      {
+        "stage": "odd",
+        "action": "idle",
+        "ok": true,
+        "start_qpc": 98426.5176057,
+        "return_qpc": 98426.5176534,
+        "settled_qpc": 98433.5171054,
+        "call_marker_ms": 0.0477,
+        "lua_before_KiB": 13940.084,
+        "lua_after_KiB": 13942.06,
+        "samples": 5,
+        "first_sample_qpc": 98427.8932007,
+        "last_sample_qpc": 98432.8315553,
+        "private_B": 1574445056,
+        "private_B_min": 1574445056,
+        "private_B_max": 1574445056,
+        "private_B_delta": 0,
+        "working_set_B": 1040633856,
+        "working_set_B_min": 1040625664,
+        "working_set_B_max": 1041125376,
+        "working_set_B_delta": -565248,
+        "capacity_groups": {
+          "16580608": {
+            "reservations": 45,
+            "committed_B": 744001536,
+            "persisting_position_B": 744001536,
+            "newly_committed_B": 0,
+            "no_longer_committed_B": 0
+          },
+          "33554432": {
+            "reservations": 9,
+            "committed_B": 227852288,
+            "persisting_position_B": 227852288,
+            "newly_committed_B": 0,
+            "no_longer_committed_B": 0
+          }
+        }
+      },
+      {
+        "stage": "even",
+        "action": "engine",
+        "ok": true,
+        "start_qpc": 98433.5179692,
+        "return_qpc": 98433.8813359,
+        "settled_qpc": 98440.5169098,
+        "call_marker_ms": 363.3667,
+        "lua_before_KiB": 14399.047,
+        "lua_after_KiB": 8487.527,
+        "samples": 4,
+        "first_sample_qpc": 98435.2542279,
+        "last_sample_qpc": 98438.888023,
+        "private_B": 1574445056.0,
+        "private_B_min": 1574445056,
+        "private_B_max": 1574445056,
+        "private_B_delta": 0.0,
+        "working_set_B": 1074540544.0,
+        "working_set_B_min": 1074540544,
+        "working_set_B_max": 1074540544,
+        "working_set_B_delta": 33906688.0,
+        "capacity_groups": {
+          "16580608": {
+            "reservations": 45,
+            "committed_B": 744001536,
+            "persisting_position_B": 744001536,
+            "newly_committed_B": 0,
+            "no_longer_committed_B": 0
+          },
+          "33554432": {
+            "reservations": 9,
+            "committed_B": 227852288,
+            "persisting_position_B": 227852288,
+            "newly_committed_B": 0,
+            "no_longer_committed_B": 0
+          }
+        }
+      },
+      {
+        "stage": "lua",
+        "action": "lua",
+        "ok": true,
+        "start_qpc": 98440.5171976,
+        "return_qpc": 98440.5251608,
+        "settled_qpc": 98447.515529,
+        "call_marker_ms": 7.9632,
+        "lua_before_KiB": 8947.566,
+        "lua_after_KiB": 8411.526,
+        "samples": 4,
+        "first_sample_qpc": 98442.5144485,
+        "last_sample_qpc": 98446.1812468,
+        "private_B": 1574445056.0,
+        "private_B_min": 1574445056,
+        "private_B_max": 1574445056,
+        "private_B_delta": 0.0,
+        "working_set_B": 1074540544.0,
+        "working_set_B_min": 1074540544,
+        "working_set_B_max": 1074540544,
+        "working_set_B_delta": 0.0,
+        "capacity_groups": {
+          "16580608": {
+            "reservations": 45,
+            "committed_B": 744001536,
+            "persisting_position_B": 744001536,
+            "newly_committed_B": 0,
+            "no_longer_committed_B": 0
+          },
+          "33554432": {
+            "reservations": 9,
+            "committed_B": 227852288,
+            "persisting_position_B": 227852288,
+            "newly_committed_B": 0,
+            "no_longer_committed_B": 0
+          }
+        }
+      }
+    ]
+  },
+  "capacity_scan_available": true
+}

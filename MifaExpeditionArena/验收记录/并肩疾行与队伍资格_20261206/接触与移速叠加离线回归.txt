@@ -1,0 +1,19 @@
+[test_duo_stride_offline]
+PASS 120/121cm, first edge T43, +25% through T142, expired T143, locked through T242, continuous contact ignored, next edge T245; pause and departure
+PASS real card/road +25%: 216→270, entering road 266→332.5, road linger expired at 24; slow, ghost, round end remove only their own deltas
+PASS dual owners spent one contact, third owner extended only shared target, no stacking on any seat; old effects and cooldowns cleared
+PASS seat two alone owns: re-enter exactly at T+200 succeeds; production round reset removes owned relic and old cooldowns
+PASS normal WASD command driver on unobstructed lane: 20 ticks measured 200/360 before, 250/450 during; targets 96/96 then 96/135 cm
+[test_common_combat_offline]
+PASS 7 combat cards, native attribute ownership, per-seat effects, duplicate and RNG boundaries, pause, death/ghost/rescue, leave and new round.
+[test_rescue_seal_leave_offline]
+PASS rescue_seal_leave order=helper_stays freeze=59/60 resumed_tick=60 revives=1 remaining=1 shield_end=80
+PASS rescue_seal_leave order=ring_empty freeze=59/60 resumed_tick=60 revives=0 remaining=2 shield_end=none
+PASS rescue_seal_leave order=status_rebounds freeze=59/60 resumed_tick=60 revives=0 remaining=2 shield_end=none
+[test_move_heartbeat_recovery_offline]
+MEASURE held_key timeout_ticks=24 recovered_tick=28 second_timeout=52 second_recovery=56
+PASS movement heartbeat: continuous press, physical release, old packets, second timeout, focus keys, pause, new round, in-flight release and partial chord
+[test_road_role_offline]
+MEASURE one_second_displacement_cm=250/264/200/200
+MEASURE one_second_displacement_cm=200/200/250/264
+PASS four local HUDs, 20-tick linger, reentry without stacking, inactive unit, round reset and independent slow

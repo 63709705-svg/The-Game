@@ -1,0 +1,623 @@
+{
+  "run": "af1fd079150c49ac9eabb6a3e78d0d09",
+  "mode": "natural",
+  "verified_accounts": [
+    "test_account1",
+    "test_account2"
+  ],
+  "clients_agree": true,
+  "native": {
+    "session": "1796822190",
+    "checks": 20,
+    "field_projectiles": [
+      {
+        "id": "r1.v13.1",
+        "kind": "EN_005",
+        "actor": "13",
+        "target": 1,
+        "fire_position": [
+          -902.0,
+          -2488.0
+        ],
+        "last_position": [
+          -687.0,
+          -2488.0
+        ],
+        "termination": "hit",
+        "hit": "1"
+      },
+      {
+        "id": "r1.v14.1",
+        "kind": "EN_012",
+        "actor": "14",
+        "target": 2,
+        "fire_position": [
+          -518.0,
+          -2632.0
+        ],
+        "last_position": [
+          -734.0,
+          -2632.0
+        ],
+        "termination": "reset",
+        "hit": "0"
+      }
+    ],
+    "tick_9599": {
+      "left": "-710.000,-2488.000",
+      "right": "-710.000,-2632.000",
+      "hp1": "100.00",
+      "hp2": "100.00"
+    },
+    "tick_9647": {
+      "left": "gone",
+      "right": "gone",
+      "hp1": "92.00",
+      "hp2": "100.00"
+    },
+    "field_samples": 77,
+    "clear": {
+      "tick": "9600",
+      "enemies": "6",
+      "orbs": "0",
+      "projectiles": "0",
+      "pending": "2"
+    },
+    "director": {
+      "target": "19",
+      "hp": "4550.00",
+      "max_hp": "4550",
+      "seats": "2",
+      "x": "3110.00",
+      "y": "1300.00",
+      "tick": "9600"
+    },
+    "first_volley": [
+      {
+        "key": "r1.v19.1",
+        "id": "1",
+        "group": "1",
+        "target": "2",
+        "source": "19",
+        "stage": "1",
+        "kind": "barrage",
+        "tick": "9616",
+        "fire_at": "9644",
+        "dx": "-0.9611564",
+        "dy": "0.2760043"
+      },
+      {
+        "key": "r1.v19.2",
+        "id": "2",
+        "group": "1",
+        "target": "2",
+        "source": "19",
+        "stage": "1",
+        "kind": "barrage",
+        "tick": "9616",
+        "fire_at": "9644",
+        "dx": "-0.9903211",
+        "dy": "-0.1387950"
+      },
+      {
+        "key": "r1.v19.3",
+        "id": "3",
+        "group": "1",
+        "target": "2",
+        "source": "19",
+        "stage": "1",
+        "kind": "barrage",
+        "tick": "9616",
+        "fire_at": "9644",
+        "dx": "-0.8482504",
+        "dy": "-0.5295954"
+      }
+    ],
+    "distances_at_lock_cm": [
+      827.8926560853164,
+      666.4504857827023
+    ],
+    "fan_offsets_deg": [
+      -24.0,
+      -0.0,
+      24.0
+    ],
+    "phase_changes": [
+      {
+        "from": "1",
+        "to": "2",
+        "tick": "10068",
+        "until_tick": "10084",
+        "key": "r1.s58",
+        "hp": "3182.00",
+        "max_hp": "4550",
+        "source": "2",
+        "hp_before": "3206.000000000"
+      },
+      {
+        "from": "2",
+        "to": "3",
+        "tick": "10636",
+        "until_tick": "10652",
+        "key": "r1.s123",
+        "hp": "1574.00",
+        "max_hp": "4550",
+        "source": "1",
+        "hp_before": "1598.000000000"
+      }
+    ],
+    "tracking": [
+      {
+        "key": "r1.v19.27",
+        "id": "27",
+        "group": "9",
+        "target": "2",
+        "source": "19",
+        "stage": "2",
+        "kind": "tracking",
+        "tick": "10149",
+        "fire_at": "10185",
+        "dx": "0.9447873",
+        "dy": "0.3276842"
+      }
+    ],
+    "death": {
+      "source": "1",
+      "key": "r1.s189",
+      "phase": "3",
+      "target": "19",
+      "tick": "11091",
+      "hp": "0"
+    },
+    "hero_damage_records": 190,
+    "lost_by_boss": 4550.0,
+    "builds": [
+      {
+        "seat": "1",
+        "ranks": "SP_003/5,UG_006/5,UG_008/5",
+        "level": "6",
+        "damage": "24.000",
+        "cast_range": "1250.0"
+      },
+      {
+        "seat": "2",
+        "ranks": "SP_003/5,UG_006/5,UG_008/5",
+        "level": "6",
+        "damage": "24.000",
+        "cast_range": "1250.0"
+      }
+    ],
+    "victory": {
+      "match": "af1fd079150c49ac9eabb6a3e78d0d09.r1",
+      "outcome": "win",
+      "reward": "100",
+      "ticks": "11091"
+    },
+    "choice_at_deadline": {
+      "submissions": [
+        {
+          "batch": "r1.level2",
+          "reward": "r1.p1.q1",
+          "seq": "1",
+          "player": "1",
+          "option": "UG_006",
+          "origin": "ui",
+          "clock": "9613",
+          "tick": "9600"
+        },
+        {
+          "batch": "r1.level2",
+          "reward": "r1.p2.q1",
+          "seq": "1",
+          "player": "2",
+          "option": "UG_006",
+          "origin": "ui",
+          "clock": "9639",
+          "tick": "9600"
+        }
+      ],
+      "xp_orbs_settled": 4
+    }
+  },
+  "restart_by_local_owner": [
+    {
+      "credit": {
+        "owner": "1",
+        "match": "af1fd079150c49ac9eabb6a3e78d0d09.r1",
+        "balance": "100",
+        "revision": "1",
+        "reward": "100"
+      },
+      "replay": {
+        "old_match": "af1fd079150c49ac9eabb6a3e78d0d09.r1",
+        "current_match": "af1fd079150c49ac9eabb6a3e78d0d09.r2",
+        "code": "already_present",
+        "before": "100",
+        "after": "100",
+        "rev_before": "1",
+        "rev_after": "1"
+      },
+      "objects": [
+        {
+          "stage": "entry",
+          "round": "2",
+          "tick": "1",
+          "old_units": "0",
+          "old_particles": "0",
+          "old_timers": "0",
+          "stale": "0",
+          "queue": "0",
+          "pending": "0",
+          "ranged_warn": "0",
+          "ranged_shot": "0",
+          "boss_warn": "0",
+          "boss_shot": "0"
+        },
+        {
+          "stage": "after_replay",
+          "round": "2",
+          "tick": "25",
+          "old_units": "0",
+          "old_particles": "0",
+          "old_timers": "0",
+          "stale": "0",
+          "queue": "0",
+          "pending": "0",
+          "ranged_warn": "0",
+          "ranged_shot": "0",
+          "boss_warn": "0",
+          "boss_shot": "0"
+        }
+      ]
+    },
+    {
+      "credit": {
+        "owner": "2",
+        "match": "af1fd079150c49ac9eabb6a3e78d0d09.r1",
+        "balance": "100",
+        "revision": "1",
+        "reward": "100"
+      },
+      "replay": {
+        "old_match": "af1fd079150c49ac9eabb6a3e78d0d09.r1",
+        "current_match": "af1fd079150c49ac9eabb6a3e78d0d09.r2",
+        "code": "already_present",
+        "before": "100",
+        "after": "100",
+        "rev_before": "1",
+        "rev_after": "1"
+      },
+      "objects": [
+        {
+          "stage": "entry",
+          "round": "2",
+          "tick": "1",
+          "old_units": "0",
+          "old_particles": "0",
+          "old_timers": "0",
+          "stale": "0",
+          "queue": "0",
+          "pending": "0",
+          "ranged_warn": "0",
+          "ranged_shot": "0",
+          "boss_warn": "0",
+          "boss_shot": "0"
+        },
+        {
+          "stage": "after_replay",
+          "round": "2",
+          "tick": "25",
+          "old_units": "0",
+          "old_particles": "0",
+          "old_timers": "0",
+          "stale": "0",
+          "queue": "0",
+          "pending": "0",
+          "ranged_warn": "0",
+          "ranged_shot": "0",
+          "boss_warn": "0",
+          "boss_shot": "0"
+        }
+      ]
+    }
+  ],
+  "projections": [
+    {
+      "mark": "fan_warn",
+      "seat": "1",
+      "key": "r1.v19.1",
+      "tick": "9628",
+      "width": "1920",
+      "height": "1080",
+      "x": "3110.00",
+      "y": "1300.00",
+      "points": "1094.40,853.19,1485.08,-4.51|1072.75,848.61,1456.18,-13.30|1115.96,857.75,1513.81,4.22"
+    },
+    {
+      "mark": "fan_warn",
+      "seat": "1",
+      "key": "r1.v19.2",
+      "tick": "9628",
+      "width": "1920",
+      "height": "1080",
+      "x": "3110.00",
+      "y": "1300.00",
+      "points": "1094.40,853.19,975.96,-40.99|1071.74,855.48,944.38,-36.49|1117.11,850.89,1007.62,-45.51"
+    },
+    {
+      "mark": "fan_warn",
+      "seat": "1",
+      "key": "r1.v19.3",
+      "tick": "9628",
+      "width": "1920",
+      "height": "1080",
+      "x": "3110.00",
+      "y": "1300.00",
+      "points": "1094.40,853.19,516.03,129.02|1074.64,861.92,492.87,144.33|1114.32,844.39,539.42,113.55"
+    },
+    {
+      "mark": "fan_warn_late",
+      "seat": "1",
+      "key": "r1.v19.1",
+      "tick": "9636",
+      "width": "1920",
+      "height": "1080",
+      "x": "3110.00",
+      "y": "1300.00",
+      "points": "1094.40,853.19,1485.08,-4.51|1072.75,848.61,1456.18,-13.30|1115.96,857.75,1513.81,4.22"
+    },
+    {
+      "mark": "fan_warn_late",
+      "seat": "1",
+      "key": "r1.v19.2",
+      "tick": "9636",
+      "width": "1920",
+      "height": "1080",
+      "x": "3110.00",
+      "y": "1300.00",
+      "points": "1094.40,853.19,975.96,-40.99|1071.74,855.48,944.38,-36.49|1117.11,850.89,1007.62,-45.51"
+    },
+    {
+      "mark": "fan_warn_late",
+      "seat": "1",
+      "key": "r1.v19.3",
+      "tick": "9636",
+      "width": "1920",
+      "height": "1080",
+      "x": "3110.00",
+      "y": "1300.00",
+      "points": "1094.40,853.19,516.03,129.02|1074.64,861.92,492.87,144.33|1114.32,844.39,539.42,113.55"
+    },
+    {
+      "mark": "fan_fire",
+      "seat": "1",
+      "key": "r1.v19.1",
+      "tick": "9652",
+      "width": "1920",
+      "height": "1080",
+      "x": "2850.49",
+      "y": "1374.52",
+      "points": "1137.79,757.93,1569.74,-190.39|1115.31,752.96,1539.35,-200.27|1160.18,762.89,1599.95,-180.57"
+    },
+    {
+      "mark": "fan_fire",
+      "seat": "1",
+      "key": "r1.v19.2",
+      "tick": "9652",
+      "width": "1920",
+      "height": "1080",
+      "x": "2842.61",
+      "y": "1262.53",
+      "points": "1081.38,754.91,949.92,-237.57|1057.74,757.42,916.40,-232.48|1105.08,752.41,983.54,-242.68"
+    },
+    {
+      "mark": "fan_fire",
+      "seat": "1",
+      "key": "r1.v19.3",
+      "tick": "9652",
+      "width": "1920",
+      "height": "1080",
+      "x": "2880.97",
+      "y": "1157.01",
+      "points": "1027.59,769.54,397.23,-19.73|1007.37,778.94,373.56,-2.84|1047.99,760.07,421.16,-36.80"
+    },
+    {
+      "mark": "fan_air_late",
+      "seat": "1",
+      "key": "r1.v19.1",
+      "tick": "9660",
+      "width": "1920",
+      "height": "1080",
+      "x": "2619.81",
+      "y": "1440.76",
+      "points": "1179.60,666.14,1654.05,-375.49|1156.32,660.77,1622.20,-386.52|1202.78,671.50,1685.70,-364.52"
+    },
+    {
+      "mark": "fan_air_late",
+      "seat": "1",
+      "key": "r1.v19.2",
+      "tick": "9660",
+      "width": "1920",
+      "height": "1080",
+      "x": "2604.94",
+      "y": "1229.21",
+      "points": "1068.81,659.98,923.86,-434.33|1044.21,662.69,888.39,-428.62|1093.46,657.26,959.44,-440.06"
+    },
+    {
+      "mark": "fan_air_late",
+      "seat": "1",
+      "key": "r1.v19.3",
+      "tick": "9660",
+      "width": "1920",
+      "height": "1080",
+      "x": "2677.39",
+      "y": "1029.91",
+      "points": "963.85,689.73,281.10,-165.13|943.19,699.78,256.99,-146.62|984.68,679.59,305.49,-183.85"
+    },
+    {
+      "mark": "fan_warn",
+      "seat": "2",
+      "key": "r1.v19.1",
+      "tick": "9628",
+      "width": "1920",
+      "height": "1080",
+      "x": "3110.00",
+      "y": "1300.00",
+      "points": "1005.67,810.13,1371.78,-87.77|983.41,805.38,1341.76,-97.04|1027.83,814.87,1401.61,-78.55"
+    },
+    {
+      "mark": "fan_warn",
+      "seat": "2",
+      "key": "r1.v19.2",
+      "tick": "9628",
+      "width": "1920",
+      "height": "1080",
+      "x": "3110.00",
+      "y": "1300.00",
+      "points": "1005.67,810.13,847.37,-126.25|982.66,812.52,815.12,-121.50|1028.72,807.74,879.71,-131.02"
+    },
+    {
+      "mark": "fan_warn",
+      "seat": "2",
+      "key": "r1.v19.3",
+      "tick": "9628",
+      "width": "1920",
+      "height": "1080",
+      "x": "3110.00",
+      "y": "1300.00",
+      "points": "1005.67,810.13,382.76,52.91|985.88,819.20,359.72,69.02|1025.61,800.99,406.05,36.63"
+    },
+    {
+      "mark": "fan_warn_late",
+      "seat": "2",
+      "key": "r1.v19.1",
+      "tick": "9636",
+      "width": "1920",
+      "height": "1080",
+      "x": "3110.00",
+      "y": "1300.00",
+      "points": "1005.67,810.13,1371.78,-87.77|983.41,805.38,1341.76,-97.04|1027.83,814.87,1401.61,-78.55"
+    },
+    {
+      "mark": "fan_warn_late",
+      "seat": "2",
+      "key": "r1.v19.2",
+      "tick": "9636",
+      "width": "1920",
+      "height": "1080",
+      "x": "3110.00",
+      "y": "1300.00",
+      "points": "1005.67,810.13,847.37,-126.25|982.66,812.52,815.12,-121.50|1028.72,807.74,879.71,-131.02"
+    },
+    {
+      "mark": "fan_warn_late",
+      "seat": "2",
+      "key": "r1.v19.3",
+      "tick": "9636",
+      "width": "1920",
+      "height": "1080",
+      "x": "3110.00",
+      "y": "1300.00",
+      "points": "1005.67,810.13,382.76,52.91|985.88,819.20,359.72,69.02|1025.61,800.99,406.05,36.63"
+    },
+    {
+      "mark": "fan_fire",
+      "seat": "2",
+      "key": "r1.v19.1",
+      "tick": "9652",
+      "width": "1920",
+      "height": "1080",
+      "x": "2850.49",
+      "y": "1374.52",
+      "points": "1046.06,711.07,1451.84,-284.13|1022.92,705.89,1420.21,-294.59|1069.10,716.23,1483.28,-273.74"
+    },
+    {
+      "mark": "fan_fire",
+      "seat": "2",
+      "key": "r1.v19.2",
+      "tick": "9652",
+      "width": "1920",
+      "height": "1080",
+      "x": "2842.61",
+      "y": "1262.53",
+      "points": "988.39,707.93,812.23,-334.08|964.37,710.53,777.95,-328.69|1012.46,705.32,846.62,-339.49"
+    },
+    {
+      "mark": "fan_fire",
+      "seat": "2",
+      "key": "r1.v19.3",
+      "tick": "9652",
+      "width": "1920",
+      "height": "1080",
+      "x": "2880.97",
+      "y": "1157.01",
+      "points": "934.12,723.16,253.84,-103.81|913.87,732.93,230.33,-86.00|954.53,713.30,277.61,-121.83"
+    },
+    {
+      "mark": "fan_air_late",
+      "seat": "2",
+      "key": "r1.v19.1",
+      "tick": "9660",
+      "width": "1920",
+      "height": "1080",
+      "x": "2619.81",
+      "y": "1440.76",
+      "points": "1085.04,615.46,1531.83,-480.32|1061.05,609.86,1498.61,-492.03|1108.92,621.05,1564.84,-468.68"
+    },
+    {
+      "mark": "fan_air_late",
+      "seat": "2",
+      "key": "r1.v19.2",
+      "tick": "9660",
+      "width": "1920",
+      "height": "1080",
+      "x": "2604.94",
+      "y": "1229.21",
+      "points": "971.67,609.03,776.95,-542.82|946.67,611.86,740.63,-536.75|996.73,606.20,813.38,-548.91"
+    },
+    {
+      "mark": "fan_air_late",
+      "seat": "2",
+      "key": "r1.v19.3",
+      "tick": "9660",
+      "width": "1920",
+      "height": "1080",
+      "x": "2677.39",
+      "y": "1029.91",
+      "points": "865.75,640.05,127.49,-257.41|845.09,650.52,103.60,-237.84|886.59,629.48,151.66,-277.21"
+    }
+  ],
+  "missing_pngs": [],
+  "sha256": {
+    "lua_player01_test_account1.log": "4c69acdaf31e6d2819fc375e590ada58b7dafaf96036627c3e371f84afea45f5",
+    "lua_player02_test_account2.log": "f60bc74ac29ac3913a51096e0b58cd3908efd5bbf2a638308407f9def5b8a3ce",
+    "handoff_af1fd079150c49ac9eabb6a3e78d0d09_p1_old_flying.png": "efcddc41ad423cb0df14a5ed6e82a179e2c8c85636fe8a0313636d9c188cfb03",
+    "handoff_af1fd079150c49ac9eabb6a3e78d0d09_p1_entered.png": "93231bb189a1fb6c4a408760c62c796b2aa69e8528d574cf4f0dfb47fc4d7063",
+    "handoff_af1fd079150c49ac9eabb6a3e78d0d09_p1_fan_warn.png": "049813a879ce9e188b4fa8f3af0006d5a7852204e68521228b119d8c47c7440f",
+    "handoff_af1fd079150c49ac9eabb6a3e78d0d09_p1_fan_fire.png": "2aa211fd3bd7fafd926c8305ac4a36cdd95a5812a3434a689442c28996db7020",
+    "handoff_af1fd079150c49ac9eabb6a3e78d0d09_p1_p2.png": "bd0ac5278690bb0a47f4f58c0de75717ffcca5e7d5dae97647adcf7be8897006",
+    "handoff_af1fd079150c49ac9eabb6a3e78d0d09_p1_lock_warn.png": "e0787d25b00ba435d46e2bc80f67c86b49e91707d0a2bfa6e93600d3fa8c5c79",
+    "handoff_af1fd079150c49ac9eabb6a3e78d0d09_p1_lock_fire.png": "2ee05ebe3da97d210e5d1c4a763e6f661819877540ada8a809dbb906e92cdd7a",
+    "handoff_af1fd079150c49ac9eabb6a3e78d0d09_p1_p3.png": "2b30ab83082f8aea13304d7fb4b995548aadc4228925ab4829058fbd2ad3859d",
+    "handoff_af1fd079150c49ac9eabb6a3e78d0d09_p1_result.png": "5143abd893056ed71a501070acba500fe2b8fe7025b5b90adf016a4929c4429c",
+    "handoff_af1fd079150c49ac9eabb6a3e78d0d09_p1_picks_wait.png": "890a460d2e181edd79358cd08ee2026b118bb6454759d0c8f02be792a905267c",
+    "handoff_af1fd079150c49ac9eabb6a3e78d0d09_p1_restarted.png": "93ce19b16b9855014ceab8b0fa5d4240b132e084cd16ad7316db68e658da86da",
+    "handoff_af1fd079150c49ac9eabb6a3e78d0d09_p1_fan_warn_late.png": "4ee5d1886f473171126e8356f82deb20e364dac31745f9b59dab212ee072d0a1",
+    "handoff_af1fd079150c49ac9eabb6a3e78d0d09_p1_fan_air_late.png": "387cbad7bd79935b1bc16b6f589caceada39cb637b2545d9f7ee17facb7d213a",
+    "handoff_af1fd079150c49ac9eabb6a3e78d0d09_p2_old_flying.png": "07ffebfdb172015fa9673f8770d3e7c05ad351e4dc3fe9419754b5b289bd1495",
+    "handoff_af1fd079150c49ac9eabb6a3e78d0d09_p2_entered.png": "2ee1b2787fe6f2465f2a3adcfbc61f53fda7ce94e7c0a4da7911f6bd74a52b1c",
+    "handoff_af1fd079150c49ac9eabb6a3e78d0d09_p2_fan_warn.png": "3734a3f6814b2a61b8098e6821a4c252f06ad25358eed70da84497c70c0c2b6b",
+    "handoff_af1fd079150c49ac9eabb6a3e78d0d09_p2_fan_fire.png": "b00032f8bc610c0fe4a8cf94c0ad296b8ebc886903621886bb86b80be29df9f7",
+    "handoff_af1fd079150c49ac9eabb6a3e78d0d09_p2_p2.png": "88b09a95e5a7ed2ab2b6e9e12f56504bfee98b5ee775be2c7ab6a43f2e78df6c",
+    "handoff_af1fd079150c49ac9eabb6a3e78d0d09_p2_lock_warn.png": "e9c728f33f17a30595a501ac456f3e298ba9329104e26327c6e8c775ad4dfe48",
+    "handoff_af1fd079150c49ac9eabb6a3e78d0d09_p2_lock_fire.png": "2401b45b3ab70fdef01478bfa23329cfe6702c43d802ffe79b12fea3afe8f5e3",
+    "handoff_af1fd079150c49ac9eabb6a3e78d0d09_p2_p3.png": "3379c7fd2cd35feb447ca10a50a20ef49674191f7f586ebe08628ce7249ae450",
+    "handoff_af1fd079150c49ac9eabb6a3e78d0d09_p2_result.png": "8307414eaab4b0eeb57b656252f76b29f48801f93cbfc9ae3416dae24a4414fe",
+    "handoff_af1fd079150c49ac9eabb6a3e78d0d09_p2_picks_wait.png": "929cf2672a63be8d785a9574ff82a7b8c9af5de9032d059d3b3a7ef4e05a374c",
+    "handoff_af1fd079150c49ac9eabb6a3e78d0d09_p2_restarted.png": "d344760cc1692e2e936f4ec700cb5f5598f315130c7e08b7784cac74874cd9e2",
+    "handoff_af1fd079150c49ac9eabb6a3e78d0d09_p2_fan_warn_late.png": "ff5754bf0764d3f3dac14987d085f540e18019ff3430ee380813c9834a3d2c73",
+    "handoff_af1fd079150c49ac9eabb6a3e78d0d09_p2_fan_air_late.png": "1255e2fdc3fd8204e95300cd6a2c0bf216ee25021b63b9f5c12b06a68a9039a8",
+    "cleanup.json": "1738b6e889e979196a862ba9c0990fbca0b202d3fdf4cc8a54a223c04174d869",
+    "playtest-supervisor.log": "d7bd258c98b509aef348072334b997b2e9fb9257c5b7faa42e8e9345d3fae967"
+  }
+}

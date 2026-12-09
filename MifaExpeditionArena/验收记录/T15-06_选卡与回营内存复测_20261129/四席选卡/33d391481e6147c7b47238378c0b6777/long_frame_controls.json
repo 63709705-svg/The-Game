@@ -1,0 +1,1603 @@
+{
+  "run": "33d391481e6147c7b47238378c0b6777",
+  "threshold_ms": 250,
+  "native_slow_gc": [
+    {
+      "seat": "1",
+      "begin_qpc": 1955830.8045637,
+      "collect_finished_qpc": 1955831.274357,
+      "end_qpc": 1955831.2744307,
+      "collect_ms": 469.7933,
+      "write_ms": 0.0737,
+      "whole_ms": 469.867,
+      "lua_heap_KiB": 9567.448
+    },
+    {
+      "seat": "1",
+      "begin_qpc": 1956072.4112734,
+      "collect_finished_qpc": 1956072.4361288,
+      "end_qpc": 1956072.4361699,
+      "collect_ms": 24.8554,
+      "write_ms": 0.0411,
+      "whole_ms": 24.8965,
+      "lua_heap_KiB": 8018.466
+    },
+    {
+      "seat": "2",
+      "begin_qpc": 1956076.4099381,
+      "collect_finished_qpc": 1956076.4323006,
+      "end_qpc": 1956076.4323552,
+      "collect_ms": 22.3625,
+      "write_ms": 0.0546,
+      "whole_ms": 22.4171,
+      "lua_heap_KiB": 8011.963
+    }
+  ],
+  "events": [
+    {
+      "seat": "2",
+      "pid": 333804,
+      "source": "sdk_and_dxgi",
+      "zone": "camp",
+      "tick": null,
+      "start": 1955696.7766482,
+      "end": 1955697.0352432,
+      "ms": 258.595,
+      "dxgi_ms": 258.5955,
+      "end_since_battle_s": -4.49072,
+      "present_tid": 333316,
+      "dxgi_intervals_ending_inside": 0,
+      "outer_qpc": [
+        1955696.7728366,
+        1955697.2735831
+      ],
+      "proc_kernel_ms": 359.375,
+      "proc_user_ms": 109.375,
+      "hard_fault_delta": 19,
+      "top_threads": [
+        {
+          "tid": 333808,
+          "cpu_ms": 359.375,
+          "kernel_ms": 296.875,
+          "user_ms": 62.5,
+          "is_present": false,
+          "description": "",
+          "entry_module": "Game_x64h.exe",
+          "entry_module_rva": "0xee6c54",
+          "lookup_status": "ok",
+          "high_bins_in_outer": 2,
+          "high_bins_elsewhere": 17
+        },
+        {
+          "tid": 333312,
+          "cpu_ms": 93.75,
+          "kernel_ms": 62.5,
+          "user_ms": 31.25,
+          "is_present": false,
+          "description": "",
+          "entry_module": "Game_x64h.exe",
+          "entry_module_rva": "0x85d0e0",
+          "lookup_status": "ok",
+          "high_bins_in_outer": 0,
+          "high_bins_elsewhere": 0
+        },
+        {
+          "tid": 333340,
+          "cpu_ms": 15.625,
+          "kernel_ms": 0.0,
+          "user_ms": 15.625,
+          "is_present": false,
+          "description": "",
+          "entry_module": "Game_x64h.exe",
+          "entry_module_rva": "0x85d0e0",
+          "lookup_status": "ok",
+          "high_bins_in_outer": 0,
+          "high_bins_elsewhere": 0
+        }
+      ],
+      "present_thread_rank": null,
+      "resources": {
+        "capture_qpc": [
+          1955696.5011589,
+          1956255.9516774
+        ],
+        "stop_reason": "run_finished",
+        "errors_or_loss": false,
+        "seat_first_and_last_observed": [
+          1955701.5589035,
+          1956255.5556164
+        ],
+        "instrument_observed_intersection_ms": 258.595,
+        "periods": {
+          "before_100ms": {
+            "selected_events": 0,
+            "task": {},
+            "top_shapes": [],
+            "threads": {},
+            "records_with_stack": 0
+          },
+          "long_frame": {
+            "selected_events": 0,
+            "task": {},
+            "top_shapes": [],
+            "threads": {},
+            "records_with_stack": 0
+          },
+          "after_100ms": {
+            "selected_events": 0,
+            "task": {},
+            "top_shapes": [],
+            "threads": {},
+            "records_with_stack": 0
+          }
+        }
+      },
+      "overlapping_slow_lua_gc": []
+    },
+    {
+      "seat": "3",
+      "pid": 333212,
+      "source": "sdk_and_dxgi",
+      "zone": "camp",
+      "tick": null,
+      "start": 1955696.6381377,
+      "end": 1955697.0353617,
+      "ms": 397.224,
+      "dxgi_ms": 397.2236,
+      "end_since_battle_s": -4.49055,
+      "present_tid": 333968,
+      "dxgi_intervals_ending_inside": 0,
+      "outer_qpc": [
+        1955696.5221764,
+        1955697.2735831
+      ],
+      "proc_kernel_ms": 406.25,
+      "proc_user_ms": 265.625,
+      "hard_fault_delta": 25,
+      "top_threads": [
+        {
+          "tid": 333448,
+          "cpu_ms": 562.5,
+          "kernel_ms": 390.625,
+          "user_ms": 171.875,
+          "is_present": false,
+          "description": "",
+          "entry_module": "Game_x64h.exe",
+          "entry_module_rva": "0xee6c54",
+          "lookup_status": "ok",
+          "high_bins_in_outer": 2,
+          "high_bins_elsewhere": 587
+        },
+        {
+          "tid": 333920,
+          "cpu_ms": 15.625,
+          "kernel_ms": 0.0,
+          "user_ms": 15.625,
+          "is_present": false,
+          "description": "",
+          "entry_module": "Game_x64h.exe",
+          "entry_module_rva": "0x85d0e0",
+          "lookup_status": "ok",
+          "high_bins_in_outer": 0,
+          "high_bins_elsewhere": 0
+        },
+        {
+          "tid": 333924,
+          "cpu_ms": 15.625,
+          "kernel_ms": 0.0,
+          "user_ms": 15.625,
+          "is_present": false,
+          "description": "",
+          "entry_module": "Game_x64h.exe",
+          "entry_module_rva": "0x85d0e0",
+          "lookup_status": "ok",
+          "high_bins_in_outer": 0,
+          "high_bins_elsewhere": 0
+        },
+        {
+          "tid": 333928,
+          "cpu_ms": 15.625,
+          "kernel_ms": 0.0,
+          "user_ms": 15.625,
+          "is_present": false,
+          "description": "",
+          "entry_module": "Game_x64h.exe",
+          "entry_module_rva": "0x85d0e0",
+          "lookup_status": "ok",
+          "high_bins_in_outer": 0,
+          "high_bins_elsewhere": 0
+        }
+      ],
+      "present_thread_rank": null,
+      "resources": {
+        "capture_qpc": [
+          1955696.5011589,
+          1956255.9516774
+        ],
+        "stop_reason": "run_finished",
+        "errors_or_loss": false,
+        "seat_first_and_last_observed": [
+          1955701.559104,
+          1956255.5564789
+        ],
+        "instrument_observed_intersection_ms": 397.224,
+        "periods": {
+          "before_100ms": {
+            "selected_events": 0,
+            "task": {},
+            "top_shapes": [],
+            "threads": {},
+            "records_with_stack": 0
+          },
+          "long_frame": {
+            "selected_events": 0,
+            "task": {},
+            "top_shapes": [],
+            "threads": {},
+            "records_with_stack": 0
+          },
+          "after_100ms": {
+            "selected_events": 0,
+            "task": {},
+            "top_shapes": [],
+            "threads": {},
+            "records_with_stack": 0
+          }
+        }
+      },
+      "overlapping_slow_lua_gc": []
+    },
+    {
+      "seat": "1",
+      "pid": 332504,
+      "source": "sdk_and_dxgi",
+      "zone": "camp",
+      "tick": null,
+      "start": 1955696.7881475,
+      "end": 1955697.0391515,
+      "ms": 251.004,
+      "dxgi_ms": 251.0044,
+      "end_since_battle_s": -4.48748,
+      "present_tid": 324148,
+      "dxgi_intervals_ending_inside": 0,
+      "outer_qpc": [
+        1955696.7728366,
+        1955697.2735831
+      ],
+      "proc_kernel_ms": 15.625,
+      "proc_user_ms": 78.125,
+      "hard_fault_delta": 7,
+      "top_threads": [
+        {
+          "tid": 332984,
+          "cpu_ms": 31.25,
+          "kernel_ms": 0.0,
+          "user_ms": 31.25,
+          "is_present": false,
+          "description": "",
+          "entry_module": "Game_x64h.exe",
+          "entry_module_rva": "0x85d0e0",
+          "lookup_status": "ok",
+          "high_bins_in_outer": 0,
+          "high_bins_elsewhere": 0
+        },
+        {
+          "tid": 324148,
+          "cpu_ms": 15.625,
+          "kernel_ms": 0.0,
+          "user_ms": 15.625,
+          "is_present": true,
+          "description": "0xdd100001",
+          "entry_module": "Game_x64h.exe",
+          "entry_module_rva": "0x85d0e0",
+          "lookup_status": "ok",
+          "high_bins_in_outer": 0,
+          "high_bins_elsewhere": 0
+        },
+        {
+          "tid": 332500,
+          "cpu_ms": 15.625,
+          "kernel_ms": 0.0,
+          "user_ms": 15.625,
+          "is_present": false,
+          "description": "",
+          "entry_module": "Game_x64h.exe",
+          "entry_module_rva": "0xee6c54",
+          "lookup_status": "ok",
+          "high_bins_in_outer": 0,
+          "high_bins_elsewhere": 3
+        },
+        {
+          "tid": 333064,
+          "cpu_ms": 15.625,
+          "kernel_ms": 0.0,
+          "user_ms": 15.625,
+          "is_present": false,
+          "description": "",
+          "entry_module": "nvwgf2umx.dll",
+          "entry_module_rva": "0xeba1c0",
+          "lookup_status": "ok",
+          "high_bins_in_outer": 0,
+          "high_bins_elsewhere": 0
+        }
+      ],
+      "present_thread_rank": 2,
+      "resources": {
+        "capture_qpc": [
+          1955696.5011589,
+          1956255.9516774
+        ],
+        "stop_reason": "run_finished",
+        "errors_or_loss": false,
+        "seat_first_and_last_observed": [
+          1955701.5470898,
+          1956255.5616806
+        ],
+        "instrument_observed_intersection_ms": 251.004,
+        "periods": {
+          "before_100ms": {
+            "selected_events": 0,
+            "task": {},
+            "top_shapes": [],
+            "threads": {},
+            "records_with_stack": 0
+          },
+          "long_frame": {
+            "selected_events": 0,
+            "task": {},
+            "top_shapes": [],
+            "threads": {},
+            "records_with_stack": 0
+          },
+          "after_100ms": {
+            "selected_events": 0,
+            "task": {},
+            "top_shapes": [],
+            "threads": {},
+            "records_with_stack": 0
+          }
+        }
+      },
+      "overlapping_slow_lua_gc": []
+    },
+    {
+      "seat": "3",
+      "pid": 333212,
+      "source": "sdk_and_dxgi",
+      "zone": "battle",
+      "tick": null,
+      "start": 1955830.8025036,
+      "end": 1955831.2734626,
+      "ms": 470.959,
+      "dxgi_ms": 470.9599,
+      "end_since_battle_s": 129.74755,
+      "present_tid": 333968,
+      "dxgi_intervals_ending_inside": 0,
+      "outer_qpc": [
+        1955830.615459,
+        1955831.3667493
+      ],
+      "proc_kernel_ms": 375.0,
+      "proc_user_ms": 406.25,
+      "hard_fault_delta": 2,
+      "top_threads": [
+        {
+          "tid": 333448,
+          "cpu_ms": 484.375,
+          "kernel_ms": 343.75,
+          "user_ms": 140.625,
+          "is_present": false,
+          "description": "",
+          "entry_module": "Game_x64h.exe",
+          "entry_module_rva": "0xee6c54",
+          "lookup_status": "ok",
+          "high_bins_in_outer": 2,
+          "high_bins_elsewhere": 587
+        },
+        {
+          "tid": 333972,
+          "cpu_ms": 62.5,
+          "kernel_ms": 0.0,
+          "user_ms": 62.5,
+          "is_present": false,
+          "description": "",
+          "entry_module": "Game_x64h.exe",
+          "entry_module_rva": "0x85d0e0",
+          "lookup_status": "ok",
+          "high_bins_in_outer": 0,
+          "high_bins_elsewhere": 0
+        },
+        {
+          "tid": 334176,
+          "cpu_ms": 46.875,
+          "kernel_ms": 0.0,
+          "user_ms": 46.875,
+          "is_present": false,
+          "description": "",
+          "entry_module": "nvwgf2umx.dll",
+          "entry_module_rva": "0xeba1c0",
+          "lookup_status": "ok",
+          "high_bins_in_outer": 0,
+          "high_bins_elsewhere": 0
+        },
+        {
+          "tid": 333968,
+          "cpu_ms": 31.25,
+          "kernel_ms": 15.625,
+          "user_ms": 15.625,
+          "is_present": true,
+          "description": "0xdd100001",
+          "entry_module": "Game_x64h.exe",
+          "entry_module_rva": "0x85d0e0",
+          "lookup_status": "ok",
+          "high_bins_in_outer": 0,
+          "high_bins_elsewhere": 0
+        }
+      ],
+      "present_thread_rank": 4,
+      "resources": {
+        "capture_qpc": [
+          1955696.5011589,
+          1956255.9516774
+        ],
+        "stop_reason": "run_finished",
+        "errors_or_loss": false,
+        "seat_first_and_last_observed": [
+          1955701.559104,
+          1956255.5564789
+        ],
+        "instrument_observed_intersection_ms": 470.959,
+        "periods": {
+          "before_100ms": {
+            "selected_events": 5,
+            "task": {
+              "Buffer.destroy": 3,
+              "Buffer.create": 2
+            },
+            "top_shapes": [
+              [
+                "425040",
+                "1",
+                "0",
+                1
+              ],
+              [
+                "441600",
+                "1",
+                "0",
+                1
+              ],
+              [
+                "458160",
+                "1",
+                "0",
+                1
+              ],
+              [
+                "463128",
+                "1",
+                "0",
+                1
+              ],
+              [
+                "465888",
+                "1",
+                "0",
+                1
+              ]
+            ],
+            "threads": {
+              "333968": 2,
+              "334116": 1,
+              "333920": 1,
+              "333932": 1
+            },
+            "records_with_stack": 0
+          },
+          "long_frame": {
+            "selected_events": 2,
+            "task": {
+              "Buffer.destroy": 2
+            },
+            "top_shapes": [
+              [
+                "460368",
+                "1",
+                "0",
+                1
+              ],
+              [
+                "463128",
+                "1",
+                "0",
+                1
+              ]
+            ],
+            "threads": {
+              "333968": 2
+            },
+            "records_with_stack": 0
+          },
+          "after_100ms": {
+            "selected_events": 5,
+            "task": {
+              "Buffer.create": 3,
+              "Buffer.destroy": 2
+            },
+            "top_shapes": [
+              [
+                "468096",
+                "1",
+                "0",
+                2
+              ],
+              [
+                "470304",
+                "1",
+                "0",
+                1
+              ],
+              [
+                "465888",
+                "1",
+                "0",
+                1
+              ],
+              [
+                "473064",
+                "1",
+                "0",
+                1
+              ]
+            ],
+            "threads": {
+              "333936": 1,
+              "333944": 1,
+              "333968": 2,
+              "333928": 1
+            },
+            "records_with_stack": 0
+          }
+        }
+      },
+      "overlapping_slow_lua_gc": [
+        {
+          "gc_seat": "1",
+          "ms": 468.8989
+        }
+      ]
+    },
+    {
+      "seat": "4",
+      "pid": 334252,
+      "source": "sdk_and_dxgi",
+      "zone": "battle",
+      "tick": null,
+      "start": 1955830.9357413,
+      "end": 1955831.2772553,
+      "ms": 341.514,
+      "dxgi_ms": 341.5144,
+      "end_since_battle_s": 129.74564,
+      "present_tid": 334836,
+      "dxgi_intervals_ending_inside": 0,
+      "outer_qpc": [
+        1955830.8657892,
+        1955831.3667493
+      ],
+      "proc_kernel_ms": 0.0,
+      "proc_user_ms": 15.625,
+      "hard_fault_delta": 4,
+      "top_threads": [
+        {
+          "tid": 334256,
+          "cpu_ms": 15.625,
+          "kernel_ms": 0.0,
+          "user_ms": 15.625,
+          "is_present": false,
+          "description": "",
+          "entry_module": "Game_x64h.exe",
+          "entry_module_rva": "0xee6c54",
+          "lookup_status": "ok",
+          "high_bins_in_outer": 0,
+          "high_bins_elsewhere": 0
+        }
+      ],
+      "present_thread_rank": null,
+      "resources": {
+        "capture_qpc": [
+          1955696.5011589,
+          1956255.9516774
+        ],
+        "stop_reason": "run_finished",
+        "errors_or_loss": false,
+        "seat_first_and_last_observed": [
+          1955701.5497856,
+          1956255.5626147
+        ],
+        "instrument_observed_intersection_ms": 341.514,
+        "periods": {
+          "before_100ms": {
+            "selected_events": 1,
+            "task": {
+              "Buffer.create": 1
+            },
+            "top_shapes": [
+              [
+                "298632",
+                "1",
+                "0",
+                1
+              ]
+            ],
+            "threads": {
+              "334784": 1
+            },
+            "records_with_stack": 0
+          },
+          "long_frame": {
+            "selected_events": 1,
+            "task": {
+              "Buffer.create": 1
+            },
+            "top_shapes": [
+              [
+                "323472",
+                "1",
+                "0",
+                1
+              ]
+            ],
+            "threads": {
+              "334788": 1
+            },
+            "records_with_stack": 0
+          },
+          "after_100ms": {
+            "selected_events": 11,
+            "task": {
+              "Buffer.create": 5,
+              "Buffer.destroy": 6
+            },
+            "top_shapes": [
+              [
+                "325680",
+                "1",
+                "0",
+                2
+              ],
+              [
+                "328440",
+                "1",
+                "0",
+                2
+              ],
+              [
+                "353280",
+                "1",
+                "0",
+                2
+              ],
+              [
+                "306912",
+                "1",
+                "0",
+                1
+              ],
+              [
+                "298632",
+                "1",
+                "0",
+                1
+              ],
+              [
+                "323472",
+                "1",
+                "0",
+                1
+              ],
+              [
+                "358248",
+                "1",
+                "0",
+                1
+              ],
+              [
+                "377568",
+                "1",
+                "0",
+                1
+              ]
+            ],
+            "threads": {
+              "334808": 2,
+              "334836": 6,
+              "334800": 2,
+              "334812": 1
+            },
+            "records_with_stack": 0
+          }
+        }
+      },
+      "overlapping_slow_lua_gc": [
+        {
+          "gc_seat": "1",
+          "ms": 338.6894
+        }
+      ]
+    },
+    {
+      "seat": "1",
+      "pid": 332504,
+      "source": "sdk_and_dxgi",
+      "zone": "battle",
+      "tick": null,
+      "start": 1955830.8191829,
+      "end": 1955831.2790809,
+      "ms": 459.898,
+      "dxgi_ms": 459.8985,
+      "end_since_battle_s": 129.75245,
+      "present_tid": 324148,
+      "dxgi_intervals_ending_inside": 0,
+      "outer_qpc": [
+        1955830.615459,
+        1955831.3667493
+      ],
+      "proc_kernel_ms": 46.875,
+      "proc_user_ms": 125.0,
+      "hard_fault_delta": 37,
+      "top_threads": [
+        {
+          "tid": 333064,
+          "cpu_ms": 46.875,
+          "kernel_ms": 15.625,
+          "user_ms": 31.25,
+          "is_present": false,
+          "description": "",
+          "entry_module": "nvwgf2umx.dll",
+          "entry_module_rva": "0xeba1c0",
+          "lookup_status": "ok",
+          "high_bins_in_outer": 0,
+          "high_bins_elsewhere": 0
+        },
+        {
+          "tid": 332984,
+          "cpu_ms": 31.25,
+          "kernel_ms": 0.0,
+          "user_ms": 31.25,
+          "is_present": false,
+          "description": "",
+          "entry_module": "Game_x64h.exe",
+          "entry_module_rva": "0x85d0e0",
+          "lookup_status": "ok",
+          "high_bins_in_outer": 0,
+          "high_bins_elsewhere": 0
+        },
+        {
+          "tid": 332500,
+          "cpu_ms": 31.25,
+          "kernel_ms": 0.0,
+          "user_ms": 31.25,
+          "is_present": false,
+          "description": "",
+          "entry_module": "Game_x64h.exe",
+          "entry_module_rva": "0xee6c54",
+          "lookup_status": "ok",
+          "high_bins_in_outer": 0,
+          "high_bins_elsewhere": 3
+        },
+        {
+          "tid": 324148,
+          "cpu_ms": 15.625,
+          "kernel_ms": 15.625,
+          "user_ms": 0.0,
+          "is_present": true,
+          "description": "0xdd100001",
+          "entry_module": "Game_x64h.exe",
+          "entry_module_rva": "0x85d0e0",
+          "lookup_status": "ok",
+          "high_bins_in_outer": 0,
+          "high_bins_elsewhere": 0
+        }
+      ],
+      "present_thread_rank": 4,
+      "resources": {
+        "capture_qpc": [
+          1955696.5011589,
+          1956255.9516774
+        ],
+        "stop_reason": "run_finished",
+        "errors_or_loss": false,
+        "seat_first_and_last_observed": [
+          1955701.5470898,
+          1956255.5616806
+        ],
+        "instrument_observed_intersection_ms": 459.898,
+        "periods": {
+          "before_100ms": {
+            "selected_events": 1,
+            "task": {
+              "Buffer.destroy": 1
+            },
+            "top_shapes": [
+              [
+                "603888",
+                "1",
+                "0",
+                1
+              ]
+            ],
+            "threads": {
+              "324148": 1
+            },
+            "records_with_stack": 0
+          },
+          "long_frame": {
+            "selected_events": 0,
+            "task": {},
+            "top_shapes": [],
+            "threads": {},
+            "records_with_stack": 0
+          },
+          "after_100ms": {
+            "selected_events": 2,
+            "task": {
+              "Buffer.create": 2
+            },
+            "top_shapes": [
+              [
+                "631488",
+                "1",
+                "0",
+                1
+              ],
+              [
+                "633696",
+                "1",
+                "0",
+                1
+              ]
+            ],
+            "threads": {
+              "330832": 1,
+              "328368": 1
+            },
+            "records_with_stack": 0
+          }
+        }
+      },
+      "overlapping_slow_lua_gc": [
+        {
+          "gc_seat": "1",
+          "ms": 455.2478
+        }
+      ]
+    },
+    {
+      "seat": "2",
+      "pid": 333804,
+      "source": "sdk_and_dxgi",
+      "zone": "battle",
+      "tick": null,
+      "start": 1955831.0191453,
+      "end": 1955831.2870353,
+      "ms": 267.89,
+      "dxgi_ms": 267.8904,
+      "end_since_battle_s": 129.76108,
+      "present_tid": 333316,
+      "dxgi_intervals_ending_inside": 0,
+      "outer_qpc": [
+        1955830.8657892,
+        1955831.3667493
+      ],
+      "proc_kernel_ms": 46.875,
+      "proc_user_ms": 140.625,
+      "hard_fault_delta": 237,
+      "top_threads": [
+        {
+          "tid": 333748,
+          "cpu_ms": 46.875,
+          "kernel_ms": 15.625,
+          "user_ms": 31.25,
+          "is_present": false,
+          "description": "",
+          "entry_module": "Game_x64h.exe",
+          "entry_module_rva": "0x85d0e0",
+          "lookup_status": "ok",
+          "high_bins_in_outer": 0,
+          "high_bins_elsewhere": 0
+        },
+        {
+          "tid": 333312,
+          "cpu_ms": 31.25,
+          "kernel_ms": 0.0,
+          "user_ms": 31.25,
+          "is_present": false,
+          "description": "",
+          "entry_module": "Game_x64h.exe",
+          "entry_module_rva": "0x85d0e0",
+          "lookup_status": "ok",
+          "high_bins_in_outer": 0,
+          "high_bins_elsewhere": 0
+        },
+        {
+          "tid": 333332,
+          "cpu_ms": 15.625,
+          "kernel_ms": 0.0,
+          "user_ms": 15.625,
+          "is_present": false,
+          "description": "",
+          "entry_module": "Game_x64h.exe",
+          "entry_module_rva": "0x85d0e0",
+          "lookup_status": "ok",
+          "high_bins_in_outer": 0,
+          "high_bins_elsewhere": 0
+        },
+        {
+          "tid": 333340,
+          "cpu_ms": 15.625,
+          "kernel_ms": 0.0,
+          "user_ms": 15.625,
+          "is_present": false,
+          "description": "",
+          "entry_module": "Game_x64h.exe",
+          "entry_module_rva": "0x85d0e0",
+          "lookup_status": "ok",
+          "high_bins_in_outer": 0,
+          "high_bins_elsewhere": 0
+        }
+      ],
+      "present_thread_rank": null,
+      "resources": {
+        "capture_qpc": [
+          1955696.5011589,
+          1956255.9516774
+        ],
+        "stop_reason": "run_finished",
+        "errors_or_loss": false,
+        "seat_first_and_last_observed": [
+          1955701.5589035,
+          1956255.5556164
+        ],
+        "instrument_observed_intersection_ms": 267.89,
+        "periods": {
+          "before_100ms": {
+            "selected_events": 0,
+            "task": {},
+            "top_shapes": [],
+            "threads": {},
+            "records_with_stack": 0
+          },
+          "long_frame": {
+            "selected_events": 0,
+            "task": {},
+            "top_shapes": [],
+            "threads": {},
+            "records_with_stack": 0
+          },
+          "after_100ms": {
+            "selected_events": 0,
+            "task": {},
+            "top_shapes": [],
+            "threads": {},
+            "records_with_stack": 0
+          }
+        }
+      },
+      "overlapping_slow_lua_gc": [
+        {
+          "gc_seat": "1",
+          "ms": 255.2854
+        }
+      ]
+    },
+    {
+      "seat": "4",
+      "pid": 334252,
+      "source": "sdk_and_dxgi",
+      "zone": "battle",
+      "tick": null,
+      "start": 1956022.8042168,
+      "end": 1956023.0554728,
+      "ms": 251.256,
+      "dxgi_ms": 251.2518,
+      "end_since_battle_s": 321.52385,
+      "present_tid": 334836,
+      "dxgi_intervals_ending_inside": 0,
+      "outer_qpc": [
+        1956022.6272942,
+        1956023.0586179
+      ],
+      "proc_kernel_ms": 0.0,
+      "proc_user_ms": 187.5,
+      "hard_fault_delta": 0,
+      "top_threads": [
+        {
+          "tid": 334016,
+          "cpu_ms": 62.5,
+          "kernel_ms": 0.0,
+          "user_ms": 62.5,
+          "is_present": false,
+          "description": "",
+          "entry_module": "Game_x64h.exe",
+          "entry_module_rva": "0x85d0e0",
+          "lookup_status": "ok",
+          "high_bins_in_outer": 0,
+          "high_bins_elsewhere": 0
+        },
+        {
+          "tid": 334912,
+          "cpu_ms": 31.25,
+          "kernel_ms": 0.0,
+          "user_ms": 31.25,
+          "is_present": false,
+          "description": "",
+          "entry_module": "nvwgf2umx.dll",
+          "entry_module_rva": "0xeba1c0",
+          "lookup_status": "ok",
+          "high_bins_in_outer": 0,
+          "high_bins_elsewhere": 0
+        },
+        {
+          "tid": 334816,
+          "cpu_ms": 31.25,
+          "kernel_ms": 0.0,
+          "user_ms": 31.25,
+          "is_present": false,
+          "description": "",
+          "entry_module": "Game_x64h.exe",
+          "entry_module_rva": "0x85d0e0",
+          "lookup_status": "ok",
+          "high_bins_in_outer": 0,
+          "high_bins_elsewhere": 0
+        },
+        {
+          "tid": 334256,
+          "cpu_ms": 15.625,
+          "kernel_ms": 0.0,
+          "user_ms": 15.625,
+          "is_present": false,
+          "description": "",
+          "entry_module": "Game_x64h.exe",
+          "entry_module_rva": "0xee6c54",
+          "lookup_status": "ok",
+          "high_bins_in_outer": 0,
+          "high_bins_elsewhere": 0
+        }
+      ],
+      "present_thread_rank": null,
+      "resources": {
+        "capture_qpc": [
+          1955696.5011589,
+          1956255.9516774
+        ],
+        "stop_reason": "run_finished",
+        "errors_or_loss": false,
+        "seat_first_and_last_observed": [
+          1955701.5497856,
+          1956255.5626147
+        ],
+        "instrument_observed_intersection_ms": 251.256,
+        "periods": {
+          "before_100ms": {
+            "selected_events": 0,
+            "task": {},
+            "top_shapes": [],
+            "threads": {},
+            "records_with_stack": 0
+          },
+          "long_frame": {
+            "selected_events": 1,
+            "task": {
+              "Buffer.create": 1
+            },
+            "top_shapes": [
+              [
+                "23040",
+                "1",
+                "0",
+                1
+              ]
+            ],
+            "threads": {
+              "334804": 1
+            },
+            "records_with_stack": 0
+          },
+          "after_100ms": {
+            "selected_events": 3,
+            "task": {
+              "Buffer.destroy": 2,
+              "Buffer.create": 1
+            },
+            "top_shapes": [
+              [
+                "23040",
+                "1",
+                "0",
+                2
+              ],
+              [
+                "23424",
+                "1",
+                "0",
+                1
+              ]
+            ],
+            "threads": {
+              "334836": 2,
+              "334800": 1
+            },
+            "records_with_stack": 0
+          }
+        }
+      },
+      "overlapping_slow_lua_gc": []
+    },
+    {
+      "seat": "3",
+      "pid": 333212,
+      "source": "sdk_and_dxgi",
+      "zone": "battle",
+      "tick": null,
+      "start": 1956022.7492268998,
+      "end": 1956023.0561129,
+      "ms": 306.886,
+      "dxgi_ms": 306.8867,
+      "end_since_battle_s": 321.5302,
+      "present_tid": 333968,
+      "dxgi_intervals_ending_inside": 0,
+      "outer_qpc": [
+        1956022.6272942,
+        1956023.0586179
+      ],
+      "proc_kernel_ms": 234.375,
+      "proc_user_ms": 156.25,
+      "hard_fault_delta": 5,
+      "top_threads": [
+        {
+          "tid": 333448,
+          "cpu_ms": 328.125,
+          "kernel_ms": 234.375,
+          "user_ms": 93.75,
+          "is_present": false,
+          "description": "",
+          "entry_module": "Game_x64h.exe",
+          "entry_module_rva": "0xee6c54",
+          "lookup_status": "ok",
+          "high_bins_in_outer": 0,
+          "high_bins_elsewhere": 589
+        },
+        {
+          "tid": 334104,
+          "cpu_ms": 46.875,
+          "kernel_ms": 0.0,
+          "user_ms": 46.875,
+          "is_present": false,
+          "description": "",
+          "entry_module": "Game_x64h.exe",
+          "entry_module_rva": "0x85d0e0",
+          "lookup_status": "ok",
+          "high_bins_in_outer": 0,
+          "high_bins_elsewhere": 0
+        },
+        {
+          "tid": 333968,
+          "cpu_ms": 15.625,
+          "kernel_ms": 0.0,
+          "user_ms": 15.625,
+          "is_present": true,
+          "description": "0xdd100001",
+          "entry_module": "Game_x64h.exe",
+          "entry_module_rva": "0x85d0e0",
+          "lookup_status": "ok",
+          "high_bins_in_outer": 0,
+          "high_bins_elsewhere": 0
+        }
+      ],
+      "present_thread_rank": 3,
+      "resources": {
+        "capture_qpc": [
+          1955696.5011589,
+          1956255.9516774
+        ],
+        "stop_reason": "run_finished",
+        "errors_or_loss": false,
+        "seat_first_and_last_observed": [
+          1955701.559104,
+          1956255.5564789
+        ],
+        "instrument_observed_intersection_ms": 306.886,
+        "periods": {
+          "before_100ms": {
+            "selected_events": 1,
+            "task": {
+              "Buffer.create": 1
+            },
+            "top_shapes": [
+              [
+                "357144",
+                "1",
+                "0",
+                1
+              ]
+            ],
+            "threads": {
+              "333936": 1
+            },
+            "records_with_stack": 0
+          },
+          "long_frame": {
+            "selected_events": 0,
+            "task": {},
+            "top_shapes": [],
+            "threads": {},
+            "records_with_stack": 0
+          },
+          "after_100ms": {
+            "selected_events": 3,
+            "task": {
+              "Buffer.destroy": 2,
+              "Buffer.create": 1
+            },
+            "top_shapes": [
+              [
+                "404064",
+                "1",
+                "0",
+                1
+              ],
+              [
+                "25920",
+                "1",
+                "0",
+                1
+              ],
+              [
+                "26112",
+                "1",
+                "0",
+                1
+              ]
+            ],
+            "threads": {
+              "333968": 2,
+              "333940": 1
+            },
+            "records_with_stack": 0
+          }
+        }
+      },
+      "overlapping_slow_lua_gc": []
+    },
+    {
+      "seat": "1",
+      "pid": 332504,
+      "source": "sdk_and_dxgi",
+      "zone": "battle",
+      "tick": null,
+      "start": 1956022.6991681,
+      "end": 1956023.0565951,
+      "ms": 357.427,
+      "dxgi_ms": 357.4266,
+      "end_since_battle_s": 321.52996,
+      "present_tid": 324148,
+      "dxgi_intervals_ending_inside": 0,
+      "outer_qpc": [
+        1956022.6272942,
+        1956023.0586179
+      ],
+      "proc_kernel_ms": 281.25,
+      "proc_user_ms": 187.5,
+      "hard_fault_delta": 1,
+      "top_threads": [
+        {
+          "tid": 332500,
+          "cpu_ms": 375.0,
+          "kernel_ms": 281.25,
+          "user_ms": 93.75,
+          "is_present": false,
+          "description": "",
+          "entry_module": "Game_x64h.exe",
+          "entry_module_rva": "0xee6c54",
+          "lookup_status": "ok",
+          "high_bins_in_outer": 0,
+          "high_bins_elsewhere": 3
+        },
+        {
+          "tid": 332984,
+          "cpu_ms": 46.875,
+          "kernel_ms": 0.0,
+          "user_ms": 46.875,
+          "is_present": false,
+          "description": "",
+          "entry_module": "Game_x64h.exe",
+          "entry_module_rva": "0x85d0e0",
+          "lookup_status": "ok",
+          "high_bins_in_outer": 0,
+          "high_bins_elsewhere": 0
+        },
+        {
+          "tid": 329168,
+          "cpu_ms": 31.25,
+          "kernel_ms": 0.0,
+          "user_ms": 31.25,
+          "is_present": false,
+          "description": "",
+          "entry_module": "Game_x64h.exe",
+          "entry_module_rva": "0x85d0e0",
+          "lookup_status": "ok",
+          "high_bins_in_outer": 0,
+          "high_bins_elsewhere": 0
+        },
+        {
+          "tid": 328228,
+          "cpu_ms": 15.625,
+          "kernel_ms": 0.0,
+          "user_ms": 15.625,
+          "is_present": false,
+          "description": "",
+          "entry_module": "Game_x64h.exe",
+          "entry_module_rva": "0x85d0e0",
+          "lookup_status": "ok",
+          "high_bins_in_outer": 0,
+          "high_bins_elsewhere": 0
+        }
+      ],
+      "present_thread_rank": null,
+      "resources": {
+        "capture_qpc": [
+          1955696.5011589,
+          1956255.9516774
+        ],
+        "stop_reason": "run_finished",
+        "errors_or_loss": false,
+        "seat_first_and_last_observed": [
+          1955701.5470898,
+          1956255.5616806
+        ],
+        "instrument_observed_intersection_ms": 357.427,
+        "periods": {
+          "before_100ms": {
+            "selected_events": 0,
+            "task": {},
+            "top_shapes": [],
+            "threads": {},
+            "records_with_stack": 0
+          },
+          "long_frame": {
+            "selected_events": 0,
+            "task": {},
+            "top_shapes": [],
+            "threads": {},
+            "records_with_stack": 0
+          },
+          "after_100ms": {
+            "selected_events": 7,
+            "task": {
+              "Buffer.create": 4,
+              "Buffer.destroy": 3
+            },
+            "top_shapes": [
+              [
+                "256",
+                "1",
+                "0",
+                2
+              ],
+              [
+                "2048",
+                "1",
+                "0",
+                2
+              ],
+              [
+                "16896",
+                "1",
+                "0",
+                1
+              ],
+              [
+                "16512",
+                "1",
+                "0",
+                1
+              ],
+              [
+                "16704",
+                "1",
+                "0",
+                1
+              ]
+            ],
+            "threads": {
+              "319972": 1,
+              "330832": 1,
+              "324148": 1,
+              "328228": 1,
+              "326872": 1,
+              "333004": 2
+            },
+            "records_with_stack": 0
+          }
+        }
+      },
+      "overlapping_slow_lua_gc": []
+    },
+    {
+      "seat": "2",
+      "pid": 333804,
+      "source": "sdk_and_dxgi",
+      "zone": "result",
+      "tick": null,
+      "start": 1956254.0042452,
+      "end": 1956254.3273222,
+      "ms": 323.077,
+      "dxgi_ms": 323.077,
+      "end_since_battle_s": 552.80136,
+      "present_tid": 333316,
+      "dxgi_intervals_ending_inside": 0,
+      "outer_qpc": [
+        1956253.9205127,
+        1956254.4217717
+      ],
+      "proc_kernel_ms": 15.625,
+      "proc_user_ms": 0.0,
+      "hard_fault_delta": 122,
+      "top_threads": [
+        {
+          "tid": 333748,
+          "cpu_ms": 15.625,
+          "kernel_ms": 15.625,
+          "user_ms": 0.0,
+          "is_present": false,
+          "description": "",
+          "entry_module": "Game_x64h.exe",
+          "entry_module_rva": "0x85d0e0",
+          "lookup_status": "ok",
+          "high_bins_in_outer": 0,
+          "high_bins_elsewhere": 0
+        }
+      ],
+      "present_thread_rank": null,
+      "resources": {
+        "capture_qpc": [
+          1955696.5011589,
+          1956255.9516774
+        ],
+        "stop_reason": "run_finished",
+        "errors_or_loss": false,
+        "seat_first_and_last_observed": [
+          1955701.5589035,
+          1956255.5556164
+        ],
+        "instrument_observed_intersection_ms": 323.077,
+        "periods": {
+          "before_100ms": {
+            "selected_events": 8,
+            "task": {
+              "Buffer.destroy": 7,
+              "Buffer.create": 1
+            },
+            "top_shapes": [
+              [
+                "256",
+                "1",
+                "0",
+                3
+              ],
+              [
+                "512",
+                "1",
+                "0",
+                2
+              ],
+              [
+                "1024",
+                "1",
+                "0",
+                2
+              ],
+              [
+                "2048",
+                "1",
+                "0",
+                1
+              ]
+            ],
+            "threads": {
+              "332816": 7,
+              "333344": 1
+            },
+            "records_with_stack": 0
+          },
+          "long_frame": {
+            "selected_events": 1,
+            "task": {
+              "Buffer.destroy": 1
+            },
+            "top_shapes": [
+              [
+                "28032",
+                "1",
+                "0",
+                1
+              ]
+            ],
+            "threads": {
+              "333316": 1
+            },
+            "records_with_stack": 0
+          },
+          "after_100ms": {
+            "selected_events": 10,
+            "task": {
+              "Buffer.destroy": 8,
+              "Texture2D.destroy": 2
+            },
+            "top_shapes": [
+              [
+                "960",
+                "540",
+                "28",
+                2
+              ],
+              [
+                "46104",
+                "1",
+                "0",
+                1
+              ],
+              [
+                "30736",
+                "1",
+                "0",
+                1
+              ],
+              [
+                "15368",
+                "1",
+                "0",
+                1
+              ],
+              [
+                "8466",
+                "1",
+                "0",
+                1
+              ],
+              [
+                "19360",
+                "1",
+                "0",
+                1
+              ],
+              [
+                "9680",
+                "1",
+                "0",
+                1
+              ],
+              [
+                "4840",
+                "1",
+                "0",
+                1
+              ],
+              [
+                "3576",
+                "1",
+                "0",
+                1
+              ]
+            ],
+            "threads": {
+              "333316": 10
+            },
+            "records_with_stack": 0
+          }
+        }
+      },
+      "overlapping_slow_lua_gc": []
+    }
+  ]
+}

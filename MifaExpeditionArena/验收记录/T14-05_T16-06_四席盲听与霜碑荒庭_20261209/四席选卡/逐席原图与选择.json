@@ -1,0 +1,833 @@
+{
+  "seats": {
+    "1": {
+      "cases": 17,
+      "frames": {
+        "cards_open": {
+          "file": "art_1622390b3dac430a9599e50ca51e35ac_p1_cards_open.png",
+          "tick": 48,
+          "sha256": "7fd12d0448efb2096ef11bd7ea11ab22da4920ee58c8ccc829ee05fb5811117f",
+          "title": "选择成长方向",
+          "subtitle": "队伍 2 级 · 通用卡数值以逐影珠为例",
+          "members": "P1（你） 选择中     P2 选择中     P3 选择中     P4 选择中",
+          "reward": "r1.p1.q1",
+          "batch": "r1.level2",
+          "visible": "3",
+          "submitted": "0",
+          "cards": [
+            {
+              "id": "UG_006",
+              "slot": "1",
+              "name": "强术",
+              "caption": "强术 · 精制",
+              "value": "10 → 11 点",
+              "description": "提高全部术式伤害",
+              "core_pixels": {
+                "name": 309,
+                "description": 370,
+                "value": 212,
+                "action": 90
+              }
+            },
+            {
+              "id": "UG_007",
+              "slot": "2",
+              "name": "扩术",
+              "caption": "扩术 · 精制",
+              "value": "40 → 44.8 厘米",
+              "description": "扩大全部术式范围",
+              "core_pixels": {
+                "name": 301,
+                "description": 361,
+                "value": 399,
+                "action": 81
+              }
+            },
+            {
+              "id": "UG_008",
+              "slot": "3",
+              "name": "疾术",
+              "caption": "疾术 · 精制",
+              "value": "1 → 1.09 发/秒",
+              "description": "加快全部术式施放",
+              "core_pixels": {
+                "name": 332,
+                "description": 363,
+                "value": 332,
+                "action": 87
+              }
+            }
+          ]
+        },
+        "only_p1_submitted": {
+          "file": "art_1622390b3dac430a9599e50ca51e35ac_p1_only_p1_submitted.png",
+          "tick": 48,
+          "sha256": "063a95e2c2f311eeddf9048d1e8e7c382cd5b727364639138b1c024701fc47b4",
+          "title": "已确认升级",
+          "subtitle": "已选择强术，正在等待其他巡灯者。",
+          "members": "P1（你） 已确认     P2 选择中     P3 选择中     P4 选择中",
+          "reward": "r1.p1.q1",
+          "batch": "r1.level2",
+          "visible": "0",
+          "submitted": "1",
+          "cards": []
+        },
+        "waiting_for_p4": {
+          "file": "art_1622390b3dac430a9599e50ca51e35ac_p1_waiting_for_p4.png",
+          "tick": 48,
+          "sha256": "38432a36d404d4b4d30b1acf858dbf51b6413b67f9be58068ec475cf2cb5449c",
+          "title": "已确认升级",
+          "subtitle": "已选择强术，正在等待其他巡灯者。",
+          "members": "P1（你） 已确认     P2 已确认     P3 已确认     P4 选择中",
+          "reward": "r1.p1.q1",
+          "batch": "r1.level2",
+          "visible": "0",
+          "submitted": "1",
+          "cards": []
+        },
+        "all_resumed": {
+          "file": "art_1622390b3dac430a9599e50ca51e35ac_p1_all_resumed.png",
+          "tick": 51,
+          "sha256": "1b87ce7dc9838e306511076eacb267839052d034be452348327a31b4847d0a0b"
+        },
+        "second_choice": {
+          "file": "art_1622390b3dac430a9599e50ca51e35ac_p1_second_choice.png",
+          "tick": 142,
+          "sha256": "a3fbb5f74004e4949b8f7810b4631db6f73badd7ee6d4b80fd9be8ba422c77d0"
+        },
+        "clean_result": {
+          "file": "art_1622390b3dac430a9599e50ca51e35ac_p1_clean_result.png",
+          "tick": 142,
+          "sha256": "5adbc22236f8ff05e6fec5681106e9fd35953915f88a30a8220da5055d093f2c"
+        },
+        "clean_camp": {
+          "file": "art_1622390b3dac430a9599e50ca51e35ac_p1_clean_camp.png",
+          "tick": 0,
+          "sha256": "1f3d1ad3f8daa9f1eb6b0fafa499ed9bd6aa6766b38cea773ef6a88031cf6757"
+        },
+        "clean_restart": {
+          "file": "art_1622390b3dac430a9599e50ca51e35ac_p1_clean_restart.png",
+          "tick": 6,
+          "sha256": "5290dadbc64dc9d8cd3c6d2890878b41ab5b44bfd757ed77e80214f416fa72ad"
+        }
+      },
+      "submissions": [
+        {
+          "source": "1",
+          "tick": "48",
+          "reward": "r1.p1.q1",
+          "option": "UG_006",
+          "origin": "ui",
+          "accepted": "1"
+        },
+        {
+          "source": "2",
+          "tick": "48",
+          "reward": "r1.p2.q1",
+          "option": "UG_007",
+          "origin": "ui",
+          "accepted": "1"
+        },
+        {
+          "source": "3",
+          "tick": "48",
+          "reward": "r1.p3.q1",
+          "option": "UG_008",
+          "origin": "ui",
+          "accepted": "1"
+        },
+        {
+          "source": "4",
+          "tick": "48",
+          "reward": "r1.p4.q1",
+          "option": "UG_007",
+          "origin": "ui",
+          "accepted": "1"
+        }
+      ],
+      "world_pause": [
+        {
+          "tick": 48,
+          "paused": 1
+        },
+        {
+          "tick": 48,
+          "paused": 0
+        },
+        {
+          "tick": 142,
+          "paused": 1
+        },
+        {
+          "tick": 142,
+          "paused": 0
+        }
+      ]
+    },
+    "2": {
+      "cases": 17,
+      "frames": {
+        "cards_open": {
+          "file": "art_1622390b3dac430a9599e50ca51e35ac_p2_cards_open.png",
+          "tick": 48,
+          "sha256": "5fe31fa485cc9719d7efa3da598c81e378bf4dc8f81da0f677ec5e7c7595b2a7",
+          "title": "选择成长方向",
+          "subtitle": "队伍 2 级 · 通用卡数值以逐影珠为例",
+          "members": "P1 选择中     P2（你） 选择中     P3 选择中     P4 选择中",
+          "reward": "r1.p2.q1",
+          "batch": "r1.level2",
+          "visible": "3",
+          "submitted": "0",
+          "cards": [
+            {
+              "id": "UG_006",
+              "slot": "1",
+              "name": "强术",
+              "caption": "强术 · 精制",
+              "value": "10 → 11 点",
+              "description": "提高全部术式伤害",
+              "core_pixels": {
+                "name": 309,
+                "description": 370,
+                "value": 212,
+                "action": 90
+              }
+            },
+            {
+              "id": "UG_007",
+              "slot": "2",
+              "name": "扩术",
+              "caption": "扩术 · 精制",
+              "value": "40 → 44.8 厘米",
+              "description": "扩大全部术式范围",
+              "core_pixels": {
+                "name": 301,
+                "description": 361,
+                "value": 399,
+                "action": 81
+              }
+            },
+            {
+              "id": "UG_008",
+              "slot": "3",
+              "name": "疾术",
+              "caption": "疾术 · 精制",
+              "value": "1 → 1.09 发/秒",
+              "description": "加快全部术式施放",
+              "core_pixels": {
+                "name": 332,
+                "description": 363,
+                "value": 332,
+                "action": 87
+              }
+            }
+          ]
+        },
+        "only_p1_submitted": {
+          "file": "art_1622390b3dac430a9599e50ca51e35ac_p2_only_p1_submitted.png",
+          "tick": 48,
+          "sha256": "bbfe62cece2cbca1f80a20bcf0a5cb38eb03ec6bc40097e31f3bb6c8da314e7f",
+          "title": "选择成长方向",
+          "subtitle": "队伍 2 级 · 通用卡数值以逐影珠为例",
+          "members": "P1 已确认     P2（你） 选择中     P3 选择中     P4 选择中",
+          "reward": "r1.p2.q1",
+          "batch": "r1.level2",
+          "visible": "3",
+          "submitted": "0",
+          "cards": [
+            {
+              "id": "UG_006",
+              "slot": "1",
+              "name": "强术",
+              "caption": "强术 · 精制",
+              "value": "10 → 11 点",
+              "description": "提高全部术式伤害",
+              "core_pixels": {
+                "name": 309,
+                "description": 370,
+                "value": 212,
+                "action": 90
+              }
+            },
+            {
+              "id": "UG_007",
+              "slot": "2",
+              "name": "扩术",
+              "caption": "扩术 · 精制",
+              "value": "40 → 44.8 厘米",
+              "description": "扩大全部术式范围",
+              "core_pixels": {
+                "name": 301,
+                "description": 361,
+                "value": 399,
+                "action": 81
+              }
+            },
+            {
+              "id": "UG_008",
+              "slot": "3",
+              "name": "疾术",
+              "caption": "疾术 · 精制",
+              "value": "1 → 1.09 发/秒",
+              "description": "加快全部术式施放",
+              "core_pixels": {
+                "name": 332,
+                "description": 363,
+                "value": 332,
+                "action": 87
+              }
+            }
+          ]
+        },
+        "waiting_for_p4": {
+          "file": "art_1622390b3dac430a9599e50ca51e35ac_p2_waiting_for_p4.png",
+          "tick": 48,
+          "sha256": "690114260de2b3d63363426dd1656cf02baedd25bfed08d178898b4f32b66cac",
+          "title": "已确认升级",
+          "subtitle": "已选择扩术，正在等待其他巡灯者。",
+          "members": "P1 已确认     P2（你） 已确认     P3 已确认     P4 选择中",
+          "reward": "r1.p2.q1",
+          "batch": "r1.level2",
+          "visible": "0",
+          "submitted": "1",
+          "cards": []
+        },
+        "all_resumed": {
+          "file": "art_1622390b3dac430a9599e50ca51e35ac_p2_all_resumed.png",
+          "tick": 51,
+          "sha256": "eb31211b4e8f463fa1e0e24a93504b35baf150ff2fc0c72cf6546563317b7fed"
+        },
+        "second_choice": {
+          "file": "art_1622390b3dac430a9599e50ca51e35ac_p2_second_choice.png",
+          "tick": 142,
+          "sha256": "cc60aea7ce036d7323baf75e1df7e7879f85da8e8d385e179eec4dd133c38687"
+        },
+        "clean_result": {
+          "file": "art_1622390b3dac430a9599e50ca51e35ac_p2_clean_result.png",
+          "tick": 142,
+          "sha256": "6bbe38238067dde2784a325c5af85f32c48929b413a7f713b7a3ecea0b121528"
+        },
+        "clean_camp": {
+          "file": "art_1622390b3dac430a9599e50ca51e35ac_p2_clean_camp.png",
+          "tick": 0,
+          "sha256": "c7099df2de2c92936ecfb89f96d93c693d475458e0b7ae9a16994dbdbf809be9"
+        },
+        "clean_restart": {
+          "file": "art_1622390b3dac430a9599e50ca51e35ac_p2_clean_restart.png",
+          "tick": 6,
+          "sha256": "b833fc186b4cce2c0cb7312dab9211231286b0b8aff4c2f7d3e4ec46548f365e"
+        }
+      },
+      "submissions": [
+        {
+          "source": "1",
+          "tick": "48",
+          "reward": "r1.p1.q1",
+          "option": "UG_006",
+          "origin": "ui",
+          "accepted": "1"
+        },
+        {
+          "source": "2",
+          "tick": "48",
+          "reward": "r1.p2.q1",
+          "option": "UG_007",
+          "origin": "ui",
+          "accepted": "1"
+        },
+        {
+          "source": "3",
+          "tick": "48",
+          "reward": "r1.p3.q1",
+          "option": "UG_008",
+          "origin": "ui",
+          "accepted": "1"
+        },
+        {
+          "source": "4",
+          "tick": "48",
+          "reward": "r1.p4.q1",
+          "option": "UG_007",
+          "origin": "ui",
+          "accepted": "1"
+        }
+      ],
+      "world_pause": [
+        {
+          "tick": 48,
+          "paused": 1
+        },
+        {
+          "tick": 48,
+          "paused": 0
+        },
+        {
+          "tick": 142,
+          "paused": 1
+        },
+        {
+          "tick": 142,
+          "paused": 0
+        }
+      ]
+    },
+    "3": {
+      "cases": 17,
+      "frames": {
+        "cards_open": {
+          "file": "art_1622390b3dac430a9599e50ca51e35ac_p3_cards_open.png",
+          "tick": 48,
+          "sha256": "7fd4b1f8d70cf9e3ea336ebd97836ddf5b9992a284f482195ca8d4428446afd1",
+          "title": "选择成长方向",
+          "subtitle": "队伍 2 级 · 通用卡数值以逐影珠为例",
+          "members": "P1 选择中     P2 选择中     P3（你） 选择中     P4 选择中",
+          "reward": "r1.p3.q1",
+          "batch": "r1.level2",
+          "visible": "3",
+          "submitted": "0",
+          "cards": [
+            {
+              "id": "UG_006",
+              "slot": "1",
+              "name": "强术",
+              "caption": "强术 · 精制",
+              "value": "10 → 11 点",
+              "description": "提高全部术式伤害",
+              "core_pixels": {
+                "name": 309,
+                "description": 370,
+                "value": 212,
+                "action": 90
+              }
+            },
+            {
+              "id": "UG_007",
+              "slot": "2",
+              "name": "扩术",
+              "caption": "扩术 · 精制",
+              "value": "40 → 44.8 厘米",
+              "description": "扩大全部术式范围",
+              "core_pixels": {
+                "name": 301,
+                "description": 361,
+                "value": 399,
+                "action": 81
+              }
+            },
+            {
+              "id": "UG_008",
+              "slot": "3",
+              "name": "疾术",
+              "caption": "疾术 · 精制",
+              "value": "1 → 1.09 发/秒",
+              "description": "加快全部术式施放",
+              "core_pixels": {
+                "name": 332,
+                "description": 363,
+                "value": 332,
+                "action": 87
+              }
+            }
+          ]
+        },
+        "only_p1_submitted": {
+          "file": "art_1622390b3dac430a9599e50ca51e35ac_p3_only_p1_submitted.png",
+          "tick": 48,
+          "sha256": "a163d7cbc02ceab863df90bcdc9a01ec7c12abf43adfaec61995b4c74ec2ba51",
+          "title": "选择成长方向",
+          "subtitle": "队伍 2 级 · 通用卡数值以逐影珠为例",
+          "members": "P1 已确认     P2 选择中     P3（你） 选择中     P4 选择中",
+          "reward": "r1.p3.q1",
+          "batch": "r1.level2",
+          "visible": "3",
+          "submitted": "0",
+          "cards": [
+            {
+              "id": "UG_006",
+              "slot": "1",
+              "name": "强术",
+              "caption": "强术 · 精制",
+              "value": "10 → 11 点",
+              "description": "提高全部术式伤害",
+              "core_pixels": {
+                "name": 309,
+                "description": 370,
+                "value": 212,
+                "action": 90
+              }
+            },
+            {
+              "id": "UG_007",
+              "slot": "2",
+              "name": "扩术",
+              "caption": "扩术 · 精制",
+              "value": "40 → 44.8 厘米",
+              "description": "扩大全部术式范围",
+              "core_pixels": {
+                "name": 301,
+                "description": 361,
+                "value": 399,
+                "action": 81
+              }
+            },
+            {
+              "id": "UG_008",
+              "slot": "3",
+              "name": "疾术",
+              "caption": "疾术 · 精制",
+              "value": "1 → 1.09 发/秒",
+              "description": "加快全部术式施放",
+              "core_pixels": {
+                "name": 332,
+                "description": 363,
+                "value": 332,
+                "action": 87
+              }
+            }
+          ]
+        },
+        "waiting_for_p4": {
+          "file": "art_1622390b3dac430a9599e50ca51e35ac_p3_waiting_for_p4.png",
+          "tick": 48,
+          "sha256": "c4ae9d633fd7984b2cdd324021b4616713b00949d71003908bdaba76a7fc7baf",
+          "title": "已确认升级",
+          "subtitle": "已选择疾术，正在等待其他巡灯者。",
+          "members": "P1 已确认     P2 已确认     P3（你） 已确认     P4 选择中",
+          "reward": "r1.p3.q1",
+          "batch": "r1.level2",
+          "visible": "0",
+          "submitted": "1",
+          "cards": []
+        },
+        "all_resumed": {
+          "file": "art_1622390b3dac430a9599e50ca51e35ac_p3_all_resumed.png",
+          "tick": 51,
+          "sha256": "b3bf91f8f29c6ca97fc05b6f3eb036b24fccebf4191ad88d7f92bccd745f06ef"
+        },
+        "second_choice": {
+          "file": "art_1622390b3dac430a9599e50ca51e35ac_p3_second_choice.png",
+          "tick": 142,
+          "sha256": "02873bd1b3faa1c45776269d4035e5c01964db674f549fa7373c2602900e787b"
+        },
+        "clean_result": {
+          "file": "art_1622390b3dac430a9599e50ca51e35ac_p3_clean_result.png",
+          "tick": 142,
+          "sha256": "ea3c811945b1c04b7c7772fbf11b1628bac55bdd7615dab44b104c60ed9612ad"
+        },
+        "clean_camp": {
+          "file": "art_1622390b3dac430a9599e50ca51e35ac_p3_clean_camp.png",
+          "tick": 0,
+          "sha256": "e26d77566e3a61bbb4613eeab3cd9047a0455af2f916fb8f2292614413e49da3"
+        },
+        "clean_restart": {
+          "file": "art_1622390b3dac430a9599e50ca51e35ac_p3_clean_restart.png",
+          "tick": 6,
+          "sha256": "f21b6dcc3fbb5fbb1aa2d76034438cc05b07f20bb597abad29edfbad11b1f800"
+        }
+      },
+      "submissions": [
+        {
+          "source": "1",
+          "tick": "48",
+          "reward": "r1.p1.q1",
+          "option": "UG_006",
+          "origin": "ui",
+          "accepted": "1"
+        },
+        {
+          "source": "2",
+          "tick": "48",
+          "reward": "r1.p2.q1",
+          "option": "UG_007",
+          "origin": "ui",
+          "accepted": "1"
+        },
+        {
+          "source": "3",
+          "tick": "48",
+          "reward": "r1.p3.q1",
+          "option": "UG_008",
+          "origin": "ui",
+          "accepted": "1"
+        },
+        {
+          "source": "4",
+          "tick": "48",
+          "reward": "r1.p4.q1",
+          "option": "UG_007",
+          "origin": "ui",
+          "accepted": "1"
+        }
+      ],
+      "world_pause": [
+        {
+          "tick": 48,
+          "paused": 1
+        },
+        {
+          "tick": 48,
+          "paused": 0
+        },
+        {
+          "tick": 142,
+          "paused": 1
+        },
+        {
+          "tick": 142,
+          "paused": 0
+        }
+      ]
+    },
+    "4": {
+      "cases": 17,
+      "frames": {
+        "cards_open": {
+          "file": "art_1622390b3dac430a9599e50ca51e35ac_p4_cards_open.png",
+          "tick": 48,
+          "sha256": "b02501d70a0e5afadbe0f090c5cea92ec76ae9359ded92b295834ff641c141d8",
+          "title": "选择成长方向",
+          "subtitle": "队伍 2 级 · 通用卡数值以逐影珠为例",
+          "members": "P1 选择中     P2 选择中     P3 选择中     P4（你） 选择中",
+          "reward": "r1.p4.q1",
+          "batch": "r1.level2",
+          "visible": "3",
+          "submitted": "0",
+          "cards": [
+            {
+              "id": "UG_006",
+              "slot": "1",
+              "name": "强术",
+              "caption": "强术 · 精制",
+              "value": "10 → 11 点",
+              "description": "提高全部术式伤害",
+              "core_pixels": {
+                "name": 309,
+                "description": 370,
+                "value": 212,
+                "action": 90
+              }
+            },
+            {
+              "id": "UG_007",
+              "slot": "2",
+              "name": "扩术",
+              "caption": "扩术 · 精制",
+              "value": "40 → 44.8 厘米",
+              "description": "扩大全部术式范围",
+              "core_pixels": {
+                "name": 301,
+                "description": 361,
+                "value": 399,
+                "action": 81
+              }
+            },
+            {
+              "id": "UG_008",
+              "slot": "3",
+              "name": "疾术",
+              "caption": "疾术 · 精制",
+              "value": "1 → 1.09 发/秒",
+              "description": "加快全部术式施放",
+              "core_pixels": {
+                "name": 332,
+                "description": 363,
+                "value": 332,
+                "action": 87
+              }
+            }
+          ]
+        },
+        "only_p1_submitted": {
+          "file": "art_1622390b3dac430a9599e50ca51e35ac_p4_only_p1_submitted.png",
+          "tick": 48,
+          "sha256": "b7860a84e9b6242c1074ea074628f72ae6190485e6cec83ebe85ea810ea46c6c",
+          "title": "选择成长方向",
+          "subtitle": "队伍 2 级 · 通用卡数值以逐影珠为例",
+          "members": "P1 已确认     P2 选择中     P3 选择中     P4（你） 选择中",
+          "reward": "r1.p4.q1",
+          "batch": "r1.level2",
+          "visible": "3",
+          "submitted": "0",
+          "cards": [
+            {
+              "id": "UG_006",
+              "slot": "1",
+              "name": "强术",
+              "caption": "强术 · 精制",
+              "value": "10 → 11 点",
+              "description": "提高全部术式伤害",
+              "core_pixels": {
+                "name": 309,
+                "description": 370,
+                "value": 212,
+                "action": 90
+              }
+            },
+            {
+              "id": "UG_007",
+              "slot": "2",
+              "name": "扩术",
+              "caption": "扩术 · 精制",
+              "value": "40 → 44.8 厘米",
+              "description": "扩大全部术式范围",
+              "core_pixels": {
+                "name": 301,
+                "description": 361,
+                "value": 399,
+                "action": 81
+              }
+            },
+            {
+              "id": "UG_008",
+              "slot": "3",
+              "name": "疾术",
+              "caption": "疾术 · 精制",
+              "value": "1 → 1.09 发/秒",
+              "description": "加快全部术式施放",
+              "core_pixels": {
+                "name": 332,
+                "description": 363,
+                "value": 332,
+                "action": 87
+              }
+            }
+          ]
+        },
+        "waiting_for_p4": {
+          "file": "art_1622390b3dac430a9599e50ca51e35ac_p4_waiting_for_p4.png",
+          "tick": 48,
+          "sha256": "1ceb91d344dbd2f10adef9714228379ed5fb14ffd638b031efe5502505f0dde1",
+          "title": "选择成长方向",
+          "subtitle": "队伍 2 级 · 通用卡数值以逐影珠为例",
+          "members": "P1 已确认     P2 已确认     P3 已确认     P4（你） 选择中",
+          "reward": "r1.p4.q1",
+          "batch": "r1.level2",
+          "visible": "3",
+          "submitted": "0",
+          "cards": [
+            {
+              "id": "UG_006",
+              "slot": "1",
+              "name": "强术",
+              "caption": "强术 · 精制",
+              "value": "10 → 11 点",
+              "description": "提高全部术式伤害",
+              "core_pixels": {
+                "name": 309,
+                "description": 370,
+                "value": 212,
+                "action": 90
+              }
+            },
+            {
+              "id": "UG_007",
+              "slot": "2",
+              "name": "扩术",
+              "caption": "扩术 · 精制",
+              "value": "40 → 44.8 厘米",
+              "description": "扩大全部术式范围",
+              "core_pixels": {
+                "name": 301,
+                "description": 361,
+                "value": 399,
+                "action": 81
+              }
+            },
+            {
+              "id": "UG_008",
+              "slot": "3",
+              "name": "疾术",
+              "caption": "疾术 · 精制",
+              "value": "1 → 1.09 发/秒",
+              "description": "加快全部术式施放",
+              "core_pixels": {
+                "name": 332,
+                "description": 363,
+                "value": 332,
+                "action": 87
+              }
+            }
+          ]
+        },
+        "all_resumed": {
+          "file": "art_1622390b3dac430a9599e50ca51e35ac_p4_all_resumed.png",
+          "tick": 51,
+          "sha256": "d0134c5c5a793ed11621024b77ab16e5fe08d0a7f022675fa156d01a7ea8e299"
+        },
+        "second_choice": {
+          "file": "art_1622390b3dac430a9599e50ca51e35ac_p4_second_choice.png",
+          "tick": 142,
+          "sha256": "f3d601877a972916d40d144f2de8de850b8cdfa4b71a3fd30e4f464cb9b73a73"
+        },
+        "clean_result": {
+          "file": "art_1622390b3dac430a9599e50ca51e35ac_p4_clean_result.png",
+          "tick": 142,
+          "sha256": "6734dc198bf5bde1a86d9ea3b294edbbc66686bc886d03ea4f956405fc9f656e"
+        },
+        "clean_camp": {
+          "file": "art_1622390b3dac430a9599e50ca51e35ac_p4_clean_camp.png",
+          "tick": 0,
+          "sha256": "c30019d288fb40b42534a4725a4642ac0bc4b99df341a2609967488dff7017a3"
+        },
+        "clean_restart": {
+          "file": "art_1622390b3dac430a9599e50ca51e35ac_p4_clean_restart.png",
+          "tick": 6,
+          "sha256": "4af603b2577e7bb96f367b1ff5dee5f4a82eb848e4ad045270b725a118801ccf"
+        }
+      },
+      "submissions": [
+        {
+          "source": "1",
+          "tick": "48",
+          "reward": "r1.p1.q1",
+          "option": "UG_006",
+          "origin": "ui",
+          "accepted": "1"
+        },
+        {
+          "source": "2",
+          "tick": "48",
+          "reward": "r1.p2.q1",
+          "option": "UG_007",
+          "origin": "ui",
+          "accepted": "1"
+        },
+        {
+          "source": "3",
+          "tick": "48",
+          "reward": "r1.p3.q1",
+          "option": "UG_008",
+          "origin": "ui",
+          "accepted": "1"
+        },
+        {
+          "source": "4",
+          "tick": "48",
+          "reward": "r1.p4.q1",
+          "option": "UG_007",
+          "origin": "ui",
+          "accepted": "1"
+        }
+      ],
+      "world_pause": [
+        {
+          "tick": 48,
+          "paused": 1
+        },
+        {
+          "tick": 48,
+          "paused": 0
+        },
+        {
+          "tick": 142,
+          "paused": 1
+        },
+        {
+          "tick": 142,
+          "paused": 0
+        }
+      ]
+    }
+  },
+  "run": "1622390b3dac430a9599e50ca51e35ac"
+}

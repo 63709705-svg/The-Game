@@ -1,0 +1,77 @@
+{
+  "runner": "MifaExpeditionArena\\验收记录\\T16-02_贯烛矢穿透与构筑_20261130\\离线复跑\\run_lua54.py",
+  "lua": "Y3 lua54.dll",
+  "suites": [
+    {
+      "suite": "test_hexbomb_edges_offline",
+      "exit_code": 0,
+      "output": [
+        "PASS stationary launch, movement/turn after release, cast-time stats/imprints, exact radius boundary, ally/objective damage, pause and spent receipt rejection.",
+        "PASS both imprints: original + one bounce + two split children only; all inherit original elements and damage, same target once per explosion, never recursive.",
+        "PASS boundary clamps parent and bounce landing inside arena; empty blasts can finish without targets.",
+        "PASS synchronous lethal-hit callbacks: owner disconnect, ghost, native death, boss, settlement and restart cancel descendants and release effects.",
+        "PASS reset while children are paused; next expedition starts unpaused and IDs restart.",
+        "PASS automatic 0.28 throws per second at ticks 72,143,215,286 even with no target; unchanged demo roster."
+      ]
+    },
+    {
+      "suite": "test_falling_edges_offline",
+      "exit_code": 0,
+      "output": [
+        "PASS inclusive 1300 cm search and 120 cm impact, ID tie, 12 active ticks, fixed ground, arriving target, ally/objective and pause.",
+        "PASS original enemy can disappear; overlapping independent ground strikes retain the cast-time damage, range and owner.",
+        "PASS synchronous settlement during the first impact suppresses remaining targets and clears all warning/impact effects.",
+        "PASS ghost/departure, boss transition and restart cancel every outstanding strike without stray effects or damage.",
+        "PASS natural 0.87/sec schedule at 20 Hz and original demo spell pool."
+      ]
+    },
+    {
+      "suite": "test_returnblade_edges_offline",
+      "exit_code": 0,
+      "output": [
+        "PASS full 485 cm outward/return legs, closed sweep boundary, per-leg deduplication, 10% allied hit, objective and forged-receipt rejection.",
+        "PASS returning flight follows the moving native owner on every tick, reaching a point away from launch and striking distinct legs.",
+        "PASS a moving target crossing between ticks is hit; pause keeps age and damage frozen and discards movement during the pause.",
+        "PASS target at exact range, loss after launch, coincident launch/facing fallback and independent concurrent cast snapshots.",
+        "PASS native caster death, departure, ghost, boss entry, settlement and restart interrupt even a reentrant damage sweep.",
+        "PASS 0.53/s automatic scheduling over 200 combat ticks, complete-edition ownership and demo exclusion."
+      ]
+    },
+    {
+      "suite": "test_familiar_edges_offline",
+      "exit_code": 0,
+      "output": [
+        "PASS expiry at 88 active ticks; four 128-damage strikes; nearest enemy and tie ID, no ally/objective/immune hits; pause preserves actors and timers.",
+        "PASS no-target casting, 25 cm follow step, target entering/leaving the closed 480 cm circle is considered anew each attack.",
+        "PASS simultaneous summons keep distinct visuals, snapshots and holder damage; departure clears only that seat, settlement clears the peer and attack flashes.",
+        "PASS lethal native damage can synchronously end the round, remove the holder, open the boss or restart; no duplicate final attack or retained effect.",
+        "PASS ordinary 0.21/s summoning scheduler at ticks 96 and 191, including an empty arena; demo candidate pool excludes the full-version spell."
+      ]
+    },
+    {
+      "suite": "test_wings_edges_offline",
+      "exit_code": 0,
+      "output": [
+        "PASS nearest living enemies, stable ID tie, exactly 60 cm per tick, three actual 165 HP hits in route order, allies/objectives untouched.",
+        "PASS loss during flight: death/removal/invulnerability/range exit all redirect before moving, with no phantom hit or quota spent; no eligible target ends immediately.",
+        "PASS exact 800 cm boundary for each jump, 896 cm upgraded range snapshot, and last-target removal ends before any more travel or damage.",
+        "PASS live steering and 40 effective ticks of flight; pause freezes age, location and damage, timeout leaves no instance.",
+        "PASS concurrent casts and two holders keep private visited sets, independent elemental snapshots and level-adjusted damage.",
+        "PASS death-hit reentrancy: disconnect, ghost, native caster death, boss entry, settlement and restart cause no later damage.",
+        "PASS natural scheduler at 0.4 casts/second on ticks 50 and 100; no exposure in demo mode."
+      ]
+    },
+    {
+      "suite": "test_orbit_edges_offline",
+      "exit_code": 0,
+      "output": [
+        "PASS two complete 360-degree turns, swept contact between samples, per-lap unique keys, ally 10%, objectives, inner/outer misses and invulnerability.",
+        "PASS moving target and moving caster cross the capsule within one tick, including movement of the orbit center.",
+        "PASS frozen clock/displacement, cast-time damage/radius snapshot, and independent upgraded cast.",
+        "PASS two holders each hit the same target once per revolution with separate receipts.",
+        "PASS death/contact callbacks that disconnect or kill the owner, ghost, enter boss, settle or restart; no late damage.",
+        "PASS automatic no-target cadence 100/200, and unchanged demo spell pool."
+      ]
+    }
+  ]
+}

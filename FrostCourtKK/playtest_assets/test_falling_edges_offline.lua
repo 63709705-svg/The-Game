@@ -1,0 +1,90 @@
+local fixture,unit,point=assert(loadfile('playtest_assets/test_piercing_missile_offline.lua'))('fixtures_only')
+local Build=require 'mifa_spell_build'
+local SPELL='SP_008'
+local function scene()
+    local f=fixture(true)
+    local c=f.c
+    c.set_autocast(false)
+    local h=f:hero(1)
+    assert(c.apply_upgrade(h,SPELL))
+    return f,c,h
+end
+local f,c,h=scene()
+local far=f:enemy(1300.01,0)
+assert(not c.cast_spell(h,SPELL))
+far.unit.p=point(1300,0)
+local opposite=f:enemy(-1300,0)
+local edge=f:enemy(1420,0)
+local beyond=f:enemy(1420.01,0)
+local entering=f:enemy(1470,120)
+local ally=f:hero(2,1350,30)
+local objective=c.register_objective(unit(1340,-30),'EV_002',5000)
+local protected=f:enemy(1340,10)
+protected.unit.flags['无敌']=true
+local cast=assert(c.cast_spell(h,SPELL))
+assert(cast.target==far and cast.x==1300 and cast.radius==120 and cast.damage==201)
+f:step(5)
+assert(cast.age==5 and far.hits==0)
+c.set_paused(true);f:step(15)
+assert(cast.age==5 and c.falling.fx_count()==2 and not c.cast_spell(h,SPELL))
+c.set_paused(false)
+far.unit.p=point(1550,0)
+entering.unit.p=point(1310,0)
+assert(c.apply_upgrade(h,SPELL) and c.apply_upgrade(h,'UG_007'))
+f:step(6);assert(cast.age==11 and entering.hits==0)
+f:step(1)
+assert(cast.age==12 and cast.ended=='landed' and cast.hits==4 and #c.falling.instances()==0 and c.falling.fx_count()==1)
+assert(entering.unit.hp==9799 and edge.unit.hp==9799 and objective.unit.hp==4799 and math.abs(ally.unit.hp-79.9)<.001)
+assert(far.hits==0 and beyond.hits==0 and opposite.hits==0 and protected.hits==0)
+for _,r in ipairs(f:records('DAMAGE_APPLIED',SPELL)) do
+    assert(r.key==cast.key..'.t'..r.target and r.aim==tostring(far.id) and r.tick==27)
+    assert(not c.resolve(r.key,'spell',h,edge,201))
+end
+f:step(6);assert(c.falling.fx_count()==0)
+print('PASS inclusive 1300 cm search and 120 cm impact, ID tie, 12 active ticks, fixed ground, arriving target, ally/objective and pause.')
+
+f,c,h=scene()
+local original=f:enemy(200,0)
+local witness=f:enemy(260,0)
+local first=assert(c.cast_spell(h,SPELL))
+assert(c.apply_upgrade(h,SPELL) and c.apply_upgrade(h,'UG_007'))
+local second=assert(c.cast_spell(h,SPELL))
+c.remove(original,'test')
+assert(first.key~=second.key and first.target==second.target and second.damage==221.1 and math.abs(second.radius-134.4)<.001)
+f:step(12)
+assert(first.hits==1 and second.hits==1 and math.abs(witness.unit.hp-(10000-201-221.1))<.001)
+print('PASS original enemy can disappear; overlapping independent ground strikes retain the cast-time damage, range and owner.')
+
+f,c,h=scene()
+local victim=f:enemy(140,0,20)
+local survivor=f:enemy(170,0,8000)
+f.world.on_enemy_death=function(dead)assert(dead==victim);c.finish_round() end
+cast=assert(c.cast_spell(h,SPELL));f:step(12)
+assert(cast.ended=='round_ended' and cast.hits==1 and survivor.hits==0 and c.falling.fx_count()==0)
+assert(#f:records('FALLING_END',SPELL)==1 and f:records('FALLING_END',SPELL)[1].hits=='1')
+print('PASS synchronous settlement during the first impact suppresses remaining targets and clears all warning/impact effects.')
+
+for _,reason in ipairs({'ghost','left','boss_entry','restart'}) do
+    f,c,h=scene()
+    local target=f:enemy(200,0)
+    local one=assert(c.cast_spell(h,SPELL));local two=assert(c.cast_spell(h,SPELL))
+    f:step(3)
+    if reason=='ghost' then c.set_ghost(h,true)
+    elseif reason=='left' then c.leave_seat(1,'native_leave')
+    elseif reason=='boss_entry' then c.begin_boss()
+    else c.clear('restart') end
+    f:step(16)
+    assert(one.ended==(reason=='ghost' and 'source_dead' or reason) and two.ended==one.ended)
+    assert(target.hits==0 and #c.falling.instances()==0 and c.falling.fx_count()==0)
+end
+print('PASS ghost/departure, boss transition and restart cancel every outstanding strike without stray effects or damage.')
+
+f,c,h=scene()
+f:enemy(400,0,100000)
+c.set_autocast(true);f:step(200)
+local casts=f:records('FALLING_START',SPELL)
+assert(#casts==8)
+for i,event in ipairs(casts) do assert(event.tick==math.ceil(i*20/.87)) end
+local demo=fixture(false);local starter=demo:hero(1)
+assert(not demo.c.apply_upgrade(starter,SPELL) and not demo.c.cast_spell(starter,SPELL))
+print('PASS natural 0.87/sec schedule at 20 Hz and original demo spell pool.')

@@ -1,0 +1,427 @@
+{
+  "passed": true,
+  "runs": [
+    {
+      "run": "f4fc80fd520346b7bc5e41f9766d6c5e",
+      "session": "1795659185",
+      "owners": 1,
+      "matching_records": 432,
+      "state_instances": 25,
+      "dot_receipts": 22,
+      "three_simultaneous_burns": [
+        {
+          "player": 1,
+          "spell": "SP_003",
+          "instance": "r2.p1.SP_003",
+          "state": 1,
+          "applications": 2,
+          "applied_at": 15,
+          "expires": 48,
+          "damage_per_tick": 5.333333,
+          "damage_ticks": [
+            25,
+            35,
+            45
+          ]
+        },
+        {
+          "player": 2,
+          "spell": "SP_003",
+          "instance": "r2.p2.SP_003",
+          "state": 2,
+          "applications": 1,
+          "applied_at": 21,
+          "expires": 51,
+          "damage_per_tick": 5.333333,
+          "damage_ticks": [
+            31,
+            41,
+            51
+          ]
+        },
+        {
+          "player": 1,
+          "spell": "SP_007",
+          "instance": "r2.p1.SP_007",
+          "state": 3,
+          "applications": 1,
+          "applied_at": 22,
+          "expires": 52,
+          "damage_per_tick": 10.666667,
+          "damage_ticks": [
+            32,
+            42,
+            52
+          ]
+        }
+      ],
+      "three_source_native_hp": {
+        "before": 1910.0,
+        "after": 1846.0
+      },
+      "native_movement_speed": [
+        {
+          "stage": "base",
+          "tick": 52,
+          "slow_percent": 0.0,
+          "speed_cm_s": 165.0,
+          "sources": 0
+        },
+        {
+          "stage": "weak",
+          "tick": 62,
+          "slow_percent": 27.0,
+          "speed_cm_s": 120.45,
+          "sources": 1
+        },
+        {
+          "stage": "strong",
+          "tick": 68,
+          "slow_percent": 34.0,
+          "speed_cm_s": 108.9,
+          "sources": 2
+        },
+        {
+          "stage": "refresh",
+          "tick": 82,
+          "slow_percent": 34.0,
+          "speed_cm_s": 108.9,
+          "sources": 2
+        },
+        {
+          "stage": "fallback",
+          "tick": 108,
+          "slow_percent": 27.0,
+          "speed_cm_s": 120.45,
+          "sources": 1
+        },
+        {
+          "stage": "restored",
+          "tick": 122,
+          "slow_percent": 0.0,
+          "speed_cm_s": 165.0,
+          "sources": 0
+        }
+      ],
+      "slow_sources": {
+        "weak": {
+          "state": 4,
+          "source": 2,
+          "spell": "SP_013",
+          "changes": [
+            [
+              62,
+              102
+            ],
+            [
+              72,
+              112
+            ],
+            [
+              82,
+              122
+            ]
+          ]
+        },
+        "strong": {
+          "state": 6,
+          "source": 1,
+          "spell": "SP_003",
+          "changes": [
+            [
+              68,
+              108
+            ]
+          ]
+        }
+      },
+      "boss_policy_proxy_speed": [
+        {
+          "tick": 141,
+          "slow_percent": 15.0,
+          "speed_cm_s": 140.25
+        },
+        {
+          "tick": 141,
+          "slow_percent": 0.0,
+          "speed_cm_s": 165.0
+        }
+      ],
+      "knockback": {
+        "clear": {
+          "target": 11,
+          "distance_cm": 120
+        },
+        "rock": {
+          "target": 12,
+          "distance_cm": 34.5
+        },
+        "wall": {
+          "target": 13,
+          "distance_cm": 19.5
+        },
+        "boss_immune": {
+          "target": 14,
+          "distance_cm": 0
+        }
+      },
+      "owner_death_and_revival": [
+        {
+          "round": 2,
+          "target": 21,
+          "source": 2,
+          "state": 18,
+          "tick": 228,
+          "key": "r2.e18.p1",
+          "owner": "dead",
+          "before": 868.0,
+          "after": 857.33
+        },
+        {
+          "round": 2,
+          "target": 21,
+          "source": 2,
+          "state": 18,
+          "tick": 238,
+          "key": "r2.e18.p2",
+          "owner": "alive",
+          "before": 857.33,
+          "after": 846.67
+        },
+        {
+          "round": 2,
+          "target": 21,
+          "source": 2,
+          "state": 18,
+          "tick": 248,
+          "key": "r2.e18.p3",
+          "owner": "alive",
+          "before": 846.67,
+          "after": 836.0
+        }
+      ],
+      "kill_after_simulated_departure": {
+        "seat": 2,
+        "synthetic_peer": true,
+        "key": "r2.e19.p1",
+        "target": 22,
+        "tick": 259,
+        "native_hp_before": 4.0,
+        "native_hp_after": 0,
+        "deaths": 1,
+        "xp_drops": 1
+      }
+    },
+    {
+      "run": "4ea261ce2bf84bca97e907de5b531f5e",
+      "session": "1795659072",
+      "owners": 4,
+      "matching_records": 448,
+      "state_instances": 26,
+      "dot_receipts": 22,
+      "three_simultaneous_burns": [
+        {
+          "player": 1,
+          "spell": "SP_003",
+          "instance": "r2.p1.SP_003",
+          "state": 1,
+          "applications": 2,
+          "applied_at": 16,
+          "expires": 49,
+          "damage_per_tick": 5.333333,
+          "damage_ticks": [
+            26,
+            36,
+            46
+          ]
+        },
+        {
+          "player": 4,
+          "spell": "SP_003",
+          "instance": "r2.p4.SP_003",
+          "state": 2,
+          "applications": 1,
+          "applied_at": 22,
+          "expires": 52,
+          "damage_per_tick": 5.333333,
+          "damage_ticks": [
+            32,
+            42,
+            52
+          ]
+        },
+        {
+          "player": 1,
+          "spell": "SP_007",
+          "instance": "r2.p1.SP_007",
+          "state": 3,
+          "applications": 1,
+          "applied_at": 23,
+          "expires": 53,
+          "damage_per_tick": 10.666667,
+          "damage_ticks": [
+            33,
+            43,
+            53
+          ]
+        }
+      ],
+      "three_source_native_hp": {
+        "before": 1910.0,
+        "after": 1846.0
+      },
+      "native_movement_speed": [
+        {
+          "stage": "base",
+          "tick": 53,
+          "slow_percent": 0.0,
+          "speed_cm_s": 165.0,
+          "sources": 0
+        },
+        {
+          "stage": "weak",
+          "tick": 63,
+          "slow_percent": 27.0,
+          "speed_cm_s": 120.45,
+          "sources": 1
+        },
+        {
+          "stage": "strong",
+          "tick": 69,
+          "slow_percent": 34.0,
+          "speed_cm_s": 108.9,
+          "sources": 2
+        },
+        {
+          "stage": "refresh",
+          "tick": 83,
+          "slow_percent": 34.0,
+          "speed_cm_s": 108.9,
+          "sources": 2
+        },
+        {
+          "stage": "fallback",
+          "tick": 109,
+          "slow_percent": 27.0,
+          "speed_cm_s": 120.45,
+          "sources": 1
+        },
+        {
+          "stage": "restored",
+          "tick": 123,
+          "slow_percent": 0.0,
+          "speed_cm_s": 165.0,
+          "sources": 0
+        }
+      ],
+      "slow_sources": {
+        "weak": {
+          "state": 4,
+          "source": 4,
+          "spell": "SP_013",
+          "changes": [
+            [
+              63,
+              103
+            ],
+            [
+              73,
+              113
+            ],
+            [
+              83,
+              123
+            ]
+          ]
+        },
+        "strong": {
+          "state": 6,
+          "source": 1,
+          "spell": "SP_003",
+          "changes": [
+            [
+              69,
+              109
+            ]
+          ]
+        }
+      },
+      "boss_policy_proxy_speed": [
+        {
+          "tick": 142,
+          "slow_percent": 15.0,
+          "speed_cm_s": 140.25
+        },
+        {
+          "tick": 142,
+          "slow_percent": 0.0,
+          "speed_cm_s": 165.0
+        }
+      ],
+      "knockback": {
+        "clear": {
+          "target": 11,
+          "distance_cm": 120
+        },
+        "rock": {
+          "target": 12,
+          "distance_cm": 34.5
+        },
+        "wall": {
+          "target": 13,
+          "distance_cm": 19.5
+        },
+        "boss_immune": {
+          "target": 14,
+          "distance_cm": 0
+        }
+      },
+      "owner_death_and_revival": [
+        {
+          "round": 2,
+          "target": 21,
+          "source": 4,
+          "state": 18,
+          "tick": 229,
+          "key": "r2.e18.p1",
+          "owner": "dead",
+          "before": 868.0,
+          "after": 857.33
+        },
+        {
+          "round": 2,
+          "target": 21,
+          "source": 4,
+          "state": 18,
+          "tick": 239,
+          "key": "r2.e18.p2",
+          "owner": "alive",
+          "before": 857.33,
+          "after": 846.67
+        },
+        {
+          "round": 2,
+          "target": 21,
+          "source": 4,
+          "state": 18,
+          "tick": 249,
+          "key": "r2.e18.p3",
+          "owner": "alive",
+          "before": 846.67,
+          "after": 836.0
+        }
+      ],
+      "kill_after_simulated_departure": {
+        "seat": 4,
+        "synthetic_peer": false,
+        "key": "r2.e19.p1",
+        "target": 22,
+        "tick": 260,
+        "native_hp_before": 4.0,
+        "native_hp_after": 0,
+        "deaths": 1,
+        "xp_drops": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "own_process_only": true,
+  "events": "QPC recorded by this test immediately after successful Windows VirtualAlloc/VirtualFree, to exercise the source pipeline without starting an additional ETW session.",
+  "after_final_camp": {
+    "recorded_pages": 2,
+    "source_qualification": "last_observed_commit",
+    "first_interval_tail_omissions": 0,
+    "second_interval_tail_omissions": 0,
+    "no_raw_address_or_salt_in_receipts": true,
+    "post_trial_warm_pages": {
+      "engine_call_decommitted_B": 4096,
+      "without_observed_decommit_B": 4096,
+      "lua_call_released_reservation_capacity_B": 33554432,
+      "warm_page_in_this_released_reservation_B": 4096
+    },
+    "offline_join": {
+      "matched_field_calls": [
+        "pickup_create",
+        "ui_text"
+      ],
+      "batch_count_valid": true,
+      "source_intervals_valid": true
+    },
+    "fates": {
+      "same_position_with_intervening_release_or_change": 4096,
+      "same_position_without_observed_reversal": 4096
+    }
+  },
+  "intersects_first_interval": {
+    "recorded_pages": 2,
+    "source_qualification": "trace_quality_incomplete",
+    "first_interval_tail_omissions": 1,
+    "second_interval_tail_omissions": 0,
+    "no_raw_address_or_salt_in_receipts": true,
+    "post_trial_warm_pages": {
+      "engine_call_decommitted_B": 4096,
+      "without_observed_decommit_B": 4096,
+      "lua_call_released_reservation_capacity_B": 33554432,
+      "warm_page_in_this_released_reservation_B": 4096
+    },
+    "offline_join": {
+      "matched_field_calls": [],
+      "batch_count_valid": true,
+      "source_intervals_valid": false
+    },
+    "fates": {
+      "same_position_with_intervening_release_or_change": 4096,
+      "same_position_without_observed_reversal": 4096
+    }
+  },
+  "sdk_parser": {
+    "methods": [
+      "audio_stop",
+      "pickup_create",
+      "ui_text",
+      "unit_create"
+    ],
+    "batched_spans": 3,
+    "pickup_label_spans": 1,
+    "sequence_checked": true
+  }
+}

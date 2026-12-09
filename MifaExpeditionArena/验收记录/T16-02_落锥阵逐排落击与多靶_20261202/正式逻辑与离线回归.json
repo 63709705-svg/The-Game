@@ -1,0 +1,21 @@
+{
+  "lua": "lua54.dll",
+  "results": [
+    "PASS closed 1500 cm acquisition, rejected empty/outside and immune/ally/objective; deterministic tie-break.",
+    "PASS all three fixed rows, ticks 6/10/14, pause, closed 50cm disk, same-row overlap dedup, movement between two rows, expiry.",
+    "PASS coincident target uses the facing vector; two owners have independent snapshots and cleanup.",
+    "PASS synchronous lethal impact cannot resume later enemies or rows after departure, ghost, boss, finish or restart.",
+    "PASS natural 0.53/s schedule at effective ticks 38, 76, 114; demo pool excludes SP_019."
+  ],
+  "source_sha256": {
+    "maps/EntryMap/script/mifa_barrage.lua": "2cbf36e86543d41767fa6e1a17dc91cb6ced9fcae652258e203d347cb5033109",
+    "maps/EntryMap/script/mifa_barrage_check.lua": "2b46fafc532f6bcbbcd4c6ccef594307e2682fe244a8c6aed16f95e10db3fe4b",
+    "maps/EntryMap/script/mifa_barrage_view.lua": "c8dc1d6b740685f2677e39ce423ccd56b2f18d61f419adc781e61e75daf21216",
+    "playtest_assets/verify_barrage.py": "85b8d3903f248fb70487c27c92d986ede52112b0a1e651820a3d03b9ffecb810",
+    "playtest_assets/test_barrage_edges_offline.lua": "02583332e667fb44bbff16e80f196267b429f5d2610106b3b1f1176cfc073300"
+  },
+  "initial_sha256": {
+    "maps/EntryMap/script/mifa_barrage_check.lua": "de517af95be502ff2feb96c080e1701784c58908eee840567de6acafb84a9d05",
+    "playtest_assets/verify_barrage.py": "f95a6bf8ac768d815131186f0a44e5f1c50b5bbf98b654a72beea6b797df5851"
+  }
+}

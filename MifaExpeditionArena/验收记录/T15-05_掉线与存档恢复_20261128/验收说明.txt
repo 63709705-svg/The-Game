@@ -1,0 +1,33 @@
+T15-05　占位版双端掉线与存档失败重试
+2026-11-28　Y3 本机双端联调，正式游戏镜头，独立测试账户
+
+后续单人退出复测见「单人退出补测/验收说明.txt」。回营后脚本调用返回，12 秒时地图仍在准备页。关闭游戏窗口并在 Y3 自有对话框确认后，原进程在 0.405 秒内以码 0 正常结束。以下记录保留首次测试时的结果。
+
+结论
+升级选卡和封像奖励两个场景都在正式的 20 秒选卡期限到达后关闭了等待，玩家 1 继续战斗，双方重复提交均未多发奖励。Y3 在本机联调中仍将已中断的玩家 2 列为在线，由超时规则替该席位选卡。两个双端会话的玩家 1 随后发起原生退出，Windows 均记录到退出码 0。
+独立单端实测通过写档失败提示、原生按钮重试、重复结算及回营读档。最后的单端退出请求已调用，测试主管等待到时限仍未观测到进程自行退出，故整组运行返回失败。T15-05 保留「未完成」。
+
+双端复测
+两个场景各建立一间新房。在两个客户端均打开相同奖励批次、玩家 1 已选而玩家 2 仍待选时，主管核对游戏进程、创建时间、日志持有者和所属测试进程组，随后仅中断玩家 2。两个玩家 2 进程退出码均为 65。全程使用正式的 400 拍（20 秒）选卡期限。
+升级选卡　2934e681daf44957aba4187d0f350b44。等级 2 的待选批次 r1.level2 在到期时为玩家 2 应用 UG_006 一次，玩家 1 战斗拍由 2 推进到 3。两席重提各自已选奖励均返回 already_submitted。玩家 1 从发起退出到进程正常退出用时 1.455 秒。
+封像奖励　d5efb1d9147643128e3b6a0c37400446。三座封像均被击破，开启奖励批次 r1.EV_002。到期为玩家 2 应用 AU_007 一次，玩家 1 战斗拍由 24 推进到 25。两席重提均被识别，玩家 1 从发起退出到进程正常退出用时 1.306 秒。
+两场存活端收到的席位状态均为 PLAYING，未收到引擎离席或掉线回调。会话正常退出的证据来自玩家 1 的原生退出调用及主管清理前读到的同一 Windows 进程退出码。两场均未观测到 ET_GAME_END 回调。
+
+单端写档
+13cf9b1b39234c4992d1bf318e467b20。仅在这一轮测试账户的首次结算头写入处注入一次失败，随后沿用正常读写接口。失败时界面显示「入档失败」及 40 铸辉币待入账，账户余额和修订号均为 0。原生重试控件 GameHUD.Button_00_8 处理第二次保存，余额变为 40、修订号为 1。重放同一局号返回 already_present，回到准备页重新读取仍为 40。原生账本校验 b3b586a7，正额到账 1 笔。
+单端读档完成后留下了 exit_game 请求与调用记录。主管在本场 120 秒观察时限内未获得该根进程的正常退出回执，随后清理本次测试。实际进入的后续界面未取证。
+
+证据
+「选卡中断开」「封像奖励时断开」各含两端原始日志、两张待选画面原图、玩家 2 中断回执 peer-interruption.json、玩家 1 正常退出回执 session-exit.json，以及双端复核.json。整组主管日志保存在「选卡中断开/playtest-supervisor.log」。
+「独立存档重试」含失败提示与保存完成原图、原始日志、本轮隔离账户 fault-profile.json 与存档复核.json。
+「首轮诊断」保留修订取证条件前的日志。首次升级选卡用了 240 秒的调试期限，探针等到 120 秒先行超时。随后恢复正式 20 秒，并在上述两间新房中分别重测。
+
+在工作区根目录离线复算
+$proof = 'MifaExpeditionArena/验收记录/T15-05_掉线与存档恢复_20261128'
+.\tools\python\python.exe -B -X utf8 MifaExpeditionArena/playtest_assets/verify_fault_pair.py dropchoice "$proof/选卡中断开" --captures "$proof/选卡中断开"
+.\tools\python\python.exe -B -X utf8 MifaExpeditionArena/playtest_assets/verify_fault_pair.py dropevent "$proof/封像奖励时断开" --captures "$proof/封像奖励时断开"
+.\tools\python\python.exe -B -X utf8 MifaExpeditionArena/playtest_assets/verify_fault_pair.py faultsave "$proof/独立存档重试" --profile "$proof/独立存档重试/fault-profile.json" --captures "$proof/独立存档重试" --save-only
+单端严格退出复核可移除 --save-only，该次归档缺少正常退出回执。
+
+在新的隔离账户复跑
+powershell -NoProfile -ExecutionPolicy Bypass -File .\MifaExpeditionArena\Playtest.ps1 -CheckFaultRecovery -Players 2 -GameCamera -Capture

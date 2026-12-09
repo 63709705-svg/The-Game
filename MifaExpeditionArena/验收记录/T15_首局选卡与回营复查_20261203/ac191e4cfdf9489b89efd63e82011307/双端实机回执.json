@@ -1,0 +1,652 @@
+{
+  "room": "ac191e4cfdf9489b89efd63e82011307",
+  "native": {
+    "运行编号": "ac191e4cfdf9489b89efd63e82011307",
+    "实机客户端": 2,
+    "共享经验单次增加量": 4,
+    "双端证据": [
+      {
+        "run": "ac191e4cfdf9489b89efd63e82011307",
+        "seat": 1,
+        "gain": 4,
+        "states": [
+          {
+            "stage": "ground",
+            "tick": "20",
+            "id": "r1.e10.l1",
+            "collector": "0",
+            "x": "163.262",
+            "y": "88.692",
+            "target_x": "-77.738",
+            "target_y": "88.692",
+            "total": "0"
+          },
+          {
+            "stage": "lock",
+            "tick": "22",
+            "id": "r1.e10.l1",
+            "collector": "1",
+            "x": "163.262",
+            "y": "88.692",
+            "target_x": "-46.738",
+            "target_y": "88.692",
+            "total": "0"
+          },
+          {
+            "stage": "flight1",
+            "tick": "24",
+            "id": "r1.e10.l1",
+            "collector": "1",
+            "x": "93.262",
+            "y": "93.581",
+            "target_x": "-46.738",
+            "target_y": "108.692",
+            "total": "0"
+          },
+          {
+            "stage": "flight2",
+            "tick": "26",
+            "id": "r1.e10.l1",
+            "collector": "1",
+            "x": "23.262",
+            "y": "108.915",
+            "target_x": "-46.738",
+            "target_y": "128.692",
+            "total": "0"
+          },
+          {
+            "stage": "arrival",
+            "tick": "28",
+            "id": "r1.e10.l1",
+            "collector": "1",
+            "x": "-46.738",
+            "y": "148.692",
+            "target_x": "-46.738",
+            "target_y": "148.692",
+            "total": "4"
+          }
+        ],
+        "ledger": [
+          {
+            "id": "r1.e10.l1",
+            "player": "1",
+            "gained": "4",
+            "total": "4"
+          },
+          {
+            "id": "r1.e15.l1",
+            "player": "2",
+            "gained": "6",
+            "total": "10"
+          },
+          {
+            "id": "r1.e14.l1",
+            "player": "1",
+            "gained": "4",
+            "total": "14"
+          },
+          {
+            "id": "r1.e16.l1",
+            "player": "1",
+            "gained": "4",
+            "total": "18"
+          },
+          {
+            "id": "r1.e18.l1",
+            "player": "2",
+            "gained": "4",
+            "total": "22"
+          }
+        ],
+        "cases": [
+          "two_real_owners",
+          "start",
+          "native_seats",
+          "outside_ground",
+          "locked_in_flight",
+          "moving_arrival_once",
+          "choice_holds_flight",
+          "both_choose",
+          "resume_one_credit",
+          "ghost_tracks_avatar",
+          "reassign_at_current_position",
+          "result_clears_flight",
+          "return_to_camp",
+          "new_round_empty"
+        ],
+        "pickup_radius_cm": 240,
+        "ground_cm": 241.0,
+        "lock_cm": 210.0,
+        "ghost_lock_cm": 210.0,
+        "native_screens": [
+          {
+            "stage": "ground",
+            "visible": "1",
+            "screen_x": "960.000",
+            "screen_y": "659.607",
+            "width": "1920.0",
+            "height": "1080.0"
+          },
+          {
+            "stage": "lock",
+            "visible": "1",
+            "screen_x": "960.000",
+            "screen_y": "645.843",
+            "width": "1920.0",
+            "height": "1080.0"
+          },
+          {
+            "stage": "flight1",
+            "visible": "1",
+            "screen_x": "952.759",
+            "screen_y": "615.153",
+            "width": "1920.0",
+            "height": "1080.0"
+          },
+          {
+            "stage": "flight2",
+            "visible": "1",
+            "screen_x": "950.122",
+            "screen_y": "583.872",
+            "width": "1920.0",
+            "height": "1080.0"
+          },
+          {
+            "stage": "arrival",
+            "visible": "0",
+            "screen_x": "0.000",
+            "screen_y": "0.000",
+            "width": "1920.0",
+            "height": "1080.0"
+          }
+        ],
+        "rendered_centers": {
+          "ground": {
+            "x": 640,
+            "y": 280,
+            "gem_pixels": 59
+          },
+          "flight1": {
+            "x": 635,
+            "y": 310,
+            "gem_pixels": 31
+          },
+          "flight2": {
+            "x": 633,
+            "y": 331,
+            "gem_pixels": 33
+          }
+        },
+        "log": "lua_player01_test_account1.log",
+        "log_sha256": "611b1466518778e352947943862ac7b952fd38e406e05dd7b44f04e177357718",
+        "screenshots": {
+          "shardpair_ac191e4cfdf9489b89efd63e82011307_p1_ground.png": "71587f7bf6512e2aecd300294231ff4b77a256c3c5317a145e832f5317dac397",
+          "shardpair_ac191e4cfdf9489b89efd63e82011307_p1_flight1.png": "b390dc58306a9cffc2e84512629db8aeb7130efefef07646f800181176ab96b2",
+          "shardpair_ac191e4cfdf9489b89efd63e82011307_p1_flight2.png": "56aeaa34de38f302078db474fa5bc2e2d38c5a671279797d1a8cc6f447b43b69",
+          "shardpair_ac191e4cfdf9489b89efd63e82011307_p1_arrival.png": "f88e6d0bc98a67e17ccf7ed5fb793663b35d8695f9c13a8457352e19e2c9b33f"
+        }
+      },
+      {
+        "run": "ac191e4cfdf9489b89efd63e82011307",
+        "seat": 2,
+        "gain": 4,
+        "states": [
+          {
+            "stage": "ground",
+            "tick": "20",
+            "id": "r1.e10.l1",
+            "collector": "0",
+            "x": "163.262",
+            "y": "88.692",
+            "target_x": "-77.738",
+            "target_y": "88.692",
+            "total": "0"
+          },
+          {
+            "stage": "lock",
+            "tick": "22",
+            "id": "r1.e10.l1",
+            "collector": "1",
+            "x": "163.262",
+            "y": "88.692",
+            "target_x": "-46.738",
+            "target_y": "88.692",
+            "total": "0"
+          },
+          {
+            "stage": "flight1",
+            "tick": "24",
+            "id": "r1.e10.l1",
+            "collector": "1",
+            "x": "93.262",
+            "y": "93.581",
+            "target_x": "-46.738",
+            "target_y": "108.692",
+            "total": "0"
+          },
+          {
+            "stage": "flight2",
+            "tick": "26",
+            "id": "r1.e10.l1",
+            "collector": "1",
+            "x": "23.262",
+            "y": "108.915",
+            "target_x": "-46.738",
+            "target_y": "128.692",
+            "total": "0"
+          },
+          {
+            "stage": "arrival",
+            "tick": "28",
+            "id": "r1.e10.l1",
+            "collector": "1",
+            "x": "-46.738",
+            "y": "148.692",
+            "target_x": "-46.738",
+            "target_y": "148.692",
+            "total": "4"
+          }
+        ],
+        "ledger": [
+          {
+            "id": "r1.e10.l1",
+            "player": "1",
+            "gained": "4",
+            "total": "4"
+          },
+          {
+            "id": "r1.e15.l1",
+            "player": "2",
+            "gained": "6",
+            "total": "10"
+          },
+          {
+            "id": "r1.e14.l1",
+            "player": "1",
+            "gained": "4",
+            "total": "14"
+          },
+          {
+            "id": "r1.e16.l1",
+            "player": "1",
+            "gained": "4",
+            "total": "18"
+          },
+          {
+            "id": "r1.e18.l1",
+            "player": "2",
+            "gained": "4",
+            "total": "22"
+          }
+        ],
+        "cases": [
+          "two_real_owners",
+          "start",
+          "native_seats",
+          "outside_ground",
+          "locked_in_flight",
+          "moving_arrival_once",
+          "choice_holds_flight",
+          "both_choose",
+          "resume_one_credit",
+          "ghost_tracks_avatar",
+          "reassign_at_current_position",
+          "result_clears_flight",
+          "return_to_camp",
+          "new_round_empty"
+        ],
+        "pickup_radius_cm": 240,
+        "ground_cm": 241.0,
+        "lock_cm": 210.0,
+        "ghost_lock_cm": 210.0,
+        "native_screens": [
+          {
+            "stage": "ground",
+            "visible": "1",
+            "screen_x": "960.000",
+            "screen_y": "438.424",
+            "width": "1920.0",
+            "height": "1080.0"
+          },
+          {
+            "stage": "lock",
+            "visible": "1",
+            "screen_x": "960.000",
+            "screen_y": "453.198",
+            "width": "1920.0",
+            "height": "1080.0"
+          },
+          {
+            "stage": "flight1",
+            "visible": "1",
+            "screen_x": "962.740",
+            "screen_y": "516.375",
+            "width": "1920.0",
+            "height": "1080.0"
+          },
+          {
+            "stage": "flight2",
+            "visible": "1",
+            "screen_x": "971.479",
+            "screen_y": "482.564",
+            "width": "1920.0",
+            "height": "1080.0"
+          },
+          {
+            "stage": "arrival",
+            "visible": "0",
+            "screen_x": "0.000",
+            "screen_y": "0.000",
+            "width": "1920.0",
+            "height": "1080.0"
+          }
+        ],
+        "rendered_centers": {
+          "ground": {
+            "x": 640,
+            "y": 428,
+            "gem_pixels": 32
+          },
+          "flight1": {
+            "x": 642,
+            "y": 376,
+            "gem_pixels": 32
+          },
+          "flight2": {
+            "x": 648,
+            "y": 398,
+            "gem_pixels": 33
+          }
+        },
+        "log": "lua_player02_test_account2.log",
+        "log_sha256": "ee87e93741783c8a0e1ce6d95ccdef0a9577988b8c0ef4032920a642ff8aa973",
+        "screenshots": {
+          "shardpair_ac191e4cfdf9489b89efd63e82011307_p2_ground.png": "e08da0709a4a95459ac13c1d99e293a56776e3021ab1872880a72fb085eee356",
+          "shardpair_ac191e4cfdf9489b89efd63e82011307_p2_flight1.png": "eb27d5b972fd1a4fdbcab982cc01a6ac150da92ce1c3e2fff7839167c00f538d",
+          "shardpair_ac191e4cfdf9489b89efd63e82011307_p2_flight2.png": "89db25574b1c5b35fa6b3cf31acb86640cbb3f167b63a6e7b883af8cfe91cc02",
+          "shardpair_ac191e4cfdf9489b89efd63e82011307_p2_arrival.png": "1dac4948ac4241ce19333b90621588cacaf4c87194c7a2e91a7074deb5ecb16d"
+        }
+      }
+    ]
+  },
+  "frames": {
+    "1": {
+      "single17": {
+        "tick": 55,
+        "stage": "single17",
+        "file": "shardpair_ac191e4cfdf9489b89efd63e82011307_p1_popup_single17.png",
+        "labels": [
+          {
+            "amount": 17,
+            "age": 3,
+            "pixel_center": [
+              654,
+              293
+            ]
+          }
+        ],
+        "gem_pixel_center": null,
+        "pixel_half_width": 57,
+        "pixel_half_height": 15,
+        "mint_pixels": [
+          154
+        ]
+      },
+      "gem": {
+        "tick": 85,
+        "stage": "gem",
+        "file": "shardpair_ac191e4cfdf9489b89efd63e82011307_p1_popup_gem.png",
+        "labels": [],
+        "gem_pixel_center": [
+          601,
+          256
+        ],
+        "pixel_half_width": 57,
+        "pixel_half_height": 15,
+        "mint_pixels": []
+      },
+      "separate": {
+        "tick": 90,
+        "stage": "separate",
+        "file": "shardpair_ac191e4cfdf9489b89efd63e82011307_p1_popup_separate.png",
+        "labels": [
+          {
+            "amount": 17,
+            "age": 3,
+            "pixel_center": [
+              654,
+              293
+            ]
+          },
+          {
+            "amount": 88,
+            "age": 3,
+            "pixel_center": [
+              655,
+              232
+            ]
+          }
+        ],
+        "gem_pixel_center": [
+          601,
+          256
+        ],
+        "pixel_half_width": 57,
+        "pixel_half_height": 15,
+        "mint_pixels": [
+          154,
+          169
+        ]
+      },
+      "overlap": {
+        "tick": 117,
+        "stage": "overlap",
+        "file": "shardpair_ac191e4cfdf9489b89efd63e82011307_p1_popup_overlap.png",
+        "labels": [
+          {
+            "amount": 17,
+            "age": 3,
+            "pixel_center": [
+              654,
+              293
+            ]
+          },
+          {
+            "amount": 88,
+            "age": 3,
+            "pixel_center": [
+              654,
+              293
+            ]
+          }
+        ],
+        "gem_pixel_center": [
+          601,
+          257
+        ],
+        "pixel_half_width": 57,
+        "pixel_half_height": 15,
+        "mint_pixels": [
+          230,
+          230
+        ]
+      },
+      "single88": {
+        "tick": 144,
+        "stage": "single88",
+        "file": "shardpair_ac191e4cfdf9489b89efd63e82011307_p1_popup_single88.png",
+        "labels": [
+          {
+            "amount": 88,
+            "age": 3,
+            "pixel_center": [
+              654,
+              293
+            ]
+          }
+        ],
+        "gem_pixel_center": [
+          601,
+          258
+        ],
+        "pixel_half_width": 57,
+        "pixel_half_height": 15,
+        "mint_pixels": [
+          201
+        ]
+      }
+    },
+    "2": {
+      "single17": {
+        "tick": 55,
+        "stage": "single17",
+        "file": "shardpair_ac191e4cfdf9489b89efd63e82011307_p2_popup_single17.png",
+        "labels": [
+          {
+            "amount": 17,
+            "age": 3,
+            "pixel_center": [
+              674,
+              358
+            ]
+          }
+        ],
+        "gem_pixel_center": null,
+        "pixel_half_width": 57,
+        "pixel_half_height": 15,
+        "mint_pixels": [
+          168
+        ]
+      },
+      "gem": {
+        "tick": 85,
+        "stage": "gem",
+        "file": "shardpair_ac191e4cfdf9489b89efd63e82011307_p2_popup_gem.png",
+        "labels": [],
+        "gem_pixel_center": [
+          621,
+          318
+        ],
+        "pixel_half_width": 57,
+        "pixel_half_height": 15,
+        "mint_pixels": []
+      },
+      "separate": {
+        "tick": 90,
+        "stage": "separate",
+        "file": "shardpair_ac191e4cfdf9489b89efd63e82011307_p2_popup_separate.png",
+        "labels": [
+          {
+            "amount": 17,
+            "age": 3,
+            "pixel_center": [
+              674,
+              358
+            ]
+          },
+          {
+            "amount": 88,
+            "age": 3,
+            "pixel_center": [
+              675,
+              292
+            ]
+          }
+        ],
+        "gem_pixel_center": [
+          621,
+          317
+        ],
+        "pixel_half_width": 57,
+        "pixel_half_height": 15,
+        "mint_pixels": [
+          152,
+          167
+        ]
+      },
+      "overlap": {
+        "tick": 117,
+        "stage": "overlap",
+        "file": "shardpair_ac191e4cfdf9489b89efd63e82011307_p2_popup_overlap.png",
+        "labels": [
+          {
+            "amount": 17,
+            "age": 3,
+            "pixel_center": [
+              674,
+              358
+            ]
+          },
+          {
+            "amount": 88,
+            "age": 3,
+            "pixel_center": [
+              674,
+              358
+            ]
+          }
+        ],
+        "gem_pixel_center": [
+          621,
+          319
+        ],
+        "pixel_half_width": 57,
+        "pixel_half_height": 15,
+        "mint_pixels": [
+          255,
+          255
+        ]
+      },
+      "single88": {
+        "tick": 144,
+        "stage": "single88",
+        "file": "shardpair_ac191e4cfdf9489b89efd63e82011307_p2_popup_single88.png",
+        "labels": [
+          {
+            "amount": 88,
+            "age": 3,
+            "pixel_center": [
+              674,
+              358
+            ]
+          }
+        ],
+        "gem_pixel_center": [
+          621,
+          320
+        ],
+        "pixel_half_width": 57,
+        "pixel_half_height": 15,
+        "mint_pixels": [
+          163
+        ]
+      }
+    }
+  },
+  "sha256": {
+    "shardpair_ac191e4cfdf9489b89efd63e82011307_p1_ground.png": "71587f7bf6512e2aecd300294231ff4b77a256c3c5317a145e832f5317dac397",
+    "shardpair_ac191e4cfdf9489b89efd63e82011307_p1_flight1.png": "b390dc58306a9cffc2e84512629db8aeb7130efefef07646f800181176ab96b2",
+    "shardpair_ac191e4cfdf9489b89efd63e82011307_p1_flight2.png": "56aeaa34de38f302078db474fa5bc2e2d38c5a671279797d1a8cc6f447b43b69",
+    "shardpair_ac191e4cfdf9489b89efd63e82011307_p1_arrival.png": "f88e6d0bc98a67e17ccf7ed5fb793663b35d8695f9c13a8457352e19e2c9b33f",
+    "lua_player01_test_account1.log": "611b1466518778e352947943862ac7b952fd38e406e05dd7b44f04e177357718",
+    "shardpair_ac191e4cfdf9489b89efd63e82011307_p2_ground.png": "e08da0709a4a95459ac13c1d99e293a56776e3021ab1872880a72fb085eee356",
+    "shardpair_ac191e4cfdf9489b89efd63e82011307_p2_flight1.png": "eb27d5b972fd1a4fdbcab982cc01a6ac150da92ce1c3e2fff7839167c00f538d",
+    "shardpair_ac191e4cfdf9489b89efd63e82011307_p2_flight2.png": "89db25574b1c5b35fa6b3cf31acb86640cbb3f167b63a6e7b883af8cfe91cc02",
+    "shardpair_ac191e4cfdf9489b89efd63e82011307_p2_arrival.png": "1dac4948ac4241ce19333b90621588cacaf4c87194c7a2e91a7074deb5ecb16d",
+    "lua_player02_test_account2.log": "ee87e93741783c8a0e1ce6d95ccdef0a9577988b8c0ef4032920a642ff8aa973",
+    "mifa_shard_pair_check.lua": "bbf3458a8928869a5314356ccb64c4c127174fe6ad2d25e21b26b6b500df7d83",
+    "mifa_shard_popup_capture.lua": "bc94a5dbe5200a597e56247840a437bd86aef049e19257d5dfcb963142d29fab",
+    "mifa_shard_popup_layers.lua": "60411b6492c6bc288b6a82c143ccffb211772d390ef19085d391cba6690c6e3b",
+    "mifa_growth_view.lua": "043e3417b5291f04b8ff6ede94647e6e5ce212996484b23aa8020ae3458e3085",
+    "shardpair_ac191e4cfdf9489b89efd63e82011307_p1_popup_single17.png": "f40a5a34a2fc9ecaf9fb1a78631aed6f9449e66af804ffd67d74985c4f0ec842",
+    "shardpair_ac191e4cfdf9489b89efd63e82011307_p1_popup_gem.png": "c7646547ae5d4ab8eac4b6bdbecc236111db29b4e868f73f2f121d18dd03cb7f",
+    "shardpair_ac191e4cfdf9489b89efd63e82011307_p1_popup_separate.png": "2c3db5be4f9059ca8e202aea46f3cff1289be8ceeeaee6e7b237ed2aa85b6f93",
+    "shardpair_ac191e4cfdf9489b89efd63e82011307_p1_popup_overlap.png": "7d9eda97c723d8a11e5d14b49f00eb18285851041e86b763d9fb0494bf399352",
+    "shardpair_ac191e4cfdf9489b89efd63e82011307_p1_popup_single88.png": "27f5dc9bce02af4f03ec9cfb494ef73af83a2c6976c74fdcab5973f8bf96b682",
+    "shardpair_ac191e4cfdf9489b89efd63e82011307_p2_popup_single17.png": "8787d92b33f08be98bcf84cd479258c853af072d683283ceb4c2c928ead56717",
+    "shardpair_ac191e4cfdf9489b89efd63e82011307_p2_popup_gem.png": "d4d0dfa354516a93447cf2a1080fba181f479e8ec738659ad42231a1f01234e2",
+    "shardpair_ac191e4cfdf9489b89efd63e82011307_p2_popup_separate.png": "e4492acc6bab4310848427b4fe06e18ad0da800be593a994bc17128449511a02",
+    "shardpair_ac191e4cfdf9489b89efd63e82011307_p2_popup_overlap.png": "16694eaf6b806d83d48810fc48febeef83fea656c635d664c8494cec2f28578b",
+    "shardpair_ac191e4cfdf9489b89efd63e82011307_p2_popup_single88.png": "162a37e6a987506639b4045ddc6660af88d76c87076f72b8140317f247f43138"
+  }
+}

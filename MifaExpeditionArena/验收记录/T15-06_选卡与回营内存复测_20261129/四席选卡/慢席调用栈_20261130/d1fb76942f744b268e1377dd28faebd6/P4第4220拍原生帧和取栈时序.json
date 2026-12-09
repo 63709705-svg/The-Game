@@ -1,0 +1,73 @@
+{
+  "room": "d1fb76942f744b268e1377dd28faebd6",
+  "seat": "4",
+  "tick": 4220,
+  "profiles_read_qpc": 50737.2137464,
+  "pss_start_qpc": 50737.3224219,
+  "pss_end_qpc": 50737.5261393,
+  "after_release_qpc": 50737.5888104,
+  "gaps": [
+    {
+      "gap_ms": 214.5943,
+      "start_qpc": 50737.0196295,
+      "end_qpc": 50737.2342238,
+      "start_vs_pss_ms": -302.792,
+      "end_vs_pss_ms": -88.198,
+      "gap_start_to_first_request_ms": 193.23,
+      "gap_start_to_first_cpu_read_ms": 194.117,
+      "previous_present_api_ms": "0.2755",
+      "outside_previous_present_ms": "214.3188",
+      "peers": {
+        "1": 13,
+        "2": 12,
+        "3": 13
+      },
+      "last_game_event": "pulse",
+      "local_events": "",
+      "next_game_event": "pulse",
+      "post_layout_ms": "24.892"
+    },
+    {
+      "gap_ms": 203.0562,
+      "start_qpc": 50737.3196531,
+      "end_qpc": 50737.5227093,
+      "start_vs_pss_ms": -2.769,
+      "end_vs_pss_ms": 200.287,
+      "gap_start_to_first_request_ms": -106.794,
+      "gap_start_to_first_cpu_read_ms": -105.907,
+      "previous_present_api_ms": "0.3002",
+      "outside_previous_present_ms": "202.756",
+      "peers": {
+        "1": 13,
+        "2": 13,
+        "3": 13
+      },
+      "last_game_event": "pulse",
+      "local_events": "pulse",
+      "next_game_event": "pulse",
+      "post_layout_ms": "324.916"
+    }
+  ],
+  "host_memory": {
+    "at_nearest_globalmemorystatusex": {
+      "qpc": "50737.4575619",
+      "available_mib": "987.29296875",
+      "commit_headroom_mib": "11682.67578125",
+      "physical_mib": "16021.98828125",
+      "read_us": "14.9"
+    },
+    "qpc_difference_s": 0.135,
+    "globalmemorystatusex_coverage": [
+      50623.4183892,
+      51041.650302
+    ],
+    "globalmemorystatusex_calls": 210,
+    "read_us_median": 18.4,
+    "getperformanceinfo_early_coverage": [
+      50524.4699279,
+      50607.2104775
+    ],
+    "getperformanceinfo_calls": 42,
+    "getperformanceinfo_median_us": 13932.65
+  }
+}

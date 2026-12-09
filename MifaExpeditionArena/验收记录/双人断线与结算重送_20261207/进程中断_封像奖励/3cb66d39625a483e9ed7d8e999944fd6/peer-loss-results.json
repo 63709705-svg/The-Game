@@ -1,0 +1,78 @@
+{
+  "passed": false,
+  "voluntary_departure_verified": false,
+  "room": "3cb66d39625a483e9ed7d8e999944fd6",
+  "suite": "dropevent",
+  "session": "1796612681",
+  "batch": "r1.EV_002",
+  "intervention": {
+    "method": "abrupt_p2_process_only",
+    "p2_pid": 336268,
+    "p1_pid": 337732,
+    "job_pid": 337308,
+    "transport_cut": false,
+    "both_processes_cleaned": true,
+    "cleanup_qpc_s": 271608.6258843,
+    "p2_alive_before_cleanup": false,
+    "action_start_qpc_s": 271572.5892224,
+    "outcome": "process_exit_only",
+    "p2_loopback_rows": 0,
+    "p1_zero_exit_before_cleanup": true
+  },
+  "waiting": {
+    "deadline_clock": 422,
+    "p1_card": "AU_007",
+    "p2_card_awards": 1,
+    "p2_native_events": [],
+    "p2_game_departures": [],
+    "p2_states": [
+      "1"
+    ],
+    "resumed_tick": 23,
+    "closed_clock": 422,
+    "outcome": "choice_timeout",
+    "p2_state_on_resume": 1,
+    "card_rank": 1,
+    "p2_state_after": 1,
+    "p2_present_after": 1
+  },
+  "settlement": {
+    "outcome": "host_once_peer_no_disk_receipt",
+    "recipients": [
+      "1",
+      "2"
+    ],
+    "seats": {
+      "1": {
+        "owner_present": true,
+        "slot_present": true,
+        "revision": 1,
+        "balance": 100,
+        "settlements": 1,
+        "match": "3cb66d39625a483e9ed7d8e999944fd6.r1",
+        "checksum": "f27ee454"
+      },
+      "2": {
+        "owner_present": true,
+        "slot_present": true,
+        "settlements": 0,
+        "reported_commits": 1,
+        "balance": 0,
+        "revision": 0
+      }
+    },
+    "return_ready": 0,
+    "p2_save_status": "failed",
+    "host_retry_and_replay": true
+  },
+  "scenario_errors": [],
+  "input_sha256": {
+    "lua_player01_test_account1.log": "4a80a31fb03a8d115c515f3556c0b1ab881412f781a4ceedf3e7a3a43e7ea4fe",
+    "lua_player02_test_account2.log": "2c56f077fa6d14ad97e8efd435b010d5e5c5c9c23d396cb590fd019bed5cdb51",
+    "peer-transport.json": "d9b59bc41e90e42deba3b88cd101903d316aa6706de29a3624d1bffd0bfe480d",
+    "cleanup.json": "4c5252a5c628800117eef81f70991658823912894272712ffc09eb2250779189",
+    "peer-accounts-before.json": "041f7c9cbda1a1bce2ac08e466e7dfd72d6e33d386380f1178f3dc473e198e1b",
+    "peer-accounts-after.json": "7b13cd522d490affdf59169fed8bf4d286691d6152844fbd705e1d43107e4cab",
+    "session-exit.json": "51484a0af2aaa39d37aa1a41935de97eb7c6429425136e4103e49f7613aca559"
+  }
+}

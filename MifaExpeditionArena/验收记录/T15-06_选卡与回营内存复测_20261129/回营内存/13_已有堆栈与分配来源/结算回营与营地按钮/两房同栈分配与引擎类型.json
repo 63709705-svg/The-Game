@@ -1,0 +1,1128 @@
+{
+  "input_sha256": {
+    "修前解析/回营直接扩堆指令栈.json": "6e2f6de94e0af378355dc609c6747b80e6bcef6dc0c317497cf4ab542cf00411",
+    "修前解析/稳定窗存留分配栈.json": "fe1aaf27f66e6222d29806cab1097026d4d92c797f331ca4ade1806f741a2cd6",
+    "修后解析/回营直接扩堆指令栈.json": "08d52431e8c4eae496d463fbb11de462117054b5f886b2c09c7e8d192dae9d40",
+    "修后解析/稳定窗存留分配栈.json": "b7845ac6ad83692c6bdd4a07fe9f03291a2b0c3c73997b696d2997e635996559"
+  },
+  "pe_sha256": "e0ea7374ebf15da0c45bf7572b66b8b60f9c988035ed1a065a2e22b0f920d6ed",
+  "arms": [
+    {
+      "arm": "修前解析",
+      "direct_commit": [
+        {
+          "stack_id": 1,
+          "bytes": 69632,
+          "native_spans": [
+            "between_project_calls"
+          ],
+          "mapped_frames": [
+            {
+              "frame": "Game_x64h.exe+0xb4887c",
+              "names": [
+                ".?AVUIShowRoomElement@Messiah@@"
+              ]
+            },
+            {
+              "frame": "Game_x64h.exe+0x4b692b",
+              "names": [
+                ".?AVCocosUIHandler@Messiah@@"
+              ]
+            }
+          ]
+        },
+        {
+          "stack_id": 2,
+          "bytes": 69632,
+          "native_spans": [
+            "between_project_calls"
+          ],
+          "mapped_frames": [
+            {
+              "frame": "Game_x64h.exe+0x239497c",
+              "names": [
+                ".?AVFlyweightPipeline@Messiah@@"
+              ]
+            },
+            {
+              "frame": "Game_x64h.exe+0xb4887c",
+              "names": [
+                ".?AVUIShowRoomElement@Messiah@@"
+              ]
+            },
+            {
+              "frame": "Game_x64h.exe+0x4b692b",
+              "names": [
+                ".?AVCocosUIHandler@Messiah@@"
+              ]
+            }
+          ]
+        },
+        {
+          "stack_id": 3,
+          "bytes": 294912,
+          "native_spans": [
+            "between_project_calls"
+          ],
+          "mapped_frames": [
+            {
+              "frame": "Game_x64h.exe+0xb4adee",
+              "names": [
+                ".?AVUITextElement@Messiah@@"
+              ]
+            },
+            {
+              "frame": "Game_x64h.exe+0x4b73cf",
+              "names": [
+                ".?AVCocosUIHandler@Messiah@@"
+              ]
+            }
+          ]
+        }
+      ],
+      "bind_stacks": [
+        {
+          "stack": [
+            "ntdll.dll+0xbd784",
+            "Game_x64h.exe+0xf16b84",
+            "Game_x64h.exe+0x844e4e",
+            "Game_x64h.exe+0x5814e2",
+            "Game_x64h.exe+0x57e93b",
+            "Game_x64h.exe+0x57f7ff",
+            "Game_x64h.exe+0x57f2a5",
+            "Game_x64h.exe+0x57dd52",
+            "Game_x64h.exe+0x7dc8a6",
+            "Game_x64h.exe+0x7c9a4d",
+            "Game_x64h.exe+0x7ca3e3",
+            "Game_x64h.exe+0x7ca9bd",
+            "Game_x64h.exe+0x79bab2",
+            "Game_x64h.exe+0x7e819c",
+            "Game_x64h.exe+0x7e71dd",
+            "Game_x64h.exe+0x7dc325",
+            "Game_x64h.exe+0x7c9a4d",
+            "Game_x64h.exe+0x848183",
+            "Game_x64h.exe+0x847d04",
+            "Game_x64h.exe+0x7c9b75",
+            "Game_x64h.exe+0x7caa18",
+            "Game_x64h.exe+0x5f3969",
+            "Game_x64h.exe+0x5f3a76",
+            "Game_x64h.exe+0x5f3b83",
+            "Game_x64h.exe+0x606163",
+            "Game_x64h.exe+0x610bc5",
+            "Game_x64h.exe+0x606049",
+            "Game_x64h.exe+0x606d45",
+            "Game_x64h.exe+0x60711a",
+            "Game_x64h.exe+0x5d258f",
+            "Game_x64h.exe+0x8985eb",
+            "Game_x64h.exe+0x606163",
+            "Game_x64h.exe+0x610bc5",
+            "Game_x64h.exe+0x606049",
+            "Game_x64h.exe+0x606d45",
+            "Game_x64h.exe+0x60711a",
+            "Game_x64h.exe+0x5d258f",
+            "Game_x64h.exe+0x6000c4",
+            "Game_x64h.exe+0x658043",
+            "Game_x64h.exe+0x6569e0",
+            "Game_x64h.exe+0x5cccca",
+            "Game_x64h.exe+0x2e0c13",
+            "Game_x64h.exe+0x59a591",
+            "Game_x64h.exe+0x598f3a",
+            "Game_x64h.exe+0x7cc342",
+            "Game_x64h.exe+0x5992f9",
+            "Game_x64h.exe+0x7cb7fd",
+            "Game_x64h.exe+0x7ca613",
+            "Game_x64h.exe+0x7ca9bd",
+            "Game_x64h.exe+0x7d51b8",
+            "Game_x64h.exe+0x7c9a4d",
+            "Game_x64h.exe+0x848183",
+            "Game_x64h.exe+0x847d04",
+            "Game_x64h.exe+0x7c9b75",
+            "Game_x64h.exe+0x7caa18",
+            "Game_x64h.exe+0x864c60",
+            "Game_x64h.exe+0x2e2062",
+            "Game_x64h.exe+0x59a591",
+            "Game_x64h.exe+0x598f3a",
+            "Game_x64h.exe+0x7cc342",
+            "Game_x64h.exe+0x5992f9",
+            "Game_x64h.exe+0x7cb7fd",
+            "Game_x64h.exe+0x7ca613",
+            "Game_x64h.exe+0x7ca9bd",
+            "Game_x64h.exe+0x7d4ada",
+            "Game_x64h.exe+0x7c9a4d",
+            "Game_x64h.exe+0x848183",
+            "Game_x64h.exe+0x847d04",
+            "Game_x64h.exe+0x7c9b75",
+            "Game_x64h.exe+0x7caa18",
+            "Game_x64h.exe+0x85bd3f",
+            "Game_x64h.exe+0x85fae8",
+            "Game_x64h.exe+0x34024d",
+            "Game_x64h.exe+0x2071ed",
+            "Game_x64h.exe+0x33b5aa",
+            "Game_x64h.exe+0x20d69c",
+            "Game_x64h.exe+0x337dbec",
+            "Game_x64h.exe+0x175ff97",
+            "Game_x64h.exe+0x8bc4bd",
+            "Game_x64h.exe+0x85d10e",
+            "KERNEL32.DLL+0x153e0",
+            "ntdll.dll+0x485b"
+          ],
+          "sum_B": 1520,
+          "blocks": 1,
+          "actions": [
+            "bind_tasks"
+          ],
+          "mapped_frames": [
+            {
+              "frame": "Game_x64h.exe+0x5f3b83",
+              "names": [
+                "__call"
+              ]
+            },
+            {
+              "frame": "Game_x64h.exe+0x8985eb",
+              "names": [
+                "xpcall"
+              ]
+            },
+            {
+              "frame": "Game_x64h.exe+0x2e0c13",
+              "names": [
+                ".?AU?$caller_py_function_impl@U?$caller@P8black_box@framecore@@EAAXPEAU_object@@@ZUdefault_call_policies@python@boost@@U?$vector3@XAEAVblack_box@framecore@@PEAU_object@@@mpl@6@@detail@python@boost@@@objects@python@boost@@"
+              ]
+            },
+            {
+              "frame": "Game_x64h.exe+0x2e2062",
+              "names": [
+                ".?AU?$caller_py_function_impl@U?$caller@P6APEAU_object@@PEAU1@0@ZUdefault_call_policies@python@boost@@U?$vector3@PEAU_object@@PEAU1@PEAU1@@mpl@4@@detail@python@boost@@@objects@python@boost@@"
+              ]
+            }
+          ]
+        },
+        {
+          "stack": [
+            "ntdll.dll+0xbd784",
+            "Game_x64h.exe+0xf16b84",
+            "Game_x64h.exe+0xf1f8ad",
+            "Game_x64h.exe+0x894043",
+            "Game_x64h.exe+0x896422",
+            "Game_x64h.exe+0x899c61",
+            "Game_x64h.exe+0x60fd1f",
+            "Game_x64h.exe+0x61191a",
+            "Game_x64h.exe+0x606049",
+            "Game_x64h.exe+0x606d45",
+            "Game_x64h.exe+0x60711a",
+            "Game_x64h.exe+0x5d258f",
+            "Game_x64h.exe+0x8985eb",
+            "Game_x64h.exe+0x606163",
+            "Game_x64h.exe+0x610bc5",
+            "Game_x64h.exe+0x606049",
+            "Game_x64h.exe+0x606d45",
+            "Game_x64h.exe+0x60711a",
+            "Game_x64h.exe+0x5d258f",
+            "Game_x64h.exe+0x6000c4",
+            "Game_x64h.exe+0x658043",
+            "Game_x64h.exe+0x6569e0",
+            "Game_x64h.exe+0x5cccca",
+            "Game_x64h.exe+0x2e0c13",
+            "Game_x64h.exe+0x59a591",
+            "Game_x64h.exe+0x598f3a",
+            "Game_x64h.exe+0x7cc342",
+            "Game_x64h.exe+0x5992f9",
+            "Game_x64h.exe+0x7cb7fd",
+            "Game_x64h.exe+0x7ca613",
+            "Game_x64h.exe+0x7ca9bd",
+            "Game_x64h.exe+0x7d51b8",
+            "Game_x64h.exe+0x7c9a4d",
+            "Game_x64h.exe+0x848183",
+            "Game_x64h.exe+0x847d04",
+            "Game_x64h.exe+0x7c9b75",
+            "Game_x64h.exe+0x7caa18",
+            "Game_x64h.exe+0x864c60",
+            "Game_x64h.exe+0x2e2062",
+            "Game_x64h.exe+0x59a591",
+            "Game_x64h.exe+0x598f3a",
+            "Game_x64h.exe+0x7cc342",
+            "Game_x64h.exe+0x5992f9",
+            "Game_x64h.exe+0x7cb7fd",
+            "Game_x64h.exe+0x7ca613",
+            "Game_x64h.exe+0x7ca9bd",
+            "Game_x64h.exe+0x7d4ada",
+            "Game_x64h.exe+0x7c9a4d",
+            "Game_x64h.exe+0x848183",
+            "Game_x64h.exe+0x847d04",
+            "Game_x64h.exe+0x7c9b75",
+            "Game_x64h.exe+0x7caa18",
+            "Game_x64h.exe+0x85bd3f",
+            "Game_x64h.exe+0x85fae8",
+            "Game_x64h.exe+0x34024d",
+            "Game_x64h.exe+0x2071ed",
+            "Game_x64h.exe+0x33b5aa",
+            "Game_x64h.exe+0x20d69c",
+            "Game_x64h.exe+0x337dbec",
+            "Game_x64h.exe+0x175ff97",
+            "Game_x64h.exe+0x8bc4bd",
+            "Game_x64h.exe+0x85d10e",
+            "KERNEL32.DLL+0x153e0",
+            "ntdll.dll+0x485b"
+          ],
+          "sum_B": 336,
+          "blocks": 7,
+          "actions": [
+            "bind_start",
+            "bind_research",
+            "bind_retry_profile",
+            "bind_density",
+            "bind_tasks",
+            "bind_buy",
+            "bind_prepare"
+          ],
+          "mapped_frames": [
+            {
+              "frame": "Game_x64h.exe+0x8985eb",
+              "names": [
+                "xpcall"
+              ]
+            },
+            {
+              "frame": "Game_x64h.exe+0x2e0c13",
+              "names": [
+                ".?AU?$caller_py_function_impl@U?$caller@P8black_box@framecore@@EAAXPEAU_object@@@ZUdefault_call_policies@python@boost@@U?$vector3@XAEAVblack_box@framecore@@PEAU_object@@@mpl@6@@detail@python@boost@@@objects@python@boost@@"
+              ]
+            },
+            {
+              "frame": "Game_x64h.exe+0x2e2062",
+              "names": [
+                ".?AU?$caller_py_function_impl@U?$caller@P6APEAU_object@@PEAU1@0@ZUdefault_call_policies@python@boost@@U?$vector3@PEAU_object@@PEAU1@PEAU1@@mpl@4@@detail@python@boost@@@objects@python@boost@@"
+              ]
+            }
+          ]
+        },
+        {
+          "stack": [
+            "ntdll.dll+0xbd784",
+            "Game_x64h.exe+0xf16b84",
+            "Game_x64h.exe+0xf1f8ad",
+            "Game_x64h.exe+0x894043",
+            "Game_x64h.exe+0x896422",
+            "Game_x64h.exe+0x899af2",
+            "Game_x64h.exe+0x899c29",
+            "Game_x64h.exe+0x60fd60",
+            "Game_x64h.exe+0x61191a",
+            "Game_x64h.exe+0x606049",
+            "Game_x64h.exe+0x606d45",
+            "Game_x64h.exe+0x60711a",
+            "Game_x64h.exe+0x5d258f",
+            "Game_x64h.exe+0x8985eb",
+            "Game_x64h.exe+0x606163",
+            "Game_x64h.exe+0x610bc5",
+            "Game_x64h.exe+0x606049",
+            "Game_x64h.exe+0x606d45",
+            "Game_x64h.exe+0x60711a",
+            "Game_x64h.exe+0x5d258f",
+            "Game_x64h.exe+0x6000c4",
+            "Game_x64h.exe+0x658043",
+            "Game_x64h.exe+0x6569e0",
+            "Game_x64h.exe+0x5cccca",
+            "Game_x64h.exe+0x2e0c13",
+            "Game_x64h.exe+0x59a591",
+            "Game_x64h.exe+0x598f3a",
+            "Game_x64h.exe+0x7cc342",
+            "Game_x64h.exe+0x5992f9",
+            "Game_x64h.exe+0x7cb7fd",
+            "Game_x64h.exe+0x7ca613",
+            "Game_x64h.exe+0x7ca9bd",
+            "Game_x64h.exe+0x7d51b8",
+            "Game_x64h.exe+0x7c9a4d",
+            "Game_x64h.exe+0x848183",
+            "Game_x64h.exe+0x847d04",
+            "Game_x64h.exe+0x7c9b75",
+            "Game_x64h.exe+0x7caa18",
+            "Game_x64h.exe+0x864c60",
+            "Game_x64h.exe+0x2e2062",
+            "Game_x64h.exe+0x59a591",
+            "Game_x64h.exe+0x598f3a",
+            "Game_x64h.exe+0x7cc342",
+            "Game_x64h.exe+0x5992f9",
+            "Game_x64h.exe+0x7cb7fd",
+            "Game_x64h.exe+0x7ca613",
+            "Game_x64h.exe+0x7ca9bd",
+            "Game_x64h.exe+0x7d4ada",
+            "Game_x64h.exe+0x7c9a4d",
+            "Game_x64h.exe+0x848183",
+            "Game_x64h.exe+0x847d04",
+            "Game_x64h.exe+0x7c9b75",
+            "Game_x64h.exe+0x7caa18",
+            "Game_x64h.exe+0x85bd3f",
+            "Game_x64h.exe+0x85fae8",
+            "Game_x64h.exe+0x34024d",
+            "Game_x64h.exe+0x2071ed",
+            "Game_x64h.exe+0x33b5aa",
+            "Game_x64h.exe+0x20d69c",
+            "Game_x64h.exe+0x337dbec",
+            "Game_x64h.exe+0x175ff97",
+            "Game_x64h.exe+0x8bc4bd",
+            "Game_x64h.exe+0x85d10e",
+            "KERNEL32.DLL+0x153e0",
+            "ntdll.dll+0x485b"
+          ],
+          "sum_B": 280,
+          "blocks": 7,
+          "actions": [
+            "bind_start",
+            "bind_research",
+            "bind_retry_profile",
+            "bind_density",
+            "bind_tasks",
+            "bind_buy",
+            "bind_prepare"
+          ],
+          "mapped_frames": [
+            {
+              "frame": "Game_x64h.exe+0x8985eb",
+              "names": [
+                "xpcall"
+              ]
+            },
+            {
+              "frame": "Game_x64h.exe+0x2e0c13",
+              "names": [
+                ".?AU?$caller_py_function_impl@U?$caller@P8black_box@framecore@@EAAXPEAU_object@@@ZUdefault_call_policies@python@boost@@U?$vector3@XAEAVblack_box@framecore@@PEAU_object@@@mpl@6@@detail@python@boost@@@objects@python@boost@@"
+              ]
+            },
+            {
+              "frame": "Game_x64h.exe+0x2e2062",
+              "names": [
+                ".?AU?$caller_py_function_impl@U?$caller@P6APEAU_object@@PEAU1@0@ZUdefault_call_policies@python@boost@@U?$vector3@PEAU_object@@PEAU1@PEAU1@@mpl@4@@detail@python@boost@@@objects@python@boost@@"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "arm": "修后解析",
+      "direct_commit": [
+        {
+          "stack_id": 1,
+          "bytes": 208896,
+          "native_spans": [
+            "between_project_calls"
+          ],
+          "mapped_frames": [
+            {
+              "frame": "Game_x64h.exe+0xb4887c",
+              "names": [
+                ".?AVUIShowRoomElement@Messiah@@"
+              ]
+            },
+            {
+              "frame": "Game_x64h.exe+0x4b692b",
+              "names": [
+                ".?AVCocosUIHandler@Messiah@@"
+              ]
+            }
+          ]
+        },
+        {
+          "stack_id": 2,
+          "bytes": 135168,
+          "native_spans": [
+            "between_project_calls"
+          ],
+          "mapped_frames": [
+            {
+              "frame": "Game_x64h.exe+0x239497c",
+              "names": [
+                ".?AVFlyweightPipeline@Messiah@@"
+              ]
+            },
+            {
+              "frame": "Game_x64h.exe+0xb4887c",
+              "names": [
+                ".?AVUIShowRoomElement@Messiah@@"
+              ]
+            },
+            {
+              "frame": "Game_x64h.exe+0x4b692b",
+              "names": [
+                ".?AVCocosUIHandler@Messiah@@"
+              ]
+            }
+          ]
+        },
+        {
+          "stack_id": 3,
+          "bytes": 294912,
+          "native_spans": [
+            "between_project_calls"
+          ],
+          "mapped_frames": [
+            {
+              "frame": "Game_x64h.exe+0xb4adee",
+              "names": [
+                ".?AVUITextElement@Messiah@@"
+              ]
+            },
+            {
+              "frame": "Game_x64h.exe+0x4b73cf",
+              "names": [
+                ".?AVCocosUIHandler@Messiah@@"
+              ]
+            }
+          ]
+        }
+      ],
+      "bind_stacks": []
+    }
+  ],
+  "stable_bytes_matched_by_exact_full_stack_minimum": 1564605,
+  "largest_common": [
+    {
+      "before_B": 99239,
+      "after_B": 99239,
+      "mapped_frames": [
+        {
+          "frame": "Game_x64h.exe+0xb4887c",
+          "names": [
+            ".?AVUIShowRoomElement@Messiah@@"
+          ]
+        },
+        {
+          "frame": "Game_x64h.exe+0x4b692b",
+          "names": [
+            ".?AVCocosUIHandler@Messiah@@"
+          ]
+        }
+      ],
+      "stack": [
+        "ntdll.dll+0xbd784",
+        "Game_x64h.exe+0xf16b84",
+        "Game_x64h.exe+0xee699b",
+        "Game_x64h.exe+0x1745b2e",
+        "Game_x64h.exe+0x343aad7",
+        "Game_x64h.exe+0x343aa1a",
+        "Game_x64h.exe+0x33a4cc",
+        "Game_x64h.exe+0x239506c",
+        "Game_x64h.exe+0x236db5e",
+        "Game_x64h.exe+0xd04db1",
+        "Game_x64h.exe+0xb4887c",
+        "Game_x64h.exe+0x4df05e",
+        "Game_x64h.exe+0x4b692b",
+        "Game_x64h.exe+0x4e1ac6",
+        "Game_x64h.exe+0x3966a3",
+        "Game_x64h.exe+0x88a017",
+        "Game_x64h.exe+0x340289",
+        "Game_x64h.exe+0x33b1ce",
+        "Game_x64h.exe+0x20d821",
+        "Game_x64h.exe+0x33b8bd",
+        "Game_x64h.exe+0x20d69c",
+        "Game_x64h.exe+0x20d0cb",
+        "Game_x64h.exe+0x8bc311",
+        "Game_x64h.exe+0x85d10e",
+        "KERNEL32.DLL+0x153e0",
+        "ntdll.dll+0x485b"
+      ]
+    },
+    {
+      "before_B": 92364,
+      "after_B": 92364,
+      "mapped_frames": [
+        {
+          "frame": "Game_x64h.exe+0x3ae4af",
+          "names": [
+            ".?AVMeshResource@Messiah@@",
+            ".?AVMeshCargo@FbxMessiahConvert@Messiah@@"
+          ]
+        },
+        {
+          "frame": "Game_x64h.exe+0xa66e13",
+          "names": [
+            ".?AVLocalRepositoryProvider@Messiah@@"
+          ]
+        },
+        {
+          "frame": "Game_x64h.exe+0x8bc0c3",
+          "names": [
+            ".?AVWorkThread@PooledDispatchService@Messiah@@"
+          ]
+        }
+      ],
+      "stack": [
+        "ntdll.dll+0xbd784",
+        "Game_x64h.exe+0xf16b84",
+        "Game_x64h.exe+0xee699b",
+        "Game_x64h.exe+0x1745b2e",
+        "Game_x64h.exe+0x2a62ab",
+        "Game_x64h.exe+0x187d845",
+        "Game_x64h.exe+0x187dd7a",
+        "Game_x64h.exe+0x3ae4af",
+        "Game_x64h.exe+0x87182d",
+        "Game_x64h.exe+0xa66e13",
+        "Game_x64h.exe+0x871a29",
+        "Game_x64h.exe+0x34029d",
+        "Game_x64h.exe+0x2071ed",
+        "Game_x64h.exe+0x20d69c",
+        "Game_x64h.exe+0x337dbec",
+        "Game_x64h.exe+0x175ff97",
+        "Game_x64h.exe+0x8bc0c3",
+        "Game_x64h.exe+0x85d10e",
+        "KERNEL32.DLL+0x153e0",
+        "ntdll.dll+0x485b"
+      ]
+    },
+    {
+      "before_B": 92277,
+      "after_B": 92277,
+      "mapped_frames": [
+        {
+          "frame": "Game_x64h.exe+0x3ae39f",
+          "names": [
+            ".?AVMeshResource@Messiah@@",
+            ".?AVMeshCargo@FbxMessiahConvert@Messiah@@"
+          ]
+        },
+        {
+          "frame": "Game_x64h.exe+0xa66e13",
+          "names": [
+            ".?AVLocalRepositoryProvider@Messiah@@"
+          ]
+        },
+        {
+          "frame": "Game_x64h.exe+0x8bc0c3",
+          "names": [
+            ".?AVWorkThread@PooledDispatchService@Messiah@@"
+          ]
+        }
+      ],
+      "stack": [
+        "ntdll.dll+0xbd784",
+        "Game_x64h.exe+0xf16b84",
+        "Game_x64h.exe+0xefd779",
+        "Game_x64h.exe+0x37e01e",
+        "Game_x64h.exe+0x3ae325",
+        "Game_x64h.exe+0x3ae39f",
+        "Game_x64h.exe+0x87182d",
+        "Game_x64h.exe+0xa66e13",
+        "Game_x64h.exe+0x871a29",
+        "Game_x64h.exe+0x34029d",
+        "Game_x64h.exe+0x2071ed",
+        "Game_x64h.exe+0x20d69c",
+        "Game_x64h.exe+0x337dbec",
+        "Game_x64h.exe+0x175ff97",
+        "Game_x64h.exe+0x8bc0c3",
+        "Game_x64h.exe+0x85d10e",
+        "KERNEL32.DLL+0x153e0",
+        "ntdll.dll+0x485b"
+      ]
+    },
+    {
+      "before_B": 65559,
+      "after_B": 65559,
+      "mapped_frames": [
+        {
+          "frame": "Game_x64h.exe+0x8bc0c3",
+          "names": [
+            ".?AVWorkThread@PooledDispatchService@Messiah@@"
+          ]
+        }
+      ],
+      "stack": [
+        "ntdll.dll+0xbd784",
+        "Game_x64h.exe+0xf16b84",
+        "Game_x64h.exe+0xefd779",
+        "Game_x64h.exe+0x3412ee",
+        "Game_x64h.exe+0x888df7",
+        "Game_x64h.exe+0x888d36",
+        "Game_x64h.exe+0x34093f",
+        "Game_x64h.exe+0x20da67",
+        "Game_x64h.exe+0x20d69c",
+        "Game_x64h.exe+0x337dbec",
+        "Game_x64h.exe+0x175ff97",
+        "Game_x64h.exe+0x8bc0c3",
+        "Game_x64h.exe+0x85d10e",
+        "KERNEL32.DLL+0x153e0",
+        "ntdll.dll+0x485b"
+      ]
+    },
+    {
+      "before_B": 41920,
+      "after_B": 42960,
+      "mapped_frames": [
+        {
+          "frame": "Game_x64h.exe+0x8bc0c3",
+          "names": [
+            ".?AVWorkThread@PooledDispatchService@Messiah@@"
+          ]
+        }
+      ],
+      "stack": [
+        "ntdll.dll+0xbd784",
+        "d3d11.dll+0x24a2c",
+        "d3d11.dll+0xf8d7a",
+        "d3d11.dll+0xed6c2",
+        "d3d11.dll+0xed5aa",
+        "d3d11.dll+0x1860ce",
+        "Game_x64h.exe+0x246e8f",
+        "Game_x64h.exe+0x246039",
+        "Game_x64h.exe+0x34095b",
+        "Game_x64h.exe+0x20da67",
+        "Game_x64h.exe+0x20d69c",
+        "Game_x64h.exe+0x337dbec",
+        "Game_x64h.exe+0x175ff97",
+        "Game_x64h.exe+0x8bc0c3",
+        "Game_x64h.exe+0x85d10e",
+        "KERNEL32.DLL+0x153e0",
+        "ntdll.dll+0x485b"
+      ]
+    },
+    {
+      "before_B": 39680,
+      "after_B": 39680,
+      "mapped_frames": [
+        {
+          "frame": "Game_x64h.exe+0xb4887c",
+          "names": [
+            ".?AVUIShowRoomElement@Messiah@@"
+          ]
+        },
+        {
+          "frame": "Game_x64h.exe+0x4b692b",
+          "names": [
+            ".?AVCocosUIHandler@Messiah@@"
+          ]
+        }
+      ],
+      "stack": [
+        "ntdll.dll+0xbd784",
+        "Game_x64h.exe+0xf16b84",
+        "Game_x64h.exe+0xee699b",
+        "Game_x64h.exe+0x33ed754",
+        "Game_x64h.exe+0x343ae35",
+        "Game_x64h.exe+0x343b123",
+        "Game_x64h.exe+0xee7139",
+        "Game_x64h.exe+0x343ad6f",
+        "Game_x64h.exe+0x343aafc",
+        "Game_x64h.exe+0x343aa1a",
+        "Game_x64h.exe+0x33a4cc",
+        "Game_x64h.exe+0x239506c",
+        "Game_x64h.exe+0x236db5e",
+        "Game_x64h.exe+0xd04db1",
+        "Game_x64h.exe+0xb4887c",
+        "Game_x64h.exe+0x4df05e",
+        "Game_x64h.exe+0x4b692b",
+        "Game_x64h.exe+0x4e1ac6",
+        "Game_x64h.exe+0x3966a3",
+        "Game_x64h.exe+0x88a017",
+        "Game_x64h.exe+0x340289",
+        "Game_x64h.exe+0x33b1ce",
+        "Game_x64h.exe+0x20d821",
+        "Game_x64h.exe+0x33b8bd",
+        "Game_x64h.exe+0x20d69c",
+        "Game_x64h.exe+0x20d0cb",
+        "Game_x64h.exe+0x8bc311",
+        "Game_x64h.exe+0x85d10e",
+        "KERNEL32.DLL+0x153e0",
+        "ntdll.dll+0x485b"
+      ]
+    },
+    {
+      "before_B": 26040,
+      "after_B": 26040,
+      "mapped_frames": [
+        {
+          "frame": "Game_x64h.exe+0x27bbbf",
+          "names": [
+            ".?AV?$D3D11Device@$00$00@Messiah@@"
+          ]
+        },
+        {
+          "frame": "Game_x64h.exe+0x2f5f3e",
+          "names": [
+            ".?AV?$TFixedDynamicVertexBuffer@UVF_P3F_C4B_T2F_T2F@Messiah@@$03@Messiah@@"
+          ]
+        },
+        {
+          "frame": "Game_x64h.exe+0x8bc0c3",
+          "names": [
+            ".?AVWorkThread@PooledDispatchService@Messiah@@"
+          ]
+        }
+      ],
+      "stack": [
+        "ntdll.dll+0xbd784",
+        "nvwgf2umx.dll+0xed6a78",
+        "nvwgf2umx.dll+0x13c4f2",
+        "nvwgf2umx.dll+0x59ae92",
+        "nvwgf2umx.dll+0x591dab",
+        "d3d11.dll+0x29759",
+        "d3d11.dll+0x290d5",
+        "d3d11.dll+0x87ad1",
+        "d3d11.dll+0x36f6e",
+        "d3d11.dll+0x2a9f4",
+        "d3d11.dll+0x2ac06",
+        "d3d11.dll+0x2afbd",
+        "d3d11.dll+0x2b442",
+        "d3d11.dll+0x2bf5a",
+        "d3d11.dll+0x2bda8",
+        "Game_x64h.exe+0x27bbbf",
+        "Game_x64h.exe+0x2f5f3e",
+        "Game_x64h.exe+0x34a21e",
+        "Game_x64h.exe+0x205e14",
+        "Game_x64h.exe+0x34095b",
+        "Game_x64h.exe+0x20da67",
+        "Game_x64h.exe+0x20d69c",
+        "Game_x64h.exe+0x337dbec",
+        "Game_x64h.exe+0x175ff97",
+        "Game_x64h.exe+0x8bc0c3",
+        "Game_x64h.exe+0x85d10e",
+        "KERNEL32.DLL+0x153e0",
+        "ntdll.dll+0x485b"
+      ]
+    },
+    {
+      "before_B": 23383,
+      "after_B": 23383,
+      "mapped_frames": [
+        {
+          "frame": "Game_x64h.exe+0x1fc382",
+          "names": [
+            ".?AU?$_delegate_interface_object@P8SkeletonComponent@Messiah@@EAAXPEAVIEntity@2@@_EU?$decl_caller@P8SkeletonComponent@Messiah@@EAAXPEAVIEntity@2@@_E$H?_OnLodModelBlendFinished@12@IEAAX0@ZA@@2@@Messiah@@"
+          ]
+        }
+      ],
+      "stack": [
+        "ntdll.dll+0xbd784",
+        "Game_x64h.exe+0xf16b84",
+        "Game_x64h.exe+0xefd779",
+        "Game_x64h.exe+0x1f5ba9",
+        "Game_x64h.exe+0x1f5d10",
+        "Game_x64h.exe+0x67c5e3",
+        "Game_x64h.exe+0x3a5b6e",
+        "Game_x64h.exe+0x3a3a42",
+        "Game_x64h.exe+0x1fc382",
+        "Game_x64h.exe+0x3c37ba",
+        "Game_x64h.exe+0x3c3213",
+        "Game_x64h.exe+0x234535",
+        "Game_x64h.exe+0x72402c",
+        "Game_x64h.exe+0x724601",
+        "Game_x64h.exe+0x340295",
+        "Game_x64h.exe+0x33b1ce",
+        "Game_x64h.exe+0x20d821",
+        "Game_x64h.exe+0x33b8bd",
+        "Game_x64h.exe+0x20d69c",
+        "Game_x64h.exe+0x337dbec",
+        "Game_x64h.exe+0x175ff97",
+        "Game_x64h.exe+0x8bc4bd",
+        "Game_x64h.exe+0x17c0816",
+        "Game_x64h.exe+0x855909",
+        "Game_x64h.exe+0x1745807",
+        "Game_x64h.exe+0xee6be6",
+        "KERNEL32.DLL+0x153e0",
+        "ntdll.dll+0x485b"
+      ]
+    },
+    {
+      "before_B": 20183,
+      "after_B": 20183,
+      "mapped_frames": [
+        {
+          "frame": "Game_x64h.exe+0x1fc3a6",
+          "names": [
+            ".?AU?$_delegate_interface_object@P8SkeletonComponent@Messiah@@EAAXPEAVIEntity@2@@_EU?$decl_caller@P8SkeletonComponent@Messiah@@EAAXPEAVIEntity@2@@_E$H?_OnLodSubModelChanged@12@IEAAX0@ZA@@2@@Messiah@@"
+          ]
+        }
+      ],
+      "stack": [
+        "ntdll.dll+0xbd784",
+        "Game_x64h.exe+0xf16b84",
+        "Game_x64h.exe+0xefd779",
+        "Game_x64h.exe+0x1f561e",
+        "Game_x64h.exe+0x1f6790",
+        "Game_x64h.exe+0x1f66d6",
+        "Game_x64h.exe+0x67c782",
+        "Game_x64h.exe+0x3a5b6e",
+        "Game_x64h.exe+0x3a3a42",
+        "Game_x64h.exe+0x1fc3a6",
+        "Game_x64h.exe+0x3c3af9",
+        "Game_x64h.exe+0x3c3263",
+        "Game_x64h.exe+0x234535",
+        "Game_x64h.exe+0x7240c6",
+        "Game_x64h.exe+0x7245b4",
+        "Game_x64h.exe+0x34024d",
+        "Game_x64h.exe+0x33b1ce",
+        "Game_x64h.exe+0x20d821",
+        "Game_x64h.exe+0x33b8bd",
+        "Game_x64h.exe+0x20d69c",
+        "Game_x64h.exe+0x337dbec",
+        "Game_x64h.exe+0x175ff97",
+        "Game_x64h.exe+0x8bc4bd",
+        "Game_x64h.exe+0x17c0816",
+        "Game_x64h.exe+0x855909",
+        "Game_x64h.exe+0x1745807",
+        "Game_x64h.exe+0xee6be6",
+        "KERNEL32.DLL+0x153e0",
+        "ntdll.dll+0x485b"
+      ]
+    },
+    {
+      "before_B": 20183,
+      "after_B": 20183,
+      "mapped_frames": [
+        {
+          "frame": "Game_x64h.exe+0x1fc382",
+          "names": [
+            ".?AU?$_delegate_interface_object@P8SkeletonComponent@Messiah@@EAAXPEAVIEntity@2@@_EU?$decl_caller@P8SkeletonComponent@Messiah@@EAAXPEAVIEntity@2@@_E$H?_OnLodModelBlendFinished@12@IEAAX0@ZA@@2@@Messiah@@"
+          ]
+        }
+      ],
+      "stack": [
+        "ntdll.dll+0xbd784",
+        "Game_x64h.exe+0xf16b84",
+        "Game_x64h.exe+0xefd779",
+        "Game_x64h.exe+0x1f561e",
+        "Game_x64h.exe+0x1f6790",
+        "Game_x64h.exe+0x1f66d6",
+        "Game_x64h.exe+0x67c782",
+        "Game_x64h.exe+0x3a5b6e",
+        "Game_x64h.exe+0x3a3a42",
+        "Game_x64h.exe+0x1fc382",
+        "Game_x64h.exe+0x3c37ba",
+        "Game_x64h.exe+0x3c3213",
+        "Game_x64h.exe+0x234535",
+        "Game_x64h.exe+0x72402c",
+        "Game_x64h.exe+0x724601",
+        "Game_x64h.exe+0x340295",
+        "Game_x64h.exe+0x33b1ce",
+        "Game_x64h.exe+0x20d821",
+        "Game_x64h.exe+0x33b8bd",
+        "Game_x64h.exe+0x20d69c",
+        "Game_x64h.exe+0x337dbec",
+        "Game_x64h.exe+0x175ff97",
+        "Game_x64h.exe+0x8bc4bd",
+        "Game_x64h.exe+0x17c0816",
+        "Game_x64h.exe+0x855909",
+        "Game_x64h.exe+0x1745807",
+        "Game_x64h.exe+0xee6be6",
+        "KERNEL32.DLL+0x153e0",
+        "ntdll.dll+0x485b"
+      ]
+    },
+    {
+      "before_B": 18600,
+      "after_B": 18600,
+      "mapped_frames": [
+        {
+          "frame": "Game_x64h.exe+0x27bbbf",
+          "names": [
+            ".?AV?$D3D11Device@$00$00@Messiah@@"
+          ]
+        },
+        {
+          "frame": "Game_x64h.exe+0x2f2121",
+          "names": [
+            ".?AV?$TDynamicVertexBuffer@UVF_P3F_C4B_T2F_T2F@Messiah@@@Messiah@@",
+            ".?AV?$TDynamicVertexBuffer@UVF_P3F_T2F_T3F@Messiah@@@Messiah@@"
+          ]
+        },
+        {
+          "frame": "Game_x64h.exe+0x8bc0c3",
+          "names": [
+            ".?AVWorkThread@PooledDispatchService@Messiah@@"
+          ]
+        }
+      ],
+      "stack": [
+        "ntdll.dll+0xbd784",
+        "nvwgf2umx.dll+0xed6a78",
+        "nvwgf2umx.dll+0x13c4f2",
+        "nvwgf2umx.dll+0x59ae92",
+        "nvwgf2umx.dll+0x591dab",
+        "d3d11.dll+0x29759",
+        "d3d11.dll+0x290d5",
+        "d3d11.dll+0x87ad1",
+        "d3d11.dll+0x36f6e",
+        "d3d11.dll+0x2a9f4",
+        "d3d11.dll+0x2ac06",
+        "d3d11.dll+0x2afbd",
+        "d3d11.dll+0x2b442",
+        "d3d11.dll+0x2bf5a",
+        "d3d11.dll+0x2bda8",
+        "Game_x64h.exe+0x27bbbf",
+        "Game_x64h.exe+0x2f2121",
+        "Game_x64h.exe+0x34a21e",
+        "Game_x64h.exe+0x205e14",
+        "Game_x64h.exe+0x34095b",
+        "Game_x64h.exe+0x20da67",
+        "Game_x64h.exe+0x20d69c",
+        "Game_x64h.exe+0x337dbec",
+        "Game_x64h.exe+0x175ff97",
+        "Game_x64h.exe+0x8bc0c3",
+        "Game_x64h.exe+0x85d10e",
+        "KERNEL32.DLL+0x153e0",
+        "ntdll.dll+0x485b"
+      ]
+    },
+    {
+      "before_B": 18520,
+      "after_B": 18520,
+      "mapped_frames": [],
+      "stack": [
+        "ntdll.dll+0xbd784",
+        "nvwgf2umx.dll+0xed6a78",
+        "nvwgf2umx.dll+0x13c4f2",
+        "nvwgf2umx.dll+0x59ae92",
+        "nvwgf2umx.dll+0x591dab",
+        "d3d11.dll+0x29759",
+        "d3d11.dll+0x290d5",
+        "d3d11.dll+0x87ad1",
+        "d3d11.dll+0x36f6e",
+        "d3d11.dll+0x2a9f4",
+        "d3d11.dll+0x2ac06",
+        "d3d11.dll+0x2afbd",
+        "d3d11.dll+0x2b442",
+        "d3d11.dll+0x2bf5a",
+        "d3d11.dll+0x2bda8",
+        "Game_x64h.exe+0x2f1471",
+        "Game_x64h.exe+0x34029d",
+        "Game_x64h.exe+0x2071ed",
+        "Game_x64h.exe+0x33b5aa",
+        "Game_x64h.exe+0x20d69c",
+        "Game_x64h.exe+0x337dbec",
+        "Game_x64h.exe+0x175ff97",
+        "Game_x64h.exe+0x8bc4bd",
+        "Game_x64h.exe+0x85d10e",
+        "KERNEL32.DLL+0x153e0",
+        "ntdll.dll+0x485b"
+      ]
+    },
+    {
+      "before_B": 18520,
+      "after_B": 18520,
+      "mapped_frames": [],
+      "stack": [
+        "ntdll.dll+0xbd784",
+        "nvwgf2umx.dll+0xed6a78",
+        "nvwgf2umx.dll+0x13c4f2",
+        "nvwgf2umx.dll+0x59ae92",
+        "nvwgf2umx.dll+0x591dab",
+        "d3d11.dll+0x29759",
+        "d3d11.dll+0x290d5",
+        "d3d11.dll+0x87ad1",
+        "d3d11.dll+0x36f6e",
+        "d3d11.dll+0x2a9f4",
+        "d3d11.dll+0x2ac06",
+        "d3d11.dll+0x2afbd",
+        "d3d11.dll+0x2b442",
+        "d3d11.dll+0x2bf5a",
+        "d3d11.dll+0x2bda8",
+        "Game_x64h.exe+0x2f14f3",
+        "Game_x64h.exe+0x34029d",
+        "Game_x64h.exe+0x2071ed",
+        "Game_x64h.exe+0x33b5aa",
+        "Game_x64h.exe+0x20d69c",
+        "Game_x64h.exe+0x337dbec",
+        "Game_x64h.exe+0x175ff97",
+        "Game_x64h.exe+0x8bc4bd",
+        "Game_x64h.exe+0x85d10e",
+        "KERNEL32.DLL+0x153e0",
+        "ntdll.dll+0x485b"
+      ]
+    },
+    {
+      "before_B": 16971,
+      "after_B": 16971,
+      "mapped_frames": [
+        {
+          "frame": "Game_x64h.exe+0x3ae4af",
+          "names": [
+            ".?AVMeshResource@Messiah@@",
+            ".?AVMeshCargo@FbxMessiahConvert@Messiah@@"
+          ]
+        },
+        {
+          "frame": "Game_x64h.exe+0xa66e13",
+          "names": [
+            ".?AVLocalRepositoryProvider@Messiah@@"
+          ]
+        },
+        {
+          "frame": "Game_x64h.exe+0x8bc0c3",
+          "names": [
+            ".?AVWorkThread@PooledDispatchService@Messiah@@"
+          ]
+        }
+      ],
+      "stack": [
+        "ntdll.dll+0xbd784",
+        "Game_x64h.exe+0xf16b84",
+        "Game_x64h.exe+0xee699b",
+        "Game_x64h.exe+0x1745b2e",
+        "Game_x64h.exe+0x2dacb3",
+        "Game_x64h.exe+0x2dac0c",
+        "Game_x64h.exe+0x187d6b2",
+        "Game_x64h.exe+0x187e107",
+        "Game_x64h.exe+0x3ae4af",
+        "Game_x64h.exe+0x87182d",
+        "Game_x64h.exe+0xa66e13",
+        "Game_x64h.exe+0x871a29",
+        "Game_x64h.exe+0x34029d",
+        "Game_x64h.exe+0x2071ed",
+        "Game_x64h.exe+0x20d69c",
+        "Game_x64h.exe+0x337dbec",
+        "Game_x64h.exe+0x175ff97",
+        "Game_x64h.exe+0x8bc0c3",
+        "Game_x64h.exe+0x85d10e",
+        "KERNEL32.DLL+0x153e0",
+        "ntdll.dll+0x485b"
+      ]
+    },
+    {
+      "before_B": 16784,
+      "after_B": 16784,
+      "mapped_frames": [
+        {
+          "frame": "Game_x64h.exe+0x239497c",
+          "names": [
+            ".?AVFlyweightPipeline@Messiah@@"
+          ]
+        },
+        {
+          "frame": "Game_x64h.exe+0xb4887c",
+          "names": [
+            ".?AVUIShowRoomElement@Messiah@@"
+          ]
+        },
+        {
+          "frame": "Game_x64h.exe+0x4b692b",
+          "names": [
+            ".?AVCocosUIHandler@Messiah@@"
+          ]
+        }
+      ],
+      "stack": [
+        "ntdll.dll+0xbd784",
+        "Game_x64h.exe+0xf16b84",
+        "Game_x64h.exe+0xee699b",
+        "Game_x64h.exe+0x1a87a33",
+        "Game_x64h.exe+0x239497c",
+        "Game_x64h.exe+0xd0511a",
+        "Game_x64h.exe+0xb4887c",
+        "Game_x64h.exe+0x4df05e",
+        "Game_x64h.exe+0x4b692b",
+        "Game_x64h.exe+0x4e1ac6",
+        "Game_x64h.exe+0x3966a3",
+        "Game_x64h.exe+0x88a017",
+        "Game_x64h.exe+0x340289",
+        "Game_x64h.exe+0x33b1ce",
+        "Game_x64h.exe+0x20d821",
+        "Game_x64h.exe+0x33b8bd",
+        "Game_x64h.exe+0x20d69c",
+        "Game_x64h.exe+0x20d0cb",
+        "Game_x64h.exe+0x8bc311",
+        "Game_x64h.exe+0x85d10e",
+        "KERNEL32.DLL+0x153e0",
+        "ntdll.dll+0x485b"
+      ]
+    }
+  ]
+}

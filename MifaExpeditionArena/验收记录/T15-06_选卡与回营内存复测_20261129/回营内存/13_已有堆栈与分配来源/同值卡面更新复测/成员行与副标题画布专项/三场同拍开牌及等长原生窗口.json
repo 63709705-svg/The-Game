@@ -1,0 +1,2652 @@
+[
+  {
+    "run": "4e4a8365f49a480589e2c4cf7c2348de",
+    "pid": 91828,
+    "play": {
+      "run": "4e4a8365f49a480589e2c4cf7c2348de",
+      "pid": 91828,
+      "round": 1,
+      "hero_key": "134218426",
+      "players": "1",
+      "seed": "150628",
+      "enemy_models": "direct",
+      "shard_labels": "reuse",
+      "from_battle_tick": 8542,
+      "to_battle_tick": 8912,
+      "native_from_qpc_s": 51552.077483,
+      "native_to_qpc_s": 51572.1447511,
+      "before_private_MiB": 2028.1015625,
+      "after_private_MiB": 2028.49609375,
+      "delta_private_MiB": 0.39453125,
+      "native_phase_counts": {
+        "choice": 2,
+        "field": 16
+      },
+      "prior_choices": [
+        "UG_006",
+        "SP_003",
+        "UG_006",
+        "SP_003",
+        "SP_003",
+        "SP_003",
+        "UG_006",
+        "SP_003",
+        "AU_007",
+        "SP_003",
+        "EL_1",
+        "SP_003",
+        "UG_006",
+        "SP_003",
+        "SP_003",
+        "SP_003",
+        "UG_006",
+        "SP_003",
+        "SP_003",
+        "SP_003",
+        "EL_4",
+        "UG_006",
+        "SP_013",
+        "SP_013",
+        "SP_013",
+        "UG_006"
+      ],
+      "native_enemy_spawns": {
+        "101479/direct/reused=1": 1,
+        "203042/direct/reused=1": 41
+      },
+      "spells": {
+        "SP_003": 37,
+        "SP_013": 5
+      },
+      "native_pickups": 52,
+      "entered_choices": 2,
+      "unit_deaths": 43,
+      "movement_modes": {
+        "pickup": 18
+      },
+      "player_x_first_last": [
+        -1574.91,
+        -1705.49
+      ],
+      "player_y_first_last": [
+        -2618.97,
+        -1213.43
+      ],
+      "enemies_minmax": [
+        19,
+        28
+      ],
+      "projectiles_minmax": [
+        0,
+        2
+      ],
+      "particles_minmax": [
+        4,
+        22
+      ]
+    },
+    "coverage": {
+      "windows_qpc_s": [
+        51552.6619862,
+        51572.2963035
+      ],
+      "common_duration_s": 19.634317299998656,
+      "trigger_tick": 8542,
+      "meta": {
+        "enabled_qpc_s": 51552.5810432,
+        "stop_requested_qpc_s": 51574.4136237,
+        "etl_bytes": 126396977,
+        "stop_reason": "size_guard"
+      }
+    },
+    "menus": {
+      "25": {
+        "options": "SP_007,SP_013,UG_006",
+        "tick": 8634,
+        "first_choice_qpc_s": 51556.669852,
+        "pick": "SP_013",
+        "click_source": "ui",
+        "within_same_length_window": true,
+        "fully_in_trace": true,
+        "centered_400ms": {
+          "start_qpc_s": 51556.469852,
+          "end_qpc_s": 51556.869851999996,
+          "requests": {
+            "heap_expand_game_stack_2": {
+              "count": 31,
+              "bytes": 1137457,
+              "sizes_B": [
+                [
+                  6747,
+                  7
+                ],
+                [
+                  13847,
+                  1
+                ],
+                [
+                  20663,
+                  3
+                ],
+                [
+                  22819,
+                  2
+                ],
+                [
+                  25367,
+                  3
+                ],
+                [
+                  26263,
+                  1
+                ],
+                [
+                  28059,
+                  1
+                ],
+                [
+                  30383,
+                  1
+                ],
+                [
+                  41991,
+                  3
+                ],
+                [
+                  43023,
+                  3
+                ],
+                [
+                  51451,
+                  1
+                ],
+                [
+                  74975,
+                  1
+                ],
+                [
+                  77079,
+                  2
+                ],
+                [
+                  132807,
+                  1
+                ],
+                [
+                  139515,
+                  1
+                ]
+              ],
+              "observed_lifetime_ms_min_median_max": [
+                2.3988,
+                7.3904,
+                8.2572
+              ],
+              "still_live_at_trace_end_B": 0
+            },
+            "heap_expand_game_stack_3": {
+              "count": 1,
+              "bytes": 530432,
+              "sizes_B": [
+                [
+                  530432,
+                  1
+                ]
+              ],
+              "observed_lifetime_ms_min_median_max": [],
+              "still_live_at_trace_end_B": 530432
+            },
+            "heap_expand_game_stack_4": {
+              "count": 1,
+              "bytes": 920,
+              "sizes_B": [
+                [
+                  920,
+                  1
+                ]
+              ],
+              "observed_lifetime_ms_min_median_max": [
+                1689.1929,
+                1689.1929,
+                1689.1929
+              ],
+              "still_live_at_trace_end_B": 0
+            }
+          },
+          "actual_heap_commits": [
+            {
+              "op": 37,
+              "capacity_B": 16580608,
+              "this_stack": 2,
+              "reference_stack": 2,
+              "bytes": 143360,
+              "count": 1
+            },
+            {
+              "op": 37,
+              "capacity_B": 16580608,
+              "this_stack": 3,
+              "reference_stack": 3,
+              "bytes": 532480,
+              "count": 1
+            }
+          ]
+        },
+        "observed_heap_B": [
+          22819,
+          77079,
+          30383,
+          26263,
+          22819,
+          77079,
+          6747,
+          74975,
+          28059,
+          132807,
+          6747,
+          6747,
+          25367,
+          41991,
+          43023,
+          20663,
+          6747,
+          6747,
+          25367,
+          41991,
+          43023,
+          20663,
+          6747,
+          6747,
+          13847,
+          25367,
+          41991,
+          43023,
+          20663,
+          139515,
+          51451
+        ],
+        "predicted_heap_B": [
+          22819,
+          77079,
+          30383,
+          26263,
+          22819,
+          77079,
+          6747,
+          74975,
+          28059,
+          132807,
+          6747,
+          6747,
+          25367,
+          41991,
+          43023,
+          20663,
+          6747,
+          6747,
+          25367,
+          41991,
+          43023,
+          20663,
+          6747,
+          6747,
+          13847,
+          25367,
+          41991,
+          43023,
+          20663,
+          139515,
+          51451
+        ],
+        "whole_31_in_expected_order": true,
+        "target_controls": [
+          {
+            "name": "队伍等级副标题",
+            "geometry": [
+              804,
+              42
+            ],
+            "expected_heap_B": 132807,
+            "expected_ordinal": 10,
+            "matching_ordinals": [
+              10
+            ],
+            "expected_at_position": true
+          },
+          {
+            "name": "队伍成员",
+            "geometry": [
+              845,
+              42
+            ],
+            "expected_heap_B": 139515,
+            "expected_ordinal": 30,
+            "matching_ordinals": [
+              30
+            ],
+            "expected_at_position": true
+          }
+        ],
+        "sum_heap_requested_B": 1137457,
+        "returned_by_trace_end": 31
+      },
+      "26": {
+        "options": "SP_007,SP_013,UG_006",
+        "tick": 8892,
+        "first_choice_qpc_s": 51570.5440094,
+        "pick": "SP_013",
+        "click_source": "ui",
+        "within_same_length_window": true,
+        "fully_in_trace": true,
+        "centered_400ms": {
+          "start_qpc_s": 51570.3440094,
+          "end_qpc_s": 51570.7440094,
+          "requests": {
+            "heap_expand_game_stack_2": {
+              "count": 31,
+              "bytes": 1137457,
+              "sizes_B": [
+                [
+                  6747,
+                  7
+                ],
+                [
+                  13847,
+                  1
+                ],
+                [
+                  20663,
+                  3
+                ],
+                [
+                  22819,
+                  2
+                ],
+                [
+                  25367,
+                  3
+                ],
+                [
+                  26263,
+                  1
+                ],
+                [
+                  28059,
+                  1
+                ],
+                [
+                  30383,
+                  1
+                ],
+                [
+                  41991,
+                  3
+                ],
+                [
+                  43023,
+                  3
+                ],
+                [
+                  51451,
+                  1
+                ],
+                [
+                  74975,
+                  1
+                ],
+                [
+                  77079,
+                  2
+                ],
+                [
+                  132807,
+                  1
+                ],
+                [
+                  139515,
+                  1
+                ]
+              ],
+              "observed_lifetime_ms_min_median_max": [
+                3.2299,
+                9.2431,
+                10.712
+              ],
+              "still_live_at_trace_end_B": 0
+            },
+            "heap_expand_game_stack_3": {
+              "count": 0,
+              "bytes": 0,
+              "sizes_B": [],
+              "observed_lifetime_ms_min_median_max": [],
+              "still_live_at_trace_end_B": 0
+            },
+            "heap_expand_game_stack_4": {
+              "count": 1,
+              "bytes": 920,
+              "sizes_B": [
+                [
+                  920,
+                  1
+                ]
+              ],
+              "observed_lifetime_ms_min_median_max": [
+                1646.0089,
+                1646.0089,
+                1646.0089
+              ],
+              "still_live_at_trace_end_B": 0
+            }
+          },
+          "actual_heap_commits": [
+            {
+              "op": 37,
+              "capacity_B": 16580608,
+              "this_stack": 2,
+              "reference_stack": 2,
+              "bytes": 512000,
+              "count": 8
+            }
+          ]
+        },
+        "observed_heap_B": [
+          22819,
+          77079,
+          30383,
+          26263,
+          22819,
+          77079,
+          6747,
+          74975,
+          28059,
+          132807,
+          6747,
+          6747,
+          25367,
+          41991,
+          43023,
+          20663,
+          6747,
+          6747,
+          25367,
+          41991,
+          43023,
+          20663,
+          6747,
+          6747,
+          13847,
+          25367,
+          41991,
+          43023,
+          20663,
+          139515,
+          51451
+        ],
+        "predicted_heap_B": [
+          22819,
+          77079,
+          30383,
+          26263,
+          22819,
+          77079,
+          6747,
+          74975,
+          28059,
+          132807,
+          6747,
+          6747,
+          25367,
+          41991,
+          43023,
+          20663,
+          6747,
+          6747,
+          25367,
+          41991,
+          43023,
+          20663,
+          6747,
+          6747,
+          13847,
+          25367,
+          41991,
+          43023,
+          20663,
+          139515,
+          51451
+        ],
+        "whole_31_in_expected_order": true,
+        "target_controls": [
+          {
+            "name": "队伍等级副标题",
+            "geometry": [
+              804,
+              42
+            ],
+            "expected_heap_B": 132807,
+            "expected_ordinal": 10,
+            "matching_ordinals": [
+              10
+            ],
+            "expected_at_position": true
+          },
+          {
+            "name": "队伍成员",
+            "geometry": [
+              845,
+              42
+            ],
+            "expected_heap_B": 139515,
+            "expected_ordinal": 30,
+            "matching_ordinals": [
+              30
+            ],
+            "expected_at_position": true
+          }
+        ],
+        "sum_heap_requested_B": 1137457,
+        "returned_by_trace_end": 31
+      }
+    },
+    "common_window": {
+      "start_qpc_s": 51552.6619862,
+      "end_qpc_s": 51572.2963035,
+      "requests": {
+        "heap_expand_game_stack_2": {
+          "count": 325,
+          "bytes": 9871315,
+          "sizes_B": [
+            [
+              6747,
+              75
+            ],
+            [
+              10839,
+              30
+            ],
+            [
+              13847,
+              2
+            ],
+            [
+              16407,
+              29
+            ],
+            [
+              20663,
+              6
+            ],
+            [
+              22819,
+              41
+            ],
+            [
+              25367,
+              6
+            ],
+            [
+              26263,
+              2
+            ],
+            [
+              28059,
+              2
+            ],
+            [
+              30383,
+              45
+            ],
+            [
+              34299,
+              2
+            ],
+            [
+              41991,
+              6
+            ],
+            [
+              43023,
+              6
+            ],
+            [
+              51451,
+              22
+            ],
+            [
+              64695,
+              2
+            ],
+            [
+              74975,
+              2
+            ],
+            [
+              77079,
+              43
+            ],
+            [
+              132807,
+              2
+            ],
+            [
+              139515,
+              2
+            ]
+          ],
+          "observed_lifetime_ms_min_median_max": [
+            2.2926,
+            3.4398,
+            26.0587
+          ],
+          "still_live_at_trace_end_B": 0
+        },
+        "heap_expand_game_stack_3": {
+          "count": 2,
+          "bytes": 710656,
+          "sizes_B": [
+            [
+              180224,
+              1
+            ],
+            [
+              530432,
+              1
+            ]
+          ],
+          "observed_lifetime_ms_min_median_max": [],
+          "still_live_at_trace_end_B": 710656
+        },
+        "heap_expand_game_stack_4": {
+          "count": 113,
+          "bytes": 103960,
+          "sizes_B": [
+            [
+              920,
+              113
+            ]
+          ],
+          "observed_lifetime_ms_min_median_max": [
+            444.1692,
+            1493.7118,
+            2313.9747
+          ],
+          "still_live_at_trace_end_B": 7360
+        }
+      },
+      "actual_heap_commits": [
+        {
+          "op": 37,
+          "capacity_B": 16580608,
+          "this_stack": 1,
+          "reference_stack": null,
+          "bytes": 90112,
+          "count": 1
+        },
+        {
+          "op": 37,
+          "capacity_B": 16580608,
+          "this_stack": 2,
+          "reference_stack": 2,
+          "bytes": 655360,
+          "count": 9
+        },
+        {
+          "op": 37,
+          "capacity_B": 16580608,
+          "this_stack": 3,
+          "reference_stack": 3,
+          "bytes": 532480,
+          "count": 1
+        },
+        {
+          "op": 37,
+          "capacity_B": 401408,
+          "this_stack": 4,
+          "reference_stack": 4,
+          "bytes": 4096,
+          "count": 1
+        }
+      ]
+    },
+    "measured_windows": {
+      "start_qpc_s": 51552.6619862,
+      "end_qpc_s": 51572.2963035,
+      "requests": {
+        "heap_expand_game_stack_2": {
+          "count": 325,
+          "bytes": 9871315,
+          "sizes_B": [
+            [
+              6747,
+              75
+            ],
+            [
+              10839,
+              30
+            ],
+            [
+              13847,
+              2
+            ],
+            [
+              16407,
+              29
+            ],
+            [
+              20663,
+              6
+            ],
+            [
+              22819,
+              41
+            ],
+            [
+              25367,
+              6
+            ],
+            [
+              26263,
+              2
+            ],
+            [
+              28059,
+              2
+            ],
+            [
+              30383,
+              45
+            ],
+            [
+              34299,
+              2
+            ],
+            [
+              41991,
+              6
+            ],
+            [
+              43023,
+              6
+            ],
+            [
+              51451,
+              22
+            ],
+            [
+              64695,
+              2
+            ],
+            [
+              74975,
+              2
+            ],
+            [
+              77079,
+              43
+            ],
+            [
+              132807,
+              2
+            ],
+            [
+              139515,
+              2
+            ]
+          ],
+          "observed_lifetime_ms_min_median_max": [
+            2.2926,
+            3.4398,
+            26.0587
+          ],
+          "still_live_at_trace_end_B": 0
+        },
+        "heap_expand_game_stack_3": {
+          "count": 2,
+          "bytes": 710656,
+          "sizes_B": [
+            [
+              180224,
+              1
+            ],
+            [
+              530432,
+              1
+            ]
+          ],
+          "observed_lifetime_ms_min_median_max": [],
+          "still_live_at_trace_end_B": 710656
+        },
+        "heap_expand_game_stack_4": {
+          "count": 113,
+          "bytes": 103960,
+          "sizes_B": [
+            [
+              920,
+              113
+            ]
+          ],
+          "observed_lifetime_ms_min_median_max": [
+            444.1692,
+            1493.7118,
+            2313.9747
+          ],
+          "still_live_at_trace_end_B": 7360
+        }
+      },
+      "actual_heap_commits": [
+        {
+          "op": 37,
+          "capacity_B": 16580608,
+          "this_stack": 1,
+          "reference_stack": null,
+          "bytes": 90112,
+          "count": 1
+        },
+        {
+          "op": 37,
+          "capacity_B": 16580608,
+          "this_stack": 2,
+          "reference_stack": 2,
+          "bytes": 655360,
+          "count": 9
+        },
+        {
+          "op": 37,
+          "capacity_B": 16580608,
+          "this_stack": 3,
+          "reference_stack": 3,
+          "bytes": 532480,
+          "count": 1
+        },
+        {
+          "op": 37,
+          "capacity_B": 401408,
+          "this_stack": 4,
+          "reference_stack": 4,
+          "bytes": 4096,
+          "count": 1
+        }
+      ]
+    }
+  },
+  {
+    "run": "1d0ffbac454a4b48a978a5e1a23ff558",
+    "pid": 112624,
+    "play": {
+      "run": "1d0ffbac454a4b48a978a5e1a23ff558",
+      "pid": 112624,
+      "round": 1,
+      "hero_key": "134218426",
+      "players": "1",
+      "seed": "150628",
+      "enemy_models": "direct",
+      "shard_labels": "reuse",
+      "from_battle_tick": 8542,
+      "to_battle_tick": 8932,
+      "native_from_qpc_s": 53107.3398644,
+      "native_to_qpc_s": 53128.3727013,
+      "before_private_MiB": 2020.83203125,
+      "after_private_MiB": 2020.33203125,
+      "delta_private_MiB": -0.5,
+      "native_phase_counts": {
+        "choice": 2,
+        "field": 17
+      },
+      "prior_choices": [
+        "UG_006",
+        "SP_003",
+        "UG_006",
+        "SP_003",
+        "SP_003",
+        "SP_003",
+        "UG_006",
+        "SP_003",
+        "AU_007",
+        "SP_003",
+        "EL_1",
+        "SP_003",
+        "UG_006",
+        "SP_003",
+        "SP_003",
+        "SP_003",
+        "UG_006",
+        "SP_003",
+        "SP_003",
+        "SP_003",
+        "EL_4",
+        "UG_006",
+        "SP_013",
+        "SP_013",
+        "SP_013",
+        "UG_006"
+      ],
+      "native_enemy_spawns": {
+        "101479/direct/reused=1": 1,
+        "203042/direct/reused=1": 44
+      },
+      "spells": {
+        "SP_003": 39,
+        "SP_013": 5
+      },
+      "native_pickups": 56,
+      "entered_choices": 2,
+      "unit_deaths": 50,
+      "movement_modes": {
+        "pickup": 19
+      },
+      "player_x_first_last": [
+        -1574.91,
+        -1568.96
+      ],
+      "player_y_first_last": [
+        -2618.97,
+        -1113.06
+      ],
+      "enemies_minmax": [
+        20,
+        28
+      ],
+      "projectiles_minmax": [
+        0,
+        2
+      ],
+      "particles_minmax": [
+        4,
+        22
+      ]
+    },
+    "coverage": {
+      "windows_qpc_s": [
+        53107.9222321,
+        53128.4005111
+      ],
+      "common_duration_s": 19.634317299998656,
+      "trigger_tick": 8542,
+      "meta": {
+        "enabled_qpc_s": 53107.8032165,
+        "stop_requested_qpc_s": 53129.7245477,
+        "etl_bytes": 126478201,
+        "stop_reason": "size_guard"
+      }
+    },
+    "menus": {
+      "25": {
+        "options": "SP_007,SP_013,UG_006",
+        "tick": 8634,
+        "first_choice_qpc_s": 53111.9739072,
+        "pick": "SP_013",
+        "click_source": "ui",
+        "within_same_length_window": true,
+        "fully_in_trace": true,
+        "centered_400ms": {
+          "start_qpc_s": 53111.773907200004,
+          "end_qpc_s": 53112.1739072,
+          "requests": {
+            "heap_expand_game_stack_2": {
+              "count": 31,
+              "bytes": 1137457,
+              "sizes_B": [
+                [
+                  6747,
+                  7
+                ],
+                [
+                  13847,
+                  1
+                ],
+                [
+                  20663,
+                  3
+                ],
+                [
+                  22819,
+                  2
+                ],
+                [
+                  25367,
+                  3
+                ],
+                [
+                  26263,
+                  1
+                ],
+                [
+                  28059,
+                  1
+                ],
+                [
+                  30383,
+                  1
+                ],
+                [
+                  41991,
+                  3
+                ],
+                [
+                  43023,
+                  3
+                ],
+                [
+                  51451,
+                  1
+                ],
+                [
+                  74975,
+                  1
+                ],
+                [
+                  77079,
+                  2
+                ],
+                [
+                  132807,
+                  1
+                ],
+                [
+                  139515,
+                  1
+                ]
+              ],
+              "observed_lifetime_ms_min_median_max": [
+                3.1168,
+                6.8219,
+                7.5609
+              ],
+              "still_live_at_trace_end_B": 0
+            },
+            "heap_expand_game_stack_3": {
+              "count": 1,
+              "bytes": 530432,
+              "sizes_B": [
+                [
+                  530432,
+                  1
+                ]
+              ],
+              "observed_lifetime_ms_min_median_max": [],
+              "still_live_at_trace_end_B": 530432
+            },
+            "heap_expand_game_stack_4": {
+              "count": 1,
+              "bytes": 920,
+              "sizes_B": [
+                [
+                  920,
+                  1
+                ]
+              ],
+              "observed_lifetime_ms_min_median_max": [
+                1668.3276,
+                1668.3276,
+                1668.3276
+              ],
+              "still_live_at_trace_end_B": 0
+            }
+          },
+          "actual_heap_commits": [
+            {
+              "op": 37,
+              "capacity_B": 16580608,
+              "this_stack": 1,
+              "reference_stack": 2,
+              "bytes": 430080,
+              "count": 9
+            },
+            {
+              "op": 37,
+              "capacity_B": 16580608,
+              "this_stack": 4,
+              "reference_stack": null,
+              "bytes": 20480,
+              "count": 1
+            },
+            {
+              "op": 37,
+              "capacity_B": 16580608,
+              "this_stack": 5,
+              "reference_stack": 3,
+              "bytes": 532480,
+              "count": 1
+            }
+          ]
+        },
+        "observed_heap_B": [
+          22819,
+          77079,
+          30383,
+          26263,
+          22819,
+          77079,
+          6747,
+          74975,
+          28059,
+          132807,
+          6747,
+          6747,
+          25367,
+          41991,
+          43023,
+          20663,
+          6747,
+          6747,
+          25367,
+          41991,
+          43023,
+          20663,
+          6747,
+          6747,
+          13847,
+          25367,
+          41991,
+          43023,
+          20663,
+          139515,
+          51451
+        ],
+        "predicted_heap_B": [
+          22819,
+          77079,
+          30383,
+          26263,
+          22819,
+          77079,
+          6747,
+          74975,
+          28059,
+          132807,
+          6747,
+          6747,
+          25367,
+          41991,
+          43023,
+          20663,
+          6747,
+          6747,
+          25367,
+          41991,
+          43023,
+          20663,
+          6747,
+          6747,
+          13847,
+          25367,
+          41991,
+          43023,
+          20663,
+          139515,
+          51451
+        ],
+        "whole_31_in_expected_order": true,
+        "target_controls": [
+          {
+            "name": "队伍等级副标题",
+            "geometry": [
+              804,
+              42
+            ],
+            "expected_heap_B": 132807,
+            "expected_ordinal": 10,
+            "matching_ordinals": [
+              10
+            ],
+            "expected_at_position": true
+          },
+          {
+            "name": "队伍成员",
+            "geometry": [
+              845,
+              42
+            ],
+            "expected_heap_B": 139515,
+            "expected_ordinal": 30,
+            "matching_ordinals": [
+              30
+            ],
+            "expected_at_position": true
+          }
+        ],
+        "sum_heap_requested_B": 1137457,
+        "returned_by_trace_end": 31
+      },
+      "26": {
+        "options": "SP_007,SP_013,UG_006",
+        "tick": 8892,
+        "first_choice_qpc_s": 53125.7396897,
+        "pick": "SP_013",
+        "click_source": "ui",
+        "within_same_length_window": true,
+        "fully_in_trace": true,
+        "centered_400ms": {
+          "start_qpc_s": 53125.5396897,
+          "end_qpc_s": 53125.9396897,
+          "requests": {
+            "heap_expand_game_stack_2": {
+              "count": 31,
+              "bytes": 1137457,
+              "sizes_B": [
+                [
+                  6747,
+                  7
+                ],
+                [
+                  13847,
+                  1
+                ],
+                [
+                  20663,
+                  3
+                ],
+                [
+                  22819,
+                  2
+                ],
+                [
+                  25367,
+                  3
+                ],
+                [
+                  26263,
+                  1
+                ],
+                [
+                  28059,
+                  1
+                ],
+                [
+                  30383,
+                  1
+                ],
+                [
+                  41991,
+                  3
+                ],
+                [
+                  43023,
+                  3
+                ],
+                [
+                  51451,
+                  1
+                ],
+                [
+                  74975,
+                  1
+                ],
+                [
+                  77079,
+                  2
+                ],
+                [
+                  132807,
+                  1
+                ],
+                [
+                  139515,
+                  1
+                ]
+              ],
+              "observed_lifetime_ms_min_median_max": [
+                3.191,
+                7.1458,
+                8.0357
+              ],
+              "still_live_at_trace_end_B": 0
+            },
+            "heap_expand_game_stack_3": {
+              "count": 0,
+              "bytes": 0,
+              "sizes_B": [],
+              "observed_lifetime_ms_min_median_max": [],
+              "still_live_at_trace_end_B": 0
+            },
+            "heap_expand_game_stack_4": {
+              "count": 1,
+              "bytes": 920,
+              "sizes_B": [
+                [
+                  920,
+                  1
+                ]
+              ],
+              "observed_lifetime_ms_min_median_max": [
+                1675.9057,
+                1675.9057,
+                1675.9057
+              ],
+              "still_live_at_trace_end_B": 0
+            }
+          },
+          "actual_heap_commits": [
+            {
+              "op": 37,
+              "capacity_B": 16580608,
+              "this_stack": 1,
+              "reference_stack": 2,
+              "bytes": 565248,
+              "count": 11
+            },
+            {
+              "op": 37,
+              "capacity_B": null,
+              "this_stack": 6,
+              "reference_stack": 2,
+              "bytes": 147456,
+              "count": 1
+            }
+          ]
+        },
+        "observed_heap_B": [
+          22819,
+          77079,
+          30383,
+          26263,
+          22819,
+          77079,
+          6747,
+          74975,
+          28059,
+          132807,
+          6747,
+          6747,
+          25367,
+          41991,
+          43023,
+          20663,
+          6747,
+          6747,
+          25367,
+          41991,
+          43023,
+          20663,
+          6747,
+          6747,
+          13847,
+          25367,
+          41991,
+          43023,
+          20663,
+          139515,
+          51451
+        ],
+        "predicted_heap_B": [
+          22819,
+          77079,
+          30383,
+          26263,
+          22819,
+          77079,
+          6747,
+          74975,
+          28059,
+          132807,
+          6747,
+          6747,
+          25367,
+          41991,
+          43023,
+          20663,
+          6747,
+          6747,
+          25367,
+          41991,
+          43023,
+          20663,
+          6747,
+          6747,
+          13847,
+          25367,
+          41991,
+          43023,
+          20663,
+          139515,
+          51451
+        ],
+        "whole_31_in_expected_order": true,
+        "target_controls": [
+          {
+            "name": "队伍等级副标题",
+            "geometry": [
+              804,
+              42
+            ],
+            "expected_heap_B": 132807,
+            "expected_ordinal": 10,
+            "matching_ordinals": [
+              10
+            ],
+            "expected_at_position": true
+          },
+          {
+            "name": "队伍成员",
+            "geometry": [
+              845,
+              42
+            ],
+            "expected_heap_B": 139515,
+            "expected_ordinal": 30,
+            "matching_ordinals": [
+              30
+            ],
+            "expected_at_position": true
+          }
+        ],
+        "sum_heap_requested_B": 1137457,
+        "returned_by_trace_end": 31
+      }
+    },
+    "common_window": {
+      "start_qpc_s": 53107.9222321,
+      "end_qpc_s": 53127.5565494,
+      "requests": {
+        "heap_expand_game_stack_2": {
+          "count": 326,
+          "bytes": 9882154,
+          "sizes_B": [
+            [
+              6747,
+              75
+            ],
+            [
+              10839,
+              31
+            ],
+            [
+              13847,
+              2
+            ],
+            [
+              16407,
+              29
+            ],
+            [
+              20663,
+              6
+            ],
+            [
+              22819,
+              41
+            ],
+            [
+              25367,
+              6
+            ],
+            [
+              26263,
+              2
+            ],
+            [
+              28059,
+              2
+            ],
+            [
+              30383,
+              45
+            ],
+            [
+              34299,
+              2
+            ],
+            [
+              41991,
+              6
+            ],
+            [
+              43023,
+              6
+            ],
+            [
+              51451,
+              22
+            ],
+            [
+              64695,
+              2
+            ],
+            [
+              74975,
+              2
+            ],
+            [
+              77079,
+              43
+            ],
+            [
+              132807,
+              2
+            ],
+            [
+              139515,
+              2
+            ]
+          ],
+          "observed_lifetime_ms_min_median_max": [
+            2.2944,
+            3.18695,
+            8.0357
+          ],
+          "still_live_at_trace_end_B": 0
+        },
+        "heap_expand_game_stack_3": {
+          "count": 2,
+          "bytes": 710656,
+          "sizes_B": [
+            [
+              180224,
+              1
+            ],
+            [
+              530432,
+              1
+            ]
+          ],
+          "observed_lifetime_ms_min_median_max": [],
+          "still_live_at_trace_end_B": 710656
+        },
+        "heap_expand_game_stack_4": {
+          "count": 113,
+          "bytes": 103960,
+          "sizes_B": [
+            [
+              920,
+              113
+            ]
+          ],
+          "observed_lifetime_ms_min_median_max": [
+            442.0049,
+            1493.8451,
+            2259.7558
+          ],
+          "still_live_at_trace_end_B": 7360
+        }
+      },
+      "actual_heap_commits": [
+        {
+          "op": 37,
+          "capacity_B": 16580608,
+          "this_stack": 1,
+          "reference_stack": 2,
+          "bytes": 1261568,
+          "count": 25
+        },
+        {
+          "op": 37,
+          "capacity_B": 16580608,
+          "this_stack": 2,
+          "reference_stack": null,
+          "bytes": 36864,
+          "count": 1
+        },
+        {
+          "op": 37,
+          "capacity_B": 16580608,
+          "this_stack": 3,
+          "reference_stack": null,
+          "bytes": 20480,
+          "count": 1
+        },
+        {
+          "op": 37,
+          "capacity_B": 16580608,
+          "this_stack": 4,
+          "reference_stack": null,
+          "bytes": 20480,
+          "count": 1
+        },
+        {
+          "op": 37,
+          "capacity_B": 16580608,
+          "this_stack": 5,
+          "reference_stack": 3,
+          "bytes": 532480,
+          "count": 1
+        },
+        {
+          "op": 37,
+          "capacity_B": null,
+          "this_stack": 6,
+          "reference_stack": 2,
+          "bytes": 147456,
+          "count": 1
+        }
+      ]
+    },
+    "measured_windows": {
+      "start_qpc_s": 53107.9222321,
+      "end_qpc_s": 53128.4005111,
+      "requests": {
+        "heap_expand_game_stack_2": {
+          "count": 358,
+          "bytes": 10618586,
+          "sizes_B": [
+            [
+              6747,
+              75
+            ],
+            [
+              10839,
+              43
+            ],
+            [
+              13847,
+              2
+            ],
+            [
+              16407,
+              39
+            ],
+            [
+              20663,
+              6
+            ],
+            [
+              22819,
+              44
+            ],
+            [
+              25367,
+              6
+            ],
+            [
+              26263,
+              2
+            ],
+            [
+              28059,
+              2
+            ],
+            [
+              30383,
+              48
+            ],
+            [
+              34299,
+              2
+            ],
+            [
+              41991,
+              6
+            ],
+            [
+              43023,
+              6
+            ],
+            [
+              51451,
+              23
+            ],
+            [
+              64695,
+              2
+            ],
+            [
+              74975,
+              2
+            ],
+            [
+              77079,
+              46
+            ],
+            [
+              132807,
+              2
+            ],
+            [
+              139515,
+              2
+            ]
+          ],
+          "observed_lifetime_ms_min_median_max": [
+            2.2944,
+            3.1977,
+            8.0357
+          ],
+          "still_live_at_trace_end_B": 0
+        },
+        "heap_expand_game_stack_3": {
+          "count": 2,
+          "bytes": 710656,
+          "sizes_B": [
+            [
+              180224,
+              1
+            ],
+            [
+              530432,
+              1
+            ]
+          ],
+          "observed_lifetime_ms_min_median_max": [],
+          "still_live_at_trace_end_B": 710656
+        },
+        "heap_expand_game_stack_4": {
+          "count": 116,
+          "bytes": 106720,
+          "sizes_B": [
+            [
+              920,
+              116
+            ]
+          ],
+          "observed_lifetime_ms_min_median_max": [
+            442.0049,
+            1485.7833500000002,
+            2259.7558
+          ],
+          "still_live_at_trace_end_B": 7360
+        }
+      },
+      "actual_heap_commits": [
+        {
+          "op": 37,
+          "capacity_B": 16580608,
+          "this_stack": 1,
+          "reference_stack": 2,
+          "bytes": 1261568,
+          "count": 25
+        },
+        {
+          "op": 37,
+          "capacity_B": 16580608,
+          "this_stack": 2,
+          "reference_stack": null,
+          "bytes": 36864,
+          "count": 1
+        },
+        {
+          "op": 37,
+          "capacity_B": 16580608,
+          "this_stack": 3,
+          "reference_stack": null,
+          "bytes": 20480,
+          "count": 1
+        },
+        {
+          "op": 37,
+          "capacity_B": 16580608,
+          "this_stack": 4,
+          "reference_stack": null,
+          "bytes": 20480,
+          "count": 1
+        },
+        {
+          "op": 37,
+          "capacity_B": 16580608,
+          "this_stack": 5,
+          "reference_stack": 3,
+          "bytes": 532480,
+          "count": 1
+        },
+        {
+          "op": 37,
+          "capacity_B": null,
+          "this_stack": 6,
+          "reference_stack": 2,
+          "bytes": 147456,
+          "count": 1
+        }
+      ]
+    }
+  },
+  {
+    "run": "1e4b4cc80e4240a6b0ce29afbc9d1d2e",
+    "pid": 124112,
+    "play": {
+      "run": "1e4b4cc80e4240a6b0ce29afbc9d1d2e",
+      "pid": 124112,
+      "round": 1,
+      "hero_key": "134218426",
+      "players": "1",
+      "seed": "150628",
+      "enemy_models": "direct",
+      "shard_labels": "reuse",
+      "from_battle_tick": 8542,
+      "to_battle_tick": 8912,
+      "native_from_qpc_s": 54792.1789358,
+      "native_to_qpc_s": 54812.207345,
+      "before_private_MiB": 2012.3203125,
+      "after_private_MiB": 2012.8515625,
+      "delta_private_MiB": 0.53125,
+      "native_phase_counts": {
+        "choice": 2,
+        "field": 16
+      },
+      "prior_choices": [
+        "UG_006",
+        "SP_003",
+        "UG_006",
+        "SP_003",
+        "SP_003",
+        "SP_003",
+        "UG_006",
+        "SP_003",
+        "AU_007",
+        "SP_003",
+        "EL_1",
+        "SP_003",
+        "UG_006",
+        "SP_003",
+        "SP_003",
+        "SP_003",
+        "UG_006",
+        "SP_003",
+        "SP_003",
+        "SP_003",
+        "EL_4",
+        "UG_006",
+        "SP_013",
+        "SP_013",
+        "SP_013",
+        "UG_006"
+      ],
+      "native_enemy_spawns": {
+        "101479/direct/reused=1": 1,
+        "203042/direct/reused=1": 41
+      },
+      "spells": {
+        "SP_003": 37,
+        "SP_013": 5
+      },
+      "native_pickups": 52,
+      "entered_choices": 2,
+      "unit_deaths": 43,
+      "movement_modes": {
+        "pickup": 18
+      },
+      "player_x_first_last": [
+        -1574.91,
+        -1705.49
+      ],
+      "player_y_first_last": [
+        -2618.97,
+        -1213.43
+      ],
+      "enemies_minmax": [
+        20,
+        28
+      ],
+      "projectiles_minmax": [
+        0,
+        2
+      ],
+      "particles_minmax": [
+        4,
+        22
+      ]
+    },
+    "coverage": {
+      "windows_qpc_s": [
+        54792.6391875,
+        54812.3526435
+      ],
+      "common_duration_s": 19.634317299998656,
+      "trigger_tick": 8542,
+      "meta": {
+        "enabled_qpc_s": 54792.5370364,
+        "stop_requested_qpc_s": 54814.4895582,
+        "etl_bytes": 126219561,
+        "stop_reason": "size_guard"
+      }
+    },
+    "menus": {
+      "25": {
+        "options": "SP_007,SP_013,UG_006",
+        "tick": 8634,
+        "first_choice_qpc_s": 54796.7648688,
+        "pick": "SP_013",
+        "click_source": "ui",
+        "within_same_length_window": true,
+        "fully_in_trace": true,
+        "centered_400ms": {
+          "start_qpc_s": 54796.5648688,
+          "end_qpc_s": 54796.964868799994,
+          "requests": {
+            "heap_expand_game_stack_2": {
+              "count": 31,
+              "bytes": 965973,
+              "sizes_B": [
+                [
+                  6747,
+                  7
+                ],
+                [
+                  13847,
+                  1
+                ],
+                [
+                  20663,
+                  3
+                ],
+                [
+                  22819,
+                  2
+                ],
+                [
+                  25367,
+                  3
+                ],
+                [
+                  26263,
+                  1
+                ],
+                [
+                  28059,
+                  1
+                ],
+                [
+                  30383,
+                  1
+                ],
+                [
+                  39927,
+                  1
+                ],
+                [
+                  41991,
+                  3
+                ],
+                [
+                  43023,
+                  3
+                ],
+                [
+                  51451,
+                  1
+                ],
+                [
+                  60911,
+                  1
+                ],
+                [
+                  74975,
+                  1
+                ],
+                [
+                  77079,
+                  2
+                ]
+              ],
+              "observed_lifetime_ms_min_median_max": [
+                2.7923,
+                7.282,
+                8.1292
+              ],
+              "still_live_at_trace_end_B": 0
+            },
+            "heap_expand_game_stack_3": {
+              "count": 1,
+              "bytes": 530432,
+              "sizes_B": [
+                [
+                  530432,
+                  1
+                ]
+              ],
+              "observed_lifetime_ms_min_median_max": [],
+              "still_live_at_trace_end_B": 530432
+            },
+            "heap_expand_game_stack_4": {
+              "count": 1,
+              "bytes": 920,
+              "sizes_B": [
+                [
+                  920,
+                  1
+                ]
+              ],
+              "observed_lifetime_ms_min_median_max": [
+                1687.9045,
+                1687.9045,
+                1687.9045
+              ],
+              "still_live_at_trace_end_B": 0
+            }
+          },
+          "actual_heap_commits": [
+            {
+              "op": 37,
+              "capacity_B": 16580608,
+              "this_stack": 1,
+              "reference_stack": 3,
+              "bytes": 532480,
+              "count": 1
+            }
+          ]
+        },
+        "observed_heap_B": [
+          22819,
+          77079,
+          30383,
+          26263,
+          22819,
+          77079,
+          6747,
+          74975,
+          28059,
+          60911,
+          6747,
+          6747,
+          25367,
+          41991,
+          43023,
+          20663,
+          6747,
+          6747,
+          25367,
+          41991,
+          43023,
+          20663,
+          6747,
+          6747,
+          13847,
+          25367,
+          41991,
+          43023,
+          20663,
+          39927,
+          51451
+        ],
+        "predicted_heap_B": [
+          22819,
+          77079,
+          30383,
+          26263,
+          22819,
+          77079,
+          6747,
+          74975,
+          28059,
+          60911,
+          6747,
+          6747,
+          25367,
+          41991,
+          43023,
+          20663,
+          6747,
+          6747,
+          25367,
+          41991,
+          43023,
+          20663,
+          6747,
+          6747,
+          13847,
+          25367,
+          41991,
+          43023,
+          20663,
+          39927,
+          51451
+        ],
+        "whole_31_in_expected_order": true,
+        "target_controls": [
+          {
+            "name": "队伍等级副标题",
+            "geometry": [
+              368,
+              42
+            ],
+            "expected_heap_B": 60911,
+            "expected_ordinal": 10,
+            "matching_ordinals": [
+              10
+            ],
+            "expected_at_position": true
+          },
+          {
+            "name": "队伍成员",
+            "geometry": [
+              240,
+              42
+            ],
+            "expected_heap_B": 39927,
+            "expected_ordinal": 30,
+            "matching_ordinals": [
+              30
+            ],
+            "expected_at_position": true
+          }
+        ],
+        "sum_heap_requested_B": 965973,
+        "returned_by_trace_end": 31
+      },
+      "26": {
+        "options": "SP_007,SP_013,UG_006",
+        "tick": 8892,
+        "first_choice_qpc_s": 54810.611873,
+        "pick": "SP_013",
+        "click_source": "ui",
+        "within_same_length_window": true,
+        "fully_in_trace": true,
+        "centered_400ms": {
+          "start_qpc_s": 54810.411873000005,
+          "end_qpc_s": 54810.811873,
+          "requests": {
+            "heap_expand_game_stack_2": {
+              "count": 31,
+              "bytes": 965973,
+              "sizes_B": [
+                [
+                  6747,
+                  7
+                ],
+                [
+                  13847,
+                  1
+                ],
+                [
+                  20663,
+                  3
+                ],
+                [
+                  22819,
+                  2
+                ],
+                [
+                  25367,
+                  3
+                ],
+                [
+                  26263,
+                  1
+                ],
+                [
+                  28059,
+                  1
+                ],
+                [
+                  30383,
+                  1
+                ],
+                [
+                  39927,
+                  1
+                ],
+                [
+                  41991,
+                  3
+                ],
+                [
+                  43023,
+                  3
+                ],
+                [
+                  51451,
+                  1
+                ],
+                [
+                  60911,
+                  1
+                ],
+                [
+                  74975,
+                  1
+                ],
+                [
+                  77079,
+                  2
+                ]
+              ],
+              "observed_lifetime_ms_min_median_max": [
+                2.8531,
+                7.9924,
+                8.9258
+              ],
+              "still_live_at_trace_end_B": 0
+            },
+            "heap_expand_game_stack_3": {
+              "count": 0,
+              "bytes": 0,
+              "sizes_B": [],
+              "observed_lifetime_ms_min_median_max": [],
+              "still_live_at_trace_end_B": 0
+            },
+            "heap_expand_game_stack_4": {
+              "count": 1,
+              "bytes": 920,
+              "sizes_B": [
+                [
+                  920,
+                  1
+                ]
+              ],
+              "observed_lifetime_ms_min_median_max": [
+                1660.3236,
+                1660.3236,
+                1660.3236
+              ],
+              "still_live_at_trace_end_B": 0
+            }
+          },
+          "actual_heap_commits": [
+            {
+              "op": 37,
+              "capacity_B": 16580608,
+              "this_stack": 4,
+              "reference_stack": 2,
+              "bytes": 532480,
+              "count": 12
+            }
+          ]
+        },
+        "observed_heap_B": [
+          22819,
+          77079,
+          30383,
+          26263,
+          22819,
+          77079,
+          6747,
+          74975,
+          28059,
+          60911,
+          6747,
+          6747,
+          25367,
+          41991,
+          43023,
+          20663,
+          6747,
+          6747,
+          25367,
+          41991,
+          43023,
+          20663,
+          6747,
+          6747,
+          13847,
+          25367,
+          41991,
+          43023,
+          20663,
+          39927,
+          51451
+        ],
+        "predicted_heap_B": [
+          22819,
+          77079,
+          30383,
+          26263,
+          22819,
+          77079,
+          6747,
+          74975,
+          28059,
+          60911,
+          6747,
+          6747,
+          25367,
+          41991,
+          43023,
+          20663,
+          6747,
+          6747,
+          25367,
+          41991,
+          43023,
+          20663,
+          6747,
+          6747,
+          13847,
+          25367,
+          41991,
+          43023,
+          20663,
+          39927,
+          51451
+        ],
+        "whole_31_in_expected_order": true,
+        "target_controls": [
+          {
+            "name": "队伍等级副标题",
+            "geometry": [
+              368,
+              42
+            ],
+            "expected_heap_B": 60911,
+            "expected_ordinal": 10,
+            "matching_ordinals": [
+              10
+            ],
+            "expected_at_position": true
+          },
+          {
+            "name": "队伍成员",
+            "geometry": [
+              240,
+              42
+            ],
+            "expected_heap_B": 39927,
+            "expected_ordinal": 30,
+            "matching_ordinals": [
+              30
+            ],
+            "expected_at_position": true
+          }
+        ],
+        "sum_heap_requested_B": 965973,
+        "returned_by_trace_end": 31
+      }
+    },
+    "common_window": {
+      "start_qpc_s": 54792.6391875,
+      "end_qpc_s": 54812.273504799996,
+      "requests": {
+        "heap_expand_game_stack_2": {
+          "count": 324,
+          "bytes": 9511940,
+          "sizes_B": [
+            [
+              6747,
+              75
+            ],
+            [
+              10839,
+              30
+            ],
+            [
+              13847,
+              2
+            ],
+            [
+              16407,
+              28
+            ],
+            [
+              20663,
+              6
+            ],
+            [
+              22819,
+              41
+            ],
+            [
+              25367,
+              6
+            ],
+            [
+              26263,
+              2
+            ],
+            [
+              28059,
+              2
+            ],
+            [
+              30383,
+              45
+            ],
+            [
+              34299,
+              2
+            ],
+            [
+              39927,
+              2
+            ],
+            [
+              41991,
+              6
+            ],
+            [
+              43023,
+              6
+            ],
+            [
+              51451,
+              22
+            ],
+            [
+              60911,
+              2
+            ],
+            [
+              64695,
+              2
+            ],
+            [
+              74975,
+              2
+            ],
+            [
+              77079,
+              43
+            ]
+          ],
+          "observed_lifetime_ms_min_median_max": [
+            2.2733,
+            3.4749999999999996,
+            19.9525
+          ],
+          "still_live_at_trace_end_B": 0
+        },
+        "heap_expand_game_stack_3": {
+          "count": 2,
+          "bytes": 710656,
+          "sizes_B": [
+            [
+              180224,
+              1
+            ],
+            [
+              530432,
+              1
+            ]
+          ],
+          "observed_lifetime_ms_min_median_max": [],
+          "still_live_at_trace_end_B": 710656
+        },
+        "heap_expand_game_stack_4": {
+          "count": 113,
+          "bytes": 103960,
+          "sizes_B": [
+            [
+              920,
+              113
+            ]
+          ],
+          "observed_lifetime_ms_min_median_max": [
+            443.9768,
+            1510.0632,
+            2332.833
+          ],
+          "still_live_at_trace_end_B": 7360
+        }
+      },
+      "actual_heap_commits": [
+        {
+          "op": 37,
+          "capacity_B": 16580608,
+          "this_stack": 1,
+          "reference_stack": 3,
+          "bytes": 729088,
+          "count": 2
+        },
+        {
+          "op": 37,
+          "capacity_B": 401408,
+          "this_stack": 2,
+          "reference_stack": null,
+          "bytes": 4096,
+          "count": 1
+        },
+        {
+          "op": 37,
+          "capacity_B": 16580608,
+          "this_stack": 3,
+          "reference_stack": null,
+          "bytes": 90112,
+          "count": 1
+        },
+        {
+          "op": 37,
+          "capacity_B": 16580608,
+          "this_stack": 4,
+          "reference_stack": 2,
+          "bytes": 610304,
+          "count": 13
+        }
+      ]
+    },
+    "measured_windows": {
+      "start_qpc_s": 54792.6391875,
+      "end_qpc_s": 54812.3526435,
+      "requests": {
+        "heap_expand_game_stack_2": {
+          "count": 324,
+          "bytes": 9511940,
+          "sizes_B": [
+            [
+              6747,
+              75
+            ],
+            [
+              10839,
+              30
+            ],
+            [
+              13847,
+              2
+            ],
+            [
+              16407,
+              28
+            ],
+            [
+              20663,
+              6
+            ],
+            [
+              22819,
+              41
+            ],
+            [
+              25367,
+              6
+            ],
+            [
+              26263,
+              2
+            ],
+            [
+              28059,
+              2
+            ],
+            [
+              30383,
+              45
+            ],
+            [
+              34299,
+              2
+            ],
+            [
+              39927,
+              2
+            ],
+            [
+              41991,
+              6
+            ],
+            [
+              43023,
+              6
+            ],
+            [
+              51451,
+              22
+            ],
+            [
+              60911,
+              2
+            ],
+            [
+              64695,
+              2
+            ],
+            [
+              74975,
+              2
+            ],
+            [
+              77079,
+              43
+            ]
+          ],
+          "observed_lifetime_ms_min_median_max": [
+            2.2733,
+            3.4749999999999996,
+            19.9525
+          ],
+          "still_live_at_trace_end_B": 0
+        },
+        "heap_expand_game_stack_3": {
+          "count": 2,
+          "bytes": 710656,
+          "sizes_B": [
+            [
+              180224,
+              1
+            ],
+            [
+              530432,
+              1
+            ]
+          ],
+          "observed_lifetime_ms_min_median_max": [],
+          "still_live_at_trace_end_B": 710656
+        },
+        "heap_expand_game_stack_4": {
+          "count": 113,
+          "bytes": 103960,
+          "sizes_B": [
+            [
+              920,
+              113
+            ]
+          ],
+          "observed_lifetime_ms_min_median_max": [
+            443.9768,
+            1510.0632,
+            2332.833
+          ],
+          "still_live_at_trace_end_B": 7360
+        }
+      },
+      "actual_heap_commits": [
+        {
+          "op": 37,
+          "capacity_B": 16580608,
+          "this_stack": 1,
+          "reference_stack": 3,
+          "bytes": 729088,
+          "count": 2
+        },
+        {
+          "op": 37,
+          "capacity_B": 401408,
+          "this_stack": 2,
+          "reference_stack": null,
+          "bytes": 4096,
+          "count": 1
+        },
+        {
+          "op": 37,
+          "capacity_B": 16580608,
+          "this_stack": 3,
+          "reference_stack": null,
+          "bytes": 90112,
+          "count": 1
+        },
+        {
+          "op": 37,
+          "capacity_B": 16580608,
+          "this_stack": 4,
+          "reference_stack": 2,
+          "bytes": 610304,
+          "count": 13
+        }
+      ]
+    }
+  }
+]

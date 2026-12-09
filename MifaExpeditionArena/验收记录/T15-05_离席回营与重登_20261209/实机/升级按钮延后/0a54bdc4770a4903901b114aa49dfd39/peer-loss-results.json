@@ -1,0 +1,82 @@
+{
+  "passed": false,
+  "survivor_camp_verified": true,
+  "voluntary_departure_verified": false,
+  "room": "0a54bdc4770a4903901b114aa49dfd39",
+  "suite": "dropchoice",
+  "session": "1796794741",
+  "batch": "r1.level2",
+  "intervention": {
+    "method": "abrupt_p2_process_only",
+    "p2_pid": 90592,
+    "p1_pid": 90376,
+    "job_pid": 83836,
+    "transport_cut": false,
+    "both_processes_cleaned": true,
+    "cleanup_qpc_s": 53409.6581797,
+    "p2_alive_before_cleanup": false,
+    "action_start_qpc_s": 53357.6559184,
+    "outcome": "process_exit_only",
+    "p2_loopback_rows": 0,
+    "p1_zero_exit_before_cleanup": true,
+    "p1_exit_phase": "prepare"
+  },
+  "waiting": {
+    "deadline_clock": 408,
+    "p1_card": "UG_006",
+    "p2_card_awards": 1,
+    "p2_native_events": [],
+    "p2_game_departures": [],
+    "p2_states": [
+      "1"
+    ],
+    "resumed_tick": 9,
+    "closed_clock": 408,
+    "outcome": "choice_timeout",
+    "p2_state_on_resume": 1,
+    "card_rank": 1,
+    "p2_state_after": 1,
+    "p2_present_after": 1
+  },
+  "settlement": {
+    "outcome": "host_once_peer_no_disk_receipt",
+    "recipients": [
+      "1",
+      "2"
+    ],
+    "seats": {
+      "1": {
+        "owner_present": true,
+        "slot_present": true,
+        "revision": 1,
+        "balance": 40,
+        "settlements": 1,
+        "match": "0a54bdc4770a4903901b114aa49dfd39.r1",
+        "checksum": "7a7e760a"
+      },
+      "2": {
+        "owner_present": true,
+        "slot_present": true,
+        "settlements": 0,
+        "reported_commits": 1,
+        "balance": 0,
+        "revision": 0
+      }
+    },
+    "return_ready": 1,
+    "p2_save_status": "left",
+    "host_retry_and_replay": true,
+    "returned_and_reloaded": true,
+    "missing_camp_evidence": []
+  },
+  "scenario_errors": [],
+  "input_sha256": {
+    "lua_player01_test_account1.log": "176b87f0c879d1b23cedae17f9c0c0ad535ab5ec5b32c9e24a8e247971ef9b43",
+    "lua_player02_test_account2.log": "aa4c9a7569487f813a5099eae2409cef1cfca569c8d5bbc694b4f11e7f19247f",
+    "peer-transport.json": "b72916552e52e8e44388f643abcb28d8ce05ac26265ff2958ab40e6f533292ce",
+    "cleanup.json": "85d877c840ee240ec763ee4898f36fb740857e4e4e535b95cb0faa6dafb33a32",
+    "peer-accounts-before.json": "52fd63c4b02573aa48256c314139b916a96cee599a96c081e2ceb1d68e0fdcc3",
+    "peer-accounts-after.json": "46dd60de77e214cdf64ef088821916201a947f42c44173e0a7af548cb9f4d372",
+    "session-exit.json": "5cad3f843d7279a01bd1d875262b308af77097cceea27257307d325634ae211d"
+  }
+}

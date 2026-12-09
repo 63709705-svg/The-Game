@@ -1,0 +1,171 @@
+{
+  "room": "8ba03cdd96da42f5aca9c892c4bfc1f2",
+  "suite": "accountread",
+  "log_sha256": "a34193ce02893c889857ff7a3db237701bf44bfd79e99a23708d38b2b86d7e93",
+  "completion": {
+    "client": "1",
+    "round": "1",
+    "mode": "manual",
+    "tick": "3874",
+    "event": "ACCOUNT_TEST_END",
+    "cases": "7",
+    "failures": "0",
+    "owners": "1",
+    "run": "8ba03cdd96da42f5aca9c892c4bfc1f2"
+  },
+  "cases": [
+    {
+      "client": "1",
+      "round": "1",
+      "mode": "manual",
+      "tick": "0",
+      "event": "ACCOUNT_TEST_CASE",
+      "name": "fresh_process_reloads_previous_purchase",
+      "pass": "1",
+      "run": "8ba03cdd96da42f5aca9c892c4bfc1f2"
+    },
+    {
+      "client": "1",
+      "round": "1",
+      "mode": "manual",
+      "tick": "1",
+      "event": "ACCOUNT_TEST_CASE",
+      "name": "click_start",
+      "pass": "1",
+      "owners": "1",
+      "run": "8ba03cdd96da42f5aca9c892c4bfc1f2"
+    },
+    {
+      "client": "1",
+      "round": "1",
+      "mode": "manual",
+      "tick": "6",
+      "event": "ACCOUNT_TEST_CASE",
+      "name": "opening_build",
+      "pass": "1",
+      "run": "8ba03cdd96da42f5aca9c892c4bfc1f2"
+    },
+    {
+      "client": "1",
+      "round": "1",
+      "mode": "manual",
+      "tick": "6",
+      "event": "ACCOUNT_TEST_CASE",
+      "name": "battle_purchase_rejected",
+      "pass": "1",
+      "run": "8ba03cdd96da42f5aca9c892c4bfc1f2"
+    },
+    {
+      "client": "1",
+      "round": "1",
+      "mode": "manual",
+      "tick": "3792",
+      "event": "ACCOUNT_TEST_CASE",
+      "name": "native_first_hit",
+      "pass": "1",
+      "actual": "10.7",
+      "run": "8ba03cdd96da42f5aca9c892c4bfc1f2"
+    },
+    {
+      "client": "1",
+      "round": "1",
+      "mode": "manual",
+      "tick": "3792",
+      "event": "ACCOUNT_TEST_CASE",
+      "name": "event_pool",
+      "pass": "1",
+      "options": "AU_007,AU_008,AU_009",
+      "run": "8ba03cdd96da42f5aca9c892c4bfc1f2"
+    },
+    {
+      "client": "1",
+      "round": "1",
+      "mode": "manual",
+      "tick": "3792",
+      "event": "ACCOUNT_TEST_CASE",
+      "name": "new_imprint_selected",
+      "pass": "1",
+      "run": "8ba03cdd96da42f5aca9c892c4bfc1f2"
+    }
+  ],
+  "account_operations": [
+    {
+      "client": "1",
+      "round": "1",
+      "mode": "manual",
+      "tick": "0",
+      "event": "ACCOUNT_OPERATION",
+      "seat": "1",
+      "action": "load",
+      "status": "loaded",
+      "balance": "60",
+      "rank": "1",
+      "hunt": "true",
+      "revision": "2",
+      "run": "8ba03cdd96da42f5aca9c892c4bfc1f2"
+    }
+  ],
+  "handoff": null,
+  "reopen": {
+    "client": "1",
+    "round": "1",
+    "mode": "manual",
+    "tick": "0",
+    "event": "ACCOUNT_REOPEN",
+    "previous": "07569ebf75104a2483f9c593a81652fa.r1",
+    "balance": "60",
+    "rank": "1",
+    "hunt": "1",
+    "run": "8ba03cdd96da42f5aca9c892c4bfc1f2"
+  },
+  "images": {
+    "hunt_selected": {
+      "png": "account_8ba03cdd96da42f5aca9c892c4bfc1f2_hunt_selected.png",
+      "state": "1/battle/-/-/-",
+      "requests": 1,
+      "bytes": 1711308,
+      "size": [
+        1280,
+        695
+      ],
+      "sha256": "82f6da8e90777018b80ddef7e91c6a8ff0502521f83cf4c777e517824ec63082",
+      "catchup_overlay": false
+    },
+    "next_strength": {
+      "png": "account_8ba03cdd96da42f5aca9c892c4bfc1f2_next_strength.png",
+      "state": "1/battle/-/-/-",
+      "requests": 1,
+      "bytes": 1793092,
+      "size": [
+        1280,
+        695
+      ],
+      "sha256": "6b4221f349e47ace8ec7fe0e2a3ed548e014fca1a62c5d66b643b252bb30fa9c",
+      "catchup_overlay": false
+    },
+    "open_offer": {
+      "png": "account_8ba03cdd96da42f5aca9c892c4bfc1f2_open_offer.png",
+      "state": "1/battle/-/-/r1.p1.q9",
+      "requests": 1,
+      "bytes": 1611869,
+      "size": [
+        1280,
+        695
+      ],
+      "sha256": "b4958b64fb08202df2c4b75cf75a5a8fbbab678b5e9d2bbcafa5a868e845adcf",
+      "catchup_overlay": false
+    },
+    "reopened": {
+      "png": "account_8ba03cdd96da42f5aca9c892c4bfc1f2_reopened.png",
+      "state": "1/prepare/prepare/ready/-",
+      "requests": 1,
+      "bytes": 1491482,
+      "size": [
+        1280,
+        695
+      ],
+      "sha256": "c3273fa14ca4ea616f3960b0332c4975b422dd2d5327ed57fba85cfdcf3964ce",
+      "catchup_overlay": false
+    }
+  }
+}

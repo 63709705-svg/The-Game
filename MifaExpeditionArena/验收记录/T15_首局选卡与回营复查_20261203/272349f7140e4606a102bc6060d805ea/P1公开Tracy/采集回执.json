@@ -1,0 +1,348 @@
+{
+  "room": "272349f7140e4606a102bc6060d805ea",
+  "pid": 228632,
+  "source_tools": {
+    "capture.exe": "3c16f023d05c03e67074d9b5380ee9dc4628bf234f507bdc9eec695e292e85ef",
+    "csvexport.exe": "5031b2233762464173730c876efe5a1a7d09e0c0c69f35e0f7fcc2fc45280f64"
+  },
+  "marks": [
+    {
+      "client": "1",
+      "round": "1",
+      "mode": "manual",
+      "tick": "330",
+      "event": "CAMP_TRACY",
+      "counter_ns": "69413372667800",
+      "seat": "1",
+      "stage": "request",
+      "token": "1/r1.level2/r1.p1.q1",
+      "binding_type": "userdata",
+      "window_s": "8",
+      "screenshots": "3",
+      "run": "272349f7140e4606a102bc6060d805ea"
+    },
+    {
+      "client": "1",
+      "round": "1",
+      "mode": "manual",
+      "tick": "330",
+      "event": "CAMP_TRACY",
+      "counter_ns": "69414440628900",
+      "seat": "1",
+      "stage": "enable_return",
+      "token": "1/r1.level2/r1.p1.q1",
+      "pcall_ok": "1",
+      "return_type": "nil",
+      "result": "nil",
+      "run": "272349f7140e4606a102bc6060d805ea"
+    },
+    {
+      "client": "1",
+      "round": "1",
+      "mode": "manual",
+      "tick": "485",
+      "event": "CAMP_TRACY",
+      "counter_ns": "69422481428600",
+      "seat": "1",
+      "stage": "stop",
+      "token": "1/r1.level2/r1.p1.q1",
+      "run": "272349f7140e4606a102bc6060d805ea"
+    },
+    {
+      "client": "1",
+      "round": "1",
+      "mode": "manual",
+      "tick": "485",
+      "event": "CAMP_TRACY",
+      "counter_ns": "69422506604100",
+      "seat": "1",
+      "stage": "disable_return",
+      "token": "1/r1.level2/r1.p1.q1",
+      "pcall_ok": "1",
+      "return_type": "nil",
+      "result": "nil",
+      "run": "272349f7140e4606a102bc6060d805ea"
+    }
+  ],
+  "requested_endpoints": [
+    [
+      "127.0.0.1",
+      9222
+    ]
+  ],
+  "image": "D:\\Program Files\\y3\\games\\2.0\\game\\Engine\\Binaries\\Win64\\Game_x64h.exe",
+  "creation_filetime": 134407321992903592,
+  "prior_listeners": [],
+  "bound": 69385.1156971,
+  "listeners_after_enable": [
+    [
+      9222,
+      "127.0.0.1"
+    ],
+    [
+      9222,
+      "::1"
+    ]
+  ],
+  "capture_start_qpc": 69414.503772,
+  "capture_exit": 0,
+  "capture_finished_qpc": 69422.5119157,
+  "after_listeners": [],
+  "trace_bytes": 5363370,
+  "export_exit": 0,
+  "columns": [
+    "name",
+    "src_file",
+    "src_line",
+    "total_ns",
+    "total_perc",
+    "counts",
+    "mean_ns",
+    "min_ns",
+    "max_ns",
+    "std_ns"
+  ],
+  "exported_rows": 723,
+  "project_lua_examples": [
+    [
+      "index",
+      "mifa_expedition.lua",
+      "15",
+      "158087",
+      "0.003008",
+      "90",
+      "1756",
+      "491",
+      "4479",
+      "645.699716"
+    ],
+    [
+      "all_heroes_down",
+      "mifa_ghost.lua",
+      "102",
+      "3183147",
+      "0.060577",
+      "83",
+      "38351",
+      "27016",
+      "92234",
+      "14057.055561"
+    ],
+    [
+      "__init",
+      "y3\\object\\scene_object\\ui.lua",
+      "13",
+      "18663",
+      "0.000355",
+      "1",
+      "18663",
+      "18663",
+      "18663",
+      "-nan(ind)"
+    ],
+    [
+      "get_controller",
+      "y3\\object\\runtime_object\\player.lua",
+      "370",
+      "1061329",
+      "0.020198",
+      "5122",
+      "207",
+      "110",
+      "3099",
+      "126.907135"
+    ],
+    [
+      "projectiles",
+      "mifa_combat.lua",
+      "815",
+      "87558",
+      "0.001666",
+      "99",
+      "884",
+      "444",
+      "2476",
+      "261.213065"
+    ],
+    [
+      "dispose",
+      "y3\\util\\sync.lua",
+      "142",
+      "1257",
+      "0.000024",
+      "1",
+      "1257",
+      "1257",
+      "1257",
+      "-nan(ind)"
+    ],
+    [
+      "remove",
+      "y3\\object\\scene_object\\ui.lua",
+      "871",
+      "232914",
+      "0.004432",
+      "1",
+      "232914",
+      "232914",
+      "232914",
+      "-nan(ind)"
+    ],
+    [
+      "lift",
+      "mifa_progression.lua",
+      "474",
+      "1566",
+      "0.000030",
+      "1",
+      "1566",
+      "1566",
+      "1566",
+      "-nan(ind)"
+    ],
+    [
+      "notify",
+      "y3\\develop\\helper\\helper.lua",
+      "74",
+      "98956",
+      "0.001883",
+      "251",
+      "394",
+      "120",
+      "1630",
+      "264.431193"
+    ],
+    [
+      "get_attr",
+      "y3\\object\\editable_object\\unit.lua",
+      "1393",
+      "1161058",
+      "0.022096",
+      "110",
+      "10555",
+      "2181",
+      "18843",
+      "4629.560591"
+    ],
+    [
+      "get_point_offset_vector",
+      "y3\\object\\scene_object\\point.lua",
+      "144",
+      "1247702",
+      "0.023745",
+      "94",
+      "13273",
+      "5899",
+      "27958",
+      "4238.719613"
+    ],
+    [
+      "available",
+      "mifa_spell_build.lua",
+      "95",
+      "1743905",
+      "0.033188",
+      "7544",
+      "231",
+      "113",
+      "18417",
+      "314.481557"
+    ],
+    [
+      "step",
+      "mifa_spitter.lua",
+      "239",
+      "4549025",
+      "0.086571",
+      "78",
+      "58320",
+      "35712",
+      "101966",
+      "14489.799475"
+    ],
+    [
+      "callback",
+      "mifa_arena.lua",
+      "35",
+      "20037038",
+      "0.381317",
+      "250",
+      "80148",
+      "33475",
+      "225402",
+      "41276.326993"
+    ],
+    [
+      "[tailcall]",
+      "y3\\tools\\serialization.lua",
+      "411",
+      "5334",
+      "0.000102",
+      "4",
+      "1333",
+      "741",
+      "1725",
+      "423.088643"
+    ],
+    [
+      "at_deadline",
+      "mifa_training.lua",
+      "91",
+      "162500",
+      "0.003092",
+      "78",
+      "2083",
+      "1517",
+      "3432",
+      "433.205989"
+    ],
+    [
+      "remove",
+      "y3\\object\\runtime_object\\particle.lua",
+      "148",
+      "1198657",
+      "0.022811",
+      "44",
+      "27242",
+      "8974",
+      "54559",
+      "12744.815826"
+    ],
+    [
+      "",
+      "y3\\util\\sync.lua",
+      "203",
+      "4561782",
+      "0.086813",
+      "4",
+      "1140445",
+      "357493",
+      "3044424",
+      "1274074.879036"
+    ],
+    [
+      "execute",
+      "y3\\object\\runtime_object\\timer.lua",
+      "202",
+      "559663123",
+      "10.650725",
+      "423",
+      "1323080",
+      "3860",
+      "16777680",
+      "2803656.861760"
+    ],
+    [
+      "callback",
+      "mifa_feedback.lua",
+      "224",
+      "1948",
+      "0.000037",
+      "1",
+      "1948",
+      "1948",
+      "1948",
+      "-nan(ind)"
+    ]
+  ]
+}

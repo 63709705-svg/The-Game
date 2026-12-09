@@ -1,0 +1,324 @@
+{
+  "run": "f3c28492008349f69e022525c8c4dc08",
+  "clients": 2,
+  "target_cards": {
+    "1": {
+      "UG_006": 10,
+      "UG_011": 18
+    },
+    "2": {
+      "UG_005": 8,
+      "UG_012": 7
+    }
+  },
+  "combat": {
+    "1": {
+      "damage": {
+        "before": {
+          "hp_before": 1200.0,
+          "hp_after": 1190.0,
+          "damage": 10.0,
+          "target": 10,
+          "cast": "r1.s1"
+        },
+        "after": {
+          "hp_before": 1200.0,
+          "hp_after": 1189.0,
+          "damage": 11.0,
+          "target": 17,
+          "cast": "r1.s3"
+        }
+      },
+      "movement": {
+        "before": {
+          "speed_cm_s": 200.0,
+          "moved_cm": 400.0,
+          "ticks": 40,
+          "from": [
+            1046.667,
+            -350.0
+          ],
+          "to": [
+            1446.667,
+            -350.0
+          ]
+        },
+        "after": {
+          "speed_cm_s": 200.0,
+          "moved_cm": 400.0,
+          "ticks": 40,
+          "from": [
+            1046.667,
+            -350.0
+          ],
+          "to": [
+            1446.667,
+            -350.0
+          ]
+        }
+      }
+    },
+    "2": {
+      "damage": {
+        "before": {
+          "hp_before": 1200.0,
+          "hp_after": 1190.0,
+          "damage": 10.0,
+          "target": 11,
+          "cast": "r1.s2"
+        },
+        "after": {
+          "hp_before": 1200.0,
+          "hp_after": 1190.0,
+          "damage": 10.0,
+          "target": 18,
+          "cast": "r1.s4"
+        }
+      },
+      "movement": {
+        "before": {
+          "speed_cm_s": 200.0,
+          "moved_cm": 400.0,
+          "ticks": 40,
+          "from": [
+            1046.667,
+            -350.0
+          ],
+          "to": [
+            1446.667,
+            -350.0
+          ]
+        },
+        "after": {
+          "speed_cm_s": 216.0,
+          "moved_cm": 432.0,
+          "ticks": 40,
+          "from": [
+            1050.4,
+            -350.0
+          ],
+          "to": [
+            1482.4,
+            -350.0
+          ]
+        }
+      }
+    }
+  },
+  "pickups": {
+    "range": [
+      {
+        "stage": "baseline",
+        "seat": 1,
+        "outside_cm": 241.0,
+        "collected_cm": 240.0,
+        "orb": "r1.e12.l1"
+      },
+      {
+        "stage": "baseline",
+        "seat": 2,
+        "outside_cm": 241.0,
+        "collected_cm": 240.0,
+        "orb": "r1.e13.l1"
+      },
+      {
+        "stage": "edge",
+        "seat": 1,
+        "outside_cm": 284.2,
+        "collected_cm": 283.2,
+        "orb": "r1.e84.l1"
+      },
+      {
+        "stage": "edge",
+        "seat": 2,
+        "outside_cm": 241.0,
+        "collected_cm": 240.0,
+        "orb": "r1.e85.l1"
+      }
+    ],
+    "contests": [
+      {
+        "stage": "nearest",
+        "a": 1,
+        "b": 2,
+        "distance_a_cm": 205.0,
+        "distance_b_cm": 175.0,
+        "collector": 2,
+        "orb": "r1.e86.l1"
+      },
+      {
+        "stage": "tie",
+        "a": 1,
+        "b": 2,
+        "distance_a_cm": 180.0,
+        "distance_b_cm": 180.0,
+        "collector": 1,
+        "orb": "r1.e87.l1"
+      }
+    ],
+    "rotation": [
+      {
+        "turn": 1,
+        "cycle": 1,
+        "killer": 2,
+        "collector": 1,
+        "orb": "r1.e88.l1",
+        "base": 6,
+        "bonus_pct": 0,
+        "gained": 6,
+        "total_before": 436,
+        "total_after": 442,
+        "remainder_before": 70,
+        "remainder_after": 70
+      },
+      {
+        "turn": 2,
+        "cycle": 1,
+        "killer": 1,
+        "collector": 2,
+        "orb": "r1.e89.l1",
+        "base": 6,
+        "bonus_pct": 7,
+        "gained": 7,
+        "total_before": 442,
+        "total_after": 449,
+        "remainder_before": 70,
+        "remainder_after": 12
+      },
+      {
+        "turn": 3,
+        "cycle": 2,
+        "killer": 2,
+        "collector": 1,
+        "orb": "r1.e90.l1",
+        "base": 6,
+        "bonus_pct": 0,
+        "gained": 6,
+        "total_before": 449,
+        "total_after": 455,
+        "remainder_before": 12,
+        "remainder_after": 12
+      },
+      {
+        "turn": 4,
+        "cycle": 2,
+        "killer": 1,
+        "collector": 2,
+        "orb": "r1.e91.l1",
+        "base": 6,
+        "bonus_pct": 7,
+        "gained": 6,
+        "total_before": 455,
+        "total_after": 461,
+        "remainder_before": 12,
+        "remainder_after": 54
+      },
+      {
+        "turn": 5,
+        "cycle": 3,
+        "killer": 2,
+        "collector": 1,
+        "orb": "r1.e92.l1",
+        "base": 6,
+        "bonus_pct": 0,
+        "gained": 6,
+        "total_before": 461,
+        "total_after": 467,
+        "remainder_before": 54,
+        "remainder_after": 54
+      },
+      {
+        "turn": 6,
+        "cycle": 3,
+        "killer": 1,
+        "collector": 2,
+        "orb": "r1.e93.l1",
+        "base": 6,
+        "bonus_pct": 7,
+        "gained": 6,
+        "total_before": 467,
+        "total_after": 473,
+        "remainder_before": 54,
+        "remainder_after": 96
+      }
+    ],
+    "per_seat": [
+      {
+        "seat": 1,
+        "pickups": 3,
+        "base": 18,
+        "credited_cents": 1800
+      },
+      {
+        "seat": 2,
+        "pickups": 3,
+        "base": 18,
+        "credited_cents": 1926
+      }
+    ],
+    "cycles": 3,
+    "xp_owner": 2,
+    "range_owner": 1,
+    "xp_pct": 7,
+    "credited_cents": 3726,
+    "extra_whole_payouts": 1
+  },
+  "synced_events": 182,
+  "native_cases_per_client": 27,
+  "synced_event_counts": {
+    "ROLE_SELECT": 2,
+    "COMMONPARTY_DAMAGE": 4,
+    "COMMONPARTY_SPEED": 4,
+    "XP_TEAM": 80,
+    "PARTY_XP": 12,
+    "PARTY_RANGE": 4,
+    "CHOICE_APPLIED": 24,
+    "CHOICE_INPUT_SYNC": 24,
+    "COMMONPARTY_CARD": 24,
+    "PARTY_CONTEST": 2,
+    "PARTY_XP_SUMMARY": 1,
+    "COMMONPARTY_END": 1
+  },
+  "native_ui_selections_per_owner": [
+    12,
+    12
+  ],
+  "captures": [
+    {
+      "file": "commonparty_f3c28492008349f69e022525c8c4dc08_p1_L2.png",
+      "seat": 1,
+      "level": 2,
+      "sha256": "ca3cd78fb3c76736a7d52fef6c3850c0fc8bad856757c6ec23a7401b34da61f5"
+    },
+    {
+      "file": "commonparty_f3c28492008349f69e022525c8c4dc08_p1_L8.png",
+      "seat": 1,
+      "level": 8,
+      "sha256": "3dd935e9e01b82c4762f349f8d2d469dd3d9b259552a0c7a9e2890b5ebab4004"
+    },
+    {
+      "file": "commonparty_f3c28492008349f69e022525c8c4dc08_p1_L12.png",
+      "seat": 1,
+      "level": 12,
+      "sha256": "836a1556fa705dd9c4b3ca121eaf88cf6bc9f911caaad32ec446cc907a129eb3"
+    },
+    {
+      "file": "commonparty_f3c28492008349f69e022525c8c4dc08_p2_L2.png",
+      "seat": 2,
+      "level": 2,
+      "sha256": "d2aa412c22ce854f258ac3e930fe2633b6dc9586d95fee4a1f971d9180675682"
+    },
+    {
+      "file": "commonparty_f3c28492008349f69e022525c8c4dc08_p2_L8.png",
+      "seat": 2,
+      "level": 8,
+      "sha256": "45d236e3e89a10cdc08c2e9b6fc95349d72089ce9458e22305d5007c4212656f"
+    },
+    {
+      "file": "commonparty_f3c28492008349f69e022525c8c4dc08_p2_L12.png",
+      "seat": 2,
+      "level": 12,
+      "sha256": "df2f78921fea8b7c62872390ad6d452d04544b3e83fa4f5987221b2c20e8fea7"
+    }
+  ]
+}

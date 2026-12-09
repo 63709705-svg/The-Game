@@ -1,0 +1,197 @@
+[
+  {
+    "case": "test_common_upgrade_pool_offline",
+    "exit": 0,
+    "output": "PASS all 13 catalogue upgrade rows, 4 tiers, missing grades, stacked and legacy values, 4 offer caps, all 33 reachable luck distributions\nPASS opening and spell turns intact, 2 ordinary seats, one rarity and one independent identity roll per offered slot, local reads isolated, duplicate and unoffered submissions checked"
+  },
+  {
+    "case": "test_aura_beam_edges_offline",
+    "exit": 0,
+    "output": "PASS expansion, parent-spell and rank-one gates; acquiring the field preserves direct beam damage\nPASS growth, clamp and pause: one persistent field gains 3 cm per active tick, reaches 180 on tick 40; next due hit at 44, out-of-circle enemies and non-targets unharmed\nPASS moving anchor: damage follows, old ground stops dealing damage; breaking range clears the field, relock starts small\nPASS overlapping fork fields: two direct hits of 62.4; each flank and the shared bystander take 15.6 only once; replayed receipt refused\nPASS field damage scales with parent spell; splash neither reapplies fire nor creates another field around the bystander\nPASS two owners share targets with separate field receipts; one leaving leaves the other field active\nPASS imprint learned on a mature lock grows from first empowered hit; a restarted ordinary beam cannot inherit the old field\nPASS anchor dies on the second direct hit: field closes immediately with no lethal-tick or subsequent splash\nPASS synchronous round finish during splash: one side-enemy death, no later damage and no retained beam"
+  },
+  {
+    "case": "test_barrage_edges_offline",
+    "exit": 0,
+    "output": "PASS closed 1500 cm acquisition, rejected empty/outside and immune/ally/objective; deterministic tie-break.\nPASS all three fixed rows, ticks 6/10/14, pause, closed 50cm disk, same-row overlap dedup, movement between two rows, expiry.\nPASS coincident target uses the facing vector; two owners have independent snapshots and cleanup.\nPASS synchronous lethal impact cannot resume later enemies or rows after departure, ghost, boss, finish or restart.\nPASS natural 0.53/s schedule at effective ticks 38, 76, 114; demo pool excludes SP_019."
+  },
+  {
+    "case": "test_beam_edges_offline",
+    "exit": 0,
+    "output": "PASS base game gate and expansion filter: allies, objectives, invulnerable units and 750.01 cm are skipped; the lower ID wins a tie at exactly 750 cm; replayed hit key is rejected.\nPASS duplicate requests every tick: the shared damage gate admits only ticks 0, 11 and 22.\nPASS both endpoints move: one visual updates its midpoint, heading (53.13 to 126.87 degrees) and length (500 to 200 cm); settlement removes it.\nPASS boundary crossed on tick 22: zero damage from the old lock on that tick and for two intervals outside; returning inside creates a distinct lock.\nPASS sustained lock for 200 active ticks: 19 unique 104-point pulses, 10/11 ticks apart, all on the original target despite a closer enemy and 15 paused callbacks.\nPASS two owners on one target: distinct locks; a departing owner stops at one hit while the other reaches three; removing the target clears the remaining beam.\nPASS lethal pulse with synchronous settlement: one death receipt, spare target unharmed and the beam fully released."
+  },
+  {
+    "case": "test_beam_room_offline",
+    "exit": 0,
+    "output": "PASS SP_001 simulated short room: 28 cases, 5 ordered locking events, 11 pulse and 11 damage receipts."
+  },
+  {
+    "case": "test_beamaura_room_offline",
+    "exit": 0,
+    "output": "PASS beam aura paired room: 26 cases, 13 aura pulses, 36 beam damage receipts. Seal callback simulated."
+  },
+  {
+    "case": "test_buzzsaw_edges_offline",
+    "exit": 0,
+    "output": "PASS nearest eligible enemy, inclusive 800 cm / excluded 800.1 cm, equal-distance tie; leaving the acquisition radius during spin closes on the next effective step.\nPASS six fixed spin steps, paused timers, swept enemy crossing between samples, 48 cm inclusive boundary, one hit each, 90 cm pass-through and exact 450 cm endpoint.\nPASS aiming uses the locked enemy at commitment, later movement cannot bend the line; coincident target uses holder facing.\nPASS original lock loss in either phase; a lethal strike on the lock closes at contact with no substitute or rear-target damage.\nPASS synchronous death callback release, ownership loss, boss, settlement and restart generate one final receipt and no later contacts.\nPASS natural 0.55/s casts at 37, 73, 110 ticks and full-version candidate gating."
+  },
+  {
+    "case": "test_dice_edges_offline",
+    "exit": 0,
+    "output": "PASS all six actual engine-draw return values, native ownership, strict single draw, inclusive radius, ally/objective, invulnerability and no rolling-contact damage.\nPASS concurrent owners keep independent power/size/element snapshots and consume the synchronized stream in stable cast order.\nPASS ground movement truncates at walls and rock collisions with a 20-cm body radius.\nPASS cancelling before settlement consumes zero draws; paused reset releases rolling, settled and exploding dice and restores cast numbering.\nPASS synchronous death, departure, ghost, boss, settlement and restart can interrupt an explosion without stray damage.\nPASS ordinary no-target rolls every four seconds and demo candidate pool unchanged."
+  },
+  {
+    "case": "test_duo_roles_offline",
+    "exit": 0,
+    "output": "PASS remote ownership, same/different roles, reordered rapid clicks, start while role is in flight, late/duplicate/old packets, timeout retry, departure\nPASS solo readiness and a four-seat party waiting for its final character selection\nPASS default and expanded pools, independent starter cards and hits, native-wrapper revive preserves role and upgraded build"
+  },
+  {
+    "case": "test_expanded_cardinal_offline",
+    "exit": 0,
+    "output": "level_2_damage=142.780 level_2_radius_cm=26.880 level_7_burn_first_hit=207.680 repeat_rays=4 automatic_groups_in_200_ticks=14\nPASS production reward queue and combat with simulated SDK objects: base and expanded pools, seat ownership, rank cap, four slots, attunement, first hit, orb isolation, pause, repeat snapshot, ghost, boss entry, departure, reset, and autocast"
+  },
+  {
+    "case": "test_falling_edges_offline",
+    "exit": 0,
+    "output": "PASS inclusive 1300 cm search and 120 cm impact, ID tie, 12 active ticks, fixed ground, arriving target, ally/objective and pause.\nPASS original enemy can disappear; overlapping independent ground strikes retain the cast-time damage, range and owner.\nPASS synchronous settlement during the first impact suppresses remaining targets and clears all warning/impact effects.\nPASS ghost/departure, boss transition and restart cancel every outstanding strike without stray effects or damage.\nPASS natural 0.87/sec schedule at 20 Hz and original demo spell pool."
+  },
+  {
+    "case": "test_familiar_edges_offline",
+    "exit": 0,
+    "output": "PASS expiry at 88 active ticks; four 128-damage strikes; nearest enemy and tie ID, no ally/objective/immune hits; pause preserves actors and timers.\nPASS no-target casting, 25 cm follow step, target entering/leaving the closed 480 cm circle is considered anew each attack.\nPASS simultaneous summons keep distinct visuals, snapshots and holder damage; departure clears only that seat, settlement clears the peer and attack flashes.\nPASS lethal native damage can synchronously end the round, remove the holder, open the boss or restart; no duplicate final attack or retained effect.\nPASS ordinary 0.21/s summoning scheduler at ticks 96 and 191, including an empty arena; demo candidate pool excludes the full-version spell."
+  },
+  {
+    "case": "test_field_spell_mix_offline",
+    "exit": 0,
+    "output": "PASS one four-slot build: concurrent casts, distinct receipts, pause/resume, four independent hits on one target, expiry and settlement."
+  },
+  {
+    "case": "test_final_spells_together_offline",
+    "exit": 0,
+    "output": "PASS simultaneous die, tremors and wheel: distinct hit areas and damage receipts, one draw on landing, and cancellation."
+  },
+  {
+    "case": "test_fork_beam_edges_offline",
+    "exit": 0,
+    "output": "PASS rank 0: 1 distinct targets, 104.000000 each, 104.000000 combined\nPASS rank 1: 2 distinct targets, 62.400000 each, 124.800000 combined\nPASS rank 2: 3 distinct targets, 48.533333 each, 145.600000 combined\nPASS rank 3: 4 distinct targets, 41.600000 each, 166.400000 combined\nPASS rank 4: 5 distinct targets, 37.440000 each, 187.200000 combined\nPASS rank 5: 6 distinct targets, 34.666667 each, 208.000000 combined\nPASS rank 6: 7 distinct targets, 32.685714 each, 228.800000 combined\nPASS rank six with 1-2 targets: empty slots stay empty, surviving slot and cadence persist, returning to 750 cm creates a new lock\nPASS taking the imprint during a held lock: no free pulse or clock reset, next due tick applies two equal shares\nPASS fork + seeking + four power ranks: highest current HP and stable tie ID, two HP deltas of 109.2\nPASS overlapping owners: shared target takes 62.4 and 104 independently; pause adds no hit and peer departure preserves both owner locks\nPASS individual lethal hit: one death, no same-tick replacement hit, surviving branch fires on time, vacant branch refills on next pulse\nPASS synchronous finish on first lethal hit: one death, one pulse, zero damage to the other enemy, all locks removed"
+  },
+  {
+    "case": "test_forkbeam_room_offline",
+    "exit": 0,
+    "output": "PASS forked beam normal reward and two-seat comparison: 23 cases, 4 locks, 23 pulse damage receipts. Seal callback simulated."
+  },
+  {
+    "case": "test_guard_spells_together_offline",
+    "exit": 0,
+    "output": "PASS guard spells on one hero: separate timing, geometry, retargeting, damage receipts, pause and cleanup."
+  },
+  {
+    "case": "test_hexbomb_edges_offline",
+    "exit": 0,
+    "output": "PASS stationary launch, movement/turn after release, cast-time stats/imprints, exact radius boundary, ally/objective damage, pause and spent receipt rejection.\nPASS both imprints: original + one bounce + two split children only; all inherit original elements and damage, same target once per explosion, never recursive.\nPASS boundary clamps parent and bounce landing inside arena; empty blasts can finish without targets.\nPASS synchronous lethal-hit callbacks: owner disconnect, ghost, native death, boss, settlement and restart cancel descendants and release effects.\nPASS reset while children are paused; next expedition starts unpaused and IDs restart.\nPASS automatic 0.28 throws per second at ticks 72,143,215,286 even with no target; unchanged demo roster."
+  },
+  {
+    "case": "test_lampfield_offline",
+    "exit": 0,
+    "output": "PASS 20 Hz scheduler: no target, 18 pulses over 200 active ticks; 12, 23, 34 ... 100 ... 200; 14 paused callbacks produce no pulses.\nPASS two owners at the same tick: separate area and hit IDs, 51 each on a shared target (1000 to 898).\nPASS first target ends the round during a pulse: later target receives no damage and area/effects are cleared.\nPASS simulated SP_018 two-seat room: 21 cases, four pulses, four scored enemy hits."
+  },
+  {
+    "case": "test_march_mark_edges_offline",
+    "exit": 0,
+    "output": "PASS two owners on identical ground: distinct marks, one pulse and 20 damage each; first owner returning adds zero hits.\nPASS automatic casts without targets at ticks 34 and 67: both marks coexist; only the first expires at tick 74.\nPASS clipped placement at wall: standing on the new mark does not fire; leaving then entering fires once.\nPASS cast snapshots: plain mark expires silently; aftershock reaches 85 cm before and 95.2 cm after one size upgrade.\nPASS owner arrives on expiry tick: one full-radius hit, zero additional expiry hits.\nPASS synchronous encounter end: second enemy spared, all marks and effects removed.\nPASS original fire trap remains behind caster: owner ignored; enemy contact and untouched timeout each cause one full blast."
+  },
+  {
+    "case": "test_mesh_spells_together_offline",
+    "exit": 0,
+    "output": "PASS simultaneous mesh, slam and barrage: independent hits, distant row, pause and settlement cleanup."
+  },
+  {
+    "case": "test_orbit_edges_offline",
+    "exit": 0,
+    "output": "PASS two complete 360-degree turns, swept contact between samples, per-lap unique keys, ally 10%, objectives, inner/outer misses and invulnerability.\nPASS moving target and moving caster cross the capsule within one tick, including movement of the orbit center.\nPASS frozen clock/displacement, cast-time damage/radius snapshot, and independent upgraded cast.\nPASS two holders each hit the same target once per revolution with separate receipts.\nPASS death/contact callbacks that disconnect or kill the owner, ghost, enter boss, settle or restart; no late damage.\nPASS automatic no-target cadence 100/200, and unchanged demo spell pool."
+  },
+  {
+    "case": "test_phantom_edges_offline",
+    "exit": 0,
+    "output": "PASS all seven penetration budgets, 3 distinct rays, independent ledgers, 24 ordered field targets, gap immunity and sixth-stack cap.\nPASS empty-field casting, pause freezes flight, 720 cm maximum travel and empty cleanup.\nPASS opposite native facing, nearby rear target and explicit target do not steer the fan; turning after launch keeps all original directions.\nPASS launch snapshots, same-position tie ordered by actor ID, 10% allied damage, tangent objective hit, deduplication and surplus penetration rejection.\nPASS two concurrent owners retain independent lifetime, penetration and hit attribution after one seat leaves.\nPASS reentrant source death, ghost, boss entry, round settlement and restart stop remaining contacts and all sibling blades.\nPASS 0.75/s baseline launch cadence and complete-edition spell/imprint eligibility."
+  },
+  {
+    "case": "test_piercing_missile_offline",
+    "exit": 0,
+    "output": "PASS normal expansion level 6/7 ownership and four slots; original base pool and level 3/5 cardinal offers.\nPASS straight swept missile: 6 contacts in path-distance/actor-ID order in 2 ticks, once per actor; enemy 140 and ally 14; no homing; full range 900 cm; terrain wins ties.\nPASS separate shots independently applied 140 and 154 HP; level 7 with power rank 1 applied 246.4 and ignited. Four synchronous source/encounter closures stopped the remainder of the segment.\nPASS pause, ghost/rescue, real death, departure, boss entry, settlement, reset and full effect release. Automatic starts in 200 ticks: 46, 91, 137, 182."
+  },
+  {
+    "case": "test_piercing_room_offline",
+    "exit": 0,
+    "output": "PASS full two-seat scenario control flow on simulated SDK: six level choices per seat, separate HUDs, 13 cases, 2 missiles, 6 ordered damage receipts. Native rendering, buttons, timing and network require Y3."
+  },
+  {
+    "case": "test_returnblade_edges_offline",
+    "exit": 0,
+    "output": "PASS full 485 cm outward/return legs, closed sweep boundary, per-leg deduplication, 10% allied hit, objective and forged-receipt rejection.\nPASS returning flight follows the moving native owner on every tick, reaching a point away from launch and striking distinct legs.\nPASS a moving target crossing between ticks is hit; pause keeps age and damage frozen and discards movement during the pause.\nPASS target at exact range, loss after launch, coincident launch/facing fallback and independent concurrent cast snapshots.\nPASS native caster death, departure, ghost, boss entry, settlement and restart interrupt even a reentrant damage sweep.\nPASS 0.53/s automatic scheduling over 200 combat ticks, complete-edition ownership and demo exclusion."
+  },
+  {
+    "case": "test_rockyroad_edges_offline",
+    "exit": 0,
+    "output": "PASS idle source never lays a footprint or damages enemies; the empty instance expires.\nPASS true L-turn, inclusive 55 cm edge, outside/gap miss, returning across the same segment hits once per pulse; pause, lingering and expiry.\nPASS no line after a discontinuous reposition; hit pulses use current live enemy coordinates.\nPASS synchronous lethal hit can remove the owner, open the boss, finish or reset mid-pulse; later targets and duplicate receipts are skipped.\nPASS independent ranks and ownership; natural 0.32/s starts at 63 and 125 even in an empty arena; excluded from demo."
+  },
+  {
+    "case": "test_scepter_edges_offline",
+    "exit": 0,
+    "output": "PASS inclusive capsule and end caps, allied and objective native damage, immunity, pause and 30 pulses through 200 ticks.\nPASS diagonal 600-cm half damage, cast-time radius/power/elements, one endpoint removed, no further beam damage and paused restart.\nPASS continuous attenuation to 25% floor, direction reversal at the boundary for an idle holder.\nPASS independent simultaneous holders, prelink removal, surviving peer and owner cleanup.\nPASS synchronous death, leave, ghost, boss, settle, reset and endpoint removal interrupt the current pulse immediately.\nPASS ordinary no-target scheduler emits every 12.5 seconds and automatically puts down both endpoints; demo pool unchanged."
+  },
+  {
+    "case": "test_scythe_edges_offline",
+    "exit": 0,
+    "output": "PASS 250-cm orbit, 45-cm contact disk, both radial boundaries, grazing between ticks, ally, objective, immunity and three complete turns in 60 ticks.\nPASS continuous movement and contact, one hit every ten effective ticks against the same target; closed receipts cannot be replayed.\nPASS target and holder can cross the swept arc between sampled positions; displacement during pause never creates a phantom hit.\nPASS overlapping casts retain independent rank/size/element snapshots, owner cleanup and paused restart.\nPASS synchronous death, ghost, seat departure, boss, settlement and restart stop the current sweep and release the blade.\nPASS natural 0.2/s scheduling on an empty field, correct lifetime and unchanged demo spell pool."
+  },
+  {
+    "case": "test_seeking_beam_edges_offline",
+    "exit": 0,
+    "output": "PASS owner and spell isolation, one-rank cap; bare 104 vs 140.4, four power ranks 145.6 vs 182 and spell level two 160.16 vs 200.2.\nPASS current absolute health beats maximum, percentage and distance; an equal-health tie at 750 cm goes to the lower stable ID. Dead, invulnerable, friendly, objective and outside units are excluded.\nPASS an existing lock survives falling below another target in health; moving out forfeits the old lock and the next acquisition ranks again.\nPASS acquiring the imprint during a paused lock preserves the target, upgrades the next pulse, and applies the new priority on the next lock."
+  },
+  {
+    "case": "test_seeking_room_offline",
+    "exit": 0,
+    "output": "PASS SP_001/AU_003 paired normal reward, held lock, live boundary and per-owner damage: 23 cases, 3 lock and 12 damage receipts. Seal reward callback simulated."
+  },
+  {
+    "case": "test_slam_edges_offline",
+    "exit": 0,
+    "output": "PASS acquisition at 650 cm, no empty cast, vanishing target leaves the original fixed center and four-tick retirement.\nPASS curved timing excluded: both straight wall sweeps, exact transverse/longitudinal limits, 0.01 cm misses and a single hit at the seam.\nPASS crossing two moving walls between outside observations, length-axis rejection, pause/resume and one receipt per pair.\nPASS rotated ownership axis, concurrent independent level/size snapshots, native allied 10 percent damage and hittable objectives.\nPASS simultaneous seat ownership and departure clean only the departing owner.\nPASS reentrant native death, ghost, boss switch, settlement and restart prevent later contacts from the same sweep.\nPASS 0.35/s automatic scheduling over 200 effective ticks and complete-edition eligibility."
+  },
+  {
+    "case": "test_stepmark_room_offline",
+    "exit": 0,
+    "output": "PASS simulated two-seat Step Mark progression and contact: 25 cases, four marks, three blasts, five enemy HP receipts. Seal reward entry is simulated here."
+  },
+  {
+    "case": "test_swipe_edges_offline",
+    "exit": 0,
+    "output": "PASS closed start/end angular rays, exact 200 cm radius, 0.01 cm outside, coincident origin, tiny nonzero radii, rear exclusion and ten-tick termination.\nPASS grip follows translating owner, initial facing survives a 180-degree turn, moving target crosses the thin rotating edge between ticks and is struck once.\nPASS pause freezes age and pending hits; resumed sweep discards all movement performed during the pause.\nPASS concurrent cast snapshots, 12 percent size growth of width and reach, independent same-target receipts, 10 percent allied damage and objective hits.\nPASS opposite-facing independent owners and departure cleanup.\nPASS reentrant native death, ghost, boss entry, settlement and restart stop further hits and record the completed native contact.\nPASS 0.75/s empty-field automatic cadence and complete-edition eligibility."
+  },
+  {
+    "case": "test_trail_offers_offline",
+    "exit": 0,
+    "output": "PASS four distinct level-22 offers in the same room, four rank-ups, exclusive fourth slots and per-owner seal branches.\nPASS all three spells and their imprints in one build: independent forward fan, rear explosion and walked trail, with unique damage receipts."
+  },
+  {
+    "case": "test_tremor_edges_offline",
+    "exit": 0,
+    "output": "PASS three fixed pulse ages and sites, double/triple overlap, closed radius and 0.01 cm outside, single receipt per quake, duplicate tick and completion.\nPASS empty and out-of-range gating, exact acquisition limit, deterministic equal-distance tie, terrain anchor persists after target loss and caster motion.\nPASS coincident target uses native facing, pause freezes pulses and only the live target positions at each impact determine inclusion.\nPASS independent concurrent snapshots, damage and size scaling of all site offsets, three allied 10 percent hits per cast and two objective hits per cast.\nPASS concurrent seats retain separate sources, fixed centers and departure cleanup.\nPASS native death, ghost, boss transition, settlement or restart during the first hit prevents later targets and later quakes.\nPASS baseline 0.50/s auto cadence and complete-edition eligibility."
+  },
+  {
+    "case": "test_upgrade_values_offline",
+    "exit": 0,
+    "output": "PASS 25 spell builds at all 14 ranks, two attunement nodes, 3 generic cards at ranks 1 and 2 for every spell\nPASS all 11 implemented imprints require their parent, change the previewed property, and stop at their cap\nPASS CH_001 / 队伍 2 级 · 通用卡数值以逐影珠为例 / 10 → 11 点 / 40 → 44.8 厘米 / 1 → 1.09 发/秒\nPASS CH_002 / 队伍 2 级 · 通用卡数值以炽灯域为例 / 51 → 56.1 点 / 223 → 249.76 厘米 / 1.8 → 1.96 发/秒"
+  },
+  {
+    "case": "test_vine_edges_offline",
+    "exit": 0,
+    "output": "PASS independently rooted clock, six due attacks, empty slot, deterministic equal-distance tie, 300 cm inclusive edge, owner walks away, no allied/objective hits or duplicate damage.\nPASS multiple plants from one owner snapshot independent ranks, both seats attack; departing holder removes only their own plants.\nPASS lethal native damage can interrupt plants synchronously on departure, ghost, boss, finish or restart; one final hit and no retained vine.\nPASS natural 0.27/s planting at ticks 75, 149 and 223, including an empty arena; full-version candidate only."
+  },
+  {
+    "case": "test_wings_edges_offline",
+    "exit": 0,
+    "output": "PASS nearest living enemies, stable ID tie, exactly 60 cm per tick, three actual 165 HP hits in route order, allies/objectives untouched.\nPASS loss during flight: death/removal/invulnerability/range exit all redirect before moving, with no phantom hit or quota spent; no eligible target ends immediately.\nPASS exact 800 cm boundary for each jump, 896 cm upgraded range snapshot, and last-target removal ends before any more travel or damage.\nPASS live steering and 40 effective ticks of flight; pause freezes age, location and damage, timeout leaves no instance.\nPASS concurrent casts and two holders keep private visited sets, independent elemental snapshots and level-adjusted damage.\nPASS death-hit reentrancy: disconnect, ghost, native caster death, boss entry, settlement and restart cause no later damage.\nPASS natural scheduler at 0.4 casts/second on ticks 50 and 100; no exposure in demo mode."
+  }
+]
