@@ -369,6 +369,8 @@ function View.new(ctx,start)
                 feedback='待核对的对局记录已满，请先与原队友重聚领取收益。'
             elseif m.handoff_status=='identity_mismatch' or m.handoff_status=='handoff_conflict' then
                 feedback='上局结算记录存在冲突，收益已保留待核对。'
+            elseif m.handoff_status=='recovery_retry' then
+                feedback='上局收益尚未入档，正在自动重试。入档后即可出征。'
             elseif m.handoff_status=='handoff_io' then
                 feedback='暂时无法读写结算记录，请稍后重试。'
             end

@@ -39,6 +39,8 @@ function Session.new(ctx)
                 if code=='awaiting_witness' then
                     awaiting_witness[id]=awaiting_witness[id] or {}
                     awaiting_witness[id][match]=true
+                elseif action=='recover' and retryable_quest[code] then
+                    handoff_status[id]='recovery_retry'
                 elseif code=='handoff_full' or code=='handoff_io' or
                     code=='identity_mismatch' or code=='handoff_conflict' then handoff_status[id]=code
                 elseif code=='reserved' or code=='unchanged' or code=='submitted' or code=='already_present' then

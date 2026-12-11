@@ -1,4 +1,4 @@
--- Each account publishes its balance, research, unlock and latest operation with a single slot-2 setter.
+-- Each account publishes its balance, research, unlock and latest operation with a single head setter.
 -- Before the next operation replaces that head, index its exact receipt individually or on an archive page.
 local json=require 'y3.tools.json'
 local RelicQuests=require 'mifa_relic_quests'
@@ -110,6 +110,47 @@ local function prefix(ns)
     return 'A'..#ns..'N'..ns
 end
 function Meta.key(ns) return prefix(ns)..'H' end
+
+-- Real accounts have their own 500-key budget. Keep the legacy table intact and
+-- publish its head last, so an interrupted first load can repeat the copy.
+local function personal_backend()
+    local slot_id=4
+    local root=prefix('profile')
+    local head=root..'H'
+    local ready,copy_needs_upload=false,false
+    local function ensure_slot(player)
+        if ready then return end
+        local target=y3.save_data.load_table(player,slot_id,true)
+        if target[head]==nil then
+            local legacy=y3.save_data.load_table(player,Meta.slot,true)
+            local old_head=legacy[head]
+            if old_head~=nil then
+                local keys=y3.proxy and y3.proxy.raw(legacy) or legacy
+                for key in pairs(keys) do
+                    local logical=type(key)=='string' and (key:match('^C[AB]%d+K(.+)$') or key)
+                    if logical and logical:sub(1,#root)==root and key~=head then
+                        local value=legacy[key]
+                        if target[key]~=value then target[key]=value end
+                        assert(target[key]==value,'personal account copy mismatch')
+                    end
+                end
+                assert(legacy[head]==old_head,'legacy account changed during copy')
+                copy_needs_upload=true
+                target[head]=old_head
+                assert(target[head]==old_head,'personal account head copy mismatch')
+            end
+        end
+        if copy_needs_upload then player:upload_save_data() end
+        ready=true
+    end
+    return {
+        read=function(p,k) ensure_slot(p);return read_native(p,k,slot_id) end,
+        write=function(p,k,v) ensure_slot(p);write_native(p,k,v,slot_id) end,
+        archive_slot=function(p) ensure_slot(p);return y3.save_data.load_table(p,slot_id,true) end,
+        upload=Meta.native.upload,training=Meta.native.training,
+    }
+end
+
 -- Cold-read tests share the training slot using a dedicated namespace. No default profile keys are accessible.
 function Meta.test_native(ns)
     assert(test_namespace(ns),'expected isolated account namespace')
@@ -207,7 +248,7 @@ end
 local dirty=setmetatable({},{__mode='k'})
 function Meta.open(player,backend,ns,quest_defs)
     assert(player and integer(player:get_id(),1,4),'invalid native player')
-    backend=backend or Meta.native
+    backend=backend or ((ns==nil or ns=='profile') and personal_backend() or Meta.native)
     local root=prefix(ns)
     local quests=RelicQuests.compile(quest_defs)
     local head,backup=root..'H',root..'V1'

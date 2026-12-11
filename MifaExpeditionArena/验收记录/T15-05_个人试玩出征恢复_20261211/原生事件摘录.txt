@@ -1,0 +1,32 @@
+原开发档重开
+[MIFA_ACCESS] entry=ordinary reason=no_test_request
+[MIFA] client=1 round=1 mode=manual tick=0 event=ACCOUNT_OPERATION seat=1 action=load status=new balance=0 rank=0 hunt=false revision=0 run=d3863a3e1a254cf4b659e6a6e3e7a704
+[MIFA] client=1 round=1 mode=manual tick=0 event=ACCOUNT_HANDOFF action=recover seat=1 origin=1 match=69e09c05bc7e49099b54fdec10afde83.r1 code=submitted run=d3863a3e1a254cf4b659e6a6e3e7a704
+[MIFA] client=1 round=1 mode=manual tick=0 event=ACCOUNT_HANDOFF action=ack seat=1 origin=1 match=69e09c05bc7e49099b54fdec10afde83.r1 code=cleared run=d3863a3e1a254cf4b659e6a6e3e7a704
+
+故障档副本首次出征
+[MIFA_ACCESS] entry=ordinary reason=no_test_request
+[MIFA] client=1 round=1 mode=manual tick=0 event=ACCOUNT_OPERATION seat=1 action=load status=new balance=0 rank=0 hunt=false revision=0 run=15d2266386a749909bb93c3211dc90c9
+[MIFA] client=1 round=1 mode=manual tick=0 event=ACCOUNT_HANDOFF action=recover seat=1 origin=1 match=69e09c05bc7e49099b54fdec10afde83.r1 code=submitted run=15d2266386a749909bb93c3211dc90c9
+[MIFA] client=1 round=1 mode=manual tick=0 event=ACCOUNT_HANDOFF action=ack seat=1 origin=1 match=69e09c05bc7e49099b54fdec10afde83.r1 code=cleared run=15d2266386a749909bb93c3211dc90c9
+[PERSONAL_SLOT_CHECK] click=CH_001 balance=100 revision=1
+[PERSONAL_SLOT_CHECK] click=start balance=100 revision=1
+[MIFA] client=1 round=1 mode=manual tick=0 event=ACCOUNT_HANDOFF action=reserve seat=1 origin=1 match=15d2266386a749909bb93c3211dc90c9.r1 code=reserved run=15d2266386a749909bb93c3211dc90c9
+[MIFA] client=1 round=1 mode=manual tick=0 event=TRAINING_PHASE match=15d2266386a749909bb93c3211dc90c9.r1 phase=battle run=15d2266386a749909bb93c3211dc90c9
+
+同一副本冷重登
+[MIFA_ACCESS] entry=ordinary reason=no_test_request
+[MIFA] client=1 round=1 mode=manual tick=0 event=ACCOUNT_OPERATION seat=1 action=load status=loaded balance=100 rank=0 hunt=false revision=1 run=708e534ecdfe4f96826c46b544ede790
+[MIFA] client=1 round=1 mode=manual tick=0 event=ACCOUNT_HANDOFF action=recover seat=1 origin=1 match=15d2266386a749909bb93c3211dc90c9.r1 code=solo_unfinished run=708e534ecdfe4f96826c46b544ede790
+[PERSONAL_SLOT_CHECK] click=CH_001 balance=100 revision=1
+[PERSONAL_SLOT_CHECK] click=start balance=100 revision=1
+[MIFA] client=1 round=1 mode=manual tick=0 event=ACCOUNT_HANDOFF action=reserve seat=1 origin=1 match=708e534ecdfe4f96826c46b544ede790.r1 code=reserved run=708e534ecdfe4f96826c46b544ede790
+[MIFA] client=1 round=1 mode=manual tick=0 event=TRAINING_PHASE match=708e534ecdfe4f96826c46b544ede790.r1 phase=battle run=708e534ecdfe4f96826c46b544ede790
+
+个人旧档副本迁移
+[MIFA_ACCESS] entry=ordinary reason=no_test_request
+[MIFA] client=1 round=1 mode=manual tick=0 event=ACCOUNT_OPERATION seat=1 action=load status=loaded balance=40 rank=0 hunt=false revision=1 run=00e3e467ecfa4364bbb158f01dbc7a24
+[PERSONAL_SLOT_CHECK] click=CH_001 balance=40 revision=1
+[PERSONAL_SLOT_CHECK] click=start balance=40 revision=1
+[MIFA] client=1 round=1 mode=manual tick=0 event=ACCOUNT_HANDOFF action=reserve seat=1 origin=1 match=00e3e467ecfa4364bbb158f01dbc7a24.r1 code=reserved run=00e3e467ecfa4364bbb158f01dbc7a24
+[MIFA] client=1 round=1 mode=manual tick=0 event=TRAINING_PHASE match=00e3e467ecfa4364bbb158f01dbc7a24.r1 phase=battle run=00e3e467ecfa4364bbb158f01dbc7a24
